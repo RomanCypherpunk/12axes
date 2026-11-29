@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-11-26T20:24:35Z",
   "personality": {
-    "totalProfiles": 734,
+    "totalProfiles": 742,
     "pending": [],
     "done": [
       "lenin",
@@ -738,14 +738,22 @@
       "franjo-tudjman",
       "alija-izetbegovic",
       "tan-malaka",
-      "franco-freda"
+      "franco-freda",
+      "josiah-warren",
+      "john-mackey",
+      "alfried-krupp",
+      "henry-clay-frick",
+      "andrew-carnegie",
+      "kazuo-inamori",
+      "adriano-olivetti",
+      "robert-owen"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 294,
+    "totalProfiles": 297,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -803,7 +811,6 @@
       "distributismo",
       "tecnocracia",
       "comunitarismo",
-      "meritocracia",
       "liberalismo",
       "liberalismo-classico",
       "libertarianismo",
@@ -1050,7 +1057,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 329,
+    "totalProfiles": 328,
     "pending": [],
     "done": [
       "brasil",
@@ -1192,7 +1199,6 @@
       "suica-zug",
       "chiapas",
       "baviera",
-      "sul-do-brasil",
       "porto-rico",
       "eua-wyoming",
       "peru-fujimorista",
