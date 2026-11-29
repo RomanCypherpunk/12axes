@@ -115,8 +115,8 @@ const STR = {
       esquerda: 'Social-democracia, progressismo e maior intervenção do Estado na economia dentro da democracia liberal.',
       centro: 'Equilíbrio entre mercado e Estado, reformas e estabilidade, com posicionamento moderado ou pragmático.',
       direita: 'Conservadorismo, liberalismo econômico e nacionalismo moderado dentro da democracia liberal.',
-      'ext-direita': 'Rejeição explícita da democracia liberal, nacionalismo radical e concentração autoritária do poder.',
-      terceira: 'Síntese nacionalista e corporativista que rejeita tanto o capitalismo liberal quanto o marxismo.',
+      'ext-direita': 'Reação, nacionalismo étnico, monarquia absoluta, teocracia e autoritarismo de direita, contra a democracia liberal.',
+      terceira: 'Nem capitalismo liberal nem comunismo marxista: fascismos, socialismos nacionais, corporativismos e outras vias próprias.',
       libertario: 'Estado mínimo, livre mercado, propriedade privada e liberdades individuais, sem abolir o Estado.',
       anarquismo: 'Rejeição do Estado e de toda autoridade coercitiva, com organização social livre e voluntária.'
     }
@@ -152,8 +152,8 @@ const STR = {
       esquerda: 'Social democracy, progressivism and greater state intervention in the economy within liberal democracy.',
       centro: 'Balance between market and state, reform and stability, with a moderate or pragmatic stance.',
       direita: 'Conservatism, economic liberalism and moderate nationalism within liberal democracy.',
-      'ext-direita': 'Explicit rejection of liberal democracy, radical nationalism and authoritarian concentration of power.',
-      terceira: 'Nationalist and corporatist synthesis that rejects both liberal capitalism and Marxism.',
+      'ext-direita': 'Reaction, ethnic nationalism, absolute monarchy, theocracy and right-wing authoritarianism, against liberal democracy.',
+      terceira: 'Neither liberal capitalism nor Marxist communism: fascisms, national socialisms, corporatisms and other paths of their own.',
       libertario: 'Minimal state, free market, private property and individual liberties, without abolishing the state.',
       anarquismo: 'Rejection of the state and of all coercive authority, with free and voluntary social organization.'
     }

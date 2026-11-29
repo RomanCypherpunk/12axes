@@ -340,14 +340,14 @@ export const en: Strings = {
       label: 'Far-right',
       tone: 'navy',
       description:
-        'Fascism, racial nationalism, and oppressive theocracies, with explicit rejection of democracy and authoritarian concentration of power.'
+        'Reactionary thought, ethnic nationalism, absolute monarchy, theocracies and right-wing authoritarianism, defending rigid hierarchies and rejecting or distrusting liberal democracy.'
     },
     {
       id: 'third-position',
       label: 'Third position',
       tone: 'purple',
       description:
-        'A nationalist, corporatist synthesis that rejects both liberal capitalism and Marxism, outside the traditional left-right axis.'
+        'Neither liberal capitalism nor Marxist communism: it brings together fascisms, national socialisms, national forms of socialism, corporatisms and other paths of their own, outside the traditional left-right axis.'
     },
     {
       id: 'libertarian',

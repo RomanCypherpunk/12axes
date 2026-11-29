@@ -340,14 +340,14 @@ export const fr: DeepPartial<Strings> = {
       label: 'Extrême droite',
       tone: 'navy',
       description:
-        'Fascisme, nationalisme racial et théocraties oppressives, avec un rejet explicite de la démocratie et une concentration autoritaire du pouvoir.'
+        'Pensée réactionnaire, nationalisme ethnique, monarchie absolue, théocraties et autoritarismes de droite, qui défendent des hiérarchies rigides et rejettent la démocratie libérale ou s’en méfient.'
     },
     {
       id: 'third-position',
       label: 'Troisième position',
       tone: 'purple',
       description:
-        'Une synthèse nationaliste et corporatiste qui rejette à la fois le capitalisme libéral et le marxisme, en dehors de l’axe traditionnel gauche-droite.'
+        'Ni capitalisme libéral ni communisme marxiste : fascismes, national-socialismes, socialismes nationaux, corporatismes et autres voies propres, en dehors de l’axe traditionnel gauche-droite.'
     },
     {
       id: 'libertarian',

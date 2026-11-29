@@ -329,14 +329,14 @@ export const pt: Strings = {
       label: 'Extrema direita',
       tone: 'navy',
       description:
-        'Fascismo, nacionalismo racial e teocracias opressivas, com rejeição explícita da democracia e concentração autoritária do poder.'
+        'Reacionarismo, nacionalismo étnico, monarquismo absoluto, teocracias e autoritarismos de direita, que defendem hierarquias rígidas e rejeitam a democracia liberal ou desconfiam dela.'
     },
     {
       id: 'third-position',
       label: 'Terceira posição',
       tone: 'purple',
       description:
-        'Síntese nacionalista e corporativista que rejeita tanto o capitalismo liberal quanto o marxismo, fora do eixo tradicional esquerda-direita.'
+        'Nem capitalismo liberal nem comunismo marxista: reúne fascismos, nacional-socialismos, socialismos nacionais, corporativismos e outras vias próprias, fora do eixo tradicional esquerda-direita.'
     },
     {
       id: 'libertarian',

@@ -340,14 +340,14 @@ export const it: DeepPartial<Strings> = {
       label: 'Estrema destra',
       tone: 'navy',
       description:
-        'Fascismo, nazionalismo razziale e teocrazie oppressive, con esplicito rifiuto della democrazia e concentrazione autoritaria del potere.'
+        'Pensiero reazionario, nazionalismo etnico, monarchia assoluta, teocrazie e autoritarismi di destra, che difendono gerarchie rigide e rifiutano la democrazia liberale o ne diffidano.'
     },
     {
       id: 'third-position',
       label: 'Terza posizione',
       tone: 'purple',
       description:
-        "Una sintesi nazionalista e corporativa che rifiuta sia il capitalismo liberale sia il marxismo, fuori dal tradizionale asse sinistra-destra."
+        'Né capitalismo liberale né comunismo marxista: riunisce fascismi, nazionalsocialismi, socialismi nazionali, corporativismi e altre vie proprie, fuori dal tradizionale asse sinistra-destra.'
     },
     {
       id: 'libertarian',

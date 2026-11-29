@@ -300,8 +300,8 @@ export const DE = {
       esquerda: 'Sozialdemokratie, Progressivismus und mehr staatliche Eingriffe in die Wirtschaft innerhalb der liberalen Demokratie.',
       centro: 'Ausgleich zwischen Markt und Staat, Reform und Stabilität, mit moderater oder pragmatischer Haltung.',
       direita: 'Konservatismus, Wirtschaftsliberalismus und gemäßigter Nationalismus innerhalb der liberalen Demokratie.',
-      'ext-direita': 'Ausdrückliche Ablehnung der liberalen Demokratie, radikaler Nationalismus und autoritäre Machtkonzentration.',
-      terceira: 'Nationalistische und korporatistische Synthese, die sowohl den liberalen Kapitalismus als auch den Marxismus ablehnt.',
+      'ext-direita': 'Reaktion, ethnischer Nationalismus, absolute Monarchie, Theokratie und rechter Autoritarismus, gegen die liberale Demokratie.',
+      terceira: 'Weder liberaler Kapitalismus noch marxistischer Kommunismus: Faschismen, nationale Sozialismen, Korporatismen und andere eigene Wege.',
       libertario: 'Minimalstaat, freier Markt, Privateigentum und individuelle Freiheiten, ohne den Staat abzuschaffen.',
       anarquismo: 'Ablehnung des Staates und jeder Zwangsautorität, mit freier und freiwilliger gesellschaftlicher Organisation.'
     }

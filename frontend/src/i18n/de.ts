@@ -340,14 +340,14 @@ export const de: DeepPartial<Strings> = {
       label: 'Extreme Rechte',
       tone: 'navy',
       description:
-        'Faschismus, rassischer Nationalismus und unterdrückerische Theokratien, mit ausdrücklicher Ablehnung der Demokratie und autoritärer Machtkonzentration.'
+        'Reaktionäres Denken, ethnischer Nationalismus, absolute Monarchie, Theokratien und rechter Autoritarismus, die starre Hierarchien verteidigen und die liberale Demokratie ablehnen oder ihr misstrauen.'
     },
     {
       id: 'third-position',
       label: 'Dritte Position',
       tone: 'purple',
       description:
-        'Eine nationalistische, korporatistische Synthese, die sowohl den liberalen Kapitalismus als auch den Marxismus ablehnt und außerhalb der klassischen Links-Rechts-Achse steht.'
+        'Weder liberaler Kapitalismus noch marxistischer Kommunismus: Faschismen, Nationalsozialismen, nationale Sozialismen, Korporatismen und andere eigene Wege außerhalb der klassischen Links-Rechts-Achse.'
     },
     {
       id: 'libertarian',
