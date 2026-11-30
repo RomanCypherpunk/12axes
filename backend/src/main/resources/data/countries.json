@@ -5125,5 +5125,20 @@
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Sicily.svg",
     "flagNote": "Bandeira da Sicília (Itália) usada como referência visual da região.",
     "religions": ["catholic"]
+  },
+  {
+    "id": "russia-de-yeltsin",
+    "name": "Rússia de Iéltsin",
+    "category": "República presidencialista de choque de mercado",
+    "description": "A Federação Russa sob Boris Iéltsin, após o fim da URSS: terapia de choque e privatizações que criaram oligarcas, crise econômica profunda, presidência reforçada após o ataque ao Parlamento em 1993 e guerra na Chechênia.",
+    "flagPath": "/countries/flags/russia-de-yeltsin.png",
+    "historical": true,
+    "period": "1991–1999",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia_(1991%E2%80%931993).svg",
+    "flagNote": "Bandeira da Rússia usada entre 1991 e 1993 (domínio público).",
+    "religions": []
   }
 ]

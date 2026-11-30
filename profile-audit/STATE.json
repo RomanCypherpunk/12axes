@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-26T20:24:35Z",
+  "lastUpdated": "2026-11-30T00:29:00Z",
   "personality": {
     "totalProfiles": 742,
     "pending": [],
@@ -1057,7 +1057,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 328,
+    "totalProfiles": 329,
     "pending": [],
     "done": [
       "brasil",
@@ -1387,7 +1387,8 @@
       "baden-wurttemberg",
       "sicilia",
       "londres",
-      "lombardia"
+      "lombardia",
+      "russia-de-yeltsin"
     ]
   },
   "totalProfiles": 1205,
