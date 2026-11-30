@@ -1,5 +1,5 @@
 import { LANG, t } from '../i18n';
-import type { PersonalityMatch, QuizPayload, QuizResult } from '../types/quiz';
+import type { AxisResult, PersonalityMatch, QuizPayload, QuizResult } from '../types/quiz';
 import { resolveCountryFlagSrc } from './countryFlags';
 import { personalityInitials, resolvePersonalityImageSrc } from './personalityImage';
 import { resolveIdeologyColor } from './ideologyColors';
@@ -8,6 +8,8 @@ import { religiousPoleIcon } from '../data/religionIcons';
 import { qrModules } from './qrMatrix';
 import type { Religion } from './religion';
 import { shortResultUrl } from './shortLinks';
+import { COMPASS_CELLS, compassBlendCells } from './compassQuadrants';
+import { computeCompass, type CompassPosition } from './politicalCompass';
 
 /**
  * Cartão de compartilhamento social — formato stories 1080x1920.
@@ -152,6 +154,13 @@ const sharePoleIconPaths: Record<string, Record<PoleSide, string[]>> = {
   }
 };
 
+// Escala tipográfica do cartão principal: um tamanho de título de caixa, um de texto (nomes, eixos e porcentagens) e um menor.
+const TITLE_SIZE = 24;
+const TEXT_SIZE = 23;
+const SMALL_SIZE = 18;
+// A caixa dos 12 eixos é a maior do cartão: texto e porcentagem um pouco maiores e mais pesados.
+const AXIS_SIZE = 27;
+
 export function buildShareCard(
   result: QuizResult,
   quiz: QuizPayload,
@@ -190,23 +199,40 @@ export function buildShareCard(
     flexDirection: 'column',
     flex: '1 1 auto',
     minHeight: '0',
-    gap: '24px'
+    gap: '20px'
   });
 
+  const header = buildShareHeader(t.shareResultLabel, { label: color.bg });
+  // Sem a folga da entrelinha, o topo da marca fica na mesma margem das laterais.
+  (header.firstChild as HTMLElement).style.lineHeight = '1';
+
+  const identity = buildShareIdentity(result, color.bg);
+  identity.style.marginTop = '12px';
+  const category = identity.firstChild as HTMLElement;
+  category.style.fontSize = '30px';
+  category.style.letterSpacing = '0.16em';
+
+  const footer = buildShareFooter(
+    t.shareFooterCta,
+    // Inteiros (meio ponto a menos de precisão): link mais curto, QR 33x33 e não 37x37.
+    shortResultUrl(
+      result.axes.map((axis) => Math.round(axis.leftPercent)),
+      religion,
+      LANG
+    ),
+    undefined,
+    { cta: color.bg }
+  );
+  footer.style.paddingTop = '24px';
+  // A frase e o endereço ficam juntos, centralizados na altura do QR.
+  (footer.firstChild as HTMLElement).style.gap = '14px';
+
   content.append(
-    buildShareHeader(),
-    buildShareIdentity(result, color.bg),
+    header,
+    identity,
     buildShareTwoColumns(result, quiz, color, religion),
-    buildShareLists(result, color),
-    buildShareFooter(
-      t.shareFooterCta,
-      // Inteiros (meio ponto a menos de precisão): link mais curto, QR 33x33 e não 37x37.
-      shortResultUrl(
-        result.axes.map((axis) => Math.round(axis.leftPercent)),
-        religion,
-        LANG
-      )
-    )
+    buildShareBottom(result, color),
+    footer
   );
 
   target.append(content);
@@ -290,18 +316,20 @@ const TITLE_MIN_PX = 40;
 // aparelho pode renderizar um pouco mais larga que a medida aqui e o título não pode quebrar.
 const TITLE_MAX_WIDTH = (SHARE_WIDTH - 128) * 0.88;
 
-/** Maior tamanho (até 76px) em que o nome da ideologia cabe numa linha. */
-function fitTitleFontSize(text: string): number {
+/** Maior tamanho entre `min` e `max` em que o texto cabe numa linha de `width` px. */
+function fitFontPx(text: string, weight: number, family: string, max: number, min: number, width: number): number {
   const ctx = document.createElement('canvas').getContext('2d');
   if (!ctx) {
-    return TITLE_MAX_PX;
+    return max;
   }
-  ctx.font = `600 ${TITLE_MAX_PX}px ${SHARE_FONT_DISPLAY}`;
-  const width = ctx.measureText(text).width;
-  if (!width || width <= TITLE_MAX_WIDTH) {
-    return TITLE_MAX_PX;
-  }
-  return Math.max(TITLE_MIN_PX, Math.floor((TITLE_MAX_PX * TITLE_MAX_WIDTH) / width));
+  ctx.font = `${weight} ${max}px ${family}`;
+  const measured = ctx.measureText(text).width;
+  return !measured || measured <= width ? max : Math.max(min, Math.floor((max * width) / measured));
+}
+
+/** Maior tamanho (até 76px) em que o nome da ideologia cabe numa linha. */
+function fitTitleFontSize(text: string): number {
+  return fitFontPx(text, 600, SHARE_FONT_DISPLAY, TITLE_MAX_PX, TITLE_MIN_PX, TITLE_MAX_WIDTH);
 }
 
 function buildShareTwoColumns(
@@ -315,8 +343,7 @@ function buildShareTwoColumns(
     gap: '24px',
     flex: `0 0 ${COLUMNS_HEIGHT}px`,
     height: `${COLUMNS_HEIGHT}px`,
-    minHeight: `${COLUMNS_HEIGHT}px`,
-    marginTop: '8px'
+    minHeight: `${COLUMNS_HEIGHT}px`
   });
   row.append(
     buildSharePersonalityPortrait(result.topPersonalityMatch, color),
@@ -325,68 +352,116 @@ function buildShareTwoColumns(
   return row;
 }
 
+/** Largura útil do texto da moldura do retrato: 392px menos a borda, a margem da moldura e a do texto. */
+const PORTRAIT_TEXT_WIDTH = 332;
+
+const PORTRAIT_NAME_SIZE = 40;
+const PORTRAIT_NAME_LINES = 3;
+
+/**
+ * O nome sempre no mesmo tamanho, em até três linhas (a foto encolhe para dar lugar). As quebras são calculadas aqui e cada linha
+ * é um bloco sem quebra: assim a prévia no DOM e o PNG quebram no mesmo lugar. Só um nome que passasse de três linhas diminuiria.
+ */
+function buildPortraitName(name: string): HTMLElement {
+  let size = PORTRAIT_NAME_SIZE;
+  let lines = wrapLines(name, 600, SHARE_FONT_DISPLAY, size, PORTRAIT_TEXT_WIDTH * 0.97);
+  while (lines.length > PORTRAIT_NAME_LINES && size > 24) {
+    size -= 1;
+    lines = wrapLines(name, 600, SHARE_FONT_DISPLAY, size, PORTRAIT_TEXT_WIDTH * 0.97);
+  }
+  const node = el('div', {
+    marginTop: '10px',
+    fontFamily: SHARE_FONT_DISPLAY,
+    fontWeight: '600',
+    fontSize: `${size}px`,
+    lineHeight: '1.15',
+    letterSpacing: '-1px',
+    color: SHARE_COLORS.papel
+  });
+  lines.forEach((line) => node.append(el('div', { whiteSpace: 'nowrap' }, line)));
+  return node;
+}
+
+/** Quebra o texto nos espaços e hifens para caber em `width` px. */
+function wrapLines(text: string, weight: number, family: string, size: number, width: number): string[] {
+  const ctx = document.createElement('canvas').getContext('2d');
+  if (!ctx) return [text];
+  ctx.font = `${weight} ${size}px ${family}`;
+  const lines: string[] = [];
+  let line = '';
+  for (const word of text.split(/(?<=[\s-])/)) {
+    if (line && ctx.measureText((line + word).trimEnd()).width > width) {
+      lines.push(line.trimEnd());
+      line = '';
+    }
+    line += word;
+  }
+  if (line) lines.push(line.trimEnd());
+  return lines;
+}
+
+/** A personalidade mais compatível numa moldura escura: a foto em cima e, embaixo, o percentual, o nome e o papel. */
 function buildSharePersonalityPortrait(
   person: PersonalityMatch,
   color: { base: string; bg: string }
 ): HTMLElement {
   const P = SHARE_COLORS.papel;
-  const frame = el('div', {
-    position: 'relative',
-    flex: '0 0 390px',
-    height: `${COLUMNS_HEIGHT}px`,
-    borderRadius: '36px',
-    overflow: 'hidden'
-  });
+  const card = shareBox({ flex: '0 0 392px', height: `${COLUMNS_HEIGHT}px`, padding: '14px', overflow: 'hidden' });
 
-  // A foto, o véu e o degradê são compostos no canvas, embaixo deste texto.
-  frame.dataset.shareImage = 'portrait';
-  frame.dataset.shareSrc = resolvePersonalityImageSrc(person.imagePath);
+  const photo = el('div', {
+    flex: '1 1 0',
+    minHeight: '0',
+    borderRadius: '22px',
+    overflow: 'hidden',
+    background: mixHex(color.base, '#000000', 0.6),
+    display: 'grid',
+    placeItems: 'center',
+    fontFamily: SHARE_FONT_DISPLAY,
+    fontWeight: '700',
+    fontSize: '72px',
+    color: rgba(P, 0.7)
+  }, personalityInitials(person.name));
+  // A foto é desenhada no canvas por cima das iniciais (que só ficam visíveis se ela não carregar).
+  photo.dataset.shareImage = 'photofade';
+  photo.dataset.shareSrc = resolvePersonalityImageSrc(person.imagePath);
+  photo.dataset.shareTint = color.base;
 
-  const text = el('div', {
-    position: 'absolute',
-    left: '32px',
-    right: '32px',
-    bottom: '32px',
-    display: 'flex',
-    flexDirection: 'column',
-    gap: '4px'
+  // O rótulo e o papel ficam numa linha: a fonte diminui até caberem na moldura (com folga para a fonte do aparelho).
+  const oneLine = (value: string, weight: number, family: string, max: number, spacing = 0): Style => ({
+    fontFamily: family,
+    fontWeight: String(weight),
+    fontSize: `${fitFontPx(value, weight, family, max, 14, PORTRAIT_TEXT_WIDTH * 0.95 - value.length * spacing)}px`,
+    whiteSpace: 'nowrap'
   });
-  const pct = clamp(person.compatibility);
+  const text = el('div', { flex: '0 0 auto', display: 'flex', flexDirection: 'column', padding: '20px 14px 10px' });
   text.append(
     el('div', {
       fontFamily: SHARE_FONT_DISPLAY,
       fontWeight: '700',
-      fontSize: '84px',
+      fontSize: '64px',
       lineHeight: '1',
-      letterSpacing: '-3px',
+      letterSpacing: '-2px',
       color: color.bg
-    }, `${Math.round(pct)}%`),
+    }, `${Math.round(clamp(person.compatibility))}%`),
     el('div', {
-      fontFamily: SHARE_FONT_BODY,
-      fontWeight: '600',
-      fontSize: '26px',
+      ...oneLine(t.shareMostCompatible.toUpperCase(), 600, SHARE_FONT_BODY, TITLE_SIZE, 4),
+      marginTop: '10px',
       letterSpacing: '4px',
+      lineHeight: '1.3',
       textTransform: 'uppercase',
       color: color.bg
     }, t.shareMostCompatible),
+    buildPortraitName(person.name),
     el('div', {
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '600',
-      fontSize: '48px',
-      lineHeight: '1.15',
-      letterSpacing: '-1px',
-      color: P,
-      marginTop: '6px'
-    }, person.name),
-    el('div', {
-      fontFamily: SHARE_FONT_BODY,
-      fontSize: '30px',
+      ...oneLine(person.role, 400, SHARE_FONT_BODY, TEXT_SIZE),
+      marginTop: '6px',
+      lineHeight: '1.35',
       color: rgba(P, 0.82)
     }, person.role)
   );
-  frame.append(text);
+  card.append(photo, text);
 
-  return frame;
+  return card;
 }
 
 function buildShareAxesColumn(
@@ -402,19 +477,12 @@ function buildShareAxesColumn(
     display: 'flex',
     flexDirection: 'column',
     gap: '10px',
-    padding: '30px 30px 26px',
+    padding: '22px 24px 20px',
     borderRadius: '36px',
     background: 'rgba(0, 0, 0, 0.22)',
     border: `2px solid ${rgba(P, 0.14)}`
   });
-  col.append(el('div', {
-    fontFamily: SHARE_FONT_BODY,
-    fontWeight: '600',
-    fontSize: '26px',
-    letterSpacing: '4px',
-    textTransform: 'uppercase',
-    color: color.bg
-  }, t.shareYourAxes));
+  col.append(shareBoxTitle(t.shareYourAxes, color.bg));
 
   const list = el('div', {
     display: 'flex',
@@ -451,15 +519,15 @@ function buildShareAxisLine(
   const row = el('div', {
     display: 'flex',
     alignItems: 'center',
-    gap: '13px',
-    height: '58px'
+    gap: '14px',
+    height: '52px'
   });
 
   const icon = el('span', {
     flex: '0 0 auto',
-    width: '46px',
-    height: '46px',
-    borderRadius: '13px',
+    width: '44px',
+    height: '44px',
+    borderRadius: '11px',
     display: 'grid',
     placeItems: 'center',
     color: readableInk(accent),
@@ -468,8 +536,8 @@ function buildShareAxisLine(
   icon.append(buildPoleGlyph(axis.axisId, side, religion));
 
   const mini = el('span', {
-    flex: '0 0 76px',
-    width: '76px',
+    flex: '0 0 90px',
+    width: '90px',
     height: '10px',
     borderRadius: '10px',
     overflow: 'hidden',
@@ -489,26 +557,30 @@ function buildShareAxisLine(
       flex: '1 1 auto',
       minWidth: '0',
       fontFamily: SHARE_FONT_BODY,
-      fontWeight: '500',
-      fontSize: '28px',
-      color: rgba(P, 0.92),
+      fontWeight: '600',
+      fontSize: `${fitFontPx(winningPole, 600, SHARE_FONT_BODY, AXIS_SIZE, 17, AXIS_LABEL_WIDTH)}px`,
+      color: P,
       overflow: 'hidden',
       textOverflow: 'ellipsis',
       whiteSpace: 'nowrap'
     }, winningPole),
     mini,
-    el('span', {
-      flex: '0 0 70px',
-      width: '70px',
-      textAlign: 'right',
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '700',
-      fontSize: '32px',
-      color: accent
-    }, `${Math.round(winningPct)}%`)
+    sharePercent(winningPct, 80, AXIS_SIZE, 700)
   );
 
   return row;
+}
+
+/** A porcentagem dos eixos, das personalidades e dos países: mesma fonte, tamanho, peso e cor. */
+function sharePercent(value: number, width?: number, size: number = TEXT_SIZE, weight = 600): HTMLElement {
+  return el('span', {
+    flex: width ? `0 0 ${width}px` : '0 0 auto',
+    textAlign: 'right',
+    fontFamily: SHARE_FONT_DISPLAY,
+    fontWeight: String(weight),
+    fontSize: `${size}px`,
+    color: SHARE_COLORS.papel
+  }, `${Math.round(clamp(value))}%`);
 }
 
 export function buildPoleGlyph(axisId: string, side: PoleSide, religion: Religion | null): SVGElement {
@@ -534,49 +606,82 @@ export function buildPoleGlyph(axisId: string, side: PoleSide, religion: Religio
   return svg;
 }
 
-function buildShareLists(
-  result: QuizResult,
-  color: { base: string; bg: string }
-): HTMLElement {
-  const row = el('div', {
+/** Parte de baixo: personalidades e países empilhados à esquerda e a bússola política à direita. */
+function buildShareBottom(result: QuizResult, color: { base: string; bg: string }): HTMLElement {
+  const row = el('div', { display: 'flex', gap: '20px', flex: '1 1 0', minHeight: '0' });
+  const position = computeCompass(new Map<string, AxisResult>(result.axes.map((axis) => [axis.axisId, axis])));
+  const lists = el('div', {
+    // Sem bússola (resultado sem os 12 eixos), as listas ocupam a largura toda.
+    flex: position ? `0 0 ${LISTS_WIDTH}px` : '1 1 0',
+    minWidth: '0',
     display: 'flex',
-    gap: '24px'
+    flexDirection: 'column',
+    gap: '20px'
   });
-  row.append(
+  lists.append(
     buildShareListBox(
-      t.shareOtherPersonalities,
+      t.resultsNavPersonalities,
       result.personalityMatches.slice(1, 4).map((person) => ({
         label: person.name,
         pct: person.compatibility,
         avatar: resolvePersonalityImageSrc(person.imagePath),
-        alt: person.name,
         initials: personalityInitials(person.name)
       })),
       color,
       'avatar'
     ),
     buildShareListBox(
-      t.shareNearbyCountries,
-      (result.topCountryMatches ?? []).slice(0, 3).map((country) => ({
-        label: country.name,
-        pct: country.compatibility,
-        avatar: resolveCountryFlagSrc(country.flagPath),
-        alt: country.name,
-        initials: country.name.slice(0, 2).toUpperCase()
-      })),
+      t.resultsNavCountries,
+      (result.topCountryMatches ?? []).slice(0, 3).map((country) => {
+        // "Flórida (Estados Unidos)": o país vai numa segunda linha, menor.
+        const parts = /^(.+?)\s*\((.+)\)$/.exec(country.name);
+        return {
+          label: parts?.[1] ?? country.name,
+          sublabel: parts?.[2],
+          pct: country.compatibility,
+          avatar: resolveCountryFlagSrc(country.flagPath),
+          initials: country.name.slice(0, 2).toUpperCase()
+        };
+      }),
       color,
       'flag'
     )
   );
+  row.append(lists);
+  if (position) row.append(buildShareCompass(position, color));
   return row;
 }
 
 interface ShareListItem {
   label: string;
+  sublabel?: string;
   pct: number;
   avatar: string;
-  alt: string;
   initials: string;
+}
+
+function shareBox(style: Style): HTMLElement {
+  return el('div', {
+    display: 'flex',
+    flexDirection: 'column',
+    borderRadius: '36px',
+    background: 'rgba(0, 0, 0, 0.22)',
+    border: `2px solid ${rgba(SHARE_COLORS.papel, 0.14)}`,
+    ...style
+  });
+}
+
+function shareBoxTitle(title: string, color: string): HTMLElement {
+  return el('div', {
+    fontFamily: SHARE_FONT_BODY,
+    fontWeight: '600',
+    fontSize: `${fitFontPx(title.toUpperCase(), 600, SHARE_FONT_BODY, TITLE_SIZE, 16, 290)}px`,
+    letterSpacing: '4px',
+    lineHeight: '1.3',
+    textTransform: 'uppercase',
+    whiteSpace: 'nowrap',
+    color
+  }, title);
 }
 
 function buildShareListBox(
@@ -586,80 +691,212 @@ function buildShareListBox(
   kind: 'avatar' | 'flag'
 ): HTMLElement {
   const P = SHARE_COLORS.papel;
-  const box = el('div', {
-    flex: '1 1 0',
-    minWidth: '0',
-    display: 'flex',
-    flexDirection: 'column',
-    gap: '20px',
-    padding: '28px 30px',
-    borderRadius: '36px',
-    background: 'rgba(0, 0, 0, 0.22)',
-    border: `2px solid ${rgba(P, 0.14)}`
-  });
-  box.append(el('div', {
-    fontFamily: SHARE_FONT_BODY,
-    fontWeight: '600',
-    fontSize: '26px',
-    letterSpacing: '4px',
-    textTransform: 'uppercase',
-    color: color.bg
-  }, title));
+  const box = shareBox({ flex: '1 1 0', minHeight: '0', minWidth: '0', padding: '22px 22px 18px' });
+  box.append(shareBoxTitle(title, color.bg));
+  const list = el('div', { flex: '1 1 auto', display: 'flex', flexDirection: 'column', justifyContent: 'space-around', marginTop: '10px' });
 
   items.forEach((item) => {
-    const line = el('div', { display: 'flex', alignItems: 'center', gap: '18px' });
+    const line = el('div', { display: 'flex', alignItems: 'center', gap: '14px', flex: `0 0 ${LIST_ROW_HEIGHT}px`, height: `${LIST_ROW_HEIGHT}px` });
     const avatarFrame = el('div', {
       flex: '0 0 auto',
-      width: '76px',
-      height: kind === 'avatar' ? '76px' : '52px',
-      borderRadius: kind === 'avatar' ? '50%' : '10px',
+      width: '56px',
+      height: kind === 'avatar' ? '56px' : '38px',
+      borderRadius: kind === 'avatar' ? '50%' : '9px',
       overflow: 'hidden',
       background: mixHex(color.base, '#000000', 0.6),
       display: 'grid',
       placeItems: 'center',
       fontFamily: SHARE_FONT_DISPLAY,
       fontWeight: '700',
-      fontSize: '22px',
-      color: rgba(SHARE_COLORS.papel, 0.7)
+      fontSize: '18px',
+      color: rgba(P, 0.7)
     }, item.initials);
     // A imagem é desenhada no canvas por cima destas iniciais (que só ficam
     // visíveis se a imagem não carregar).
     avatarFrame.dataset.shareImage = kind;
     avatarFrame.dataset.shareSrc = item.avatar;
 
-    line.append(
-      avatarFrame,
-      el('span', {
-        flex: '1 1 auto',
-        minWidth: '0',
+    const percent = sharePercent(item.pct);
+    // Largura que sobra para o nome: a caixa menos a imagem, os dois espaços e a porcentagem (com folga).
+    const nameWidth = LIST_NAME_WIDTH - (Math.round(clamp(item.pct)) >= 100 ? 16 : 0);
+    // Com a segunda linha (o país de uma região ou período) o nome tem uma linha; sem ela, até duas.
+    const nameSize = fitListName(item.label, nameWidth, item.sublabel ? 1 : 2);
+    const text = el('div', { flex: '1 1 auto', minWidth: '0' });
+    text.append(
+      el('div', {
         fontFamily: SHARE_FONT_BODY,
         fontWeight: '500',
-        fontSize: kind === 'flag' && item.label.length > 22 ? '25px' : '30px',
-        lineHeight: kind === 'flag' ? '1.08' : '1.2',
-        color: rgba(P, 0.92),
-        whiteSpace: 'normal',
-        wordBreak: 'normal',
-        overflowWrap: 'break-word'
-      }, item.label),
-      el('span', {
-        flex: '0 0 auto',
-        fontFamily: SHARE_FONT_DISPLAY,
-        fontWeight: '700',
-        fontSize: '30px',
-        color: color.bg
-      }, `${Math.round(clamp(item.pct))}%`)
+        fontSize: `${nameSize.size}px`,
+        lineHeight: '1.18',
+        color: P,
+        overflowWrap: 'break-word',
+        whiteSpace: nameSize.lines === 1 ? 'nowrap' : 'normal'
+      }, item.label)
     );
-    box.append(line);
+    if (item.sublabel) {
+      text.append(el('div', {
+        fontFamily: SHARE_FONT_BODY,
+        fontSize: `${fitFontPx(item.sublabel, 400, SHARE_FONT_BODY, SMALL_SIZE, 12, nameWidth)}px`,
+        lineHeight: '1.25',
+        color: P,
+        whiteSpace: 'nowrap',
+        overflow: 'hidden',
+        textOverflow: 'ellipsis'
+      }, item.sublabel));
+    }
+
+    line.append(avatarFrame, text, percent);
+    list.append(line);
   });
 
+  box.append(list);
+  return box;
+}
+
+const LIST_ROW_HEIGHT = 58;
+const LIST_NAME_WIDTH = 234;
+
+/** Quantas linhas o texto ocupa em `width` px, quebrando nos espaços e hifens como o navegador. */
+function countLines(ctx: CanvasRenderingContext2D, text: string, width: number): number {
+  let lines = 1;
+  let line = '';
+  for (const word of text.split(/(?<=[\s-])/)) {
+    if (line && ctx.measureText((line + word).trimEnd()).width > width) {
+      lines += 1;
+      line = '';
+    }
+    line += word;
+    // Palavra maior que a linha: o navegador a parte no meio.
+    if (ctx.measureText(line.trimEnd()).width > width) lines += Math.ceil(ctx.measureText(line.trimEnd()).width / width) - 1;
+  }
+  return lines;
+}
+
+/** Maior fonte em que o nome de um item da lista cabe: primeiro numa linha, depois em duas. */
+function fitListName(text: string, width: number, maxLines: 1 | 2): { size: number; lines: number } {
+  const ctx = document.createElement('canvas').getContext('2d');
+  if (!ctx) return { size: TEXT_SIZE, lines: maxLines };
+  const safe = width * 0.97;
+  const linesAt = (size: number) => {
+    ctx.font = `500 ${size}px ${SHARE_FONT_BODY}`;
+    return countLines(ctx, text, safe);
+  };
+  // Com a segunda linha embaixo, o nome fica numa linha enquanto a letra for legível (14px).
+  for (let size = TEXT_SIZE; size >= (maxLines === 1 ? 14 : 19); size -= 1) {
+    if (linesAt(size) === 1) return { size, lines: 1 };
+  }
+  // Duas linhas: 23px é o maior que cabe na altura do item. Nomes com segunda linha usam fonte menor para caber tudo.
+  const largest = maxLines === 2 ? TEXT_SIZE : 15;
+  for (let size = largest; size > 11; size -= 1) {
+    if (linesAt(size) <= 2) return { size, lines: 2 };
+  }
+  return { size: 11, lines: 2 };
+}
+
+const COMPASS_SIDE = 392;
+const COMPASS_MARKER = 42;
+
+/** A bússola política: o mesmo degradê da página (compassBlendCells), a grade, os eixos e o "X" de onde a pessoa está. */
+function buildShareCompass(position: CompassPosition, color: { base: string; bg: string }): HTMLElement {
+  const box = shareBox({ flex: '1 1 0', minWidth: '0', padding: '22px 22px 18px' });
+  box.append(shareBoxTitle(t.compassTitle, color.bg));
+
+  const chart = el('div', {
+    flex: '1 1 auto',
+    minHeight: '0',
+    display: 'grid',
+    gridTemplateColumns: `22px ${COMPASS_SIDE}px 22px`,
+    gridTemplateRows: `auto ${COMPASS_SIDE}px auto`,
+    gap: '10px 8px',
+    alignContent: 'center',
+    justifyContent: 'center',
+    alignItems: 'center',
+    justifyItems: 'center'
+  });
+  const label = (text: string, column: string, row: string): HTMLElement => {
+    const node = el('div', {
+      gridColumn: column,
+      gridRow: row,
+      fontFamily: SHARE_FONT_BODY,
+      fontWeight: '600',
+      fontSize: `${SMALL_SIZE}px`,
+      lineHeight: '1.2',
+      letterSpacing: '0.12em',
+      textTransform: 'uppercase',
+      whiteSpace: 'nowrap',
+      color: color.bg
+    }, text);
+    if (row === '2') {
+      node.style.setProperty('writing-mode', 'vertical-rl');
+      if (column === '1') node.style.transform = 'rotate(180deg)';
+    }
+    return node;
+  };
+
+  const grid = el('div', { gridColumn: '2', gridRow: '2', position: 'relative', width: `${COMPASS_SIDE}px`, height: `${COMPASS_SIDE}px` });
+  const blend = svgEl('svg', {
+    viewBox: `0 0 ${COMPASS_CELLS} ${COMPASS_CELLS}`,
+    width: COMPASS_SIDE,
+    height: COMPASS_SIDE,
+    preserveAspectRatio: 'none',
+    'shape-rendering': 'crispEdges'
+  });
+  compassBlendCells().forEach(({ column, row, color: fill }) => blend.append(svgEl('rect', { x: column, y: row, width: 1, height: 1, fill })));
+  Object.assign(blend.style, { position: 'absolute', inset: '0', borderRadius: '10px', opacity: '0.92' });
+  const gridLine = 'rgba(16, 16, 16, 0.4)';
+  // As duas linhas do "+": a cor do espectro do cartão, 50% mais escura.
+  const axisInk = mixHex(color.base, '#000000', 0.5);
+  const mark = (style: Style) => el('i', { position: 'absolute', display: 'block', ...style });
+  grid.append(
+    blend,
+    mark({
+      inset: '0',
+      borderRadius: '10px',
+      backgroundImage: `linear-gradient(to right, ${gridLine} 1px, transparent 1px), linear-gradient(to bottom, ${gridLine} 1px, transparent 1px)`,
+      backgroundSize: '5% 5%',
+      boxShadow: `inset 0 0 0 1px ${gridLine}`
+    }),
+    mark({ left: '-2%', right: '-2%', top: '50%', height: '2px', marginTop: '-1px', background: axisInk }),
+    mark({ top: '-2%', bottom: '-2%', left: '50%', width: '2px', marginLeft: '-1px', background: axisInk })
+  );
+
+  const marker = mark({
+    left: `${Math.max(4, Math.min(96, position.right))}%`,
+    top: `${Math.max(4, Math.min(96, 100 - position.authoritarian))}%`,
+    width: `${COMPASS_MARKER}px`,
+    height: `${COMPASS_MARKER}px`,
+    transform: 'translate(-50%, -50%)',
+    display: 'grid',
+    placeItems: 'center',
+    background: color.base,
+    border: '2px solid rgba(255, 255, 255, 0.85)',
+    borderRadius: '7px',
+    boxShadow: '0 6px 14px rgba(0, 0, 0, 0.5)'
+  });
+  const cross = svgEl('svg', { viewBox: '0 0 24 24', width: 24, height: 24, fill: 'none', stroke: '#FFFFFF', 'stroke-width': 3.4, 'stroke-linecap': 'round' });
+  cross.append(svgEl('path', { d: 'M6 6l12 12M18 6 6 18' }));
+  marker.append(cross);
+  grid.append(marker);
+
+  chart.append(
+    label(t.compassAuthoritarian, '2', '1'),
+    label(t.compassLeft, '1', '2'),
+    grid,
+    label(t.compassRight, '3', '2'),
+    label(t.compassLibertarian, '2', '3')
+  );
+  box.append(chart);
   return box;
 }
 
 /** Lado do QR code no rodapé, em px (o quadrado branco inteiro, com a margem de silêncio). */
 export const SHARE_QR_SIZE = 150;
 
-// O rodapé com QR é mais alto que o de uma linha (26 + QR contra ~70): as duas colunas do meio cedem essa diferença.
-const COLUMNS_HEIGHT = 920 - (26 + SHARE_QR_SIZE - 70);
+// Altura do retrato e dos eixos; a parte de baixo (listas e bússola) fica com o que sobra até o rodapé.
+const COLUMNS_HEIGHT = 820;
+const LISTS_WIDTH = 420;
+// O que sobra para o nome do polo: a coluna dos eixos menos o ícone, a barra, o percentual e os espaços.
+const AXIS_LABEL_WIDTH = 226;
 
 /**
  * Rodapé do cartão: a frase em cima e o site embaixo, à esquerda, e o QR code (link do resultado) no canto direito.
@@ -743,7 +980,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
 
 type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
-  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'tint' | 'qr';
+  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'tint' | 'qr';
 
 interface ShareImageSlot {
   kind: ShareImageKind;
@@ -813,10 +1050,11 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       return;
     }
     ctx.save();
-    if (slot.kind === 'photo') {
+    if (slot.kind === 'photo' || slot.kind === 'photofade') {
       roundedRectPath(ctx, slot.rect, 22);
       ctx.clip();
       drawCover(ctx, image, slot.rect, 0.2);
+      if (slot.kind === 'photofade') drawBottomFade(ctx, slot.rect, slot.tint ?? base);
     } else if (slot.kind === 'flagfit') {
       drawFlagFit(ctx, image, slot.rect);
     } else if (slot.kind === 'flagcover') {
@@ -867,7 +1105,8 @@ function drawQr(ctx: CanvasRenderingContext2D, text: string, rect: CanvasRect, c
   // Nível L: menos redundância, menos módulos e cada um maior; o cartão é uma imagem limpa, sem risco de sujeira.
   const modules = qrModules(text, 'L');
   const count = modules.length;
-  const cell = Math.floor(rect.width / count);
+  // A medida da caixa vem do DOM e pode chegar como 131.999: sem a folga, o módulo perde 1px e o QR encolhe um quarto.
+  const cell = Math.floor((rect.width + 0.5) / count);
   // A caixa já tem o tamanho exato dos módulos; centraliza por segurança se vier maior.
   const offset = rect.x + (rect.width - cell * count) / 2;
   const top = rect.y + (rect.height - cell * count) / 2;
@@ -1153,6 +1392,16 @@ function drawMosaic(ctx: CanvasRenderingContext2D, items: { cell: MosaicCell; im
     ctx.restore();
   });
   ctx.restore();
+}
+
+// Esmaecido leve na cor do cartão, subindo da base da foto até um pouco abaixo da metade.
+function drawBottomFade(ctx: CanvasRenderingContext2D, rect: CanvasRect, color: string) {
+  const gradient = ctx.createLinearGradient(0, rect.y, 0, rect.y + rect.height);
+  gradient.addColorStop(0.5, rgba(color, 0));
+  gradient.addColorStop(0.78, rgba(color, 0.3));
+  gradient.addColorStop(1, rgba(color, 0.75));
+  ctx.fillStyle = gradient;
+  ctx.fillRect(rect.x, rect.y, rect.width, rect.height);
 }
 
 // Retrato: foto com leve contraste, véu da categoria (multiply) e degradê até

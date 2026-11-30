@@ -339,23 +339,15 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
 
           <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
 
-          <CountriesSection
-            current={result.topCountryMatch}
-            historical={result.topHistoricalCountryMatch}
-            dimensions={result.countryDimensionMatches}
-            distant={result.bottomCountryMatches}
-            axes={axes}
-            results={axisResults}
-            footer={shareButton('countries')}
-          />
-
-          <CountryMapSection
-            results={result.axes}
-            color={resolveIdeologyColor(top.category, top.ideologyId)}
-            religion={religion}
-            onRegionChange={(region) => (mapRegion.current = region)}
-            footer={shareButton('map')}
-          />
+          {compass && (
+            <PoliticalCompassSection
+              position={compass}
+              category={top.category}
+              ideologyId={top.ideologyId}
+              moralAxis={axes.find((axis) => axis.id === 'moral')}
+              footer={shareButton('compass')}
+            />
+          )}
 
           <PersonalitiesSection
             footer={shareButton('personalities')}
@@ -366,18 +358,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             results={axisResults}
           />
 
-          {shownElection && (
-            <ElectionsSection
-              election={shownElection}
-              footer={shareButton(
-                'elections',
-                elections.length > 1 && (
-                  <ElectionPicker elections={elections} index={electionIndex % elections.length} onSelect={setElectionIndex} />
-                )
-              )}
-            />
-          )}
-
           <AreasSection
             generalMatches={result.personalityMatches}
             areaMatches={shownReport?.personalitiesByArea ?? []}
@@ -387,13 +367,31 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             onUnlock={SALES_OPEN ? () => openPaywall('areas') : undefined}
           />
 
-          <BooksSection books={result.bookRecommendations} />
+          <CountriesSection
+            current={result.topCountryMatch}
+            historical={result.topHistoricalCountryMatch}
+            dimensions={result.countryDimensionMatches}
+            distant={result.bottomCountryMatches}
+            axes={axes}
+            results={axisResults}
+            footer={shareButton('countries')}
+          />
 
-          {/* Cartão do resultado e as ações (compartilhar, PDF, planilha): logo depois dos livros. */}
+          {/* Cartão do resultado e as ações (compartilhar, PDF, planilha): logo depois dos países. */}
           <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
 
           {actions}
           {error && <p className="inline-error" role="alert">{error}</p>}
+
+          <CountryMapSection
+            results={result.axes}
+            color={resolveIdeologyColor(top.category, top.ideologyId)}
+            religion={religion}
+            onRegionChange={(region) => (mapRegion.current = region)}
+            footer={shareButton('map')}
+          />
+
+          <BooksSection books={result.bookRecommendations} />
 
           {showParties && (
             <PartiesSection
@@ -408,19 +406,21 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             />
           )}
 
+          {shownElection && (
+            <ElectionsSection
+              election={shownElection}
+              footer={shareButton(
+                'elections',
+                elections.length > 1 && (
+                  <ElectionPicker elections={elections} index={electionIndex % elections.length} onSelect={setElectionIndex} />
+                )
+              )}
+            />
+          )}
+
           <PoliticalValuesSection values={politicalValues} category={top.category} ideologyId={top.ideologyId} religion={religion} footer={shareButton('compass')} />
 
           <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
-
-          {compass && (
-            <PoliticalCompassSection
-              position={compass}
-              category={top.category}
-              ideologyId={top.ideologyId}
-              moralAxis={axes.find((axis) => axis.id === 'moral')}
-              footer={shareButton('compass')}
-            />
-          )}
 
           {hasPremium ? (
             <Suspense fallback={null}>

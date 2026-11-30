@@ -5,16 +5,16 @@ import { LockIcon } from './LockIcon';
 const SECTIONS = [
   { id: 'eixos-resultado', label: () => t.resultsNavAxes },
   { id: 'assinatura', label: () => t.resultsNavSignature },
+  { id: 'bussola', label: () => t.resultsNavCompass },
+  { id: 'personalidades', label: () => t.resultsNavPersonalities },
+  { id: 'areas', label: () => t.resultsNavAreas },
   { id: 'paises', label: () => t.resultsNavCountries },
   { id: 'mapa', label: () => t.resultsNavMap },
-  { id: 'personalidades', label: () => t.resultsNavPersonalities },
-  { id: 'eleicoes', label: () => t.resultsNavElections },
-  { id: 'areas', label: () => t.resultsNavAreas },
   { id: 'livros', label: () => t.resultsNavBooks },
   { id: 'partidos', label: () => t.resultsNavParties },
+  { id: 'eleicoes', label: () => t.resultsNavElections },
   { id: 'valores', label: () => t.resultsNavValues },
-  { id: 'ideologias', label: () => t.resultsNavIdeologies },
-  { id: 'bussola', label: () => t.resultsNavCompass }
+  { id: 'ideologias', label: () => t.resultsNavIdeologies }
 ];
 
 // Com acesso ao relatório pago, o item único "Análise completa" dá lugar às cinco seções dele, na ordem da página.

@@ -65,19 +65,20 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
   const values = result.politicalValues ?? [];
   const hasValues = values.length > 0;
   const elections = (result.elections ?? []).filter((election) => election.candidates.length > 0);
+  // A mesma ordem da página de resultados.
   const sections = [
     t.axesSectionTitle,
     t.signatureTitle,
+    ...(compass ? [t.compassTitle] : []),
+    t.personalitiesSectionTitle,
+    ...(result.personalityMatches.length > 0 ? [t.areasGeneralTitle] : []),
     t.countriesSectionTitle,
     ...(mapRegions?.length ? [t.mapTitle] : []),
-    t.personalitiesSectionTitle,
-    ...(elections.length > 0 ? [t.electionsClosestLabel] : []),
-    ...(result.personalityMatches.length > 0 ? [t.areasGeneralTitle] : []),
     ...(hasBooks ? [t.booksTitle] : []),
     ...(showParties ? [t.partiesSectionTitle] : []),
+    ...(elections.length > 0 ? [t.electionsClosestLabel] : []),
     ...(hasValues ? [t.valuesSectionTitle] : []),
     t.otherMatches,
-    ...(compass ? [t.compassTitle] : []),
     ...(premium ? [P.axisTitle, P.disagreeTitle, P.governmentTitle, P.timelineTitle, P.countriesTitle] : [])
   ];
   const today = new Date().toLocaleDateString(INTL_LOCALE[LANG], {
@@ -189,34 +190,16 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
           </section>
         </div>
 
-        {/* PÁGINA 3: Países (Atual + Histórico juntos) */}
+        {/* PÁGINA 3: Bússola política e Personalidades */}
         <div className="rp-page">
           <PageHeader topName={top.name} />
 
-          <section className="rp-sec">
-            <SectionHead title={t.countriesSectionTitle} />
-            <CountryBlock
-              label={t.countryCurrentTab}
-              match={result.topCountryMatch}
-              dimensions={result.countryDimensionMatches}
-              distant={result.bottomCountryMatches}
-            />
-            {result.topHistoricalCountryMatch && (
-              <div style={{ marginTop: '5mm' }}>
-                <CountryBlock label={t.countryHistoricalTab} match={result.topHistoricalCountryMatch} />
-              </div>
-            )}
-          </section>
-        </div>
-
-        {/* PÁGINAS 3b: Mapa de compatibilidade, as regiões duas por página */}
-        {mapRegions && mapRegions.length > 0 && (
-          <CountryMapPages regions={mapRegions} color={resolveIdeologyColor(top.category, top.ideologyId)} topName={top.name} />
-        )}
-
-        {/* PÁGINA 4: Personalidades (e Áreas se não houver livros recomendados) */}
-        <div className="rp-page">
-          <PageHeader topName={top.name} />
+          {compass && (
+            <section className="rp-sec">
+              <SectionHead title={t.compassTitle} />
+              <Compass position={compass} category={top.category} ideologyId={top.ideologyId} moralAxis={axes.find((axis) => axis.id === 'moral')} />
+            </section>
+          )}
 
           <section className="rp-sec">
             <SectionHead title={t.personalitiesSectionTitle} />
@@ -243,8 +226,13 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
               items={result.bottomPersonalityMatches.map((match) => ({ key: match.personalityId, name: match.name, caption: match.role }))}
             />
           </section>
+        </div>
 
-          {!hasBooks && result.personalityMatches.length > 0 && (
+        {/* PÁGINA 4: Áreas de atuação e Países (Atual + Histórico) */}
+        <div className="rp-page">
+          <PageHeader topName={top.name} />
+
+          {result.personalityMatches.length > 0 && (
             <section className="rp-sec">
               <SectionHead title={t.areasGeneralTitle} />
               <ol className="rank">
@@ -265,9 +253,90 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
               </ol>
             </section>
           )}
+
+          <section className="rp-sec">
+            <SectionHead title={t.countriesSectionTitle} />
+            <CountryBlock
+              label={t.countryCurrentTab}
+              match={result.topCountryMatch}
+              dimensions={result.countryDimensionMatches}
+              distant={result.bottomCountryMatches}
+            />
+            {result.topHistoricalCountryMatch && (
+              <div style={{ marginTop: '5mm' }}>
+                <CountryBlock label={t.countryHistoricalTab} match={result.topHistoricalCountryMatch} />
+              </div>
+            )}
+          </section>
         </div>
 
-        {/* PÁGINA 4b: Eleições (o candidato mais próximo de cada eleição ativa) */}
+        {/* PÁGINAS 4b: Mapa de compatibilidade, as regiões duas por página */}
+        {mapRegions && mapRegions.length > 0 && (
+          <CountryMapPages regions={mapRegions} color={resolveIdeologyColor(top.category, top.ideologyId)} topName={top.name} />
+        )}
+
+        {/* PÁGINA 5: Livros recomendados e Partidos (Atual + Dimensões + Distantes + Histórico) */}
+        {(hasBooks || (showParties && result.topPartyMatch)) && (
+          <div className="rp-page">
+            <PageHeader topName={top.name} />
+
+            {hasBooks && (
+              <section className="rp-sec">
+                <SectionHead title={t.booksTitle} />
+                <p className="intro">{t.report.booksIntro}</p>
+                <ul className="books">
+                  {books.map((book, index) => (
+                    <li className={index === 0 ? 'bk top' : 'bk'} key={book.personalityId}>
+                      <div className="bk-top">
+                        <span className="bk-n">{String(index + 1).padStart(2, '0')}</span>
+                        <span className="tag tc">{t.booksWhy(Math.round(book.compatibility))}</span>
+                      </div>
+                      <div className="bk-a">
+                        <Img className="av-x" src={resolvePersonalityImageSrc(book.imagePath)} name={book.personalityName} />
+                        <div>
+                          <small>{index === 0 ? t.booksTopLabel : t.booksAuthorLabel}</small>
+                          <b>{book.personalityName}</b>
+                        </div>
+                      </div>
+                      <div className="bk-t">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2" />
+                          <path d="M4 19a2 2 0 0 1 2-2h13" />
+                        </svg>
+                        <div>
+                          <h4>{book.title}</h4>
+                          {book.year ? <span>{book.year < 0 ? t.booksYearBc(-book.year) : book.year}</span> : null}
+                        </div>
+                      </div>
+                      <a className="bk-btn" href={book.url} target="_blank" rel="sponsored noopener noreferrer">
+                        {t.booksCta} <AmazonIcon />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {showParties && result.topPartyMatch && (
+              <section className="rp-sec">
+                <SectionHead title={t.partiesSectionTitle} />
+                <PartyBlock
+                  label={t.partyCurrentTab}
+                  match={result.topPartyMatch}
+                  dimensions={result.partyDimensionMatches}
+                  distant={result.bottomPartyMatches ?? []}
+                />
+                {result.topHistoricalPartyMatch && (
+                  <div style={{ marginTop: '5mm' }}>
+                    <PartyBlock label={t.partyHistoricalTab} match={result.topHistoricalPartyMatch} />
+                  </div>
+                )}
+              </section>
+            )}
+          </div>
+        )}
+
+        {/* PÁGINA 6: Eleições (o candidato mais próximo de cada eleição ativa) */}
         {elections.length > 0 && (
           <div className="rp-page">
             <PageHeader topName={top.name} />
@@ -284,97 +353,11 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
           </div>
         )}
 
-        {/* PÁGINA 5: Áreas de atuação + Livros recomendados (quando houver livros) */}
-        {hasBooks && (
-          <div className="rp-page">
-            <PageHeader topName={top.name} />
+        {/* PÁGINA 7: Seus valores, Outras ideologias e Fechamento */}
+        <div className="rp-page">
+          <PageHeader topName={top.name} />
 
-            {result.personalityMatches.length > 0 && (
-              <section className="rp-sec">
-                <SectionHead title={t.areasGeneralTitle} />
-                <ol className="rank">
-                  {result.personalityMatches.map((match, index) => (
-                    <li className="rk" key={match.personalityId}>
-                      <span className="rk-n">{String(index + 1).padStart(2, '0')}</span>
-                      <Img className="av-m" src={resolvePersonalityImageSrc(match.imagePath)} name={match.name} />
-                      <div className="rk-i">
-                        <b>{match.name}</b>
-                        <small>{t.personalityCategories[match.category]}</small>
-                        <div className="bar">
-                          <i style={{ width: `${Math.max(0, Math.min(100, match.compatibility))}%` }} />
-                        </div>
-                      </div>
-                      <strong>{Math.round(match.compatibility)}%</strong>
-                    </li>
-                  ))}
-                </ol>
-              </section>
-            )}
-
-            <section className="rp-sec">
-              <SectionHead title={t.booksTitle} />
-              <p className="intro">{t.report.booksIntro}</p>
-              <ul className="books">
-                {books.map((book, index) => (
-                  <li className={index === 0 ? 'bk top' : 'bk'} key={book.personalityId}>
-                    <div className="bk-top">
-                      <span className="bk-n">{String(index + 1).padStart(2, '0')}</span>
-                      <span className="tag tc">{t.booksWhy(Math.round(book.compatibility))}</span>
-                    </div>
-                    <div className="bk-a">
-                      <Img className="av-x" src={resolvePersonalityImageSrc(book.imagePath)} name={book.personalityName} />
-                      <div>
-                        <small>{index === 0 ? t.booksTopLabel : t.booksAuthorLabel}</small>
-                        <b>{book.personalityName}</b>
-                      </div>
-                    </div>
-                    <div className="bk-t">
-                      <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2" />
-                        <path d="M4 19a2 2 0 0 1 2-2h13" />
-                      </svg>
-                      <div>
-                        <h4>{book.title}</h4>
-                        {book.year ? <span>{book.year < 0 ? t.booksYearBc(-book.year) : book.year}</span> : null}
-                      </div>
-                    </div>
-                    <a className="bk-btn" href={book.url} target="_blank" rel="sponsored noopener noreferrer">
-                      {t.booksCta} <AmazonIcon />
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          </div>
-        )}
-
-        {/* PÁGINA 6: Partidos (Atual + Dimensões + Distantes + Histórico) */}
-        {showParties && result.topPartyMatch && (
-          <div className="rp-page">
-            <PageHeader topName={top.name} />
-
-            <section className="rp-sec">
-              <SectionHead title={t.partiesSectionTitle} />
-              <PartyBlock
-                label={t.partyCurrentTab}
-                match={result.topPartyMatch}
-                dimensions={result.partyDimensionMatches}
-                distant={result.bottomPartyMatches ?? []}
-              />
-              {result.topHistoricalPartyMatch && (
-                <div style={{ marginTop: '5mm' }}>
-                  <PartyBlock label={t.partyHistoricalTab} match={result.topHistoricalPartyMatch} />
-                </div>
-              )}
-            </section>
-          </div>
-        )}
-
-        {/* PÁGINA 7: Seus valores (uma moeda por categoria, com nome e descrição) */}
-        {hasValues && (
-          <div className="rp-page">
-            <PageHeader topName={top.name} />
-
+          {hasValues && (
             <section className="rp-sec">
               <SectionHead title={t.valuesSectionTitle} />
               <ul className="dims v4">
@@ -389,12 +372,7 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
                 ))}
               </ul>
             </section>
-          </div>
-        )}
-
-        {/* PÁGINA 8: Outras ideologias, Bússola política e Fechamento */}
-        <div className="rp-page">
-          <PageHeader topName={top.name} />
+          )}
 
           <section className="rp-sec">
             <SectionHead title={t.otherMatches} />
@@ -414,13 +392,6 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
               <p>{result.bottomIdeologyMatch.longDescription || result.bottomIdeologyMatch.description}</p>
             </div>
           </section>
-
-          {compass && (
-            <section className="rp-sec">
-              <SectionHead title={t.compassTitle} />
-              <Compass position={compass} category={top.category} ideologyId={top.ideologyId} moralAxis={axes.find((axis) => axis.id === 'moral')} />
-            </section>
-          )}
 
           {!premium && closing}
         </div>
