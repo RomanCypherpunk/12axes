@@ -10078,11 +10078,14 @@
     height: 18px;
   }
 }
+/* A escolha do formato rola normalmente: travar a altura em 100dvh com overflow hidden escondia os cards atrás do
+   rodapé quando a ordem dos CSS no build mudava (issues #489, #492 e #493). */
 .app-shell[data-screen="variant"] {
   min-height: 100dvh;
-  height: 100dvh;
-  max-height: 100dvh;
-  overflow: hidden;
+  height: auto;
+  max-height: none;
+  overflow-x: hidden;
+  overflow-y: visible;
 }
 
 .app-shell[data-screen="variant"] .site-header {
