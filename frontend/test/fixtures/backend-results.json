@@ -428,7 +428,7 @@
     "parties" : [ "chp-kemalista:92.20:99.50", "partido-comunista-do-vietna:89.10:99.10", "partido-rastakhiz:88.80:98.60" ],
     "partyDims" : [ "political:partido-rastakhiz:88.80", "social:jacobinos:90.40", "economic:partido-do-movimento-nacionalista:99.70" ],
     "bottomParties" : [ "partido-libertario-eua:37.60:0.00", "casa-de-liechtenstein:42.50:0.50", "ezln:46.70:0.90" ],
-    "values" : [ "politicos:tecnocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:realismo-politico:neutral", "nacao:nacionalismo-modernizador", "economicos:desenvolvimentismo", "sociedade:progressismo-assimilacionista", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:tecnocracia", "territorial:hipercentralismo", "controle-social:regimentalismo", "externa:realismo-politico:neutral", "nacao:nacionalismo-modernizador", "economicos:desenvolvimentismo", "sociedade:progressismo-assimilacionista", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "moral",
       "userPercent" : "74.00",
@@ -1572,7 +1572,7 @@
     "parties" : [ "casa-pahlavi:94.30:99.50", "partido-rastakhiz:93.50:99.10", "jacobinos:93.00:98.60" ],
     "partyDims" : [ "political:partido-rastakhiz:93.50", "social:casa-de-bonaparte:90.80", "economic:taliba:99.60" ],
     "bottomParties" : [ "partido-libertario-eua:29.70:0.00", "ezln:38.40:0.50", "partido-pirata-alemanha:42.00:0.90" ],
-    "values" : [ "politicos:autocracia", "territorial:centralismo", "controle-social:paternalismo", "externa:imperialismo", "nacao:nacionalismo-modernizador", "economicos:corporativismo", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:autocracia", "territorial:hipercentralismo", "controle-social:paternalismo", "externa:imperialismo", "nacao:nacionalismo-modernizador", "economicos:corporativismo", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "10.00",
@@ -2968,7 +2968,7 @@
     "parties" : [ "partido-comunista-americano:94.80:99.50", "uniao-britanica-de-fascistas:94.70:99.10", "uniao-socialista-arabe:93.30:98.60" ],
     "partyDims" : [ "political:uniao-socialista-arabe:93.30", "social:ldpr:96.80", "economic:partido-trabalhista-brasileiro-era-vargas:99.50" ],
     "bottomParties" : [ "partido-libertario-eua:29.70:0.00", "ezln:40.40:0.50", "yabloko:43.30:0.90" ],
-    "values" : [ "politicos:partocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:nacionalismo", "nacao:nacionalismo-modernizador", "economicos:cameralismo", "sociedade:modernismo-reacionario", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:partocracia", "territorial:hipercentralismo", "controle-social:regimentalismo", "externa:nacionalismo", "nacao:nacionalismo-modernizador", "economicos:cameralismo", "sociedade:modernismo-reacionario", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "24.50",
@@ -8889,7 +8889,7 @@
     "parties" : [ "casa-pahlavi:92.80:99.50", "partido-rastakhiz:91.30:99.10", "partido-comunista-da-china:90.20:98.60" ],
     "partyDims" : [ "political:partido-rastakhiz:91.30", "social:jacobinos:90.50", "economic:casa-de-romanov:99.50" ],
     "bottomParties" : [ "partido-libertario-eua:34.40:0.00", "ezln:39.60:0.50", "casa-de-liechtenstein:41.50:0.90" ],
-    "values" : [ "politicos:autocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:nacionalismo", "nacao:nacionalismo-modernizador", "economicos:nacionalismo-economico", "sociedade:moderado:neutral", "tecnologicos:industrialismo" ],
+    "values" : [ "politicos:autocracia", "territorial:hipercentralismo", "controle-social:regimentalismo", "externa:nacionalismo", "nacao:nacionalismo-modernizador", "economicos:nacionalismo-economico", "sociedade:moderado:neutral", "tecnologicos:industrialismo" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "18.80",
@@ -9869,7 +9869,7 @@
     "parties" : [ "ordem-teutonica:96.30:99.10", "casa-de-bourbon-franca:95.70:98.20", "alianca-renovadora-nacional:95.20:97.70" ],
     "partyDims" : [ "political:casa-de-bourbon-franca:95.70", "social:casa-de-habsburgo-espanha:96.70", "economic:partido-comunista-da-china:98.90" ],
     "bottomParties" : [ "partido-libertario-eua:25.70:0.00", "yabloko:32.00:0.50", "ezln:33.50:0.90" ],
-    "values" : [ "politicos:autocracia", "territorial:centralismo", "controle-social:paternalismo", "externa:messianismo", "nacao:nacionalismo-religioso", "economicos:cameralismo", "sociedade:tradicionalismo-religioso", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:autocracia", "territorial:hipercentralismo", "controle-social:paternalismo", "externa:messianismo", "nacao:nacionalismo-religioso", "economicos:cameralismo", "sociedade:tradicionalismo-religioso", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "religiao",
       "userPercent" : "0.00",
@@ -17939,7 +17939,7 @@
     "parties" : [ "casa-pahlavi:95.10:99.50", "partido-rastakhiz:94.00:99.10", "jacobinos:93.60:98.60" ],
     "partyDims" : [ "political:partido-rastakhiz:94.00", "social:casa-de-bonaparte:93.00", "economic:acao-integralista-brasileira:99.90" ],
     "bottomParties" : [ "partido-libertario-eua:28.70:0.00", "ezln:38.80:0.50", "plaid-cymru:41.10:0.90" ],
-    "values" : [ "politicos:autocracia", "territorial:centralismo", "controle-social:paternalismo", "externa:intervencionismo", "nacao:nacionalismo-modernizador", "economicos:trabalhismo", "sociedade:conservadorismo-liberal", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:autocracia", "territorial:hipercentralismo", "controle-social:paternalismo", "externa:intervencionismo", "nacao:nacionalismo-modernizador", "economicos:trabalhismo", "sociedade:conservadorismo-liberal", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "16.20",
@@ -27031,7 +27031,7 @@
     "parties" : [ "vox:97.10:99.50", "chega:96.30:99.10", "reconquete:95.20:98.60" ],
     "partyDims" : [ "political:chega:96.30", "social:afd:96.80", "economic:lega-nord:99.30" ],
     "bottomParties" : [ "ezln:33.60:0.00", "dsa-eua:34.10:0.50", "partido-verde-eua:34.50:0.90" ],
-    "values" : [ "politicos:democracia-digital", "territorial:centralismo", "controle-social:legalismo:neutral", "externa:nacionalismo", "nacao:nacionalismo-etnico", "economicos:protecionismo", "sociedade:paleoconservadorismo", "tecnologicos:tecnocapitalismo" ],
+    "values" : [ "politicos:democracia-digital", "territorial:hipercentralismo", "controle-social:legalismo:neutral", "externa:nacionalismo", "nacao:nacionalismo-etnico", "economicos:protecionismo", "sociedade:paleoconservadorismo", "tecnologicos:tecnocapitalismo" ],
     "unusual" : {
       "axisId" : "imigracao",
       "userPercent" : "96.80",
@@ -27536,7 +27536,7 @@
     "parties" : [ "partido-democratico-republicano-coreia:96.30:99.10", "casa-de-bonaparte:95.20:97.20", "casa-de-saud:95.20:97.20" ],
     "partyDims" : [ "political:casa-de-bonaparte:95.20", "social:casa-de-al-thani:97.60", "economic:partido-radical-franca:98.90" ],
     "bottomParties" : [ "partido-libertario-eua:28.20:0.00", "ezln:31.00:0.50", "partido-verde-eua:32.30:0.90" ],
-    "values" : [ "politicos:partocracia", "territorial:hipercentralismo", "controle-social:totalismo", "externa:nacionalismo", "nacao:nacionalismo-etnico", "economicos:mercantilismo", "sociedade:paleoconservadorismo", "tecnologicos:tecnocapitalismo" ],
+    "values" : [ "politicos:partocracia", "territorial:centralismo", "controle-social:totalismo", "externa:nacionalismo", "nacao:nacionalismo-etnico", "economicos:mercantilismo", "sociedade:paleoconservadorismo", "tecnologicos:tecnocapitalismo" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "18.60",
@@ -33664,7 +33664,7 @@
     "parties" : [ "partido-comunista-de-cuba:92.30:99.50", "partido-socialista-operario-hungaro:90.30:99.10", "bolcheviques:89.70:98.60" ],
     "partyDims" : [ "political:bolcheviques:89.70", "social:liga-dos-comunistas-da-iugoslavia:91.70", "economic:movimento-5-estrelas:99.00" ],
     "bottomParties" : [ "casa-de-liechtenstein:37.20:0.00", "pnl-chile:37.40:0.50", "casa-de-orleans-e-braganca:38.80:0.90" ],
-    "values" : [ "politicos:partocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:realismo-politico:neutral", "nacao:socialismo-de-estado", "economicos:socialismo-classico", "sociedade:progressismo-social", "tecnologicos:neutralidade-tecnologica:neutral" ],
+    "values" : [ "politicos:partocracia", "territorial:hipercentralismo", "controle-social:regimentalismo", "externa:realismo-politico:neutral", "nacao:socialismo-de-estado", "economicos:socialismo-classico", "sociedade:progressismo-social", "tecnologicos:neutralidade-tecnologica:neutral" ],
     "unusual" : {
       "axisId" : "moral",
       "userPercent" : "92.50",
@@ -38199,7 +38199,7 @@
     "parties" : [ "partido-democratico-republicano-coreia:92.60:99.50", "partido-comunista-do-vietna:90.50:99.10", "partido-comunista-da-china:89.60:98.60" ],
     "partyDims" : [ "political:partido-comunista-da-china:89.60", "social:casa-de-bonaparte:93.10", "economic:akp:94.40" ],
     "bottomParties" : [ "ezln:33.40:0.00", "partido-libertario-eua:35.40:0.50", "partido-verde-eua:39.20:0.90" ],
-    "values" : [ "politicos:autocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:realismo-politico:neutral", "nacao:nacionalismo-modernizador", "economicos:capitalismo-de-estado", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo-capitalista" ],
+    "values" : [ "politicos:autocracia", "territorial:hipercentralismo", "controle-social:regimentalismo", "externa:realismo-politico:neutral", "nacao:nacionalismo-modernizador", "economicos:capitalismo-de-estado", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo-capitalista" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "6.20",
@@ -39625,7 +39625,7 @@
     "parties" : [ "casa-de-hohenzollern:97.30:99.50", "casa-de-bonaparte:97.10:99.10", "casa-de-tudor:96.30:98.60" ],
     "partyDims" : [ "political:casa-de-bonaparte:97.10", "social:rhodesian-front:96.50", "economic:casa-de-tudor:99.30" ],
     "bottomParties" : [ "partido-libertario-eua:30.20:0.00", "ezln:32.40:0.50", "partido-verde-eua:32.90:0.90" ],
-    "values" : [ "politicos:tecnocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:imperialismo", "nacao:nacionalismo-cultural", "economicos:mercantilismo", "sociedade:paleoconservadorismo", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:tecnocracia", "territorial:hipercentralismo", "controle-social:regimentalismo", "externa:imperialismo", "nacao:nacionalismo-cultural", "economicos:mercantilismo", "sociedade:paleoconservadorismo", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "diplomacia",
       "userPercent" : "91.20",
@@ -43288,7 +43288,7 @@
     "parties" : [ "chp-kemalista:94.90:99.50", "partido-comunista-da-china:91.90:98.60", "partido-comunista-do-vietna:91.90:98.60" ],
     "partyDims" : [ "political:partido-comunista-do-vietna:91.90", "social:jacobinos:96.20", "economic:hezbollah:99.20" ],
     "bottomParties" : [ "partido-libertario-eua:37.60:0.00", "ezln:44.30:0.50", "casa-de-liechtenstein:48.80:0.90" ],
-    "values" : [ "politicos:neutralidade-politica:neutral", "territorial:centralismo", "controle-social:securitismo", "externa:realismo-politico:neutral", "nacao:patriotismo", "economicos:desenvolvimentismo", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:neutralidade-politica:neutral", "territorial:hipercentralismo", "controle-social:securitismo", "externa:realismo-politico:neutral", "nacao:patriotismo", "economicos:desenvolvimentismo", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "imigracao",
       "userPercent" : "81.70",
@@ -43822,7 +43822,7 @@
     "parties" : [ "casa-pahlavi:93.10:99.50", "partido-rastakhiz:90.70:99.10", "jacobinos:90.60:98.60" ],
     "partyDims" : [ "political:partido-rastakhiz:90.70", "social:liga-dos-comunistas-da-iugoslavia:90.10", "economic:psd-historico:99.20" ],
     "bottomParties" : [ "casa-de-liechtenstein:37.30:0.00", "partido-libertario-eua:38.20:0.50", "ezln:41.20:0.90" ],
-    "values" : [ "politicos:autocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:imperialismo", "nacao:nacionalismo-modernizador", "economicos:desenvolvimentismo", "sociedade:nietzschianismo", "tecnologicos:industrialismo" ],
+    "values" : [ "politicos:autocracia", "territorial:hipercentralismo", "controle-social:regimentalismo", "externa:imperialismo", "nacao:nacionalismo-modernizador", "economicos:desenvolvimentismo", "sociedade:nietzschianismo", "tecnologicos:industrialismo" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "7.90",
@@ -49051,7 +49051,7 @@
     "parties" : [ "casa-pahlavi:94.30:99.50", "partido-rastakhiz:93.50:99.10", "jacobinos:93.00:98.60" ],
     "partyDims" : [ "political:partido-rastakhiz:93.50", "social:casa-de-bonaparte:90.80", "economic:taliba:99.60" ],
     "bottomParties" : [ "partido-libertario-eua:29.70:0.00", "ezln:38.40:0.50", "partido-pirata-alemanha:42.00:0.90" ],
-    "values" : [ "politicos:autocracia", "territorial:centralismo", "controle-social:paternalismo", "externa:imperialismo", "nacao:nacionalismo-modernizador", "economicos:corporativismo", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:autocracia", "territorial:hipercentralismo", "controle-social:paternalismo", "externa:imperialismo", "nacao:nacionalismo-modernizador", "economicos:corporativismo", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "10.00",
@@ -49978,7 +49978,7 @@
     "parties" : [ "uniao-britanica-de-fascistas:95.20:99.10", "baath-siriano:94.70:98.60", "casa-de-bonaparte:94.60:97.70" ],
     "partyDims" : [ "political:baath-siriano:94.70", "social:ldpr:96.20", "economic:partido-justicialista:99.60" ],
     "bottomParties" : [ "partido-libertario-eua:26.80:0.00", "yabloko:35.90:0.50", "ezln:37.40:0.90" ],
-    "values" : [ "politicos:stratocracia", "territorial:hipercentralismo", "controle-social:totalismo", "externa:nacionalismo", "nacao:nacionalismo-modernizador", "economicos:trabalhismo", "sociedade:modernismo-reacionario", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:stratocracia", "territorial:centralismo", "controle-social:totalismo", "externa:nacionalismo", "nacao:nacionalismo-modernizador", "economicos:trabalhismo", "sociedade:modernismo-reacionario", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "11.40",
@@ -51674,7 +51674,7 @@
     "parties" : [ "ordem-teutonica:97.00:98.60", "casa-de-braganca:95.40:97.20", "nucleo-nacional:95.10:96.80" ],
     "partyDims" : [ "political:casa-de-braganca:95.40", "social:casa-de-habsburgo-espanha:96.30", "economic:comunion-tradicionalista-carlista:97.90" ],
     "bottomParties" : [ "partido-libertario-eua:25.50:0.00", "ezln:32.60:0.50", "yabloko:33.70:0.90" ],
-    "values" : [ "politicos:autocracia", "territorial:centralismo", "controle-social:paternalismo", "externa:messianismo", "nacao:nacionalismo-religioso", "economicos:nacionalismo-economico", "sociedade:tradicionalismo-religioso", "tecnologicos:industrialismo-nacional" ],
+    "values" : [ "politicos:autocracia", "territorial:hipercentralismo", "controle-social:paternalismo", "externa:messianismo", "nacao:nacionalismo-religioso", "economicos:nacionalismo-economico", "sociedade:tradicionalismo-religioso", "tecnologicos:industrialismo-nacional" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "6.20",
@@ -57072,7 +57072,7 @@
     "parties" : [ "partido-comunista-americano:91.80:96.80", "fidesz:89.90:94.90", "uniao-britanica-de-fascistas:88.40:91.70" ],
     "partyDims" : [ "political:fidesz:89.90", "social:ldpr:95.00", "economic:partido-rastakhiz:99.50" ],
     "bottomParties" : [ "partido-libertario-eua:28.20:0.00", "fdp:36.80:0.50", "liberais-democratas-reino-unido:38.10:0.90" ],
-    "values" : [ "politicos:partocracia", "territorial:hipercentralismo", "controle-social:totalismo", "externa:isolacionismo", "nacao:nacionalismo-cultural", "economicos:trabalhismo", "sociedade:paleoconservadorismo", "tecnologicos:neutralidade-tecnologica:neutral" ],
+    "values" : [ "politicos:partocracia", "territorial:centralismo", "controle-social:totalismo", "externa:isolacionismo", "nacao:nacionalismo-cultural", "economicos:trabalhismo", "sociedade:paleoconservadorismo", "tecnologicos:neutralidade-tecnologica:neutral" ],
     "unusual" : {
       "axisId" : "religiao",
       "userPercent" : "16.40",
@@ -66011,7 +66011,7 @@
     "parties" : [ "exercito-vermelho:100.00:99.50", "partido-dos-trabalhadores-da-coreia:96.40:99.10", "pcch-maoista:96.10:98.60" ],
     "partyDims" : [ "political:pcch-maoista:96.10", "social:pcus:93.70", "economic:partido-da-causa-operaria:99.60" ],
     "bottomParties" : [ "casa-de-liechtenstein:28.50:0.00", "yabloko:28.80:0.50", "partido-novo:29.80:0.90" ],
-    "values" : [ "politicos:stratocracia", "territorial:hipercentralismo", "controle-social:totalismo", "externa:imperialismo", "nacao:socialismo-de-estado", "economicos:socialismo-estatal", "sociedade:ateismo-tradicionalista", "tecnologicos:cybercomunismo" ],
+    "values" : [ "politicos:stratocracia", "territorial:centralismo", "controle-social:totalismo", "externa:imperialismo", "nacao:socialismo-de-estado", "economicos:socialismo-estatal", "sociedade:ateismo-tradicionalista", "tecnologicos:cybercomunismo" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "11.40",
@@ -68575,7 +68575,7 @@
     "parties" : [ "partido-conservador-imperio:100.00:99.50", "casa-de-habsburgo:96.20:99.10", "casa-de-braganca:95.90:98.60" ],
     "partyDims" : [ "political:casa-de-habsburgo:96.20", "social:casa-de-braganca:94.70", "economic:casa-de-bonaparte:99.60" ],
     "bottomParties" : [ "partido-libertario-eua:25.40:0.00", "dsa-eua:34.20:0.50", "partido-pirata-alemanha:34.90:0.90" ],
-    "values" : [ "politicos:aristocracia", "territorial:centralismo", "controle-social:legalismo:neutral", "externa:intervencionismo", "nacao:nacionalismo-cultural", "economicos:mercantilismo", "sociedade:paleoconservadorismo", "tecnologicos:neutralidade-tecnologica:neutral" ],
+    "values" : [ "politicos:aristocracia", "territorial:hipercentralismo", "controle-social:legalismo:neutral", "externa:intervencionismo", "nacao:nacionalismo-cultural", "economicos:mercantilismo", "sociedade:paleoconservadorismo", "tecnologicos:neutralidade-tecnologica:neutral" ],
     "unusual" : {
       "axisId" : "intervencao",
       "userPercent" : "15.00",
@@ -70800,7 +70800,7 @@
     "parties" : [ "partido-do-movimento-nacionalista:100.00:99.50", "akp:96.70:99.10", "ldpr:96.60:98.60" ],
     "partyDims" : [ "political:akp:96.70", "social:ldpr:96.60", "economic:partido-comunista-da-china:99.30" ],
     "bottomParties" : [ "partido-libertario-eua:24.30:0.00", "yabloko:35.90:0.50", "ezln:36.30:0.90" ],
-    "values" : [ "politicos:neutralidade-politica:neutral", "territorial:centralismo", "controle-social:moralismo", "externa:imperialismo", "nacao:nacionalismo-etnico", "economicos:desenvolvimentismo", "sociedade:paleoconservadorismo", "tecnologicos:neutralidade-tecnologica:neutral" ],
+    "values" : [ "politicos:neutralidade-politica:neutral", "territorial:hipercentralismo", "controle-social:moralismo", "externa:imperialismo", "nacao:nacionalismo-etnico", "economicos:desenvolvimentismo", "sociedade:paleoconservadorismo", "tecnologicos:neutralidade-tecnologica:neutral" ],
     "unusual" : {
       "axisId" : "diplomacia",
       "userPercent" : "83.80",
@@ -71797,7 +71797,7 @@
     "parties" : [ "populares-roma:84.30:99.50", "partido-nacional-bolchevique:82.60:99.10", "partido-democratico-italia:81.00:97.70" ],
     "partyDims" : [ "political:partido-nacional-bolchevique:82.60", "social:anc-africa-do-sul:90.70", "economic:cnt-fai:98.40" ],
     "bottomParties" : [ "partido-libertario-eua:32.90:0.00", "partido-republicano-paulista:48.30:0.90", "partido-novo:49.80:1.80" ],
-    "values" : [ "politicos:neutralidade-politica:neutral", "territorial:centralismo", "controle-social:legalismo:neutral", "externa:intervencionismo", "nacao:nacionalismo-civico", "economicos:socialismo-de-mercado", "sociedade:moderado:neutral", "tecnologicos:ambientalismo" ],
+    "values" : [ "politicos:neutralidade-politica:neutral", "territorial:hipercentralismo", "controle-social:legalismo:neutral", "externa:intervencionismo", "nacao:nacionalismo-civico", "economicos:socialismo-de-mercado", "sociedade:moderado:neutral", "tecnologicos:ambientalismo" ],
     "unusual" : {
       "axisId" : "intervencao",
       "userPercent" : "9.00",
