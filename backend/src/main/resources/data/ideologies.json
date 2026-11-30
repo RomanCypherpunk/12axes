@@ -3855,5 +3855,17 @@
     "countryId": "reino-unido",
     "personalityId": "sidney-webb",
     "religions": []
+  },
+  {
+    "id": "pan-eslavismo",
+    "name": "Pan-Eslavismo",
+    "category": "Terceira Posição",
+    "description": "Corrente do século XIX pela união dos povos eslavos e pela libertação dos que viviam sob os impérios austríaco e otomano. Sua vertente mais forte propôs a liderança da Rússia czarista, com a Ortodoxia como laço comum.",
+    "phrase": "Quero os povos eslavos unidos e livres de impérios estrangeiros, irmanados pela língua, pela fé e pela tradição, com a Rússia à frente.",
+    "countryId": "imperio-russo-czarista",
+    "personalityId": "dostoievski",
+    "religions": [
+      "orthodox"
+    ]
   }
 ]
