@@ -352,7 +352,7 @@ function buildShareTwoColumns(
   return row;
 }
 
-/** Largura útil do texto da moldura do retrato: 392px menos a borda, a margem da moldura e a do texto. */
+/** Largura útil do texto da caixa do retrato: 392px menos a margem de 30px de cada lado. */
 const PORTRAIT_TEXT_WIDTH = 332;
 
 const PORTRAIT_NAME_SIZE = 40;
@@ -406,12 +406,13 @@ function buildSharePersonalityPortrait(
   color: { base: string; bg: string }
 ): HTMLElement {
   const P = SHARE_COLORS.papel;
-  const card = shareBox({ flex: '0 0 392px', height: `${COLUMNS_HEIGHT}px`, padding: '14px', overflow: 'hidden' });
+  // Sem moldura: a foto vai até as bordas da caixa e termina reta, encostada no texto.
+  const card = shareBox({ flex: '0 0 392px', height: `${COLUMNS_HEIGHT}px`, border: 'none', overflow: 'hidden' });
 
   const photo = el('div', {
     flex: '1 1 0',
     minHeight: '0',
-    borderRadius: '22px',
+    borderRadius: '36px 36px 0 0',
     overflow: 'hidden',
     background: mixHex(color.base, '#000000', 0.6),
     display: 'grid',
@@ -433,7 +434,7 @@ function buildSharePersonalityPortrait(
     fontSize: `${fitFontPx(value, weight, family, max, 14, PORTRAIT_TEXT_WIDTH * 0.95 - value.length * spacing)}px`,
     whiteSpace: 'nowrap'
   });
-  const text = el('div', { flex: '0 0 auto', display: 'flex', flexDirection: 'column', padding: '20px 14px 10px' });
+  const text = el('div', { flex: '0 0 auto', display: 'flex', flexDirection: 'column', padding: '20px 30px 26px' });
   text.append(
     el('div', {
       fontFamily: SHARE_FONT_DISPLAY,
@@ -1051,7 +1052,9 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
     }
     ctx.save();
     if (slot.kind === 'photo' || slot.kind === 'photofade') {
-      roundedRectPath(ctx, slot.rect, 22);
+      // O retrato principal só tem os cantos de cima arredondados (os da caixa); embaixo é reto.
+      if (slot.kind === 'photofade') roundedTopPath(ctx, slot.rect, 36);
+      else roundedRectPath(ctx, slot.rect, 22);
       ctx.clip();
       drawCover(ctx, image, slot.rect, 0.2);
       if (slot.kind === 'photofade') drawBottomFade(ctx, slot.rect, slot.tint ?? base);
@@ -1402,6 +1405,19 @@ function drawBottomFade(ctx: CanvasRenderingContext2D, rect: CanvasRect, color: 
   gradient.addColorStop(1, rgba(color, 0.75));
   ctx.fillStyle = gradient;
   ctx.fillRect(rect.x, rect.y, rect.width, rect.height);
+}
+
+/** Retângulo com só os dois cantos de cima arredondados. */
+function roundedTopPath(ctx: CanvasRenderingContext2D, rect: CanvasRect, radius: number) {
+  const { x, y, width, height } = rect;
+  ctx.beginPath();
+  ctx.moveTo(x, y + height);
+  ctx.lineTo(x, y + radius);
+  ctx.quadraticCurveTo(x, y, x + radius, y);
+  ctx.lineTo(x + width - radius, y);
+  ctx.quadraticCurveTo(x + width, y, x + width, y + radius);
+  ctx.lineTo(x + width, y + height);
+  ctx.closePath();
 }
 
 // Retrato: foto com leve contraste, véu da categoria (multiply) e degradê até
