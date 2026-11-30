@@ -95,6 +95,21 @@ export function fetchSharedResult(leftPercents: number[], religion: string | nul
 }
 
 
+export interface CountryScore {
+  countryId: string;
+  name: string;
+  category: string;
+  flagPath: string;
+  compatibility: number;
+}
+
+// Cacheado pelo navegador por um dia: `rv` muda quando o formato da resposta muda. 2: bandeira e tipo de regime.
+const COUNTRIES_MAP_VERSION = 2;
+
+export function fetchCountriesMap(leftPercents: number[]): Promise<CountryScore[]> {
+  return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}&rv=${COUNTRIES_MAP_VERSION}`);
+}
+
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome
 // de um perfil (Distributismo, que é só para cristãos nos rankings) quer encontrá-lo. `rv` troca a URL em cache de uma hora.
 const COMPARE_CATALOG_VERSION = 3;

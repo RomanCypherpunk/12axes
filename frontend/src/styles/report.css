@@ -426,3 +426,24 @@
 
 .rp .rx-sec{display:flex;flex-direction:column;flex:1;min-height:0}
 .rp .rx-gov{margin:auto 0}
+
+/* Mapa de compatibilidade: duas regiões por página. */
+.rp .rm{break-inside:avoid;page-break-inside:avoid;background:var(--sup);border:1px solid var(--borda);border-radius:14px;padding:4mm 5mm;margin-bottom:5mm}
+.rp .rm:last-child{margin-bottom:0}
+.rp .rm .intro{margin-bottom:2.5mm}
+.rp .rm .intro b{color:var(--cat);font-weight:600}
+.rp .rm-body{display:grid;grid-template-columns:96mm 1fr;gap:5mm;align-items:center}
+.rp .rm-map{height:78mm}
+.rp .rm-legend{display:flex;align-items:center;gap:4px;margin-top:2mm;font-size:8px;color:var(--suave)}
+.rp .rm-legend i{width:14px;height:5px;border-radius:5px}
+.rp .rm-rank{min-width:0}
+.rp .rm-rank li{display:grid;grid-template-columns:14px 24px minmax(0,1fr) auto;gap:6px;align-items:center;padding:2mm 2mm;border-radius:8px}
+.rp .rm-rank li.is-best{background:var(--cat-bg)}
+.rp .rm-rank .rm-n{font-size:8px;font-weight:600;color:var(--suave)}
+.rp .rm-rank .rm-flag{width:24px;height:16px;border-radius:3px;object-fit:cover}
+.rp .rm-rank .rm-flag.ini{display:grid;place-items:center;font-size:7px;background:var(--neutro)}
+.rp .rm-rank b{display:block;font-size:9.5px;font-weight:600;line-height:1.2;overflow-wrap:anywhere}
+.rp .rm-rank .bar{height:3px;margin-top:1mm;background:var(--ring-bg);border-radius:3px;overflow:hidden}
+.rp .rm-rank .bar i{display:block;height:100%;background:var(--cat)}
+.rp .rm-rank strong{font-family:var(--display);font-size:10.5px;color:var(--cat)}
+

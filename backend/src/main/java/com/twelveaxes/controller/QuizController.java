@@ -3,6 +3,7 @@ package com.twelveaxes.controller;
 import com.twelveaxes.exception.ResourceNotFoundException;
 import com.twelveaxes.model.AxisResult;
 import com.twelveaxes.model.Country;
+import com.twelveaxes.model.CountryScore;
 import com.twelveaxes.model.Ideology;
 import com.twelveaxes.model.Party;
 import com.twelveaxes.model.Personality;
@@ -125,6 +126,15 @@ public class QuizController {
     ) {
         return buildResult(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang,
                 ReligionFilter.normalize(religion));
+    }
+
+    // Mapa dos resultados: a compatibilidade com cada pais atual (sem regioes).
+    @GetMapping("/api/results/countries-map")
+    public List<CountryScore> countriesMap(
+            @RequestParam("v") String values,
+            @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang
+    ) {
+        return countryMatcherService.scoreAll(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang);
     }
 
     private QuizResult buildResult(List<AxisResult> axes, String lang, String religion) {

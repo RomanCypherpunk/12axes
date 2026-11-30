@@ -6,6 +6,7 @@ const SECTIONS = [
   { id: 'eixos-resultado', label: () => t.resultsNavAxes },
   { id: 'assinatura', label: () => t.resultsNavSignature },
   { id: 'paises', label: () => t.resultsNavCountries },
+  { id: 'mapa', label: () => t.resultsNavMap },
   { id: 'personalidades', label: () => t.resultsNavPersonalities },
   { id: 'eleicoes', label: () => t.resultsNavElections },
   { id: 'areas', label: () => t.resultsNavAreas },

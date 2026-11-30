@@ -1,0 +1,46 @@
+package com.twelveaxes;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import java.util.ArrayList;
+import java.util.List;
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.web.servlet.MockMvc;
+
+@SpringBootTest
+@AutoConfigureMockMvc
+class CountryMapTest {
+    @Autowired
+    private MockMvc mvc;
+
+    @Autowired
+    private ObjectMapper objectMapper;
+
+    @Test
+    void listsEveryCurrentCountryWithItsCompatibility() throws Exception {
+        String body = mvc.perform(get("/api/results/countries-map").param("v", "50,50,50,50,50,50,50,50,50,50,50,50"))
+                .andExpect(status().isOk())
+                .andReturn().getResponse().getContentAsString();
+
+        List<String> ids = new ArrayList<>();
+        for (JsonNode country : objectMapper.readTree(body)) {
+            ids.add(country.get("countryId").asText());
+            assertThat(country.get("compatibility").asDouble()).isBetween(0.0, 100.0);
+            assertThat(country.get("name").asText()).isNotBlank();
+            assertThat(country.get("category").asText()).isNotBlank();
+            assertThat(country.get("flagPath").asText()).startsWith("/countries/flags/");
+        }
+        // Inclusive os exclusivos de uma religiao, que os rankings escondem de quem nao a escolheu.
+        assertThat(ids).contains("india", "paquistao", "afeganistao", "vaticano");
+        // So paises atuais: sem experiencias historicas nem regioes.
+        assertThat(ids).contains("brasil", "estados-unidos", "argentina")
+                .doesNotContain("uniao-sovietica-urss", "sicilia");
+    }
+}

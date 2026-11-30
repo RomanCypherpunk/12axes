@@ -375,6 +375,13 @@ export interface Strings {
   resultsNavAxes: string;
   resultsNavSignature: string;
   resultsNavCountries: string;
+  resultsNavMap: string;
+  mapTitle: string;
+  mapRegions: Record<'south-america' | 'north-america' | 'europe' | 'asia' | 'middle-east' | 'africa' | 'oceania', string>;
+  mapNoProfile: string;
+  mapLead: string;
+  mapLegendLess: string;
+  mapLegendMore: string;
   resultsNavParties: string;
   resultsNavPersonalities: string;
   resultsNavElections: string;
@@ -556,6 +563,10 @@ export interface Strings {
   shareElectionsMessage: (candidate: string, party: string, percent: number) => string;
   sharePartiesCta: string;
   shareCompassCta: string;
+  shareMapCta: string;
+  shareMapFilePrefix: string;
+  shareMapTitle: string;
+  shareMapMessage: (country: string, pct: number) => string;
   shareGovernmentCta: string;
   shareAreasCta: string;
   shareAreasHeader: string;

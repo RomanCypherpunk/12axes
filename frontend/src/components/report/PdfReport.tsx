@@ -16,13 +16,16 @@ import type {
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { formatElectionDate, isElectionOver } from '../../utils/electionDate';
 import { PARTIES_ENABLED, resolvePartyLogoSrc } from '../../utils/partyLogos';
-import { catStyle, localCatStyle } from '../../utils/ideologyColors';
+import { catStyle, localCatStyle, resolveIdeologyColor } from '../../utils/ideologyColors';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import type { Religion } from '../../utils/religion';
 import { PoleIcon } from '../AxisIcon';
 import { P } from '../results/premium/premiumText';
 import { Img, Logo, PageHeader, Ring, SectionHead } from './pdfParts';
 import { PremiumPdfPages } from './PremiumPdfPages';
+import { CountryMapPages } from './CountryMapPages';
+import type { CountryScore } from '../../services/quizApi';
+import type { MapRegionData } from '../../utils/countryMapData';
 import { pct } from '../editorial/primitives';
 import { axisLeaning, displayRank } from '../results/AxesSection';
 import { AmazonIcon } from '../results/BooksSection';
@@ -43,13 +46,15 @@ interface PdfReportProps {
   religion?: Religion | null;
   /** O Relatório completo, só para quem tem acesso: entra no PDF depois das seções grátis. */
   premium?: PremiumReport | null;
+  /** As regiões do mapa de compatibilidade, já carregadas; sem elas a seção não entra. */
+  mapRegions?: MapRegionData<CountryScore>[] | null;
 }
 
 /**
  * Relatório completo para impressão/PDF (design em docs/nova-identidade/12axes-relatorio.html).
  * Só aparece em @media print; a paginação fica a cargo do navegador, com a capa numa página própria.
  */
-export function PdfReport({ result, axes, axisResults, answeredCount, religion, premium = null }: PdfReportProps) {
+export function PdfReport({ result, axes, axisResults, answeredCount, religion, premium = null, mapRegions = null }: PdfReportProps) {
   const top = result.topMatch;
   const books = result.bookRecommendations ?? [];
   const others = result.matches.slice(1, 4);
@@ -64,6 +69,7 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
     t.axesSectionTitle,
     t.signatureTitle,
     t.countriesSectionTitle,
+    ...(mapRegions?.length ? [t.mapTitle] : []),
     t.personalitiesSectionTitle,
     ...(elections.length > 0 ? [t.electionsClosestLabel] : []),
     ...(result.personalityMatches.length > 0 ? [t.areasGeneralTitle] : []),
@@ -202,6 +208,11 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
             )}
           </section>
         </div>
+
+        {/* PÁGINAS 3b: Mapa de compatibilidade, as regiões duas por página */}
+        {mapRegions && mapRegions.length > 0 && (
+          <CountryMapPages regions={mapRegions} color={resolveIdeologyColor(top.category, top.ideologyId)} topName={top.name} />
+        )}
 
         {/* PÁGINA 4: Personalidades (e Áreas se não houver livros recomendados) */}
         <div className="rp-page">

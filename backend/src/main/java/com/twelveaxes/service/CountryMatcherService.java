@@ -4,6 +4,7 @@ import com.twelveaxes.model.AxisResult;
 import com.twelveaxes.model.Country;
 import com.twelveaxes.model.CountryMatch;
 import com.twelveaxes.model.CountryProfile;
+import com.twelveaxes.model.CountryScore;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
@@ -90,6 +91,18 @@ public class CountryMatcherService {
     // Ranking completo do catalogo (respeita a preferencia religiosa), do mais ao menos compativel.
     public List<CountryMatch> findAll(List<AxisResult> axisResults, String lang, String religion) {
         return rankAll(axisResults, lang, religion);
+    }
+
+    // Compatibilidade com todos os paises, sem filtro de religiao nenhum (nem o dos exclusivos): no mapa dos resultados um
+    // pais escondido pareceria um pais sem perfil.
+    public List<CountryScore> scoreAll(List<AxisResult> axisResults, String lang) {
+        Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
+        return dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
+                .filter(country -> !country.historical() && !country.region())
+                .map(country -> new CountryScore(country.id(), country.name(), country.category(), country.flagPath(),
+                        toCandidate(country, userVector).compatibility()))
+                .sorted(Comparator.comparingDouble(CountryScore::compatibility).reversed())
+                .toList();
     }
 
     private List<CountryMatch> rankAll(List<AxisResult> axisResults, String lang, String religion) {

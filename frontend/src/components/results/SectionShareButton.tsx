@@ -3,7 +3,7 @@ import { t } from '../../i18n';
 import { PoleIcon } from '../AxisIcon';
 
 /** Os cartões de compartilhamento que uma seção da página pode gerar. */
-export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'compass' | 'government' | 'areas' | 'timeline' | 'living';
+export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'compass' | 'government' | 'areas' | 'timeline' | 'living' | 'map';
 
 const LABELS: Record<ShareKind, () => string> = {
   countries: () => t.shareCountriesCta,
@@ -14,7 +14,8 @@ const LABELS: Record<ShareKind, () => string> = {
   government: () => t.shareGovernmentCta,
   areas: () => t.shareAreasCta,
   timeline: () => t.shareTimelineCta,
-  living: () => t.shareLivingCta
+  living: () => t.shareLivingCta,
+  map: () => t.shareMapCta
 };
 
 // Os ícones: países usa a bandeira do polo "Protecionismo"; os outros são traços simples, no mesmo estilo dos ícones dos botões.
@@ -73,6 +74,12 @@ function ShareIcon({ kind }: { kind: ShareKind }) {
         <>
           <circle cx="12" cy="12" r="9" />
           <path d="M12 7v5l3 2" />
+        </>
+      )}
+      {kind === 'map' && (
+        <>
+          <path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2z" />
+          <path d="M9 4v14M15 6v14" />
         </>
       )}
       {kind === 'living' && (
