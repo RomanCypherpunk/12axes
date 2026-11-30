@@ -25,6 +25,8 @@ Leia **NEW_PROFILE.md inteiro** (`/profile-audit`) e **profile-audit/README.md i
 
 **Nota `region`:** região de outro país (nome no padrão "Texas (Estados Unidos)", "Dubai (Emirados Árabes Unidos)", "Bahia (Brasil)") leva `"region": true` logo depois de `historical` em `countries.json` (só no PT; falta = `false`). Regiões ficam de fora das seções que sugerem países, como "países mais próximos por área". Uma entrada atual com o país entre parênteses **sem** `region: true` quebra o `AreaCountryMatcherServiceTest`.
 
+**Nota mapa:** país **atual** (não histórico e sem `region`) usa como `id` o que o mapa de compatibilidade já reserva para o território, em `frontend/src/data/map/<região>.json` (campo `id` de cada contorno, ex.: `libia`, `guatemala`, `uganda`). Procure pelo código ISO de duas letras (`code`) antes de escolher o `id`. Com o id certo ele aparece pintado no mapa sozinho; com outro id o teste `frontend/test/countryMap.test.ts` falha.
+
 **Nota `historical`:** `period` só é preenchido (e `historical: true`) se o perfil representa um país num momento histórico específico (ex.: "Alemanha Nazista — Terceiro Reich"). Nesse caso baixe a bandeira do período, não a atual.
 
 ## Execução

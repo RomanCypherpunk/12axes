@@ -49,6 +49,8 @@ Antes de escrever qualquer arquivo, você precisa saber:
 2. **`id`**: slug em kebab-case, minúsculo, sem acento (ex.: `social-libertarianismo`,
    `xi-jinping`, `mongolia`). Verifique que não colide com nenhum `id` já existente no arquivo de
    metadados do catálogo (`ideologies.json` / `personalities.json` / `countries.json`).
+   País atual (não histórico, sem `region`): use o `id` já reservado no mapa, em `frontend/src/data/map/<região>.json`
+   (procure pelo `code`, o ISO de duas letras). Assim ele entra no mapa de compatibilidade sem mais nada.
 3. **`name`**: nome de exibição em PT-BR.
 4. Os demais campos dependem do catálogo — veja a tabela abaixo. Se o usuário não informou algo
    essencial (ex.: `category` de uma ideologia, `role`/`lifespan` de uma personalidade, se um país
