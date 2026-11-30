@@ -3,7 +3,7 @@ import { fetchCountriesMap, type CountryScore } from '../services/quizApi';
 import type { QuizResult } from '../types/quiz';
 import { resolveCountryFlagSrc } from './countryFlags';
 import { mapShades } from './countryMap';
-import { loadMap, rankRegion, type MapData, type MapRegion } from './countryMapData';
+import { loadMap, rankRegion, topFive, type MapData, type MapRegion } from './countryMapData';
 import { mapSvg } from './countryMapSvg';
 import { resolveIdeologyColor } from './ideologyColors';
 import type { Religion } from './religion';
@@ -198,11 +198,11 @@ export function buildMapShareCard(
   target.style.justifyContent = 'flex-start';
   target.style.gap = '16px';
 
-  const ranked = rankRegion(map, scores).slice();
-  const [best, ...others] = ranked.slice(0, 5);
+  const ranked = rankRegion(map, scores);
+  const [best, ...others] = topFive(region === 'world', ranked);
 
   const list = box({ flex: 'none', display: 'flex', flexDirection: 'column', padding: `28px ${BOX_PADDING}px` }, true);
-  list.append(hero(best, color));
+  if (best) list.append(hero(best, color));
   if (others.length > 0) {
     const rows = el('div', { display: 'flex', flexDirection: 'column', marginTop: '12px' });
     others.forEach((country, index) => rows.append(row(country, index + 2, color)));
@@ -220,29 +220,29 @@ export function buildMapShareCard(
     { ink: color.base, cta: color.base, footerRule: rgba(INK, 0.2), qr: color.base }
   );
   [header, identity, footer].forEach((node) => (node.style.flex = 'none'));
-  target.append(header, identity, mapBox(map, scores, ranked, color), list, footer);
+  target.append(header, identity, mapBox(map, scores, ranked, color), ...(best ? [list] : []), footer);
   return { stage, target };
 }
 
-async function loadData(result: QuizResult, region: MapRegion) {
-  const [map, list] = await Promise.all([loadMap(region), fetchCountriesMap(result.axes.map((axis) => axis.leftPercent))]);
+async function loadData(result: QuizResult, region: MapRegion, religion: Religion | null) {
+  const [map, list] = await Promise.all([loadMap(region), fetchCountriesMap(result.axes.map((axis) => axis.leftPercent), religion)]);
   return { map, scores: new Map(list.map((country) => [country.countryId, country])) };
 }
 
 /** Gera o PNG 1080x1920 do cartão do mapa (data URL), sem baixar nem compartilhar. */
 export async function createMapSharePng(result: QuizResult, region: MapRegion, religion: Religion | null): Promise<string> {
-  const { map, scores } = await loadData(result, region);
+  const { map, scores } = await loadData(result, region, religion);
   return renderSectionPng(() => buildMapShareCard(result, region, map, scores, religion));
 }
 
 /** Gera o PNG da região aberta, baixa e abre a folha de compartilhamento do aparelho (quando existe). */
 export async function exportMapShare(result: QuizResult, region: MapRegion, religion: Religion | null): Promise<void> {
-  const { map, scores } = await loadData(result, region);
-  const best = rankRegion(map, scores)[0];
+  const { map, scores } = await loadData(result, region, religion);
+  const [best] = topFive(region === 'world', rankRegion(map, scores));
   const dataUrl = await renderSectionPng(() => buildMapShareCard(result, region, map, scores, religion));
   await downloadAndShare(dataUrl, {
     filePrefix: t.shareMapFilePrefix,
     title: t.shareMapTitle,
-    text: t.shareMapMessage(best.name, Math.round(best.compatibility))
+    text: best ? t.shareMapMessage(best.name, Math.round(best.compatibility)) : t.shareMapTitle
   });
 }

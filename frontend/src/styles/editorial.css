@@ -1921,3 +1921,14 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-map .e-rk.is-best .e-rk-i b,.e-map .e-rk.is-best .e-rk-n{color:var(--cat)}
 .e-map .e-rk.is-best .e-bar{background:#fff}
 @media (max-width:760px){.e-map-body{grid-template-columns:1fr}.e-map-svg{max-height:300px}.e-map .e-rk{padding:9px 8px}}
+/* Mundo: o mapa ocupa a largura toda e o top 5 vem embaixo, em duas colunas (preenchidas de cima para baixo). */
+.e-map.is-world .e-map-body{grid-template-columns:minmax(0,1fr)}
+.e-map.is-world .e-map-svg{max-height:330px}
+.e-map.is-world .e-rk{padding-top:6px;padding-bottom:6px}
+.e-map.is-world .e-map-picked{margin-top:2px}
+.e-map.is-world .e-map-body{gap:10px}
+.e-map.is-world .e-map-svg path{stroke-width:.4}
+.e-map.is-world .e-map-svg path.is-picked{stroke-width:1.6}
+.e-map.is-world .e-rank{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+.e-map.is-world .e-rk.is-best{grid-column:1/-1}
+@media (max-width:760px){.e-map.is-world .e-rank{grid-template-columns:minmax(0,1fr)}}

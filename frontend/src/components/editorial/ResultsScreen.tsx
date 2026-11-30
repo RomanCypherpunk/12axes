@@ -115,7 +115,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   // html-to-image) só carrega no clique.
   const [sharingKind, setSharingKind] = useState<ShareKind | null>(null);
   // Região aberta no mapa: é a que o cartão do mapa mostra.
-  const mapRegion = useRef<MapRegion>('south-america');
+  const mapRegion = useRef<MapRegion>('world');
   const [shareError, setShareError] = useState<{ kind: ShareKind; message: string } | null>(null);
   const shareSection = async (kind: ShareKind) => {
     if (sharingKind) return;
@@ -242,7 +242,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       return;
     }
     let cancelled = false;
-    fetchCountriesMap(result.axes.map((axis) => axis.leftPercent))
+    fetchCountriesMap(result.axes.map((axis) => axis.leftPercent), religion ?? null)
       .then((list) => loadAllRegions(list))
       .then((regions) => !cancelled && setPdfMap(regions))
       .catch(() => !cancelled && setPdfMap(null));
@@ -250,7 +250,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       cancelled = true;
       setPdfMap(undefined);
     };
-  }, [printingPdf, result]);
+  }, [printingPdf, result, religion]);
 
   // O relatório é montado fora da tela; quando imagens e fontes carregam, o diálogo de
   // impressão do navegador gera o PDF. O título da aba vira o nome sugerido do arquivo.
@@ -352,6 +352,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           <CountryMapSection
             results={result.axes}
             color={resolveIdeologyColor(top.category, top.ideologyId)}
+            religion={religion}
             onRegionChange={(region) => (mapRegion.current = region)}
             footer={shareButton('map')}
           />

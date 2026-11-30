@@ -7,7 +7,6 @@ import { MAP_REGIONS } from '../src/utils/countryMapData';
 const read = (url: string) => JSON.parse(readFileSync(new URL(url, import.meta.url), 'utf8'));
 
 const shapesOf = (region: string): { id: string }[] => read(`../src/data/map/${region}.json`).shapes;
-const members: Record<string, string[]> = read('../src/data/map/members.json');
 const countries: { id: string; historical: boolean; region?: boolean }[] = read('../../backend/src/main/resources/data/countries.json');
 
 // Não são países: não têm contorno próprio.
@@ -23,10 +22,9 @@ describe('mapa de compatibilidade e catálogo', () => {
     expect(missing).toEqual([]);
   });
 
-  it('members.json lista os mesmos ids dos contornos de cada região, na ordem das abas', () => {
-    expect(Object.keys(members)).toEqual([...MAP_REGIONS]);
-    for (const region of MAP_REGIONS) {
-      expect(members[region]).toEqual([...new Set(shapesOf(region).map((shape) => shape.id))].sort());
-    }
+  it('o mapa-múndi tem todo país que aparece em alguma região', () => {
+    const world = new Set(shapesOf('world').map((shape) => shape.id));
+    const missing = MAP_REGIONS.flatMap((region) => shapesOf(region).map((shape) => shape.id)).filter((id) => !world.has(id));
+    expect([...new Set(missing)]).toEqual([]);
   });
 });

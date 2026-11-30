@@ -1,7 +1,7 @@
 // O desenho de uma região como texto SVG, para o cartão de compartilhamento e o PDF.
 import type { CountryScore } from '../services/quizApi';
 import { mapLevel } from './countryMap';
-import type { MapData } from './countryMapData';
+import { topFive, type MapData } from './countryMapData';
 import { SHARE_COLORS } from './shareCard';
 
 const INK = SHARE_COLORS.tinta;
@@ -22,15 +22,19 @@ function tightViewBox(map: MapData): string {
 
 /** O desenho da região: cada país no tom do seu lugar entre o menos e o mais compatível dela, o primeiro contornado. */
 export function mapSvg(map: MapData, scores: Map<string, CountryScore>, ranked: CountryScore[], shades: string[]): string {
-  const best = ranked[0];
+  // O contorno vai no primeiro do top; os tons consideram todos os países pintados.
+  const [best] = topFive(Boolean(map.cropped), ranked);
+  const strongest = ranked[0];
   const worst = ranked[ranked.length - 1];
   // O contornado vai por último para o traço não ficar embaixo dos vizinhos.
-  const shapes = [...map.shapes].sort((a, b) => Number(a.id === best.countryId) - Number(b.id === best.countryId));
+  const shapes = [...map.shapes].sort((a, b) => Number(a.id === best?.countryId) - Number(b.id === best?.countryId));
   const paths = shapes.map((shape) => {
     const score = shape.id ? scores.get(shape.id) : undefined;
-    const fill = score ? shades[mapLevel(score.compatibility, worst.compatibility, best.compatibility)] : '#FFFFFF';
-    const stroke = shape.id === best.countryId ? `stroke="${INK}" stroke-width="2"` : `stroke="${score ? '#FFFFFF' : '#CFCABD'}" stroke-width="0.8"`;
+    const fill = score ? shades[mapLevel(score.compatibility, worst.compatibility, strongest.compatibility)] : '#FFFFFF';
+    // No mapa-múndi o traço branco é mais fino para não apagar os países pequenos.
+    const border = map.cropped ? 0.4 : 0.8;
+    const stroke = shape.id === best?.countryId ? `stroke="${INK}" stroke-width="2"` : `stroke="${score ? '#FFFFFF' : '#CFCABD'}" stroke-width="${border}"`;
     return `<path d="${shape.d}" fill="${fill}" ${stroke} stroke-linejoin="round"/>`;
   });
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${tightViewBox(map)}" preserveAspectRatio="xMidYMid meet" width="100%" height="100%" style="display:block">${paths.join('')}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${map.cropped ? map.viewBox : tightViewBox(map)}" preserveAspectRatio="xMidYMid meet" width="100%" height="100%" style="display:block">${paths.join('')}</svg>`;
 }

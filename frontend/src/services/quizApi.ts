@@ -101,13 +101,16 @@ export interface CountryScore {
   category: string;
   flagPath: string;
   compatibility: number;
+  /** A religião escolhida permite o país no top; sem permissão ele só aparece pintado no mapa. */
+  inTop: boolean;
 }
 
-// Cacheado pelo navegador por um dia: `rv` muda quando o formato da resposta muda. 2: bandeira e tipo de regime.
-const COUNTRIES_MAP_VERSION = 2;
+// Cacheado pelo navegador por um dia: `rv` muda quando o formato da resposta muda. 2: bandeira e tipo de regime. 3: `inTop`.
+const COUNTRIES_MAP_VERSION = 3;
 
-export function fetchCountriesMap(leftPercents: number[]): Promise<CountryScore[]> {
-  return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}&rv=${COUNTRIES_MAP_VERSION}`);
+export function fetchCountriesMap(leftPercents: number[], religion: string | null = null): Promise<CountryScore[]> {
+  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}&rv=${COUNTRIES_MAP_VERSION}`);
 }
 
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome

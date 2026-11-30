@@ -377,9 +377,10 @@ export interface Strings {
   resultsNavCountries: string;
   resultsNavMap: string;
   mapTitle: string;
-  mapRegions: Record<'south-america' | 'north-america' | 'europe' | 'asia' | 'middle-east' | 'africa' | 'oceania', string>;
+  mapRegions: Record<'world' | 'south-america' | 'north-america' | 'europe' | 'asia' | 'middle-east' | 'africa' | 'oceania', string>;
   mapNoProfile: string;
   mapLead: string;
+  mapLeadWorld: string;
   mapLegendLess: string;
   mapLegendMore: string;
   resultsNavParties: string;

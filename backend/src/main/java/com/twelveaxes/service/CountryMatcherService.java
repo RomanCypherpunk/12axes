@@ -93,14 +93,15 @@ public class CountryMatcherService {
         return rankAll(axisResults, lang, religion);
     }
 
-    // Compatibilidade com todos os paises, sem filtro de religiao nenhum (nem o dos exclusivos): no mapa dos resultados um
-    // pais escondido pareceria um pais sem perfil.
-    public List<CountryScore> scoreAll(List<AxisResult> axisResults, String lang) {
+    // Compatibilidade com todos os paises, para o mapa: nenhum e removido (um pais escondido pareceria um pais sem perfil).
+    // A religiao escolhida so decide quem pode aparecer no top; sem escolha, todos podem, inclusive os exclusivos.
+    public List<CountryScore> scoreAll(List<AxisResult> axisResults, String lang, String religion) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         return dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
                 .filter(country -> !country.historical() && !country.region())
                 .map(country -> new CountryScore(country.id(), country.name(), country.category(), country.flagPath(),
-                        toCandidate(country, userVector).compatibility()))
+                        toCandidate(country, userVector).compatibility(),
+                        religion == null || ReligionFilter.allows(country.religions(), religion)))
                 .sorted(Comparator.comparingDouble(CountryScore::compatibility).reversed())
                 .toList();
     }

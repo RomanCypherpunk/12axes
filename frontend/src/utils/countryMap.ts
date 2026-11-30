@@ -24,16 +24,3 @@ export function mapLevel(compatibility: number, min: number, max: number): numbe
   const position = (compatibility - min) / (max - min);
   return Math.max(0, Math.min(MAP_LEVELS - 1, Math.floor(position * MAP_LEVELS)));
 }
-
-/**
- * A região do país mais compatível: é a que o mapa abre. `ranked` vem do mais ao menos compatível e `members` na ordem das
- * abas, que decide os países que aparecem em duas (a Rússia abre na Europa, o Egito no Oriente Médio).
- */
-export function homeRegion<R extends string>(ranked: { countryId: string }[], members: Record<R, string[]>): R | null {
-  const regions = Object.keys(members) as R[];
-  for (const { countryId } of ranked) {
-    const found = regions.find((region) => members[region].includes(countryId));
-    if (found) return found;
-  }
-  return null;
-}

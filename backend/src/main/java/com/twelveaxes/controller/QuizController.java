@@ -132,9 +132,11 @@ public class QuizController {
     @GetMapping("/api/results/countries-map")
     public List<CountryScore> countriesMap(
             @RequestParam("v") String values,
-            @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang
+            @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
+            @RequestParam(required = false) String religion
     ) {
-        return countryMatcherService.scoreAll(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang);
+        return countryMatcherService.scoreAll(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang,
+                ReligionFilter.normalize(religion));
     }
 
     private QuizResult buildResult(List<AxisResult> axes, String lang, String religion) {

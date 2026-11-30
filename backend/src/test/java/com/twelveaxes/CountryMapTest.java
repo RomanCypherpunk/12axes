@@ -7,7 +7,9 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
@@ -39,8 +41,27 @@ class CountryMapTest {
         }
         // Inclusive os exclusivos de uma religiao, que os rankings escondem de quem nao a escolheu.
         assertThat(ids).contains("india", "paquistao", "afeganistao", "vaticano");
+        // Sem religiao escolhida, todos entram no top.
+        for (JsonNode country : objectMapper.readTree(body)) {
+            assertThat(country.get("inTop").asBoolean()).isTrue();
+        }
         // So paises atuais: sem experiencias historicas nem regioes.
         assertThat(ids).contains("brasil", "estados-unidos", "argentina")
                 .doesNotContain("uniao-sovietica-urss", "sicilia");
+    }
+
+    @Test
+    void religionKeepsEveryCountryOnTheMapButOutOfTheTop() throws Exception {
+        String body = mvc.perform(get("/api/results/countries-map")
+                        .param("v", "50,50,50,50,50,50,50,50,50,50,50,50")
+                        .param("religion", "catholic"))
+                .andExpect(status().isOk())
+                .andReturn().getResponse().getContentAsString();
+
+        Map<String, Boolean> inTop = new HashMap<>();
+        objectMapper.readTree(body).forEach(country -> inTop.put(country.get("countryId").asText(), country.get("inTop").asBoolean()));
+        // Paises de outra religiao continuam na lista (o mapa os pinta), mas nao disputam o top.
+        assertThat(inTop).containsEntry("iemen", false).containsEntry("somalia", false);
+        assertThat(inTop).containsEntry("estados-unidos", true).containsEntry("el-salvador", true);
     }
 }

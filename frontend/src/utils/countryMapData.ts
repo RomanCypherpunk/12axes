@@ -1,6 +1,7 @@
 // Regiões do mapa de compatibilidade, usadas pela seção dos resultados e pelo cartão de compartilhamento.
 
-export const MAP_REGIONS = ['south-america', 'north-america', 'europe', 'asia', 'middle-east', 'africa', 'oceania'] as const;
+// 'world' é a visão principal e a que a seção abre.
+export const MAP_REGIONS = ['world', 'south-america', 'north-america', 'europe', 'asia', 'middle-east', 'africa', 'oceania'] as const;
 export type MapRegion = (typeof MAP_REGIONS)[number];
 
 export interface MapShape {
@@ -13,11 +14,14 @@ export interface MapShape {
 
 export interface MapData {
   viewBox: string;
+  /** O viewBox já é o recorte certo (mapa-múndi): quem desenha não recalcula. */
+  cropped?: boolean;
   shapes: MapShape[];
 }
 
 // Cada região é um arquivo próprio, baixado só quando é usada.
 const LOADERS: Record<MapRegion, () => Promise<{ default: unknown }>> = {
+  world: () => import('../data/map/world.json'),
   'south-america': () => import('../data/map/south-america.json'),
   'north-america': () => import('../data/map/north-america.json'),
   europe: () => import('../data/map/europe.json'),
@@ -53,4 +57,12 @@ export async function loadAllRegions<T extends { countryId: string; compatibilit
   return MAP_REGIONS.map((region, index) => ({ region, map: maps[index], scores, ranked: rankRegion(maps[index], scores) })).filter(
     (item) => item.ranked.length > 0
   );
+}
+
+/**
+ * Os 5 do ranking de uma região. A religião escolhida (`inTop`) só vale no Mundo: dentro de um continente ela poderia
+ * deixar quase nenhum país (o Oriente Médio para um católico, por exemplo). `ranked` vem de rankRegion.
+ */
+export function topFive<T extends { inTop: boolean }>(world: boolean, ranked: T[]): T[] {
+  return (world ? ranked.filter((country) => country.inTop) : ranked).slice(0, 5);
 }
