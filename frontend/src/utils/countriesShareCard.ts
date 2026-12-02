@@ -22,7 +22,7 @@ import { shortResultUrl } from './shortLinks';
 
 /**
  * Cartão de compartilhamento da seção "Países próximos" — stories 1080x1920 (peças em sectionShareParts).
- * Os nomes de países mais longos do catálogo têm até 47 caracteres ("Sacro Império Romano-Germânico (Primeiro Reich)").
+ * Os nomes de países mais longos do catálogo têm até 31 caracteres ("Coreia do Sul de Park Chung Hee").
  */
 
 /** A bandeira do destaque: moldura 3:2 igual para as duas, cortada para preencher (como na página de resultado). */

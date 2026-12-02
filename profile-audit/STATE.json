@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-30T01:31:57Z",
+  "lastUpdated": "2026-12-02T09:55:58Z",
   "personality": {
-    "totalProfiles": 742,
+    "totalProfiles": 743,
     "pending": [],
     "done": [
       "lenin",
@@ -746,7 +746,8 @@
       "andrew-carnegie",
       "kazuo-inamori",
       "adriano-olivetti",
-      "robert-owen"
+      "robert-owen",
+      "boris-yeltsin"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1392,7 +1393,7 @@
       "russia-de-yeltsin"
     ]
   },
-  "totalProfiles": 1205,
+  "totalProfiles": 1206,
   "party": {
     "totalProfiles": 217,
     "pending": [],

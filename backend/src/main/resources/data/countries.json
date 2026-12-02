@@ -413,7 +413,7 @@
   },
   {
     "id": "sacro-imperio-romano-germanico",
-    "name": "Sacro Império Romano-Germânico (Primeiro Reich)",
+    "name": "Sacro Império Romano-Germânico",
     "category": "Monarquia eletiva-descentralizada",
     "description": "Federação de territórios da Europa central, o Sacro Império reunia principados e cidades sob um imperador eleito e forte influência da Igreja, marcado pela fragmentação do poder e pela autonomia dos seus membros.",
     "flagPath": "/countries/flags/sacro-imperio-romano-germanico.png",
@@ -497,7 +497,7 @@
   },
   {
     "id": "alemanha-nazista-terceiro-reich",
-    "name": "Alemanha Nazista (Terceiro Reich)",
+    "name": "Alemanha Nazista",
     "category": "Totalitarismo racial-expansionista",
     "description": "Regime totalitário liderado por Hitler, o Terceiro Reich impôs ditadura racista e expansionista, culto ao líder e Estado policial, sendo responsável pela Segunda Guerra Mundial e pelo genocídio do Holocausto.",
     "flagPath": "/countries/flags/alemanha-nazista-terceiro-reich.png",
@@ -512,7 +512,7 @@
   },
   {
     "id": "italia-fascista-mussolini",
-    "name": "Itália Fascista (Mussolini)",
+    "name": "Itália Fascista",
     "category": "Ditadura corporativa-nacionalista",
     "description": "Berço do fascismo, a Itália de Mussolini foi uma ditadura totalitária que fundiu nacionalismo, culto ao líder, Estado corporativo e militarismo, suprimindo a oposição e buscando expansão imperial pela força.",
     "flagPath": "/countries/flags/italia-fascista-mussolini.png",
@@ -576,7 +576,7 @@
   },
   {
     "id": "camboja-do-khmer-vermelho-pol-pot",
-    "name": "Camboja do Khmer Vermelho (Pol Pot)",
+    "name": "Camboja de Pol Pot",
     "category": "Totalitarismo agrário-coletivista",
     "description": "Regime radical liderado por Pol Pot, o Khmer Vermelho impôs um comunismo agrário extremo, esvaziou as cidades e aboliu dinheiro e propriedade, provocando um dos maiores genocídios do século XX no Camboja.",
     "flagPath": "/countries/flags/camboja-do-khmer-vermelho-pol-pot.png",
@@ -701,7 +701,7 @@
   },
   {
     "id": "rojava",
-    "name": "Rojava (Norte e Leste da Síria)",
+    "name": "Rojava (Síria)",
     "category": "Confederalismo democrático-igualitário",
     "description": "Região autônoma no norte da Síria, Rojava organiza-se pelo confederalismo democrático, com autogestão local, igualdade de gênero, pluralismo étnico e ecologia, inspirada nas ideias libertárias de Abdullah Öcalan.",
     "flagPath": "/countries/flags/rojava.png",
@@ -749,7 +749,7 @@
   },
   {
     "id": "islandia-medieval",
-    "name": "Islândia Medieval (Mancomunidade)",
+    "name": "Islândia Medieval",
     "category": "Ordem policêntrica-consuetudinária",
     "description": "Rara sociedade sem Estado central, a Islândia medieval organizava-se por chefes locais e uma assembleia, o Althing, resolvendo disputas por leis e acordos privados em um sistema descentralizado próximo da anarquia.",
     "flagPath": "/countries/flags/islandia-medieval.png",
@@ -834,7 +834,7 @@
   },
   {
     "id": "ucrania-territorio-livre",
-    "name": "Território Livre (Makhnovshchina)",
+    "name": "Território Livre (Ucrânia)",
     "category": "Anarquismo camponês-miliciano",
     "description": "Durante a Revolução Russa, o Território Livre de Makhno foi uma experiência anarquista na Ucrânia, com comunas camponesas autogeridas e milícias populares que rejeitavam tanto o Estado branco quanto o poder bolchevique.",
     "flagPath": "/countries/flags/ucrania-territorio-livre.png",
@@ -1252,7 +1252,7 @@
   },
   {
     "id": "republica-holandesa",
-    "name": "República Holandesa (Províncias Unidas)",
+    "name": "República Holandesa",
     "category": "Confederação mercantil-tolerante",
     "description": "Pioneira república mercantil moderna, as Províncias Unidas eram uma confederação governada por uma oligarquia comercial, marcada por tolerância religiosa, livre comércio e imenso poder naval e financeiro no seu auge.",
     "flagPath": "/countries/flags/republica-holandesa.png",
@@ -1693,7 +1693,7 @@
   },
   {
     "id": "imperio-alemao",
-    "name": "Império Alemão (Segundo Reich)",
+    "name": "Império Alemão",
     "category": "Monarquia constitucional-militarista",
     "description": "Estado imperial alemão de 1871 a 1918, uniu federalismo prussiano, monarquia constitucional limitada, sufrágio masculino para o Reichstag, forte autoridade do Kaiser e do chanceler, industrialização acelerada, militarismo e política externa de potência ascendente.",
     "flagPath": "/countries/flags/imperio-alemao.png",
@@ -3027,7 +3027,7 @@
   },
   {
     "id": "imperio-austriaco",
-    "name": "Império Austríaco (Habsburgos)",
+    "name": "Império Austríaco",
     "category": "Monarquia multinacional centralizada",
     "description": "Fundado pelos Habsburgos em 1804, o Império Austríaco foi uma monarquia multinacional da Europa Central até o Compromisso de 1867. Sob Francisco I e Metternich, combinou administração centralizada, primazia católica e repressão liberal.",
     "flagPath": "/countries/flags/imperio-austriaco.png",
@@ -4713,7 +4713,7 @@
   },
   {
     "id": "brasil-de-juscelino-kubitschek",
-    "name": "Brasil de Juscelino Kubitschek",
+    "name": "Brasil de Kubitschek",
     "category": "Democracia desenvolvimentista",
     "description": "Sob Juscelino Kubitschek, o Brasil viveu uma democracia desenvolvimentista que, pelo Plano de Metas, industrializou o país com planejamento estatal, infraestrutura e capital estrangeiro, construiu Brasília e aceitou inflação e dívida em nome do crescimento.",
     "flagPath": "/countries/flags/brasil.gif",
@@ -4955,7 +4955,7 @@
   },
   {
     "id": "brasil-de-fernando-henrique-cardoso",
-    "name": "Brasil de Fernando Henrique Cardoso",
+    "name": "Brasil de FHC",
     "category": "Democracia social-liberal",
     "description": "Com Fernando Henrique Cardoso na Fazenda e depois na Presidência, o Brasil estabilizou a moeda com o Plano Real, privatizou estatais e adotou a Lei de Responsabilidade Fiscal, numa democracia que aprovou a reeleição.",
     "flagPath": "/countries/flags/brasil.gif",
