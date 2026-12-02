@@ -46,11 +46,11 @@ public class CountryDimensionMatcherService {
         List<CountryDimensionMatch> matches = new ArrayList<>();
 
         addIfPresent(matches, excludedIds, DimensionMatcherService.POLITICAL,
-                DimensionMatcherService.POLITICAL_AXES, axisResults, lang, religion);
+                DimensionMatcherService.POLITICAL_AXES, null, axisResults, lang, religion);
         addIfPresent(matches, excludedIds, DimensionMatcherService.SOCIAL,
-                DimensionMatcherService.SOCIAL_AXES, axisResults, lang, religion);
+                DimensionMatcherService.SOCIAL_AXES, null, axisResults, lang, religion);
         addIfPresent(matches, excludedIds, DimensionMatcherService.ECONOMIC,
-                DimensionMatcherService.ECONOMIC_AXES, axisResults, lang, religion);
+                DimensionMatcherService.ECONOMIC_AXES, DimensionMatcherService.economicWeights(), axisResults, lang, religion);
 
         return List.copyOf(matches);
     }
@@ -60,10 +60,11 @@ public class CountryDimensionMatcherService {
             Set<String> excludedIds,
             String dimension,
             List<String> axisIds,
+            Map<String, Double> axisWeights,
             List<AxisResult> axisResults,
             String lang,
             String religion) {
-        CountryMatch match = findBestFor(axisIds, axisResults, lang, religion, excludedIds);
+        CountryMatch match = findBestFor(axisIds, axisWeights, axisResults, lang, religion, excludedIds);
         if (match != null) {
             matches.add(new CountryDimensionMatch(dimension, match));
             excludedIds.add(match.countryId());
@@ -72,6 +73,7 @@ public class CountryDimensionMatcherService {
 
     private CountryMatch findBestFor(
             List<String> axisIds,
+            Map<String, Double> axisWeights,
             List<AxisResult> axisResults,
             String lang,
             String religion,
@@ -90,7 +92,9 @@ public class CountryDimensionMatcherService {
         List<Scored> scored = countries.stream()
                 .map(country -> new Scored(
                         country,
-                        profileMatchScorer.compatibility(userVector, targetVectorFor(country), axisIds)))
+                        axisWeights != null
+                                ? profileMatchScorer.compatibility(userVector, targetVectorFor(country), axisWeights)
+                                : profileMatchScorer.compatibility(userVector, targetVectorFor(country), axisIds)))
                 .sorted(byScore.thenComparing(byName))
                 .toList();
 

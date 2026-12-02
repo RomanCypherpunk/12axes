@@ -43,11 +43,11 @@ public class PartyDimensionMatcherService {
         List<PartyDimensionMatch> matches = new ArrayList<>();
 
         addIfPresent(matches, excludedIds, DimensionMatcherService.POLITICAL,
-                DimensionMatcherService.POLITICAL_AXES, axisResults, lang, religion);
+                DimensionMatcherService.POLITICAL_AXES, null, axisResults, lang, religion);
         addIfPresent(matches, excludedIds, DimensionMatcherService.SOCIAL,
-                DimensionMatcherService.SOCIAL_AXES, axisResults, lang, religion);
+                DimensionMatcherService.SOCIAL_AXES, null, axisResults, lang, religion);
         addIfPresent(matches, excludedIds, DimensionMatcherService.ECONOMIC,
-                DimensionMatcherService.ECONOMIC_AXES, axisResults, lang, religion);
+                DimensionMatcherService.ECONOMIC_AXES, DimensionMatcherService.economicWeights(), axisResults, lang, religion);
 
         return List.copyOf(matches);
     }
@@ -57,10 +57,11 @@ public class PartyDimensionMatcherService {
             Set<String> excludedIds,
             String dimension,
             List<String> axisIds,
+            Map<String, Double> axisWeights,
             List<AxisResult> axisResults,
             String lang,
             String religion) {
-        PartyMatch match = findBestFor(axisIds, axisResults, lang, religion, excludedIds);
+        PartyMatch match = findBestFor(axisIds, axisWeights, axisResults, lang, religion, excludedIds);
         if (match != null) {
             matches.add(new PartyDimensionMatch(dimension, match));
             excludedIds.add(match.partyId());
@@ -69,6 +70,7 @@ public class PartyDimensionMatcherService {
 
     private PartyMatch findBestFor(
             List<String> axisIds,
+            Map<String, Double> axisWeights,
             List<AxisResult> axisResults,
             String lang,
             String religion,
@@ -87,7 +89,9 @@ public class PartyDimensionMatcherService {
         List<Scored> scored = parties.stream()
                 .map(party -> new Scored(
                         party,
-                        profileMatchScorer.compatibility(userVector, targetVectorFor(party), axisIds)))
+                        axisWeights != null
+                                ? profileMatchScorer.compatibility(userVector, targetVectorFor(party), axisWeights)
+                                : profileMatchScorer.compatibility(userVector, targetVectorFor(party), axisIds)))
                 .sorted(byScore.thenComparing(byName))
                 .toList();
 

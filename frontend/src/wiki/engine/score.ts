@@ -92,6 +92,57 @@ export function compatibility(user: Vector, target: Vector, axisIds: readonly st
   );
 }
 
+/**
+ * Compatibilidade com um peso por eixo (só entram os eixos de peso positivo): ProfileMatchScorer.compatibility(user, target,
+ * Map<String, Double> pesos). Com pesos iguais dá o mesmo que `compatibility`. Usada na dimensão econômica de países e partidos.
+ */
+export function weightedCompatibility(user: Vector, target: Vector, weights: Record<string, number>): number {
+  let totalWeight = 0;
+  let maxWeight = 0;
+  for (const weight of Object.values(weights)) {
+    if (weight > 0) {
+      totalWeight += weight;
+      maxWeight = Math.max(maxWeight, weight);
+    }
+  }
+  if (totalWeight === 0) return 0;
+  let similaritySum = 0;
+  let dot = 0;
+  let userNorm = 0;
+  let targetNorm = 0;
+  let userIntensity = 0;
+  let targetIntensity = 0;
+  let maxScaledDiff = 0;
+  for (const [axis, weight] of Object.entries(weights)) {
+    if (weight <= 0) continue;
+    const u = at(user, axis);
+    const t = at(target, axis);
+    similaritySum += weight * singleAxisSimilarity(u, t);
+    const cu = u - CENTER;
+    const ct = t - CENTER;
+    dot += weight * cu * ct;
+    userNorm += weight * cu * cu;
+    targetNorm += weight * ct * ct;
+    userIntensity += weight * Math.abs(cu);
+    targetIntensity += weight * Math.abs(ct);
+    maxScaledDiff = Math.max(maxScaledDiff, Math.abs(u - t) * (weight / maxWeight));
+  }
+  const axisSimilarity = (100 * similaritySum) / totalWeight;
+  const augment = totalWeight * DIRECTION_AUGMENT_RADIUS * DIRECTION_AUGMENT_RADIUS;
+  const cosine = (dot + augment) / Math.sqrt((userNorm + augment) * (targetNorm + augment));
+  const directionSimilarity = CENTER + CENTER * cosine;
+  const magnitudeSimilarity = 100 - 2 * Math.abs(userIntensity / totalWeight - targetIntensity / totalWeight);
+  const outlierSimilarity = 100 * Math.max(0, 1 - Math.pow(maxScaledDiff / OUTLIER_FULL_SPREAD, OUTLIER_EXPONENT));
+  return round1(
+    clamp(
+      AXIS_WEIGHT * axisSimilarity +
+        DIRECTION_WEIGHT * directionSimilarity +
+        MAGNITUDE_WEIGHT * magnitudeSimilarity +
+        OUTLIER_WEIGHT * outlierSimilarity
+    )
+  );
+}
+
 /** Percentil de uma nota: quantas notas do catálogo ficam abaixo dela. */
 export function percentile(score: number, catalog: number[]): number {
   if (catalog.length === 0) return 0;

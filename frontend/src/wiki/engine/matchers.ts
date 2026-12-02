@@ -2,7 +2,7 @@
 // PartyMatcherService e os três *DimensionMatcherService. Mesma ordem (nota decrescente, depois nome pelo compareTo do
 // Java), mesmo percentil (calculado sobre o catálogo inteiro, antes do filtro de religião) e mesmos cortes.
 
-import { compatibility, javaCompare, neutralVector, percentile, percentiles, round1, type Vector } from './score.ts';
+import { AXIS_IDS, compatibility, javaCompare, neutralVector, percentile, percentiles, round1, weightedCompatibility, type Vector } from './score.ts';
 import { religionAllows } from './religion.ts';
 
 export interface CatalogItem {
@@ -23,6 +23,10 @@ export const POLITICAL_AXES = [
 ];
 export const SOCIAL_AXES = ['representacao', 'moral', 'religiao', 'economia', 'controle', 'comercio', 'imigracao', 'poder', 'tecnologia'];
 export const ECONOMIC_AXES = ['economia', 'controle', 'comercio'];
+/** DimensionMatcherService.economicWeights: os três eixos econômicos somam 0,5 e os outros nove somam 0,5. */
+export const ECONOMIC_WEIGHTS: Record<string, number> = Object.fromEntries(
+  AXIS_IDS.map((axis) => [axis, ECONOMIC_AXES.includes(axis) ? 0.5 / ECONOMIC_AXES.length : 0.5 / (AXIS_IDS.length - ECONOMIC_AXES.length)])
+);
 export const POLITICAL_CATEGORIES = ['politico', 'teorico', 'ativista'];
 export const SOCIAL_CATEGORIES = ['filosofo', 'religioso', 'intelectual', 'ativista'];
 export const ECONOMIC_CATEGORIES = ['politico', 'economista', 'empresario'];
@@ -60,6 +64,8 @@ export function bottomOf<T extends CatalogItem>(ranking: Ranked<T>[]): Ranked<T>
 interface DimensionSpec {
   dimension: Dimension;
   axes?: string[];
+  /** Pesos por eixo (no lugar de `axes`). */
+  weights?: Record<string, number>;
   categories?: string[];
 }
 
@@ -71,7 +77,7 @@ const PERSONALITY_DIMENSIONS: DimensionSpec[] = [
 const AXIS_DIMENSIONS: DimensionSpec[] = [
   { dimension: 'political', axes: POLITICAL_AXES },
   { dimension: 'social', axes: SOCIAL_AXES },
-  { dimension: 'economic', axes: ECONOMIC_AXES }
+  { dimension: 'economic', weights: ECONOMIC_WEIGHTS }
 ];
 
 function dimensionMatches<T extends CatalogItem & { category?: string }>(
@@ -91,7 +97,7 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
       .filter((item) => religionAllows(item.religions, religion));
     if (pool.length === 0) continue;
     const scored = pool
-      .map((item) => ({ item, compatibility: compatibility(user, vectorOf(vectors, item.id), spec.axes), percentile: 0 }))
+      .map((item) => ({ item, compatibility: spec.weights ? weightedCompatibility(user, vectorOf(vectors, item.id), spec.weights) : compatibility(user, vectorOf(vectors, item.id), spec.axes), percentile: 0 }))
       .sort(byScoreThenName);
     const all = scored.map((entry) => entry.compatibility);
     const best = scored[0];

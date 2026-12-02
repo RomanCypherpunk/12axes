@@ -25,7 +25,7 @@ import org.springframework.stereotype.Service;
  * na social nao se repete nas seguintes.
  *
  * Os grupos de eixos de {@link #POLITICAL_AXES}, {@link #SOCIAL_AXES} e
- * {@link #ECONOMIC_AXES} seguem valendo para paises e partidos.
+ * {@link #ECONOMIC_AXES} seguem valendo para paises e partidos (a economica, com {@link #economicWeights()}).
  */
 @Service
 public class DimensionMatcherService {
@@ -43,6 +43,15 @@ public class DimensionMatcherService {
 
     /** Propriedade, coordenacao da producao e abertura comercial. */
     public static final List<String> ECONOMIC_AXES = List.of("economia", "controle", "comercio");
+
+    /**
+     * Pesos da dimensao economica de paises e partidos: os tres eixos economicos somam 0,5 e os outros nove somam 0,5 (os mesmos
+     * pesos da area economica do relatorio pago). Com so os tres eixos, um perfil que repete os numeros economicos de outro
+     * (um partido pequeno de um pais bem diferente) chegava a 99% mesmo discordando em tudo o resto.
+     */
+    public static java.util.Map<String, Double> economicWeights() {
+        return AreaCountryMatcherService.weights("economico");
+    }
 
     /**
      * Quem atua na politica: governantes, estadistas, formuladores de doutrina e
