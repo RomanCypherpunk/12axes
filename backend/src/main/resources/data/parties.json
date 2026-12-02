@@ -3273,5 +3273,21 @@
     "historical": false,
     "period": "",
     "religions": []
+  },
+  {
+    "id": "reconquista-portugal",
+    "name": "Reconquista",
+    "category": "Movimento",
+    "description": "Movimento ultranacionalista português fundado em 2023 por Afonso Gonçalves e Alexandre Gazur, que em novembro de 2026 anunciou a criação de um partido. Defende a remigração, a identidade etnocultural portuguesa e posições culturalmente conservadoras.",
+    "logoPath": "/parties/logos/reconquista-portugal.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Reconquista_Party_logo.svg",
+    "logoNote": "Logotipo do Reconquista (Portugal) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "portugal",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ]
   }
 ]
