@@ -2050,5 +2050,29 @@
     "name": "Honduras",
     "description": "République d'Amérique centrale parmi les plus pauvres de la région, avec transferts des émigrés, maquilas et café dans son économie. Elle a connu le coup d'État de 2009, la longue domination du Parti national, le gouvernement de gauche de Xiomara Castro (2022–2026) et un état d'exception contre les gangs ; Nasry Asfura gouverne aujourd'hui.",
     "category": "République présidentielle instable"
+  },
+  {
+    "id": "ira-sassanida",
+    "name": "Iran sassanide",
+    "description": "Empire perse fondé par Ardashir Ier en 224, rival de Rome et de Byzance, gouverné par le Roi des rois avec la noblesse terrienne et un puissant clergé zoroastrien. Bureaucratie centralisée, castes, commerce sur la route de la soie et persécution des chrétiens et des manichéens jusqu'à la conquête arabe.",
+    "category": "Monarchie impériale zoroastrienne"
+  },
+  {
+    "id": "imperio-safavida",
+    "name": "Empire safavide",
+    "description": "Dynastie fondée par Ismaïl Ier qui unifia la Perse et imposa le chiisme duodécimain comme religion d'État. Les chahs gouvernaient avec un pouvoir absolu, appuyés sur le clergé et une bureaucratie persane, avec un apogée sous Abbas Ier, Ispahan pour capitale, le commerce de la soie et des guerres contre les Ottomans.",
+    "category": "Monarchie impériale chiite"
+  },
+  {
+    "id": "califado-de-cordoba",
+    "name": "Califat de Cordoue",
+    "description": "État omeyyade d'al-Andalus proclamé par Abd al-Rahman III en 929, avec Cordoue comme métropole de science, de commerce et de tolérance relative envers chrétiens et juifs. Gouverné par des califes et le vizir Almanzor, avec une armée de mercenaires, il s'effondra dans la guerre civile et les taïfas.",
+    "category": "Califat dynastique cosmopolite"
+  },
+  {
+    "id": "reino-do-afeganistao",
+    "name": "Royaume d'Afghanistan",
+    "description": "Monarchie pachtoune modernisée sous Amanullah, Nadir Shah et Zahir Shah, neutre pendant la guerre froide et aidée par les États-Unis et l'URSS. La constitution de 1964 créa un parlement et des élections limitées, mais tribus, clergé et élite de Kaboul restèrent puissants jusqu'au coup d'État de Daoud en 1973.",
+    "category": "Monarchie tribale modernisatrice"
   }
 ]

@@ -5361,5 +5361,74 @@
       "catholic",
       "protestant"
     ]
+  },
+  {
+    "id": "ira-sassanida",
+    "name": "Irã Sassânida",
+    "category": "Monarquia imperial zoroastriana",
+    "description": "Império persa fundado por Ardashir I em 224, rival de Roma e Bizâncio, governado pelo Rei dos Reis com a nobreza fundiária e um clero zoroastriano poderoso. Burocracia centralizada, castas, comércio na Rota da Seda e perseguição a cristãos e maniqueístas até a conquista árabe.",
+    "flagPath": "/countries/flags/ira-sassanida.png",
+    "historical": true,
+    "period": "224–651",
+    "vector": null,
+    "flagKind": "reconstructed-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Derafsh_Kaviani_flag_of_the_late_Sassanid_Empire.svg",
+    "flagNote": "Derafsh Kaviani, estandarte atribuído ao fim do Império Sassânida, usado como referência visual.",
+    "religions": [
+      "other", "islam"
+    ]
+  },
+  {
+    "id": "imperio-safavida",
+    "name": "Império Safávida",
+    "category": "Monarquia imperial xiita",
+    "description": "Dinastia fundada por Ismail I que unificou a Pérsia e impôs o xiismo duodecimano como religião de Estado. Os xás governavam com poder absoluto, apoiados no clero e numa burocracia persa, com apogeu sob Abbas I, capital em Isfahan e comércio de seda.",
+    "flagPath": "/countries/flags/imperio-safavida.png",
+    "historical": true,
+    "period": "1501–1736",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Safavid_Flag.svg",
+    "flagNote": "Bandeira atribuída aos safávidas (leão e sol), usada como referência visual; não havia bandeira nacional no sentido moderno.",
+    "religions": [
+      "islam"
+    ]
+  },
+  {
+    "id": "califado-de-cordoba",
+    "name": "Califado de Córdoba",
+    "category": "Califado cosmopolita-dinástico",
+    "description": "Estado omíada de Al-Andalus proclamado por Abderramão III em 929, com Córdoba como metrópole de ciência, comércio e tolerância relativa a cristãos e judeus. Governado por califas e pelo vizir Almançor, com exército de mercenários, ruiu em guerra civil e nas taifas.",
+    "flagPath": "/countries/flags/califado-de-cordoba.jpg",
+    "historical": true,
+    "period": "929–1031",
+    "vector": null,
+    "flagKind": "historical-banner",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Abd_al-Rahman_III_of_Cordoba.jpg",
+    "flagNote": "Estandarte atribuído a Abderramão III de Córdoba; não havia bandeira nacional no sentido moderno.",
+    "religions": [
+      "islam",
+      "only"
+    ]
+  },
+  {
+    "id": "reino-do-afeganistao",
+    "name": "Reino do Afeganistão",
+    "category": "Monarquia tribal modernizadora",
+    "description": "Monarquia pashtun modernizada por Amanullah, Nadir Xá e Zahir Xá, neutra na Guerra Fria e ajudada por EUA e URSS. A constituição de 1964 criou parlamento e eleições limitadas, mas tribos, clero e elite de Cabul seguiram fortes até o golpe de Daoud, em 1973.",
+    "flagPath": "/countries/flags/reino-do-afeganistao.png",
+    "historical": true,
+    "period": "1926–1973",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Afghanistan_(1931%E2%80%931973).svg",
+    "flagNote": "Bandeira usada entre 1931 e 1973 (domínio público).",
+    "religions": [
+      "islam"
+    ]
   }
 ]

@@ -5812,5 +5812,73 @@
       "moral": 17.2,
       "tecnologia": 53.4
     }
+  },
+  {
+    "countryId": "ira-sassanida",
+    "vector": {
+      "estrutura": 24.4,
+      "representacao": 9.0,
+      "poder": 80.5,
+      "imigracao": 56.3,
+      "diplomacia": 79.0,
+      "intervencao": 11.4,
+      "economia": 55.5,
+      "controle": 73.0,
+      "comercio": 64.9,
+      "religiao": 5.7,
+      "moral": 8.9,
+      "tecnologia": 53.6
+    }
+  },
+  {
+    "countryId": "imperio-safavida",
+    "vector": {
+      "estrutura": 22.3,
+      "representacao": 5.5,
+      "poder": 83.8,
+      "imigracao": 61.0,
+      "diplomacia": 81.4,
+      "intervencao": 15.0,
+      "economia": 54.2,
+      "controle": 70.7,
+      "comercio": 43.1,
+      "religiao": 1.0,
+      "moral": 7.7,
+      "tecnologia": 52.4
+    }
+  },
+  {
+    "countryId": "califado-de-cordoba",
+    "vector": {
+      "estrutura": 27.0,
+      "representacao": 13.8,
+      "poder": 74.3,
+      "imigracao": 52.9,
+      "diplomacia": 68.3,
+      "intervencao": 22.1,
+      "economia": 43.7,
+      "controle": 52.1,
+      "comercio": 37.7,
+      "religiao": 10.3,
+      "moral": 14.6,
+      "tecnologia": 59.4
+    }
+  },
+  {
+    "countryId": "reino-do-afeganistao",
+    "vector": {
+      "estrutura": 29.2,
+      "representacao": 28.1,
+      "poder": 72.1,
+      "imigracao": 52.9,
+      "diplomacia": 41.4,
+      "intervencao": 58.6,
+      "economia": 56.6,
+      "controle": 79.0,
+      "comercio": 65.7,
+      "religiao": 27.0,
+      "moral": 18.2,
+      "tecnologia": 57.0
+    }
   }
 ]

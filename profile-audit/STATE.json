@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-02T14:07:37Z",
+  "lastUpdated": "2026-12-02T14:24:38Z",
   "personality": {
     "totalProfiles": 743,
     "pending": [],
@@ -1059,7 +1059,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 342,
+    "totalProfiles": 346,
     "pending": [],
     "done": [
       "brasil",
@@ -1403,7 +1403,11 @@
       "patagonia-argentina",
       "guiana-francesa",
       "guatemala",
-      "honduras"
+      "honduras",
+      "ira-sassanida",
+      "imperio-safavida",
+      "califado-de-cordoba",
+      "reino-do-afeganistao"
     ]
   },
   "totalProfiles": 1206,
