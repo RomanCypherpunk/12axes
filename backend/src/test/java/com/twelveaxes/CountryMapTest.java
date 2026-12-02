@@ -47,7 +47,17 @@ class CountryMapTest {
         }
         // So paises atuais: sem experiencias historicas nem regioes.
         assertThat(ids).contains("brasil", "estados-unidos", "argentina")
-                .doesNotContain("uniao-sovietica-urss", "sicilia");
+                .doesNotContain("uniao-sovietica-urss");
+        // Subregioes vem na lista, marcadas, com o pais a que pertencem.
+        JsonNode sicily = null;
+        for (JsonNode country : objectMapper.readTree(body)) {
+            if (country.get("countryId").asText().equals("sicilia")) {
+                sicily = country;
+            }
+        }
+        assertThat(sicily).isNotNull();
+        assertThat(sicily.get("region").asBoolean()).isTrue();
+        assertThat(sicily.get("parentId").asText()).isEqualTo("italia");
     }
 
     @Test

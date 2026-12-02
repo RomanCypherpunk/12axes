@@ -60,9 +60,29 @@ export async function loadAllRegions<T extends { countryId: string; compatibilit
 }
 
 /**
- * Os 5 do ranking de uma região. A religião escolhida (`inTop`) só vale no Mundo: dentro de um continente ela poderia
- * deixar quase nenhum país (o Oriente Médio para um católico, por exemplo). `ranked` vem de rankRegion.
+ * Quem disputa o top de uma região: os países com contorno nela e as subregiões (Texas, Catalunha...), que não têm contorno
+ * e entram pelo país a que pertencem (no Mundo, todas). Do mais ao menos compatível.
  */
-export function topFive<T extends { inTop: boolean }>(world: boolean, ranked: T[]): T[] {
-  return (world ? ranked.filter((country) => country.inTop) : ranked).slice(0, 5);
+export function topCandidates<T extends { countryId: string; compatibility: number; region: boolean; parentId: string | null }>(
+  map: MapData,
+  scores: Map<string, T>
+): T[] {
+  const drawn = new Set(map.shapes.map((shape) => shape.id));
+  return [...scores.values()]
+    .filter((score) => (score.region ? map.cropped || (score.parentId !== null && drawn.has(score.parentId)) : drawn.has(score.countryId)))
+    .sort((a, b) => b.compatibility - a.compatibility);
+}
+
+/**
+ * Os 5 do ranking de uma região. A religião escolhida (`inTop`) só vale no Mundo: dentro de um continente ela poderia
+ * deixar quase nenhum país (o Oriente Médio para um católico, por exemplo). `candidates` vem de topCandidates.
+ */
+export function topFive<T extends { inTop: boolean }>(world: boolean, candidates: T[]): T[] {
+  return (world ? candidates.filter((country) => country.inTop) : candidates).slice(0, 5);
+}
+
+/** "Massachusetts (Estados Unidos)" vira { main: "Massachusetts", sub: "Estados Unidos" }, para sair em duas linhas. */
+export function splitName(country: { name: string; region: boolean }): { main: string; sub: string | null } {
+  const match = country.region ? /^(.*?)\s*\(([^()]+)\)$/.exec(country.name) : null;
+  return match ? { main: match[1], sub: match[2] } : { main: country.name, sub: null };
 }

@@ -97,13 +97,25 @@ public class CountryMatcherService {
     // A religiao escolhida so decide quem pode aparecer no top; sem escolha, todos podem, inclusive os exclusivos.
     public List<CountryScore> scoreAll(List<AxisResult> axisResults, String lang, String religion) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
-        return dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
-                .filter(country -> !country.historical() && !country.region())
+        List<Country> current = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
+                .filter(country -> !country.historical())
+                .toList();
+        // Subregioes se chamam "Texas (Estados Unidos)": o pais entre parenteses, quando existe no catalogo, e o pai.
+        Map<String, String> idByName = new java.util.HashMap<>();
+        current.stream().filter(country -> !country.region()).forEach(country -> idByName.put(country.name(), country.id()));
+        return current.stream()
                 .map(country -> new CountryScore(country.id(), country.name(), country.category(), country.flagPath(),
                         toCandidate(country, userVector).compatibility(),
-                        religion == null || ReligionFilter.allows(country.religions(), religion)))
+                        religion == null || ReligionFilter.allows(country.religions(), religion),
+                        country.region(),
+                        country.region() ? idByName.get(parentName(country.name())) : null))
                 .sorted(Comparator.comparingDouble(CountryScore::compatibility).reversed())
                 .toList();
+    }
+
+    private static String parentName(String name) {
+        int open = name.lastIndexOf('(');
+        return open >= 0 && name.endsWith(")") ? name.substring(open + 1, name.length() - 1).trim() : "";
     }
 
     private List<CountryMatch> rankAll(List<AxisResult> axisResults, String lang, String religion) {
