@@ -1932,3 +1932,8 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-map.is-world .e-rank{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
 .e-map.is-world .e-rk.is-best{grid-column:1/-1}
 @media (max-width:760px){.e-map.is-world .e-rank{grid-template-columns:minmax(0,1fr)}}
+
+.e-map .e-rk-i b{white-space:normal;overflow:visible;line-height:1.25}
+/* Subregião (Flórida, Estados Unidos): o nome e o país embaixo, menor. */
+.e-match h3 .e-match-sub{display:block;margin-top:2px;font:500 clamp(19px,2.1vw,25px)/1.15 var(--font-display);letter-spacing:-.02em;color:var(--texto-suave)}
+.e-dim-row .e-dim-sub{display:block;font:500 12px var(--font-body);color:var(--texto-suave);margin-top:1px}

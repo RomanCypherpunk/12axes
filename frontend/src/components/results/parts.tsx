@@ -8,6 +8,9 @@ interface MatchHeroProps {
   visual: ReactNode;
   compatibility: number;
   name: string;
+  /** Nome de exibição quando difere de `name` (subregião: o nome sem o país) e o país embaixo, menor. */
+  title?: string;
+  titleSub?: string | null;
   tags: string[];
   description: string;
   /** Miniatura opcional exibida antes da etiqueta "Mais compatível" (ex.: bandeira do país). */
@@ -19,7 +22,7 @@ interface MatchHeroProps {
 }
 
 // Card do item mais compatível de um catálogo (país ou personalidade).
-export function MatchHero({ visual, compatibility, name, tags, description, kickerPrefix, note, className }: MatchHeroProps) {
+export function MatchHero({ visual, compatibility, name, title, titleSub, tags, description, kickerPrefix, note, className }: MatchHeroProps) {
   const caption = tags.join(' · ');
 
   return (
@@ -33,7 +36,10 @@ export function MatchHero({ visual, compatibility, name, tags, description, kick
               {Math.round(compatibility)}% {t.matchWord}
             </span>
           </div>
-          <h3>{name}</h3>
+          <h3>
+            {title ?? name}
+            {titleSub && <small className="e-match-sub">{titleSub}</small>}
+          </h3>
           {caption && <p>{caption}</p>}
         </div>
         <Ring pct={compatibility} size={104} stroke={6} />
@@ -54,6 +60,8 @@ export interface DimItem {
   visual: ReactNode;
   label: string;
   name: string;
+  /** Subregião: o país dela, em uma segunda linha menor. */
+  sub?: string | null;
   caption: string;
   compatibility: number;
   infoLabel?: string;
@@ -66,6 +74,8 @@ interface DimRowProps {
   visual: ReactNode;
   label: string;
   name: string;
+  /** Subregião: o país dela, em uma segunda linha menor. */
+  nameSub?: string | null;
   /** Linha extra abaixo do nome. */
   note?: ReactNode;
   /** Coluna da direita (a porcentagem ou uma ação). */
@@ -75,13 +85,14 @@ interface DimRowProps {
 }
 
 /** Linha de perfil (miniatura, tipo, nome e valor à direita), também usada em /compare. */
-export function DimRow({ open, visual, label, name, note, children, style }: DimRowProps) {
+export function DimRow({ open, visual, label, name, nameSub, note, children, style }: DimRowProps) {
   return (
     <li {...(open ? { ...clickableProps(open.label, open.onOpen), className: 'e-dim-row e-clickable' } : { className: 'e-dim-row' })} style={style}>
       {visual}
       <div>
         <span className="e-dim">{label}</span>
         <strong>{name}</strong>
+        {nameSub && <small className="e-dim-sub">{nameSub}</small>}
         {note}
       </div>
       <span className="e-pctc">{children}</span>
@@ -104,6 +115,7 @@ export function DimList({ items, hideTitle = false, hideValue = false }: { items
             visual={item.visual}
             label={item.label}
             name={item.name}
+            nameSub={item.sub}
           >
             {hideValue ? null : <CountUpValue value={item.compatibility} decimals={0} />}
           </DimRow>

@@ -1,6 +1,7 @@
 import { LANG, t } from '../i18n';
 import type { CountryDimensionMatch, CountryMatch, QuizResult } from '../types/quiz';
 import { resolveCountryFlagSrc } from './countryFlags';
+import { splitName } from './countryMapData';
 import { resolveIdeologyColor } from './ideologyColors';
 import type { Religion } from './religion';
 import { buildShareFooter, buildShareHeader, buildShareIdentity } from './shareCard';
@@ -21,7 +22,7 @@ import { shortResultUrl } from './shortLinks';
 
 /**
  * Cartão de compartilhamento da seção "Países próximos" — stories 1080x1920 (peças em sectionShareParts).
- * Os nomes de países mais longos do catálogo têm até 47 caracteres ("Sacro Império Romano-Germânico (Primeiro Reich)").
+ * Os nomes de países mais longos do catálogo têm até 31 caracteres ("Coreia do Sul de Park Chung Hee").
  */
 
 /** A bandeira do destaque: moldura 3:2 igual para as duas, cortada para preencher (como na página de resultado). */
@@ -51,7 +52,8 @@ function dimensionRow(item: CountryDimensionMatch, color: Palette): HTMLElement 
   return dimensionLine(
     {
       label: t.dimensionLabels[item.dimension],
-      name: item.match.name,
+      name: splitName({ name: item.match.name, region: !item.match.historical }).main,
+      sub: splitName({ name: item.match.name, region: !item.match.historical }).sub,
       pct: item.match.compatibility,
       visual: flagSmall(item.match, color),
       visualWidth: 88,
@@ -67,7 +69,18 @@ export function buildCountriesShareCard(result: QuizResult, religion: Religion |
 
   const features = el('div', { display: 'flex', gap: '24px' });
   const feature = (label: string, match: CountryMatch) =>
-    featureBox({ label, name: match.name, pct: match.compatibility, visual: flagFrame(match), nameHeight: 99, nameMax: 44 }, color);
+    featureBox(
+      {
+        label,
+        name: splitName({ name: match.name, region: !match.historical }).main,
+        sub: splitName({ name: match.name, region: !match.historical }).sub,
+        pct: match.compatibility,
+        visual: flagFrame(match),
+        nameHeight: 99,
+        nameMax: 44
+      },
+      color
+    );
   features.append(feature(t.countryCurrentTab, result.topCountryMatch), feature(t.countryHistoricalTab, result.topHistoricalCountryMatch));
 
   target.append(

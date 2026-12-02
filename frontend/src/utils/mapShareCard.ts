@@ -3,7 +3,7 @@ import { fetchCountriesMap, type CountryScore } from '../services/quizApi';
 import type { QuizResult } from '../types/quiz';
 import { resolveCountryFlagSrc } from './countryFlags';
 import { mapShades } from './countryMap';
-import { loadMap, rankRegion, topFive, type MapData, type MapRegion } from './countryMapData';
+import { loadMap, rankRegion, splitName, topCandidates, topFive, type MapData, type MapRegion } from './countryMapData';
 import { mapSvg } from './countryMapSvg';
 import { resolveIdeologyColor } from './ideologyColors';
 import type { Religion } from './religion';
@@ -97,11 +97,14 @@ function hero(country: CountryScore, color: Palette): HTMLElement {
   });
   const middle = el('div', { flex: '1 1 0', minWidth: '0' });
   const label = t.mapLegendMore.toLocaleUpperCase(LANG);
-  const size = fitBlock(country.name, {
+  const { main, sub } = splitName(country);
+  // Subregião: o nome em uma linha só e o país embaixo, menor, como no cartão do resultado.
+  const nameHeight = sub ? 64 : HERO_NAME_HEIGHT;
+  const size = fitBlock(main, {
     weight: 700,
     family: SHARE_FONT_DISPLAY,
     width: HERO_NAME_WIDTH * SAFETY,
-    height: HERO_NAME_HEIGHT,
+    height: nameHeight,
     lineHeight: 1.1,
     max: 56,
     min: 24,
@@ -111,7 +114,7 @@ function hero(country: CountryScore, color: Palette): HTMLElement {
     text({ fontWeight: '600', fontSize: '21px', letterSpacing: '0.14em', lineHeight: '1.2', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', color: rgba(color.base, 0.8) }, label),
     el('div', {
       marginTop: '6px',
-      maxHeight: `${HERO_NAME_HEIGHT}px`,
+      maxHeight: `${nameHeight}px`,
       overflow: 'hidden',
       overflowWrap: 'break-word',
       fontFamily: SHARE_FONT_DISPLAY,
@@ -120,7 +123,10 @@ function hero(country: CountryScore, color: Palette): HTMLElement {
       lineHeight: '1.1',
       letterSpacing: '-0.02em',
       color: color.base
-    }, country.name)
+    }, main),
+    ...(sub
+      ? [text({ marginTop: '6px', fontWeight: '500', fontSize: '26px', lineHeight: '1.2', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', color: rgba(color.base, 0.8) }, sub)]
+      : [])
   );
   const pct = el('div', {
     flex: 'none',
@@ -141,13 +147,37 @@ function hero(country: CountryScore, color: Palette): HTMLElement {
   return wrap;
 }
 
+/** O nome de uma linha do ranking: numa subregião, o nome em cima e o país embaixo, menor. */
+function rowName(main: string, sub: string | null, size: number, nameHeight: number): HTMLElement {
+  const wrap = el('div', { flex: 'none', width: `${ROW_NAME_WIDTH}px`, overflow: 'hidden' });
+  wrap.append(
+    el('div', {
+      maxHeight: `${nameHeight}px`,
+      overflow: 'hidden',
+      overflowWrap: 'break-word',
+      fontFamily: SHARE_FONT_DISPLAY,
+      fontWeight: '600',
+      fontSize: `${size}px`,
+      lineHeight: '1.12',
+      letterSpacing: '-0.02em',
+      color: INK
+    }, main)
+  );
+  if (sub) {
+    wrap.append(text({ marginTop: '2px', fontWeight: '500', fontSize: '19px', lineHeight: '1.2', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', color: '#8A877D' }, sub));
+  }
+  return wrap;
+}
+
 function row(country: CountryScore, position: number, color: Palette): HTMLElement {
   const line = el('div', { display: 'flex', alignItems: 'center', gap: `${ROW_GAP}px`, height: `${ROW_HEIGHT}px`, padding: `0 ${ROW_PAD}px` });
-  const size = fitBlock(country.name, {
+  const { main, sub } = splitName(country);
+  const nameHeight = sub ? 38 : ROW_HEIGHT - 6;
+  const size = fitBlock(main, {
     weight: 600,
     family: SHARE_FONT_DISPLAY,
     width: ROW_NAME_WIDTH * SAFETY,
-    height: ROW_HEIGHT - 6,
+    height: nameHeight,
     lineHeight: 1.12,
     max: 32,
     min: 17,
@@ -158,19 +188,7 @@ function row(country: CountryScore, position: number, color: Palette): HTMLEleme
   line.append(
     text({ flex: 'none', width: `${ROW_NUMBER_WIDTH}px`, fontWeight: '600', fontSize: '24px', color: '#9A9684' }, String(position).padStart(2, '0')),
     flag(country, ROW_FLAG_WIDTH, 56, { border: `${BOX_BORDER}px solid #E8E3D3` }),
-    el('div', {
-      flex: 'none',
-      width: `${ROW_NAME_WIDTH}px`,
-      maxHeight: `${ROW_HEIGHT}px`,
-      overflow: 'hidden',
-      overflowWrap: 'break-word',
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '600',
-      fontSize: `${size}px`,
-      lineHeight: '1.12',
-      letterSpacing: '-0.02em',
-      color: INK
-    }, country.name),
+    rowName(main, sub, size, nameHeight),
     bar,
     el('div', {
       flex: 'none',
@@ -199,7 +217,7 @@ export function buildMapShareCard(
   target.style.gap = '16px';
 
   const ranked = rankRegion(map, scores);
-  const [best, ...others] = topFive(region === 'world', ranked);
+  const [best, ...others] = topFive(region === 'world', topCandidates(map, scores));
 
   const list = box({ flex: 'none', display: 'flex', flexDirection: 'column', padding: `28px ${BOX_PADDING}px` }, true);
   if (best) list.append(hero(best, color));
@@ -238,7 +256,7 @@ export async function createMapSharePng(result: QuizResult, region: MapRegion, r
 /** Gera o PNG da região aberta, baixa e abre a folha de compartilhamento do aparelho (quando existe). */
 export async function exportMapShare(result: QuizResult, region: MapRegion, religion: Religion | null): Promise<void> {
   const { map, scores } = await loadData(result, region, religion);
-  const [best] = topFive(region === 'world', rankRegion(map, scores));
+  const [best] = topFive(region === 'world', topCandidates(map, scores));
   const dataUrl = await renderSectionPng(() => buildMapShareCard(result, region, map, scores, religion));
   await downloadAndShare(dataUrl, {
     filePrefix: t.shareMapFilePrefix,

@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisResult, CountryDimensionMatch, CountryMatch, ProfileDimension } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
+import { splitName } from '../../utils/countryMapData';
 import { SafeImg } from '../editorial/primitives';
 import { ProfileSheet } from './ProfileSheet';
 import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from './parts';
@@ -36,6 +37,8 @@ export function CountryHero({ match }: { match: CountryMatch }) {
       visual={<SafeImg className="e-flagbig" src={resolveCountryFlagSrc(match.flagPath)} alt={flagAlt(match)} fallback={t.flagUnavailable} />}
       compatibility={match.compatibility}
       name={match.name}
+      title={splitName({ name: match.name, region: !match.historical }).main}
+      titleSub={splitName({ name: match.name, region: !match.historical }).sub}
       tags={[match.category, match.historical ? match.period : ''].filter(Boolean)}
       description={match.description}
     />
@@ -47,7 +50,8 @@ export function countryDimItems(dimensions: CountryDimensionMatch[], onInfo?: (m
     key: dimension,
     visual: <SafeImg className="e-flagimg" src={resolveCountryFlagSrc(match.flagPath)} alt={flagAlt(match)} fallback={t.flagUnavailable} />,
     label: t.dimensionLabels[dimension],
-    name: match.name,
+    name: splitName({ name: match.name, region: !match.historical }).main,
+    sub: splitName({ name: match.name, region: !match.historical }).sub,
     caption: caption(match),
     compatibility: match.compatibility,
     infoLabel: t.personalityInfoAria(match.name),

@@ -4,7 +4,7 @@ import { fetchCountriesMap, type CountryScore } from '../../services/quizApi';
 import type { AxisResult } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { mapLevel, mapShades } from '../../utils/countryMap';
-import { loadMap, MAP_REGIONS, rankRegion, topFive, type MapData, type MapRegion, type MapShape } from '../../utils/countryMapData';
+import { loadMap, MAP_REGIONS, rankRegion, splitName, topCandidates, topFive, type MapData, type MapRegion, type MapShape } from '../../utils/countryMapData';
 import type { IdeologyColor } from '../../utils/ideologyColors';
 import { SafeImg } from '../editorial/primitives';
 import { Tabs } from './parts';
@@ -65,7 +65,7 @@ export function CountryMapSection({ results, color, religion = null, onRegionCha
   const strongest = ranked[0];
   const worst = ranked[ranked.length - 1];
   // No Mundo, com religião escolhida, o top e a frase só trazem países que ela permite.
-  const top = topFive(region === 'world', ranked);
+  const top = topFive(region === 'world', topCandidates(map, scores));
   const best = top[0];
   const shades = mapShades(color.base, color.bg);
   const label = (shape: MapShape) => {
@@ -73,7 +73,7 @@ export function CountryMapSection({ results, color, religion = null, onRegionCha
     return score ? `${score.name}: ${Math.round(score.compatibility)}%` : `${territoryName(shape)}: ${t.mapNoProfile}`;
   };
   // Sem nada escolhido, o contorno fica no país mais compatível da região.
-  const picked = map.shapes.find((shape) => (selected ? shape.name === selected : shape.id === best?.countryId));
+  const picked = map.shapes.find((shape) => (selected ? shape.name === selected : shape.id === top.find((country) => !country.region)?.countryId));
   // O contornado vai por último para o traço não ficar embaixo dos vizinhos.
   const shapes = [...map.shapes].sort((a, b) => Number(a === picked) - Number(b === picked));
 
@@ -138,7 +138,8 @@ export function CountryMapSection({ results, color, religion = null, onRegionCha
                 <span className="e-rk-n">{String(index + 1).padStart(2, '0')}</span>
                 <SafeImg className="e-rk-flag" src={resolveCountryFlagSrc(country.flagPath)} alt="" fallback="" />
                 <div className="e-rk-i">
-                  <b>{country.name}</b>
+                  <b>{splitName(country).main}</b>
+                  {splitName(country).sub && <small>{splitName(country).sub}</small>}
                   <div className="e-bar">
                     <i style={{ width: `${Math.max(0, Math.min(100, country.compatibility))}%` }} />
                   </div>

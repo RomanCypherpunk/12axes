@@ -2,7 +2,7 @@ import { t } from '../../i18n';
 import type { CountryScore } from '../../services/quizApi';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { mapShades } from '../../utils/countryMap';
-import { topFive, type MapRegionData } from '../../utils/countryMapData';
+import { splitName, topCandidates, topFive, type MapRegionData } from '../../utils/countryMapData';
 import { mapSvg } from '../../utils/countryMapSvg';
 import type { IdeologyColor } from '../../utils/ideologyColors';
 import { Img, PageHeader, SectionHead } from './pdfParts';
@@ -11,7 +11,7 @@ const PER_PAGE = 2;
 
 function RegionBlock({ data, color }: { data: MapRegionData<CountryScore>; color: IdeologyColor }) {
   const shades = mapShades(color.base, color.bg);
-  const top = topFive(data.region === 'world', data.ranked);
+  const top = topFive(data.region === 'world', topCandidates(data.map, data.scores));
   const best = top[0];
   return (
     <article className="rm">
@@ -42,7 +42,8 @@ function RegionBlock({ data, color }: { data: MapRegionData<CountryScore>; color
               <span className="rm-n">{String(index + 1).padStart(2, '0')}</span>
               <Img className="rm-flag" src={resolveCountryFlagSrc(country.flagPath)} name={country.name} />
               <div>
-                <b>{country.name}</b>
+                <b>{splitName(country).main}</b>
+                {splitName(country).sub && <small>{splitName(country).sub}</small>}
                 <div className="bar">
                   <i style={{ width: `${Math.max(0, Math.min(100, country.compatibility))}%` }} />
                 </div>

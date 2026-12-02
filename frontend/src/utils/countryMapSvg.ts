@@ -1,7 +1,7 @@
 // O desenho de uma região como texto SVG, para o cartão de compartilhamento e o PDF.
 import type { CountryScore } from '../services/quizApi';
 import { mapLevel } from './countryMap';
-import { topFive, type MapData } from './countryMapData';
+import { topCandidates, topFive, type MapData } from './countryMapData';
 import { SHARE_COLORS } from './shareCard';
 
 const INK = SHARE_COLORS.tinta;
@@ -23,7 +23,8 @@ function tightViewBox(map: MapData): string {
 /** O desenho da região: cada país no tom do seu lugar entre o menos e o mais compatível dela, o primeiro contornado. */
 export function mapSvg(map: MapData, scores: Map<string, CountryScore>, ranked: CountryScore[], shades: string[]): string {
   // O contorno vai no primeiro do top; os tons consideram todos os países pintados.
-  const [best] = topFive(Boolean(map.cropped), ranked);
+  // Uma subregião no topo não tem contorno: o contorno vai para o primeiro país do top.
+  const best = topFive(Boolean(map.cropped), topCandidates(map, scores)).find((country) => !country.region);
   const strongest = ranked[0];
   const worst = ranked[ranked.length - 1];
   // O contornado vai por último para o traço não ficar embaixo dos vizinhos.

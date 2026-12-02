@@ -103,10 +103,13 @@ export interface CountryScore {
   compatibility: number;
   /** A religião escolhida permite o país no top; sem permissão ele só aparece pintado no mapa. */
   inTop: boolean;
+  /** Subregião de um país (Texas, Catalunha...): não tem contorno no mapa, só entra no top. */
+  region: boolean;
+  parentId: string | null;
 }
 
-// Cacheado pelo navegador por um dia: `rv` muda quando o formato da resposta muda. 2: bandeira e tipo de regime. 3: `inTop`.
-const COUNTRIES_MAP_VERSION = 3;
+// Cacheado pelo navegador por um dia: `rv` muda quando o formato da resposta muda. 2: bandeira e tipo de regime. 3: `inTop`. 4: subregiões (`region` e `parentId`).
+const COUNTRIES_MAP_VERSION = 4;
 
 export function fetchCountriesMap(leftPercents: number[], religion: string | null = null): Promise<CountryScore[]> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';

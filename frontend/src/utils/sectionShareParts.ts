@@ -170,17 +170,22 @@ interface FeatureSpec {
   /** Altura fixa do nome e o maior tamanho da fonte dele (o menor é 16px). */
   nameHeight: number;
   nameMax: number;
+  /** Subregião: o país dela, numa segunda linha menor embaixo do nome. */
+  sub?: string | null;
 }
 
 /** O destaque (atual ou histórico): título, imagem, porcentagem e o nome numa altura fixa. */
 export function featureBox(spec: FeatureSpec, color: Palette): HTMLElement {
   const wrap = box({ flex: '1 1 0', minWidth: '0', display: 'flex', flexDirection: 'column', padding: '28px 30px' });
   const lineHeight = 1.12;
+  // Com o país embaixo, o nome cabe numa linha só e o bloco mantém a mesma altura total.
+  const SUB_HEIGHT = 42;
+  const mainHeight = spec.sub ? spec.nameHeight - SUB_HEIGHT : spec.nameHeight;
   const nameSize = fitBlock(spec.name, {
     weight: 600,
     family: SHARE_FONT_DISPLAY,
     width: FEATURE_INNER * SAFETY,
-    height: spec.nameHeight,
+    height: mainHeight,
     lineHeight,
     max: spec.nameMax,
     min: 16,
@@ -198,18 +203,40 @@ export function featureBox(spec: FeatureSpec, color: Palette): HTMLElement {
       letterSpacing: '-3px',
       color: color.bg
     }, percentText(spec.pct)),
-    el('div', {
-      marginTop: '12px',
-      // Altura fixa: um nome menor ou de uma linha só não puxa o resto do cartão.
-      height: `${spec.nameHeight}px`,
-      overflow: 'hidden',
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '600',
-      fontSize: `${nameSize}px`,
-      lineHeight: String(lineHeight),
-      letterSpacing: '-0.0227em',
-      overflowWrap: 'break-word'
-    }, spec.name)
+    (() => {
+      const block = el('div', {
+        marginTop: '12px',
+        // Altura fixa: um nome menor ou de uma linha só não puxa o resto do cartão.
+        height: `${spec.nameHeight}px`,
+        overflow: 'hidden'
+      });
+      block.append(
+        el('div', {
+          maxHeight: `${mainHeight}px`,
+          overflow: 'hidden',
+          fontFamily: SHARE_FONT_DISPLAY,
+          fontWeight: '600',
+          fontSize: `${nameSize}px`,
+          lineHeight: String(lineHeight),
+          letterSpacing: '-0.0227em',
+          overflowWrap: 'break-word'
+        }, spec.name)
+      );
+      if (spec.sub) {
+        block.append(el('div', {
+          marginTop: '4px',
+          fontFamily: SHARE_FONT_BODY,
+          fontWeight: '500',
+          fontSize: '30px',
+          lineHeight: '1.2',
+          whiteSpace: 'nowrap',
+          overflow: 'hidden',
+          textOverflow: 'ellipsis',
+          color: rgba(P, 0.7)
+        }, spec.sub));
+      }
+      return block;
+    })()
   );
   return wrap;
 }
@@ -219,6 +246,8 @@ interface DimensionSpec {
   label: string;
   name: string;
   pct: number;
+  /** Subregião: o país dela, numa terceira linha menor. */
+  sub?: string | null;
   /** A bandeira, o retrato ou o logo, com a largura e a altura dele. */
   visual: HTMLElement;
   visualWidth: number;
@@ -230,7 +259,7 @@ export function dimensionLine(spec: DimensionSpec, color: Palette): HTMLElement 
   // A caixa menos o padding, a borda, a imagem, os espaços e a porcentagem.
   const textWidthPx = CONTENT_WIDTH - 68 - BOX_BORDER * 2 - spec.visualWidth - 20 - 20 - 100;
   const nameSize = fitFontSize(spec.name, 500, SHARE_FONT_BODY, textWidthPx * SAFETY, 1, 31, 16, 0);
-  const line = el('div', { display: 'flex', alignItems: 'center', gap: '20px', height: `${Math.max(64, spec.visualHeight)}px` });
+  const line = el('div', { display: 'flex', alignItems: 'center', gap: '20px', height: `${Math.max(spec.sub ? 86 : 64, spec.visualHeight)}px` });
   const text = el('div', { flex: '1 1 0', minWidth: '0' });
   text.append(
     el('div', {
@@ -253,7 +282,19 @@ export function dimensionLine(spec: DimensionSpec, color: Palette): HTMLElement 
       overflow: 'hidden',
       textOverflow: 'ellipsis',
       color: rgba(P, 0.94)
-    }, spec.name)
+    }, spec.name),
+    ...(spec.sub
+      ? [el('div', {
+          fontFamily: SHARE_FONT_BODY,
+          fontWeight: '500',
+          fontSize: '19px',
+          lineHeight: '1.2',
+          whiteSpace: 'nowrap',
+          overflow: 'hidden',
+          textOverflow: 'ellipsis',
+          color: rgba(P, 0.6)
+        }, spec.sub)]
+      : [])
   );
   line.append(
     spec.visual,
