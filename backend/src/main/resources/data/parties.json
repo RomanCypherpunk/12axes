@@ -3243,5 +3243,35 @@
     "religions": [
       "islam"
     ]
+  },
+  {
+    "id": "falange-espanola-de-las-jons",
+    "name": "FE de las JONS",
+    "category": "Partido",
+    "description": "Partido falangista espanhol, herdeiro da Falange de José Antonio Primo de Rivera, refundado após o fim do franquismo. Pequeno e sem representação parlamentar, defende o nacionalismo espanhol, o sindicalismo nacional, o Estado corporativo, o catolicismo e a unidade da Espanha.",
+    "logoPath": "/parties/logos/falange-espanola-de-las-jons.png",
+    "logoSourceName": "FE de las JONS (falange.es)",
+    "logoSourceUrl": "https://falange.es/wp-content/uploads/2026/03/ROJO_VERTICAL-LOGO-FEdelasJONS_LAFALANGE.png",
+    "logoNote": "Logotipo oficial da FE de las JONS (La Falange), do site do partido, em formato quadrado 1:1.",
+    "countryId": "espanha",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "se-acabo-la-fiesta",
+    "name": "Se Acabó la Fiesta (SALF)",
+    "category": "Partido",
+    "description": "Partido populista de direita espanhol, liderado pelo influenciador Alvise Pérez, que elegeu três eurodeputados em 2024, dois dos quais romperam em 2025. Ataca a casta política e a corrupção, defende um Estado menor, mais rigor contra a imigração ilegal e crítica à Agenda 2030.",
+    "logoPath": "/parties/logos/se-acabo-la-fiesta.png",
+    "logoSourceName": "Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Se_Acab%C3%B3_La_Fiesta.png",
+    "logoNote": "Logotipo de Se Acabó la Fiesta via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "espanha",
+    "historical": false,
+    "period": "",
+    "religions": []
   }
 ]

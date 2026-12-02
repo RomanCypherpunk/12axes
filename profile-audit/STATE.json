@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-02T14:24:38Z",
+  "lastUpdated": "2026-12-02T14:54:46Z",
   "personality": {
-    "totalProfiles": 743,
+    "totalProfiles": 745,
     "pending": [],
     "done": [
       "lenin",
@@ -747,7 +747,9 @@
       "kazuo-inamori",
       "adriano-olivetti",
       "robert-owen",
-      "boris-yeltsin"
+      "boris-yeltsin",
+      "balaji-srinivasan",
+      "marc-andreessen"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1412,7 +1414,7 @@
   },
   "totalProfiles": 1206,
   "party": {
-    "totalProfiles": 217,
+    "totalProfiles": 219,
     "pending": [],
     "done": [
       "nsdap",
@@ -1631,7 +1633,9 @@
       "bbb",
       "partij-voor-de-dieren",
       "partido-nacional-bolchevique",
-      "partido-do-movimento-nacionalista"
+      "partido-do-movimento-nacionalista",
+      "falange-espanola-de-las-jons",
+      "se-acabo-la-fiesta"
     ]
   }
 }
