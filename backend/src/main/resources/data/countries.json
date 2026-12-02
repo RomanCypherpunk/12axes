@@ -5277,5 +5277,89 @@
       "catholic",
       "protestant"
     ]
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires (Argentina)",
+    "category": "Região metropolitana liberal-secular",
+    "description": "Capital autônoma da Argentina desde a constituição de 1994, governada pelo PRO desde 2007, hoje por Jorge Macri, em disputa com La Libertad Avanza de Milei. Metrópole rica, secular e liberal nos costumes, com universidades públicas, polícia própria e economia de serviços.",
+    "flagPath": "/countries/flags/buenos-aires.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Bandera_de_la_Ciudad_de_Buenos_Aires.svg",
+    "flagNote": "Bandeira da Cidade de Buenos Aires (Argentina) usada como referência visual da região.",
+    "religions": []
+  },
+  {
+    "id": "patagonia-argentina",
+    "name": "Patagônia (Argentina)",
+    "category": "Região energética-periférica",
+    "description": "Sul da Argentina, com Neuquén, Río Negro, Chubut, Santa Cruz e Terra do Fogo, de baixa densidade e economia de petróleo, gás (Vaca Muerta), pesca, ovinos e turismo. Governada por partidos provinciais, peronistas e liberais, tem tradição federalista e disputas por terras mapuche.",
+    "flagPath": "/countries/flags/patagonia-argentina.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Patagonia.svg",
+    "flagNote": "Bandeira não oficial da Patagônia usada como referência visual da região.",
+    "religions": []
+  },
+  {
+    "id": "guiana-francesa",
+    "name": "Guiana Francesa (França)",
+    "category": "Região ultramarina dependente",
+    "description": "Território ultramarino da França na América do Sul, com cidadania francesa e europeia, centro espacial de Kourou, garimpo de ouro e floresta amazônica. Tem desemprego e pobreza altos, imigração intensa, dependência de Paris e debates sobre autonomia.",
+    "flagPath": "/countries/flags/guiana-francesa.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_French_Guiana.svg",
+    "flagNote": "Bandeira usada como referência visual da região (bandeira guianense, não oficial).",
+    "religions": []
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "category": "República presidencialista oligárquica",
+    "description": "República centro-americana de maioria maia e mestiça, governada desde 2024 por Bernardo Arévalo, eleito com agenda anticorrupção e alvo de tentativas judiciais de impedi-lo. Estado fraco, desigualdade, gangues, remessas e forte peso das Igrejas católica e evangélica.",
+    "flagPath": "/countries/flags/guatemala.png",
+    "historical": false,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg",
+    "flagNote": "Bandeira oficial usada como referência visual.",
+    "religions": [
+      "catholic",
+      "protestant"
+    ]
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "category": "República presidencialista instável",
+    "description": "República centro-americana entre as mais pobres da região, com remessas, maquilas e café na economia. Teve o golpe de 2009, longo domínio do Partido Nacional, o governo de esquerda de Xiomara Castro (2022–2026) e estado de exceção contra gangues; hoje governa Nasry Asfura.",
+    "flagPath": "/countries/flags/honduras.png",
+    "historical": false,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Honduras.svg",
+    "flagNote": "Bandeira oficial usada como referência visual.",
+    "religions": [
+      "catholic",
+      "protestant"
+    ]
   }
 ]

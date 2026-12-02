@@ -2020,5 +2020,35 @@
     "name": "Santa Cruz (Bolivia)",
     "description": "El departamento más poblado y rico de Bolivia, motor del agronegocio (soja, ganado) y del gas. Lidera desde 2008 el movimiento autonomista frente al gobierno de La Paz, con élites empresariales locales, un comité cívico influyente y fuerte conservadurismo regional.",
     "category": "Región agroexportadora y autonomista"
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires (Argentina)",
+    "description": "Capital autónoma de Argentina desde la constitución de 1994, gobernada por el PRO desde 2007, hoy por Jorge Macri, en disputa con La Libertad Avanza de Milei. Metrópoli rica y secular, liberal en lo social, con universidades públicas, policía propia y una economía de servicios.",
+    "category": "Región metropolitana liberal y secular"
+  },
+  {
+    "id": "patagonia-argentina",
+    "name": "Patagonia (Argentina)",
+    "description": "Sur de Argentina, con Neuquén, Río Negro, Chubut, Santa Cruz y Tierra del Fuego, de baja densidad y basada en petróleo, gas (Vaca Muerta), pesca, ovinos y turismo. Gobernada por partidos provinciales, peronistas y liberales, con tradición federalista y disputas por tierras mapuche.",
+    "category": "Región energética periférica"
+  },
+  {
+    "id": "guiana-francesa",
+    "name": "Guayana Francesa (Francia)",
+    "description": "Territorio de ultramar francés en Sudamérica, con ciudadanía francesa y europea, el centro espacial de Kourou, minería de oro y selva amazónica. Tiene alto desempleo y pobreza, inmigración intensa, dependencia de París y debates sobre la autonomía.",
+    "category": "Región ultramarina dependiente"
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "description": "República centroamericana de mayoría maya y mestiza, gobernada desde 2024 por Bernardo Arévalo, elegido con una agenda anticorrupción y blanco de intentos judiciales de impedírselo. Estado débil, desigualdad, pandillas, remesas y fuerte peso de las Iglesias católica y evangélica.",
+    "category": "República presidencial oligárquica"
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "description": "República centroamericana entre las más pobres de la región, con remesas, maquilas y café en su economía. Tuvo el golpe de 2009, un largo dominio del Partido Nacional, el gobierno de izquierda de Xiomara Castro (2022–2026) y un estado de excepción contra las pandillas; hoy gobierna Nasry Asfura.",
+    "category": "República presidencialista inestable"
   }
 ]

@@ -5727,5 +5727,90 @@
       "moral": 17.0,
       "tecnologia": 64.1
     }
+  },
+  {
+    "countryId": "buenos-aires",
+    "vector": {
+      "estrutura": 61.7,
+      "representacao": 81.1,
+      "poder": 50.8,
+      "imigracao": 41.2,
+      "diplomacia": 28.8,
+      "intervencao": 57.7,
+      "economia": 40.1,
+      "controle": 29.5,
+      "comercio": 30.6,
+      "religiao": 66.0,
+      "moral": 61.0,
+      "tecnologia": 77.2
+    }
+  },
+  {
+    "countryId": "patagonia-argentina",
+    "vector": {
+      "estrutura": 61.7,
+      "representacao": 84.7,
+      "poder": 44.9,
+      "imigracao": 68.3,
+      "diplomacia": 41.0,
+      "intervencao": 50.7,
+      "economia": 57.8,
+      "controle": 67.1,
+      "comercio": 65.7,
+      "religiao": 61.5,
+      "moral": 43.2,
+      "tecnologia": 65.3
+    }
+  },
+  {
+    "countryId": "guiana-francesa",
+    "vector": {
+      "estrutura": 40.2,
+      "representacao": 83.5,
+      "poder": 60.3,
+      "imigracao": 54.0,
+      "diplomacia": 48.1,
+      "intervencao": 37.6,
+      "economia": 73.9,
+      "controle": 71.0,
+      "comercio": 72.9,
+      "religiao": 52.0,
+      "moral": 46.8,
+      "tecnologia": 45.2
+    }
+  },
+  {
+    "countryId": "guatemala",
+    "vector": {
+      "estrutura": 26.0,
+      "representacao": 83.5,
+      "poder": 55.6,
+      "imigracao": 52.7,
+      "diplomacia": 32.6,
+      "intervencao": 62.6,
+      "economia": 28.0,
+      "controle": 27.8,
+      "comercio": 14.9,
+      "religiao": 12.9,
+      "moral": 10.1,
+      "tecnologia": 48.7
+    }
+  },
+  {
+    "countryId": "honduras",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 54.9,
+      "poder": 72.2,
+      "imigracao": 50.3,
+      "diplomacia": 38.6,
+      "intervencao": 50.7,
+      "economia": 29.1,
+      "controle": 32.5,
+      "comercio": 20.8,
+      "religiao": 23.6,
+      "moral": 17.2,
+      "tecnologia": 53.4
+    }
   }
 ]

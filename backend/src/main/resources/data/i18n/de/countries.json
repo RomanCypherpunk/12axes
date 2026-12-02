@@ -2020,5 +2020,35 @@
     "name": "Santa Cruz (Bolivien)",
     "description": "Das bevölkerungsreichste und reichste Departamento Boliviens, Motor von Agrarwirtschaft (Soja, Rinder) und Gas. Führt seit 2008 die Autonomiebewegung gegen die Regierung in La Paz an, mit lokalen Wirtschaftseliten, einem einflussreichen Bürgerkomitee und starkem regionalem Konservatismus.",
     "category": "Agrarexportorientierte Autonomieregion"
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires (Argentinien)",
+    "description": "Autonome Hauptstadt Argentiniens seit der Verfassung von 1994, seit 2007 vom PRO regiert, heute von Jorge Macri, im Streit mit Mileis La Libertad Avanza. Reiche, säkulare Metropole, gesellschaftlich liberal, mit öffentlichen Universitäten, eigener Polizei und Dienstleistungswirtschaft.",
+    "category": "Liberal-säkulare Metropolregion"
+  },
+  {
+    "id": "patagonia-argentina",
+    "name": "Patagonien (Argentinien)",
+    "description": "Süden Argentiniens mit Neuquén, Río Negro, Chubut, Santa Cruz und Feuerland, dünn besiedelt und von Öl, Gas (Vaca Muerta), Fischerei, Schafen und Tourismus geprägt. Von Provinzparteien, Peronisten und Liberalen regiert, mit föderalistischer Tradition und Landkonflikten mit den Mapuche.",
+    "category": "Periphere Energieregion"
+  },
+  {
+    "id": "guiana-francesa",
+    "name": "Französisch-Guayana (Frankreich)",
+    "description": "Französisches Überseegebiet in Südamerika mit französischer und europäischer Staatsbürgerschaft, dem Weltraumbahnhof Kourou, Goldabbau und Amazonas-Regenwald. Es hat hohe Arbeitslosigkeit und Armut, starke Einwanderung, Abhängigkeit von Paris und Debatten über Autonomie.",
+    "category": "Abhängige Überseeregion"
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "description": "Mittelamerikanische Republik mit Maya- und Mestizenmehrheit, seit 2024 von Bernardo Arévalo regiert, der mit Antikorruptionsprogramm gewählt wurde und Ziel juristischer Versuche war, ihn zu blockieren. Schwacher Staat, Ungleichheit, Banden, Rücküberweisungen und starke katholische und evangelikale Kirchen.",
+    "category": "Oligarchische Präsidialrepublik"
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "description": "Mittelamerikanische Republik, eine der ärmsten der Region, mit Rücküberweisungen, Maquilas und Kaffee in der Wirtschaft. Es erlebte den Putsch von 2009, die lange Herrschaft der Nationalen Partei, die linke Regierung von Xiomara Castro (2022–2026) und einen Ausnahmezustand gegen Banden; heute regiert Nasry Asfura.",
+    "category": "Instabile Präsidialrepublik"
   }
 ]

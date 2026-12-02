@@ -2020,5 +2020,35 @@
     "name": "Santa Cruz (Bolivie)",
     "description": "Département le plus peuplé et le plus riche de Bolivie, moteur de l'agro-industrie (soja, élevage) et du gaz. Il dirige depuis 2008 le mouvement autonomiste face au gouvernement de La Paz, avec des élites d'affaires locales, un comité civique influent et un fort conservatisme régional.",
     "category": "Région agro-exportatrice et autonomiste"
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires (Argentine)",
+    "description": "Capitale autonome de l'Argentine depuis la Constitution de 1994, gouvernée par le PRO depuis 2007, aujourd'hui par Jorge Macri, en conflit avec La Libertad Avanza de Milei. Métropole riche et laïque, libérale sur le plan social, avec des universités publiques, sa propre police et une économie de services.",
+    "category": "Région métropolitaine libérale et laïque"
+  },
+  {
+    "id": "patagonia-argentina",
+    "name": "Patagonie (Argentine)",
+    "description": "Sud de l'Argentine, avec Neuquén, Río Negro, Chubut, Santa Cruz et la Terre de Feu, peu peuplé et fondé sur le pétrole, le gaz (Vaca Muerta), la pêche, l'élevage ovin et le tourisme. Gouvernée par des partis provinciaux, péronistes et libéraux, avec une tradition fédéraliste et des conflits fonciers mapuche.",
+    "category": "Région énergétique périphérique"
+  },
+  {
+    "id": "guiana-francesa",
+    "name": "Guyane française (France)",
+    "description": "Territoire d'outre-mer français en Amérique du Sud, avec citoyenneté française et européenne, le centre spatial de Kourou, l'orpaillage et la forêt amazonienne. Chômage et pauvreté élevés, forte immigration, dépendance envers Paris et débats sur l'autonomie.",
+    "category": "Région ultramarine dépendante"
+  },
+  {
+    "id": "guatemala",
+    "name": "Guatemala",
+    "description": "République d'Amérique centrale à majorité maya et métisse, gouvernée depuis 2024 par Bernardo Arévalo, élu sur un programme anticorruption et visé par des tentatives judiciaires pour l'empêcher de gouverner. État faible, inégalités, gangs, transferts des émigrés et fort poids des Églises catholique et évangélique.",
+    "category": "République présidentielle oligarchique"
+  },
+  {
+    "id": "honduras",
+    "name": "Honduras",
+    "description": "République d'Amérique centrale parmi les plus pauvres de la région, avec transferts des émigrés, maquilas et café dans son économie. Elle a connu le coup d'État de 2009, la longue domination du Parti national, le gouvernement de gauche de Xiomara Castro (2022–2026) et un état d'exception contre les gangs ; Nasry Asfura gouverne aujourd'hui.",
+    "category": "République présidentielle instable"
   }
 ]
