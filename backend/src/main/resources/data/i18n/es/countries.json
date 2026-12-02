@@ -1972,5 +1972,53 @@
     "name": "Rusia de Yeltsin",
     "description": "La Federación Rusa bajo Borís Yeltsin tras la caída de la URSS: terapia de choque y privatizaciones que crearon oligarcas, profunda crisis económica, presidencia reforzada tras el asalto al Parlamento en 1993 y guerra en Chechenia.",
     "category": "República presidencialista de choque de mercado"
+  },
+  {
+    "id": "nicaragua",
+    "name": "Nicaragua",
+    "description": "República centroamericana gobernada desde 2007 por Daniel Ortega y Rosario Murillo, copresidentes desde 2025. Partido sandinista dominante, elecciones sin oposición real, opositores presos o exiliados, Iglesia católica perseguida, programas sociales y lazos con China y Rusia.",
+    "category": "República autocrática sandinista"
+  },
+  {
+    "id": "libia",
+    "name": "Libia",
+    "description": "País norafricano dividido desde la caída de Gadafi en 2011 entre el gobierno reconocido por la ONU en Trípoli y el este, controlado por Khalifa Haftar. Milicias armadas, economía dependiente del petróleo, elecciones aplazadas y ruta migratoria hacia Europa.",
+    "category": "Estado dividido tras Gadafi"
+  },
+  {
+    "id": "bahamas",
+    "name": "Bahamas",
+    "description": "Archipiélago caribeño independiente desde 1973, monarquía parlamentaria de la Commonwealth con democracia estable y alternancia entre dos partidos principales. Vive del turismo y de los servicios financieros extraterritoriales, no cobra impuesto sobre la renta y está muy expuesto a los huracanes.",
+    "category": "Monarquía parlamentaria turística y financiera"
+  },
+  {
+    "id": "alberta",
+    "name": "Alberta (Canadá)",
+    "description": "Provincia del oeste de Canadá y centro de las arenas bituminosas, gobernada por conservadores desde 1971 salvo en 2015–2019, hoy por la UCP de Danielle Smith. No cobra impuesto provincial a las ventas y choca con Ottawa por clima, equiparación y autonomía, con debate separatista.",
+    "category": "Región petrolera y conservadora"
+  },
+  {
+    "id": "cidade-do-mexico",
+    "name": "Ciudad de México (México)",
+    "description": "Capital y entidad federativa de México, gobernada por la izquierda desde 1997 y hoy por Clara Brugada, de Morena. Pionera en legalizar el aborto (2007) y el matrimonio igualitario (2009), con programas sociales y gran peso urbano, estatal y cultural.",
+    "category": "Región progresista y social"
+  },
+  {
+    "id": "tchetchenia",
+    "name": "Chechenia (Rusia)",
+    "description": "República musulmana del Cáucaso Norte en Rusia, escenario de dos guerras contra Moscú (1994–1996 y 1999–2009). Gobernada desde 2007 por Ramzán Kadírov, leal a Putin, con control personal, sharía informal, persecución de opositores y de personas LGBT y subsidios federales.",
+    "category": "Región musulmana personalista"
+  },
+  {
+    "id": "eua-colorado",
+    "name": "Colorado (Estados Unidos)",
+    "description": "Estado de EE. UU. en las Montañas Rocosas, gobernado por los demócratas desde 2019, con un electorado dividido y muchos independientes. Legalizó la marihuana recreativa en 2012, limita los impuestos por enmienda constitucional (TABOR) y protege el aborto por ley, con polos de tecnología y aeroespacial.",
+    "category": "Región liberal-libertaria"
+  },
+  {
+    "id": "santa-cruz-bolivia",
+    "name": "Santa Cruz (Bolivia)",
+    "description": "El departamento más poblado y rico de Bolivia, motor del agronegocio (soja, ganado) y del gas. Lidera desde 2008 el movimiento autonomista frente al gobierno de La Paz, con élites empresariales locales, un comité cívico influyente y fuerte conservadurismo regional.",
+    "category": "Región agroexportadora y autonomista"
   }
 ]

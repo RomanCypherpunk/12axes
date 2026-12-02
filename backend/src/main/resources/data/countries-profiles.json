@@ -5591,5 +5591,141 @@
       "moral": 38.4,
       "tecnologia": 68.9
     }
+  },
+  {
+    "countryId": "nicaragua",
+    "vector": {
+      "estrutura": 12.8,
+      "representacao": 22.1,
+      "poder": 81.4,
+      "imigracao": 48.0,
+      "diplomacia": 40.2,
+      "intervencao": 68.1,
+      "economia": 55.4,
+      "controle": 57.6,
+      "comercio": 38.3,
+      "religiao": 28.3,
+      "moral": 23.2,
+      "tecnologia": 66.5
+    }
+  },
+  {
+    "countryId": "libia",
+    "vector": {
+      "estrutura": 21.1,
+      "representacao": 29.3,
+      "poder": 82.6,
+      "imigracao": 88.4,
+      "diplomacia": 74.3,
+      "intervencao": 41.2,
+      "economia": 64.9,
+      "controle": 70.7,
+      "comercio": 36.0,
+      "religiao": 5.7,
+      "moral": 8.9,
+      "tecnologia": 60.6
+    }
+  },
+  {
+    "countryId": "bahamas",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 79.9,
+      "poder": 61.5,
+      "imigracao": 80.2,
+      "diplomacia": 23.1,
+      "intervencao": 55.5,
+      "economia": 31.5,
+      "controle": 49.2,
+      "comercio": 35.1,
+      "religiao": 17.5,
+      "moral": 20.6,
+      "tecnologia": 40.5
+    }
+  },
+  {
+    "countryId": "alberta",
+    "vector": {
+      "estrutura": 83.1,
+      "representacao": 87.0,
+      "poder": 30.6,
+      "imigracao": 43.3,
+      "diplomacia": 43.3,
+      "intervencao": 36.4,
+      "economia": 28.2,
+      "controle": 27.1,
+      "comercio": 28.2,
+      "religiao": 48.4,
+      "moral": 45.6,
+      "tecnologia": 73.7
+    }
+  },
+  {
+    "countryId": "cidade-do-mexico",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 88.2,
+      "poder": 46.0,
+      "imigracao": 34.3,
+      "diplomacia": 28.8,
+      "intervencao": 74.4,
+      "economia": 79.8,
+      "controle": 78.1,
+      "comercio": 72.9,
+      "religiao": 60.7,
+      "moral": 81.2,
+      "tecnologia": 48.8
+    }
+  },
+  {
+    "countryId": "tchetchenia",
+    "vector": {
+      "estrutura": 52.0,
+      "representacao": 15.0,
+      "poder": 95.7,
+      "imigracao": 89.6,
+      "diplomacia": 89.8,
+      "intervencao": 6.7,
+      "economia": 57.8,
+      "controle": 80.2,
+      "comercio": 74.0,
+      "religiao": 4.5,
+      "moral": 5.3,
+      "tecnologia": 65.3
+    }
+  },
+  {
+    "countryId": "eua-colorado",
+    "vector": {
+      "estrutura": 74.8,
+      "representacao": 93.0,
+      "poder": 21.0,
+      "imigracao": 26.9,
+      "diplomacia": 49.3,
+      "intervencao": 36.4,
+      "economia": 30.6,
+      "controle": 42.6,
+      "comercio": 30.6,
+      "religiao": 64.8,
+      "moral": 71.7,
+      "tecnologia": 70.2
+    }
+  },
+  {
+    "countryId": "santa-cruz-bolivia",
+    "vector": {
+      "estrutura": 78.3,
+      "representacao": 85.9,
+      "poder": 54.4,
+      "imigracao": 60.0,
+      "diplomacia": 43.3,
+      "intervencao": 57.9,
+      "economia": 15.1,
+      "controle": 23.5,
+      "comercio": 21.0,
+      "religiao": 23.4,
+      "moral": 17.0,
+      "tecnologia": 64.1
+    }
   }
 ]

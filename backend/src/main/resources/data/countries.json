@@ -5140,5 +5140,142 @@
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia_(1991%E2%80%931993).svg",
     "flagNote": "Bandeira da Rússia usada entre 1991 e 1993 (domínio público).",
     "religions": []
+  },
+  {
+    "id": "nicaragua",
+    "name": "Nicarágua",
+    "category": "República sandinista-autocrática",
+    "description": "República centro-americana governada desde 2007 por Daniel Ortega e Rosario Murillo, copresidentes desde 2025. Partido sandinista dominante, eleições sem oposição real, opositores presos ou exilados e Igreja Católica perseguida, com programas sociais e laços com China e Rússia.",
+    "flagPath": "/countries/flags/nicaragua.png",
+    "historical": false,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg",
+    "flagNote": "Bandeira oficial usada como referência visual.",
+    "religions": [
+      "catholic",
+      "protestant"
+    ]
+  },
+  {
+    "id": "libia",
+    "name": "Líbia",
+    "category": "Estado dividido pós-Kadafi",
+    "description": "País norte-africano dividido desde a queda de Kadafi, em 2011, entre o governo reconhecido pela ONU em Trípoli e o leste controlado por Khalifa Haftar. Milícias armadas, economia dependente do petróleo, eleições adiadas e rota migratória para a Europa.",
+    "flagPath": "/countries/flags/libia.png",
+    "historical": false,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg",
+    "flagNote": "Bandeira oficial usada como referência visual.",
+    "religions": [
+      "islam"
+    ]
+  },
+  {
+    "id": "bahamas",
+    "name": "Bahamas",
+    "category": "Monarquia parlamentar turístico-financeira",
+    "description": "Arquipélago caribenho independente desde 1973, monarquia parlamentar da Commonwealth com democracia estável e alternância entre dois partidos principais. Vive de turismo e serviços financeiros offshore, não cobra imposto de renda e é muito exposto a furacões.",
+    "flagPath": "/countries/flags/bahamas.png",
+    "historical": false,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg",
+    "flagNote": "Bandeira oficial usada como referência visual.",
+    "religions": [
+      "protestant"
+    ]
+  },
+  {
+    "id": "alberta",
+    "name": "Alberta (Canadá)",
+    "category": "Região petrolífera-conservadora",
+    "description": "Província do oeste canadense e centro das areias betuminosas, governada pelo conservadorismo desde 1971, exceto em 2015–2019, hoje pela UCP de Danielle Smith. Não cobra imposto provincial sobre vendas e disputa com Ottawa clima, equalização e autonomia, com debate separatista.",
+    "flagPath": "/countries/flags/alberta.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Alberta.svg",
+    "flagNote": "Bandeira de Alberta (Canadá) usada como referência visual da região.",
+    "religions": []
+  },
+  {
+    "id": "cidade-do-mexico",
+    "name": "Cidade do México (México)",
+    "category": "Região progressista-social",
+    "description": "Capital e entidade federativa do México, governada pela esquerda desde 1997, hoje pelo Morena de Clara Brugada. Pioneira na legalização do aborto (2007) e do casamento igualitário (2009), com programas sociais e grande peso urbano, estatal e cultural.",
+    "flagPath": "/countries/flags/cidade-do-mexico.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico_City.svg",
+    "flagNote": "Bandeira da Cidade do México (México) usada como referência visual da região.",
+    "religions": []
+  },
+  {
+    "id": "tchetchenia",
+    "name": "Tchetchênia (Rússia)",
+    "category": "Região muçulmana-personalista",
+    "description": "República muçulmana do Cáucaso Norte na Rússia, palco de duas guerras contra Moscou (1994–1996 e 1999–2009). Governada desde 2007 por Ramzan Kadyrov, leal a Putin, com controle pessoal, sharia informal, perseguição a opositores e a pessoas LGBT e subsídios federais.",
+    "flagPath": "/countries/flags/tchetchenia.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Chechnya.svg",
+    "flagNote": "Bandeira da Tchetchênia (Rússia) usada como referência visual da região.",
+    "religions": [
+      "islam"
+    ]
+  },
+  {
+    "id": "eua-colorado",
+    "name": "Colorado (Estados Unidos)",
+    "category": "Região liberal-libertária",
+    "description": "Estado americano das Montanhas Rochosas, governado pelos democratas desde 2019, com eleitorado dividido e muitos independentes. Legalizou a maconha recreativa em 2012, limita impostos por emenda constitucional (TABOR) e protege o aborto por lei, com polos de tecnologia.",
+    "flagPath": "/countries/flags/eua-colorado.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Colorado.svg",
+    "flagNote": "Bandeira do estado do Colorado (Estados Unidos) usada como referência visual da região.",
+    "religions": []
+  },
+  {
+    "id": "santa-cruz-bolivia",
+    "name": "Santa Cruz (Bolívia)",
+    "category": "Região agroexportadora-autonomista",
+    "description": "Departamento mais populoso e rico da Bolívia, motor do agronegócio (soja, pecuária) e do gás. Lidera desde 2008 o movimento autonomista contra o governo de La Paz, com elites empresariais locais, comitê cívico influente e forte conservadorismo regional.",
+    "flagPath": "/countries/flags/santa-cruz-bolivia.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Santa_Cruz.svg",
+    "flagNote": "Bandeira de Santa Cruz (Bolívia) usada como referência visual da região.",
+    "religions": [
+      "catholic",
+      "protestant"
+    ]
   }
 ]

@@ -1972,5 +1972,53 @@
     "name": "Russie d’Eltsine",
     "description": "La Fédération de Russie sous Boris Eltsine après la fin de l’URSS : thérapie de choc et privatisations créant des oligarques, crise économique profonde, présidence renforcée après l’assaut du Parlement en 1993 et guerre en Tchétchénie.",
     "category": "République présidentielle de la thérapie de choc"
+  },
+  {
+    "id": "nicaragua",
+    "name": "Nicaragua",
+    "description": "République d'Amérique centrale gouvernée depuis 2007 par Daniel Ortega et Rosario Murillo, coprésidents depuis 2025. Parti sandiniste dominant, élections sans véritable opposition, opposants emprisonnés ou exilés, Église catholique persécutée, programmes sociaux et liens avec la Chine et la Russie.",
+    "category": "République autocratique sandiniste"
+  },
+  {
+    "id": "libia",
+    "name": "Libye",
+    "description": "Pays d'Afrique du Nord divisé depuis la chute de Kadhafi en 2011 entre le gouvernement reconnu par l'ONU à Tripoli et l'est contrôlé par Khalifa Haftar. Milices armées, économie dépendante du pétrole, élections reportées et route migratoire vers l'Europe.",
+    "category": "État divisé après Kadhafi"
+  },
+  {
+    "id": "bahamas",
+    "name": "Bahamas",
+    "description": "Archipel caribéen indépendant depuis 1973, monarchie parlementaire du Commonwealth à la démocratie stable, avec alternance entre deux grands partis. Il vit du tourisme et des services financiers offshore, ne prélève aucun impôt sur le revenu et est très exposé aux ouragans.",
+    "category": "Monarchie parlementaire du tourisme et de la finance"
+  },
+  {
+    "id": "alberta",
+    "name": "Alberta (Canada)",
+    "description": "Province de l'Ouest canadien et siège des sables bitumineux, gouvernée par les conservateurs depuis 1971 sauf en 2015–2019, aujourd'hui par l'UCP de Danielle Smith. Elle ne prélève pas de taxe de vente provinciale et s'oppose à Ottawa sur le climat, la péréquation et l'autonomie, avec un débat séparatiste.",
+    "category": "Région pétrolière et conservatrice"
+  },
+  {
+    "id": "cidade-do-mexico",
+    "name": "Mexico (Mexique)",
+    "description": "Capitale et entité fédérée du Mexique, gouvernée par la gauche depuis 1997 et aujourd'hui par Clara Brugada, de Morena. Pionnière de la légalisation de l'avortement (2007) et du mariage homosexuel (2009), avec des programmes sociaux et un grand poids urbain, étatique et culturel.",
+    "category": "Région progressiste et sociale"
+  },
+  {
+    "id": "tchetchenia",
+    "name": "Tchétchénie (Russie)",
+    "description": "République musulmane du Caucase du Nord, en Russie, théâtre de deux guerres contre Moscou (1994–1996 et 1999–2009). Gouvernée depuis 2007 par Ramzan Kadyrov, fidèle à Poutine, avec contrôle personnel, charia informelle, persécution des opposants et des personnes LGBT et subventions fédérales.",
+    "category": "Région musulmane personnaliste"
+  },
+  {
+    "id": "eua-colorado",
+    "name": "Colorado (États-Unis)",
+    "description": "État américain des montagnes Rocheuses, gouverné par les démocrates depuis 2019, avec un électorat divisé et beaucoup d'indépendants. Il a légalisé le cannabis récréatif en 2012, plafonne les impôts par amendement constitutionnel (TABOR) et protège l'avortement par la loi, avec des pôles technologique et aérospatial.",
+    "category": "Région libérale-libertarienne"
+  },
+  {
+    "id": "santa-cruz-bolivia",
+    "name": "Santa Cruz (Bolivie)",
+    "description": "Département le plus peuplé et le plus riche de Bolivie, moteur de l'agro-industrie (soja, élevage) et du gaz. Il dirige depuis 2008 le mouvement autonomiste face au gouvernement de La Paz, avec des élites d'affaires locales, un comité civique influent et un fort conservatisme régional.",
+    "category": "Région agro-exportatrice et autonomiste"
   }
 ]
