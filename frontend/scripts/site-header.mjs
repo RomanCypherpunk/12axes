@@ -33,7 +33,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  * @param {object} o
  * @param {object} o.L        contexto do idioma (L.s com os rótulos de navegação)
  * @param {string} o.basePath caminho da página sem prefixo de idioma (ex.: /ideologies/anarquismo)
- * @param {string} [o.current] books | ideologies | personalities | countries | parties
+ * @param {string} [o.current] books | values | ideologies | personalities | countries | parties
  * @param {string} [o.webView] caminho da teia sem prefixo (ex.: /tree/ideologies?id=anarquismo)
  */
 export function siteHeader({ L, basePath, current, webView }) {
@@ -41,6 +41,7 @@ export function siteHeader({ L, basePath, current, webView }) {
   const home = prefix || '/';
   const links = [
     ['books', L.s.navBooks],
+    ['values', L.s.navValues],
     ['ideologies', L.s.navIdeologies],
     ['personalities', L.s.navPersonalities],
     ['countries', L.s.navCountries],

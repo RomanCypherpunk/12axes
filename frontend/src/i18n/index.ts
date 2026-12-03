@@ -136,6 +136,7 @@ export interface Strings {
   navSpectrum: string;
   navFaq: string;
   navBooks: string;
+  navValues: string;
   navIdeologies: string;
   navPersonalities: string;
   navCountries: string;

@@ -41,6 +41,7 @@ export function CountryHero({ match }: { match: CountryMatch }) {
       titleSub={splitName({ name: match.name, region: !match.historical }).sub}
       tags={[match.category, match.historical ? match.period : ''].filter(Boolean)}
       description={match.description}
+      profile={{ kind: 'country', id: match.countryId }}
     />
   );
 }
@@ -55,7 +56,8 @@ export function countryDimItems(dimensions: CountryDimensionMatch[], onInfo?: (m
     caption: caption(match),
     compatibility: match.compatibility,
     infoLabel: t.personalityInfoAria(match.name),
-    onInfo: onInfo && (() => onInfo(match, dimension))
+    onInfo: onInfo && (() => onInfo(match, dimension)),
+    profile: { kind: 'country', id: match.countryId }
   }));
 }
 

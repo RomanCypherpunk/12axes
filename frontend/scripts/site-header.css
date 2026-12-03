@@ -3,11 +3,11 @@
    propósito: cada página gerada tem o seu próprio conjunto de variáveis de cor. */
 .sh{position:sticky;top:0;z-index:20;background:rgba(244,241,232,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #E2DDCF;font-family:"Poppins",ui-sans-serif,system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
 .sh *{box-sizing:border-box}
-.sh .sh-wrap{max-width:1200px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.sh .sh-wrap{max-width:1360px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .sh .sh-logo{display:inline-flex;align-items:baseline;gap:.16em;text-decoration:none;font-size:26px;line-height:1;color:#101010;flex:none}
 .sh .sh-logo b{font-family:"Sora",ui-sans-serif,system-ui,sans-serif;font-weight:800;letter-spacing:-.04em;color:#102E24}
 .sh .sh-logo span{font-weight:400;letter-spacing:-.01em}
-.sh .sh-links{display:flex;align-items:center;gap:32px;font-size:15px}
+.sh .sh-links{display:flex;align-items:center;gap:22px;font-size:14.5px}
 .sh .sh-links a{text-decoration:none;color:#5B5A55;white-space:nowrap}
 .sh .sh-links a:hover{color:#101010}
 .sh .sh-links a[aria-current]{color:#101010;font-weight:600}
@@ -31,7 +31,7 @@
 .sh .sh-btn-primary:hover{background:#1B4234}
 .sh .sh-btn-ghost{border-color:#101010;color:#101010;background:transparent}
 .sh a:focus-visible,.sh button:focus-visible,.sh input:focus-visible{outline:3px solid #880912;outline-offset:3px}
-@media (max-width:1060px){.sh .sh-links{gap:22px}}
-@media (max-width:900px){.sh .sh-links>a:not([aria-current]){display:none}}
+@media (max-width:1180px){.sh .sh-links{gap:16px;font-size:14px}}
+@media (max-width:1000px){.sh .sh-links>a:not([aria-current]){display:none}}
 @media (max-width:560px){.sh .sh-wrap{padding:0 16px;gap:12px}.sh .sh-btn-ghost{display:none}.sh .sh-links>a[aria-current]{display:none}}
 @media (max-width:400px){.sh .sh-wrap{gap:8px}.sh .sh-btn{padding:10px 14px}.sh .sh-btn svg{display:none}}

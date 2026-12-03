@@ -108,3 +108,14 @@
   .e-wiki-phrase-card{padding:24px 20px;gap:12px}.e-wiki-q{font-size:64px}
 }
 .e-wiki .e-wiki-ideo-side .e-wiki-near a.e-wiki-tinted{justify-content:flex-start;text-align:left}
+/* Valores políticos: um bloco por categoria (título com filete) e as moedas dos resultados em grade. */
+.e-wiki-values{display:flex;flex-direction:column;gap:34px}
+.e-wiki-value-group{scroll-margin-top:90px}
+.e-wiki-value-group h2{margin:0 0 4px;padding-bottom:10px;border-bottom:1px solid var(--linha);font-size:22px}
+.e-wiki-value-group .e-dims.e-values-grid{margin-top:18px}
+/* Nomes longos ("Liberal-desenvolvimentismo") nunca passam da caixa: o texto encolhe, quebra no hífen e, em último caso, no meio da palavra. */
+.e-wiki-values .e-values-grid .e-dim-row{min-width:0}
+.e-wiki-values .e-values-grid .e-dim-row>div{min-width:0;flex:1}
+.e-wiki-values .e-values-grid .e-dim-row strong{overflow-wrap:anywhere;hyphens:auto;white-space:normal}
+.e-wiki-values .e-values-grid .e-dim-row .e-vcoin{flex:none}
+@media (max-width:760px){.e-wiki-values .e-dims.e-values-grid.e-values-2x4{grid-template-columns:minmax(0,1fr)}.e-wiki-value-group h2{font-size:20px}}
