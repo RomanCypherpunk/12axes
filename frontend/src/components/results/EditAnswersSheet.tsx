@@ -7,11 +7,12 @@ import { ArchetypeCard } from '../ArchetypeCard';
 import { PoleIcon } from '../AxisIcon';
 import { QuestionCard } from '../QuestionCard';
 import { InfoSheet } from './InfoSheet';
+import { RELIGION_STEP_IDS as RELIGION_STEP_ID_LIST } from '../../utils/religion';
 
 const ARCHETYPE = 'archetype';
 const RELIGION = 'religion';
-// Ids das perguntas de religião e de vertente cristã (os mesmos de App.tsx): formam o grupo "Sua religião".
-const RELIGION_STEP_IDS = new Set(['religiao', 'denominacao']);
+// Ids das perguntas de religião e das vertentes cristã e islâmica (os mesmos de App.tsx): formam o grupo "Sua religião".
+const RELIGION_STEP_IDS = new Set<string>(RELIGION_STEP_ID_LIST);
 // Quantas cartas aparecem ao mesmo tempo: a da frente, as duas de trás e a que acabou de sair.
 const VISIBLE_AHEAD = 2;
 

@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { religionAllows, religionVisibility } from '../scripts/profile-match.mjs';
 import { profileReligion } from '../scripts/pole-icons.mjs';
+import { normalizeReligion } from '../src/wiki/engine/religion.ts';
 
 const readData = (file) =>
   JSON.parse(readFileSync(fileURLToPath(new URL(`../../backend/src/main/resources/data/${file}`, import.meta.url)), 'utf8'));
@@ -14,7 +15,7 @@ describe('religionAllows (porte de ReligionFilter.java)', () => {
   });
 
   it('esconde o perfil ligado só a outra religião selecionável', () => {
-    expect(religionAllows(['islam'], 'catholic')).toBe(false);
+    expect(religionAllows(['sunni'], 'catholic')).toBe(false);
     expect(religionAllows(['catholic'], 'catholic')).toBe(true);
     expect(religionAllows(['protestant'], 'catholic')).toBe(false);
     expect(religionAllows(['protestant', 'catholic'], 'catholic')).toBe(true);
@@ -23,10 +24,10 @@ describe('religionAllows (porte de ReligionFilter.java)', () => {
   it('hinduísmo é uma religião selecionável: esconde perfis só de outras e aparece para quem o escolheu', () => {
     expect(religionAllows(['hinduism'], 'hinduism')).toBe(true);
     expect(religionAllows(['hinduism'], 'catholic')).toBe(false);
-    expect(religionAllows(['islam'], 'hinduism')).toBe(false);
+    expect(religionAllows(['sunni'], 'hinduism')).toBe(false);
     expect(religionAllows(['hinduism', 'only'], 'hinduism')).toBe(true);
     expect(religionAllows(['hinduism', 'only'], null)).toBe(false);
-    expect(religionAllows(['catholic', 'protestant', 'orthodox', 'judaism', 'islam', 'buddhism', 'hinduism'], 'hinduism')).toBe(true);
+    expect(religionAllows(['catholic', 'protestant', 'orthodox', 'sunni', 'shia', 'judaism', 'buddhism', 'hinduism'], 'hinduism')).toBe(true);
   });
 
   it('mantém perfis só com "other" para qualquer preferência', () => {
@@ -40,7 +41,7 @@ describe('religionAllows (porte de ReligionFilter.java)', () => {
     expect(religionAllows(['other', 'only'], 'other')).toBe(true);
     expect(religionAllows(['catholic'], 'other')).toBe(false);
     // Como no backend (ReligionFilter.allows): quem traz a marca "other" fica, mesmo ligado a outra religião.
-    expect(religionAllows(['islam', 'other'], 'other')).toBe(true);
+    expect(religionAllows(['sunni', 'other'], 'other')).toBe(true);
     expect(religionAllows(['judaism', 'only'], 'other')).toBe(false);
   });
 
@@ -61,7 +62,7 @@ describe('religionVisibility (página do perfil)', () => {
   it('usa a religião do próprio perfil como preferência', () => {
     const visible = religionVisibility({ religions: ['protestant'] });
     expect(visible({ religions: ['buddhism', 'only'] })).toBe(false);
-    expect(visible({ religions: ['islam'] })).toBe(false);
+    expect(visible({ religions: ['sunni'] })).toBe(false);
     expect(visible({ religions: ['catholic'] })).toBe(false);
     expect(visible({ religions: ['protestant'] })).toBe(true);
     expect(visible({ religions: [] })).toBe(true);
@@ -70,13 +71,13 @@ describe('religionVisibility (página do perfil)', () => {
   it('perfil sem religião selecionável não vê perfis "only"', () => {
     const visible = religionVisibility({ religions: [] });
     expect(visible({ religions: ['judaism', 'only'] })).toBe(false);
-    expect(visible({ religions: ['islam'] })).toBe(true);
+    expect(visible({ religions: ['sunni'] })).toBe(true);
   });
 
   it('perfil só com "other" vê o ranking como quem escolheu "outra religião"', () => {
     const visible = religionVisibility({ religions: ['other'] });
     expect(visible({ religions: ['catholic'] })).toBe(false);
-    expect(visible({ religions: ['islam', 'other'] })).toBe(true);
+    expect(visible({ religions: ['sunni', 'other'] })).toBe(true);
     expect(visible({ religions: ['other'] })).toBe(true);
     expect(visible({ religions: ['other', 'only'] })).toBe(true);
     expect(visible({ religions: [] })).toBe(true);
@@ -85,7 +86,7 @@ describe('religionVisibility (página do perfil)', () => {
   it('com mais de uma religião basta servir a uma delas', () => {
     const visible = religionVisibility({ religions: ['catholic', 'judaism'] });
     expect(visible({ religions: ['judaism', 'only'] })).toBe(true);
-    expect(visible({ religions: ['islam', 'only'] })).toBe(false);
+    expect(visible({ religions: ['sunni', 'only'] })).toBe(false);
   });
 
   it('Nick Fuentes não vê a Teocracia Judaica nem o Dalai Lama', () => {
@@ -100,7 +101,7 @@ describe('religionVisibility (página do perfil)', () => {
 
 describe('dados: hinduísmo', () => {
   it('ideologias neutras (as seis religiões) também listam o hinduísmo', () => {
-    const six = ['catholic', 'protestant', 'orthodox', 'judaism', 'islam', 'buddhism'];
+    const six = ['catholic', 'protestant', 'orthodox', 'judaism', 'sunni', 'buddhism'];
     const neutral = readData('ideologies.json').filter((i) => six.every((r) => i.religions.includes(r)));
     expect(neutral.length).toBeGreaterThan(0);
     for (const ideology of neutral) {
@@ -116,7 +117,7 @@ describe('dados: hinduísmo', () => {
 
 describe('profileReligion (ícone do polo Religioso na página do perfil)', () => {
   it('usa a única religião selecionável marcada', () => {
-    expect(profileReligion(['islam'])).toBe('islam');
+    expect(profileReligion(['sunni'])).toBe('sunni');
     expect(profileReligion(['orthodox'])).toBe('orthodox');
     expect(profileReligion(['judaism', 'only'])).toBe('judaism');
     expect(profileReligion(['hinduism'])).toBe('hinduism');
@@ -131,7 +132,41 @@ describe('profileReligion (ícone do polo Religioso na página do perfil)', () =
   it('mantém a cruz padrão sem religião ou com religiões diferentes', () => {
     expect(profileReligion([])).toBeNull();
     expect(profileReligion(undefined)).toBeNull();
-    expect(profileReligion(['catholic', 'islam'])).toBeNull();
+    expect(profileReligion(['catholic', 'sunni'])).toBeNull();
     expect(profileReligion(['catholic', 'protestant'])).toBeNull();
+  });
+});
+
+describe('islamismo dividido em vertentes (sunita e xiita)', () => {
+  it('perfil de uma vertente some para a outra e aparece para a sua e para quem não escolheu', () => {
+    expect(religionAllows(['sunni'], 'sunni')).toBe(true);
+    expect(religionAllows(['sunni'], 'shia')).toBe(false);
+    expect(religionAllows(['shia'], 'sunni')).toBe(false);
+    expect(religionAllows(['shia'], null)).toBe(true);
+  });
+
+  it('perfil islâmico genérico (as duas vertentes) aparece para qualquer uma', () => {
+    expect(religionAllows(['sunni', 'shia'], 'sunni')).toBe(true);
+    expect(religionAllows(['sunni', 'shia'], 'shia')).toBe(true);
+    expect(religionAllows(['sunni', 'shia'], 'catholic')).toBe(false);
+  });
+
+  it('"só muçulmano" (islam) vale as duas vertentes e continua escondendo as outras religiões', () => {
+    expect(religionAllows(['sunni'], 'islam')).toBe(true);
+    expect(religionAllows(['shia', 'only'], 'islam')).toBe(true);
+    expect(religionAllows(['catholic'], 'islam')).toBe(false);
+    expect(normalizeReligion('shia, Sunni,islam')).toBe('sunni,shia,islam');
+  });
+
+  it('as duas vertentes juntas usam o ícone do islamismo e uma só, o dela', () => {
+    expect(profileReligion(['sunni', 'shia'])).toBe('islam');
+    expect(profileReligion(['shia'])).toBe('shia');
+  });
+
+  it('nenhum perfil do catálogo ainda usa o valor antigo "islam"', () => {
+    for (const file of ['personalities.json', 'countries.json', 'parties.json', 'ideologies.json']) {
+      const bad = readData(file).filter((item) => (item.religions ?? []).includes('islam'));
+      expect(bad.map((item) => item.id)).toEqual([]);
+    }
   });
 });

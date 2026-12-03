@@ -42,11 +42,14 @@ const RELIGION_ICONS = new Function('FILLED_POLE_ICONS', `return (${religionLite
 // selecionável, mas marcado "other" (espiritismo, siquismo, xintoísmo...), vale o ícone de
 // "outra religião" (a mesma regra do resultado). Com duas ou mais religiões diferentes, ou
 // sem marcação, fica a cruz padrão.
-const SELECTABLE_RELIGIONS = ['catholic', 'protestant', 'orthodox', 'judaism', 'islam', 'buddhism', 'hinduism'];
+const SELECTABLE_RELIGIONS = ['catholic', 'protestant', 'orthodox', 'sunni', 'shia', 'judaism', 'buddhism', 'hinduism'];
+const ISLAMIC_BRANCHES = ['sunni', 'shia'];
 
 export function profileReligion(religions) {
   const picked = (religions ?? []).filter((r) => SELECTABLE_RELIGIONS.includes(r));
   if (picked.length === 1) return picked[0];
+  // Perfil islâmico sem vertente (sunita e xiita juntos): o crescente.
+  if (picked.length > 1 && picked.every((r) => ISLAMIC_BRANCHES.includes(r))) return 'islam';
   return picked.length === 0 && (religions ?? []).includes('other') ? 'other' : null;
 }
 

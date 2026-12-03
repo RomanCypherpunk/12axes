@@ -12,4 +12,7 @@ describe('archetypeOnly', () => {
   it('mantém as alternativas de arquétipo como estão', () => {
     expect(archetypeOnly({ mundo: 'B', tecnologia: 'D' })).toEqual({ mundo: 'B', tecnologia: 'D' });
   });
+  it('também tira a vertente islâmica, que o servidor recusa como arquétipo', () => {
+    expect(archetypeOnly({ poder: 'C', religiao: 'C', 'vertente-islamica': 'B' })).toEqual({ poder: 'C' });
+  });
 });

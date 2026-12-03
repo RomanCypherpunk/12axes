@@ -32,7 +32,8 @@ export const FILTER_STR = {
       protestant: 'Protestante',
       orthodox: 'Ortodoxa',
       judaism: 'Judaísmo',
-      islam: 'Islã',
+      sunni: 'Islã sunita',
+      shia: 'Islã xiita',
       buddhism: 'Budismo',
       hinduism: 'Hinduísmo',
       other: 'Outra religião',
@@ -69,7 +70,8 @@ export const FILTER_STR = {
       protestant: 'Protestant',
       orthodox: 'Orthodox',
       judaism: 'Judaism',
-      islam: 'Islam',
+      sunni: 'Sunni Islam',
+      shia: 'Shia Islam',
       buddhism: 'Buddhism',
       hinduism: 'Hinduism',
       other: 'Other religion',
@@ -142,7 +144,7 @@ export function renderFilterDrawer({ axes, locale, type = 'generic', escapeHtml 
   // Seção de religião (para países e personalidades)
   let religionSection = '';
   if (type === 'countries' || type === 'personalities') {
-    const relKeys = ['catholic', 'protestant', 'orthodox', 'islam', 'judaism', 'buddhism', 'hinduism', 'other', 'secular'];
+    const relKeys = ['catholic', 'protestant', 'orthodox', 'sunni', 'shia', 'judaism', 'buddhism', 'hinduism', 'other', 'secular'];
     const relBtns = relKeys
       .map(
         (key) => `

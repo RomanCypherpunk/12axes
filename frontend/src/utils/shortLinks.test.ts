@@ -40,7 +40,7 @@ describe('link curto do resultado', () => {
   });
 
   it('a religião vai em uma letra e o link aceita também o nome inteiro', () => {
-    const codes = { catholic: 'c', protestant: 'p', orthodox: 'o', judaism: 'j', islam: 'i', buddhism: 'b', hinduism: 'h', other: 'x' } as const;
+    const codes = { catholic: 'c', protestant: 'p', orthodox: 'o', judaism: 'j', islam: 'i', sunni: 's', shia: 'a', buddhism: 'b', hinduism: 'h', other: 'x' } as const;
     for (const [religion, code] of Object.entries(codes)) {
       const query = shortResultQuery(VALUES, religion as keyof typeof codes, 'pt');
       expect(query.endsWith(`&r=${code}`)).toBe(true);

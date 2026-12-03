@@ -76,7 +76,7 @@ public class PoliticalValuesService {
 
     /**
      * Um valor por categoria, na ordem do JSON. {@code religion} e a preferencia do usuario (a mesma do filtro das
-     * recomendacoes, ou null): um valor que declara {@code religions} (ex.: ["islam", "only"]) so e candidato a quem a atende.
+     * recomendacoes, ou null): um valor que declara {@code religions} (ex.: ["sunni", "shia", "only"]) so e candidato a quem a atende.
      */
     public List<PoliticalValue> resolve(List<AxisResult> axes, String lang, String religion) {
         String normalizedLang = QuizDataService.normalizeLang(lang);

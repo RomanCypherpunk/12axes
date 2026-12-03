@@ -269,7 +269,7 @@ valor fora dos 8.
 
 `religions` é **obrigatório** (use `[]` quando não houver vínculo) e alimenta o filtro opcional
 "priorizar uma tradição religiosa" da página de resultados. Valores fechados:
-`catholic`, `protestant`, `orthodox` (o cristianismo é dividido por denominação; perfil ambíguo ou sem denominação leva mais de uma, ou as três), `judaism`, `islam`, `buddhism`, `hinduism` e `other` (xintoísmo, sikhismo, religiões
+`catholic`, `protestant`, `orthodox` (o cristianismo é dividido por denominação; perfil ambíguo ou sem denominação leva mais de uma, ou as três), `sunni`, `shia` (o islamismo é dividido por vertente: perfil sem vertente específica ou ambíguo leva as duas), `judaism`, `buddhism`, `hinduism` e `other` (xintoísmo, sikhismo, religiões
 antigas/pagãs etc.). Pode haver mais de um.
 
 **Primeiro filtro: o vetor.** Só se marca religião quando ela muda a decisão de quem filtra:
@@ -289,12 +289,12 @@ marcação tira o perfil de quem escolheu outra tradição. Marque só quando is
 
 | Catálogo | Entra | Não entra |
 |---|---|---|
-| país | **só a religião majoritária** (ou a tradição dominante), mesmo em Estado laico (Arábia Saudita = `["islam"]`; Polônia = `["catholic"]`; Suécia e Albânia, laicas no vetor, = `[]`) | religiões minoritárias, por maiores que sejam; regimes cuja marca é a perseguição à religião (Coreia do Norte, Khmer Vermelho, URSS = `[]`) |
+| país | **só a religião majoritária** (ou a tradição dominante), mesmo em Estado laico (Arábia Saudita = `["sunni"]`; Polônia = `["catholic"]`; Suécia e Albânia, laicas no vetor, = `[]`) | religiões minoritárias, por maiores que sejam; regimes cuja marca é a perseguição à religião (Coreia do Norte, Khmer Vermelho, URSS = `[]`) |
 | ideologia | doutrina com base religiosa explícita (Democracia Cristã, Islamismo, Distributismo, Baathismo) ou que defende uma religião como parte da identidade política (Teocratismo Cristão, Fundamentalismo Religioso) | doutrinas seculares, mesmo com adeptos majoritariamente de uma religião |
 | personalidade | fé pública que aparece na atuação, liderança religiosa, ou apoio declarado a uma causa religiosa (Khomeini, Churchill, Martin Luther King Jr.) | origem étnica ou cultural sem papel na vida pública (Einstein, Friedman, Kafka = `[]`); fé privada de figuras seculares; apoio político a Israel, que não é causa judaica (sionismo cristão = a denominação da pessoa (Trump = `protestant`); judeu secular sionista como Einstein ou Isaiah Berlin = `[]`) |
 
 Aliança só diplomática/militar **não** conta. Ex.: Trump = `["protestant"]` (o sionismo
-cristão é causa cristã); Arábia Saudita = `["islam"]`, apesar da aliança com os EUA.
+cristão é causa cristã); Arábia Saudita = `["sunni"]`, apesar da aliança com os EUA.
 
 **Como o filtro trata `other`:** um perfil aparece se contém a religião escolhida **ou** se não
 tem nenhuma das selecionáveis (`[]` ou só `["other"]`). Junto de outra religião,
@@ -320,6 +320,16 @@ Como o filtro funciona: com uma religião escolhida (no cristianismo, uma das tr
 perfil ligado a outra das religiões selecionáveis e não à escolhida. Perfis `[]` ou só `other` sempre aparecem (`["other", "only"]` é a exceção, ver acima). A
 compatibilidade não muda. `validate.py` ([RELIGIAO]) e `ReligionFilterTest` bloqueiam o merge se a
 regra for violada.
+
+### Vertente islâmica
+
+O islamismo é dividido em `sunni` e `shia`, como o cristianismo em denominações. O usuário escolhe "islamismo" e, em seguida, a vertente (sunita, xiita ou "só muçulmano", que vale as duas). O filtro só **esconde** quem é ligado à outra vertente; a nota não muda.
+
+- **Padrão: as duas** (`["sunni", "shia"]`). Vale para o perfil sem vertente específica, ambíguo ou ecumênico: ideologias islâmicas em geral (islamismo, pan-islamismo, democracia islâmica), movimentos acima das vertentes (como o pan-arabismo secular), Estados de composição mista (Iraque, Bahrein, Líbano, Iêmen, Kuwait) e países ibaditas (Omã).
+- **Só uma vertente** quando a vertente é parte do que o perfil representa ou é a tradição dominante do Estado: Arábia Saudita, Turquia, Egito, Estado Islâmico, Al-Qaeda, Hamas e Talibã = `["sunni"]`; Irã, Hezbollah, Império Safávida e Khomeini = `["shia"]`.
+- **País:** a vertente majoritária ou oficial, mesmo com minoria relevante (Paquistão, Afeganistão e Nigéria = `["sunni"]`, Irã = `["shia"]`); só as duas quando nenhuma domina ou a composição é mista.
+- **Pessoa:** a vertente de fé conhecida e pública; na dúvida, as duas. Quem é de uma tradição fora das duas (ibadita, amadiya) leva as duas.
+- **Ideologia:** classifique a doutrina, não o país nem a pessoa de referência; as ideologias islâmicas gerais levam as duas.
 
 ### Vertente cristã (`catholic`, `protestant`, `orthodox`)
 

@@ -155,7 +155,7 @@ class PartyCatalogTest {
         var all = partyMatcherService.findTopMatches(axes, QuizDataService.LANG_PT, null);
         assertThat(all).isNotEmpty();
 
-        // Quem escolheu o judaismo nao ve a Al-Qaeda (marcada so com islam).
+        // Quem escolheu o judaismo nao ve a Al-Qaeda (marcada so com sunni).
         var ranking = partyMatcherService.findBottomMatches(axes, QuizDataService.LANG_PT, "judaism");
         assertThat(ranking).extracting(PartyMatch::partyId).doesNotContain("al-qaeda");
     }

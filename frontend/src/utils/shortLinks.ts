@@ -9,13 +9,15 @@ export const SHORT_RESULT_PATH = '/r';
 
 const AXIS_COUNT = 12;
 
-/** Religião em uma letra no link curto (o QR code fica menor). Ortodoxo é "o" e "outra religião" é "x". */
+/** Religião em uma letra no link curto (o QR code fica menor). Ortodoxo é "o", sunita "s", xiita "a", "só muçulmano" "i" e "outra religião" "x". */
 const RELIGION_CODES: Record<Religion, string> = {
   catholic: 'c',
   protestant: 'p',
   orthodox: 'o',
   judaism: 'j',
   islam: 'i',
+  sunni: 's',
+  shia: 'a',
   buddhism: 'b',
   hinduism: 'h',
   other: 'x'

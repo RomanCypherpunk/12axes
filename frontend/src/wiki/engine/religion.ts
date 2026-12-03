@@ -1,14 +1,16 @@
 // Cópia fiel de backend/.../service/ReligionFilter.java (allows e normalize).
 
 export const CHRISTIAN = ['catholic', 'protestant', 'orthodox'];
+export const ISLAMIC = ['sunni', 'shia'];
 export const LEGACY_CHRISTIANITY = 'christianity';
-export const SELECTABLE = ['catholic', 'protestant', 'orthodox', 'judaism', 'islam', 'buddhism', 'hinduism'];
+export const LEGACY_ISLAM = 'islam';
+export const SELECTABLE = ['catholic', 'protestant', 'orthodox', 'sunni', 'shia', 'judaism', 'buddhism', 'hinduism'];
 export const OTHER = 'other';
 export const ONLY = 'only';
 
 export function normalizeReligion(raw: string | null | undefined): string | null {
   if (raw == null) return null;
-  const order = [...SELECTABLE, OTHER, LEGACY_CHRISTIANITY];
+  const order = [...SELECTABLE, OTHER, LEGACY_CHRISTIANITY, LEGACY_ISLAM];
   const kept: string[] = [];
   for (const part of raw.split(',')) {
     const value = part.trim().toLowerCase();
@@ -26,6 +28,8 @@ function preferredReligions(preference: string | null): string[] {
     const value = part.trim();
     if (value === LEGACY_CHRISTIANITY) {
       CHRISTIAN.filter((denomination) => !result.includes(denomination)).forEach((denomination) => result.push(denomination));
+    } else if (value === LEGACY_ISLAM) {
+      ISLAMIC.filter((branch) => !result.includes(branch)).forEach((branch) => result.push(branch));
     } else if (value && !result.includes(value)) {
       result.push(value);
     }

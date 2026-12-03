@@ -153,6 +153,9 @@ export interface Strings {
   denominationLabel: string;
   denominationQuestion: string;
   denominationNames: Record<'catholic' | 'protestant' | 'orthodox', string>;
+  islamBranchLabel: string;
+  islamBranchQuestion: string;
+  islamBranchNames: Record<'sunni' | 'shia' | 'islam', string>;
   restartQuiz: string;
   h1Pre: string;
   h1Em: string;

@@ -16,7 +16,7 @@ import { loadLastResult, saveLastResult, type LastResult } from './utils/lastRes
 import { parseShortResult, SHORT_RESULT_PATH } from './utils/shortLinks';
 import { track } from './utils/analytics';
 import type { AnswerSet } from './utils/editAnswers';
-import { CHRISTIAN_DENOMINATIONS, parseReligion, type Religion } from './utils/religion';
+import { CHRISTIAN_DENOMINATIONS, DENOMINATION_STEP_ID, ISLAM_BRANCH_STEP_ID, ISLAM_GENERIC, ISLAMIC_BRANCHES, parseReligion, RELIGION_STEP_ID, type Religion } from './utils/religion';
 import { PEOPLE_COMPARE_PATH, RESULT_URL_KEYS } from './utils/peopleCompare';
 import {
   answeredCount as savedAnsweredCount,
@@ -122,11 +122,10 @@ function sharedResultUrl(result: QuizResult, religion: Religion | null = null): 
 }
 
 // Últimas perguntas do bloco de arquétipos: religião e, só para quem escolhe cristianismo, a vertente
-// (católica, protestante ou ortodoxa). Nenhuma das duas vai para o backend como arquétipo; viram o
-// parâmetro religion do resultado. As letras são fixas para não invalidar progresso salvo: "sem
+// (católica, protestante ou ortodoxa) ou, para quem escolhe islamismo, a vertente islâmica (sunita, xiita ou só muçulmano).
+// Nenhuma delas vai para o backend como arquétipo; viram o parâmetro religion do resultado. As letras são fixas para não invalidar progresso salvo: "sem
 // religião" já foi E (antes do hinduísmo; utils/quizProgress.ts migra esse valor) e ficou F, e
 // "outra religião" entrou depois como G, mas aparece antes de "sem religião" na tela.
-const RELIGION_STEP_ID = 'religiao';
 const RELIGION_OPTIONS = [
   { choice: 'christianity', id: 'A' },
   { choice: 'judaism', id: 'B' },
@@ -136,8 +135,9 @@ const RELIGION_OPTIONS = [
   { choice: 'other', id: 'G' },
   { choice: 'none', id: 'F' }
 ] as const;
-const DENOMINATION_STEP_ID = 'denominacao';
 const DENOMINATION_OPTION_IDS = ['A', 'B', 'C'];
+// "Só muçulmano" (sem vertente, ibadita, amadiya...) vai como "islam": o backend o expande nas duas vertentes.
+const ISLAM_BRANCH_CHOICES = [...ISLAMIC_BRANCHES, ISLAM_GENERIC] as const;
 
 function religionQuestion(): ArchetypeQuestion {
   return {
@@ -171,9 +171,39 @@ function denominationQuestion(): ArchetypeQuestion {
   };
 }
 
+function islamBranchQuestion(): ArchetypeQuestion {
+  return {
+    id: ISLAM_BRANCH_STEP_ID,
+    label: t.islamBranchLabel,
+    text: t.islamBranchQuestion,
+    icon: RELIGION_QUESTION_ICON,
+    layout: 'tiles',
+    options: ISLAM_BRANCH_CHOICES.map((choice, index) => ({
+      id: DENOMINATION_OPTION_IDS[index],
+      text: t.islamBranchNames[choice],
+      icon: RELIGION_ICONS[choice]
+    }))
+  };
+}
+
 // Escolheu cristianismo na pergunta de religião? Então vem a pergunta da vertente.
 function chosenChristianity(choices: Record<string, string>): boolean {
   return choices[RELIGION_STEP_ID] === RELIGION_OPTIONS.find((option) => option.choice === 'christianity')?.id;
+}
+
+// Escolheu islamismo? Então vem a pergunta da vertente islâmica.
+function chosenIslam(choices: Record<string, string>): boolean {
+  return choices[RELIGION_STEP_ID] === RELIGION_OPTIONS.find((option) => option.choice === 'islam')?.id;
+}
+
+// Cada pergunta de vertente só vale com a sua religião: mudar a religião descarta a vertente que sobrou.
+function withoutStaleBranches(choices: Record<string, string>): Record<string, string> {
+  const { [DENOMINATION_STEP_ID]: denomination, [ISLAM_BRANCH_STEP_ID]: islamBranch, ...rest } = choices;
+  return {
+    ...rest,
+    ...(chosenChristianity(choices) && denomination !== undefined ? { [DENOMINATION_STEP_ID]: denomination } : {}),
+    ...(chosenIslam(choices) && islamBranch !== undefined ? { [ISLAM_BRANCH_STEP_ID]: islamBranch } : {})
+  };
 }
 
 function buildArchetypeSteps(
@@ -183,14 +213,19 @@ function buildArchetypeSteps(
   return [
     ...(archetypes ?? []),
     religionQuestion(),
-    ...(chosenChristianity(choices) ? [denominationQuestion()] : [])
+    ...(chosenChristianity(choices) ? [denominationQuestion()] : []),
+    ...(chosenIslam(choices) ? [islamBranchQuestion()] : [])
   ];
 }
 
-// Religião usada no filtro do resultado: a vertente cristã escolhida ou a outra religião.
+// Religião usada no filtro do resultado: a vertente cristã ou islâmica escolhida ou a outra religião.
 function resolveReligion(choices: Record<string, string>): Religion | null {
   if (chosenChristianity(choices)) {
     return CHRISTIAN_DENOMINATIONS[DENOMINATION_OPTION_IDS.indexOf(choices[DENOMINATION_STEP_ID] ?? '')] ?? null;
+  }
+  if (chosenIslam(choices)) {
+    // Pulou a vertente (ou é um resultado salvo antes dela): vale "outro" (as duas vertentes), não "sem filtro".
+    return ISLAM_BRANCH_CHOICES[DENOMINATION_OPTION_IDS.indexOf(choices[ISLAM_BRANCH_STEP_ID] ?? '')] ?? ISLAM_GENERIC;
   }
   const choice = RELIGION_OPTIONS.find((option) => option.id === choices[RELIGION_STEP_ID])?.choice;
   return choice && choice !== 'christianity' && choice !== 'none' ? choice : null;
@@ -767,7 +802,7 @@ function MainApp() {
         questionId: question.id,
         answer: edited.answers[question.id] as AnswerValue
       }));
-      const { [RELIGION_STEP_ID]: _religion, [DENOMINATION_STEP_ID]: _denomination, ...archetypeOnly } = edited.archetypeChoices;
+      const { [RELIGION_STEP_ID]: _religion, [DENOMINATION_STEP_ID]: _denomination, [ISLAM_BRANCH_STEP_ID]: _islamBranch, ...archetypeOnly } = edited.archetypeChoices;
       const chosenReligion = resolveReligion(edited.archetypeChoices);
       const nextResult = await submitResults(editableAnswers.variant, payload, archetypeOnly, chosenReligion);
       showFinishedResult(nextResult, chosenReligion, {
@@ -803,7 +838,7 @@ function MainApp() {
         questionId: question.id,
         answer: answerMap[question.id] as AnswerValue
       }));
-      const { [RELIGION_STEP_ID]: _religion, [DENOMINATION_STEP_ID]: _denomination, ...archetypeOnly } = archetype;
+      const { [RELIGION_STEP_ID]: _religion, [DENOMINATION_STEP_ID]: _denomination, [ISLAM_BRANCH_STEP_ID]: _islamBranch, ...archetypeOnly } = archetype;
       const chosenReligion = resolveReligion(archetype);
       const nextResult = await submitResults(
         quiz.variant ?? selectedVariant,
@@ -816,7 +851,7 @@ function MainApp() {
         variant: quiz.variant ?? selectedVariant,
         questionIds: quiz.questions.map((question) => question.id),
         answers: answerMap,
-        archetypeChoices: archetype
+        archetypeChoices: withoutStaleBranches(archetype)
       });
       setScreen('results');
       track('quiz_complete', { variant: quiz.variant ?? selectedVariant });
@@ -1164,11 +1199,7 @@ function MainApp() {
               religion={religion}
               initial={{ answers: editableAnswers.answers, archetypeChoices: editableAnswers.archetypeChoices }}
               buildSteps={(choices) => buildArchetypeSteps(editQuiz.archetypeQuestions, choices)}
-              normalizeChoices={(choices) => {
-                if (chosenChristianity(choices)) return choices;
-                const { [DENOMINATION_STEP_ID]: _denomination, ...rest } = choices;
-                return rest;
-              }}
+              normalizeChoices={withoutStaleBranches}
               isSaving={isSavingEdit}
               error={editError}
               onSave={(edited) => void saveEditedAnswers(edited)}

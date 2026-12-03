@@ -99,13 +99,13 @@ class ReligionFilterTest {
 
     @Test
     void filterExcludesOnlyOtherSelectableReligions() {
-        assertThat(ReligionFilter.allows(List.of("islam"), "catholic")).isFalse();
-        assertThat(ReligionFilter.allows(List.of("islam", "other"), "catholic")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("sunni"), "catholic")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("sunni", "other"), "catholic")).isFalse();
         assertThat(ReligionFilter.allows(List.of("catholic", "judaism"), "judaism")).isTrue();
         assertThat(ReligionFilter.allows(List.of(), "catholic")).isTrue();
         // "other" sozinho (Aristoteles, Confucio...) continua aparecendo para qualquer religiao.
         assertThat(ReligionFilter.allows(List.of("other"), "islam")).isTrue();
-        assertThat(ReligionFilter.allows(List.of("islam"), null)).isTrue();
+        assertThat(ReligionFilter.allows(List.of("sunni"), null)).isTrue();
     }
 
     @Test
@@ -175,7 +175,7 @@ class ReligionFilterTest {
         assertThat(ReligionFilter.allows(List.of("other", ReligionFilter.ONLY), "other")).isTrue();
         assertThat(ReligionFilter.allows(List.of("catholic"), "other")).isFalse();
         // "other" junto de uma religiao selecionavel (Roma, Japao) aparece para quem escolheu "Outra religiao".
-        assertThat(ReligionFilter.allows(List.of("islam", "other"), "other")).isTrue();
+        assertThat(ReligionFilter.allows(List.of("sunni", "other"), "other")).isTrue();
         assertThat(ReligionFilter.allows(List.of("judaism", ReligionFilter.ONLY), "other")).isFalse();
         // As demais preferencias seguem como antes.
         assertThat(ReligionFilter.allows(List.of("other"), "catholic")).isTrue();
@@ -187,7 +187,7 @@ class ReligionFilterTest {
     // o Nacional-Liberalismo sumia para esse usuario.
     @Test
     void theOtherTagOfAProfileMakesItVisibleToOtherReligion() {
-        assertThat(ReligionFilter.allows(List.of("islam", "other"), "other")).isTrue();
+        assertThat(ReligionFilter.allows(List.of("sunni", "other"), "other")).isTrue();
         assertThat(ReligionFilter.allows(List.of("catholic", "protestant", "orthodox", "other"), "other")).isTrue();
         List<String> neutral = new java.util.ArrayList<>(ReligionFilter.SELECTABLE);
         neutral.add("other");
@@ -195,12 +195,12 @@ class ReligionFilterTest {
         // "other" + "only" (Punjab: sikhismo e hinduismo) fica exclusivo, e aparece para quem escolheu "outra".
         assertThat(ReligionFilter.allows(List.of("other", "hinduism", ReligionFilter.ONLY), "other")).isTrue();
         // Sem a marca, perfil ligado a religiao especifica continua escondido de "Outra religiao".
-        assertThat(ReligionFilter.allows(List.of("islam"), "other")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("sunni"), "other")).isFalse();
         assertThat(ReligionFilter.allows(ReligionFilter.CHRISTIAN, "other")).isFalse();
         assertThat(ReligionFilter.allows(ReligionFilter.SELECTABLE, "other")).isFalse();
         assertThat(ReligionFilter.allows(List.of("judaism", ReligionFilter.ONLY), "other")).isFalse();
         // As outras preferencias nao mudam: "other" junto de uma religiao continua so informativo para quem escolheu outra.
-        assertThat(ReligionFilter.allows(List.of("islam", "other"), "catholic")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("sunni", "other"), "catholic")).isFalse();
         assertThat(ReligionFilter.allows(neutral, "catholic")).isTrue();
         assertThat(ReligionFilter.allows(neutral, null)).isTrue();
     }
@@ -246,7 +246,7 @@ class ReligionFilterTest {
         assertThat(ReligionFilter.ALLOWED).contains("hinduism");
         assertThat(ReligionFilter.allows(List.of("hinduism"), "hinduism")).isTrue();
         assertThat(ReligionFilter.allows(List.of("hinduism"), "islam")).isFalse();
-        assertThat(ReligionFilter.allows(List.of("islam"), "hinduism")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("sunni"), "hinduism")).isFalse();
         assertThat(ReligionFilter.allows(List.of("hinduism", ReligionFilter.ONLY), "hinduism")).isTrue();
         assertThat(ReligionFilter.allows(List.of("hinduism", ReligionFilter.ONLY), null)).isFalse();
         // Perfil sem religiao selecionavel (ou so "other") continua aparecendo para o hinduista.
@@ -258,7 +258,7 @@ class ReligionFilterTest {
     void neutralIdeologiesListEverySelectableReligion() {
         var neutral = dataService.getIdeologies(QuizDataService.LANG_PT).stream()
                 .filter(i -> i.religions().containsAll(
-                        List.of("catholic", "protestant", "orthodox", "judaism", "islam", "buddhism")))
+                        List.of("catholic", "protestant", "orthodox", "judaism", "sunni", "shia", "buddhism")))
                 .toList();
         assertThat(neutral).isNotEmpty();
         assertThat(neutral).allSatisfy(i -> assertThat(i.religions())
@@ -276,7 +276,7 @@ class ReligionFilterTest {
         assertThat(ReligionFilter.allows(List.of("protestant"), both)).isTrue();
         assertThat(ReligionFilter.allows(List.of("catholic", "protestant"), both)).isTrue();
         // Outra religiao selecionavel some; laico e "other" continuam.
-        assertThat(ReligionFilter.allows(List.of("islam"), both)).isFalse();
+        assertThat(ReligionFilter.allows(List.of("sunni"), both)).isFalse();
         assertThat(ReligionFilter.allows(List.of(), both)).isTrue();
         assertThat(ReligionFilter.allows(List.of("other"), both)).isTrue();
         // Marcador "only": aparece para quem escolheu uma das religioes listadas.
@@ -285,7 +285,7 @@ class ReligionFilterTest {
         // "Outra religiao" junto de uma religiao: mantem os seculares e quem combina com a religiao.
         String mixed = ReligionFilter.normalize("buddhism,other");
         assertThat(ReligionFilter.allows(List.of("buddhism"), mixed)).isTrue();
-        assertThat(ReligionFilter.allows(List.of("islam"), mixed)).isFalse();
+        assertThat(ReligionFilter.allows(List.of("sunni"), mixed)).isFalse();
         assertThat(ReligionFilter.allows(List.of("other"), mixed)).isTrue();
     }
 
@@ -293,8 +293,40 @@ class ReligionFilterTest {
     void legacyChristianityPreferenceAcceptsAnyDenomination() {
         assertThat(ReligionFilter.allows(List.of("protestant"), "christianity")).isTrue();
         assertThat(ReligionFilter.allows(List.of("orthodox"), "christianity")).isTrue();
-        assertThat(ReligionFilter.allows(List.of("islam"), "christianity")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("sunni"), "christianity")).isFalse();
         assertThat(ReligionFilter.allows(List.of("judaism", ReligionFilter.ONLY), "christianity")).isFalse();
+    }
+
+    @Test
+    void islamIsDividedIntoSunniAndShia() {
+        assertThat(ReligionFilter.SELECTABLE).contains("sunni", "shia").doesNotContain("islam");
+        assertThat(ReligionFilter.ALLOWED).contains("sunni", "shia").doesNotContain("islam");
+        assertThat(ReligionFilter.normalize("shia, Sunni,shia")).isEqualTo("sunni,shia");
+        // Profile tied to one branch: hidden for the other, shown to its own and to everyone without a preference.
+        assertThat(ReligionFilter.allows(List.of("sunni"), "sunni")).isTrue();
+        assertThat(ReligionFilter.allows(List.of("sunni"), "shia")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("shia"), "sunni")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("shia"), null)).isTrue();
+        // Generic Muslim profile (both branches) shows to either.
+        assertThat(ReligionFilter.allows(List.of("sunni", "shia"), "sunni")).isTrue();
+        assertThat(ReligionFilter.allows(List.of("sunni", "shia"), "shia")).isTrue();
+        // Another religion never sees them, secular and "other" profiles stay.
+        assertThat(ReligionFilter.allows(List.of("shia"), "catholic")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("other"), "shia")).isTrue();
+        // The "only" marker keeps working per branch.
+        assertThat(ReligionFilter.allows(List.of("shia", ReligionFilter.ONLY), "shia")).isTrue();
+        assertThat(ReligionFilter.allows(List.of("shia", ReligionFilter.ONLY), "sunni")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("shia", ReligionFilter.ONLY), null)).isFalse();
+    }
+
+    @Test
+    void justMuslimPreferenceAcceptsBothBranches() {
+        assertThat(ReligionFilter.normalize("islam")).isEqualTo("islam");
+        assertThat(ReligionFilter.allows(List.of("sunni"), "islam")).isTrue();
+        assertThat(ReligionFilter.allows(List.of("shia"), "islam")).isTrue();
+        assertThat(ReligionFilter.allows(List.of("shia", ReligionFilter.ONLY), "islam")).isTrue();
+        assertThat(ReligionFilter.allows(List.of("catholic"), "islam")).isFalse();
+        assertThat(ReligionFilter.allows(List.of("judaism", ReligionFilter.ONLY), "islam")).isFalse();
     }
 
     // ---------- endpoint ----------

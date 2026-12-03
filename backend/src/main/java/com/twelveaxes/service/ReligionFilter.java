@@ -35,9 +35,18 @@ public final class ReligionFilter {
      */
     public static final String LEGACY_CHRISTIANITY = "christianity";
 
+    /** Vertentes islamicas: o islamismo e dividido em duas (sunita e xiita), como o cristianismo, para que cada perfil e cada usuario tenha uma. */
+    public static final List<String> ISLAMIC = List.of("sunni", "shia");
+
+    /**
+     * Valor "so muçulmano", sem vertente (e dos links compartilhados ate a divisao em vertentes): vale como "qualquer vertente
+     * islamica". Nenhum perfil usa mais este valor, so a preferencia do usuario.
+     */
+    public static final String LEGACY_ISLAM = "islam";
+
     /** Religioes que o usuario pode escolher. */
     public static final List<String> SELECTABLE =
-            List.of("catholic", "protestant", "orthodox", "judaism", "islam", "buddhism", "hinduism");
+            List.of("catholic", "protestant", "orthodox", "sunni", "shia", "judaism", "buddhism", "hinduism");
 
     /**
      * "Outra religiao": preferencia do usuario fora das selecionaveis acima. Oculta os perfis ligados
@@ -50,7 +59,7 @@ public final class ReligionFilter {
 
     /** Valores aceitos no campo religions dos catalogos. */
     public static final Set<String> ALLOWED =
-            Set.of("catholic", "protestant", "orthodox", "judaism", "islam", "buddhism", "hinduism", "other", ONLY);
+            Set.of("catholic", "protestant", "orthodox", "sunni", "shia", "judaism", "buddhism", "hinduism", "other", ONLY);
 
     /** Perfis com religiao &le; este valor no polo irreligioso precisam de ao menos uma religiao. */
     public static final double RELIGIOUS_THRESHOLD = 35.0;
@@ -70,6 +79,7 @@ public final class ReligionFilter {
         List<String> order = new ArrayList<>(SELECTABLE);
         order.add(OTHER);
         order.add(LEGACY_CHRISTIANITY);
+        order.add(LEGACY_ISLAM);
         List<String> kept = new ArrayList<>();
         for (String part : raw.split(",")) {
             String value = part.trim().toLowerCase(Locale.ROOT);
@@ -112,7 +122,7 @@ public final class ReligionFilter {
         return matches || !hasSelectable;
     }
 
-    /** As religioes da preferencia (uma ou varias, separadas por virgula), com o valor antigo expandido nas denominacoes. */
+    /** As religioes da preferencia (uma ou varias, separadas por virgula), com "christianity" e "islam" expandidos nas denominacoes e vertentes. */
     private static List<String> preferredReligions(String preference) {
         if (preference == null) {
             return List.of();
@@ -122,6 +132,8 @@ public final class ReligionFilter {
             String value = part.trim();
             if (LEGACY_CHRISTIANITY.equals(value)) {
                 CHRISTIAN.stream().filter(denomination -> !result.contains(denomination)).forEach(result::add);
+            } else if (LEGACY_ISLAM.equals(value)) {
+                ISLAMIC.stream().filter(branch -> !result.contains(branch)).forEach(result::add);
             } else if (!value.isEmpty() && !result.contains(value)) {
                 result.add(value);
             }

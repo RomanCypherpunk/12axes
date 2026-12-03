@@ -36,7 +36,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 @SpringBootTest
 class WikiParityFixtureTest {
     private static final Path FIXTURE = Path.of("..", "frontend", "test", "fixtures", "backend-results.json");
-    private static final List<String> SELECTABLE = List.of("catholic", "protestant", "orthodox", "judaism", "islam", "buddhism", "hinduism");
+    private static final List<String> SELECTABLE = List.of("catholic", "protestant", "orthodox", "sunni", "shia", "judaism", "buddhism", "hinduism");
     private static final String[][] CATALOGS = {
             {"personality", "personality-profiles.json", "personalityId", "personalities.json"},
             {"ideology", "ideology-profiles.json", "ideologyId", "ideologies.json"},
@@ -44,7 +44,7 @@ class WikiParityFixtureTest {
             {"party", "parties-profiles.json", "partyId", "parties.json"}
     };
     private static final int RANDOM_VECTORS = 60;
-    private static final List<String> RANDOM_RELIGIONS = List.of("", "catholic", "islam", "other", "catholic,protestant");
+    private static final List<String> RANDOM_RELIGIONS = List.of("", "catholic", "sunni", "shia", "islam", "other", "catholic,protestant");
 
     @Autowired
     private QuizController controller;
