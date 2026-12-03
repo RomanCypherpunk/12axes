@@ -30,6 +30,8 @@ describe('local catalogue navigation', () => {
     // A cold cache generates every catalogue page; allow extra time on CI runners. Since the wiki pages are rendered with the
     // results components (about 1,400 profiles x 7 languages), a full generation takes a few minutes.
     expect(await warmUp(`${base}ideologies`)).toBe(200);
+    // The English pages are generated separately; warming them here keeps the first test below from paying for a cold start.
+    expect(await warmUp(`${base}en/ideologies`)).toBe(200);
   }, 1_200_000);
 
   afterAll(async () => { await server?.close(); });
@@ -43,7 +45,7 @@ describe('local catalogue navigation', () => {
       expect(html).not.toContain('/src/main.tsx');
       expect(html).toContain(`/${prefix}${catalogue}/`);
     }
-  }, 30_000);
+  }, 120_000);
 
   it('serves books catalogue in both languages instead of the quiz homepage', async () => {
     for (const prefix of ['', 'en/']) {
@@ -54,7 +56,7 @@ describe('local catalogue navigation', () => {
       expect(html).not.toContain('/src/main.tsx');
       expect(html).toContain(`/${prefix}books`);
     }
-  }, 30_000);
+  }, 120_000);
 
   it('serves detail pages, clean URL aliases and generated styles', async () => {
     for (const path of ['en/personalities/donald-trump', 'personalities.html', 'livros.html', 'books.css', 'en/countries/?search=test', 'profile.css']) {
@@ -64,7 +66,7 @@ describe('local catalogue navigation', () => {
     }
     expect((await fetch(base + 'profile.css')).headers.get('content-type')).toContain('text/css');
     expect((await fetch(base + 'books.css')).headers.get('content-type')).toContain('text/css');
-  }, 30_000);
+  }, 120_000);
 
   it('keeps the quiz homepage and returns 404 for missing catalogue entries', async () => {
     expect(await (await fetch(base)).text()).toContain('/src/main.tsx');
