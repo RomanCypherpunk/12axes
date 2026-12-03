@@ -1,8 +1,25 @@
-import type { CSSProperties, ReactNode } from 'react';
+import { createContext, useContext, type CSSProperties, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import { CountUpValue } from './CountUpValue';
 import { Ring } from '../editorial/primitives';
 import { clickableProps } from './InfoSheet';
+
+export type ProfileKind = 'country' | 'personality' | 'party' | 'ideology';
+export interface ProfileRef {
+  kind: ProfileKind;
+  id: string;
+}
+
+/**
+ * Só na wiki: endereço da página de um perfil. Com ele, os perfis citados nas seções (país, personalidade, partido,
+ * ideologia) viram links para a página deles, abertos em outra aba, no lugar da ficha que abre nos resultados.
+ */
+export const ProfileLinks = createContext<((profile: ProfileRef) => string) | null>(null);
+
+/** Link que cobre o cartão inteiro (o cartão continua com o layout de sempre); abre o perfil em outra aba. */
+export function StretchLink({ href, label }: { href: string; label: string }) {
+  return <a className="e-stretch" href={href} target="_blank" rel="noopener" aria-label={label} />;
+}
 
 interface MatchHeroProps {
   visual: ReactNode;
@@ -19,15 +36,20 @@ interface MatchHeroProps {
   note?: ReactNode;
   /** Classe extra no card, para layouts próprios (ex.: o card de eleição). */
   className?: string;
+  /** Perfil do card: na wiki o topo dele vira link para a página do perfil. */
+  profile?: ProfileRef;
 }
 
 // Card do item mais compatível de um catálogo (país ou personalidade).
-export function MatchHero({ visual, compatibility, name, title, titleSub, tags, description, kickerPrefix, note, className }: MatchHeroProps) {
+export function MatchHero({ visual, compatibility, name, title, titleSub, tags, description, kickerPrefix, note, className, profile }: MatchHeroProps) {
   const caption = tags.join(' · ');
+  const hrefOf = useContext(ProfileLinks);
+  const href = profile && hrefOf ? hrefOf(profile) : null;
 
   return (
     <article className={className ? `e-match ${className}` : 'e-match'}>
-      <div className="e-match-top">
+      <div className={href ? 'e-match-top e-has-link' : 'e-match-top'}>
+        {href && <StretchLink href={href} label={name} />}
         {visual}
         <div className="e-match-info">
           <div className="e-match-tags">
@@ -66,11 +88,15 @@ export interface DimItem {
   compatibility: number;
   infoLabel?: string;
   onInfo?: () => void;
+  /** Perfil da linha: na wiki ela vira link para a página dele. */
+  profile?: ProfileRef;
 }
 
 interface DimRowProps {
   /** Abre os detalhes ao clicar no cartão inteiro (aria-label incluído). */
   open?: { label: string; onOpen: () => void };
+  /** Em vez de abrir a ficha, leva à página do perfil, em outra aba (só na wiki). */
+  link?: { href: string; label: string };
   visual: ReactNode;
   label: string;
   name: string;
@@ -85,9 +111,13 @@ interface DimRowProps {
 }
 
 /** Linha de perfil (miniatura, tipo, nome e valor à direita), também usada em /compare. */
-export function DimRow({ open, visual, label, name, nameSub, note, children, style }: DimRowProps) {
+export function DimRow({ open, link, visual, label, name, nameSub, note, children, style }: DimRowProps) {
   return (
-    <li {...(open ? { ...clickableProps(open.label, open.onOpen), className: 'e-dim-row e-clickable' } : { className: 'e-dim-row' })} style={style}>
+    <li
+      {...(link ? { className: 'e-dim-row e-clickable e-has-link' } : open ? { ...clickableProps(open.label, open.onOpen), className: 'e-dim-row e-clickable' } : { className: 'e-dim-row' })}
+      style={style}
+    >
+      {link && <StretchLink href={link.href} label={link.label} />}
       {visual}
       <div>
         <span className="e-dim">{label}</span>
@@ -101,6 +131,7 @@ export function DimRow({ open, visual, label, name, nameSub, note, children, sty
 }
 
 export function DimList({ items, hideTitle = false, hideValue = false }: { items: DimItem[]; hideTitle?: boolean; hideValue?: boolean }) {
+  const hrefOf = useContext(ProfileLinks);
   if (items.length === 0) {
     return null;
   }
@@ -112,6 +143,7 @@ export function DimList({ items, hideTitle = false, hideValue = false }: { items
           <DimRow
             key={item.key}
             open={item.onInfo && item.infoLabel ? { label: item.infoLabel, onOpen: item.onInfo } : undefined}
+            link={item.profile && hrefOf ? { href: hrefOf(item.profile), label: item.name } : undefined}
             visual={item.visual}
             label={item.label}
             name={item.name}

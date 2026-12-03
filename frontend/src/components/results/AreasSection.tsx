@@ -1,11 +1,11 @@
-import { useState } from 'react';
+import { useContext, useState } from 'react';
 import { t } from '../../i18n';
 import { LockIcon, UnlockIcon } from './LockIcon';
 import type { Axis, AxisResult, PersonalityMatch } from '../../types/quiz';
 import { CountUpValue } from './CountUpValue';
 import { clickableProps } from './InfoSheet';
 import { PersonalityInfoSheet, Portrait } from './PersonalitiesSection';
-import { Tabs } from './parts';
+import { ProfileLinks, StretchLink, Tabs } from './parts';
 
 // Linhas do fundo desfocado da aba bloqueada.
 const DECOY_ROWS = [0, 1, 2, 3, 4, 5, 6, 7];
@@ -24,6 +24,7 @@ interface AreasSectionProps {
 export function AreasSection({ generalMatches, areaMatches, axes, results, areaLocked = false, onUnlock }: AreasSectionProps) {
   const [chosenTab, setTab] = useState<'general' | 'area'>('general');
   const [info, setInfo] = useState<PersonalityMatch | null>(null);
+  const hrefOf = useContext(ProfileLinks);
   // Sem acesso e sem como comprar (a compra está desligada), a aba de áreas não tem o que mostrar: some, e fica só a lista geral.
   const showAreaTab = !areaLocked || onUnlock !== undefined;
   const tab = showAreaTab ? chosenTab : 'general';
@@ -81,7 +82,11 @@ export function AreasSection({ generalMatches, areaMatches, axes, results, areaL
       ) : (
       <ol className="e-rank">
         {matches.map((match, index) => (
-          <li key={match.personalityId} {...{ ...clickableProps(t.personalityInfoAria(match.name), () => setInfo(match)), className: 'e-rk e-clickable' }}>
+          <li
+            key={match.personalityId}
+            {...(hrefOf ? { className: 'e-rk e-clickable e-has-link' } : { ...clickableProps(t.personalityInfoAria(match.name), () => setInfo(match)), className: 'e-rk e-clickable' })}
+          >
+            {hrefOf && <StretchLink href={hrefOf({ kind: 'personality', id: match.personalityId })} label={match.name} />}
             <span className="e-rk-n">{String(index + 1).padStart(2, '0')}</span>
             <Portrait match={match} className="e-rk-av" />
             <div className="e-rk-i">

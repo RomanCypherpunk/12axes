@@ -49,6 +49,7 @@ export function PartyHero({ match }: { match: PartyMatch }) {
       name={match.name}
       tags={tags(match)}
       description={match.description}
+      profile={{ kind: 'party', id: match.partyId }}
       kickerPrefix={
         match.countryFlagPath ? (
           <SafeImg
@@ -84,7 +85,8 @@ export function partyDimItems(dimensions: PartyDimensionMatch[], onInfo?: (match
     caption: tags(match).join(' · '),
     compatibility: match.compatibility,
     infoLabel: t.personalityInfoAria(match.name),
-    onInfo: onInfo && (() => onInfo(match, dimension))
+    onInfo: onInfo && (() => onInfo(match, dimension)),
+    profile: { kind: 'party', id: match.partyId }
   }));
 }
 

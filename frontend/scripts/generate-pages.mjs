@@ -10,7 +10,7 @@ import { SITE_HEADER_CSS } from './site-header.mjs';
 import { writeTreeData } from './tree-data.mjs';
 import { personalitiesIndexPage, PERSONALITIES_CSS } from './personalities-index.mjs';
 import { PROFILE_CSS } from './personality-page.mjs';
-import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
+import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, wikiValuesIndexPage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
 import { COUNTRY_PAGE_CSS } from './country-page.mjs';
 import { COUNTRIES_CSS } from './countries-index.mjs';
 import { booksIndexPage, BOOKS_CSS } from './books-index.mjs';
@@ -76,6 +76,7 @@ const STR = {
     prefix: '',
     home: 'Início',
     navBooks: 'Livros',
+    navValues: 'Valores',
     navIdeologies: 'Ideologias',
     navCountries: 'Países',
     navCompare: 'Comparar',
@@ -126,6 +127,7 @@ const STR = {
     prefix: '/en',
     home: 'Home',
     navBooks: 'Books',
+    navValues: 'Values',
     navIdeologies: 'Ideologies',
     navCountries: 'Countries',
     navCompare: 'Compare',
@@ -178,7 +180,10 @@ STR.it = { ...STR.en, ...IT.site };
 STR.ru = { ...STR.en, ...RU.site };
 STR.fr = { ...STR.en, ...FR.site };
 
-const LOCALES = ['pt', 'en', 'es', 'de', 'it', 'ru', 'fr'];
+const ALL_LOCALES = ['pt', 'en', 'es', 'de', 'it', 'ru', 'fr'];
+// `--locales=pt,en` gera só esses idiomas (o servidor de desenvolvimento pede só o que a página aberta usa).
+const LOCALES_ARG = process.argv.find((arg) => arg.startsWith('--locales='));
+const LOCALES = LOCALES_ARG ? ALL_LOCALES.filter((l) => LOCALES_ARG.slice(10).split(',').includes(l)) : ALL_LOCALES;
 
 function groupBy(list, keyFn) {
   const map = new Map();
@@ -475,6 +480,7 @@ function seoHomeContent(locale) {
   const prefix = L.prefix;
   const nav = [
     ['books', L.navBooks],
+    ['values', L.navValues],
     ['ideologies', L.navIdeologies],
     ['personalities', L.navPersonalities],
     ['countries', L.navCountries],
@@ -557,6 +563,7 @@ for (const locale of LOCALES) {
     ...buildIndexes(L),
     ...policyPages(L, { site: SITE, gaSnippet: GOOGLE_ANALYTICS_SNIPPET, escapeHtml }),
     // Listas e perfis: componentes da página de resultados (scripts/wiki-ssr.mjs, src/wiki).
+    wikiValuesIndexPage(wikiServer, wikiCatalogs, L, wikiCtx),
     wikiIndexPage(wikiServer, wikiCatalogs, L, 'ideology', { ...wikiCtx, title: L.s.ideologiesIndexTitle(L.ideologies.length), description: L.s.ideologiesIndexDesc(L.ideologies.length) }),
     wikiIndexPage(wikiServer, wikiCatalogs, L, 'country', { ...wikiCtx, title: L.s.countriesIndexTitle(L.countries.length), description: L.s.countriesIndexDesc(L.countries.length) }),
     wikiIndexPage(wikiServer, wikiCatalogs, L, 'personality', { ...wikiCtx, title: L.s.personalitiesIndexTitle(L.personalities.length), description: L.s.personalitiesIndexDesc(L.personalities.length) }),

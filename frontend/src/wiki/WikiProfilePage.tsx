@@ -7,6 +7,7 @@ import { AxesSection } from '../components/results/AxesSection';
 import { CountriesSection } from '../components/results/CountriesSection';
 import { IdeologiesSection } from '../components/results/IdeologiesSection';
 import { PartiesSection } from '../components/results/PartiesSection';
+import { ProfileLinks, type ProfileKind, type ProfileRef } from '../components/results/parts';
 import { PersonalitiesSection } from '../components/results/PersonalitiesSection';
 import { PoliticalCompassSection } from '../components/results/PoliticalCompassSection';
 import { PoliticalValuesSection } from '../components/results/PoliticalValuesSection';
@@ -66,12 +67,15 @@ export interface WikiProfileProps {
 }
 
 // Ordem das seções pedida pelo autor (spec da reforma da wiki).
+const PROFILE_PATH: Record<ProfileKind, string> = { country: 'countries', personality: 'personalities', party: 'parties', ideology: 'ideologies' };
+
 export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'paises', 'personalidades', 'areas', 'partidos', 'valores', 'bussola', 'ideologias'];
 
-function NearCard({ href, label, name, visual, tint }: { href: string; label: string; name: string; visual?: ReactNode; tint?: CSSProperties }) {
+/** `external`: o card leva a outro perfil, aberto em outra aba. */
+function NearCard({ href, label, name, visual, tint, external }: { href: string; label: string; name: string; visual?: ReactNode; tint?: CSSProperties; external?: boolean }) {
   return (
     <li>
-      <a className={tint ? 'e-dim-row e-wiki-tinted' : 'e-dim-row'} href={href} style={tint}>
+      <a className={tint ? 'e-dim-row e-wiki-tinted' : 'e-dim-row'} href={href} style={tint} {...(external ? { target: '_blank', rel: 'noopener' } : {})}>
         {visual}
         <div>
           <span className="e-dim">{label}</span>
@@ -117,6 +121,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
       key="ideology"
       href={`${p}/ideologies/${top.ideologyId}`}
       label={text.nearestIdeology}
+      external
       name={top.name}
       tint={catStyle(top.category, top.ideologyId) as CSSProperties}
     />
@@ -126,6 +131,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
       key="person"
       href={`${p}/personalities/${closest.personalityId}`}
       label={text.nearestPerson}
+      external
       name={closest.name}
       visual={<SafeImg className="e-wiki-face" src={resolvePersonalityImageSrc(closest.imagePath)} alt="" fallback={personalityInitials(closest.name)} />}
     />
@@ -135,6 +141,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
       key="country"
       href={`${p}/countries/${country.countryId}`}
       label={text.nearestCountry}
+      external
       name={country.name}
       visual={<SafeImg className="e-wiki-flag" src={resolveCountryFlagSrc(country.flagPath)} alt="" fallback="" />}
     />
@@ -142,7 +149,10 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
   // Numa ideologia o espectro é o da própria ideologia; no lugar dele entra o país mais próximo.
   const nearCards = subject.kind === 'ideology' ? [ideologyCard, personCard, countryCard] : [spectrumCard, ideologyCard, personCard];
 
+  const profileHref = ({ kind, id }: ProfileRef) => `${p}/${PROFILE_PATH[kind]}/${id}`;
+
   return (
+    <ProfileLinks.Provider value={profileHref}>
     <main className="ed e-res e-wiki" style={pageColor}>
       <div className="e-wrap">
         {subject.kind === 'ideology' ? (
@@ -275,5 +285,6 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
         </aside>
       </div>
     </main>
+    </ProfileLinks.Provider>
   );
 }

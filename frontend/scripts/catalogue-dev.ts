@@ -18,12 +18,13 @@ export function catalogueDevPlugin(): Plugin {
       const scripts = join(root, 'scripts');
       const data = resolve(root, '../backend/src/main/resources/data');
       const output = join(root, 'node_modules/.cache/catalogue-pages');
-      let generation: Promise<unknown> | undefined;
+      // Uma geração por idioma, só do que a página pedida usa (gerar os 7 idiomas leva minutos).
+      const generations = new Map<string, Promise<unknown>>();
 
       server.watcher.add([scripts, data]);
       server.watcher.on('all', (_event, path) => {
         if (path.startsWith(scripts + sep) || path.startsWith(data + sep)) {
-          generation = undefined;
+          generations.clear();
           server.ws.send({ type: 'full-reload' });
         }
       });
@@ -31,14 +32,17 @@ export function catalogueDevPlugin(): Plugin {
       server.middlewares.use(async (req, res, next) => {
         if (req.method !== 'GET' && req.method !== 'HEAD') return next();
         const path = (req.url ?? '/').split('?')[0].replace(/\/+$/, '');
-        const catalogue = /^\/(?:en\/|es\/|de\/|it\/|ru\/|fr\/)?(?:ideologies|personalities|countries|parties|books|livros|report|terms|privacy|refund)(?:\/[a-z0-9-]+)?(?:\.html)?$/.test(path);
+        const catalogue = /^\/(?:en\/|es\/|de\/|it\/|ru\/|fr\/)?(?:ideologies|personalities|countries|parties|books|values|livros|report|terms|privacy|refund)(?:\/[a-z0-9-]+)?(?:\.html)?$/.test(path);
         const stylesheet = /^\/(?:ideologies|personalities|countries|parties|profile|books|policy|wiki-shell)\.css$/.test(path);
         const treeData = /^\/tree-data\/(?:pt|en|es|de|it|ru|fr)-(?:ideologies|personalities|countries|parties)\.json$/.test(path);
         if (!catalogue && !stylesheet && !treeData) return next();
 
         try {
-          generation ??= run(process.execPath, [STRIP_TYPES, join(scripts, 'generate-pages.mjs'), '--catalogue-only']);
-          await generation;
+          const locale = /^\/(en|es|de|it|ru|fr)(?:\/|$)/.exec(path)?.[1] ?? 'pt';
+          if (!generations.has(locale)) {
+            generations.set(locale, run(process.execPath, [STRIP_TYPES, join(scripts, 'generate-pages.mjs'), '--catalogue-only', `--locales=${locale}`]));
+          }
+          await generations.get(locale);
           const file = stylesheet || treeData || path.endsWith('.html') ? path : `${path}.html`;
           const content = await readFile(join(output, file));
           res.setHeader('Content-Type', stylesheet ? 'text/css; charset=utf-8' : treeData ? 'application/json; charset=utf-8' : 'text/html; charset=utf-8');
@@ -50,7 +54,7 @@ export function catalogueDevPlugin(): Plugin {
             res.statusCode = 404;
             res.end('Catalogue page not found');
           } else {
-            generation = undefined;
+            generations.clear();
             next(error);
           }
         }

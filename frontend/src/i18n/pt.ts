@@ -42,6 +42,7 @@ export const pt: Strings = {
   navSpectrum: 'Espectro',
   navFaq: 'FAQ',
   navBooks: 'Livros',
+  navValues: 'Valores',
   navIdeologies: 'Ideologias',
   navPersonalities: 'Personalidades',
   navCountries: 'Países',

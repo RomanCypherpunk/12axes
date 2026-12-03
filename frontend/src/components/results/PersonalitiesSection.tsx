@@ -40,6 +40,7 @@ export function PersonalityHero({ match }: { match: PersonalityMatch }) {
       name={match.name}
       tags={[match.role, match.lifespan].filter(Boolean)}
       description={match.description}
+      profile={{ kind: 'personality', id: match.personalityId }}
     />
   );
 }
@@ -53,7 +54,8 @@ export function personalityDimItems(dimensions: DimensionMatch[], onInfo?: (matc
     caption: match.role,
     compatibility: match.compatibility,
     infoLabel: t.personalityInfoAria(match.name),
-    onInfo: onInfo && (() => onInfo(match, dimension))
+    onInfo: onInfo && (() => onInfo(match, dimension)),
+    profile: { kind: 'personality', id: match.personalityId }
   }));
 }
 

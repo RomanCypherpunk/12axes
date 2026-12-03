@@ -17,4 +17,5 @@ export function iconReligion(religions: string[] | undefined): Religion | null {
   return preference && preference !== 'other' ? (preference.split(',')[0] as Religion) : null;
 }
 
+export { WIKI_VALUES_TEXT } from './strings';
 export { buildProfileResult, loadCatalogs };

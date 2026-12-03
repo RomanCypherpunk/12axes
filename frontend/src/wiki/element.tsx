@@ -3,8 +3,9 @@ import { t } from '../i18n';
 import type { Axis, QuizResult } from '../types/quiz';
 import type { Religion } from '../utils/religion';
 import type { Lang } from './engine/result.ts';
-import { applyPerspective, WIKI_LIST_TEXT, WIKI_TEXT, type WikiKind } from './strings';
+import { applyPerspective, WIKI_LIST_TEXT, WIKI_TEXT, WIKI_VALUES_TEXT, type WikiKind } from './strings';
 import { WikiCatalogIndex, type WikiListItem } from './WikiCatalogIndex';
+import { WikiValuesIndex, type WikiValueItem } from './WikiValuesIndex';
 import { WikiProfilePage, type WikiSubject } from './WikiProfilePage';
 
 export interface ProfileProps {
@@ -25,12 +26,22 @@ export interface IndexProps {
   groupColors?: Record<string, string>;
 }
 
-export type WikiProps = ProfileProps | IndexProps;
+export interface ValuesProps {
+  kind: 'values';
+  lang: Lang;
+  items: WikiValueItem[];
+  groups: { id: string; label: string; count: number }[];
+}
+
+export type WikiProps = ProfileProps | IndexProps | ValuesProps;
 
 export function wikiElement(props: WikiProps) {
   const text = WIKI_TEXT[props.lang];
   if (props.kind === 'index') {
     return <WikiCatalogIndex items={props.items} groups={props.groups} groupColors={props.groupColors} text={text} list={WIKI_LIST_TEXT[props.lang][props.catalog]} />;
+  }
+  if (props.kind === 'values') {
+    return <WikiValuesIndex items={props.items} groups={props.groups} text={text} list={WIKI_VALUES_TEXT[props.lang]} />;
   }
   applyPerspective(t, props.lang, props.subject.name, props.subject.kind);
   return <WikiProfilePage subject={props.subject} result={props.result} axes={props.axes} religion={props.religion} text={text} />;

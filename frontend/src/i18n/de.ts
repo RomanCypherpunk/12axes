@@ -42,6 +42,7 @@ export const de: DeepPartial<Strings> = {
   navSpectrum: 'Spektrum',
   navFaq: 'FAQ',
   navBooks: 'Bücher',
+  navValues: 'Werte',
   navIdeologies: 'Ideologien',
   navPersonalities: 'Persönlichkeiten',
   navCountries: 'Länder',

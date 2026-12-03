@@ -53,6 +53,7 @@ export const ru: Strings = {
   navSpectrum: 'Спектр',
   navFaq: 'Вопросы',
   navBooks: 'Книги',
+  navValues: 'Ценности',
   navIdeologies: 'Идеологии',
   navPersonalities: 'Личности',
   navCountries: 'Страны',

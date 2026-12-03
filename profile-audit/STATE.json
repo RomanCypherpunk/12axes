@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-02T15:12:12Z",
+  "lastUpdated": "2026-12-02T22:20:11Z",
   "personality": {
     "totalProfiles": 746,
     "pending": [],
@@ -1062,7 +1062,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 346,
+    "totalProfiles": 347,
     "pending": [],
     "done": [
       "brasil",
@@ -1410,10 +1410,11 @@
       "ira-sassanida",
       "imperio-safavida",
       "califado-de-cordoba",
-      "reino-do-afeganistao"
+      "reino-do-afeganistao",
+      "republica-social-italiana"
     ]
   },
-  "totalProfiles": 1206,
+  "totalProfiles": 1207,
   "party": {
     "totalProfiles": 220,
     "pending": [],
