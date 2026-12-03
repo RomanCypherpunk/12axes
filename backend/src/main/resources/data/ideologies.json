@@ -3926,5 +3926,16 @@
     "religions": [
       "orthodox"
     ]
+  },
+  {
+    "id": "castilhismo",
+    "name": "Castilhismo",
+    "category": "Terceira Posição",
+    "description": "Corrente gaúcha de inspiração positivista comteana que defende um Executivo republicano fortíssimo, com presidente reelegível e Assembleia limitada ao orçamento, em nome da ordem e do progresso. Laica e desenvolvimentista, nasceu com Júlio de Castilhos e influenciou Vargas.",
+    "phrase": "Quero uma república laica sob um Executivo forte e reelegível, com Assembleia só orçamentária, ordem e progresso científico e um Estado desenvolvimentista.",
+    "vector": null,
+    "countryId": "brasil-republica-velha",
+    "personalityId": "julio-de-castilhos",
+    "religions": []
   }
 ]

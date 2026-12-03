@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-03T16:43:51Z",
+  "lastUpdated": "2026-12-03T16:51:07Z",
   "personality": {
     "totalProfiles": 747,
     "pending": [],
@@ -758,7 +758,7 @@
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 298,
+    "totalProfiles": 299,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1059,7 +1059,8 @@
       "nacionalismo-putinista",
       "capitalismo-agrario",
       "socialismo-fabiano",
-      "pan-eslavismo"
+      "pan-eslavismo",
+      "castilhismo"
     ]
   },
   "country": {
