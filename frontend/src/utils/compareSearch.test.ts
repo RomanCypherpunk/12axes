@@ -52,6 +52,36 @@ describe('busca da análise comparativa', () => {
     expect(names('zzzz')).toEqual([]);
   });
 
+  it('acha nomes em cirílico (russo), ignorando maiúscula, ё/е e й/и', () => {
+    const russian = [item('Иосиф Сталин', 'personality'), item('Соединённые Штаты Америки', 'country'), item('Флорида (США)', 'country'), item('Анархо-капитализм')];
+    const found = (query: string) => searchItems(russian, query).map((entry) => entry.name);
+    expect(found('сталин')).toEqual(['Иосиф Сталин']);
+    expect(found('ИОСИФ')).toEqual(['Иосиф Сталин']);
+    expect(found('соединенные штаты')).toEqual(['Соединённые Штаты Америки']);
+    expect(found('сша')).toEqual(['Флорида (США)']);
+    expect(found('анархо капитализм')).toEqual(['Анархо-капитализм']);
+    expect(found('zzzz')).toEqual([]);
+  });
+
+  it('acha nomes com letras fora do latim básico (alemão, francês, turco)', () => {
+    const others = [item('Weißrussland', 'country'), item('Œuvre', 'personality'), item('İstanbul', 'country')];
+    expect(searchItems(others, 'weißrussland').map((entry) => entry.name)).toEqual(['Weißrussland']);
+    expect(searchItems(others, 'oeuvre').map((entry) => entry.name)).toEqual(['Œuvre']);
+    expect(searchItems(others, 'istanbul').map((entry) => entry.name)).toEqual(['İstanbul']);
+  });
+
+  it('acha pelo teclado sem as letras especiais (ł, ø, æ, đ, ß, œ)', () => {
+    const special = [item('Józef Piłsudski', 'personality'), item('Jonas Gahr Støre', 'personality'), item('Arne Næss', 'personality'), item('Franjo Tuđman', 'personality'), item('Friedrich der Große', 'personality'), item('Libertarianisme au cœur saignant')];
+    const found = (query: string) => searchItems(special, query).map((entry) => entry.name);
+    expect(found('pilsudski')).toEqual(['Józef Piłsudski']);
+    expect(found('piłsudski')).toEqual(['Józef Piłsudski']);
+    expect(found('store')).toEqual(['Jonas Gahr Støre']);
+    expect(found('naess')).toEqual(['Arne Næss']);
+    expect(found('tudman')).toEqual(['Franjo Tuđman']);
+    expect(found('grosse')).toEqual(['Friedrich der Große']);
+    expect(found('coeur')).toEqual(['Libertarianisme au cœur saignant']);
+  });
+
   it('não corta em 8: traz todos os que acertam até o limite', () => {
     const many = Array.from({ length: 25 }, (_, index) => item(`Anarco ${index}`));
     expect(searchItems(many, 'anarco')).toHaveLength(25);

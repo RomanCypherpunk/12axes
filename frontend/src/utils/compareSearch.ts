@@ -2,13 +2,21 @@ import type { CompareItem } from '../types/quiz';
 
 const MAX_OPTIONS = 60;
 
-/** Minúsculo, sem acento e só com letras e números separados por espaço: "Anarcho-Distributism" vira "anarcho distributism". */
+/**
+ * Minúsculo, sem acento e só com letras e números (de qualquer alfabeto) separados por espaço: "Anarcho-Distributism" vira
+ * "anarcho distributism" e "Иосиф Сталин" vira "иосиф сталин". Limitar a a-z apagava todo nome em cirílico e a busca em russo
+ * nunca achava nada.
+ */
+// Letras latinas que o NFD não decompõe em letra + acento: "Piłsudski", "Støre", "Næss", "Tuđman", "Dollfuß", "cœur".
+const FOLDED: Record<string, string> = { ł: 'l', ø: 'o', đ: 'd', ı: 'i', æ: 'ae', œ: 'oe', ß: 'ss' };
+
 function normalize(text: string): string {
   return text
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ')
+    .replace(/[łøđıæœß]/g, (letter) => FOLDED[letter])
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim();
 }
 
