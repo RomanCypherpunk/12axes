@@ -12609,3 +12609,21 @@ html[data-quiz-theme="dark"] .answer-slider-input {
   --z-red-soft: #D9A3A7;
   --z-green-soft: #8FC4A8;
 }
+
+/* Navegação do quiz em larguras apertadas: tudo numa linha só, sem estourar a tela nem quebrar o texto. */
+.quiz-actions .auto-advance-toggle { white-space: nowrap; }
+@media (min-width: 761px) and (max-width: 900px) {
+  .quiz-actions-group { gap: 6px; }
+  .quiz-actions .secondary-button,
+  .quiz-actions .primary-button { padding-inline: 12px; }
+  .quiz-actions .answer-mode-toggle button { padding: 0 11px; font-size: 13.5px; }
+  .quiz-actions .auto-advance-toggle { gap: 8px; padding: 0 10px; font-size: 13.5px; }
+}
+@media (max-width: 360px) {
+  .quiz-actions { gap: 6px; }
+  .quiz-actions .secondary-button,
+  .quiz-actions .primary-button { padding-inline: 9px; gap: 5px; font-size: 13.5px; }
+}
+@media (max-width: 352px) {
+  .quiz-actions .btn-arrow { display: none; }
+}
