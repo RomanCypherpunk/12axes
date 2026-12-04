@@ -12441,6 +12441,24 @@ html[data-quiz-theme="dark"] {
 html[data-quiz-theme="dark"] .e-nav {
   background: rgba(18, 21, 19, 0.9);
 }
+/* "Reiniciar quiz": botão vazado (branco com contorno verde) para não competir com a pergunta. */
+.e-nav-actions .e-btn-primary {
+  background: var(--papel, #F4F1E8);
+  color: var(--floresta, #102E24);
+  border-color: var(--floresta, #102E24);
+}
+.e-nav-actions .e-btn-primary:hover:not(:disabled) {
+  background: #E9E5D8;
+  box-shadow: none;
+}
+html[data-quiz-theme="dark"] .e-nav-actions .e-btn-primary {
+  background: #121513;
+  color: #F4F1E8;
+  border-color: #2E7D5F;
+}
+html[data-quiz-theme="dark"] .e-nav-actions .e-btn-primary:hover:not(:disabled) {
+  background: rgba(46, 125, 95, 0.18);
+}
 html[data-quiz-theme="dark"] .e-btn-primary,
 html[data-quiz-theme="dark"] .primary-button {
   background: #2E7D5F;
