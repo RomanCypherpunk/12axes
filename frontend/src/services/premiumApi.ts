@@ -2,7 +2,7 @@ import { LANG } from '../i18n';
 import type { PremiumReport, ReportPreview } from '../types/quiz';
 import type { SavedAnswers } from '../utils/quizProgress';
 import { request } from './quizApi';
-import { RELIGION_STEP_IDS } from '../utils/religion';
+import { scoredArchetypeChoices } from '../utils/archetypeChoices';
 
 /**
  * Relatório Completo. O resultado é definido pelos 12 valores dos eixos (ordem de axes.json); as respostas são
@@ -11,10 +11,9 @@ import { RELIGION_STEP_IDS } from '../utils/religion';
  */
 // As escolhas de religião ficam junto das de arquétipo no progresso salvo, mas não são perguntas de arquétipo: o
 // servidor recusa o pedido (400) se elas forem junto. O envio do resultado também as tira.
-const NON_ARCHETYPE_STEP_IDS = RELIGION_STEP_IDS;
-
+// Também ficam de fora as letras do banco antigo de arquétipo, que o servidor não reconhece mais.
 export function archetypeOnly(choices: Record<string, string>): Record<string, string> {
-  return Object.fromEntries(Object.entries(choices).filter(([id]) => !NON_ARCHETYPE_STEP_IDS.includes(id)));
+  return scoredArchetypeChoices(choices);
 }
 
 export function fetchPremiumReport(

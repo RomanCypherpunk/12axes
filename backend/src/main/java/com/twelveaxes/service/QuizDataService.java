@@ -490,7 +490,8 @@ public class QuizDataService {
                 data.axes(),
                 data.questions(),
                 answerOptions(normalizedLang),
-                archetypeQuestions.stream().map(question -> question.view(normalizedLang)).toList()
+                // As perguntas de arquétipo dependem das respostas: vêm de POST /api/archetype-options.
+                List.of()
         );
     }
 
@@ -498,12 +499,20 @@ public class QuizDataService {
         return archetypeQuestions;
     }
 
+    /** Espectros das alternativas de arquétipo: as categorias de ideologies.json. */
+    public static final List<String> ARCHETYPE_SPECTRA = List.of("Esquerda Radical", "Esquerda", "Centro",
+            "Direita", "Extrema Direita", "Terceira Posição", "Libertário", "Anarquismo");
+
     // Cada efeito precisa apontar para um eixo real com valor 0–100: um erro de
     // digitação no JSON distorceria resultados em silêncio.
     private void validateArchetypeQuestions(List<Axis> axes) {
         java.util.Set<String> axisIds = axes.stream().map(Axis::id).collect(Collectors.toSet());
         for (ArchetypeQuestion question : archetypeQuestions) {
             for (ArchetypeQuestion.Option option : question.options()) {
+                if (!ARCHETYPE_SPECTRA.contains(option.spectrum())) {
+                    throw new IllegalStateException("archetype-questions.json: espectro inválido em "
+                            + question.id() + "/" + option.id() + " -> " + option.spectrum());
+                }
                 option.effects().forEach((axisId, value) -> {
                     if (!axisIds.contains(axisId) || value == null || value < 0 || value > 100) {
                         throw new IllegalStateException("archetype-questions.json: efeito inválido em "

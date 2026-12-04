@@ -73,7 +73,7 @@ export function ArchetypeCard({ question, index, selected, disabled = false, onS
         <h2 id={titleId}>{question.text}</h2>
       </header>
       <div className="answer-grid" role="radiogroup" aria-label={question.text}>
-        {question.options.map((option) => {
+        {question.options.map((option, optionIndex) => {
           const isSelected = selected === option.id;
           return (
             <button
@@ -93,7 +93,8 @@ export function ArchetypeCard({ question, index, selected, disabled = false, onS
               }}
             >
               <span className="answer-icon archetype-letter" aria-hidden="true">
-                {option.icon ? <FilledSvg icon={option.icon} className="archetype-option-ico" /> : option.id}
+                {/* A letra é a posição: o id da alternativa ("poder-anarquismo-1") diria o espectro. */}
+                {option.icon ? <FilledSvg icon={option.icon} className="archetype-option-ico" /> : String.fromCharCode(65 + optionIndex)}
               </span>
               <span>{option.text}</span>
               <span aria-hidden="true" />

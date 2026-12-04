@@ -1,5 +1,6 @@
 import { LANG, t } from '../i18n';
 import type {
+  ArchetypeQuestion,
   CompareDetail,
   CompareItem,
   CompareProfiles,
@@ -68,6 +69,14 @@ function formatApiError(message: string, status: number): string {
 
 export function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
   return request<QuizPayload>(`/api/quiz?variant=${variant}&lang=${LANG}`);
+}
+
+// Perguntas de arquétipo de quem respondeu: as alternativas vêm do campo político das ideologias mais compatíveis.
+export function fetchArchetypeOptions(variant: QuizVariant, answers: SubmittedAnswer[]): Promise<ArchetypeQuestion[]> {
+  return request<ArchetypeQuestion[]>(`/api/archetype-options?lang=${LANG}`, {
+    method: 'POST',
+    body: JSON.stringify({ variant, answers })
+  });
 }
 
 export function submitResults(

@@ -21,105 +21,435 @@
     },
     "options": [
       {
-        "id": "A",
+        "id": "sociedade-esquerda-radical-1",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Fé, família e tradição da nação",
-          "en": "Faith, family and national tradition",
-          "es": "Fe, familia y tradición nacional",
-          "de": "Glaube, Familie und nationale Tradition",
-          "it": "Fede, famiglia e tradizione nazionale",
-          "ru": "Вера, семья и национальная традиция",
-          "fr": "La foi, la famille et la tradition nationale"
+          "pt": "Igualdade entre as classes, sem religião",
+          "en": "Class equality, without religion",
+          "es": "Igualdad de clases, sin religión",
+          "de": "Klassengleichheit, ohne Religion",
+          "it": "Uguaglianza di classe, senza religione",
+          "ru": "Равенство классов, без религии",
+          "fr": "Égalité des classes, sans religion"
         },
         "effects": {
-          "moral": 12,
-          "religiao": 20,
-          "imigracao": 82
+          "moral": 60,
+          "religiao": 92,
+          "imigracao": 28
         }
       },
       {
-        "id": "B",
+        "id": "sociedade-esquerda-radical-2",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Costumes e fé, mudando devagar",
-          "en": "Custom and faith, changing slowly",
-          "es": "Costumbres y fe, con cambios lentos",
-          "de": "Brauch und Glaube, mit langsamem Wandel",
-          "it": "Costumi e fede, con cambiamenti lenti",
-          "ru": "Обычай и вера, меняющиеся медленно",
-          "fr": "Les coutumes et la foi, qui changent lentement"
+          "pt": "Pátria socialista, ordem e disciplina",
+          "en": "A socialist homeland, order and discipline",
+          "es": "Patria socialista, orden y disciplina",
+          "de": "Sozialistisches Vaterland, Ordnung und Disziplin",
+          "it": "Patria socialista, ordine e disciplina",
+          "ru": "Социалистическая родина, порядок и дисциплина",
+          "fr": "Patrie socialiste, ordre et discipline"
         },
         "effects": {
-          "moral": 32,
-          "religiao": 42,
-          "imigracao": 60
+          "moral": 37,
+          "religiao": 89,
+          "imigracao": 72
         }
       },
       {
-        "id": "C",
+        "id": "sociedade-esquerda-radical-3",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Cada um vive como quiser",
-          "en": "Live and let live",
-          "es": "Vive y deja vivir",
-          "de": "Leben und leben lassen",
-          "it": "Vivi e lascia vivere",
-          "ru": "Живи сам и давай жить другим",
-          "fr": "Vivre et laisser vivre"
+          "pt": "Fé religiosa a serviço da justiça social",
+          "en": "Religious faith in service of social justice",
+          "es": "Fe religiosa al servicio de la justicia social",
+          "de": "Glaube im Dienst der sozialen Gerechtigkeit",
+          "it": "Fede al servizio della giustizia sociale",
+          "ru": "Вера на службе социальной справедливости",
+          "fr": "Foi religieuse au service de la justice sociale"
         },
         "effects": {
-          "moral": 55,
+          "moral": 22,
+          "religiao": 10,
+          "imigracao": 36
+        }
+      },
+      {
+        "id": "sociedade-esquerda-1",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Direitos civis, diversidade e Estado laico",
+          "en": "Civil rights, diversity and a secular state",
+          "es": "Derechos civiles, diversidad y Estado laico",
+          "de": "Bürgerrechte, Vielfalt und weltlicher Staat",
+          "it": "Diritti civili, diversità e Stato laico",
+          "ru": "Права, разнообразие и светское государство",
+          "fr": "Droits civiques, diversité et État laïque"
+        },
+        "effects": {
+          "moral": 78,
+          "religiao": 79,
+          "imigracao": 21
+        }
+      },
+      {
+        "id": "sociedade-esquerda-2",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Solidariedade, trabalho e bem-estar social",
+          "en": "Solidarity, work and social welfare",
+          "es": "Solidaridad, trabajo y bienestar social",
+          "de": "Solidarität, Arbeit und Sozialstaat",
+          "it": "Solidarietà, lavoro e welfare sociale",
+          "ru": "Солидарность, труд и социальная защита",
+          "fr": "Solidarité, travail et protection sociale"
+        },
+        "effects": {
+          "moral": 64,
+          "religiao": 69,
+          "imigracao": 38
+        }
+      },
+      {
+        "id": "sociedade-esquerda-3",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Povo, comunidade e fé religiosa",
+          "en": "People, community and religious faith",
+          "es": "Pueblo, comunidad y fe religiosa",
+          "de": "Volk, Gemeinschaft und religiöser Glaube",
+          "it": "Popolo, comunità e fede religiosa",
+          "ru": "Народ, община и религиозная вера",
+          "fr": "Peuple, communauté et foi religieuse"
+        },
+        "effects": {
+          "moral": 48,
+          "religiao": 41,
+          "imigracao": 31
+        }
+      },
+      {
+        "id": "sociedade-centro-1",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Mudanças graduais, sem radicalismos",
+          "en": "Gradual change, no radicalism",
+          "es": "Cambio gradual, sin radicalismos",
+          "de": "Schrittweiser Wandel, ohne Radikalismus",
+          "it": "Cambiamento graduale, senza radicalismi",
+          "ru": "Постепенные перемены, без радикализма",
+          "fr": "Changement graduel, sans radicalisme"
+        },
+        "effects": {
+          "moral": 42,
+          "religiao": 50,
+          "imigracao": 48
+        }
+      },
+      {
+        "id": "sociedade-centro-2",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Liberdade individual e instituições abertas",
+          "en": "Individual freedom and open institutions",
+          "es": "Libertad individual e instituciones abiertas",
+          "de": "Individuelle Freiheit und offene Institutionen",
+          "it": "Libertà individuale e istituzioni aperte",
+          "ru": "Свобода личности и открытые институты",
+          "fr": "Liberté individuelle et institutions ouvertes"
+        },
+        "effects": {
+          "moral": 66,
+          "religiao": 65,
+          "imigracao": 36
+        }
+      },
+      {
+        "id": "sociedade-centro-3",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Tradição e fé, com moderação",
+          "en": "Tradition and faith, in moderation",
+          "es": "Tradición y fe, con moderación",
+          "de": "Tradition und Glaube, mit Maß",
+          "it": "Tradizione e fede, con moderazione",
+          "ru": "Традиция и вера, умеренно",
+          "fr": "Tradition et foi, avec modération"
+        },
+        "effects": {
+          "moral": 26,
+          "religiao": 23,
+          "imigracao": 51
+        }
+      },
+      {
+        "id": "sociedade-direita-1",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Família, fé e nação",
+          "en": "Family, faith and nation",
+          "es": "Familia, fe y nación",
+          "de": "Familie, Glaube und Nation",
+          "it": "Famiglia, fede e nazione",
+          "ru": "Семья, вера и нация",
+          "fr": "Famille, foi et nation"
+        },
+        "effects": {
+          "moral": 16,
+          "religiao": 24,
+          "imigracao": 74
+        }
+      },
+      {
+        "id": "sociedade-direita-2",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Mérito, iniciativa e liberdade individual",
+          "en": "Merit, initiative and individual freedom",
+          "es": "Mérito, iniciativa y libertad individual",
+          "de": "Leistung, Initiative und persönliche Freiheit",
+          "it": "Merito, iniziativa e libertà individuale",
+          "ru": "Заслуги, инициатива и личная свобода",
+          "fr": "Mérite, initiative et liberté individuelle"
+        },
+        "effects": {
+          "moral": 41,
           "religiao": 60,
-          "imigracao": 40
+          "imigracao": 52
         }
       },
       {
-        "id": "D",
+        "id": "sociedade-direita-3",
+        "spectrum": "Direita",
         "text": {
-          "pt": "Igualdade, diversidade e direitos civis",
-          "en": "Equality, diversity and civil rights",
-          "es": "Igualdad, diversidad y derechos civiles",
-          "de": "Gleichheit, Vielfalt und Bürgerrechte",
-          "it": "Uguaglianza, diversità e diritti civili",
-          "ru": "Равенство, разнообразие и гражданские права",
-          "fr": "L’égalité, la diversité et les droits civiques"
+          "pt": "Tradição e fé, sem fechar as fronteiras",
+          "en": "Tradition and faith, borders not closed",
+          "es": "Tradición y fe, sin cerrar fronteras",
+          "de": "Tradition und Glaube, Grenzen nicht dicht",
+          "it": "Tradizione e fede, confini non chiusi",
+          "ru": "Традиция и вера, границы не закрыты",
+          "fr": "Tradition et foi, frontières non fermées"
         },
         "effects": {
-          "moral": 80,
-          "religiao": 75,
+          "moral": 21,
+          "religiao": 25,
+          "imigracao": 52
+        }
+      },
+      {
+        "id": "sociedade-extrema-direita-1",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Fé, tradição e autoridade acima de tudo",
+          "en": "Faith, tradition and authority above all",
+          "es": "Fe, tradición y autoridad por encima de todo",
+          "de": "Glaube, Tradition und Autorität über alles",
+          "it": "Fede, tradizione e autorità sopra ogni cosa",
+          "ru": "Вера, традиция и власть превыше всего",
+          "fr": "Foi, tradition et autorité avant tout"
+        },
+        "effects": {
+          "moral": 9,
+          "religiao": 7,
+          "imigracao": 83
+        }
+      },
+      {
+        "id": "sociedade-extrema-direita-2",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Ordem, disciplina e força da nação",
+          "en": "Order, discipline and national strength",
+          "es": "Orden, disciplina y fuerza nacional",
+          "de": "Ordnung, Disziplin und nationale Stärke",
+          "it": "Ordine, disciplina e forza nazionale",
+          "ru": "Порядок, дисциплина и сила нации",
+          "fr": "Ordre, discipline et force nationale"
+        },
+        "effects": {
+          "moral": 20,
+          "religiao": 37,
+          "imigracao": 74
+        }
+      },
+      {
+        "id": "sociedade-extrema-direita-3",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Hierarquia natural e razão acima da fé",
+          "en": "Natural hierarchy, reason above faith",
+          "es": "Jerarquía natural, razón por encima de la fe",
+          "de": "Natürliche Hierarchie, Vernunft vor Glaube",
+          "it": "Gerarchia naturale, ragione sopra la fede",
+          "ru": "Естественная иерархия, разум выше веры",
+          "fr": "Hiérarchie naturelle, raison avant la foi"
+        },
+        "effects": {
+          "moral": 33,
+          "religiao": 64,
+          "imigracao": 69
+        }
+      },
+      {
+        "id": "sociedade-terceira-posicao-1",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Nação unida pela fé e pela tradição",
+          "en": "A nation united by faith and tradition",
+          "es": "Una nación unida por la fe y la tradición",
+          "de": "Eine Nation, vereint durch Glaube und Tradition",
+          "it": "Una nazione unita da fede e tradizione",
+          "ru": "Нация, объединённая верой и традицией",
+          "fr": "Une nation unie par la foi et la tradition"
+        },
+        "effects": {
+          "moral": 10,
+          "religiao": 6,
+          "imigracao": 76
+        }
+      },
+      {
+        "id": "sociedade-terceira-posicao-2",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Povo e nação unidos acima das classes",
+          "en": "People and nation united above classes",
+          "es": "Pueblo y nación unidos por encima de las clases",
+          "de": "Volk und Nation vereint über den Klassen",
+          "it": "Popolo e nazione uniti oltre le classi",
+          "ru": "Народ и нация выше классов",
+          "fr": "Peuple et nation unis au-dessus des classes"
+        },
+        "effects": {
+          "moral": 19,
+          "religiao": 38,
+          "imigracao": 79
+        }
+      },
+      {
+        "id": "sociedade-terceira-posicao-3",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Nação moderna, laica e disciplinada",
+          "en": "A modern, secular, disciplined nation",
+          "es": "Una nación moderna, laica y disciplinada",
+          "de": "Eine moderne, säkulare, disziplinierte Nation",
+          "it": "Una nazione moderna, laica e disciplinata",
+          "ru": "Современная, светская, дисциплинированная нация",
+          "fr": "Une nation moderne, laïque et disciplinée"
+        },
+        "effects": {
+          "moral": 29,
+          "religiao": 81,
+          "imigracao": 77
+        }
+      },
+      {
+        "id": "sociedade-libertario-1",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Cada um vive como quiser, sem Estado",
+          "en": "Everyone lives as they wish, no state",
+          "es": "Cada uno vive como quiera, sin Estado",
+          "de": "Jeder lebt, wie er will, ohne Staat",
+          "it": "Ognuno vive come vuole, senza Stato",
+          "ru": "Каждый живёт как хочет, без государства",
+          "fr": "Chacun vit comme il veut, sans État"
+        },
+        "effects": {
+          "moral": 65,
+          "religiao": 77,
+          "imigracao": 24
+        }
+      },
+      {
+        "id": "sociedade-libertario-2",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Liberdade com tradição e fronteiras fechadas",
+          "en": "Freedom with tradition and closed borders",
+          "es": "Libertad con tradición y fronteras cerradas",
+          "de": "Freiheit mit Tradition und geschlossenen Grenzen",
+          "it": "Libertà con tradizione e confini chiusi",
+          "ru": "Свобода с традицией и закрытыми границами",
+          "fr": "Liberté avec tradition et frontières closes"
+        },
+        "effects": {
+          "moral": 19,
+          "religiao": 29,
+          "imigracao": 69
+        }
+      },
+      {
+        "id": "sociedade-libertario-3",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Liberdade econômica acima das pautas morais",
+          "en": "Economic freedom above moral causes",
+          "es": "Libertad económica por encima de causas morales",
+          "de": "Wirtschaftsfreiheit vor moralischen Anliegen",
+          "it": "Libertà economica prima delle cause morali",
+          "ru": "Экономическая свобода выше моральных идеалов",
+          "fr": "Liberté économique avant les causes morales"
+        },
+        "effects": {
+          "moral": 52,
+          "religiao": 61,
+          "imigracao": 42
+        }
+      },
+      {
+        "id": "sociedade-anarquismo-1",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Sem deuses, senhores e fronteiras",
+          "en": "No gods, masters or borders",
+          "es": "Sin dioses, amos ni fronteras",
+          "de": "Keine Götter, Herren oder Grenzen",
+          "it": "Né dèi, né padroni, né confini",
+          "ru": "Ни богов, ни господ, ни границ",
+          "fr": "Ni dieux, ni maîtres, ni frontières"
+        },
+        "effects": {
+          "moral": 82,
+          "religiao": 90,
+          "imigracao": 13
+        }
+      },
+      {
+        "id": "sociedade-anarquismo-2",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Comunidades livres e fé religiosa",
+          "en": "Free communities and religious faith",
+          "es": "Comunidades libres y fe religiosa",
+          "de": "Freie Gemeinschaften und religiöser Glaube",
+          "it": "Comunità libere e fede religiosa",
+          "ru": "Свободные общины и религиозная вера",
+          "fr": "Communautés libres et foi religieuse"
+        },
+        "effects": {
+          "moral": 58,
+          "religiao": 40,
           "imigracao": 20
         }
       },
       {
-        "id": "E",
+        "id": "sociedade-anarquismo-3",
+        "spectrum": "Anarquismo",
         "text": {
-          "pt": "Tradição e ordem, sem religião",
-          "en": "Tradition and order, without religion",
-          "es": "Tradición y orden, sin religión",
-          "de": "Tradition und Ordnung, ohne Religion",
-          "it": "Tradizione e ordine, senza religione",
-          "ru": "Традиция и порядок, без религии",
-          "fr": "La tradition et l’ordre, sans religion"
+          "pt": "Indivíduo livre, sem moral imposta",
+          "en": "A free individual, no imposed morals",
+          "es": "Individuo libre, sin moral impuesta",
+          "de": "Freies Individuum, ohne aufgezwungene Moral",
+          "it": "Individuo libero, senza morale imposta",
+          "ru": "Свободная личность, без навязанной морали",
+          "fr": "Individu libre, sans morale imposée"
         },
         "effects": {
-          "moral": 25,
-          "religiao": 82,
-          "imigracao": 65
-        }
-      },
-      {
-        "id": "F",
-        "text": {
-          "pt": "Fé a serviço da justiça social",
-          "en": "Faith in service of social justice",
-          "es": "Fe al servicio de la justicia social",
-          "de": "Glaube im Dienst sozialer Gerechtigkeit",
-          "it": "Fede al servizio della giustizia sociale",
-          "ru": "Вера на службе социальной справедливости",
-          "fr": "La foi au service de la justice sociale"
-        },
-        "effects": {
-          "moral": 72,
-          "religiao": 25,
-          "imigracao": 30
+          "moral": 65,
+          "religiao": 80,
+          "imigracao": 27
         }
       }
     ]
@@ -146,88 +476,435 @@
     },
     "options": [
       {
-        "id": "A",
+        "id": "poder-esquerda-radical-1",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Líder ou partido único, centralizado",
-          "en": "A single leader or party, centralized",
-          "es": "Un solo líder o partido, centralizado",
-          "de": "Ein Anführer oder eine Partei, zentralisiert",
-          "it": "Un solo capo o partito, centralizzato",
-          "ru": "Единый лидер или партия, централизованно",
-          "fr": "Un chef ou un parti unique, de façon centralisée"
+          "pt": "Partido revolucionário à frente do Estado",
+          "en": "A revolutionary party leading the state",
+          "es": "Un partido revolucionario al frente del Estado",
+          "de": "Eine revolutionäre Partei führt den Staat",
+          "it": "Un partito rivoluzionario alla guida dello Stato",
+          "ru": "Революционная партия во главе государства",
+          "fr": "Un parti révolutionnaire à la tête de l’État"
         },
         "effects": {
-          "representacao": 15,
-          "estrutura": 18,
-          "poder": 85
+          "representacao": 20,
+          "estrutura": 14,
+          "poder": 88
         }
       },
       {
-        "id": "B",
+        "id": "poder-esquerda-radical-2",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Elites decidem, com voto limitado",
-          "en": "Elites decide, with limited voting",
-          "es": "Deciden las élites, con voto limitado",
-          "de": "Eliten entscheiden, mit begrenztem Wahlrecht",
-          "it": "Decidono le élite, con voto limitato",
-          "ru": "Решает элита, при ограниченном голосовании",
-          "fr": "Les élites décident, avec un vote limité"
+          "pt": "Conselhos operários guiados pelo partido",
+          "en": "Workers' councils guided by the party",
+          "es": "Consejos obreros guiados por el partido",
+          "de": "Arbeiterräte unter Führung der Partei",
+          "it": "Consigli operai guidati dal partito",
+          "ru": "Советы рабочих под руководством партии",
+          "fr": "Conseils ouvriers guidés par le parti"
         },
         "effects": {
-          "representacao": 40,
-          "estrutura": 38,
+          "representacao": 49,
+          "estrutura": 25,
           "poder": 65
         }
       },
       {
-        "id": "C",
+        "id": "poder-esquerda-radical-3",
+        "spectrum": "Esquerda Radical",
+        "text": {
+          "pt": "Federação de povos sob um partido socialista",
+          "en": "A federation of peoples under a socialist party",
+          "es": "Federación de pueblos bajo un partido socialista",
+          "de": "Völkerföderation unter sozialistischer Partei",
+          "it": "Popoli federati sotto un partito socialista",
+          "ru": "Федерация народов под социалистической партией",
+          "fr": "Fédération de peuples sous un parti socialiste"
+        },
+        "effects": {
+          "representacao": 33,
+          "estrutura": 78,
+          "poder": 82
+        }
+      },
+      {
+        "id": "poder-esquerda-1",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Democracia com foco em justiça social",
+          "en": "Democracy focused on social justice",
+          "es": "Democracia centrada en la justicia social",
+          "de": "Demokratie mit Fokus auf soziale Gerechtigkeit",
+          "it": "Democrazia centrata sulla giustizia sociale",
+          "ru": "Демократия ради социальной справедливости",
+          "fr": "Démocratie centrée sur la justice sociale"
+        },
+        "effects": {
+          "representacao": 81,
+          "estrutura": 36,
+          "poder": 38
+        }
+      },
+      {
+        "id": "poder-esquerda-2",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Democracia participativa e poder local",
+          "en": "Participatory democracy and local power",
+          "es": "Democracia participativa y poder local",
+          "de": "Partizipative Demokratie und lokale Macht",
+          "it": "Democrazia partecipativa e potere locale",
+          "ru": "Демократия участия и местная власть",
+          "fr": "Démocratie participative et pouvoir local"
+        },
+        "effects": {
+          "representacao": 87,
+          "estrutura": 65,
+          "poder": 29
+        }
+      },
+      {
+        "id": "poder-esquerda-3",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Governo forte que lidera o povo",
+          "en": "A strong government that leads the people",
+          "es": "Un gobierno fuerte que guía al pueblo",
+          "de": "Eine starke Regierung, die das Volk führt",
+          "it": "Un governo forte che guida il popolo",
+          "ru": "Сильное правительство, ведущее народ",
+          "fr": "Un gouvernement fort qui guide le peuple"
+        },
+        "effects": {
+          "representacao": 40,
+          "estrutura": 24,
+          "poder": 70
+        }
+      },
+      {
+        "id": "poder-centro-1",
+        "spectrum": "Centro",
         "text": {
           "pt": "Democracia com freios e contrapesos",
           "en": "Democracy with checks and balances",
-          "es": "Democracia con contrapesos",
+          "es": "Democracia con frenos y contrapesos",
           "de": "Demokratie mit Gewaltenteilung",
           "it": "Democrazia con pesi e contrappesi",
-          "ru": "Демократия с системой сдержек и противовесов",
-          "fr": "La démocratie, avec des contre-pouvoirs"
+          "ru": "Демократия с сдержками и противовесами",
+          "fr": "Démocratie avec contre-pouvoirs"
         },
         "effects": {
           "representacao": 78,
-          "estrutura": 45,
-          "poder": 42
+          "estrutura": 35,
+          "poder": 48
         }
       },
       {
-        "id": "D",
+        "id": "poder-centro-2",
+        "spectrum": "Centro",
         "text": {
-          "pt": "Estado mínimo ou nenhum",
-          "en": "Little or no state",
-          "es": "Poco o ningún Estado",
-          "de": "Wenig oder kein Staat",
-          "it": "Poco o nessuno Stato",
-          "ru": "Минимум государства или его отсутствие",
-          "fr": "Un État minimal, ou pas d’État du tout"
+          "pt": "Poder dividido entre regiões autônomas",
+          "en": "Power shared among autonomous regions",
+          "es": "Poder compartido entre regiones autónomas",
+          "de": "Macht geteilt unter autonomen Regionen",
+          "it": "Potere condiviso tra regioni autonome",
+          "ru": "Власть, разделённая между автономными регионами",
+          "fr": "Pouvoir partagé entre régions autonomes"
         },
         "effects": {
-          "representacao": 70,
-          "estrutura": 88,
-          "poder": 12
+          "representacao": 79,
+          "estrutura": 68,
+          "poder": 38
         }
       },
       {
-        "id": "E",
+        "id": "poder-centro-3",
+        "spectrum": "Centro",
         "text": {
-          "pt": "Sem Estado, conselhos ou contratos",
-          "en": "No state, councils or contracts",
-          "es": "Sin Estado, con consejos o contratos",
-          "de": "Kein Staat, Räte oder Verträge",
-          "it": "Nessuno Stato: consigli o contratti",
-          "ru": "Без государства: советы или договоры",
-          "fr": "Pas d’État : des conseils ou des contrats"
+          "pt": "Governo forte, mas eleito",
+          "en": "A strong but elected government",
+          "es": "Un gobierno fuerte pero elegido",
+          "de": "Eine starke, aber gewählte Regierung",
+          "it": "Un governo forte ma eletto",
+          "ru": "Сильное, но избранное правительство",
+          "fr": "Un gouvernement fort mais élu"
         },
         "effects": {
-          "representacao": 90,
-          "estrutura": 95,
-          "poder": 8
+          "representacao": 55,
+          "estrutura": 28,
+          "poder": 62
+        }
+      },
+      {
+        "id": "poder-direita-1",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Democracia com autoridade e ordem",
+          "en": "Democracy with authority and order",
+          "es": "Democracia con autoridad y orden",
+          "de": "Demokratie mit Autorität und Ordnung",
+          "it": "Democrazia con autorità e ordine",
+          "ru": "Демократия с властью и порядком",
+          "fr": "Démocratie avec autorité et ordre"
+        },
+        "effects": {
+          "representacao": 72,
+          "estrutura": 28,
+          "poder": 60
+        }
+      },
+      {
+        "id": "poder-direita-2",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Elites preparadas, com voto limitado",
+          "en": "Capable elites, with limited voting",
+          "es": "Élites capaces, con voto limitado",
+          "de": "Fähige Eliten, mit beschränktem Wahlrecht",
+          "it": "Élite capaci, con voto limitato",
+          "ru": "Способные элиты, ограниченное голосование",
+          "fr": "Des élites capables, vote limité"
+        },
+        "effects": {
+          "representacao": 30,
+          "estrutura": 24,
+          "poder": 73
+        }
+      },
+      {
+        "id": "poder-direita-3",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Governo limitado e Constituição firme",
+          "en": "Limited government, a firm constitution",
+          "es": "Gobierno limitado, constitución firme",
+          "de": "Begrenzte Regierung, feste Verfassung",
+          "it": "Governo limitato, costituzione salda",
+          "ru": "Ограниченное правительство, твёрдая конституция",
+          "fr": "Gouvernement limité, constitution ferme"
+        },
+        "effects": {
+          "representacao": 72,
+          "estrutura": 68,
+          "poder": 46
+        }
+      },
+      {
+        "id": "poder-extrema-direita-1",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Líder ou monarca com poder absoluto",
+          "en": "A leader or monarch with absolute power",
+          "es": "Un líder o monarca con poder absoluto",
+          "de": "Ein Führer oder Monarch mit absoluter Macht",
+          "it": "Un capo o monarca con potere assoluto",
+          "ru": "Вождь или монарх с абсолютной властью",
+          "fr": "Un chef ou monarque au pouvoir absolu"
+        },
+        "effects": {
+          "representacao": 8,
+          "estrutura": 8,
+          "poder": 92
+        }
+      },
+      {
+        "id": "poder-extrema-direita-2",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Autoridade forte apoiada nos militares",
+          "en": "Strong authority backed by the military",
+          "es": "Autoridad fuerte respaldada por el ejército",
+          "de": "Starke Autorität, gestützt auf das Militär",
+          "it": "Autorità forte sostenuta dai militari",
+          "ru": "Сильная власть при поддержке армии",
+          "fr": "Autorité forte appuyée par l’armée"
+        },
+        "effects": {
+          "representacao": 24,
+          "estrutura": 25,
+          "poder": 76
+        }
+      },
+      {
+        "id": "poder-extrema-direita-3",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Comunidades locais sob autoridade tradicional",
+          "en": "Local communities under traditional authority",
+          "es": "Comunidades locales bajo autoridad tradicional",
+          "de": "Gemeinschaften unter traditioneller Autorität",
+          "it": "Comunità locali sotto autorità tradizionale",
+          "ru": "Местные общины под традиционной властью",
+          "fr": "Communautés locales sous autorité traditionnelle"
+        },
+        "effects": {
+          "representacao": 20,
+          "estrutura": 79,
+          "poder": 58
+        }
+      },
+      {
+        "id": "poder-terceira-posicao-1",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Partido único a serviço da nação",
+          "en": "A single party in service of the nation",
+          "es": "Un partido único al servicio de la nación",
+          "de": "Eine Einheitspartei im Dienst der Nation",
+          "it": "Un partito unico al servizio della nazione",
+          "ru": "Единая партия на службе нации",
+          "fr": "Un parti unique au service de la nation"
+        },
+        "effects": {
+          "representacao": 14,
+          "estrutura": 12,
+          "poder": 89
+        }
+      },
+      {
+        "id": "poder-terceira-posicao-2",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Estado corporativo guiado por um líder",
+          "en": "A corporatist state under one leader",
+          "es": "Un Estado corporativista bajo un solo líder",
+          "de": "Ein Ständestaat unter einem Führer",
+          "it": "Uno Stato corporativo sotto un solo capo",
+          "ru": "Корпоративное государство под одним вождём",
+          "fr": "Un État corporatiste sous un seul chef"
+        },
+        "effects": {
+          "representacao": 29,
+          "estrutura": 21,
+          "poder": 76
+        }
+      },
+      {
+        "id": "poder-terceira-posicao-3",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Estado forte com regiões autônomas",
+          "en": "A strong state with autonomous regions",
+          "es": "Un Estado fuerte con regiones autónomas",
+          "de": "Ein starker Staat mit autonomen Regionen",
+          "it": "Uno Stato forte con regioni autonome",
+          "ru": "Сильное государство с автономными регионами",
+          "fr": "Un État fort avec régions autonomes"
+        },
+        "effects": {
+          "representacao": 19,
+          "estrutura": 54,
+          "poder": 79
+        }
+      },
+      {
+        "id": "poder-libertario-1",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Sem Estado: contratos e mercado",
+          "en": "No state: contracts and markets",
+          "es": "Sin Estado: contratos y mercado",
+          "de": "Kein Staat: Verträge und Märkte",
+          "it": "Nessuno Stato: contratti e mercato",
+          "ru": "Без государства: договоры и рынок",
+          "fr": "Pas d’État : contrats et marché"
+        },
+        "effects": {
+          "representacao": 82,
+          "estrutura": 92,
+          "poder": 4
+        }
+      },
+      {
+        "id": "poder-libertario-2",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Estado mínimo, só para proteger direitos",
+          "en": "A minimal state that only protects rights",
+          "es": "Un Estado mínimo que solo protege derechos",
+          "de": "Ein Minimalstaat, der nur Rechte schützt",
+          "it": "Uno Stato minimo che protegge solo i diritti",
+          "ru": "Минимальное государство, защищающее права",
+          "fr": "Un État minimal qui protège seulement les droits"
+        },
+        "effects": {
+          "representacao": 76,
+          "estrutura": 75,
+          "poder": 24
+        }
+      },
+      {
+        "id": "poder-libertario-3",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Cidades privadas e microestados independentes",
+          "en": "Private cities and independent microstates",
+          "es": "Ciudades privadas y microestados independientes",
+          "de": "Private Städte und unabhängige Mikrostaaten",
+          "it": "Città private e microstati indipendenti",
+          "ru": "Частные города и независимые микрогосударства",
+          "fr": "Villes privées et micro-États indépendants"
+        },
+        "effects": {
+          "representacao": 42,
+          "estrutura": 94,
+          "poder": 16
+        }
+      },
+      {
+        "id": "poder-anarquismo-1",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Associação livre de trabalhadores organizados",
+          "en": "A free association of organized workers",
+          "es": "Libre asociación de trabajadores organizados",
+          "de": "Freie Vereinigung organisierter Arbeiter",
+          "it": "Libera associazione di lavoratori organizzati",
+          "ru": "Свободный союз организованных рабочих",
+          "fr": "Libre association de travailleurs organisés"
+        },
+        "effects": {
+          "representacao": 86,
+          "estrutura": 91,
+          "poder": 10
+        }
+      },
+      {
+        "id": "poder-anarquismo-2",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Conselhos de trabalhadores, sem partido",
+          "en": "Workers' councils, no party",
+          "es": "Consejos obreros, sin partido",
+          "de": "Arbeiterräte, ohne Partei",
+          "it": "Consigli operai, senza partito",
+          "ru": "Советы рабочих, без партии",
+          "fr": "Conseils ouvriers, sans parti"
+        },
+        "effects": {
+          "representacao": 86,
+          "estrutura": 76,
+          "poder": 19
+        }
+      },
+      {
+        "id": "poder-anarquismo-3",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Indivíduos livres, sem Estado nem chefes",
+          "en": "Free individuals, no state, no bosses",
+          "es": "Individuos libres, sin Estado ni patrones",
+          "de": "Freie Individuen, ohne Staat und Chefs",
+          "it": "Individui liberi, senza Stato né padroni",
+          "ru": "Свободные люди, без государства и хозяев",
+          "fr": "Individus libres, sans État ni patrons"
+        },
+        "effects": {
+          "representacao": 61,
+          "estrutura": 82,
+          "poder": 2
         }
       }
     ]
@@ -254,92 +931,332 @@
     },
     "options": [
       {
-        "id": "A",
+        "id": "economia-esquerda-radical-1",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Produção coletiva e planejada, sem patrões",
-          "en": "Collective, planned production, no bosses",
-          "es": "Producción colectiva y planificada, sin patrones",
-          "de": "Kollektive Planwirtschaft, ohne Chefs",
-          "it": "Produzione collettiva e pianificata, senza padroni",
-          "ru": "Коллективное, плановое производство, без хозяев",
-          "fr": "Une production collective et planifiée, sans patrons"
+          "pt": "Planejamento central e socialização",
+          "en": "Central planning and socialization",
+          "es": "Planificación central y socialización",
+          "de": "Zentrale Planung und Vergesellschaftung",
+          "it": "Pianificazione centrale e socializzazione",
+          "ru": "Централизованное планирование и обобществление",
+          "fr": "Planification centrale et socialisation"
         },
         "effects": {
           "economia": 92,
           "controle": 92,
-          "comercio": 80
+          "comercio": 82
         }
       },
       {
-        "id": "B",
+        "id": "economia-esquerda-radical-2",
+        "spectrum": "Esquerda Radical",
+        "text": {
+          "pt": "Estado estratégico e abertura econômica",
+          "en": "A strategic state and economic opening",
+          "es": "Estado estratégico y apertura económica",
+          "de": "Strategischer Staat und wirtschaftliche Öffnung",
+          "it": "Stato strategico e apertura economica",
+          "ru": "Стратегическое государство и открытая экономика",
+          "fr": "État stratégique et ouverture économique"
+        },
+        "effects": {
+          "economia": 79,
+          "controle": 82,
+          "comercio": 62
+        }
+      },
+      {
+        "id": "economia-esquerda-radical-3",
+        "spectrum": "Esquerda Radical",
+        "text": {
+          "pt": "Economia de mercado dirigida pelo partido",
+          "en": "A market economy directed by the party",
+          "es": "Economía de mercado dirigida por el partido",
+          "de": "Marktwirtschaft unter Führung der Partei",
+          "it": "Economia di mercato guidata dal partito",
+          "ru": "Рыночная экономика под руководством партии",
+          "fr": "Économie de marché dirigée par le parti"
+        },
+        "effects": {
+          "economia": 59,
+          "controle": 71,
+          "comercio": 40
+        }
+      },
+      {
+        "id": "economia-esquerda-1",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Estatização dos setores estratégicos",
+          "en": "State ownership of strategic sectors",
+          "es": "Estado dueño de los sectores estratégicos",
+          "de": "Staatseigentum in strategischen Sektoren",
+          "it": "Settori strategici di proprietà statale",
+          "ru": "Государство владеет стратегическими отраслями",
+          "fr": "Secteurs stratégiques propriété de l’État"
+        },
+        "effects": {
+          "economia": 90,
+          "controle": 86,
+          "comercio": 76
+        }
+      },
+      {
+        "id": "economia-esquerda-2",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Mercado aberto com Estado de bem-estar",
+          "en": "Open markets with a welfare state",
+          "es": "Mercados abiertos con Estado de bienestar",
+          "de": "Offene Märkte mit Sozialstaat",
+          "it": "Mercati aperti con Stato sociale",
+          "ru": "Открытые рынки и социальное государство",
+          "fr": "Marchés ouverts avec État-providence"
+        },
+        "effects": {
+          "economia": 64,
+          "controle": 58,
+          "comercio": 33
+        }
+      },
+      {
+        "id": "economia-esquerda-3",
+        "spectrum": "Esquerda",
         "text": {
           "pt": "Cooperativas, Estado social e regulação",
           "en": "Co-ops, welfare state and regulation",
           "es": "Cooperativas, Estado de bienestar y regulación",
           "de": "Genossenschaften, Sozialstaat und Regulierung",
-          "it": "Cooperative, Stato sociale e regolamentazione",
-          "ru": "Кооперативы, государство всеобщего благосостояния и регулирование",
-          "fr": "Des coopératives, un État-providence et de la régulation"
+          "it": "Cooperative, Stato sociale e regolazione",
+          "ru": "Кооперативы, соцгосударство и регулирование",
+          "fr": "Coopératives, État-providence et régulation"
         },
         "effects": {
           "economia": 76,
-          "controle": 66,
+          "controle": 72,
+          "comercio": 59
+        }
+      },
+      {
+        "id": "economia-centro-1",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Economia mista, Estado e mercado juntos",
+          "en": "A mixed economy, state and market together",
+          "es": "Economía mixta, Estado y mercado juntos",
+          "de": "Gemischte Wirtschaft aus Staat und Markt",
+          "it": "Economia mista, Stato e mercato insieme",
+          "ru": "Смешанная экономика: государство и рынок",
+          "fr": "Économie mixte, État et marché ensemble"
+        },
+        "effects": {
+          "economia": 56,
+          "controle": 54,
+          "comercio": 40
+        }
+      },
+      {
+        "id": "economia-centro-2",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Mercado com regras e rede de proteção",
+          "en": "Markets with rules and a safety net",
+          "es": "Mercados con reglas y red de protección",
+          "de": "Märkte mit Regeln und sozialem Netz",
+          "it": "Mercati con regole e rete di protezione",
+          "ru": "Рынок с правилами и сеткой защиты",
+          "fr": "Marchés avec règles et filet de sécurité"
+        },
+        "effects": {
+          "economia": 40,
+          "controle": 35,
+          "comercio": 28
+        }
+      },
+      {
+        "id": "economia-centro-3",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Indústria nacional guiada pelo Estado",
+          "en": "National industry guided by the state",
+          "es": "Industria nacional guiada por el Estado",
+          "de": "Nationale Industrie unter staatlicher Lenkung",
+          "it": "Industria nazionale guidata dallo Stato",
+          "ru": "Государство ведёт национальную промышленность",
+          "fr": "Industrie nationale guidée par l’État"
+        },
+        "effects": {
+          "economia": 66,
+          "controle": 70,
+          "comercio": 67
+        }
+      },
+      {
+        "id": "economia-direita-1",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Livre mercado e impostos baixos",
+          "en": "Free markets and low taxes",
+          "es": "Libre mercado e impuestos bajos",
+          "de": "Freie Märkte und niedrige Steuern",
+          "it": "Libero mercato e tasse basse",
+          "ru": "Свободный рынок и низкие налоги",
+          "fr": "Libre marché et impôts bas"
+        },
+        "effects": {
+          "economia": 28,
+          "controle": 28,
+          "comercio": 26
+        }
+      },
+      {
+        "id": "economia-direita-2",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Economia de mercado com justiça social",
+          "en": "A market economy with social justice",
+          "es": "Economía de mercado con justicia social",
+          "de": "Marktwirtschaft mit sozialer Gerechtigkeit",
+          "it": "Economia di mercato con giustizia sociale",
+          "ru": "Рынок с социальной справедливостью",
+          "fr": "Économie de marché avec justice sociale"
+        },
+        "effects": {
+          "economia": 52,
+          "controle": 65,
           "comercio": 55
         }
       },
       {
-        "id": "C",
+        "id": "economia-direita-3",
+        "spectrum": "Direita",
         "text": {
-          "pt": "Mercado com regras e rede de proteção",
-          "en": "Markets with rules and a safety net",
-          "es": "Mercados con reglas y una red de protección",
-          "de": "Märkte mit Regeln und sozialem Netz",
-          "it": "Mercati con regole e una rete di protezione",
-          "ru": "Рынки с правилами и сетью социальной защиты",
-          "fr": "Des marchés encadrés par des règles et un filet de protection sociale"
+          "pt": "Mercado livre, com indústria nacional protegida",
+          "en": "Free markets, protected national industry",
+          "es": "Libre mercado, industria nacional protegida",
+          "de": "Freie Märkte, geschützte nationale Industrie",
+          "it": "Libero mercato, industria nazionale protetta",
+          "ru": "Свободный рынок, но защита своей индустрии",
+          "fr": "Libre marché, industrie nationale protégée"
         },
         "effects": {
-          "economia": 42,
-          "controle": 44,
-          "comercio": 42
+          "economia": 33,
+          "controle": 38,
+          "comercio": 68
         }
       },
       {
-        "id": "D",
+        "id": "economia-extrema-direita-1",
+        "spectrum": "Extrema Direita",
         "text": {
-          "pt": "Patrões e sindicatos unidos pelo Estado",
-          "en": "Bosses and unions united by the state",
-          "es": "Patrones y sindicatos unidos por el Estado",
-          "de": "Unternehmer und Gewerkschaften, vom Staat vereint",
-          "it": "Imprenditori e sindacati uniti dallo Stato",
-          "ru": "Хозяева и профсоюзы, объединенные государством",
-          "fr": "Patrons et syndicats réunis par l’État"
+          "pt": "Economia nacional dirigida pelo Estado",
+          "en": "A national economy directed by the state",
+          "es": "Economía nacional dirigida por el Estado",
+          "de": "Nationale Wirtschaft unter Staatslenkung",
+          "it": "Economia nazionale diretta dallo Stato",
+          "ru": "Государство направляет национальную экономику",
+          "fr": "Économie nationale dirigée par l’État"
         },
         "effects": {
-          "economia": 65,
-          "controle": 84,
-          "comercio": 88
+          "economia": 56,
+          "controle": 78,
+          "comercio": 84
         }
       },
       {
-        "id": "E",
+        "id": "economia-extrema-direita-2",
+        "spectrum": "Extrema Direita",
         "text": {
           "pt": "Empresas nacionais protegidas pelo Estado",
           "en": "National firms shielded by the state",
           "es": "Empresas nacionales protegidas por el Estado",
-          "de": "Heimische Firmen, vom Staat geschützt",
+          "de": "Nationale Firmen unter Staatsschutz",
           "it": "Imprese nazionali protette dallo Stato",
-          "ru": "Национальные фирмы под защитой государства",
-          "fr": "Des entreprises nationales protégées par l’État"
+          "ru": "Национальные компании под защитой государства",
+          "fr": "Entreprises nationales protégées par l’État"
         },
         "effects": {
-          "economia": 38,
-          "controle": 60,
+          "economia": 36,
+          "controle": 66,
+          "comercio": 66
+        }
+      },
+      {
+        "id": "economia-extrema-direita-3",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Livre mercado e propriedade acima de tudo",
+          "en": "Free markets and property above all",
+          "es": "Libre mercado y propiedad ante todo",
+          "de": "Freie Märkte und Eigentum über alles",
+          "it": "Libero mercato e proprietà sopra ogni cosa",
+          "ru": "Свободный рынок и собственность превыше всего",
+          "fr": "Libre marché et propriété avant tout"
+        },
+        "effects": {
+          "economia": 22,
+          "controle": 26,
+          "comercio": 23
+        }
+      },
+      {
+        "id": "economia-terceira-posicao-1",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Patrões e sindicatos unidos pelo Estado",
+          "en": "Bosses and unions united by the state",
+          "es": "Patrones y sindicatos unidos por el Estado",
+          "de": "Staat vereint Unternehmer und Gewerkschaften",
+          "it": "Datori di lavoro e sindacati uniti dallo Stato",
+          "ru": "Хозяева и профсоюзы, объединённые государством",
+          "fr": "Patrons et syndicats unis par l’État"
+        },
+        "effects": {
+          "economia": 59,
+          "controle": 75,
           "comercio": 80
         }
       },
       {
-        "id": "F",
+        "id": "economia-terceira-posicao-2",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Economia nacionalista conduzida pelo Estado",
+          "en": "A nationalist economy led by the state",
+          "es": "Economía nacionalista liderada por el Estado",
+          "de": "Nationalistische Wirtschaft unter Staatsführung",
+          "it": "Economia nazionalista guidata dallo Stato",
+          "ru": "Государство ведёт националистическую экономику",
+          "fr": "Économie nationaliste menée par l’État"
+        },
+        "effects": {
+          "economia": 83,
+          "controle": 89,
+          "comercio": 87
+        }
+      },
+      {
+        "id": "economia-terceira-posicao-3",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Estado forte com propriedade privada",
+          "en": "A strong state with private property",
+          "es": "Estado fuerte con propiedad privada",
+          "de": "Starker Staat mit Privateigentum",
+          "it": "Stato forte con proprietà privata",
+          "ru": "Сильное государство и частная собственность",
+          "fr": "État fort avec propriété privée"
+        },
+        "effects": {
+          "economia": 46,
+          "controle": 65,
+          "comercio": 55
+        }
+      },
+      {
+        "id": "economia-libertario-1",
+        "spectrum": "Libertário",
         "text": {
           "pt": "Livre comércio e impostos mínimos",
           "en": "Free trade and minimal taxes",
@@ -347,12 +1264,102 @@
           "de": "Freihandel und minimale Steuern",
           "it": "Libero scambio e tasse minime",
           "ru": "Свободная торговля и минимальные налоги",
-          "fr": "Le libre-échange et des impôts minimaux"
+          "fr": "Libre-échange et impôts minimaux"
         },
         "effects": {
-          "economia": 12,
-          "controle": 8,
+          "economia": 9,
+          "controle": 6,
           "comercio": 12
+        }
+      },
+      {
+        "id": "economia-libertario-2",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Mercado livre e inovação, com poucas regras",
+          "en": "Free markets and innovation, few rules",
+          "es": "Libre mercado e innovación, pocas reglas",
+          "de": "Freie Märkte und Innovation, wenig Regeln",
+          "it": "Libero mercato e innovazione, poche regole",
+          "ru": "Свободный рынок и инновации, мало правил",
+          "fr": "Libre marché et innovation, peu de règles"
+        },
+        "effects": {
+          "economia": 21,
+          "controle": 22,
+          "comercio": 31
+        }
+      },
+      {
+        "id": "economia-libertario-3",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Mercado livre e imposto sobre a terra",
+          "en": "Free markets with a land tax",
+          "es": "Libre mercado con impuesto a la tierra",
+          "de": "Freie Märkte mit Bodensteuer",
+          "it": "Libero mercato con imposta sulla terra",
+          "ru": "Свободный рынок с налогом на землю",
+          "fr": "Libre marché avec impôt foncier"
+        },
+        "effects": {
+          "economia": 45,
+          "controle": 24,
+          "comercio": 11
+        }
+      },
+      {
+        "id": "economia-anarquismo-1",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Comunas autossuficientes, terra em comum",
+          "en": "Self-sufficient communes, common land",
+          "es": "Comunas autosuficientes, tierra común",
+          "de": "Autarke Kommunen, gemeinsames Land",
+          "it": "Comuni autosufficienti, terra comune",
+          "ru": "Самодостаточные коммуны, общая земля",
+          "fr": "Communes autosuffisantes, terre commune"
+        },
+        "effects": {
+          "economia": 85,
+          "controle": 71,
+          "comercio": 70
+        }
+      },
+      {
+        "id": "economia-anarquismo-2",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Sindicatos e conselhos controlam a produção",
+          "en": "Unions and councils control production",
+          "es": "Sindicatos y consejos controlan la producción",
+          "de": "Gewerkschaften und Räte steuern die Produktion",
+          "it": "Sindacati e consigli controllano la produzione",
+          "ru": "Профсоюзы и советы управляют производством",
+          "fr": "Syndicats et conseils contrôlent la production"
+        },
+        "effects": {
+          "economia": 83,
+          "controle": 69,
+          "comercio": 36
+        }
+      },
+      {
+        "id": "economia-anarquismo-3",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Cooperativas trocando livremente",
+          "en": "Co-ops trading freely",
+          "es": "Cooperativas que comercian libremente",
+          "de": "Genossenschaften mit freiem Handel",
+          "it": "Cooperative che commerciano liberamente",
+          "ru": "Кооперативы со свободной торговлей",
+          "fr": "Coopératives qui commercent librement"
+        },
+        "effects": {
+          "economia": 55,
+          "controle": 32,
+          "comercio": 64
         }
       }
     ]
@@ -379,23 +1386,161 @@
     },
     "options": [
       {
-        "id": "A",
+        "id": "mundo-esquerda-radical-1",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Potência militar influente",
-          "en": "An influential military power",
-          "es": "Una potencia militar influyente",
-          "de": "Als einflussreiche Militärmacht",
-          "it": "Una potenza militare influente",
-          "ru": "Влиятельная военная держава",
-          "fr": "Une puissance militaire influente"
+          "pt": "Bloco socialista contra o imperialismo",
+          "en": "A socialist bloc against imperialism",
+          "es": "Un bloque socialista contra el imperialismo",
+          "de": "Sozialistischer Block gegen Imperialismus",
+          "it": "Un blocco socialista contro l'imperialismo",
+          "ru": "Социалистический блок против империализма",
+          "fr": "Un bloc socialiste contre l’impérialisme"
         },
         "effects": {
-          "diplomacia": 85,
-          "intervencao": 15
+          "diplomacia": 62,
+          "intervencao": 44
         }
       },
       {
-        "id": "B",
+        "id": "mundo-esquerda-radical-2",
+        "spectrum": "Esquerda Radical",
+        "text": {
+          "pt": "Apoiar revoluções no mundo todo",
+          "en": "Support revolutions worldwide",
+          "es": "Apoyar las revoluciones en todo el mundo",
+          "de": "Revolutionen weltweit unterstützen",
+          "it": "Sostenere le rivoluzioni nel mondo",
+          "ru": "Поддерживать революции по всему миру",
+          "fr": "Soutenir les révolutions dans le monde"
+        },
+        "effects": {
+          "diplomacia": 79,
+          "intervencao": 27
+        }
+      },
+      {
+        "id": "mundo-esquerda-radical-3",
+        "spectrum": "Esquerda Radical",
+        "text": {
+          "pt": "Soberania socialista, sem se alinhar a blocos",
+          "en": "Socialist sovereignty, aligned with no bloc",
+          "es": "Soberanía socialista, sin bloques",
+          "de": "Sozialistische Souveränität, ohne Blockbindung",
+          "it": "Sovranità socialista, senza blocchi",
+          "ru": "Социалистический суверенитет, вне блоков",
+          "fr": "Souveraineté socialiste, sans bloc"
+        },
+        "effects": {
+          "diplomacia": 46,
+          "intervencao": 64
+        }
+      },
+      {
+        "id": "mundo-esquerda-1",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Diplomacia e cooperação internacional",
+          "en": "Diplomacy and international cooperation",
+          "es": "Diplomacia y cooperación internacional",
+          "de": "Diplomatie und internationale Zusammenarbeit",
+          "it": "Diplomazia e cooperazione internazionale",
+          "ru": "Дипломатия и международное сотрудничество",
+          "fr": "Diplomatie et coopération internationale"
+        },
+        "effects": {
+          "diplomacia": 34,
+          "intervencao": 58
+        }
+      },
+      {
+        "id": "mundo-esquerda-2",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Paz e solidariedade entre os povos",
+          "en": "Peace and solidarity among peoples",
+          "es": "Paz y solidaridad entre los pueblos",
+          "de": "Frieden und Solidarität unter den Völkern",
+          "it": "Pace e solidarietà tra i popoli",
+          "ru": "Мир и солидарность между народами",
+          "fr": "Paix et solidarité entre les peuples"
+        },
+        "effects": {
+          "diplomacia": 19,
+          "intervencao": 72
+        }
+      },
+      {
+        "id": "mundo-esquerda-3",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Soberania nacional e integração regional",
+          "en": "National sovereignty and regional integration",
+          "es": "Soberanía nacional e integración regional",
+          "de": "Nationale Souveränität und regionale Integration",
+          "it": "Sovranità nazionale e integrazione regionale",
+          "ru": "Суверенитет и региональная интеграция",
+          "fr": "Souveraineté nationale et intégration régionale"
+        },
+        "effects": {
+          "diplomacia": 55,
+          "intervencao": 42
+        }
+      },
+      {
+        "id": "mundo-centro-1",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Diplomacia antes da força",
+          "en": "Diplomacy before force",
+          "es": "Diplomacia antes que la fuerza",
+          "de": "Diplomatie vor Gewalt",
+          "it": "Diplomazia prima della forza",
+          "ru": "Дипломатия прежде силы",
+          "fr": "La diplomatie avant la force"
+        },
+        "effects": {
+          "diplomacia": 38,
+          "intervencao": 52
+        }
+      },
+      {
+        "id": "mundo-centro-2",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Neutralidade e mediação de conflitos",
+          "en": "Neutrality and conflict mediation",
+          "es": "Neutralidad y mediación de conflictos",
+          "de": "Neutralität und Konfliktvermittlung",
+          "it": "Neutralità e mediazione dei conflitti",
+          "ru": "Нейтралитет и посредничество в конфликтах",
+          "fr": "Neutralité et médiation des conflits"
+        },
+        "effects": {
+          "diplomacia": 22,
+          "intervencao": 70
+        }
+      },
+      {
+        "id": "mundo-centro-3",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Defesa forte e alianças confiáveis",
+          "en": "Strong defense and reliable alliances",
+          "es": "Defensa fuerte y alianzas confiables",
+          "de": "Starke Verteidigung und verlässliche Bündnisse",
+          "it": "Difesa forte e alleanze affidabili",
+          "ru": "Сильная оборона и надёжные союзы",
+          "fr": "Défense solide et alliances fiables"
+        },
+        "effects": {
+          "diplomacia": 54,
+          "intervencao": 37
+        }
+      },
+      {
+        "id": "mundo-direita-1",
+        "spectrum": "Direita",
         "text": {
           "pt": "Defesa forte e aliados próximos",
           "en": "Strong defense and close allies",
@@ -403,47 +1548,220 @@
           "de": "Starke Verteidigung und enge Verbündete",
           "it": "Difesa forte e alleati vicini",
           "ru": "Сильная оборона и близкие союзники",
-          "fr": "Une défense forte et des alliés proches"
+          "fr": "Défense solide et alliés proches"
         },
         "effects": {
-          "diplomacia": 60,
-          "intervencao": 40
+          "diplomacia": 54,
+          "intervencao": 42
         }
       },
       {
-        "id": "C",
+        "id": "mundo-direita-2",
+        "spectrum": "Direita",
         "text": {
-          "pt": "Diplomacia antes da força",
-          "en": "Diplomacy before force",
-          "es": "Diplomacia antes que fuerza",
-          "de": "Diplomatie vor Gewalt",
-          "it": "La diplomazia prima della forza",
-          "ru": "Дипломатия прежде силы",
-          "fr": "La diplomatie avant la force"
+          "pt": "Potência militar influente",
+          "en": "An influential military power",
+          "es": "Una potencia militar influyente",
+          "de": "Eine einflussreiche Militärmacht",
+          "it": "Una potenza militare influente",
+          "ru": "Влиятельная военная держава",
+          "fr": "Une puissance militaire influente"
         },
         "effects": {
-          "diplomacia": 30,
+          "diplomacia": 73,
+          "intervencao": 25
+        }
+      },
+      {
+        "id": "mundo-direita-3",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Comércio e diplomacia, sem entrar em guerras",
+          "en": "Trade and diplomacy, no wars",
+          "es": "Comercio y diplomacia, sin guerras",
+          "de": "Handel und Diplomatie, keine Kriege",
+          "it": "Commercio e diplomazia, niente guerre",
+          "ru": "Торговля и дипломатия, без войн",
+          "fr": "Commerce et diplomatie, pas de guerres"
+        },
+        "effects": {
+          "diplomacia": 34,
           "intervencao": 62
         }
       },
       {
-        "id": "D",
+        "id": "mundo-extrema-direita-1",
+        "spectrum": "Extrema Direita",
         "text": {
-          "pt": "Armado, mas fora de guerras alheias",
-          "en": "Armed, but out of others' wars",
-          "es": "Armado, pero fuera de guerras ajenas",
-          "de": "Bewaffnet, aber raus aus fremden Kriegen",
-          "it": "Armato, ma fuori dalle guerre altrui",
-          "ru": "Вооруженный нейтралитет, вне чужих войн",
-          "fr": "Une neutralité armée, hors des guerres des autres"
+          "pt": "Império militar que se expande",
+          "en": "An expanding military empire",
+          "es": "Un imperio militar en expansión",
+          "de": "Ein expandierendes Militärimperium",
+          "it": "Un impero militare in espansione",
+          "ru": "Растущая военная империя",
+          "fr": "Un empire militaire en expansion"
         },
         "effects": {
-          "diplomacia": 70,
-          "intervencao": 80
+          "diplomacia": 88,
+          "intervencao": 12
         }
       },
       {
-        "id": "E",
+        "id": "mundo-extrema-direita-2",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Nação forte e armada contra seus inimigos",
+          "en": "A strong, armed nation against its enemies",
+          "es": "Una nación fuerte y armada contra sus enemigos",
+          "de": "Starke, bewaffnete Nation gegen ihre Feinde",
+          "it": "Una nazione forte e armata contro i nemici",
+          "ru": "Сильная вооружённая нация против врагов",
+          "fr": "Une nation forte et armée face à ses ennemis"
+        },
+        "effects": {
+          "diplomacia": 74,
+          "intervencao": 30
+        }
+      },
+      {
+        "id": "mundo-extrema-direita-3",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Reinos e cidades aliados, sem império",
+          "en": "Kingdoms and cities allied, no empire",
+          "es": "Reinos y ciudades aliados, sin imperio",
+          "de": "Verbündete Reiche und Städte, kein Imperium",
+          "it": "Regni e città alleati, senza impero",
+          "ru": "Союз королевств и городов, без империи",
+          "fr": "Royaumes et cités alliés, sans empire"
+        },
+        "effects": {
+          "diplomacia": 58,
+          "intervencao": 60
+        }
+      },
+      {
+        "id": "mundo-terceira-posicao-1",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Mundo multipolar e civilizações soberanas",
+          "en": "A multipolar world of sovereign civilizations",
+          "es": "Un mundo multipolar de civilizaciones soberanas",
+          "de": "Eine multipolare Welt souveräner Zivilisationen",
+          "it": "Un mondo multipolare di civiltà sovrane",
+          "ru": "Многополярный мир суверенных цивилизаций",
+          "fr": "Monde multipolaire de civilisations souveraines"
+        },
+        "effects": {
+          "diplomacia": 75,
+          "intervencao": 30
+        }
+      },
+      {
+        "id": "mundo-terceira-posicao-2",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Império poderoso e expansionista",
+          "en": "A powerful, expansionist empire",
+          "es": "Un imperio poderoso y expansionista",
+          "de": "Ein mächtiges, expansionistisches Imperium",
+          "it": "Un impero potente ed espansionista",
+          "ru": "Могучая экспансионистская империя",
+          "fr": "Un empire puissant et expansionniste"
+        },
+        "effects": {
+          "diplomacia": 90,
+          "intervencao": 13
+        }
+      },
+      {
+        "id": "mundo-terceira-posicao-3",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Soberania e realismo político",
+          "en": "Sovereignty and political realism",
+          "es": "Soberanía y realismo político",
+          "de": "Souveränität und politischer Realismus",
+          "it": "Sovranità e realismo politico",
+          "ru": "Суверенитет и политический реализм",
+          "fr": "Souveraineté et réalisme politique"
+        },
+        "effects": {
+          "diplomacia": 54,
+          "intervencao": 56
+        }
+      },
+      {
+        "id": "mundo-libertario-1",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Comércio com todos, alianças com ninguém",
+          "en": "Trade with all, alliances with none",
+          "es": "Comercio con todos, alianzas con nadie",
+          "de": "Handel mit allen, Bündnisse mit keinem",
+          "it": "Commercio con tutti, alleanze con nessuno",
+          "ru": "Торговля со всеми, союзов ни с кем",
+          "fr": "Commerce avec tous, alliances avec personne"
+        },
+        "effects": {
+          "diplomacia": 15,
+          "intervencao": 84
+        }
+      },
+      {
+        "id": "mundo-libertario-2",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Livre comércio e paz entre as nações",
+          "en": "Free trade and peace among nations",
+          "es": "Libre comercio y paz entre naciones",
+          "de": "Freihandel und Frieden unter den Nationen",
+          "it": "Libero scambio e pace tra le nazioni",
+          "ru": "Свободная торговля и мир между нациями",
+          "fr": "Libre-échange et paix entre les nations"
+        },
+        "effects": {
+          "diplomacia": 30,
+          "intervencao": 68
+        }
+      },
+      {
+        "id": "mundo-libertario-3",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Defesa forte contra regimes hostis",
+          "en": "Strong defense against hostile regimes",
+          "es": "Defensa fuerte contra regímenes hostiles",
+          "de": "Starke Verteidigung gegen feindliche Regime",
+          "it": "Difesa forte contro i regimi ostili",
+          "ru": "Сильная оборона против враждебных режимов",
+          "fr": "Défense solide contre les régimes hostiles"
+        },
+        "effects": {
+          "diplomacia": 68,
+          "intervencao": 40
+        }
+      },
+      {
+        "id": "mundo-anarquismo-1",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Solidariedade entre povos, sem exércitos",
+          "en": "Solidarity among peoples, no armies",
+          "es": "Solidaridad entre pueblos, sin ejércitos",
+          "de": "Solidarität unter Völkern, keine Armeen",
+          "it": "Solidarietà tra i popoli, niente eserciti",
+          "ru": "Солидарность народов, без армий",
+          "fr": "Solidarité entre les peuples, sans armées"
+        },
+        "effects": {
+          "diplomacia": 18,
+          "intervencao": 78
+        }
+      },
+      {
+        "id": "mundo-anarquismo-2",
+        "spectrum": "Anarquismo",
         "text": {
           "pt": "Paz e não intervenção, sempre",
           "en": "Peace and non-intervention, always",
@@ -451,11 +1769,28 @@
           "de": "Frieden und Nichteinmischung, immer",
           "it": "Pace e non intervento, sempre",
           "ru": "Мир и невмешательство, всегда",
-          "fr": "La paix et la non-ingérence, toujours"
+          "fr": "Paix et non-intervention, toujours"
         },
         "effects": {
-          "diplomacia": 8,
-          "intervencao": 90
+          "diplomacia": 2,
+          "intervencao": 94
+        }
+      },
+      {
+        "id": "mundo-anarquismo-3",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Milícias populares, sem exército",
+          "en": "People's militias, no army",
+          "es": "Milicias populares, sin ejército",
+          "de": "Volksmilizen, keine Armee",
+          "it": "Milizie popolari, niente esercito",
+          "ru": "Народные ополчения, без армии",
+          "fr": "Milices populaires, sans armée"
+        },
+        "effects": {
+          "diplomacia": 41,
+          "intervencao": 76
         }
       }
     ]
@@ -482,78 +1817,387 @@
     },
     "options": [
       {
-        "id": "A",
+        "id": "tecnologia-esquerda-radical-1",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Voltar à natureza, sem indústria",
-          "en": "Back to nature, no industry",
-          "es": "Volver a la naturaleza, sin industria",
-          "de": "Zurück zur Natur, ohne Industrie",
-          "it": "Ritorno alla natura, niente industria",
-          "ru": "Назад к природе, без промышленности",
-          "fr": "Retour à la nature, sans industrie"
+          "pt": "Terra e comunidade compartilhados",
+          "en": "Shared land and community",
+          "es": "Tierra y comunidad compartidas",
+          "de": "Gemeinsames Land und Gemeinschaft",
+          "it": "Terra e comunità condivise",
+          "ru": "Общая земля и община",
+          "fr": "Terre et communauté partagées"
         },
         "effects": {
-          "tecnologia": 8
+          "tecnologia": 22
         }
       },
       {
-        "id": "B",
+        "id": "tecnologia-esquerda-radical-2",
+        "spectrum": "Esquerda Radical",
         "text": {
-          "pt": "Natureza acima do progresso",
-          "en": "Nature before progress",
-          "es": "La naturaleza antes que el progreso",
-          "de": "Natur vor Fortschritt",
-          "it": "La natura prima del progresso",
-          "ru": "Природа важнее прогресса",
-          "fr": "La nature avant le progrès"
+          "pt": "Tecnologia sob controle do Estado",
+          "en": "Technology under state control",
+          "es": "Tecnología bajo control del Estado",
+          "de": "Technologie unter staatlicher Kontrolle",
+          "it": "Tecnologia sotto il controllo dello Stato",
+          "ru": "Технологии под контролем государства",
+          "fr": "Technologie sous contrôle de l’État"
         },
         "effects": {
-          "tecnologia": 30
+          "tecnologia": 59
         }
       },
       {
-        "id": "C",
+        "id": "tecnologia-esquerda-radical-3",
+        "spectrum": "Esquerda Radical",
+        "text": {
+          "pt": "Industrializar e planejar o progresso",
+          "en": "Industrialize and plan progress",
+          "es": "Industrializar y planificar el progreso",
+          "de": "Fortschritt industrialisieren und planen",
+          "it": "Industrializzare e pianificare il progresso",
+          "ru": "Индустриализировать и планировать прогресс",
+          "fr": "Industrialiser et planifier le progrès"
+        },
+        "effects": {
+          "tecnologia": 74
+        }
+      },
+      {
+        "id": "tecnologia-esquerda-1",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Natureza acima do lucro",
+          "en": "Nature above profit",
+          "es": "La naturaleza por encima del lucro",
+          "de": "Natur vor Profit",
+          "it": "La natura prima del profitto",
+          "ru": "Природа важнее прибыли",
+          "fr": "La nature avant le profit"
+        },
+        "effects": {
+          "tecnologia": 27
+        }
+      },
+      {
+        "id": "tecnologia-esquerda-2",
+        "spectrum": "Esquerda",
         "text": {
           "pt": "Equilíbrio entre progresso e natureza",
           "en": "Balance progress and nature",
-          "es": "Equilibrar progreso y naturaleza",
+          "es": "Equilibrio entre progreso y naturaleza",
           "de": "Fortschritt und Natur im Gleichgewicht",
           "it": "Equilibrio tra progresso e natura",
           "ru": "Баланс прогресса и природы",
-          "fr": "Un équilibre entre progrès et nature"
+          "fr": "Équilibre entre progrès et nature"
+        },
+        "effects": {
+          "tecnologia": 52
+        }
+      },
+      {
+        "id": "tecnologia-esquerda-3",
+        "spectrum": "Esquerda",
+        "text": {
+          "pt": "Ciência e tecnologia para todos",
+          "en": "Science and technology for everyone",
+          "es": "Ciencia y tecnología para todos",
+          "de": "Wissenschaft und Technik für alle",
+          "it": "Scienza e tecnologia per tutti",
+          "ru": "Наука и технологии для всех",
+          "fr": "Science et technologie pour tous"
+        },
+        "effects": {
+          "tecnologia": 69
+        }
+      },
+      {
+        "id": "tecnologia-centro-1",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Cautela com mudanças rápidas",
+          "en": "Caution with rapid change",
+          "es": "Cautela ante el cambio rápido",
+          "de": "Vorsicht bei raschem Wandel",
+          "it": "Cautela di fronte al cambiamento rapido",
+          "ru": "Осторожность с быстрыми переменами",
+          "fr": "Prudence face au changement rapide"
+        },
+        "effects": {
+          "tecnologia": 27
+        }
+      },
+      {
+        "id": "tecnologia-centro-2",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Inovação com regulação",
+          "en": "Innovation with regulation",
+          "es": "Innovación con regulación",
+          "de": "Innovation mit Regulierung",
+          "it": "Innovazione con regolazione",
+          "ru": "Инновации с регулированием",
+          "fr": "Innovation avec régulation"
+        },
+        "effects": {
+          "tecnologia": 53
+        }
+      },
+      {
+        "id": "tecnologia-centro-3",
+        "spectrum": "Centro",
+        "text": {
+          "pt": "Especialistas e ciência guiando o progresso",
+          "en": "Experts and science guiding progress",
+          "es": "Expertos y ciencia guiando el progreso",
+          "de": "Experten und Wissenschaft lenken den Fortschritt",
+          "it": "Esperti e scienza a guida del progresso",
+          "ru": "Эксперты и наука ведут прогресс",
+          "fr": "Experts et science à la tête du progrès"
+        },
+        "effects": {
+          "tecnologia": 70
+        }
+      },
+      {
+        "id": "tecnologia-direita-1",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Tecnologia com valores tradicionais",
+          "en": "Technology with traditional values",
+          "es": "Tecnología con valores tradicionales",
+          "de": "Technologie mit traditionellen Werten",
+          "it": "Tecnologia con valori tradizionali",
+          "ru": "Технологии с традиционными ценностями",
+          "fr": "Technologie et valeurs traditionnelles"
+        },
+        "effects": {
+          "tecnologia": 28
+        }
+      },
+      {
+        "id": "tecnologia-direita-2",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Progresso gradual, com responsabilidade",
+          "en": "Gradual progress, with responsibility",
+          "es": "Progreso gradual, con responsabilidad",
+          "de": "Schrittweiser Fortschritt, mit Verantwortung",
+          "it": "Progresso graduale, con responsabilità",
+          "ru": "Постепенный прогресс, с ответственностью",
+          "fr": "Progrès graduel, avec responsabilité"
+        },
+        "effects": {
+          "tecnologia": 55
+        }
+      },
+      {
+        "id": "tecnologia-direita-3",
+        "spectrum": "Direita",
+        "text": {
+          "pt": "Inovação livre puxada pelo mercado",
+          "en": "Free, market-driven innovation",
+          "es": "Innovación libre, impulsada por el mercado",
+          "de": "Freie, marktgetriebene Innovation",
+          "it": "Innovazione libera, guidata dal mercato",
+          "ru": "Свободные инновации, движимые рынком",
+          "fr": "Innovation libre, portée par le marché"
+        },
+        "effects": {
+          "tecnologia": 70
+        }
+      },
+      {
+        "id": "tecnologia-extrema-direita-1",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Voltar à terra e aos costumes",
+          "en": "Back to the land and old ways",
+          "es": "Volver a la tierra y a las costumbres antiguas",
+          "de": "Zurück zum Land und zu alten Bräuchen",
+          "it": "Ritorno alla terra e alle vecchie usanze",
+          "ru": "Назад к земле и старым обычаям",
+          "fr": "Retour à la terre et aux anciennes coutumes"
+        },
+        "effects": {
+          "tecnologia": 22
+        }
+      },
+      {
+        "id": "tecnologia-extrema-direita-2",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Tecnologia sob o controle da autoridade",
+          "en": "Technology under the authority's control",
+          "es": "Tecnología bajo el control de la autoridad",
+          "de": "Technologie unter Kontrolle der Autorität",
+          "it": "Tecnologia sotto il controllo dell'autorità",
+          "ru": "Технологии под контролем власти",
+          "fr": "Technologie sous le contrôle de l’autorité"
+        },
+        "effects": {
+          "tecnologia": 56
+        }
+      },
+      {
+        "id": "tecnologia-extrema-direita-3",
+        "spectrum": "Extrema Direita",
+        "text": {
+          "pt": "Tecnologia para o poder da nação",
+          "en": "Technology for national power",
+          "es": "Tecnología para el poder nacional",
+          "de": "Technologie für nationale Macht",
+          "it": "Tecnologia per la potenza nazionale",
+          "ru": "Технологии ради мощи нации",
+          "fr": "Technologie pour la puissance nationale"
+        },
+        "effects": {
+          "tecnologia": 74
+        }
+      },
+      {
+        "id": "tecnologia-terceira-posicao-1",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Tradição e espírito acima da tecnologia",
+          "en": "Tradition and spirit above technology",
+          "es": "Tradición y espíritu por encima de la tecnología",
+          "de": "Tradition und Geist über der Technologie",
+          "it": "Tradizione e spirito sopra la tecnologia",
+          "ru": "Традиция и дух выше технологий",
+          "fr": "Tradition et esprit au-dessus de la technologie"
+        },
+        "effects": {
+          "tecnologia": 28
+        }
+      },
+      {
+        "id": "tecnologia-terceira-posicao-2",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Progresso guiado pela tradição",
+          "en": "Progress guided by tradition",
+          "es": "Progreso guiado por la tradición",
+          "de": "Fortschritt, von Tradition geleitet",
+          "it": "Progresso guidato dalla tradizione",
+          "ru": "Прогресс под руководством традиции",
+          "fr": "Progrès guidé par la tradition"
+        },
+        "effects": {
+          "tecnologia": 52
+        }
+      },
+      {
+        "id": "tecnologia-terceira-posicao-3",
+        "spectrum": "Terceira Posição",
+        "text": {
+          "pt": "Modernizar e industrializar a nação",
+          "en": "Modernize and industrialize the nation",
+          "es": "Modernizar e industrializar la nación",
+          "de": "Die Nation modernisieren und industrialisieren",
+          "it": "Modernizzare e industrializzare la nazione",
+          "ru": "Модернизировать и индустриализировать нацию",
+          "fr": "Moderniser et industrialiser la nation"
+        },
+        "effects": {
+          "tecnologia": 74
+        }
+      },
+      {
+        "id": "tecnologia-libertario-1",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Inovação com responsabilidade individual",
+          "en": "Innovation with individual responsibility",
+          "es": "Innovación con responsabilidad individual",
+          "de": "Innovation mit Eigenverantwortung",
+          "it": "Innovazione con responsabilità individuale",
+          "ru": "Инновации с личной ответственностью",
+          "fr": "Innovation avec responsabilité individuelle"
+        },
+        "effects": {
+          "tecnologia": 58
+        }
+      },
+      {
+        "id": "tecnologia-libertario-2",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Inovação livre, sem regulação",
+          "en": "Free innovation, no regulation",
+          "es": "Innovación libre, sin regulación",
+          "de": "Freie Innovation, ohne Regulierung",
+          "it": "Innovazione libera, senza regolazione",
+          "ru": "Свободные инновации, без регулирования",
+          "fr": "Innovation libre, sans régulation"
+        },
+        "effects": {
+          "tecnologia": 73
+        }
+      },
+      {
+        "id": "tecnologia-libertario-3",
+        "spectrum": "Libertário",
+        "text": {
+          "pt": "Acelerar a tecnologia, sem freios",
+          "en": "Accelerate technology, no brakes",
+          "es": "Acelerar la tecnología, sin frenos",
+          "de": "Technologie beschleunigen, ohne Bremsen",
+          "it": "Accelerare la tecnologia, senza freni",
+          "ru": "Ускорять технологии, без тормозов",
+          "fr": "Accélérer la technologie, sans frein"
+        },
+        "effects": {
+          "tecnologia": 89
+        }
+      },
+      {
+        "id": "tecnologia-anarquismo-1",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Vida simples e comunitária, perto da terra",
+          "en": "A simple, communal life near the land",
+          "es": "Vida sencilla y comunal junto a la tierra",
+          "de": "Ein einfaches Gemeinschaftsleben nahe dem Land",
+          "it": "Vita semplice e comunitaria vicino alla terra",
+          "ru": "Простая общинная жизнь у земли",
+          "fr": "Vie simple et communautaire près de la terre"
+        },
+        "effects": {
+          "tecnologia": 18
+        }
+      },
+      {
+        "id": "tecnologia-anarquismo-2",
+        "spectrum": "Anarquismo",
+        "text": {
+          "pt": "Tecnologia a serviço das comunidades",
+          "en": "Technology serving communities",
+          "es": "Tecnología al servicio de las comunidades",
+          "de": "Technologie im Dienst der Gemeinschaften",
+          "it": "Tecnologia al servizio delle comunità",
+          "ru": "Технологии на службе общин",
+          "fr": "Technologie au service des communautés"
         },
         "effects": {
           "tecnologia": 50
         }
       },
       {
-        "id": "D",
+        "id": "tecnologia-anarquismo-3",
+        "spectrum": "Anarquismo",
         "text": {
-          "pt": "Tecnologia e indústria como motor",
-          "en": "Technology and industry as the engine",
-          "es": "Tecnología e industria como motor",
-          "de": "Technologie und Industrie als Motor",
-          "it": "Tecnologia e industria come motore",
-          "ru": "Технологии и промышленность как двигатель",
-          "fr": "La technologie et l’industrie comme moteur"
+          "pt": "Tecnologia livre para libertar todos",
+          "en": "Free technology to liberate everyone",
+          "es": "Tecnología libre para liberar a todos",
+          "de": "Freie Technologie, um alle zu befreien",
+          "it": "Tecnologia libera per liberare tutti",
+          "ru": "Свободные технологии для освобождения всех",
+          "fr": "Technologie libre pour libérer tous"
         },
         "effects": {
           "tecnologia": 72
-        }
-      },
-      {
-        "id": "E",
-        "text": {
-          "pt": "Acelerar a tecnologia, sem freios",
-          "en": "Accelerate technology, no brakes",
-          "es": "Acelerar la tecnología, sin frenos",
-          "de": "Technologie beschleunigen, ohne Bremse",
-          "it": "Accelerare la tecnologia, senza freni",
-          "ru": "Ускорять технологии, без тормозов",
-          "fr": "Accélérer la technologie, sans frein"
-        },
-        "effects": {
-          "tecnologia": 92
         }
       }
     ]

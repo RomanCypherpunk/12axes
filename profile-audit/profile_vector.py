@@ -16,6 +16,7 @@ Uso na linha de comando:
     python profile-audit/profile_vector.py <arquivo-de-saida.json>
         imprime o vetor calculado dessa saida
 """
+import hashlib
 import json
 import os
 import sys
@@ -39,27 +40,71 @@ def question_map():
 
 
 def archetype_questions():
+    """Banco atual: 3 alternativas por espectro em cada tema (ids como "poder-anarquismo-1")."""
     return _load('archetype-questions.json')
+
+
+def legacy_archetype_questions():
+    """Banco antigo (letras A-F), so para ler as respostas arquivadas antes da troca."""
+    return _load('archetype-questions-v1.json')
+
+
+def display_order(question):
+    """Ordem das alternativas no prompt: embaralhada de forma fixa, para os grupos de 3 do mesmo espectro nao aparecerem
+    juntos e induzirem a resposta. O numero mostrado no prompt e a posicao nesta lista."""
+    return sorted(question['options'], key=lambda o: hashlib.md5(o['id'].encode('utf-8')).hexdigest())
+
+
+def _option_for(question, value):
+    """Alternativa escolhida: aceita o id ou o numero (1-24) mostrado no prompt."""
+    if value is None:
+        return None
+    text = str(value).strip()
+    if text.isdigit():
+        options = display_order(question)
+        index = int(text) - 1
+        return options[index] if 0 <= index < len(options) else None
+    return next((o for o in question['options'] if o['id'] == text), None)
+
+
+def _bank_for(choices):
+    """O banco antigo vale quando as escolhas usam as letras dele; o resto usa o banco atual."""
+    legacy = legacy_archetype_questions()
+    if choices and all(_option_for(q, choices.get(q['id'])) is not None for q in legacy if q['id'] in choices)             and all(str(v).strip().isalpha() and len(str(v).strip()) == 1 for v in choices.values()):
+        return legacy
+    return archetype_questions()
 
 
 def archetype_problems(data):
     """Lista de problemas no bloco 'archetype' da saida (vazia se estiver ok)."""
-    questions = archetype_questions()
     choices = data.get(ARCHETYPE_KEY)
+    questions = _bank_for(choices if isinstance(choices, dict) else {})
     if not isinstance(choices, dict):
         return [f"bloco '{ARCHETYPE_KEY}' ausente — responda as {len(questions)} perguntas de arquetipo"]
     problems = []
     for q in questions:
         opt = choices.get(q['id'])
-        valid = [o['id'] for o in q['options']]
         if opt is None:
             problems.append(f"pergunta de arquetipo '{q['id']}' sem resposta")
-        elif opt not in valid:
-            problems.append(f"'{q['id']}': alternativa '{opt}' invalida (validas: {'/'.join(valid)})")
+        elif _option_for(q, opt) is None:
+            problems.append(f"'{q['id']}': alternativa '{opt}' invalida (use o numero de 1 a {len(q['options'])})")
     unknown = set(choices) - {q['id'] for q in questions}
     if unknown:
         problems.append(f"perguntas de arquetipo desconhecidas: {sorted(unknown)}")
     return problems
+
+
+def normalize_archetype(data):
+    """Troca os numeros do prompt pelos ids das alternativas (o que se arquiva em answers/)."""
+    choices = data.get(ARCHETYPE_KEY)
+    if not isinstance(choices, dict):
+        return data
+    questions = {q['id']: q for q in _bank_for(choices)}
+    for qid, value in list(choices.items()):
+        opt = _option_for(questions[qid], value) if qid in questions else None
+        if opt is not None:
+            choices[qid] = opt['id']
+    return data
 
 
 def compute_vector(data, qmap=None):
@@ -73,8 +118,8 @@ def compute_vector(data, qmap=None):
             totals[ax][0] += (s if q['agreePole'] == 'LEFT' else 1 - s) * q.get('weight', 1)
             totals[ax][1] += q.get('weight', 1)
     choices = data.get(ARCHETYPE_KEY) or {}
-    for q in archetype_questions():
-        opt = next((o for o in q['options'] if o['id'] == choices.get(q['id'])), None)
+    for q in _bank_for(choices):
+        opt = _option_for(q, choices.get(q['id']))
         if opt is None:
             continue
         for ax, left_percent in opt['effects'].items():
@@ -84,20 +129,23 @@ def compute_vector(data, qmap=None):
 
 
 def archetype_prompt_block():
-    """Bloco de texto com as perguntas de arquetipo, para o fim do prompt do subagente."""
+    """Bloco de texto com as perguntas de arquetipo, para o fim do prompt do subagente.
+
+    As alternativas vao numeradas, sem o id: o id diz o espectro de cada uma e induziria a resposta.
+    """
     lines = [
         "",
         "=== PERGUNTAS DE ARQUETIPO (multipla escolha) ===",
         "Alem das 240 perguntas acima, responda estas perguntas de multipla escolha como o proprio",
         "perfil responderia no quiz: escolha UMA alternativa por pergunta, a que um adepto/porta-voz",
         "real marcaria. Escolha pelo sentido do texto; nao existe alternativa 'neutra' nem opcao de",
-        "pular. Grave a letra da alternativa (ex.: \"A\") no bloco \"archetype\" do JSON.",
+        "pular. Grave o NUMERO da alternativa (ex.: \"7\") no bloco \"archetype\" do JSON.",
     ]
     for q in archetype_questions():
         lines.append("")
         lines.append(f"[id={q['id']}] {q['text']['pt']}")
-        for o in q['options']:
-            lines.append(f"  {o['id']}) {o['text']['pt']}")
+        for number, o in enumerate(display_order(q), 1):
+            lines.append(f"  {number}) {o['text']['pt']}")
     return "\n".join(lines) + "\n"
 
 
@@ -110,6 +158,7 @@ if __name__ == "__main__":
             data = json.load(f)
         for p in archetype_problems(data):
             print("AVISO:", p)
+        normalize_archetype(data)
         print(json.dumps(compute_vector(data), ensure_ascii=False))
     else:
         print(__doc__)

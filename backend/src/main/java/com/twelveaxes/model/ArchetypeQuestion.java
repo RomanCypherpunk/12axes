@@ -15,7 +15,11 @@ public record ArchetypeQuestion(
         Map<String, String> text,
         List<Option> options
 ) {
-    public record Option(String id, Map<String, String> text, Map<String, Double> effects) {}
+    /**
+     * Alternativa do banco. {@code spectrum} é a categoria de ideologia (mesmos valores de ideologies.json) a que ela
+     * pertence: o quiz mostra a cada usuário só as alternativas dos espectros das ideologias mais compatíveis com ele.
+     */
+    public record Option(String id, String spectrum, Map<String, String> text, Map<String, Double> effects) {}
 
     /** Versão enviada ao frontend: só os textos do idioma pedido, sem os efeitos. */
     public record View(String id, String label, String text, List<OptionView> options) {}
@@ -23,11 +27,16 @@ public record ArchetypeQuestion(
     public record OptionView(String id, String text) {}
 
     public View view(String lang) {
+        return view(lang, options);
+    }
+
+    /** Versão enviada ao frontend com só as alternativas escolhidas para o usuário. */
+    public View view(String lang, List<Option> shown) {
         return new View(
                 id,
                 localized(label, lang),
                 localized(text, lang),
-                options.stream().map(option -> new OptionView(option.id(), localized(option.text(), lang))).toList()
+                shown.stream().map(option -> new OptionView(option.id(), localized(option.text(), lang))).toList()
         );
     }
 

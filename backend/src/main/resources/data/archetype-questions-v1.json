@@ -1,0 +1,561 @@
+[
+  {
+    "id": "sociedade",
+    "label": {
+      "pt": "Sociedade",
+      "en": "Society",
+      "es": "Sociedad",
+      "de": "Gesellschaft",
+      "it": "Società",
+      "ru": "Общество",
+      "fr": "Société"
+    },
+    "text": {
+      "pt": "A sociedade deve se apoiar em quê?",
+      "en": "What should society rest on?",
+      "es": "¿En qué debe apoyarse la sociedad?",
+      "de": "Worauf sollte die Gesellschaft beruhen?",
+      "it": "Su che cosa dovrebbe fondarsi la società?",
+      "ru": "На чем должно держаться общество?",
+      "fr": "Sur quoi la société doit-elle reposer ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Fé, família e tradição da nação",
+          "en": "Faith, family and national tradition",
+          "es": "Fe, familia y tradición nacional",
+          "de": "Glaube, Familie und nationale Tradition",
+          "it": "Fede, famiglia e tradizione nazionale",
+          "ru": "Вера, семья и национальная традиция",
+          "fr": "La foi, la famille et la tradition nationale"
+        },
+        "effects": {
+          "moral": 12,
+          "religiao": 20,
+          "imigracao": 82
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Costumes e fé, mudando devagar",
+          "en": "Custom and faith, changing slowly",
+          "es": "Costumbres y fe, con cambios lentos",
+          "de": "Brauch und Glaube, mit langsamem Wandel",
+          "it": "Costumi e fede, con cambiamenti lenti",
+          "ru": "Обычай и вера, меняющиеся медленно",
+          "fr": "Les coutumes et la foi, qui changent lentement"
+        },
+        "effects": {
+          "moral": 32,
+          "religiao": 42,
+          "imigracao": 60
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Cada um vive como quiser",
+          "en": "Live and let live",
+          "es": "Vive y deja vivir",
+          "de": "Leben und leben lassen",
+          "it": "Vivi e lascia vivere",
+          "ru": "Живи сам и давай жить другим",
+          "fr": "Vivre et laisser vivre"
+        },
+        "effects": {
+          "moral": 55,
+          "religiao": 60,
+          "imigracao": 40
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Igualdade, diversidade e direitos civis",
+          "en": "Equality, diversity and civil rights",
+          "es": "Igualdad, diversidad y derechos civiles",
+          "de": "Gleichheit, Vielfalt und Bürgerrechte",
+          "it": "Uguaglianza, diversità e diritti civili",
+          "ru": "Равенство, разнообразие и гражданские права",
+          "fr": "L’égalité, la diversité et les droits civiques"
+        },
+        "effects": {
+          "moral": 80,
+          "religiao": 75,
+          "imigracao": 20
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Tradição e ordem, sem religião",
+          "en": "Tradition and order, without religion",
+          "es": "Tradición y orden, sin religión",
+          "de": "Tradition und Ordnung, ohne Religion",
+          "it": "Tradizione e ordine, senza religione",
+          "ru": "Традиция и порядок, без религии",
+          "fr": "La tradition et l’ordre, sans religion"
+        },
+        "effects": {
+          "moral": 25,
+          "religiao": 82,
+          "imigracao": 65
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "pt": "Fé a serviço da justiça social",
+          "en": "Faith in service of social justice",
+          "es": "Fe al servicio de la justicia social",
+          "de": "Glaube im Dienst sozialer Gerechtigkeit",
+          "it": "Fede al servizio della giustizia sociale",
+          "ru": "Вера на службе социальной справедливости",
+          "fr": "La foi au service de la justice sociale"
+        },
+        "effects": {
+          "moral": 72,
+          "religiao": 25,
+          "imigracao": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "poder",
+    "label": {
+      "pt": "Poder",
+      "en": "Power",
+      "es": "Poder",
+      "de": "Macht",
+      "it": "Potere",
+      "ru": "Власть",
+      "fr": "Pouvoir"
+    },
+    "text": {
+      "pt": "Como o poder deve ser organizado?",
+      "en": "How should power be organized?",
+      "es": "¿Cómo debe organizarse el poder?",
+      "de": "Wie sollte die Macht organisiert sein?",
+      "it": "Come dovrebbe essere organizzato il potere?",
+      "ru": "Как должна быть устроена власть?",
+      "fr": "Comment le pouvoir doit-il être organisé ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Líder ou partido único, centralizado",
+          "en": "A single leader or party, centralized",
+          "es": "Un solo líder o partido, centralizado",
+          "de": "Ein Anführer oder eine Partei, zentralisiert",
+          "it": "Un solo capo o partito, centralizzato",
+          "ru": "Единый лидер или партия, централизованно",
+          "fr": "Un chef ou un parti unique, de façon centralisée"
+        },
+        "effects": {
+          "representacao": 15,
+          "estrutura": 18,
+          "poder": 85
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Elites decidem, com voto limitado",
+          "en": "Elites decide, with limited voting",
+          "es": "Deciden las élites, con voto limitado",
+          "de": "Eliten entscheiden, mit begrenztem Wahlrecht",
+          "it": "Decidono le élite, con voto limitato",
+          "ru": "Решает элита, при ограниченном голосовании",
+          "fr": "Les élites décident, avec un vote limité"
+        },
+        "effects": {
+          "representacao": 40,
+          "estrutura": 38,
+          "poder": 65
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Democracia com freios e contrapesos",
+          "en": "Democracy with checks and balances",
+          "es": "Democracia con contrapesos",
+          "de": "Demokratie mit Gewaltenteilung",
+          "it": "Democrazia con pesi e contrappesi",
+          "ru": "Демократия с системой сдержек и противовесов",
+          "fr": "La démocratie, avec des contre-pouvoirs"
+        },
+        "effects": {
+          "representacao": 78,
+          "estrutura": 45,
+          "poder": 42
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Estado mínimo ou nenhum",
+          "en": "Little or no state",
+          "es": "Poco o ningún Estado",
+          "de": "Wenig oder kein Staat",
+          "it": "Poco o nessuno Stato",
+          "ru": "Минимум государства или его отсутствие",
+          "fr": "Un État minimal, ou pas d’État du tout"
+        },
+        "effects": {
+          "representacao": 70,
+          "estrutura": 88,
+          "poder": 12
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Sem Estado, conselhos ou contratos",
+          "en": "No state, councils or contracts",
+          "es": "Sin Estado, con consejos o contratos",
+          "de": "Kein Staat, Räte oder Verträge",
+          "it": "Nessuno Stato: consigli o contratti",
+          "ru": "Без государства: советы или договоры",
+          "fr": "Pas d’État : des conseils ou des contrats"
+        },
+        "effects": {
+          "representacao": 90,
+          "estrutura": 95,
+          "poder": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "economia",
+    "label": {
+      "pt": "Economia",
+      "en": "Economy",
+      "es": "Economía",
+      "de": "Wirtschaft",
+      "it": "Economia",
+      "ru": "Экономика",
+      "fr": "Économie"
+    },
+    "text": {
+      "pt": "Quem deve controlar a produção?",
+      "en": "Who should control production?",
+      "es": "¿Quién debe controlar la producción?",
+      "de": "Wer sollte die Produktion kontrollieren?",
+      "it": "Chi dovrebbe controllare la produzione?",
+      "ru": "Кто должен контролировать производство?",
+      "fr": "Qui doit contrôler la production ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Produção coletiva e planejada, sem patrões",
+          "en": "Collective, planned production, no bosses",
+          "es": "Producción colectiva y planificada, sin patrones",
+          "de": "Kollektive Planwirtschaft, ohne Chefs",
+          "it": "Produzione collettiva e pianificata, senza padroni",
+          "ru": "Коллективное, плановое производство, без хозяев",
+          "fr": "Une production collective et planifiée, sans patrons"
+        },
+        "effects": {
+          "economia": 92,
+          "controle": 92,
+          "comercio": 80
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Cooperativas, Estado social e regulação",
+          "en": "Co-ops, welfare state and regulation",
+          "es": "Cooperativas, Estado de bienestar y regulación",
+          "de": "Genossenschaften, Sozialstaat und Regulierung",
+          "it": "Cooperative, Stato sociale e regolamentazione",
+          "ru": "Кооперативы, государство всеобщего благосостояния и регулирование",
+          "fr": "Des coopératives, un État-providence et de la régulation"
+        },
+        "effects": {
+          "economia": 76,
+          "controle": 66,
+          "comercio": 55
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Mercado com regras e rede de proteção",
+          "en": "Markets with rules and a safety net",
+          "es": "Mercados con reglas y una red de protección",
+          "de": "Märkte mit Regeln und sozialem Netz",
+          "it": "Mercati con regole e una rete di protezione",
+          "ru": "Рынки с правилами и сетью социальной защиты",
+          "fr": "Des marchés encadrés par des règles et un filet de protection sociale"
+        },
+        "effects": {
+          "economia": 42,
+          "controle": 44,
+          "comercio": 42
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Patrões e sindicatos unidos pelo Estado",
+          "en": "Bosses and unions united by the state",
+          "es": "Patrones y sindicatos unidos por el Estado",
+          "de": "Unternehmer und Gewerkschaften, vom Staat vereint",
+          "it": "Imprenditori e sindacati uniti dallo Stato",
+          "ru": "Хозяева и профсоюзы, объединенные государством",
+          "fr": "Patrons et syndicats réunis par l’État"
+        },
+        "effects": {
+          "economia": 65,
+          "controle": 84,
+          "comercio": 88
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Empresas nacionais protegidas pelo Estado",
+          "en": "National firms shielded by the state",
+          "es": "Empresas nacionales protegidas por el Estado",
+          "de": "Heimische Firmen, vom Staat geschützt",
+          "it": "Imprese nazionali protette dallo Stato",
+          "ru": "Национальные фирмы под защитой государства",
+          "fr": "Des entreprises nationales protégées par l’État"
+        },
+        "effects": {
+          "economia": 38,
+          "controle": 60,
+          "comercio": 80
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "pt": "Livre comércio e impostos mínimos",
+          "en": "Free trade and minimal taxes",
+          "es": "Libre comercio e impuestos mínimos",
+          "de": "Freihandel und minimale Steuern",
+          "it": "Libero scambio e tasse minime",
+          "ru": "Свободная торговля и минимальные налоги",
+          "fr": "Le libre-échange et des impôts minimaux"
+        },
+        "effects": {
+          "economia": 12,
+          "controle": 8,
+          "comercio": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "mundo",
+    "label": {
+      "pt": "Mundo",
+      "en": "World",
+      "es": "Mundo",
+      "de": "Welt",
+      "it": "Mondo",
+      "ru": "Мир",
+      "fr": "Monde"
+    },
+    "text": {
+      "pt": "Como o país deve agir no mundo?",
+      "en": "How should the country act abroad?",
+      "es": "¿Cómo debe actuar el país en el exterior?",
+      "de": "Wie sollte das Land im Ausland auftreten?",
+      "it": "Come dovrebbe agire il paese all'estero?",
+      "ru": "Как стране следует действовать за рубежом?",
+      "fr": "Comment le pays doit-il agir à l’étranger ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Potência militar influente",
+          "en": "An influential military power",
+          "es": "Una potencia militar influyente",
+          "de": "Als einflussreiche Militärmacht",
+          "it": "Una potenza militare influente",
+          "ru": "Влиятельная военная держава",
+          "fr": "Une puissance militaire influente"
+        },
+        "effects": {
+          "diplomacia": 85,
+          "intervencao": 15
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Defesa forte e aliados próximos",
+          "en": "Strong defense and close allies",
+          "es": "Defensa fuerte y aliados cercanos",
+          "de": "Starke Verteidigung und enge Verbündete",
+          "it": "Difesa forte e alleati vicini",
+          "ru": "Сильная оборона и близкие союзники",
+          "fr": "Une défense forte et des alliés proches"
+        },
+        "effects": {
+          "diplomacia": 60,
+          "intervencao": 40
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Diplomacia antes da força",
+          "en": "Diplomacy before force",
+          "es": "Diplomacia antes que fuerza",
+          "de": "Diplomatie vor Gewalt",
+          "it": "La diplomazia prima della forza",
+          "ru": "Дипломатия прежде силы",
+          "fr": "La diplomatie avant la force"
+        },
+        "effects": {
+          "diplomacia": 30,
+          "intervencao": 62
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Armado, mas fora de guerras alheias",
+          "en": "Armed, but out of others' wars",
+          "es": "Armado, pero fuera de guerras ajenas",
+          "de": "Bewaffnet, aber raus aus fremden Kriegen",
+          "it": "Armato, ma fuori dalle guerre altrui",
+          "ru": "Вооруженный нейтралитет, вне чужих войн",
+          "fr": "Une neutralité armée, hors des guerres des autres"
+        },
+        "effects": {
+          "diplomacia": 70,
+          "intervencao": 80
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Paz e não intervenção, sempre",
+          "en": "Peace and non-intervention, always",
+          "es": "Paz y no intervención, siempre",
+          "de": "Frieden und Nichteinmischung, immer",
+          "it": "Pace e non intervento, sempre",
+          "ru": "Мир и невмешательство, всегда",
+          "fr": "La paix et la non-ingérence, toujours"
+        },
+        "effects": {
+          "diplomacia": 8,
+          "intervencao": 90
+        }
+      }
+    ]
+  },
+  {
+    "id": "tecnologia",
+    "label": {
+      "pt": "Tecnologia",
+      "en": "Technology",
+      "es": "Tecnología",
+      "de": "Technologie",
+      "it": "Tecnologia",
+      "ru": "Технологии",
+      "fr": "Technologie"
+    },
+    "text": {
+      "pt": "Qual deve ser o papel da tecnologia?",
+      "en": "What role should technology play?",
+      "es": "¿Qué papel debe tener la tecnología?",
+      "de": "Welche Rolle sollte Technologie spielen?",
+      "it": "Che ruolo dovrebbe avere la tecnologia?",
+      "ru": "Какую роль должны играть технологии?",
+      "fr": "Quel rôle la technologie doit-elle jouer ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Voltar à natureza, sem indústria",
+          "en": "Back to nature, no industry",
+          "es": "Volver a la naturaleza, sin industria",
+          "de": "Zurück zur Natur, ohne Industrie",
+          "it": "Ritorno alla natura, niente industria",
+          "ru": "Назад к природе, без промышленности",
+          "fr": "Retour à la nature, sans industrie"
+        },
+        "effects": {
+          "tecnologia": 8
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Natureza acima do progresso",
+          "en": "Nature before progress",
+          "es": "La naturaleza antes que el progreso",
+          "de": "Natur vor Fortschritt",
+          "it": "La natura prima del progresso",
+          "ru": "Природа важнее прогресса",
+          "fr": "La nature avant le progrès"
+        },
+        "effects": {
+          "tecnologia": 30
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Equilíbrio entre progresso e natureza",
+          "en": "Balance progress and nature",
+          "es": "Equilibrar progreso y naturaleza",
+          "de": "Fortschritt und Natur im Gleichgewicht",
+          "it": "Equilibrio tra progresso e natura",
+          "ru": "Баланс прогресса и природы",
+          "fr": "Un équilibre entre progrès et nature"
+        },
+        "effects": {
+          "tecnologia": 50
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Tecnologia e indústria como motor",
+          "en": "Technology and industry as the engine",
+          "es": "Tecnología e industria como motor",
+          "de": "Technologie und Industrie als Motor",
+          "it": "Tecnologia e industria come motore",
+          "ru": "Технологии и промышленность как двигатель",
+          "fr": "La technologie et l’industrie comme moteur"
+        },
+        "effects": {
+          "tecnologia": 72
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Acelerar a tecnologia, sem freios",
+          "en": "Accelerate technology, no brakes",
+          "es": "Acelerar la tecnología, sin frenos",
+          "de": "Technologie beschleunigen, ohne Bremse",
+          "it": "Accelerare la tecnologia, senza freni",
+          "ru": "Ускорять технологии, без тормозов",
+          "fr": "Accélérer la technologie, sans frein"
+        },
+        "effects": {
+          "tecnologia": 92
+        }
+      }
+    ]
+  }
+]

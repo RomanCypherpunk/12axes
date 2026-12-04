@@ -139,12 +139,12 @@ METODOLOGIA (obrigatória):
 SAIDA (obrigatoria): use a ferramenta Write para gravar UM arquivo JSON estrito (sem markdown, sem comentarios) exatamente neste caminho:
 <caminho absoluto para profile-audit/subagent-out/{catalog}/{id}.json>
 
-Formato exato do JSON (as chaves de "answers" devem ser os ids das perguntas; cada eixo com exatamente 20 respostas; todos os 12 eixos presentes; mais o bloco "archetype" com a letra escolhida em cada pergunta de arquétipo do fim deste prompt):
+Formato exato do JSON (as chaves de "answers" devem ser os ids das perguntas; cada eixo com exatamente 20 respostas; todos os 12 eixos presentes; mais o bloco "archetype" com o número escolhido em cada pergunta de arquétipo do fim deste prompt):
 {
   "estrutura": { "personaBrief": "...", "answers": { "estrutura_01": "C", "estrutura_07": "DT", ... } },
   "representacao": { "personaBrief": "...", "answers": { ... } },
   ... (todos os 12 eixos: estrutura, representacao, poder, imigracao, diplomacia, intervencao, economia, controle, comercio, religiao, moral, tecnologia),
-  "archetype": { "sociedade": "A", "poder": "C", "economia": "B", "mundo": "C", "tecnologia": "D" }
+  "archetype": { "sociedade": "7", "poder": "12", "economia": "3", "mundo": "21", "tecnologia": "9" }
 }
 
 Depois de gravar o arquivo, responda apenas com "OK {catalog}:{id}" e um resumo de 1 linha. Não cole o JSON inteiro na resposta.
@@ -210,7 +210,7 @@ arquivo/chave conforme a tabela da seção "Os quatro catálogos"):
 ```python
 import json, sys
 sys.path.insert(0, 'profile-audit')
-from profile_vector import compute_vector, AXIS_ORDER  # 240 perguntas + arquétipo
+from profile_vector import compute_vector, normalize_archetype, AXIS_ORDER  # 240 perguntas + arquétipo
 
 CATALOG = "personality"  # ou "ideology" / "country" / "party"
 KEY_FIELD = {"personality": "personalityId", "ideology": "ideologyId", "country": "countryId", "party": "partyId"}[CATALOG]
@@ -227,7 +227,11 @@ profiles = json.load(open(PROFILES_FILE, encoding='utf-8'))
 by_id = {p[KEY_FIELD]: p for p in profiles}
 
 for pid in ids_neste_lote:
-    d = json.load(open(f'profile-audit/subagent-out/{CATALOG}/{pid}.json', encoding='utf-8'))
+    path = f'profile-audit/subagent-out/{CATALOG}/{pid}.json'
+    d = json.load(open(path, encoding='utf-8'))
+    # Os números do prompt viram ids das alternativas: é o que vai para answers/ no passo 7.
+    normalize_archetype(d)
+    json.dump(d, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     vector = compute_vector(d)
     by_id[pid]['vector'] = {axis: vector[axis] for axis in AXIS_ORDER}
 
@@ -275,26 +279,33 @@ lote**. Só dispare o próximo lote de 15 após confirmação explícita — nã
 
 Além das 240 perguntas, o quiz do usuário tem **perguntas de arquétipo** de múltipla escolha
 (`backend/src/main/resources/data/archetype-questions.json`: sociedade, poder, economia, mundo,
-tecnologia). Cada alternativa tem `effects` por eixo, na mesma escala do vetor (0–100, 100 = polo
-esquerdo de `axes.json`), e entra no resultado do usuário como uma resposta a mais em cada eixo que
-toca.
+tecnologia). Cada pergunta tem um banco de 24 alternativas, 3 por espectro (as 8 categorias de
+`ideologies.json`, no campo `spectrum`). Cada alternativa tem `effects` por eixo, na mesma escala do
+vetor (0–100, 100 = polo esquerdo de `axes.json`), e entra no resultado do usuário como uma resposta a
+mais em cada eixo que toca. O usuário só vê 3 a 5 alternativas por pergunta, as dos espectros das 10
+ideologias mais compatíveis com ele (`ArchetypeOptionsService`); o perfil escolhe no banco inteiro.
 
 Para o perfil ser comparável ao usuário, **a auditoria responde as duas partes, como um usuário
 faria**:
 - O prompt termina com o bloco gerado por `python profile-audit/profile_vector.py --prompt-block`
   (passo 2). O subagente escolhe **uma** alternativa por pergunta, pelo sentido do texto, como um
-  adepto/porta-voz real marcaria, e grava as letras no bloco `archetype` da saída.
+  adepto/porta-voz real marcaria, e grava o **número** da alternativa no bloco `archetype` da saída.
+  As alternativas aparecem numeradas e embaralhadas de forma fixa, sem o id (o id diz o espectro e
+  induziria a resposta). Antes de arquivar, `normalize_archetype` troca os números pelos ids.
 - `validate.py` reprova a saída sem o bloco `archetype` ou com alternativa inválida (passo 4).
 - O vetor mesclado soma as 20 respostas de cada eixo e as alternativas de arquétipo que tocam o
   eixo, com a mesma conta do `ScoringService.java` (passo 5, via `profile_vector.py`).
 - O bloco `archetype` fica arquivado em `answers/` junto com as 240 respostas (passo 7).
-- No resumo final ao usuário, liste as escolhas de arquétipo de cada perfil (ex.: `Sociedade A ·
-  Poder A · Economia D · Mundo A · Tecnologia D`).
+- No resumo final ao usuário, liste as escolhas de arquétipo de cada perfil pelo texto da alternativa
+  (ex.: `Poder: Federação de comunas autogeridas`).
 
 Perfis auditados antes desta regra não têm o bloco `archetype` em `answers/`; o validador só avisa
 nesses arquivos antigos, e o vetor deles passa a incluir o arquétipo quando forem reauditados.
 Se as perguntas de arquétipo mudarem, os vetores já mesclados continuam com as alternativas da
-época da auditoria até a próxima reauditoria.
+época da auditoria até a próxima reauditoria. O banco antigo (letras A–F) está preservado em
+`archetype-questions-v1.json`, só para leitura: `compute_vector` o usa quando o bloco arquivado tem
+as letras antigas, então recalcular um perfil antigo dá o mesmo vetor. Não há reauditoria em massa
+por causa da troca de banco.
 
 ## Regras que não podem ser quebradas
 

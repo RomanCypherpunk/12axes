@@ -3,7 +3,8 @@ import { pickReplacement, replacementCandidates, selectAllQuestionsBalanced, sel
 import { HOME_AXES } from './data/homeAxes';
 import type { ExampleResult } from './data/exampleResult';
 import { LANG, t } from './i18n';
-import { fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
+import { fetchArchetypeOptions, fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
+import { keepShownChoices, scoredArchetypeChoices } from './utils/archetypeChoices';
 import type { AnswerValue, ArchetypeQuestion, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
 import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
@@ -204,6 +205,26 @@ function withoutStaleBranches(choices: Record<string, string>): Record<string, s
     ...(chosenChristianity(choices) && denomination !== undefined ? { [DENOMINATION_STEP_ID]: denomination } : {}),
     ...(chosenIslam(choices) && islamBranch !== undefined ? { [ISLAM_BRANCH_STEP_ID]: islamBranch } : {})
   };
+}
+
+// Respostas no formato da API, na ordem do quiz.
+function submittedAnswers(quiz: QuizPayload, answerMap: Record<string, AnswerValue>) {
+  return quiz.questions
+    .filter((question) => answerMap[question.id])
+    .map((question) => ({ questionId: question.id, answer: answerMap[question.id] as AnswerValue }));
+}
+
+// O quiz com as perguntas de arquétipo de quem respondeu (as alternativas dependem das respostas). Se o pedido falhar,
+// o bloco fica só com as perguntas de religião: melhor seguir sem arquétipo do que travar no fim do quiz.
+async function withArchetypeOptions(quiz: QuizPayload, answerMap: Record<string, AnswerValue>): Promise<QuizPayload> {
+  try {
+    const fetched = await fetchArchetypeOptions(quiz.variant ?? 'short', submittedAnswers(quiz, answerMap));
+    // Pergunta sem alternativa não tem o que mostrar: fica de fora em vez de aparecer vazia.
+    return { ...quiz, archetypeQuestions: fetched.filter((question) => question.options.length > 0) };
+  } catch (err) {
+    console.warn('Perguntas de arquétipo indisponíveis', err);
+    return { ...quiz, archetypeQuestions: [] };
+  }
 }
 
 function buildArchetypeSteps(
@@ -530,7 +551,7 @@ function MainApp() {
     setSwappedIds(new Set());
     setQuiz(restored);
     setAnswers(saved.answers);
-    setArchetypeChoices(saved.archetypeChoices);
+    setArchetypeChoices(keepShownChoices(saved.archetypeChoices, restored.archetypeQuestions ?? []));
     setArchetypeDone(false);
     setResult(null);
     setError(null);
@@ -564,7 +585,8 @@ function MainApp() {
       }
       poolRef.current = payload;
       resetSharedUrl();
-      applyProgress(restored, savedProgress);
+      const ready = savedProgress.stage === 'archetype' ? await withArchetypeOptions(restored, savedProgress.answers) : restored;
+      applyProgress(ready, savedProgress);
       setSavedProgress(null);
     } catch (err) {
       const msg = err instanceof Error ? err.message : '';
@@ -673,11 +695,25 @@ function MainApp() {
     clearPendingAdvance();
     setError(null);
     if (!archetypeDone) {
-      setArchetypeIndex(0);
-      setScreen('archetype');
+      void openArchetypeBlock(quiz, answerMap);
       return;
     }
     void submitQuiz(answerMap);
+  }
+
+  async function openArchetypeBlock(current: QuizPayload, answerMap: Record<string, AnswerValue>) {
+    if (isAdvancingRef.current) {
+      return;
+    }
+    isAdvancingRef.current = true;
+    setIsAdvancing(true);
+    const withOptions = await withArchetypeOptions(current, answerMap);
+    isAdvancingRef.current = false;
+    setIsAdvancing(false);
+    setQuiz(withOptions);
+    setArchetypeChoices((choices) => keepShownChoices(choices, withOptions.archetypeQuestions ?? []));
+    setArchetypeIndex(0);
+    setScreen('archetype');
   }
 
   // Escolher uma alternativa já avança; depois da última, calcula o resultado.
@@ -778,7 +814,7 @@ function MainApp() {
         setEditLoadError(true);
         return;
       }
-      setEditQuiz(restored);
+      setEditQuiz(await withArchetypeOptions(restored, editableAnswers.answers));
     } catch {
       setEditLoadError(true);
     }
@@ -802,14 +838,16 @@ function MainApp() {
         questionId: question.id,
         answer: edited.answers[question.id] as AnswerValue
       }));
-      const { [RELIGION_STEP_ID]: _religion, [DENOMINATION_STEP_ID]: _denomination, [ISLAM_BRANCH_STEP_ID]: _islamBranch, ...archetypeOnly } = edited.archetypeChoices;
-      const chosenReligion = resolveReligion(edited.archetypeChoices);
-      const nextResult = await submitResults(editableAnswers.variant, payload, archetypeOnly, chosenReligion);
+      // Respostas editadas podem mudar o campo político: a escolha que sai das alternativas novas deixa de contar.
+      const shown = (await withArchetypeOptions(editQuiz, edited.answers)).archetypeQuestions ?? [];
+      const choices = keepShownChoices(edited.archetypeChoices, shown);
+      const chosenReligion = resolveReligion(choices);
+      const nextResult = await submitResults(editableAnswers.variant, payload, scoredArchetypeChoices(choices), chosenReligion);
       showFinishedResult(nextResult, chosenReligion, {
         variant: editableAnswers.variant,
         questionIds: editableAnswers.questionIds,
         answers: edited.answers,
-        archetypeChoices: edited.archetypeChoices
+        archetypeChoices: choices
       });
       closeEditAnswers();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -838,12 +876,11 @@ function MainApp() {
         questionId: question.id,
         answer: answerMap[question.id] as AnswerValue
       }));
-      const { [RELIGION_STEP_ID]: _religion, [DENOMINATION_STEP_ID]: _denomination, [ISLAM_BRANCH_STEP_ID]: _islamBranch, ...archetypeOnly } = archetype;
       const chosenReligion = resolveReligion(archetype);
       const nextResult = await submitResults(
         quiz.variant ?? selectedVariant,
         payload,
-        archetypeOnly,
+        scoredArchetypeChoices(archetype),
         chosenReligion
       );
       clearProgress();
@@ -1197,7 +1234,7 @@ function MainApp() {
               axes={homeAxes}
               axisResults={resultByAxis}
               religion={religion}
-              initial={{ answers: editableAnswers.answers, archetypeChoices: editableAnswers.archetypeChoices }}
+              initial={{ answers: editableAnswers.answers, archetypeChoices: keepShownChoices(editableAnswers.archetypeChoices, editQuiz.archetypeQuestions ?? []) }}
               buildSteps={(choices) => buildArchetypeSteps(editQuiz.archetypeQuestions, choices)}
               normalizeChoices={withoutStaleBranches}
               isSaving={isSavingEdit}
