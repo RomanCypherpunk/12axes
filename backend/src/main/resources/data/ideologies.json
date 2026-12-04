@@ -3937,5 +3937,18 @@
     "countryId": "brasil-republica-velha",
     "personalityId": "julio-de-castilhos",
     "religions": []
+  },
+  {
+    "id": "nacionalismo-metaxista",
+    "name": "Nacionalismo Metaxista",
+    "category": "Terceira Posição",
+    "description": "Ideologia nacionalista e autoritária do Regime de 4 de Agosto (1936–1941), de uma Terceira Civilização Helênica unindo a Antiguidade e Bizâncio. Anticomunista e antiliberal, subordina o indivíduo à nação, com monarquia, Exército, Igreja Ortodoxa e a juventude EON.",
+    "phrase": "Quero uma nação ortodoxa e disciplinada sob rei e Exército, sem partidos nem greves, com um Estado paternalista e autárquico e a juventude mobilizada.",
+    "vector": null,
+    "countryId": "reino-da-grecia",
+    "personalityId": "ioannis-metaxas",
+    "religions": [
+      "orthodox"
+    ]
   }
 ]
