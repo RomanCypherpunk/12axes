@@ -1,6 +1,6 @@
 import { useCallback, useSyncExternalStore } from 'react';
 
-// Formato de resposta do quiz: os cinco botões (padrão) ou uma barra contínua de 0 a 100 (só no desktop).
+// Formato de resposta do quiz: uma barra contínua de 0 a 100 (padrão) ou os cinco botões.
 export type AnswerMode = 'buttons' | 'slider';
 
 const STORAGE_KEY = '12axes-answer-mode';
@@ -8,11 +8,7 @@ const STORAGE_KEY = '12axes-answer-mode';
 const DESKTOP_QUERY = '(min-width: 761px)';
 
 export function parseAnswerMode(raw: string | null): AnswerMode {
-  return raw === 'slider' ? 'slider' : 'buttons';
-}
-
-export function effectiveAnswerMode(preferred: AnswerMode, isDesktop: boolean): AnswerMode {
-  return isDesktop && preferred === 'slider' ? 'slider' : 'buttons';
+  return raw === 'buttons' ? 'buttons' : 'slider';
 }
 
 const listeners = new Set<() => void>();
@@ -21,7 +17,7 @@ function readPreferred(): AnswerMode {
   try {
     return parseAnswerMode(window.localStorage.getItem(STORAGE_KEY));
   } catch {
-    return 'buttons';
+    return 'slider';
   }
 }
 
@@ -41,7 +37,7 @@ function subscribeDesktop(listener: () => void): () => void {
 }
 
 export function useAnswerMode(): { mode: AnswerMode; isDesktop: boolean; setMode: (mode: AnswerMode) => void } {
-  const preferred = useSyncExternalStore(subscribePreferred, readPreferred, () => 'buttons' as AnswerMode);
+  const preferred = useSyncExternalStore(subscribePreferred, readPreferred, () => 'slider' as AnswerMode);
   const isDesktop = useSyncExternalStore(subscribeDesktop, () => window.matchMedia(DESKTOP_QUERY).matches, () => false);
   const setMode = useCallback((mode: AnswerMode) => {
     try {
@@ -51,5 +47,5 @@ export function useAnswerMode(): { mode: AnswerMode; isDesktop: boolean; setMode
     }
     listeners.forEach((listener) => listener());
   }, []);
-  return { mode: effectiveAnswerMode(preferred, isDesktop), isDesktop, setMode };
+  return { mode: preferred, isDesktop, setMode };
 }

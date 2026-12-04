@@ -12005,8 +12005,45 @@
 .answer-slider-input:focus-visible { outline: 3px solid #880912; outline-offset: 6px; border-radius: 8px; }
 .answer-slider-reading { margin: 0; min-height: 1.6em; font-size: 17px; font-weight: 700; color: var(--text-strong, #1c1c1a); }
 .answer-slider:not(.is-answered) .answer-slider-reading { font-weight: 400; font-size: 14px; color: var(--text-muted, #5B5A55); }
+/* Ícones só no celular; o texto só no desktop. O seletor do cartão aparece só no celular, o da navegação só no desktop. */
+.answer-mode-toggle svg { display: none; width: 18px; height: 18px; flex: none; }
+.answer-mode-toggle.in-card { display: none; }
 @media (max-width: 760px) {
-  .answer-mode-toggle { display: none; }
+  .quiz-actions .answer-mode-toggle { display: none; }
+  /* Canto superior direito do cartão; no celular ele toma o lugar do número grande da pergunta. */
+  .question-card.has-mode-toggle .question-number { display: none; }
+  .question-axis-help .answer-mode-toggle.in-card {
+    display: inline-flex;
+    margin-left: auto;
+    gap: 2px;
+    padding: 2px;
+    border: 1.25px solid color-mix(in srgb, var(--text-strong, #101010) 16%, transparent);
+    border-radius: 999px;
+    background: var(--paper, #F4F1E8);
+  }
+  .answer-mode-toggle.in-card button {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: none;
+    color: color-mix(in srgb, var(--text-strong, #101010) 55%, transparent);
+  }
+  .answer-mode-toggle.in-card button[aria-pressed="true"] { background: var(--accent, #102E24); color: #fff; }
+  .answer-mode-toggle.in-card svg { display: block; width: 16px; height: 16px; }
+  .answer-mode-toggle.in-card span { display: none; }
+
+  /* Barra no celular: a barra ocupa a largura toda e os rótulos das pontas vão embaixo. */
+  .answer-slider { padding: 14px 2px 4px; gap: 8px; }
+  .answer-slider-row { flex-wrap: wrap; gap: 6px 0; }
+  .answer-slider-input { order: 1; flex: 1 0 100%; height: 40px; touch-action: pan-y; }
+  .answer-slider-end { order: 2; flex: 1 1 40%; min-width: 0; font-size: 12px; font-weight: 600; color: var(--text-muted, #5B5A55); }
+  .answer-slider-end.is-disagree { text-align: left; }
+  .answer-slider-end.is-agree { text-align: right; }
+  .answer-slider-reading { font-size: 16px; }
 }
 
 /* ── Quiz: botão "Trocar" (troca a pergunta por outra do mesmo eixo e polo) ─────────────────  */
@@ -12563,4 +12600,12 @@ html[data-quiz-theme="dark"] .glossary-tooltip strong {
 }
 @media (prefers-reduced-motion: reduce) {
   .question-help-btn { transition: none; }
+}
+
+/* Quiz escuro: o estágio neutro da barra era quase preto; vira um cinza claro, e o filete acompanha o fundo do cartão. */
+html[data-quiz-theme="dark"] .answer-slider-input {
+  --z-neutral: #8B948E;
+  --z-gap: var(--surface, #1A1E1B);
+  --z-red-soft: #D9A3A7;
+  --z-green-soft: #8FC4A8;
 }

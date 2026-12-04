@@ -8,6 +8,7 @@ import { keepShownChoices, scoredArchetypeChoices } from './utils/archetypeChoic
 import type { ArchetypeQuestion, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
 import { preciseValue, toSubmittedAnswer, type StoredAnswer } from './utils/answers';
 import { useAnswerMode } from './utils/answerMode';
+import { AnswerModeToggle } from './components/AnswerModeToggle';
 import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
 import { ArrowIcon, Logo, SiteFooter } from './components/editorial/primitives';
@@ -307,7 +308,7 @@ function MainApp() {
   // Toggle do desktop; no mobile fica escondido e sempre ligado.
   const [autoAdvance, setAutoAdvance] = useState(true);
   // Formato de resposta: cinco botões ou barra contínua (a barra só existe no desktop).
-  const { mode: answerMode, isDesktop, setMode: setAnswerMode } = useAnswerMode();
+  const { isDesktop } = useAnswerMode();
   // Perguntas que o usuário trocou por outras: não voltam a ser sorteadas neste quiz.
   const [swappedIds, setSwappedIds] = useState<ReadonlySet<string>>(() => new Set());
   // 'forward' | 'back': define de que lado a proxima pergunta entra.
@@ -659,7 +660,8 @@ function MainApp() {
     setError(null);
 
     // A barra dispara várias mudanças enquanto arrasta: avança só quando a pessoa solta (ou aperta Enter).
-    if (!autoAdvance || (preciseValue(answer) !== null && !committed)) {
+    // No celular o interruptor não existe e o avanço ao responder é sempre o padrão.
+    if ((!autoAdvance && isDesktop) || (preciseValue(answer) !== null && !committed)) {
       return;
     }
 
@@ -1095,6 +1097,7 @@ function MainApp() {
                 data-leaving={isAdvancing ? 'true' : undefined}
               >
               <QuestionCard
+                modeToggle
                 key={currentQuestion.id}
                 question={currentQuestion}
                 axisLabel={quiz.axes.find((axis) => axis.id === currentQuestion.axisId)?.label}
@@ -1122,16 +1125,7 @@ function MainApp() {
                   </svg>
                   {t.back}
                 </button>
-                {isDesktop && (
-                  <div className="answer-mode-toggle" role="group" aria-label={t.answerModeAria}>
-                    <button type="button" aria-pressed={answerMode === 'buttons'} onClick={() => setAnswerMode('buttons')}>
-                      {t.answerModeButtons}
-                    </button>
-                    <button type="button" aria-pressed={answerMode === 'slider'} onClick={() => setAnswerMode('slider')}>
-                      {t.answerModeSlider}
-                    </button>
-                  </div>
-                )}
+                <AnswerModeToggle />
                 <button
                   className="auto-advance-toggle"
                   type="button"

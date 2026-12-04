@@ -3,6 +3,7 @@ import { t } from '../i18n';
 import type { AnswerOption, AnswerValue, Axis, Question, QuestionHelp } from '../types/quiz';
 import { preciseAnswer, preciseValue, sliderValueOf, type StoredAnswer } from '../utils/answers';
 import { useAnswerMode } from '../utils/answerMode';
+import { AnswerModeToggle } from './AnswerModeToggle';
 import { AnswerSlider } from './AnswerSlider';
 import { PoleIcon } from './AxisIcon';
 import { GlossaryText } from './GlossaryText';
@@ -31,11 +32,13 @@ interface QuestionCardProps {
   onCommit?: (answer: StoredAnswer) => void;
   /** Mantém a barra numa resposta dada nela, qualquer que seja o formato escolhido (edição de respostas). */
   keepPreciseAnswers?: boolean;
+  /** Mostra no cartão (só no celular) a escolha entre botões e barra. */
+  modeToggle?: boolean;
   /** id do título; precisa ser único quando várias perguntas aparecem juntas (edição das respostas). */
   titleId?: string;
 }
 
-export function QuestionCard({ question, axisLabel, axis, number, options, selected, disabled = false, onSelect, onCommit, keepPreciseAnswers = false, titleId = 'question-title' }: QuestionCardProps) {
+export function QuestionCard({ question, axisLabel, axis, number, options, selected, disabled = false, onSelect, onCommit, keepPreciseAnswers = false, modeToggle = false, titleId = 'question-title' }: QuestionCardProps) {
   const [isAxisInfoOpen, setIsAxisInfoOpen] = useState(false);
   const agreeColor = axis && (question.agreePole === 'LEFT' ? axis.leftColor : axis.rightColor);
   const { mode } = useAnswerMode();
@@ -44,7 +47,7 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
   const sliderValue = sliderValueOf(selected);
 
   return (
-    <article className="question-card" aria-labelledby={titleId}>
+    <article className={modeToggle ? 'question-card has-mode-toggle' : 'question-card'} aria-labelledby={titleId}>
       {number !== undefined && (
         <span className="question-number" aria-hidden="true">{String(number).padStart(2, '0')}</span>
       )}
@@ -74,6 +77,7 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
               </i>
               <span>{t.questionHelpLabel}</span>
             </button>
+            {modeToggle && <AnswerModeToggle className="in-card" />}
           </div>
         ) : (
           <p className="question-axis">{axisLabel ?? question.axisId.replace('-', ' ')}</p>
