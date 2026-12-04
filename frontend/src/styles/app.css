@@ -11805,6 +11805,7 @@
   gap: 6px;
   min-width: 0;
 }
+.question-axis-left { display: flex; align-items: center; gap: 6px; min-width: 0; }
 .question-axis-tag {
   display: inline-flex;
   align-self: flex-start;
@@ -12576,7 +12577,11 @@ html[data-quiz-theme="dark"] .glossary-tooltip strong {
 }
 /* Celular: selo da categoria e botão "Entenda" mais compactos, para não competir com a pergunta. */
 @media (max-width: 760px) {
-  .question-axis-help { gap: 6px; flex-wrap: wrap; }
+  /* Selo e "Entenda" ficam num grupo que quebra por dentro: se não couberem lado a lado ao lado do seletor
+     de formato, o "Entenda" desce para baixo do selo e o seletor continua no canto superior direito. */
+  .question-axis-help { gap: 6px; flex-wrap: nowrap; align-items: flex-start; align-self: stretch; }
+  .question-axis-help .question-axis-left { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; flex: 1 1 0; min-width: 0; }
+  .question-axis-help .answer-mode-toggle.in-card { flex: none; }
   .question-axis-help .question-axis-tag,
   .question-axis-help .question-help-btn {
     gap: 6px;

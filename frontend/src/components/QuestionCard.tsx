@@ -54,6 +54,7 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
       <header className="question-card-header">
         {axis ? (
           <div className="question-axis-help" style={{ '--pole': agreeColor } as CSSProperties}>
+            <div className="question-axis-left">
             <p className="question-axis-tag" style={{ '--pole': agreeColor } as CSSProperties}>
               <i aria-hidden="true">
                 <PoleIcon axisId={axis.id} side={question.agreePole === 'LEFT' ? 'left' : 'right'} className="question-axis-tag-ico" />
@@ -77,6 +78,7 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
               </i>
               <span>{t.questionHelpLabel}</span>
             </button>
+            </div>
             {modeToggle && <AnswerModeToggle className="in-card" />}
           </div>
         ) : (
