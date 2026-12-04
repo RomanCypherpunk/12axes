@@ -1,7 +1,6 @@
 package com.twelveaxes.service;
 
 import com.twelveaxes.model.AnswerImpact;
-import com.twelveaxes.model.AnswerValue;
 import com.twelveaxes.model.ArchetypeQuestion;
 import com.twelveaxes.model.Axis;
 import com.twelveaxes.model.AxisResult;
@@ -58,11 +57,11 @@ public class ScoringService {
         for (SubmittedAnswer submittedAnswer : request.answers()) {
             Question question = questionById.get(submittedAnswer.questionId());
             double totalWeight = scores.get(question.axisId()).weight;
-            double impact = question.weight() * (leftScore(question, submittedAnswer.answer()) - 0.5) / totalWeight * 100.0;
+            double impact = question.weight() * (leftScore(question, submittedAnswer) - 0.5) / totalWeight * 100.0;
             byAxis.computeIfAbsent(question.axisId(), ignored -> new java.util.ArrayList<>()).add(new AnswerImpact(
                     question.id(),
                     textById.getOrDefault(question.id(), question.text()),
-                    submittedAnswer.answer(),
+                    submittedAnswer.nearestAnswer(),
                     impact));
         }
         return byAxis;
@@ -78,15 +77,15 @@ public class ScoringService {
         for (SubmittedAnswer submittedAnswer : request.answers()) {
             Question question = questionById.get(submittedAnswer.questionId());
             scores.computeIfAbsent(question.axisId(), ignored -> new WeightedScore())
-                    .add(leftScore(question, submittedAnswer.answer()), question.weight());
+                    .add(leftScore(question, submittedAnswer), question.weight());
         }
         addArchetypeAnswers(request.archetype(), scores);
         return scores;
     }
 
     // Nota da resposta no polo esquerdo (0 a 1): concordar com uma pergunta do polo direito vale o oposto.
-    private static double leftScore(Question question, AnswerValue answer) {
-        double towardAgreement = answer.scoreTowardAgreement();
+    private static double leftScore(Question question, SubmittedAnswer answer) {
+        double towardAgreement = answer.agreement();
         return question.agreePole() == Pole.LEFT ? towardAgreement : 1.0 - towardAgreement;
     }
 

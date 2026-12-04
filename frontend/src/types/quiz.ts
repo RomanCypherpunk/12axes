@@ -84,9 +84,11 @@ export interface ArchetypeQuestion {
   layout?: 'list' | 'tiles';
 }
 
+/** Uma das cinco opções (`answer`) ou, na barra deslizante, a concordância de 0 a 100 (`value`): um dos dois. */
 export interface SubmittedAnswer {
   questionId: string;
-  answer: AnswerValue;
+  answer?: AnswerValue;
+  value?: number;
 }
 
 export interface AxisResult {

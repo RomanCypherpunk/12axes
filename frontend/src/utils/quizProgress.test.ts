@@ -80,6 +80,18 @@ describe('parseProgress', () => {
     expect(parseProgress(JSON.stringify(tooOld), NOW)).toBeNull();
   });
 
+  it('aceita respostas precisas da barra (inclusive 0 e 100) junto com as de opção', () => {
+    const answers = { estrutura_01: 'P0', poder_02: 'P100', moral_03: 'P37', tecnologia_04: 'AGREE' } as SavedProgress['answers'];
+    expect(parseProgress(JSON.stringify(progress({ answers })), NOW)?.answers).toEqual(answers);
+  });
+
+  it('descarta resposta precisa fora de 0 a 100 ou mal formada', () => {
+    for (const bad of ['P101', 'P-1', 'P5.5', 'P', 'p20']) {
+      const answers = { estrutura_01: bad } as unknown as SavedProgress['answers'];
+      expect(parseProgress(JSON.stringify(progress({ answers })), NOW)).toBeNull();
+    }
+  });
+
   it('descarta resposta, variante ou etapa desconhecidas', () => {
     expect(parseProgress(JSON.stringify(progress({ answers: { estrutura_01: 'TALVEZ' as never } })), NOW)).toBeNull();
     expect(parseProgress(JSON.stringify(progress({ variant: 'enorme' as never })), NOW)).toBeNull();

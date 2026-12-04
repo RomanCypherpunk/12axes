@@ -345,6 +345,16 @@ export interface Strings {
   variantLead: string;
   quizNavAria: string;
   autoAdvance: string;
+  answerModeAria: string;
+  answerModeButtons: string;
+  answerModeSlider: string;
+  sliderAria: string;
+  sliderDisagree: string;
+  sliderAgree: string;
+  /** Os sete estágios da barra, de "discordo totalmente" a "concordo totalmente". */
+  sliderStages: string[];
+  /** "-60%: Discordo", "0%: Neutro", "92%: Concordo totalmente": o percentual (-100 a 100) e o nome do estágio. */
+  sliderReading: (percent: number, stage: string) => string;
   swapQuestion: string;
   swapQuestionAria: string;
   back: string;

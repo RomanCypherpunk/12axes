@@ -1,6 +1,9 @@
 import { useState, type CSSProperties } from 'react';
 import { t } from '../i18n';
 import type { AnswerOption, AnswerValue, Axis, Question, QuestionHelp } from '../types/quiz';
+import { preciseAnswer, preciseValue, sliderValueOf, type StoredAnswer } from '../utils/answers';
+import { useAnswerMode } from '../utils/answerMode';
+import { AnswerSlider } from './AnswerSlider';
 import { PoleIcon } from './AxisIcon';
 import { GlossaryText } from './GlossaryText';
 import { InfoSheet } from './results/InfoSheet';
@@ -21,16 +24,24 @@ interface QuestionCardProps {
   /** Numero da pergunta exibido no canto superior direito. */
   number?: number;
   options: AnswerOption[];
-  selected?: AnswerValue;
+  selected?: StoredAnswer;
   disabled?: boolean;
-  onSelect: (answer: AnswerValue) => void;
+  onSelect: (answer: StoredAnswer) => void;
+  /** Resposta da barra ao soltar: no quiz é o momento de avançar sozinho. Sem ele, a barra só guarda o valor. */
+  onCommit?: (answer: StoredAnswer) => void;
+  /** Mantém a barra numa resposta dada nela, qualquer que seja o formato escolhido (edição de respostas). */
+  keepPreciseAnswers?: boolean;
   /** id do título; precisa ser único quando várias perguntas aparecem juntas (edição das respostas). */
   titleId?: string;
 }
 
-export function QuestionCard({ question, axisLabel, axis, number, options, selected, disabled = false, onSelect, titleId = 'question-title' }: QuestionCardProps) {
+export function QuestionCard({ question, axisLabel, axis, number, options, selected, disabled = false, onSelect, onCommit, keepPreciseAnswers = false, titleId = 'question-title' }: QuestionCardProps) {
   const [isAxisInfoOpen, setIsAxisInfoOpen] = useState(false);
   const agreeColor = axis && (question.agreePole === 'LEFT' ? axis.leftColor : axis.rightColor);
+  const { mode } = useAnswerMode();
+  // O formato escolhido manda; só a edição de respostas mantém na barra o que foi respondido nela.
+  const showSlider = mode === 'slider' || (keepPreciseAnswers && preciseValue(selected) !== null);
+  const sliderValue = sliderValueOf(selected);
 
   return (
     <article className="question-card" aria-labelledby={titleId}>
@@ -69,6 +80,14 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
         )}
         <h2 id={titleId}><GlossaryText text={question.text} terms={question.terms} /></h2>
       </header>
+      {showSlider ? (
+        <AnswerSlider
+          value={sliderValue}
+          disabled={disabled}
+          onChange={(value) => onSelect(preciseAnswer(value))}
+          onCommit={(value) => (onCommit ?? onSelect)(preciseAnswer(value))}
+        />
+      ) : (
       <div className="answer-grid" role="radiogroup" aria-label={t.answersAria}>
         {options.map((option) => {
           const isSelected = selected === option.id;
@@ -100,6 +119,7 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
           );
         })}
       </div>
+      )}
       {axis && isAxisInfoOpen && (
         <InfoSheet
           titleId="quiz-axis-sheet-title"

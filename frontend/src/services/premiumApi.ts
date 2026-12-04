@@ -2,6 +2,7 @@ import { LANG } from '../i18n';
 import type { PremiumReport, ReportPreview } from '../types/quiz';
 import type { SavedAnswers } from '../utils/quizProgress';
 import { request } from './quizApi';
+import { toSubmittedAnswer } from '../utils/answers';
 import { scoredArchetypeChoices } from '../utils/archetypeChoices';
 
 /**
@@ -28,7 +29,7 @@ export function fetchPremiumReport(
     headers: token ? { 'X-Entitlement': token } : undefined,
     body: JSON.stringify({
       v: vector.join(','),
-      answers: saved ? Object.entries(saved.answers).map(([questionId, answer]) => ({ questionId, answer })) : undefined,
+      answers: saved ? Object.entries(saved.answers).map(([questionId, answer]) => toSubmittedAnswer(questionId, answer)) : undefined,
       archetype: saved ? archetypeOnly(saved.archetypeChoices) : undefined
     })
   });

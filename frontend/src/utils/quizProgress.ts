@@ -1,4 +1,5 @@
-import type { AnswerValue, QuizPayload, QuizVariant } from '../types/quiz';
+import type { QuizPayload, QuizVariant } from '../types/quiz';
+import { isStoredAnswer, type StoredAnswer } from './answers';
 
 // Progresso do quiz guardado no navegador: se a aba recarregar, travar ou
 // quebrar no meio, a pessoa continua de onde parou em vez de recomeçar.
@@ -18,21 +19,13 @@ export interface SavedProgress {
   variant: QuizVariant;
   /** Ordem das perguntas sorteada nesta tentativa, para reconstruir a mesma sequência. */
   questionIds: string[];
-  answers: Record<string, AnswerValue>;
+  answers: Record<string, StoredAnswer>;
   archetypeChoices: Record<string, string>;
   stage: ProgressStage;
   /** Índice da pergunta (stage quiz) ou da pergunta de arquétipo (stage archetype). */
   index: number;
   savedAt: number;
 }
-
-const ANSWER_VALUES: ReadonlySet<string> = new Set([
-  'STRONGLY_AGREE',
-  'AGREE',
-  'NEUTRAL',
-  'DISAGREE',
-  'STRONGLY_DISAGREE'
-]);
 
 const VARIANTS: ReadonlySet<string> = new Set(['short', 'extended', 'extreme']);
 
@@ -70,7 +63,7 @@ export function parseProgress(raw: string | null, now = Date.now()): SavedProgre
     if (!Number.isInteger(data.index) || (data.index as number) < 0) {
       return null;
     }
-    if (!isRecordOfStrings(data.answers) || !Object.values(data.answers).every((answer) => ANSWER_VALUES.has(answer))) {
+    if (!isRecordOfStrings(data.answers) || !Object.values(data.answers).every(isStoredAnswer)) {
       return null;
     }
     if (!isRecordOfStrings(data.archetypeChoices)) {
@@ -94,7 +87,7 @@ export interface SavedAnswers {
   variant: QuizVariant;
   /** Ordem das perguntas deste quiz, para reconstruir a mesma sequência. */
   questionIds: string[];
-  answers: Record<string, AnswerValue>;
+  answers: Record<string, StoredAnswer>;
   archetypeChoices: Record<string, string>;
 }
 
@@ -110,7 +103,7 @@ export function parseSavedAnswers(data: unknown): SavedAnswers | null {
   if (!Array.isArray(value.questionIds) || value.questionIds.length === 0 || !value.questionIds.every((id) => typeof id === 'string')) {
     return null;
   }
-  if (!isRecordOfStrings(value.answers) || !Object.values(value.answers).every((answer) => ANSWER_VALUES.has(answer))) {
+  if (!isRecordOfStrings(value.answers) || !Object.values(value.answers).every(isStoredAnswer)) {
     return null;
   }
   if (!isRecordOfStrings(value.archetypeChoices)) {

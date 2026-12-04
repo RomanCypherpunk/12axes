@@ -1,8 +1,8 @@
-import type { AnswerValue } from '../types/quiz';
+import type { StoredAnswer } from './answers';
 
 /** Respostas do quiz e escolhas de arquétipo/religião, o que o modal "Editar respostas" altera. */
 export interface AnswerSet {
-  answers: Record<string, AnswerValue>;
+  answers: Record<string, StoredAnswer>;
   archetypeChoices: Record<string, string>;
 }
 

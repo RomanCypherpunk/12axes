@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { t } from '../../i18n';
-import type { AnswerValue, ArchetypeQuestion, Axis, AxisResult, Question, QuizPayload } from '../../types/quiz';
+import type { ArchetypeQuestion, Axis, AxisResult, Question, QuizPayload } from '../../types/quiz';
 import { changedArchetypeIds, changedQuestionIds, countChanges, type AnswerSet } from '../../utils/editAnswers';
 import type { Religion } from '../../utils/religion';
 import { ArchetypeCard } from '../ArchetypeCard';
@@ -175,9 +175,10 @@ export function EditAnswersSheet({ quiz, axes, axisResults, religion, initial, b
                       number={quiz.questions.findIndex((question) => question.id === id) + 1}
                       options={quiz.answerOptions}
                       selected={answers[id]}
+                      keepPreciseAnswers
                       disabled={isSaving}
                       titleId={`edit-title-${id}`}
-                      onSelect={(answer: AnswerValue) => setAnswers((state) => ({ ...state, [id]: answer }))}
+                      onSelect={(answer) => setAnswers((state) => ({ ...state, [id]: answer }))}
                     />
                   ) : (
                     <ArchetypeCard
