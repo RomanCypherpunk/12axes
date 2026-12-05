@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-05T15:11:49Z",
+  "lastUpdated": "2026-12-05T15:24:25Z",
   "personality": {
-    "totalProfiles": 754,
+    "totalProfiles": 756,
     "pending": [],
     "done": [
       "lenin",
@@ -758,7 +758,9 @@
       "palmer-luckey",
       "georgios-papadopoulos",
       "viktor-yanukovych",
-      "grzegorz-braun"
+      "grzegorz-braun",
+      "jozef-tiso",
+      "ante-pavelic"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
