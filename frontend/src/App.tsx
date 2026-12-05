@@ -483,8 +483,13 @@ function MainApp() {
   );
   useEffect(() => {
     document.documentElement.lang = t.htmlLang;
-    document.title = t.docTitle;
   }, []);
+
+  // Na tela de resultado a aba leva o nome da ideologia da pessoa ("Aceleracionismo de Direita | 12 Axes").
+  const resultTitle = screen === 'results' && result?.topMatch?.name ? `${result.topMatch.name} | 12 Axes` : null;
+  useEffect(() => {
+    document.title = resultTitle ?? t.docTitle;
+  }, [resultTitle]);
 
   // Cada tela é uma página própria: sem isso a tela nova abre na altura em que
   // o usuário estava rolando a anterior.
