@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-04T11:21:29Z",
+  "lastUpdated": "2026-12-05T01:27:35Z",
   "personality": {
-    "totalProfiles": 748,
+    "totalProfiles": 749,
     "pending": [],
     "done": [
       "lenin",
@@ -752,7 +752,8 @@
       "marc-andreessen",
       "afonso-goncalves",
       "julio-de-castilhos",
-      "ioannis-metaxas"
+      "ioannis-metaxas",
+      "darcy-ribeiro"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
