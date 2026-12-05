@@ -3923,5 +3923,18 @@
     "countryId": "eua-massachusetts",
     "personalityId": "benjamin-tucker",
     "religions": []
+  },
+  {
+    "id": "nazismo-esoterico",
+    "name": "Nazismo Esotérico",
+    "category": "Terceira Posição",
+    "description": "Nazismo místico da SS de Himmler: une racismo ariano e antissemitismo ao ocultismo, à ariosofia e ao neopaganismo germânico, com a SS como ordem iniciática, culto ao sangue e ao solo, pesquisa do Ahnenerbe e hostilidade ao cristianismo.",
+    "phrase": "Quero uma raça ariana consagrada pelo sangue e pelo solo, mitos germânicos no lugar da cruz e um Reich sob uma ordem negra de iniciados.",
+    "countryId": "alemanha-nazista-terceiro-reich",
+    "personalityId": "heinrich-himmler",
+    "religions": [
+      "other",
+      "only"
+    ]
   }
 ]
