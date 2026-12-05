@@ -3936,5 +3936,29 @@
       "other",
       "only"
     ]
+  },
+  {
+    "id": "nacionalismo-franquista",
+    "name": "Nacionalismo Franquista",
+    "category": "Extrema Direita",
+    "description": "Doutrina de Francisco Franco na Espanha (1939–1975): nacional-catolicismo, Estado unitário sob o Caudillo, partido único (FET y de las JONS), Exército e Igreja como pilares, anticomunismo, autarquia inicial e depois tecnocracia do Opus Dei.",
+    "phrase": "Quero a Espanha una e católica sob o Caudillo, com Exército e Igreja como pilares, partido único, sindicato vertical e fim dos nacionalismos regionais.",
+    "countryId": "espanha-franquista",
+    "personalityId": "francisco-franco",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "nacionalismo-salazarista",
+    "name": "Nacionalismo Salazarista",
+    "category": "Extrema Direita",
+    "description": "Doutrina de António de Oliveira Salazar no Estado Novo português (1933–1974): Estado corporativo, católico e autoritário, partido único, polícia política PIDE, império colonial, ruralismo, contas equilibradas e o lema Deus, Pátria e Família.",
+    "phrase": "Quero um Estado Novo corporativo e católico, com chefe discreto, partido único, polícia política, império colonial e contas públicas em ordem.",
+    "countryId": "portugal-estado-novo",
+    "personalityId": "salazar",
+    "religions": [
+      "catholic"
+    ]
   }
 ]
