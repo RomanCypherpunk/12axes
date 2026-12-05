@@ -5,6 +5,8 @@ backend/.mvn/wrapper/maven-wrapper.jar
 # Node
 frontend/node_modules/
 frontend/dist/
+# Gerado por scripts/compass-model.mjs (npm run compass, roda antes de dev, test e build)
+frontend/src/data/compassModel.json
 frontend/.npm-cache/
 .tools/
 

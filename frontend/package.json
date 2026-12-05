@@ -4,13 +4,17 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "compass": "node --experimental-strip-types scripts/compass-model.mjs",
+    "predev": "npm run compass",
     "dev": "vite",
-    "build": "node --experimental-strip-types scripts/compass-model.mjs && tsc --noEmit && vite build && node --experimental-strip-types scripts/generate-pages.mjs",
+    "build": "npm run compass && tsc --noEmit && vite build && node --experimental-strip-types scripts/generate-pages.mjs",
     "generate:pages": "node --experimental-strip-types scripts/generate-pages.mjs",
     "optimize:images": "node scripts/optimize-images.mjs",
     "square:logo": "node scripts/square-logo.mjs",
     "preview": "vite preview",
+    "pretest": "npm run compass",
     "test": "vitest run",
+    "pretest:watch": "npm run compass",
     "test:watch": "vitest"
   },
   "dependencies": {
