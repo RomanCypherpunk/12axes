@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-05T13:25:02Z",
+  "lastUpdated": "2026-12-05T13:30:09Z",
   "personality": {
-    "totalProfiles": 753,
+    "totalProfiles": 754,
     "pending": [],
     "done": [
       "lenin",
@@ -757,7 +757,8 @@
       "auberon-herbert",
       "palmer-luckey",
       "georgios-papadopoulos",
-      "viktor-yanukovych"
+      "viktor-yanukovych",
+      "grzegorz-braun"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1428,7 +1429,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 220,
+    "totalProfiles": 221,
     "pending": [],
     "done": [
       "nsdap",
@@ -1650,7 +1651,8 @@
       "partido-do-movimento-nacionalista",
       "falange-espanola-de-las-jons",
       "se-acabo-la-fiesta",
-      "reconquista-portugal"
+      "reconquista-portugal",
+      "confederacao-da-coroa-polonesa"
     ]
   }
 }
