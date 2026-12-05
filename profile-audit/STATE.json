@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-05T01:27:35Z",
+  "lastUpdated": "2026-12-05T13:01:43Z",
   "personality": {
-    "totalProfiles": 749,
+    "totalProfiles": 750,
     "pending": [],
     "done": [
       "lenin",
@@ -753,14 +753,15 @@
       "afonso-goncalves",
       "julio-de-castilhos",
       "ioannis-metaxas",
-      "darcy-ribeiro"
+      "darcy-ribeiro",
+      "auberon-herbert"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 300,
+    "totalProfiles": 303,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1063,7 +1064,10 @@
       "socialismo-fabiano",
       "pan-eslavismo",
       "castilhismo",
-      "nacionalismo-metaxista"
+      "nacionalismo-metaxista",
+      "agorismo",
+      "voluntarismo",
+      "anarquismo-individualista"
     ]
   },
   "country": {

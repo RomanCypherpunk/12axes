@@ -3950,5 +3950,35 @@
     "religions": [
       "orthodox"
     ]
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorismo",
+    "category": "Libertário",
+    "description": "Corrente libertária criada por Samuel Edward Konkin III no Manifesto Neolibertário (1980), que propõe esvaziar o Estado pela contraeconomia: mercados negros e cinzentos, sem impostos, sem partidos e sem eleições.",
+    "phrase": "Quero esvaziar o Estado por mercados negros e cinzentos, sem impostos, partidos nem eleições, vivendo a contraeconomia que o torna irrelevante.",
+    "countryId": "eua-new-hampshire",
+    "personalityId": "konkin",
+    "religions": []
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Voluntarismo",
+    "category": "Libertário",
+    "description": "Doutrina de Auberon Herbert que rejeita a coerção estatal: tributos, escola e assistência passam a ser voluntários, e a força só se admite para defender a liberdade e a propriedade de cada pessoa.",
+    "phrase": "Quero uma sociedade onde tudo seja cooperação voluntária, sem tributo, escola ou assistência compulsórios, e a força só proteja a liberdade e a propriedade.",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
+    "personalityId": "auberon-herbert",
+    "religions": []
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Anarquismo Individualista",
+    "category": "Anarquismo",
+    "description": "Anarquismo norte-americano de Josiah Warren, Lysander Spooner e Benjamin Tucker, que defende soberania individual, mercado livre sem monopólios, crédito e moeda mútuos e propriedade pela ocupação e pelo trabalho, sem Estado.",
+    "phrase": "Quero indivíduos soberanos e sem Estado, com mercado livre sem monopólios, crédito e moeda mútuos e terra pertencendo a quem a ocupa e trabalha.",
+    "countryId": "eua-massachusetts",
+    "personalityId": "benjamin-tucker",
+    "religions": []
   }
 ]

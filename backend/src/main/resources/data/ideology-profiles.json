@@ -5098,5 +5098,56 @@
       "moral": 8.9,
       "tecnologia": 65.3
     }
+  },
+  {
+    "ideologyId": "agorismo",
+    "vector": {
+      "estrutura": 92.5,
+      "representacao": 84.9,
+      "poder": 0.2,
+      "imigracao": 10.7,
+      "diplomacia": 11.4,
+      "intervencao": 89.7,
+      "economia": 13.0,
+      "controle": 7.2,
+      "comercio": 4.7,
+      "religiao": 79.9,
+      "moral": 66.2,
+      "tecnologia": 78.4
+    }
+  },
+  {
+    "ideologyId": "voluntarismo",
+    "vector": {
+      "estrutura": 85.7,
+      "representacao": 85.8,
+      "poder": 5.9,
+      "imigracao": 16.8,
+      "diplomacia": 16.2,
+      "intervencao": 88.5,
+      "economia": 5.8,
+      "controle": 6.0,
+      "comercio": 2.3,
+      "religiao": 60.0,
+      "moral": 41.2,
+      "tecnologia": 62.3
+    }
+  },
+  {
+    "ideologyId": "anarquismo-individualista",
+    "vector": {
+      "estrutura": 89.6,
+      "representacao": 88.6,
+      "poder": 0.1,
+      "imigracao": 13.0,
+      "diplomacia": 11.0,
+      "intervencao": 86.6,
+      "economia": 34.8,
+      "controle": 12.2,
+      "comercio": 11.4,
+      "religiao": 87.0,
+      "moral": 68.6,
+      "tecnologia": 73.0
+    }
   }
 ]

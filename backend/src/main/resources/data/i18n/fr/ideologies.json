@@ -2098,5 +2098,26 @@
     "description": "Idéologie nationaliste et autoritaire du Régime du 4 août en Grèce (1936–1941), qui proclamait une Troisième Civilisation hellénique unissant l’Antiquité et Byzance. Anticommuniste et antilibérale, elle subordonnait l’individu à la nation, appuyée sur la monarchie, l’armée, l’Église et la jeunesse EON.",
     "phrase": "Je veux une nation orthodoxe et disciplinée sous un roi et une armée, sans partis ni grèves, avec un État paternaliste et autarcique et une jeunesse mobilisée.",
     "category": "Troisième position"
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorisme",
+    "description": "Courant libertarien créé par Samuel Edward Konkin III dans le Manifeste néolibertarien (1980), qui propose de vider l'État par la contre-économie : marchés noirs et gris, sans impôts, sans partis et sans élections.",
+    "phrase": "Je veux vider l'État par des marchés noirs et gris, sans impôts, partis ni élections, en vivant la contre-économie qui le rend inutile.",
+    "category": "Libertarien"
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Volontaryisme",
+    "description": "Doctrine d'Auberon Herbert qui rejette la contrainte étatique : impôts, école et assistance deviennent volontaires, et la force n'est admise que pour défendre la liberté et la propriété de chacun.",
+    "phrase": "Je veux une société de pure coopération volontaire, sans impôts, école ni assistance obligatoires, et une force qui ne protège que la liberté et la propriété.",
+    "category": "Libertarien"
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Anarchisme individualiste",
+    "description": "Anarchisme américain de Josiah Warren, Lysander Spooner et Benjamin Tucker, qui défend la souveraineté individuelle, le marché libre sans monopoles, le crédit et la monnaie mutuels, et la propriété par l'occupation et le travail, sans État.",
+    "phrase": "Je veux des individus souverains sans État, un marché libre sans monopoles, crédit et monnaie mutuels, et la terre à qui l'occupe et la travaille.",
+    "category": "Anarchiste"
   }
 ]

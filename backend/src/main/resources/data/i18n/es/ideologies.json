@@ -2098,5 +2098,26 @@
     "description": "Ideología nacionalista y autoritaria del Régimen del 4 de Agosto de Grecia (1936–1941), que proclamaba una Tercera Civilización Helénica que unía la Antigüedad y Bizancio. Anticomunista y antiliberal, subordinaba el individuo a la nación, con apoyo de la monarquía, el ejército, la Iglesia y la juventud EON.",
     "phrase": "Quiero una nación ortodoxa y disciplinada bajo rey y ejército, sin partidos ni huelgas, con un Estado paternalista y autárquico y la juventud movilizada.",
     "category": "Tercera posición"
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorismo",
+    "description": "Corriente libertaria creada por Samuel Edward Konkin III en el Manifiesto Neolibertario (1980), que propone vaciar al Estado mediante la contraeconomía: mercados negros y grises, sin impuestos, sin partidos y sin elecciones.",
+    "phrase": "Quiero vaciar al Estado con mercados negros y grises, sin impuestos, partidos ni elecciones, viviendo la contraeconomía que lo vuelve irrelevante.",
+    "category": "Libertario"
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Voluntarismo",
+    "description": "Doctrina de Auberon Herbert que rechaza la coerción estatal: impuestos, escuela y asistencia pasan a ser voluntarios, y la fuerza solo se admite para defender la libertad y la propiedad de cada persona.",
+    "phrase": "Quiero una sociedad de pura cooperación voluntaria, sin impuestos, escuela ni asistencia obligatorios, y con la fuerza solo para proteger la libertad y la propiedad.",
+    "category": "Libertario"
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Anarquismo individualista",
+    "description": "Anarquismo estadounidense de Josiah Warren, Lysander Spooner y Benjamin Tucker, que defiende la soberanía individual, el mercado libre sin monopolios, el crédito y la moneda mutuos, y la propiedad por ocupación y trabajo, sin Estado.",
+    "phrase": "Quiero individuos soberanos sin Estado, con mercado libre sin monopolios, crédito y moneda mutuos y la tierra para quien la ocupa y la trabaja.",
+    "category": "Anarquista"
   }
 ]

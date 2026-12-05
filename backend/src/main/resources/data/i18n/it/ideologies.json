@@ -2098,5 +2098,26 @@
     "description": "Ideologia nazionalista e autoritaria del Regime del 4 agosto in Grecia (1936–1941), che proclamava una Terza Civiltà Ellenica unendo l'Antichità e Bisanzio. Anticomunista e antiliberale, subordinava l'individuo alla nazione, sostenuta da monarchia, esercito, Chiesa e gioventù EON.",
     "phrase": "Voglio una nazione ortodossa e disciplinata sotto re ed esercito, senza partiti né scioperi, con uno Stato paternalista e autarchico e la gioventù mobilitata.",
     "category": "Terza posizione"
+  },
+  {
+    "id": "agorismo",
+    "name": "Agorismo",
+    "description": "Corrente libertaria creata da Samuel Edward Konkin III nel Manifesto Neolibertario (1980), che propone di svuotare lo Stato con la controeconomia: mercati neri e grigi, senza tasse, senza partiti e senza elezioni.",
+    "phrase": "Voglio svuotare lo Stato con mercati neri e grigi, senza tasse, partiti né elezioni, vivendo la controeconomia che lo rende irrilevante.",
+    "category": "Libertario"
+  },
+  {
+    "id": "voluntarismo",
+    "name": "Volontarismo",
+    "description": "Dottrina di Auberon Herbert che rifiuta la coercizione statale: tasse, scuola e assistenza diventano volontarie, e la forza è ammessa solo per difendere la libertà e la proprietà di ciascuno.",
+    "phrase": "Voglio una società di pura cooperazione volontaria, senza tasse, scuola o assistenza obbligatorie, con la forza solo a tutela di libertà e proprietà.",
+    "category": "Libertario"
+  },
+  {
+    "id": "anarquismo-individualista",
+    "name": "Anarchismo individualista",
+    "description": "Anarchismo americano di Josiah Warren, Lysander Spooner e Benjamin Tucker, che difende la sovranità individuale, il libero mercato senza monopoli, il credito e la moneta mutui e la proprietà per occupazione e lavoro, senza Stato.",
+    "phrase": "Voglio individui sovrani senza Stato, un libero mercato senza monopoli, credito e moneta mutui e la terra a chi la occupa e la lavora.",
+    "category": "Anarchico"
   }
 ]
