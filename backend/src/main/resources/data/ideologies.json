@@ -165,12 +165,6 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -187,14 +181,18 @@
   },
   {
     "id": "nacional-socialismo",
-    "name": "Nacional-Socialismo",
+    "name": "Nazismo",
     "category": "Terceira Posição",
     "description": "Variante alemã do fascismo baseada no racismo, no antissemitismo e no expansionismo, que uniu totalitarismo, culto a Hitler e a ideia de raça superior, culminando na Segunda Guerra Mundial e no Holocausto.",
     "phrase": "Quero uma sociedade baseada na raça ariana, politicamente hierárquica e autoritária, com um capitalismo de estado forte e protecionista.",
     "vector": null,
     "countryId": "alemanha-nazista-terceiro-reich",
     "personalityId": "hitler",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "falangismo",
@@ -220,13 +218,6 @@
     "personalityId": "jose-antonio-primo-de-rivera",
     "religions": [
       "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -290,11 +281,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -1977,11 +1963,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2264,13 +2245,6 @@
     "personalityId": "dom-pedro-ii",
     "religions": [
       "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2388,13 +2362,6 @@
     "personalityId": "peron",
     "religions": [
       "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2589,12 +2556,7 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
       "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2700,12 +2662,6 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -2848,12 +2804,6 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -3057,11 +3007,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -3498,7 +3443,11 @@
     "phrase": "Quero um Estado corporativo sob líder único e camisas-negras, com império fechado e autárquico, a Grã-Bretanha primeiro e fim do parlamento liberal.",
     "countryId": "reino-unido",
     "personalityId": "oswald-mosley",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "tecno-feudalismo",
@@ -3555,12 +3504,6 @@
     "religions": [
       "catholic",
       "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -3761,11 +3704,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ]
   },
@@ -3777,7 +3715,12 @@
     "phrase": "Quero etnoestados brancos de pureza racial, sob um líder absoluto e um Estado totalitário, sem democracia, com autarquia e bem-estar só para a raça.",
     "countryId": "alemanha",
     "personalityId": "hitler",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "orthodox",
+      "other"
+    ]
   },
   {
     "id": "tecno-neoliberalismo",

@@ -406,7 +406,6 @@
     "flagNote": "Reconstrução histórica usada como referência visual para o período.",
     "religions": [
       "catholic",
-      "protestant",
       "orthodox",
       "other"
     ]
@@ -508,7 +507,11 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935%E2%80%931945).svg",
     "flagNote": "",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "italia-fascista-mussolini",
@@ -1427,7 +1430,8 @@
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Standard_of_Cyrus_the_Great.svg",
     "flagNote": "Estandarte de Ciro, o Grande, usado como referência visual para o período.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -2390,7 +2394,8 @@
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg",
     "flagNote": "Bandeira atual do Egito (desde 1984), usada aqui apenas como símbolo visual por solicitação do usuário; não existia no Antigo Egito.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -5390,8 +5395,7 @@
     "flagNote": "Derafsh Kaviani, estandarte atribuído ao fim do Império Sassânida, usado como referência visual.",
     "religions": [
       "other",
-      "sunni",
-      "shia"
+      "only"
     ]
   },
   {
@@ -5459,6 +5463,9 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:War_flag_of_the_Italian_Social_Republic.svg",
     "flagNote": "Bandeira de guerra da República Social Italiana (tricolor com a águia republicana).",
-    "religions": []
+    "religions": [
+      "catholic",
+      "other"
+    ]
   }
 ]

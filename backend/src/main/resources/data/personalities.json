@@ -221,7 +221,11 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Adolf_Hitler",
     "imageNote": "Retrato de Adolf Hitler via Wikipédia/Wikimedia Commons.",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "engelbert-dollfuss",
@@ -307,7 +311,12 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Richard_B._Spencer",
     "imageNote": "Retrato de Richard Spencer via Wikipédia/Wikimedia Commons.",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "orthodox",
+      "other"
+    ]
   },
   {
     "id": "steve-bannon",
@@ -2120,7 +2129,8 @@
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Julius_Evola",
     "imageNote": "Retrato de Julius Evola via Wikipédia/Wikimedia Commons.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -3194,7 +3204,8 @@
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Guillaume_Faye",
     "imageNote": "Retrato de Guillaume Faye via Wikipédia/Wikimedia Commons.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -3859,7 +3870,11 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-0821-502,_Joseph_Goebbels.jpg",
     "imageNote": "Retrato de Joseph Goebbels via Wikipédia/Wikimedia Commons (Bundesarchiv).",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "martin-heidegger",
@@ -6315,7 +6330,11 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Oswald_Mosley.jpg",
     "imageNote": "Retrato de Oswald Mosley em 1922, por Bassano Ltd, via Wikimedia Commons.",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "michel-aflaq",
@@ -6371,7 +6390,8 @@
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Alain_de_Benoist_(3x4_cropped).png",
     "imageNote": "Retrato extraído do documentário Alain de Benoist. Réponses, de Simone Olla (2012), CC BY 3.0.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -8937,7 +8957,8 @@
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Heinrich_Himmler",
     "imageNote": "Retrato de Heinrich Himmler via Wikipédia/Wikimedia Commons.",
     "religions": [
-      "other"
+      "other",
+      "only"
     ]
   },
   {
@@ -10116,7 +10137,11 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Gottfried_Feder",
     "imageNote": "Retrato de Gottfried Feder via Wikipédia/Wikimedia Commons; redimensionado e recomprimido.",
-    "religions": []
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
   },
   {
     "id": "bertolt-brecht",
@@ -10358,7 +10383,10 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Franco_Freda",
     "imageNote": "Retrato de Franco Freda via Wikipédia/Wikimedia Commons.",
-    "religions": []
+    "religions": [
+      "other",
+      "only"
+    ]
   },
   {
     "id": "boris-yeltsin",

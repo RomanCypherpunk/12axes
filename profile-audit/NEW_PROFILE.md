@@ -281,7 +281,9 @@ antigas/pagãs etc.). Pode haver mais de um.
   (Dalai Lama, Ambedkar, Tolstói, Herzl, Jinnah). Em **personalidades**, também entra quem tem
   posição política ou religiosa forte ligada à fé (Milei, Chávez, Biden, Blair, Thiel, Mamdani).
   Só `["other"]` pode ficar em qualquer caso,
-  porque não afeta o filtro.
+  porque não afeta o filtro. Outra exceção, em **ideologias**: doutrina ligada a um campo cultural
+  ou hostil a uma religião (Nacional-Socialismo, Neonazismo, Fascismo Britânico) é marcada pelo campo
+  de origem mesmo com `religiao` > 35; ver a regra 4 de "Ideologias" em "Vertente cristã".
 
 **Regra de inclusão (por catálogo).** O teste é um só: **a religião é parte relevante daquilo que
 o perfil representa?** O filtro *esconde* os perfis marcados só com outra religião, então cada
@@ -295,6 +297,31 @@ marcação tira o perfil de quem escolheu outra tradição. Marque só quando is
 
 Aliança só diplomática/militar **não** conta. Ex.: Trump = `["protestant"]` (o sionismo
 cristão é causa cristã); Arábia Saudita = `["sunni"]`, apesar da aliança com os EUA.
+
+#### Perfis ligados a um campo cultural ou religioso específico (todos os catálogos; revisão de 2026-12)
+
+`[]` e a marcação "neutra" fazem o perfil aparecer para **todos**. Isso é errado quando o perfil só faz
+sentido num mundo religioso, ou é hostil a uma religião: Nazismo e Strasserismo apareciam como match para
+usuários judeus e muçulmanos. A regra 4 de "Ideologias" (acima) vale também para os outros três catálogos.
+Antes de deixar `[]` num perfil com `religiao` > 35, pergunte **"para quem este perfil faria sentido?"**.
+
+| Situação | Marcação | Exemplos |
+|---|---|---|
+| Perfil antissemita ou identitário do mundo cristão europeu | `catholic, protestant, other` (mais `orthodox` se o campo for oriental) | NSDAP, Alemanha Nazista, Hitler, Goebbels, Mosley, União Britânica de Fascistas, Richard Spencer |
+| Perfil de um mundo católico específico | `catholic` (mais `other` quando há raiz pagã ou secular) | República Social Italiana, Les Identitaires |
+| **Pagão, esotérico ou anticristão declarado** | **`other, only`**: some para quem escolheu qualquer religião e aparece só para quem não escolheu nenhuma | Himmler, SS, Evola, Alain de Benoist, Faye, Franco Freda |
+| País ou organização cuja religião de Estado é **não abraâmica** e é a base do regime (teocracia pagã ou zoroastrista) | `other, only` | Antigo Egito, Império Aquemênida, Irã Sassânida |
+| Antiguidade conhecida pelo **modelo político**, não pela religião | `other` (curinga, aparece para todos) | Atenas, Esparta, Roma Republicana, Império Macedônico |
+| Perfil pré-Reforma | `catholic, orthodox` (+ `other` se pagão); **nunca** `protestant` antes de 1517 | Império Romano |
+| Estrutura histórica que atravessa a Reforma | inclui `protestant` | Feudalismo, Sacro Império |
+| Organização japonesa de Estado | `buddhism, other` (xintoísmo de Estado) | Taisei Yokusankai, Império do Japão |
+
+**Não** se aplica a partido laico de massa com base eleitoral diversa (Rassemblement National, Democratas
+da Suécia): ficam `[]`. E regime que perseguiu a religião continua `[]` (URSS, China maoísta).
+
+**Corrija marca sem base histórica**: `protestant` em perfil anterior à Reforma, `sunni`/`shia` em Estado
+anterior ao islã, e `protestant` em perfil católico sem sinal protestante (os Strasser nasceram católicos).
+O teste de apoio é o mesmo: a marca precisa de **base explícita** (ver "Vertente cristã").
 
 **Como o filtro trata `other`:** um perfil aparece se contém a religião escolhida **ou** se não
 tem nenhuma das selecionáveis (`[]` ou só `["other"]`). Junto de outra religião,
@@ -393,9 +420,31 @@ Casos especiais:
 2. Exige fé cristã em geral, mas não uma vertente (Democracia, Socialismo, Anarquismo e Trabalhismo
    Cristãos)? **As três**; mantém `only` se for exclusiva de cristãos.
 3. É doutrina política que funciona sem religião (monarquismo, federalismo, conservadorismo,
-   imperialismo, nacionalismos, militarismo)? **Neutra:** as sete religiões selecionáveis
+   imperialismo, nacionalismos, militarismo) **e não está presa a um campo cultural (regra 4)**? **Neutra:** as sete religiões selecionáveis
    **mais `other`** (o validador exige ao menos uma marca quando `religiao` ≤ 35; sem `other` a ideologia some para quem escolheu
    "Outra religião", e o `ReligionFilterTest` bloqueia), mantendo `only` quando houver.
+
+4. **Doutrina ligada a um campo cultural ou histórico** (decidido em 2026-12): antes de marcar como neutra,
+   pergunte **para quem ela faria sentido**. Se a doutrina nasceu e só existiu num mundo religioso específico,
+   ou é hostil a uma religião, marque só as tradições desse campo, mais `other`, e **não** as sete. Vale também
+   quando `religiao` > 35: o `[]` mostraria o perfil para todos. A regra 3 (neutra) fica para doutrinas
+   genuinamente transculturais (monarquismo absoluto, militarismo, imperialismo, conservadorismo genérico,
+   nacionalismo étnico).
+
+   Exemplos aplicados no catálogo:
+
+   | Ideologia | Marcação | Motivo |
+   |---|---|---|
+   | Nacional-Socialismo, Socialismo Strasserista, Fascismo Britânico | `catholic, protestant, other` | antissemitas, do mundo cristão europeu com ala pagã/völkisch; não fazem sentido para judeus, muçulmanos, budistas ou hindus |
+   | Neonazismo, Alt-Right, Neofascismo | `catholic, protestant, orthodox, other` | identitarismo branco europeu, cristão ou neopagão |
+   | Nacional-Sindicalismo, Trabalhismo de Direita (peronismo), Monarquismo Moderador | `catholic, other` | doutrinas de mundos católicos (Ibéria, Argentina, Império do Brasil) |
+   | Nacionalismo Varguista, Colonialismo, Republicanismo Confederal | `catholic, protestant, other` | Brasil, colonialismo europeu, Holanda e Suíça |
+   | Feudalismo | `catholic, protestant, orthodox, other` | Europa cristã (o Sacro Império atravessou a Reforma); `other` cobre o feudalismo japonês |
+   | Conservadorismo Americano | `catholic, protestant, orthodox, other` | "valores cristãos" na plataforma |
+   | Conservadorismo Reaganista | `catholic, protestant, judaism, other` | discurso "judaico-cristão" |
+
+   O sintoma que motivou a regra: Nazismo e Strasserismo apareciam como match para usuários judeus e
+   muçulmanos, e o Varguismo para budistas, porque estavam como neutros ou com `[]`.
 
 Dois testes de apoio: o **teste da troca** (troque o país ou a pessoa de referência por um de outra
 religião; se a doutrina ainda faz sentido, ela é neutra) e **origem não basta** (nascer num
