@@ -411,3 +411,24 @@ export const WIKI_VALUES_TEXT: Record<WikiLang, WikiValuesText> = {
   fr: { title: 'Valeurs politiques', lead: (c) => `Les ${c} valeurs que peut indiquer votre résultat, en 8 catégories, avec la position de chacune sur les axes.`, search: 'Chercher une valeur', panel: 'Toutes les valeurs', empty: 'Aucune valeur trouvée.', pageTitle: (c, k) => `Valeurs politiques : ${c} valeurs en ${k} catégories | 12 Axes`, pageDescription: (c, k) => `Les ${c} valeurs politiques de 12 Axes en ${k} catégories, avec la position de chacune sur les axes. Découvrez les vôtres dans le test gratuit.` },
   ru: { title: 'Политические ценности', lead: (c) => `Все ${c} ценностей, на которые может указать ваш результат, в 8 категориях, с положением каждой на осях.`, search: 'Искать ценность', panel: 'Все ценности', empty: 'Ничего не найдено.', pageTitle: (c, k) => `Политические ценности: ${c} ценностей в ${k} категориях | 12 Axes`, pageDescription: (c, k) => `Все ${c} политических ценностей 12 Axes в ${k} категориях, с положением каждой на осях. Узнайте свои в бесплатном тесте.` },
 };
+
+/** Textos do botão "Filtrar" das listas. */
+export interface WikiFilterText {
+  title: string;
+  clear: string;
+  religion: string;
+  era: string;
+  current: string;
+  historical: string;
+  religions: Record<string, string>;
+}
+
+export const WIKI_FILTER_TEXT: Record<WikiLang, WikiFilterText> = {
+  pt: { title: 'Filtrar', clear: 'Limpar filtros', religion: 'Religião', era: 'Época', current: 'Atual', historical: 'Histórico', religions: { catholic: 'Catolicismo', protestant: 'Protestantismo', orthodox: 'Ortodoxia', sunni: 'Islã sunita', shia: 'Islã xiita', judaism: 'Judaísmo', buddhism: 'Budismo', hinduism: 'Hinduísmo', other: 'Outra', none: 'Sem religião' } },
+  en: { title: 'Filter', clear: 'Clear filters', religion: 'Religion', era: 'Era', current: 'Current', historical: 'Historical', religions: { catholic: 'Catholicism', protestant: 'Protestantism', orthodox: 'Orthodoxy', sunni: 'Sunni Islam', shia: 'Shia Islam', judaism: 'Judaism', buddhism: 'Buddhism', hinduism: 'Hinduism', other: 'Other', none: 'No religion' } },
+  es: { title: 'Filtrar', clear: 'Limpiar filtros', religion: 'Religión', era: 'Época', current: 'Actual', historical: 'Histórico', religions: { catholic: 'Catolicismo', protestant: 'Protestantismo', orthodox: 'Ortodoxia', sunni: 'Islam suní', shia: 'Islam chií', judaism: 'Judaísmo', buddhism: 'Budismo', hinduism: 'Hinduismo', other: 'Otra', none: 'Sin religión' } },
+  de: { title: 'Filtern', clear: 'Filter löschen', religion: 'Religion', era: 'Epoche', current: 'Aktuell', historical: 'Historisch', religions: { catholic: 'Katholizismus', protestant: 'Protestantismus', orthodox: 'Orthodoxie', sunni: 'Sunnitischer Islam', shia: 'Schiitischer Islam', judaism: 'Judentum', buddhism: 'Buddhismus', hinduism: 'Hinduismus', other: 'Andere', none: 'Ohne Religion' } },
+  it: { title: 'Filtra', clear: 'Cancella filtri', religion: 'Religione', era: 'Epoca', current: 'Attuale', historical: 'Storico', religions: { catholic: 'Cattolicesimo', protestant: 'Protestantesimo', orthodox: 'Ortodossia', sunni: 'Islam sunnita', shia: 'Islam sciita', judaism: 'Ebraismo', buddhism: 'Buddhismo', hinduism: 'Induismo', other: 'Altra', none: 'Nessuna religione' } },
+  ru: { title: 'Фильтр', clear: 'Сбросить', religion: 'Религия', era: 'Эпоха', current: 'Современные', historical: 'Исторические', religions: { catholic: 'Католицизм', protestant: 'Протестантизм', orthodox: 'Православие', sunni: 'Суннитский ислам', shia: 'Шиитский ислам', judaism: 'Иудаизм', buddhism: 'Буддизм', hinduism: 'Индуизм', other: 'Другая', none: 'Без религии' } },
+  fr: { title: 'Filtrer', clear: 'Effacer les filtres', religion: 'Religion', era: 'Époque', current: 'Actuel', historical: 'Historique', religions: { catholic: 'Catholicisme', protestant: 'Protestantisme', orthodox: 'Orthodoxie', sunni: 'Islam sunnite', shia: 'Islam chiite', judaism: 'Judaïsme', buddhism: 'Bouddhisme', hinduism: 'Hindouisme', other: 'Autre', none: 'Sans religion' } },
+};

@@ -2,7 +2,8 @@ import { useMemo, useState, type CSSProperties } from 'react';
 import { SafeImg } from '../components/editorial/primitives';
 import { localCatStyle } from '../utils/ideologyColors';
 import { personalityInitials } from '../utils/personalityImage';
-import type { WikiListText, WikiText } from './strings';
+import type { WikiFilterText, WikiListText, WikiText } from './strings';
+import { EMPTY_FILTER, matchesFilter, WikiFilter, type WikiFilterAxis, type WikiFilterSection, type WikiFilterState } from './WikiFilter';
 
 /** Um item da lista. Ideologias viram o cartão de "Outras ideologias"; os demais, a caixa de "Também próximos". */
 export interface WikiListItem {
@@ -18,6 +19,10 @@ export interface WikiListItem {
   imageShape?: 'round' | 'flag' | 'logo';
   /** Categoria e id da ideologia, para a cor do cartão. */
   category?: string;
+  /** Polo em cada eixo ('L', 'R' ou '-'), na ordem dos eixos do filtro. */
+  poles?: string;
+  /** O que o item tem em cada seção extra do filtro (religião, época). */
+  tags?: Record<string, string[]>;
 }
 
 export interface WikiCatalogIndexProps {
@@ -27,6 +32,10 @@ export interface WikiCatalogIndexProps {
   groupColors?: Record<string, string>;
   text: WikiText;
   list: WikiListText;
+  /** Sem eixos (ou sem textos) o botão de filtro não aparece. */
+  axes?: WikiFilterAxis[];
+  sections?: WikiFilterSection[];
+  filterText?: WikiFilterText;
 }
 
 export const PAGE_SIZE = 24;
@@ -35,17 +44,18 @@ export const PAGE_SIZE = 24;
 const fold = (value: string): string => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 /** Filtro por grupo e busca por nome ou subtítulo (sem acento, sem caixa). */
-export function filterItems(items: WikiListItem[], group: string | null, query: string): WikiListItem[] {
+export function filterItems(items: WikiListItem[], group: string | null, query: string, filter: WikiFilterState = EMPTY_FILTER): WikiListItem[] {
   const needle = fold(query.trim());
-  return items.filter((item) => (!group || item.group === group) && (!needle || fold(`${item.name} ${item.subtitle}`).includes(needle)));
+  return items.filter((item) => (!group || item.group === group) && matchesFilter(item, filter) && (!needle || fold(`${item.name} ${item.subtitle}`).includes(needle)));
 }
 
-export function WikiCatalogIndex({ items, groups, groupColors, text, list }: WikiCatalogIndexProps) {
+export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes, sections, filterText }: WikiCatalogIndexProps) {
+  const [filter, setFilter] = useState<WikiFilterState>(EMPTY_FILTER);
   const [group, setGroup] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(PAGE_SIZE);
 
-  const filtered = useMemo(() => filterItems(items, group, query), [items, group, query]);
+  const filtered = useMemo(() => filterItems(items, group, query, filter), [items, group, query, filter]);
   const shown = filtered.slice(0, limit);
 
   const pick = (next: string | null) => {
@@ -60,17 +70,31 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list }: Wik
           <h1>{list.title}</h1>
           <p>{list.lead(items.length)}</p>
           <div className="e-wiki-tools">
-            <input
-              className="e-wiki-search"
-              type="search"
-              placeholder={list.search}
-              aria-label={list.search}
-              value={query}
-              onChange={(event) => {
-                setQuery(event.target.value);
-                setLimit(PAGE_SIZE);
-              }}
-            />
+            <div className="e-wiki-searchrow">
+              <input
+                className="e-wiki-search"
+                type="search"
+                placeholder={list.search}
+                aria-label={list.search}
+                value={query}
+                onChange={(event) => {
+                  setQuery(event.target.value);
+                  setLimit(PAGE_SIZE);
+                }}
+              />
+              {axes && filterText && (
+                <WikiFilter
+                  axes={axes}
+                  sections={sections}
+                  value={filter}
+                  text={filterText}
+                  onChange={(next) => {
+                    setFilter(next);
+                    setLimit(PAGE_SIZE);
+                  }}
+                />
+              )}
+            </div>
             <div className="e-wiki-chips" role="group">
               <button type="button" aria-pressed={group === null} onClick={() => pick(null)}>
                 {text.all}

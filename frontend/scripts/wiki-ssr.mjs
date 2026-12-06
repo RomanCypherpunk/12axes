@@ -205,6 +205,33 @@ export function wikiProfilePage(server, catalogs, L, kind, item, ctx) {
   return { basePath, html };
 }
 
+/** Eixos do botão "Filtrar", no idioma da página. */
+const filterAxes = (catalogs) => catalogs.axes.map((a) => ({ id: a.id, label: a.label, left: a.leftPole, right: a.rightPole }));
+
+/** Um caractere por eixo: 'L' ou 'R' quando pende a um polo (mesmo corte de "equilibrado" do resultado), senão '-'. */
+const polesOf = (vector, catalogs) =>
+  catalogs.axes.map((axis) => (vector?.[axis.id] === undefined ? '-' : vector[axis.id] >= 57.5 ? 'L' : vector[axis.id] <= 42.5 ? 'R' : '-')).join('');
+
+const RELIGION_OPTIONS = ['catholic', 'protestant', 'orthodox', 'sunni', 'shia', 'judaism', 'buddhism', 'hinduism', 'other', 'none'];
+
+/** Polos, religião e (nos partidos) época de cada item, e as seções extras do filtro. */
+function withFilters(list, kind, L, catalogs, filterText) {
+  const source = { personality: catalogs.personalities, ideology: catalogs.ideologies, country: catalogs.countries, party: catalogs.parties }[kind];
+  const byId = new Map(source.map((entry) => [entry.id, entry]));
+  const items = list.items.map((item) => {
+    const entry = byId.get(item.id);
+    const religions = (entry.religions ?? []).filter((r) => r !== 'only');
+    const tags = { religion: religions.length > 0 ? religions : ['none'] };
+    if (kind === 'party') tags.era = [entry.historical ? 'historical' : 'current'];
+    return { ...item, poles: polesOf(catalogs.vectors[kind].get(item.id), catalogs), tags };
+  });
+  const sections = [{ id: 'religion', label: filterText.religion, options: RELIGION_OPTIONS.map((id) => ({ id, label: filterText.religions[id] })) }];
+  if (kind === 'party') {
+    sections.push({ id: 'era', label: filterText.era, options: [{ id: 'current', label: filterText.current }, { id: 'historical', label: filterText.historical }] });
+  }
+  return { ...list, items, sections, axes: filterAxes(catalogs) };
+}
+
 /** Itens e filtros da lista de cada catálogo. */
 function listOf(kind, L, catalogs) {
   const prefix = L.s.prefix;
@@ -295,6 +322,7 @@ function valuesList(L, catalogs) {
         description: pick(value.id, 'description', value.description),
         neutral: Boolean(value.neutral),
         categoryId: category.id,
+        poles: polesOf(value.profile, catalogs),
         categoryLabel: label
       }))
       .sort((x, y) => collator.compare(x.name, y.name));
@@ -311,7 +339,7 @@ export function wikiValuesIndexPage(server, catalogs, L, ctx) {
   const { items, groups } = valuesList(L, catalogs);
   const title = text.pageTitle(items.length, groups.length);
   const description = text.pageDescription(items.length, groups.length);
-  const props = { kind: 'values', lang: L.locale, items, groups };
+  const props = { kind: 'values', lang: L.locale, items, groups, axes: filterAxes(catalogs) };
   const basePath = '/values';
   const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: L.s.htmlLang, url: `${site}${prefix}${basePath}`, numberOfItems: items.length }];
   const html = page(L, { site, basePath, title, description, ogType: 'website', ogImage: '/logo.png', jsonLd, gaSnippet, escapeHtml, body: server.renderWiki(props), props, assets, current: 'values' });
@@ -323,8 +351,8 @@ export function wikiIndexPage(server, catalogs, L, kind, ctx) {
   const { site, gaSnippet, escapeHtml, title, description, assets } = ctx;
   const prefix = L.s.prefix;
   const path = PLURAL_PATH[kind];
-  const { items, groups, groupColors } = listOf(kind, L, catalogs);
-  const props = { kind: 'index', lang: L.locale, catalog: kind, items, groups, groupColors };
+  const { items, groups, groupColors, sections, axes } = withFilters(listOf(kind, L, catalogs), kind, L, catalogs, server.WIKI_FILTER_TEXT[L.locale]);
+  const props = { kind: 'index', lang: L.locale, catalog: kind, items, groups, groupColors, sections, axes };
   const basePath = `/${path}`;
   const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: L.s.htmlLang, url: `${site}${prefix}${basePath}` }];
   const html = page(L, {

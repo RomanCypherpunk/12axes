@@ -3,7 +3,8 @@ import { InfoSheet } from '../components/results/InfoSheet';
 import { DimRow } from '../components/results/parts';
 import { ValueCoin } from '../components/results/ValueCoin';
 import { t } from '../i18n';
-import type { WikiListText, WikiText } from './strings';
+import type { WikiFilterText, WikiListText, WikiText } from './strings';
+import { EMPTY_FILTER, matchesFilter, WikiFilter, type WikiFilterAxis, type WikiFilterState } from './WikiFilter';
 
 /** Um valor político da lista: o ícone (moeda) vem do id; a categoria agrupa e filtra. */
 export interface WikiValueItem {
@@ -13,6 +14,8 @@ export interface WikiValueItem {
   neutral: boolean;
   categoryId: string;
   categoryLabel: string;
+  /** Polo do valor em cada eixo ('L', 'R' ou '-' quando o eixo não o define). */
+  poles?: string;
 }
 
 export interface WikiValuesIndexProps {
@@ -20,6 +23,8 @@ export interface WikiValuesIndexProps {
   groups: { id: string; label: string; count: number }[];
   text: WikiText;
   list: WikiListText;
+  axes?: WikiFilterAxis[];
+  filterText?: WikiFilterText;
 }
 
 // Mesmas moedas e caixas da seção "Valores aproximados" dos resultados, no verde escuro do site (nos resultados a cor vem da ideologia de quem fez o teste).
@@ -29,17 +34,18 @@ const COIN_COLORS = { '--cat': 'var(--floresta)', '--cat-bg': '#DCE6E0' } as CSS
 const fold = (value: string): string => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 /** Filtro por categoria e busca por nome ou descrição (sem acento, sem caixa). */
-export function filterValues(items: WikiValueItem[], group: string | null, query: string): WikiValueItem[] {
+export function filterValues(items: WikiValueItem[], group: string | null, query: string, filter: WikiFilterState = EMPTY_FILTER): WikiValueItem[] {
   const needle = fold(query.trim());
-  return items.filter((item) => (!group || item.categoryId === group) && (!needle || fold(`${item.name} ${item.description}`).includes(needle)));
+  return items.filter((item) => (!group || item.categoryId === group) && matchesFilter(item, filter) && (!needle || fold(`${item.name} ${item.description}`).includes(needle)));
 }
 
-export function WikiValuesIndex({ items, groups, text, list }: WikiValuesIndexProps) {
+export function WikiValuesIndex({ items, groups, text, list, axes, filterText }: WikiValuesIndexProps) {
+  const [filter, setFilter] = useState<WikiFilterState>(EMPTY_FILTER);
   const [group, setGroup] = useState<string | null>(null);
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState<WikiValueItem | null>(null);
 
-  const filtered = useMemo(() => filterValues(items, group, query), [items, group, query]);
+  const filtered = useMemo(() => filterValues(items, group, query, filter), [items, group, query, filter]);
   const sections = groups.map((item) => ({ ...item, values: filtered.filter((value) => value.categoryId === item.id) })).filter((item) => item.values.length > 0);
 
   return (
@@ -49,7 +55,10 @@ export function WikiValuesIndex({ items, groups, text, list }: WikiValuesIndexPr
           <h1>{list.title}</h1>
           <p>{list.lead(items.length)}</p>
           <div className="e-wiki-tools">
-            <input className="e-wiki-search" type="search" placeholder={list.search} aria-label={list.search} value={query} onChange={(event) => setQuery(event.target.value)} />
+            <div className="e-wiki-searchrow">
+              <input className="e-wiki-search" type="search" placeholder={list.search} aria-label={list.search} value={query} onChange={(event) => setQuery(event.target.value)} />
+              {axes && filterText && <WikiFilter axes={axes} value={filter} text={filterText} onChange={setFilter} />}
+            </div>
             <div className="e-wiki-chips" role="group">
               <button type="button" aria-pressed={group === null} onClick={() => setGroup(null)}>
                 {text.all}

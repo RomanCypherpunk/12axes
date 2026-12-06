@@ -46,3 +46,19 @@ describe('WikiCatalogIndex', () => {
     expect(filterItems(people, 'filosofo', 'lincoln')).toHaveLength(0);
   });
 });
+
+describe('filtro por polo, religião e época', () => {
+  const items: WikiListItem[] = [
+    { ...people[0], id: 'a', poles: 'LR-', tags: { religion: ['catholic'] } },
+    { ...people[1], id: 'b', poles: 'LL-', tags: { religion: ['none'] } }
+  ];
+  const ids = (poles: Record<number, 'L' | 'R'>, extra: Record<string, string[]> = {}) => filterItems(items, null, '', { poles, extra }).map((item) => item.id);
+
+  it('soma os eixos e aceita qualquer opção marcada da mesma seção', () => {
+    expect(ids({ 0: 'L' })).toEqual(['a', 'b']);
+    expect(ids({ 0: 'L', 1: 'R' })).toEqual(['a']);
+    expect(ids({ 2: 'L' })).toEqual([]);
+    expect(ids({}, { religion: ['catholic', 'none'] })).toEqual(['a', 'b']);
+    expect(ids({}, { religion: ['none'] })).toEqual(['b']);
+  });
+});
