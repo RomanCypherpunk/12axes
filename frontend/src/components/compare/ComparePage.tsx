@@ -25,7 +25,7 @@ import { CompareSignature } from './CompareSignature';
 import { buildDetail, usePairResults, usePairShare } from './PairDetail';
 import { SharePhoneStage } from '../results/SharePhoneStage';
 import type { PersonResult } from '../../utils/peopleCompare';
-import { colorOf, PROFILE_COLORS, spectrumColor } from './profileColors';
+import { colorOf, PROFILE_COLORS } from './profileColors';
 
 const INITIAL = typeof window === 'undefined' ? { refs: [], religion: null } : parseCompareUrl(window.location.search);
 
@@ -121,9 +121,11 @@ export function ComparePage() {
     catalog?.find((item) => refKey(item) === refKey(ref)) ??
     null;
 
-  // Cor do espectro de cada perfil escolhido (o vetor vem da API; até lá vale a cor da posição).
-  const refColor = (ref: CompareRef, index: number): string =>
-    spectrumColor(data?.profiles.profiles.find((profile) => refKey(profile.item) === refKey(ref))?.vector, PROFILE_COLORS[index]);
+  // Cor do espectro de cada perfil escolhido (a ideologia vem da API; até lá vale a cor da posição).
+  const refColor = (ref: CompareRef, index: number): string => {
+    const found = data?.profiles.profiles.find((profile) => refKey(profile.item) === refKey(ref));
+    return found ? colorOf(found, index) : PROFILE_COLORS[index];
+  };
 
   const chosen = new Set(refs.map(refKey));
   const options = catalog ? searchItems(catalog.filter((item) => !chosen.has(refKey(item))), query) : [];

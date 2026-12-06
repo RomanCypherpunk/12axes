@@ -1,23 +1,18 @@
 import type { CompareProfile } from '../../types/quiz';
-import { ideologyColorByKey, resolveIdeologyColor } from '../../utils/ideologyColors';
-import { compassFromVector, compassRegion } from '../../utils/politicalCompass';
+import { resolveIdeologyColor } from '../../utils/ideologyColors';
 
-// Cor de reserva por posição, para quando o perfil ainda não tem vetor (a resposta da API não chegou):
+// Cor de reserva por posição, para enquanto a resposta da API não chegou:
 // Floresta e Carmim da identidade e o azul do eixo Estrutura.
 export const PROFILE_COLORS = ['#102E24', '#880912', '#2F6DC0'];
 
 /**
- * A cor de um perfil na comparação é a do seu espectro político: a categoria da região da bússola em que
- * o vetor dele cai (Esquerda, Centro, Direita…), a mesma que pinta o espectro nos resultados.
+ * A cor de um perfil na comparação é a do espectro da ideologia: uma ideologia usa a própria categoria;
+ * personalidade, país e partido usam a categoria da ideologia mais próxima. A posição na bússola não conta.
  */
-export function spectrumColor(vector: Record<string, number> | undefined, fallback: string): string {
-  const position = vector ? compassFromVector(vector) : null;
-  return position ? ideologyColorByKey(compassRegion(position)).base : fallback;
-}
-
 export function colorOf(profile: CompareProfile, index: number): string {
-  // Uma pessoa (na comparação entre pessoas, com iniciais) vale a cor da sua ideologia mais próxima, a mesma
-  // das iniciais; a da região da bússola só serve para os perfis do catálogo.
+  // Uma pessoa (na comparação entre pessoas, com iniciais) já traz em `category` a da ideologia mais próxima.
   if (profile.item.initials) return resolveIdeologyColor(profile.item.category).base;
-  return spectrumColor(profile.vector, PROFILE_COLORS[index]);
+  if (profile.item.type === 'ideology') return resolveIdeologyColor(profile.item.category, profile.item.id).base;
+  const nearest = profile.nearest?.ideology;
+  return nearest ? resolveIdeologyColor(nearest.category, nearest.ideologyId).base : PROFILE_COLORS[index];
 }

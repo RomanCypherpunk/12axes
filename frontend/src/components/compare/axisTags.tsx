@@ -11,8 +11,6 @@ const BALANCED_DISTANCE = 7.5;
 // Na comparação entre duas pessoas as etiquetas mais próximas que isto (em pontos do eixo) viram uma só: "Vocês".
 const MERGE_DISTANCE = 12;
 // A etiqueta é larga: perto das pontas ela encosta na borda em vez de sair da trilha.
-// Carmim da identidade: cor da segunda etiqueta quando as duas cairiam na mesma.
-const DISTINCT_COLOR = '#880912';
 const clampTag = (percent: number): number => Math.max(5, Math.min(95, percent));
 
 /** Valor de um perfil no eixo (% do polo esquerdo); 50 quando o vetor não traz o eixo. */
@@ -50,9 +48,6 @@ export function AxisTags({ axis, profiles }: { axis: Axis; profiles: CompareProf
       </span>
     );
   }
-  // Mesma cor nas duas etiquetas (as duas no mesmo espectro): a segunda vira o carmim da identidade, para não se confundirem.
-  const colors = profiles.map((profile, index) => colorOf(profile, index));
-  if (colors.length === 2 && colors[0] === colors[1]) colors[1] = DISTINCT_COLOR;
   return (
     <>
       {profiles.map((profile, index) => (
@@ -61,7 +56,7 @@ export function AxisTags({ axis, profiles }: { axis: Axis; profiles: CompareProf
           className="e-cp-pin e-cp-tag"
           tabIndex={0}
           data-tip={`${profile.item.name} · ${percent(values[index])}%`}
-          style={{ ...profileColor(colors[index]), left: `${clampTag(100 - values[index])}%`, zIndex: index + 1 }}
+          style={{ ...profileColor(colorOf(profile, index)), left: `${clampTag(100 - values[index])}%`, zIndex: index + 1 }}
         >
           {tagLabel(profile)}
         </span>
