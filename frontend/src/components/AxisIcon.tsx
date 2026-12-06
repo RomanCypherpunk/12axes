@@ -252,6 +252,8 @@ const poleIcons: Record<string, { left: JSX.Element; right: JSX.Element }> = {
 };
 
 export function AxisIcon({ id, className = 'axis-symbol' }: AxisIconProps) {
+  // O eixo religião usa o mesmo ícone do polo "Religioso", para não ficar preso à cruz.
+  if (id === 'religiao') return <PoleIcon axisId="religiao" side="right" className={className} />;
   return (
     <svg className={className} viewBox="0 0 24 24" aria-hidden="true">
       {axisIcons[id] ?? axisIcons.estrutura}
@@ -260,7 +262,7 @@ export function AxisIcon({ id, className = 'axis-symbol' }: AxisIconProps) {
 }
 
 export function PoleIcon({ axisId, side, className = 'axis-symbol', religion }: PoleIconProps) {
-  // Polo "Religioso" mostra a religião escolhida pelo usuário; sem escolha, a cruz.
+  // Polo "Religioso" mostra a religião escolhida pelo usuário; sem escolha, o ícone de "outra religião".
   const filled = (axisId === 'religiao' && side === 'right' && religiousPoleIcon(religion)) || FILLED_POLE_ICONS[axisId]?.[side];
   if (filled) {
     return (

@@ -8,7 +8,7 @@ interface ValueCoinProps {
   valueId: string;
   name: string;
   size?: number;
-  /** Religião escolhida pelo usuário: vira o ícone dos valores religiosos (padrão: a cruz do polo Religioso). */
+  /** Religião escolhida pelo usuário: vira o ícone dos valores religiosos (padrão: o ícone do polo Religioso). */
   religion?: Religion | null;
   /** Ícone próprio (ex.: o da bússola); sem ele vale o do `valueId`. */
   coin?: CoinStyle;

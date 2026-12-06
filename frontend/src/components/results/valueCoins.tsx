@@ -442,7 +442,7 @@ export const VALUE_COINS: Record<string, CoinStyle> = {
   protecionismo: { viewBox: '0 0 24 24', glyph: path(FLAG) },
   corporativismo: { viewBox: '0 0 24 24', glyph: fasces },
   'liberalismo-austriaco': { viewBox: '0 0 24 24', glyph: path(TOWER_PLANT) },
-  // Sociedade. Os valores "religiosos" usam o ícone da religião do usuário (a cruz padrão se não escolheu), como o polo Religioso do eixo.
+  // Sociedade. Os valores "religiosos" usam o ícone da religião do usuário (o ícone padrão do polo se não escolheu), como o polo Religioso do eixo.
   'tradicionalismo-religioso': { viewBox: '0 0 768 1024', religious: true },
   'conservadorismo-secular': { viewBox: '0 0 24 24', glyph: orbit },
   // Ateísmo: o mesmo átomo (órbitas) do secularismo, nos dois valores de ateísmo.

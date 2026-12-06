@@ -4,7 +4,7 @@ import type { Religion, ReligionChoice } from '../utils/religion';
 // Ícones de cada religião: alternativas da pergunta de religião e polo
 // "Religioso" no resultado/card quando o usuário escolheu uma religião.
 export const RELIGION_ICONS: Record<Religion | ReligionChoice | 'none', FilledIcon> = {
-  // Católico: a mesma cruz padrão do polo "Religioso" do eixo religião (só a ortodoxa se diferencia).
+  // Católico: cruz latina (só a ortodoxa se diferencia entre os cristãos).
   catholic: {
     viewBox: '0 0 768 1024',
     fillRule: 'nonzero',
@@ -12,7 +12,7 @@ export const RELIGION_ICONS: Record<Religion | ReligionChoice | 'none', FilledIc
       'M704 512H512v448q0 26-18.5 45t-45.5 19H320q-26 0-45-19t-19-45V512H64q-26 0-45-19T0 448V320q0-27 18.5-45.5T64 256h192V64q0-27 19-45.5T320 0h128q27 0 45.5 18.5T512 64v192h192q27 0 45.5 18.5T768 320v128q0 26-18.5 45T704 512'
     ]
   },
-  // Protestante: a cruz padrão do polo "Religioso" do eixo religião.
+  // Protestante: a mesma cruz latina.
   protestant: {
     viewBox: '0 0 768 1024',
     fillRule: 'nonzero',
@@ -96,7 +96,7 @@ export const RELIGION_QUESTION_ICON: FilledIcon = {
   ]
 };
 
-// Ícone do polo "Religioso": o da religião escolhida, ou a cruz padrão.
+// Ícone do polo "Religioso": o da religião escolhida, ou o padrão de filledPoleIcons.ts (o mesmo de "outra religião").
 export function religiousPoleIcon(religion: Religion | null | undefined): FilledIcon | null {
   return religion ? RELIGION_ICONS[religion] : null;
 }
