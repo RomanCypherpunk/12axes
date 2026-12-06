@@ -255,7 +255,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "91.50"
+      "abovePercent" : "91.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -343,7 +343,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "moral",
@@ -601,7 +601,7 @@
   "personality:ernst-niekisch" : {
     "v" : "21.10,32.90,75.50,71.00,80.20,23.30,88.90,92.50,82.40,77.70,31.00,33.60",
     "religion" : null,
-    "ideologies" : [ "comunismo-maoista:92.90:99.70", "fascismo-vermelho:92.60:99.00", "socialismo-chines:91.90:98.70", "nacional-bolchevismo:91.30:98.00" ],
+    "ideologies" : [ "comunismo-maoista:92.90:99.70", "fascismo-vermelho:92.60:99.00", "socialismo-chines:91.90:98.70", "neonazismo:91.30:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:25.10:0.00" ],
     "personalities" : [ "ernst-niekisch:100.00:99.90", "fidel-castro:96.30:99.70", "slobodan-milosevic:94.90:99.60", "franco-freda:94.80:99.50", "hafez-al-assad:93.70:99.20", "kim-il-sung:93.70:99.20", "mao-zedong:93.50:99.10", "floriano-peixoto:93.40:98.90" ],
     "personalityDims" : [ "political:fidel-castro:96.30", "social:sergei-korolev:90.80", "economic:slobodan-milosevic:94.90" ],
@@ -713,7 +713,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -1534,7 +1534,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "82.70"
+      "abovePercent" : "82.40"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -3112,7 +3112,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "77.50"
+      "abovePercent" : "77.10"
     },
     "common" : {
       "axisId" : "moral",
@@ -5477,7 +5477,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "91.50"
+      "abovePercent" : "91.20"
     },
     "common" : {
       "axisId" : "religiao",
@@ -6328,7 +6328,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -6369,7 +6369,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "79.10"
+      "abovePercent" : "78.80"
     },
     "common" : {
       "axisId" : "controle",
@@ -6592,7 +6592,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -7214,7 +7214,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.40"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -7478,7 +7478,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -7525,7 +7525,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "84.30"
+      "abovePercent" : "84.00"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -7660,7 +7660,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "85.30"
+      "abovePercent" : "85.00"
     },
     "common" : {
       "axisId" : "religiao",
@@ -8804,7 +8804,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "moral",
@@ -8898,7 +8898,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.00"
+      "abovePercent" : "82.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -10013,7 +10013,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.70"
+      "abovePercent" : "81.40"
     },
     "common" : {
       "axisId" : "economia",
@@ -10183,7 +10183,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "77.50"
+      "abovePercent" : "77.10"
     },
     "common" : {
       "axisId" : "comercio",
@@ -10224,7 +10224,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.70"
+      "abovePercent" : "81.40"
     },
     "common" : {
       "axisId" : "controle",
@@ -10306,7 +10306,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "79.10"
+      "abovePercent" : "78.80"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -10388,7 +10388,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "91.50"
+      "abovePercent" : "91.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -10840,7 +10840,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.70"
+      "abovePercent" : "81.40"
     },
     "common" : {
       "axisId" : "moral",
@@ -11620,7 +11620,7 @@
   "personality:saddam-hussein" : {
     "v" : "10.40,17.40,89.80,78.10,93.30,24.50,80.40,85.00,81.20,33.70,19.00,74.90",
     "religion" : "sunni",
-    "ideologies" : [ "nacional-bolchevismo:96.70:99.70", "fascismo:95.90:98.70", "capitalismo-nacional:94.80:97.40", "monarquismo-absoluto:94.70:97.10" ],
+    "ideologies" : [ "nacional-bolchevismo:96.40:99.30", "fascismo:95.90:98.70", "capitalismo-nacional:94.80:97.40", "monarquismo-absoluto:94.70:97.10" ],
     "bottomIdeology" : [ "feminismo-libertario:24.40:0.00" ],
     "personalities" : [ "saddam-hussein:100.00:99.90", "qin-shi-huang:97.40:99.60", "mussolini:97.20:99.30", "giovanni-gentile:96.50:98.90", "ramiro-ledesma-ramos:96.00:98.50", "kim-il-sung:94.80:97.80", "bashar-al-assad:94.60:97.60", "gamal-abdel-nasser:94.20:97.10" ],
     "personalityDims" : [ "political:qin-shi-huang:97.40", "social:raphael-machado:90.20", "economic:mussolini:97.20" ],
@@ -12195,7 +12195,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.70"
+      "abovePercent" : "81.40"
     },
     "common" : {
       "axisId" : "controle",
@@ -12477,7 +12477,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "moral",
@@ -12618,7 +12618,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.00"
+      "abovePercent" : "82.70"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -13675,7 +13675,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.40"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "moral",
@@ -13716,7 +13716,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -13945,7 +13945,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "91.50"
+      "abovePercent" : "91.20"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -13992,7 +13992,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -14802,7 +14802,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -16769,7 +16769,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -16874,7 +16874,7 @@
   "personality:gamal-abdel-nasser" : {
     "v" : "9.20,29.30,89.80,63.30,67.10,22.10,90.50,92.40,83.60,46.40,39.10,72.50",
     "religion" : null,
-    "ideologies" : [ "nasakomismo:96.30:99.70", "socialismo-patriotico:95.90:99.30", "nacionalismo-varguista:95.00:99.00", "nacional-bolchevismo:93.90:98.40" ],
+    "ideologies" : [ "nasakomismo:96.30:99.70", "socialismo-patriotico:95.90:99.30", "nacionalismo-varguista:95.00:99.00", "nacional-bolchevismo:93.10:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:25.10:0.00" ],
     "personalities" : [ "gamal-abdel-nasser:100.00:99.90", "ramiro-ledesma-ramos:96.70:99.70", "hafez-al-assad:96.20:99.60", "ibrahim-traore:95.80:99.50", "kim-il-sung:95.70:99.30", "getulio-vargas:95.30:99.20", "peron:94.70:99.10", "jose-ii-da-austria:94.60:98.90" ],
     "personalityDims" : [ "political:ramiro-ledesma-ramos:96.70", "social:sergei-korolev:93.90", "economic:hafez-al-assad:96.20" ],
@@ -16986,7 +16986,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "88.90"
+      "abovePercent" : "88.60"
     },
     "common" : {
       "axisId" : "religiao",
@@ -17519,7 +17519,7 @@
   "personality:qin-shi-huang" : {
     "v" : "2.00,3.10,96.90,74.50,95.70,11.40,68.50,87.40,90.70,40.80,32.10,77.20",
     "religion" : null,
-    "ideologies" : [ "fascismo:97.60:99.70", "nacional-bolchevismo:96.00:99.30", "nacional-socialismo:95.90:99.00", "tecno-fascismo:95.30:98.70" ],
+    "ideologies" : [ "fascismo:97.60:99.70", "nacional-bolchevismo:96.50:99.30", "nacional-socialismo:95.90:99.00", "tecno-fascismo:95.30:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:25.20:0.00" ],
     "personalities" : [ "qin-shi-huang:100.00:99.90", "mussolini:98.50:99.70", "saddam-hussein:97.40:99.60", "giovanni-gentile:97.00:99.50", "gottfried-feder:96.30:99.30", "hitler:95.90:99.20", "carlos-x-gustavo:95.80:99.10", "dmitry-medvedev:95.40:98.90" ],
     "personalityDims" : [ "political:mussolini:98.50", "social:zakhar-prilepin:92.00", "economic:saddam-hussein:97.40" ],
@@ -17584,7 +17584,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "moral",
@@ -17948,7 +17948,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "religiao",
@@ -18470,7 +18470,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "90.80"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -20130,7 +20130,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "religiao",
@@ -20188,7 +20188,7 @@
   "personality:ramiro-ledesma-ramos" : {
     "v" : "14.00,24.50,76.70,74.50,86.20,15.00,78.10,85.00,87.50,56.30,33.30,77.20",
     "religion" : null,
-    "ideologies" : [ "nacional-bolchevismo:96.40:99.30", "fascismo-britanico:95.10:99.00", "neonazismo:94.80:98.70", "fascismo-vermelho:94.70:98.40" ],
+    "ideologies" : [ "nacional-bolchevismo:95.70:99.30", "fascismo-britanico:95.10:99.00", "neonazismo:94.80:98.70", "fascismo-vermelho:94.70:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:27.70:0.00" ],
     "personalities" : [ "ramiro-ledesma-ramos:100.00:99.90", "kim-il-sung:97.00:99.70", "gamal-abdel-nasser:96.70:99.50", "giovanni-gentile:96.70:99.50", "slobodan-milosevic:96.20:99.30", "jose-ii-da-austria:96.10:99.20", "saddam-hussein:96.00:99.10", "marinetti:95.90:98.90" ],
     "personalityDims" : [ "political:kim-il-sung:97.00", "social:sergei-korolev:93.80", "economic:gamal-abdel-nasser:96.70" ],
@@ -20570,7 +20570,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -20658,7 +20658,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -21480,7 +21480,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "78.40"
+      "abovePercent" : "78.10"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -23693,7 +23693,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "economia",
@@ -24456,7 +24456,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.10"
+      "abovePercent" : "79.70"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -24503,7 +24503,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "economia",
@@ -25953,7 +25953,7 @@
   "personality:leonid-brezhnev" : {
     "v" : "21.10,11.40,96.90,74.50,74.30,5.50,93.70,92.50,75.20,93.20,17.90,79.60",
     "religion" : null,
-    "ideologies" : [ "socialismo-stalinista:96.90:99.70", "fascismo-vermelho:95.20:99.30", "comunismo-nacional:93.20:99.00", "nacional-bolchevismo:92.90:98.70" ],
+    "ideologies" : [ "socialismo-stalinista:96.90:99.70", "fascismo-vermelho:95.20:99.30", "nacional-bolchevismo:93.70:99.00", "comunismo-nacional:93.20:98.70" ],
     "bottomIdeology" : [ "federalismo:29.50:0.00" ],
     "personalities" : [ "leonid-brezhnev:100.00:99.90", "stalin:96.30:99.70", "kim-jong-un:95.10:99.60", "xi-jinping:94.40:99.50", "slobodan-milosevic:94.10:99.30", "fidel-castro:93.20:99.20", "mao-zedong:92.60:99.10", "joseph-goebbels:92.50:98.90" ],
     "personalityDims" : [ "political:stalin:96.30", "social:sergei-korolev:90.30", "economic:kim-jong-un:95.10" ],
@@ -25977,7 +25977,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "comercio",
@@ -26928,7 +26928,7 @@
   "personality:zakhar-prilepin" : {
     "v" : "22.30,28.10,94.50,96.80,94.50,1.90,81.60,86.20,94.30,15.20,3.00,67.70",
     "religion" : "orthodox",
-    "ideologies" : [ "fascismo:94.80:99.30", "fascismo-clerical:94.80:99.30", "conservadorismo-autoritario:93.60:98.00", "nacional-bolchevismo:93.40:97.70" ],
+    "ideologies" : [ "fascismo:94.80:99.30", "fascismo-clerical:94.80:99.30", "conservadorismo-autoritario:93.60:98.00", "nacional-bolchevismo:93.30:97.70" ],
     "bottomIdeology" : [ "liberalismo-classico:24.40:0.00" ],
     "personalities" : [ "zakhar-prilepin:100.00:99.90", "mussolini:94.80:99.10", "dmitry-medvedev:94.50:98.80", "ioannis-metaxas:93.90:98.50", "putin:93.10:98.10", "aleksandr-dugin:92.40:97.90", "qin-shi-huang:92.00:97.80", "giovanni-gentile:90.80:97.40" ],
     "personalityDims" : [ "political:mussolini:94.80", "social:raphael-machado:87.80", "economic:dmitry-medvedev:94.50" ],
@@ -27269,7 +27269,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -27545,7 +27545,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.70"
+      "abovePercent" : "83.30"
     },
     "common" : {
       "axisId" : "comercio",
@@ -28085,7 +28085,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "85.30"
+      "abovePercent" : "85.00"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -28261,7 +28261,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "82.70"
+      "abovePercent" : "82.40"
     },
     "common" : {
       "axisId" : "economia",
@@ -31454,7 +31454,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "religiao",
@@ -32375,7 +32375,7 @@
   "personality:gottfried-feder" : {
     "v" : "15.10,17.40,91.00,96.80,91.00,16.20,73.20,85.00,96.70,35.50,11.30,59.40",
     "religion" : "catholic,protestant",
-    "ideologies" : [ "fascismo:97.60:99.70", "nacional-bolchevismo:97.00:99.00", "nacional-sindicalismo:97.00:99.00", "nacional-socialismo:96.50:98.70" ],
+    "ideologies" : [ "fascismo:97.60:99.70", "nacional-sindicalismo:97.00:99.30", "nacional-bolchevismo:96.70:99.00", "nacional-socialismo:96.50:98.70" ],
     "bottomIdeology" : [ "criptoanarquismo:23.10:0.00" ],
     "personalities" : [ "gottfried-feder:100.00:99.90", "mussolini:98.80:99.70", "gregor-strasser:97.80:99.60", "ante-pavelic:96.80:99.30", "carlos-x-gustavo:96.70:99.10", "guilherme-ii-da-alemanha:96.60:98.80", "hitler:96.50:98.70", "qin-shi-huang:96.30:98.40" ],
     "personalityDims" : [ "political:mussolini:98.80", "social:raphael-machado:90.30", "economic:gregor-strasser:97.80" ],
@@ -32915,7 +32915,7 @@
   "personality:slobodan-milosevic" : {
     "v" : "10.40,29.30,91.00,87.60,86.20,26.90,82.80,91.00,86.00,75.30,25.00,61.80",
     "religion" : null,
-    "ideologies" : [ "fascismo-vermelho:97.30:99.70", "comunismo-nacional:96.90:99.30", "nacional-bolchevismo:96.70:99.00", "fascismo-britanico:96.40:98.70" ],
+    "ideologies" : [ "fascismo-vermelho:97.30:99.70", "comunismo-nacional:96.90:99.30", "fascismo-britanico:96.40:99.00", "nacional-bolchevismo:95.80:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:27.90:0.00" ],
     "personalities" : [ "slobodan-milosevic:100.00:99.90", "ramiro-ledesma-ramos:96.20:99.70", "floriano-peixoto:95.80:99.60", "kim-jong-un:95.70:99.50", "xi-jinping:95.60:99.30", "walter-ulbricht:95.20:99.20", "kim-il-sung:95.10:98.90", "mao-zedong:95.10:98.90" ],
     "personalityDims" : [ "political:ramiro-ledesma-ramos:96.20", "social:sergei-korolev:90.10", "economic:floriano-peixoto:95.80" ],
@@ -32986,7 +32986,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "88.90"
+      "abovePercent" : "88.60"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -33444,7 +33444,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "economia",
@@ -33907,7 +33907,7 @@
   "ideology:socialismo-stalinista" : {
     "v" : "8.00,10.20,96.90,79.30,82.60,10.20,93.70,92.50,96.70,96.80,25.00,85.60",
     "religion" : null,
-    "ideologies" : [ "socialismo-stalinista:100.00:99.70", "fascismo-vermelho:94.50:99.30", "comunismo-nacional:92.80:99.00", "socialismo-juche:92.30:98.70" ],
+    "ideologies" : [ "socialismo-stalinista:100.00:99.70", "fascismo-vermelho:94.50:99.30", "comunismo-nacional:92.80:98.70", "nacional-bolchevismo:92.80:98.70" ],
     "bottomIdeology" : [ "federalismo:24.70:0.00" ],
     "personalities" : [ "stalin:99.40:99.90", "leonid-brezhnev:96.90:99.70", "kim-jong-un:95.60:99.60", "joseph-goebbels:95.10:99.50", "slobodan-milosevic:93.30:99.30", "mao-zedong:92.30:99.20", "walter-ulbricht:92.10:99.10", "fidel-castro:90.90:98.90" ],
     "personalityDims" : [ "political:leonid-brezhnev:96.90", "social:che-guevara:88.10", "economic:kim-jong-un:95.60" ],
@@ -34113,7 +34113,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "88.90"
+      "abovePercent" : "88.60"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -34207,7 +34207,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "moral",
@@ -34342,7 +34342,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.40"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "comercio",
@@ -34410,33 +34410,33 @@
     }
   },
   "ideology:nacional-bolchevismo" : {
-    "v" : "15.10,24.50,89.80,86.40,92.10,9.00,96.00,92.50,94.30,52.70,26.20,68.90",
+    "v" : "15.10,11.40,89.80,86.40,92.10,9.00,96.00,92.50,94.30,52.70,26.20,68.90",
     "religion" : null,
-    "ideologies" : [ "nacional-bolchevismo:100.00:99.70", "fascismo-vermelho:97.10:99.30", "fascismo:96.70:99.00", "fascismo-britanico:94.50:98.70" ],
-    "bottomIdeology" : [ "criptoanarquismo:27.00:0.00" ],
-    "personalities" : [ "gottfried-feder:97.00:99.90", "mussolini:96.80:99.70", "saddam-hussein:96.70:99.50", "slobodan-milosevic:96.70:99.50", "ramiro-ledesma-ramos:96.40:99.30", "qin-shi-huang:96.00:99.20", "kim-il-sung:94.50:99.10", "gamal-abdel-nasser:93.90:98.90" ],
-    "personalityDims" : [ "political:mussolini:96.80", "social:zakhar-prilepin:93.40", "economic:saddam-hussein:96.70" ],
-    "bottomPersonalities" : [ "ezra-heywood:26.70:0.00", "diogenes:27.20:0.10", "konkin:27.30:0.30" ],
-    "countryTop" : [ "coreia-do-norte:93.20:98.60" ],
-    "countryHistorical" : [ "iraque-baathista:97.20:99.70" ],
-    "countries" : [ "iraque-baathista:97.20:99.70", "republica-social-italiana:97.00:99.40", "egito-de-nasser:96.60:99.10" ],
-    "countryDims" : [ "political:republica-social-italiana:97.00", "social:egito-de-nasser:97.40", "economic:mocambique-de-samora-machel:95.00" ],
-    "bottomCountries" : [ "eua-oregon:29.80:0.00", "canada:31.80:0.30", "sao-paulo:32.80:0.60" ],
-    "partyTop" : [ "ldpr:95.10:98.20" ],
+    "ideologies" : [ "nacional-bolchevismo:100.00:99.70", "fascismo-vermelho:97.70:99.30", "fascismo:97.60:99.00", "fascismo-britanico:94.50:98.70" ],
+    "bottomIdeology" : [ "criptoanarquismo:27.30:0.00" ],
+    "personalities" : [ "mussolini:96.80:99.90", "gottfried-feder:96.70:99.70", "qin-shi-huang:96.50:99.60", "saddam-hussein:96.40:99.50", "slobodan-milosevic:95.80:99.30", "ramiro-ledesma-ramos:95.70:99.20", "kim-il-sung:94.50:99.10", "joseph-goebbels:94.40:98.90" ],
+    "personalityDims" : [ "political:gottfried-feder:96.70", "social:zakhar-prilepin:93.30", "economic:qin-shi-huang:96.50" ],
+    "bottomPersonalities" : [ "diogenes:25.60:0.00", "ezra-heywood:27.00:0.10", "randolph-bourne:27.40:0.30" ],
+    "countryTop" : [ "coreia-do-norte:94.20:98.80" ],
+    "countryHistorical" : [ "iraque-baathista:97.90:99.40" ],
+    "countries" : [ "iraque-baathista:97.90:99.40", "republica-social-italiana:97.90:99.40", "egito-de-nasser:96.30:99.10" ],
+    "countryDims" : [ "political:republica-social-italiana:97.90", "social:egito-de-nasser:97.10", "economic:mocambique-de-samora-machel:94.40" ],
+    "bottomCountries" : [ "eua-oregon:28.50:0.00", "canada:31.00:0.30", "rio-grande-do-sul:31.70:0.60" ],
+    "partyTop" : [ "ldpr:94.20:97.30" ],
     "partyHistorical" : [ "baath-iraquiano:98.70:99.50" ],
-    "parties" : [ "baath-iraquiano:98.70:99.50", "baath-siriano:97.50:99.10", "uniao-socialista-arabe:97.10:98.60" ],
-    "partyDims" : [ "political:baath-siriano:97.50", "social:uniao-socialista-arabe:97.90", "economic:pcch-maoista:96.30" ],
-    "bottomParties" : [ "partido-libertario-eua:28.50:0.00", "yabloko:30.60:0.50", "partido-novo:32.20:0.90" ],
-    "values" : [ "politicos:partocracia", "territorial:centralismo", "controle-social:totalismo", "externa:imperialismo", "nacao:nacionalismo-etnico", "economicos:socialismo-estatal", "sociedade:modernismo-reacionario", "tecnologicos:industrialismo-socialista" ],
+    "parties" : [ "baath-iraquiano:98.70:99.50", "baath-siriano:97.40:99.10", "uniao-socialista-arabe:96.60:98.60" ],
+    "partyDims" : [ "political:baath-siriano:97.40", "social:uniao-socialista-arabe:97.30", "economic:partido-dos-trabalhadores-da-coreia:96.40" ],
+    "bottomParties" : [ "partido-libertario-eua:28.70:0.00", "yabloko:29.10:0.50", "partido-novo:31.40:0.90" ],
+    "values" : [ "politicos:fascismo", "territorial:centralismo", "controle-social:totalismo", "externa:imperialismo", "nacao:nacionalismo-etnico", "economicos:socialismo-estatal", "sociedade:modernismo-reacionario", "tecnologicos:industrialismo-socialista" ],
     "unusual" : {
-      "axisId" : "diplomacia",
-      "userPercent" : "92.10",
-      "catalogMedian" : "47.50",
-      "distanceFromMedian" : "44.60",
-      "dominantPole" : "Militarista",
+      "axisId" : "representacao",
+      "userPercent" : "11.40",
+      "catalogMedian" : "61.30",
+      "distanceFromMedian" : "49.90",
+      "dominantPole" : "Autocracia",
       "balanced" : false,
-      "abovePole" : "Militarista",
-      "abovePercent" : "96.70"
+      "abovePole" : "Autocracia",
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "religiao",
@@ -34494,7 +34494,7 @@
   "ideology:fascismo" : {
     "v" : "0.90,9.00,94.50,92.40,98.10,4.30,73.30,87.30,95.90,49.10,17.90,67.70",
     "religion" : null,
-    "ideologies" : [ "fascismo:100.00:99.70", "nacional-socialismo:97.50:99.30", "fascismo-vermelho:96.70:98.70", "nacional-bolchevismo:96.70:98.70" ],
+    "ideologies" : [ "fascismo:100.00:99.70", "nacional-bolchevismo:97.60:99.30", "nacional-socialismo:97.50:99.00", "fascismo-vermelho:96.70:98.70" ],
     "bottomIdeology" : [ "criptoanarquismo:25.40:0.00" ],
     "personalities" : [ "mussolini:98.50:99.90", "gottfried-feder:97.60:99.60", "qin-shi-huang:97.60:99.60", "hitler:97.50:99.50", "joseph-goebbels:97.10:99.30", "heinrich-himmler:96.40:99.20", "giovanni-gentile:96.10:99.10", "saddam-hussein:95.90:98.90" ],
     "personalityDims" : [ "political:gottfried-feder:97.60", "social:zakhar-prilepin:94.80", "economic:qin-shi-huang:97.60" ],
@@ -34641,7 +34641,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "79.10"
+      "abovePercent" : "78.80"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -34723,7 +34723,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -35192,7 +35192,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "84.30"
+      "abovePercent" : "84.00"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -35374,7 +35374,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "79.10"
+      "abovePercent" : "78.80"
     },
     "common" : {
       "axisId" : "economia",
@@ -35591,7 +35591,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "79.10"
+      "abovePercent" : "78.80"
     },
     "common" : {
       "axisId" : "moral",
@@ -38971,7 +38971,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "90.80"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "moral",
@@ -39153,7 +39153,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "moral",
@@ -40080,7 +40080,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.10"
+      "abovePercent" : "79.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -40332,7 +40332,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "84.30"
+      "abovePercent" : "84.00"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -41207,7 +41207,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.40"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "controle",
@@ -41348,7 +41348,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.00"
+      "abovePercent" : "82.70"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -41395,7 +41395,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "moral",
@@ -41970,7 +41970,7 @@
   "ideology:fascismo-vermelho" : {
     "v" : "3.80,6.20,90.00,91.20,86.20,15.00,83.80,88.80,87.50,73.80,28.70,57.50",
     "religion" : null,
-    "ideologies" : [ "fascismo-vermelho:100.00:99.70", "nacional-bolchevismo:97.10:99.30", "fascismo:96.70:99.00", "fascismo-britanico:95.10:98.70" ],
+    "ideologies" : [ "fascismo-vermelho:100.00:99.70", "nacional-bolchevismo:97.70:99.30", "fascismo:96.70:99.00", "fascismo-britanico:95.10:98.70" ],
     "bottomIdeology" : [ "criptoanarquismo:27.50:0.00" ],
     "personalities" : [ "slobodan-milosevic:97.30:99.90", "kim-jong-un:96.30:99.70", "mussolini:95.70:99.50", "joseph-goebbels:95.70:99.50", "stalin:95.30:99.30", "kim-il-sung:95.20:99.10", "leonid-brezhnev:95.20:99.10", "qin-shi-huang:95.10:98.90" ],
     "personalityDims" : [ "political:kim-jong-un:96.30", "social:zakhar-prilepin:88.20", "economic:mussolini:95.70" ],
@@ -42452,7 +42452,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "78.80"
+      "abovePercent" : "78.40"
     },
     "common" : {
       "axisId" : "controle",
@@ -43074,7 +43074,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "84.30"
+      "abovePercent" : "84.00"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -43438,7 +43438,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "91.50"
+      "abovePercent" : "91.20"
     },
     "common" : {
       "axisId" : "moral",
@@ -44981,7 +44981,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.70"
+      "abovePercent" : "83.30"
     },
     "common" : {
       "axisId" : "comercio",
@@ -45756,7 +45756,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "90.80"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "religiao",
@@ -46472,7 +46472,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -46519,7 +46519,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -47000,7 +47000,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "88.60"
+      "abovePercent" : "88.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -47176,7 +47176,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -47223,7 +47223,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "85.30"
+      "abovePercent" : "85.00"
     },
     "common" : {
       "axisId" : "economia",
@@ -47739,7 +47739,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "79.10"
+      "abovePercent" : "78.80"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -47780,7 +47780,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.00"
+      "abovePercent" : "82.70"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -48167,7 +48167,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -48349,7 +48349,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "comercio",
@@ -48490,7 +48490,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.70"
+      "abovePercent" : "81.40"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -49335,7 +49335,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "moral",
@@ -49534,7 +49534,7 @@
   "country:egito-de-nasser" : {
     "v" : "7.50,16.20,85.00,72.50,78.80,23.80,87.50,91.20,83.80,53.00,23.80,63.70",
     "religion" : null,
-    "ideologies" : [ "nacionalismo-varguista:96.70:99.70", "nacional-bolchevismo:96.60:99.30", "comunismo-nacional:95.90:98.40", "fascismo-vermelho:95.90:98.40" ],
+    "ideologies" : [ "nacionalismo-varguista:96.70:99.70", "nacional-bolchevismo:96.30:99.00", "comunismo-nacional:95.90:98.40", "fascismo-vermelho:95.90:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:24.50:0.00" ],
     "personalities" : [ "ramiro-ledesma-ramos:98.10:99.90", "gamal-abdel-nasser:97.30:99.70", "kim-il-sung:97.20:99.60", "saddam-hussein:97.00:99.50", "slobodan-milosevic:96.90:99.30", "giovanni-gentile:96.80:99.20", "hafez-al-assad:96.30:99.10", "fidel-castro:96.20:98.90" ],
     "personalityDims" : [ "political:gamal-abdel-nasser:97.30", "social:sergei-korolev:92.50", "economic:kim-il-sung:97.20" ],
@@ -49558,7 +49558,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "religiao",
@@ -49963,7 +49963,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "91.50"
+      "abovePercent" : "91.20"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -50186,7 +50186,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -50978,7 +50978,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "controle",
@@ -51465,7 +51465,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.40"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "controle",
@@ -51600,7 +51600,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "79.10"
+      "abovePercent" : "78.80"
     },
     "common" : {
       "axisId" : "economia",
@@ -51876,7 +51876,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -51917,7 +51917,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.00"
+      "abovePercent" : "82.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -52422,7 +52422,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "77.50"
+      "abovePercent" : "77.10"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -52756,7 +52756,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.00"
+      "abovePercent" : "82.70"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -53014,7 +53014,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -54276,7 +54276,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "economia",
@@ -54323,7 +54323,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "moral",
@@ -54381,7 +54381,7 @@
   "country:iraque-baathista" : {
     "v" : "14.00,11.40,98.10,75.30,83.80,5.50,85.10,92.10,87.10,31.90,17.20,70.10",
     "religion" : "sunni,shia",
-    "ideologies" : [ "fascismo:97.20:99.30", "nacional-bolchevismo:97.20:99.30", "fascismo-vermelho:93.80:98.40", "monarquismo-absoluto:93.40:97.70" ],
+    "ideologies" : [ "nacional-bolchevismo:97.90:99.70", "fascismo:97.20:99.30", "fascismo-vermelho:93.80:98.40", "monarquismo-absoluto:93.40:97.70" ],
     "bottomIdeology" : [ "criptoanarquismo:23.40:0.00" ],
     "personalities" : [ "mussolini:97.70:99.90", "qin-shi-huang:97.60:99.70", "saddam-hussein:97.50:99.60", "giovanni-gentile:95.20:98.90", "ramiro-ledesma-ramos:94.10:98.00", "gamal-abdel-nasser:93.40:97.40", "kim-il-sung:93.10:97.10", "slobodan-milosevic:91.80:97.00" ],
     "personalityDims" : [ "political:qin-shi-huang:97.60", "social:raphael-machado:88.50", "economic:saddam-hussein:97.50" ],
@@ -54405,7 +54405,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -54575,7 +54575,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "poder",
@@ -54698,7 +54698,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "88.90"
+      "abovePercent" : "88.60"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -55097,7 +55097,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.10"
+      "abovePercent" : "79.70"
     },
     "common" : {
       "axisId" : "moral",
@@ -56447,7 +56447,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -56494,7 +56494,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "82.70"
+      "abovePercent" : "82.40"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -57450,7 +57450,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.10"
+      "abovePercent" : "79.70"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -57638,7 +57638,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -57984,7 +57984,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -58248,7 +58248,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.70"
+      "abovePercent" : "83.30"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -58753,7 +58753,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "controle",
@@ -59469,7 +59469,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "85.30"
+      "abovePercent" : "85.00"
     },
     "common" : {
       "axisId" : "comercio",
@@ -60279,7 +60279,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "religiao",
@@ -61066,7 +61066,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "comercio",
@@ -62181,7 +62181,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.10"
+      "abovePercent" : "79.70"
     },
     "common" : {
       "axisId" : "economia",
@@ -62832,7 +62832,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -62890,7 +62890,7 @@
   "country:republica-social-italiana" : {
     "v" : "4.40,9.00,94.50,96.00,94.50,6.70,82.90,92.10,93.50,42.00,16.70,65.30",
     "religion" : "catholic",
-    "ideologies" : [ "fascismo:99.20:99.70", "nacional-bolchevismo:97.00:99.30", "nacional-socialismo:95.80:99.00", "fascismo-vermelho:95.70:98.70" ],
+    "ideologies" : [ "fascismo:99.20:99.70", "nacional-bolchevismo:97.90:99.30", "nacional-socialismo:95.80:99.00", "fascismo-vermelho:95.70:98.70" ],
     "bottomIdeology" : [ "criptoanarquismo:24.70:0.00" ],
     "personalities" : [ "mussolini:97.80:99.90", "gottfried-feder:97.70:99.70", "qin-shi-huang:96.60:99.60", "ante-pavelic:95.90:98.90", "joseph-goebbels:95.90:98.90", "hitler:95.80:98.80", "giovanni-gentile:94.80:98.70", "gregor-strasser:94.40:98.50" ],
     "personalityDims" : [ "political:gottfried-feder:97.70", "social:raphael-machado:85.40", "economic:qin-shi-huang:96.60" ],
@@ -62931,7 +62931,7 @@
   "party:nsdap" : {
     "v" : "2.00,9.00,94.50,96.80,96.90,5.50,55.40,88.60,93.10,45.00,14.90,73.70",
     "religion" : "catholic,protestant",
-    "ideologies" : [ "nacional-socialismo:99.40:99.70", "fascismo:99.00:99.30", "tecno-fascismo:96.80:99.00", "fascismo-britanico:94.70:98.70" ],
+    "ideologies" : [ "nacional-socialismo:99.40:99.70", "fascismo:99.00:99.30", "tecno-fascismo:96.80:99.00", "fascismo-britanico:94.70:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:26.40:0.00" ],
     "personalities" : [ "hitler:99.40:99.90", "mussolini:98.40:99.70", "gottfried-feder:97.20:99.50", "qin-shi-huang:97.20:99.50", "ante-pavelic:96.90:99.30", "joseph-goebbels:96.50:99.20", "giovanni-gentile:96.20:98.90", "carlos-x-gustavo:94.90:98.40" ],
     "personalityDims" : [ "political:mussolini:98.40", "social:oswald-spengler:86.50", "economic:qin-shi-huang:97.20" ],
@@ -63178,7 +63178,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "economia",
@@ -64111,7 +64111,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "controle",
@@ -66494,7 +66494,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.70"
+      "abovePercent" : "83.30"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -67585,7 +67585,7 @@
   "party:jacobinos" : {
     "v" : "6.80,37.60,86.20,67.60,87.40,15.00,71.50,86.50,87.10,76.20,37.10,71.30",
     "religion" : null,
-    "ideologies" : [ "nacional-bolchevismo:94.10:99.30", "fascismo-vermelho:93.80:99.00", "futurismo:93.20:98.70", "comunismo-maoista:92.90:98.00" ],
+    "ideologies" : [ "fascismo-vermelho:93.80:99.30", "futurismo:93.20:99.00", "comunismo-maoista:92.90:98.40", "comunismo-nacional:92.90:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:28.90:0.00" ],
     "personalities" : [ "ramiro-ledesma-ramos:98.00:99.90", "slobodan-milosevic:96.80:99.70", "mao-zedong:95.80:99.60", "floriano-peixoto:95.40:99.50", "fidel-castro:95.10:99.30", "gamal-abdel-nasser:94.80:99.20", "giovanni-gentile:94.50:99.10", "hafez-al-assad:94.40:98.90" ],
     "personalityDims" : [ "political:slobodan-milosevic:96.80", "social:sergei-korolev:94.10", "economic:mao-zedong:95.80" ],
@@ -67802,7 +67802,7 @@
   "party:exercito-vermelho" : {
     "v" : "11.60,11.40,96.90,76.90,94.50,5.50,94.90,92.50,91.90,95.60,29.80,86.80",
     "religion" : null,
-    "ideologies" : [ "socialismo-stalinista:99.50:99.70", "fascismo-vermelho:94.10:99.30", "nacional-bolchevismo:92.40:99.00", "comunismo-nacional:91.60:98.40" ],
+    "ideologies" : [ "socialismo-stalinista:99.50:99.70", "fascismo-vermelho:94.10:99.30", "nacional-bolchevismo:93.10:99.00", "comunismo-nacional:91.60:98.40" ],
     "bottomIdeology" : [ "federalismo:25.10:0.00" ],
     "personalities" : [ "stalin:98.70:99.90", "leonid-brezhnev:96.70:99.70", "joseph-goebbels:94.90:99.60", "kim-jong-un:94.30:99.50", "slobodan-milosevic:92.80:99.30", "mao-zedong:91.90:99.20", "walter-ulbricht:90.70:99.10", "ramiro-ledesma-ramos:90.60:98.90" ],
     "personalityDims" : [ "political:leonid-brezhnev:96.70", "social:che-guevara:88.40", "economic:joseph-goebbels:94.90" ],
@@ -67826,7 +67826,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.80"
     },
     "common" : {
       "axisId" : "moral",
@@ -67961,7 +67961,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "88.90"
+      "abovePercent" : "88.60"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -68002,7 +68002,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "80.10"
+      "abovePercent" : "79.70"
     },
     "common" : {
       "axisId" : "moral",
@@ -68025,7 +68025,7 @@
   "party:uniao-socialista-arabe" : {
     "v" : "10.40,21.00,89.80,77.60,79.00,22.10,87.50,91.00,89.50,33.30,18.90,64.10",
     "religion" : "sunni,shia",
-    "ideologies" : [ "nacional-bolchevismo:97.10:99.30", "fascismo:95.20:98.40", "conservadorismo-autoritario:94.40:97.40", "teocratismo-islamico:94.30:97.10" ],
+    "ideologies" : [ "nacional-bolchevismo:96.60:99.30", "fascismo:95.20:98.40", "conservadorismo-autoritario:94.40:97.40", "teocratismo-islamico:94.30:97.10" ],
     "bottomIdeology" : [ "criptoanarquismo:22.90:0.00" ],
     "personalities" : [ "saddam-hussein:98.80:99.90", "mussolini:96.70:99.50", "qin-shi-huang:95.90:98.90", "gamal-abdel-nasser:95.80:98.70", "ramiro-ledesma-ramos:95.80:98.70", "giovanni-gentile:95.70:98.50", "kim-il-sung:94.80:98.10", "slobodan-milosevic:94.70:98.00" ],
     "personalityDims" : [ "political:mussolini:96.70", "social:raphael-machado:92.10", "economic:qin-shi-huang:95.90" ],
@@ -68049,7 +68049,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "81.00"
+      "abovePercent" : "80.70"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -68090,7 +68090,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "religiao",
@@ -68107,7 +68107,7 @@
   "party:baath-siriano" : {
     "v" : "3.20,13.80,95.70,79.30,88.60,21.00,81.60,88.60,86.00,56.30,14.30,59.40",
     "religion" : null,
-    "ideologies" : [ "fascismo-vermelho:97.70:99.70", "nacional-bolchevismo:97.50:99.30", "fascismo:97.00:99.00", "fascismo-britanico:96.60:98.70" ],
+    "ideologies" : [ "fascismo-vermelho:97.70:99.70", "nacional-bolchevismo:97.40:99.30", "fascismo:97.00:99.00", "fascismo-britanico:96.60:98.70" ],
     "bottomIdeology" : [ "criptoanarquismo:24.30:0.00" ],
     "personalities" : [ "slobodan-milosevic:97.70:99.90", "saddam-hussein:97.60:99.70", "mussolini:97.50:99.60", "gottfried-feder:97.00:99.50", "giovanni-gentile:96.80:99.30", "qin-shi-huang:96.60:99.20", "ramiro-ledesma-ramos:95.80:99.10", "xi-jinping:95.40:98.90" ],
     "personalityDims" : [ "political:saddam-hussein:97.60", "social:zakhar-prilepin:91.20", "economic:mussolini:97.50" ],
@@ -68131,7 +68131,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -68213,7 +68213,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "90.80"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "moral",
@@ -68946,7 +68946,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "89.50"
+      "abovePercent" : "89.20"
     },
     "common" : {
       "axisId" : "religiao",
@@ -69175,7 +69175,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "83.70"
+      "abovePercent" : "83.30"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -69292,7 +69292,7 @@
   "party:pcch-maoista" : {
     "v" : "10.40,15.00,96.90,71.00,88.60,28.10,93.70,92.50,94.30,95.60,42.90,71.30",
     "religion" : null,
-    "ideologies" : [ "fascismo-vermelho:96.40:99.70", "socialismo-stalinista:96.20:99.30", "comunismo-nacional:95.80:99.00", "comunismo-maoista:93.60:98.70" ],
+    "ideologies" : [ "fascismo-vermelho:96.40:99.70", "socialismo-stalinista:96.20:99.30", "comunismo-nacional:95.80:99.00", "nacional-bolchevismo:93.70:98.70" ],
     "bottomIdeology" : [ "federalismo:30.20:0.00" ],
     "personalities" : [ "mao-zedong:97.40:99.90", "walter-ulbricht:97.00:99.70", "stalin:96.80:99.60", "kim-jong-un:96.20:99.50", "slobodan-milosevic:95.80:99.30", "leonid-brezhnev:95.60:99.20", "fidel-castro:94.70:99.10", "zhou-enlai:93.60:98.90" ],
     "personalityDims" : [ "political:walter-ulbricht:97.00", "social:che-guevara:92.10", "economic:stalin:96.80" ],
@@ -69316,7 +69316,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "88.90"
+      "abovePercent" : "88.60"
     },
     "common" : {
       "axisId" : "moral",
@@ -69809,7 +69809,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "86.60"
+      "abovePercent" : "86.30"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -70619,7 +70619,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "88.90"
+      "abovePercent" : "88.60"
     },
     "common" : {
       "axisId" : "controle",
