@@ -296,7 +296,7 @@ function ComparisonSheet({ detail, axes, results, userCategory, religion, onClos
       vector: Object.fromEntries(axes.map((axis) => [axis.id, results.get(axis.id)?.leftPercent ?? 50])),
       nearest: { ideology: null, country: null, party: null }
     },
-    { item, vector: detail.vector, nearest: { ideology: null, country: null, party: null } }
+    { item, vector: detail.vector, nearest: { ideology: null, country: null, party: null }, spectrum: detail.spectrum }
   ];
   // A comparação completa é a página /compare/people (Você x o perfil), aberta em outra aba porque o resultado fica só na memória desta.
   const itemReligions = profileReligions(detail.religions);

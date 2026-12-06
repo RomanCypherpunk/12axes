@@ -14,5 +14,6 @@ export function colorOf(profile: CompareProfile, index: number): string {
   if (profile.item.initials) return resolveIdeologyColor(profile.item.category).base;
   if (profile.item.type === 'ideology') return resolveIdeologyColor(profile.item.category, profile.item.id).base;
   const nearest = profile.nearest?.ideology;
-  return nearest ? resolveIdeologyColor(nearest.category, nearest.ideologyId).base : PROFILE_COLORS[index];
+  if (nearest) return resolveIdeologyColor(nearest.category, nearest.ideologyId).base;
+  return profile.spectrum ? resolveIdeologyColor(profile.spectrum).base : PROFILE_COLORS[index];
 }

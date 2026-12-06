@@ -327,6 +327,8 @@ export interface CompareProfile {
   item: CompareItem;
   vector: Record<string, number>;
   nearest: CompareNearest;
+  /** Categoria da ideologia mais próxima, quando quem monta o perfil não tem `nearest.ideology` (folha de comparação do resultado). */
+  spectrum?: string;
 }
 
 /** Ideologia, país e partido mais próximos de um perfil da comparação (o próprio perfil fica de fora). */
