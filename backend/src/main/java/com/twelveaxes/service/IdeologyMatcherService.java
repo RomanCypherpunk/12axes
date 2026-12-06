@@ -4,7 +4,9 @@ import com.twelveaxes.model.AxisResult;
 import com.twelveaxes.model.Ideology;
 import com.twelveaxes.model.IdeologyMatch;
 import com.twelveaxes.model.IdeologyProfile;
+import com.twelveaxes.model.SpectrumScore;
 import java.util.Comparator;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -13,6 +15,8 @@ import org.springframework.stereotype.Service;
 @Service
 public class IdeologyMatcherService {
     private static final int TOP_MATCHES = 4;
+    // Quantas ideologias de cada espectro entram na media: uma so seria instavel, todas puniriam categorias grandes e variadas.
+    private static final int SPECTRUM_SAMPLE = 3;
 
     private final QuizDataService dataService;
     private final ProfileMatchScorer profileMatchScorer;
@@ -56,6 +60,27 @@ public class IdeologyMatcherService {
         String normalizedLang = QuizDataService.normalizeLang(lang);
         return rankCandidates(userVector, normalizedLang, religion).stream()
                 .map(candidate -> toMatch(candidate, normalizedLang))
+                .toList();
+    }
+
+    // Um valor por espectro (categoria), a partir do mesmo ranking das ideologias.
+    public List<SpectrumScore> findSpectra(List<AxisResult> axisResults, String lang, String religion) {
+        Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
+        Map<String, List<IdeologyCandidate>> byCategory = new LinkedHashMap<>();
+        rankCandidates(userVector, QuizDataService.normalizeLang(lang), religion)
+                .forEach(candidate -> byCategory
+                        .computeIfAbsent(candidate.ideology().category(), ignored -> new java.util.ArrayList<>())
+                        .add(candidate));
+        return byCategory.entrySet().stream()
+                .map(entry -> {
+                    double average = entry.getValue().stream()
+                            .limit(SPECTRUM_SAMPLE)
+                            .mapToDouble(IdeologyCandidate::compatibility)
+                            .average()
+                            .orElse(0.0);
+                    Ideology closest = entry.getValue().getFirst().ideology();
+                    return new SpectrumScore(entry.getKey(), Math.round(average * 10.0) / 10.0, closest.id(), closest.name());
+                })
                 .toList();
     }
 

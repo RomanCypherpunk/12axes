@@ -1953,3 +1953,20 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-ocard-link:hover{text-decoration:underline;text-underline-offset:4px}
 /* Nas linhas em grade, o link não é a "miniatura" (area v): cobre a caixa toda. */
 .e-dims .e-dim-row.e-has-link>a.e-stretch{grid-area:auto;align-self:auto;justify-self:auto}
+
+/* Espectros políticos: radar dos 8 espectros */
+.e-spectra svg{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;overflow:visible}
+.e-spectra-grid{fill:none;stroke:var(--texto-suave);stroke-opacity:.35;stroke-width:1}
+.e-spectra-area{fill:var(--cat,var(--floresta));fill-opacity:.18;stroke:var(--cat,var(--floresta));stroke-width:2;stroke-linejoin:round}
+.e-spectra-item{cursor:pointer;outline:none}
+.e-spectra-item text{fill:currentColor;font-size:15px;font-weight:500}
+.e-spectra-item.is-on text{font-weight:800}
+.e-spectra-dot{stroke:#fff;stroke-width:2}
+.e-spectra-item:focus-visible .e-spectra-dot{stroke:currentColor}
+.e-spectra-info{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;margin:8px 0 0;font-size:14px}
+.e-spectra-info i{width:10px;height:10px;border-radius:50%}
+.e-spectra-info span{color:var(--texto-suave)}
+@media (max-width:520px){
+  .e-spectra svg{margin-top:10px}
+  .e-spectra-item text{font-size:13px}
+}

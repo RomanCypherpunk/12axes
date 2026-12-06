@@ -24,7 +24,8 @@ import { P } from '../results/premium/premiumText';
 import { Img, Logo, PageHeader, Ring, SectionHead } from './pdfParts';
 import { PremiumPdfPages } from './PremiumPdfPages';
 import { CountryMapPages } from './CountryMapPages';
-import type { CountryScore } from '../../services/quizApi';
+import type { CountryScore, SpectrumScore } from '../../services/quizApi';
+import { SpectraRadar } from '../results/SpectraSection';
 import type { MapRegionData } from '../../utils/countryMapData';
 import { pct } from '../editorial/primitives';
 import { axisLeaning, displayRank } from '../results/AxesSection';
@@ -48,13 +49,14 @@ interface PdfReportProps {
   premium?: PremiumReport | null;
   /** As regiões do mapa de compatibilidade, já carregadas; sem elas a seção não entra. */
   mapRegions?: MapRegionData<CountryScore>[] | null;
+  spectra?: SpectrumScore[] | null;
 }
 
 /**
  * Relatório completo para impressão/PDF (design em docs/nova-identidade/12axes-relatorio.html).
  * Só aparece em @media print; a paginação fica a cargo do navegador, com a capa numa página própria.
  */
-export function PdfReport({ result, axes, axisResults, answeredCount, religion, premium = null, mapRegions = null }: PdfReportProps) {
+export function PdfReport({ result, axes, axisResults, answeredCount, religion, premium = null, mapRegions = null, spectra = null }: PdfReportProps) {
   const top = result.topMatch;
   const books = result.bookRecommendations ?? [];
   const others = result.matches.slice(1, 4);
@@ -78,6 +80,7 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
     ...(showParties ? [t.partiesSectionTitle] : []),
     ...(elections.length > 0 ? [t.electionsClosestLabel] : []),
     ...(hasValues ? [t.valuesSectionTitle] : []),
+    ...(spectra?.length ? [t.spectraTitle] : []),
     t.otherMatches,
     ...(premium ? [P.axisTitle, P.disagreeTitle, P.governmentTitle, P.timelineTitle, P.countriesTitle] : [])
   ];
@@ -373,6 +376,17 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
               </ul>
             </section>
           )}
+
+          {spectra?.length ? (
+            <section className="rp-sec">
+              <SectionHead title={t.spectraTitle} />
+              <SpectraRadar spectra={spectra} print />
+            </section>
+          ) : null}
+        </div>
+
+        <div className="rp-page">
+          <PageHeader topName={top.name} />
 
           <section className="rp-sec">
             <SectionHead title={t.otherMatches} />

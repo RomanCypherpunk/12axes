@@ -139,6 +139,17 @@ public class QuizController {
                 ReligionFilter.normalize(religion));
     }
 
+    // Diagrama dos resultados: a inclinacao do usuario a cada um dos espectros politicos.
+    @GetMapping("/api/results/spectra")
+    public List<com.twelveaxes.model.SpectrumScore> spectra(
+            @RequestParam("v") String values,
+            @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
+            @RequestParam(required = false) String religion
+    ) {
+        return matcherService.findSpectra(scoringService.scoreFromLeftPercents(AxisValuesParser.parse(values), lang), lang,
+                ReligionFilter.normalize(religion));
+    }
+
     private QuizResult buildResult(List<AxisResult> axes, String lang, String religion) {
         return resultCache.get(resultKey(axes, lang, religion), () -> computeResult(axes, lang, religion));
     }

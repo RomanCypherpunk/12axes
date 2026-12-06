@@ -447,3 +447,11 @@
 .rp .rm-rank .bar i{display:block;height:100%;background:var(--cat)}
 .rp .rm-rank strong{font-family:var(--display);font-size:10.5px;color:var(--cat)}
 
+/* Espectros políticos: o radar e a lista dos 8 */
+.rp .e-spectra svg{max-width:118mm}
+.rp .e-spectra-grid{stroke:var(--suave)}
+.rp .e-spectra-area{fill:var(--cat);stroke:var(--cat)}
+.rp .e-spectra-list{display:grid;grid-template-columns:1fr 1fr;gap:2mm 6mm;margin:4mm 0 0;padding:0;list-style:none}
+.rp .e-spectra-list li{display:grid;grid-template-columns:8px 1fr auto;align-items:center;column-gap:7px;font-size:11.5px;border-bottom:1px solid var(--borda);padding-bottom:1.5mm}
+.rp .e-spectra-list i{width:8px;height:8px;border-radius:50%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.rp .e-spectra-list span{grid-column:2/-1;color:var(--suave);font-size:10px}

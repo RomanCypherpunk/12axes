@@ -405,6 +405,9 @@ export interface Strings {
   resultsNavIdeologies: string;
   resultsNavCompass: string;
   resultsNavValues: string;
+  resultsNavSpectra: string;
+  spectraTitle: string;
+  spectraClosest: (ideology: string) => string;
   valuesSectionTitle: string;
   valuesNeutralTag: string;
   valueInfoAria: (name: string) => string;

@@ -125,6 +125,18 @@ export function fetchCountriesMap(leftPercents: number[], religion: string | nul
   return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}&rv=${COUNTRIES_MAP_VERSION}`);
 }
 
+export interface SpectrumScore {
+  category: string;
+  compatibility: number;
+  ideologyId: string;
+  ideologyName: string;
+}
+
+export function fetchSpectra(leftPercents: number[], religion: string | null = null): Promise<SpectrumScore[]> {
+  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  return request<SpectrumScore[]>(`/api/results/spectra?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}`);
+}
+
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome
 // de um perfil (Distributismo, que é só para cristãos nos rankings) quer encontrá-lo. `rv` troca a URL em cache de uma hora.
 const COMPARE_CATALOG_VERSION = 3;

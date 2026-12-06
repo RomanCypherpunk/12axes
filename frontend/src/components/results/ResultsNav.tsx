@@ -14,6 +14,7 @@ const SECTIONS = [
   { id: 'partidos', label: () => t.resultsNavParties },
   { id: 'eleicoes', label: () => t.resultsNavElections },
   { id: 'valores', label: () => t.resultsNavValues },
+  { id: 'espectros', label: () => t.resultsNavSpectra },
   { id: 'ideologias', label: () => t.resultsNavIdeologies }
 ];
 

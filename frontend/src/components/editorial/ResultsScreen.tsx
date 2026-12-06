@@ -14,7 +14,7 @@ import { CountriesSection } from '../results/CountriesSection';
 import { CountryMapSection } from '../results/CountryMapSection';
 import { resolveIdeologyColor } from '../../utils/ideologyColors';
 import { loadAllRegions, type MapRegion, type MapRegionData } from '../../utils/countryMapData';
-import { fetchCountriesMap, type CountryScore } from '../../services/quizApi';
+import { fetchCountriesMap, fetchSpectra, type SpectrumScore, type CountryScore } from '../../services/quizApi';
 import { ElectionPicker, ElectionsSection } from '../results/ElectionsSection';
 import { IdeologiesSection } from '../results/IdeologiesSection';
 import { PartiesSection } from '../results/PartiesSection';
@@ -26,6 +26,7 @@ import { applyGovernmentSwaps, loadGovernmentPicks, loadGovernmentSwaps, saveGov
 import { SharePreviewSection } from '../results/SharePreviewSection';
 import { SignatureSection } from '../results/SignatureSection';
 import { PoliticalValuesSection } from '../results/PoliticalValuesSection';
+import { SpectraSection } from '../results/SpectraSection';
 import { computeCompass } from '../../utils/politicalCompass';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
 import type { SavedAnswers } from '../../utils/quizProgress';
@@ -237,15 +238,20 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   // O mapa do PDF vem de fora (notas dos países e contornos): o relatório só é montado depois que ele chega. `null` = não
   // deu para carregar, e o PDF sai sem a seção.
   const [pdfMap, setPdfMap] = useState<MapRegionData<CountryScore>[] | null | undefined>(undefined);
+  const [pdfSpectra, setPdfSpectra] = useState<SpectrumScore[] | null>(null);
   useEffect(() => {
     if (!printingPdf) {
       return;
     }
     let cancelled = false;
+    // Os espectros vêm antes do mapa, que é o que libera a montagem do relatório.
+    const spectra = fetchSpectra(result.axes.map((axis) => axis.leftPercent), religion ?? null)
+      .then((data) => !cancelled && setPdfSpectra(data))
+      .catch(() => !cancelled && setPdfSpectra(null));
     fetchCountriesMap(result.axes.map((axis) => axis.leftPercent), religion ?? null)
       .then((list) => loadAllRegions(list))
-      .then((regions) => !cancelled && setPdfMap(regions))
-      .catch(() => !cancelled && setPdfMap(null));
+      .then((regions) => spectra.then(() => !cancelled && setPdfMap(regions)))
+      .catch(() => spectra.then(() => !cancelled && setPdfMap(null)));
     return () => {
       cancelled = true;
       setPdfMap(undefined);
@@ -420,6 +426,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
 
           <PoliticalValuesSection values={politicalValues} category={top.category} ideologyId={top.ideologyId} religion={religion} footer={shareButton('compass')} />
 
+          <SpectraSection vector={premiumVector} religion={religion ?? null} />
+
           <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
 
           {hasPremium ? (
@@ -489,6 +497,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               religion={religion}
               premium={hasPremium ? shownReport : null}
               mapRegions={pdfMap}
+              spectra={pdfSpectra}
             />
           </div>,
           document.body
