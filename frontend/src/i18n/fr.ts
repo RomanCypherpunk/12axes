@@ -425,7 +425,7 @@ export const fr: DeepPartial<Strings> = {
     },
     {
       question: '12 Axes propose-t-il une boussole politique ?',
-      answer: 'Oui. À la fin du résultat, une boussole politique à deux axes, gauche × droite et autoritaire × libertaire, est accompagnée d’une barre progressiste × traditionaliste. Elle résume visuellement vos 12 axes, mais ne remplace pas l’analyse complète.'
+      answer: 'Oui. À la fin du résultat, une boussole politique à deux axes, gauche × droite et autorité × liberté, est accompagnée d’une barre progressiste × traditionaliste. Elle résume visuellement vos 12 axes, mais ne remplace pas l’analyse complète.'
     },
     {
       question: 'Comment trouver l’idéologie politique qui me correspond ?',
@@ -562,8 +562,8 @@ export const fr: DeepPartial<Strings> = {
   valuesNeutralTag: 'Position équilibrée',
   valueInfoAria: (name) => `Détails sur ${name}`,
   compassTitle: 'Boussole politique',
-  compassAuthoritarian: 'Autoritarisme',
-  compassLibertarian: 'Anarchisme',
+  compassAuthoritarian: 'Autorité',
+  compassLibertarian: 'Liberté',
   compassLeft: 'Gauche',
   compassRight: 'Droite',
   compassProgressive: 'Progressiste',

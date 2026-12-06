@@ -425,7 +425,7 @@ export const it: DeepPartial<Strings> = {
     },
     {
       question: 'Ha una bussola politica?',
-      answer: "Sì. Alla fine del risultato c'è una bussola politica a due assi, sinistra × destra e autoritario × libertario, con una barra progressista × tradizionalista. Riassume visivamente i tuoi 12 assi, ma non sostituisce l'analisi completa."
+      answer: "Sì. Alla fine del risultato c'è una bussola politica a due assi, sinistra × destra e autorità × libertà, con una barra progressista × tradizionalista. Riassume visivamente i tuoi 12 assi, ma non sostituisce l'analisi completa."
     },
     {
       question: 'Come trovo la mia ideologia politica compatibile?',
@@ -562,8 +562,8 @@ export const it: DeepPartial<Strings> = {
   valuesNeutralTag: 'Posizione equilibrata',
   valueInfoAria: (name) => `Dettagli su ${name}`,
   compassTitle: 'Bussola politica',
-  compassAuthoritarian: 'Autoritarismo',
-  compassLibertarian: 'Anarchismo',
+  compassAuthoritarian: 'Autorità',
+  compassLibertarian: 'Libertà',
   compassLeft: 'Sinistra',
   compassRight: 'Destra',
   compassProgressive: 'Progressista',

@@ -425,7 +425,7 @@ export const de: DeepPartial<Strings> = {
     },
     {
       question: 'Hat 12 Axes einen politischen Kompass?',
-      answer: 'Ja. Am Ende des Ergebnisses gibt es einen politischen Kompass mit zwei Achsen, links × rechts und autoritär × libertär, mit einer Leiste progressiv × traditionalistisch. Er fasst deine 12 Achsen visuell zusammen, ersetzt aber nicht die vollständige Analyse.'
+      answer: 'Ja. Am Ende des Ergebnisses gibt es einen politischen Kompass mit zwei Achsen, links × rechts und Autorität × Freiheit, mit einer Leiste progressiv × traditionalistisch. Er fasst deine 12 Achsen visuell zusammen, ersetzt aber nicht die vollständige Analyse.'
     },
     {
       question: 'Wie finde ich meine passende politische Ideologie?',
@@ -562,8 +562,8 @@ export const de: DeepPartial<Strings> = {
   valuesNeutralTag: 'Ausgewogene Position',
   valueInfoAria: (name) => `Details zu ${name}`,
   compassTitle: 'Politischer Kompass',
-  compassAuthoritarian: 'Autoritarismus',
-  compassLibertarian: 'Anarchismus',
+  compassAuthoritarian: 'Autorität',
+  compassLibertarian: 'Freiheit',
   compassLeft: 'Links',
   compassRight: 'Rechts',
   compassProgressive: 'Progressiv',

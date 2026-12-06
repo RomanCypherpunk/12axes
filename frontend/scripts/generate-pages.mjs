@@ -299,7 +299,7 @@ const HOME_EN = {
       'Compatible political ideology',
       'Compatible country and historical regime',
       'Compatible political figure',
-      'Political compass with socialism × capitalism and authoritarian × libertarian',
+      'Political compass with socialism × capitalism and authority × liberty',
       'Anonymous, no sign-up'
   ],
   about: [
@@ -336,7 +336,7 @@ const HOME_EN = {
       ['Does the test collect data?', 'The test is anonymous and requires no sign-up. Answers are used to calculate the result at quiz time, without asking for your name, email, or personal identification.'],
       ['Can I take it on my phone?', 'Yes. The interface was designed for mobile and desktop, so you can take the political test in your smartphone browser.'],
       ['What is 12 Axes?', '12 Axes is a free political test that measures your position across 12 axes (state structure, representation, liberties, immigration, diplomacy, intervention, economy, economic control, trade, religion, morals and technology) and shows your compatible political ideology, country and political figure.'],
-      ['Does 12 Axes have a political compass?', 'Yes. At the end of the result there is a two-axis political compass, socialism × capitalism and authoritarian × libertarian, with a progressive × traditionalist bar. It summarizes your 12 axes visually, but it does not replace the full analysis.'],
+      ['Does 12 Axes have a political compass?', 'Yes. At the end of the result there is a two-axis political compass, socialism × capitalism and authority × liberty, with a progressive × traditionalist bar. It summarizes your 12 axes visually, but it does not replace the full analysis.'],
       ['How do I find my compatible political ideology?', 'Take the political quiz, with 36, 60 or 240 questions. The result shows the ideologies most compatible with your answers, with the compatibility percentage and the position of each one across the 12 axes.'],
       ['Can I find out which country or political figure matches me?', 'Yes. Besides ideology, the result compares your profile with current countries, historical regimes and political figures, showing the most compatible and the furthest from you.'],
       ['How many questions does the political quiz have?', 'There are three versions: quick, with 36 questions, full, with 60, and extreme, with 240. All cover the same 12 axes; the more questions, the more precise the result tends to be.']

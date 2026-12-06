@@ -413,7 +413,7 @@ export const es: DeepPartial<Strings> = {
     },
     {
       question: '¿12 Axes tiene una brújula política?',
-      answer: 'Sí. Al final del resultado hay una brújula política de dos ejes, izquierda × derecha y autoritario × libertario, con una barra progresista × tradicionalista. Resume tus 12 ejes de forma visual, pero no sustituye el análisis completo.'
+      answer: 'Sí. Al final del resultado hay una brújula política de dos ejes, izquierda × derecha y autoridad × libertad, con una barra progresista × tradicionalista. Resume tus 12 ejes de forma visual, pero no sustituye el análisis completo.'
     },
     {
       question: '¿Cómo encuentro mi ideología política compatible?',
@@ -550,8 +550,8 @@ export const es: DeepPartial<Strings> = {
   valuesNeutralTag: 'Posición equilibrada',
   valueInfoAria: (name) => `Detalles sobre ${name}`,
   compassTitle: 'Brújula política',
-  compassAuthoritarian: 'Autoritarismo',
-  compassLibertarian: 'Anarquismo',
+  compassAuthoritarian: 'Autoridad',
+  compassLibertarian: 'Libertad',
   compassLeft: 'Izquierda',
   compassRight: 'Derecha',
   compassProgressive: 'Progresista',

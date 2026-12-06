@@ -74,7 +74,7 @@ export const DE = {
       'Passende politische Ideologie',
       'Passendes Land und passendes historisches Regime',
       'Passende politische Figur',
-      'Politischer Kompass mit Sozialismus × Kapitalismus und autoritär × libertär',
+      'Politischer Kompass mit Sozialismus × Kapitalismus und Autorität × Freiheit',
       'Anonym, ohne Registrierung'
     ],
     about: [
@@ -111,7 +111,7 @@ export const DE = {
       ['Sammelt der Test Daten?', 'Der Test ist anonym und erfordert keine Registrierung. Die Antworten werden nur verwendet, um das Ergebnis im Moment des Quiz zu berechnen, ohne nach deinem Namen, deiner E-Mail-Adresse oder persönlichen Daten zu fragen.'],
       ['Kann ich ihn auf dem Handy machen?', 'Ja. Die Oberfläche ist für Handy und Computer ausgelegt, du kannst den politischen Test also im Browser deines Smartphones machen.'],
       ['Was ist 12 Axes?', '12 Axes ist ein kostenloser politischer Test, der deine Position auf 12 Achsen misst (Staatsaufbau, Repräsentation, Freiheiten, Einwanderung, Diplomatie, Intervention, Wirtschaft, wirtschaftliche Kontrolle, Handel, Religion, Moral und Technologie) und deine passende politische Ideologie, dein passendes Land und deine passende politische Figur zeigt.'],
-      ['Hat 12 Axes einen politischen Kompass?', 'Ja. Am Ende des Ergebnisses gibt es einen politischen Kompass mit zwei Achsen, Sozialismus × Kapitalismus und autoritär × libertär, mit einer Skala progressiv × traditionalistisch. Er fasst deine 12 Achsen visuell zusammen, ersetzt aber nicht die vollständige Analyse.'],
+      ['Hat 12 Axes einen politischen Kompass?', 'Ja. Am Ende des Ergebnisses gibt es einen politischen Kompass mit zwei Achsen, Sozialismus × Kapitalismus und Autorität × Freiheit, mit einer Skala progressiv × traditionalistisch. Er fasst deine 12 Achsen visuell zusammen, ersetzt aber nicht die vollständige Analyse.'],
       ['Wie finde ich meine passende politische Ideologie?', 'Mach das politische Quiz mit 36, 60 oder 240 Fragen. Das Ergebnis zeigt die Ideologien, die am besten zu deinen Antworten passen, mit Übereinstimmung in Prozent und der Position jeder Ideologie auf den 12 Achsen.'],
       ['Kann ich herausfinden, welches Land oder welche politische Figur zu mir passt?', 'Ja. Neben der Ideologie vergleicht das Ergebnis dein Profil mit aktuellen Ländern, historischen Regimen und politischen Figuren und zeigt die am besten passenden und die am weitesten entfernten.'],
       ['Wie viele Fragen hat das politische Quiz?', 'Es gibt drei Versionen: schnell mit 36 Fragen, vollständig mit 60 und extrem mit 240. Alle decken dieselben 12 Achsen ab; je mehr Fragen, desto genauer ist das Ergebnis in der Regel.']

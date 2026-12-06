@@ -74,7 +74,7 @@ export const IT = {
       'Ideologia politica compatibile',
       'Paese e regime storico compatibili',
       'Figura politica compatibile',
-      'Bussola politica con socialismo × capitalismo e autoritario × libertario',
+      'Bussola politica con socialismo × capitalismo e autorità × libertà',
       'Anonimo, senza registrazione'
     ],
     about: [
@@ -111,7 +111,7 @@ export const IT = {
       ['Il test raccoglie dati?', "Il test è anonimo e non richiede registrazione. Le risposte vengono usate solo per calcolare il risultato al momento del quiz, senza chiedere il tuo nome, la tua email o dati personali."],
       ['Posso farlo dal telefono?', "Sì. L'interfaccia è pensata per telefono e computer, quindi puoi fare il test politico nel browser del tuo smartphone."],
       ["Che cos'è 12 Axes?", "12 Axes è un test politico gratuito che misura la tua posizione su 12 assi (struttura dello Stato, rappresentanza, libertà, immigrazione, diplomazia, intervento, economia, controllo economico, commercio, religione, morale e tecnologia) e mostra l'ideologia politica, il paese e la figura politica compatibili con te."],
-      ['12 Axes ha una bussola politica?', "Sì. Alla fine del risultato c'è una bussola politica a due assi, socialismo × capitalismo e autoritario × libertario, con una scala progressista × tradizionalista. Riassume visivamente i tuoi 12 assi, ma non sostituisce l'analisi completa."],
+      ['12 Axes ha una bussola politica?', "Sì. Alla fine del risultato c'è una bussola politica a due assi, socialismo × capitalismo e autorità × libertà, con una scala progressista × tradizionalista. Riassume visivamente i tuoi 12 assi, ma non sostituisce l'analisi completa."],
       ['Come trovo la mia ideologia politica compatibile?', "Fai il quiz politico con 36, 60 o 240 domande. Il risultato mostra le ideologie che meglio corrispondono alle tue risposte, con la compatibilità in percentuale e la posizione di ciascuna sui 12 assi."],
       ['Posso scoprire quale paese o figura politica mi corrisponde?', "Sì. Oltre all'ideologia, il risultato confronta il tuo profilo con paesi attuali, regimi storici e figure politiche e mostra i più compatibili e i più lontani."],
       ['Quante domande ha il quiz politico?', 'Ci sono tre versioni: rapida con 36 domande, completa con 60 ed estrema con 240. Tutte coprono gli stessi 12 assi; più domande ci sono, più il risultato tende a essere preciso.']
