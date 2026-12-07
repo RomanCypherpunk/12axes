@@ -1,0 +1,29 @@
+#!/bin/sh
+# Regenera o gabarito de paridade (backend-results.json) quando o commit mexe em dados ou código do backend.
+# Ativar uma vez por clone: git config core.hooksPath .githooks
+
+paths='backend/src/main/java backend/src/main/resources/data/*.json'
+fixture='frontend/test/fixtures/backend-results.json'
+
+cd "$(git rev-parse --show-toplevel)" || exit 1
+set -f # o padrão *.json é para o git, não para o shell
+
+git diff --cached --quiet -- $paths && exit 0
+
+# O Maven lê o disco, não o que está no stage: com sobras fora do commit o gabarito sairia errado.
+if ! git diff --quiet -- $paths || [ -n "$(git ls-files --others --exclude-standard -- $paths)" ]; then
+  echo "pre-commit: há mudanças no backend fora do commit. Adicione-as ou guarde com 'git stash -u -k'." >&2
+  exit 1
+fi
+
+echo "pre-commit: regenerando $fixture (cerca de 1 minuto)..."
+cd backend || exit 1
+case "$(uname -s)" in
+  MINGW* | MSYS* | CYGWIN*) mvn=./mvnw.cmd ;;
+  *) mvn='sh mvnw' ;;
+esac
+if ! $mvn -q test -Dtest=WikiParityFixtureTest -Dwiki.fixture=true; then
+  echo "pre-commit: falha ao gerar o gabarito; commit cancelado." >&2
+  exit 1
+fi
+cd .. && git add -- "$fixture"

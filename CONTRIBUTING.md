@@ -18,6 +18,14 @@ For anything larger than a fix, open an issue first so we can agree on the appro
 
 The [README](README.md#running-locally) covers the requirements and how to run the backend and frontend locally.
 
+Turn on the repository's git hooks once per clone:
+
+```
+git config core.hooksPath .githooks
+```
+
+The pre-commit hook regenerates `frontend/test/fixtures/backend-results.json` and adds it to your commit whenever you change backend code or catalog data. That file holds the backend's results, which the frontend's TypeScript copy of the scoring must reproduce. It takes up to a minute, and it stops the commit if backend files have changes you left out of it.
+
 ## Pull request checklist
 
 Keep each pull request to one change. Before asking for a review:
