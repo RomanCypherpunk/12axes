@@ -3889,5 +3889,47 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "aam-aadmi-party",
+    "name": "Partido Aam Aadmi (AAP)",
+    "category": "Partido",
+    "description": "Nascido do movimento anticorrupção de 2012 e liderado por Arvind Kejriwal, prioriza educação, saúde e serviços básicos subsidiados, combate à corrupção e participação local, com perfil pragmático e pouco ideológico.",
+    "logoPath": "/parties/logos/aam-aadmi-party.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Aam_Aadmi_Party_logo_%28English%29.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "india",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "cpi-m",
+    "name": "Partido Comunista da Índia (Marxista)",
+    "category": "Partido",
+    "description": "Principal partido comunista indiano, cisão de 1964, defende marxismo-leninismo, reforma agrária, setor público, direitos trabalhistas, secularismo e federalismo, atuando por eleições e governando sobretudo em Kerala e Bengala Ocidental.",
+    "logoPath": "/parties/logos/cpi-m.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:CPI%28M%29_Official_Logo.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "india",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "dmk",
+    "name": "Dravida Munnetra Kazhagam (DMK)",
+    "category": "Partido",
+    "description": "Partido tâmil herdeiro do movimento dravídico de Periyar, defende justiça social por cotas, língua tâmil, autonomia dos estados, secularismo e programas de bem-estar combinados à industrialização do Tamil Nadu.",
+    "logoPath": "/parties/logos/dmk.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Dravida_Munnetra_Kazhagam_logo.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "tamil-nadu",
+    "historical": false,
+    "period": "",
+    "religions": []
   }
 ]

@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T20:09:17Z",
+  "lastUpdated": "2026-12-07T20:20:48Z",
   "personality": {
-    "totalProfiles": 838,
+    "totalProfiles": 847,
     "pending": [],
     "done": [
       "lenin",
@@ -842,14 +842,23 @@
       "adrian-zandberg",
       "leszek-balcerowicz",
       "jacque-fresco",
-      "stephen-hawking"
+      "stephen-hawking",
+      "subhas-chandra-bose",
+      "bhagat-singh",
+      "periyar",
+      "rabindranath-tagore",
+      "ms-golwalkar",
+      "manmohan-singh",
+      "rahul-gandhi",
+      "arvind-kejriwal",
+      "yogi-adityanath"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 313,
+    "totalProfiles": 314,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1165,7 +1174,8 @@
       "modernismo-reacionario",
       "extropianismo",
       "distributismo-de-livre-mercado",
-      "tecnolibertarianismo"
+      "tecnolibertarianismo",
+      "nacionalismo-hindu"
     ]
   },
   "country": {
@@ -1537,7 +1547,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 259,
+    "totalProfiles": 262,
     "pending": [],
     "done": [
       "nsdap",
@@ -1798,7 +1808,10 @@
       "fit-u",
       "solidariedade",
       "pzpr",
-      "konfederacja"
+      "konfederacja",
+      "aam-aadmi-party",
+      "cpi-m",
+      "dmk"
     ]
   }
 }

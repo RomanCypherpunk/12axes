@@ -5314,6 +5314,11 @@
       "name": "048001ebc81f",
       "description": "9f9731d7a56f",
       "phrase": "4e4e8bb3cfb5"
+    },
+    "nacionalismo-hindu": {
+      "name": "68dcca5e3bed",
+      "description": "c246493c8dd8",
+      "phrase": "48114122c799"
     }
   },
   "countries": {
@@ -7798,6 +7803,18 @@
     "konfederacja": {
       "name": "5213a8e5e6c3",
       "description": "33bc929504dc"
+    },
+    "aam-aadmi-party": {
+      "name": "c08120e0d124",
+      "description": "20172aff25b4"
+    },
+    "cpi-m": {
+      "name": "4bf37939d096",
+      "description": "2775d2dac9b9"
+    },
+    "dmk": {
+      "name": "f5c237955384",
+      "description": "689329ad3818"
     }
   },
   "personalities": {
@@ -12356,6 +12373,60 @@
       "role": "543b34f30ec9",
       "lifespan": "e85cc2f86a31",
       "description": "f4dd54a68b84"
+    },
+    "subhas-chandra-bose": {
+      "name": "94930a7fc5b6",
+      "role": "c3496e2899cc",
+      "lifespan": "5386025414c4",
+      "description": "63a2bbf36b45"
+    },
+    "bhagat-singh": {
+      "name": "f760bd4158dc",
+      "role": "a8130fbfbf3d",
+      "lifespan": "4d1b88859f56",
+      "description": "19be2186d7cb"
+    },
+    "periyar": {
+      "name": "edf7eae5699d",
+      "role": "523dd4871f7a",
+      "lifespan": "401a55d31da6",
+      "description": "43fe6bbe0ea6"
+    },
+    "rabindranath-tagore": {
+      "name": "ec0ab975dfbf",
+      "role": "1cef407d70e8",
+      "lifespan": "a06dcde4acfc",
+      "description": "e7f14fc2b7a9"
+    },
+    "ms-golwalkar": {
+      "name": "6af61bf60244",
+      "role": "c675538b8ed7",
+      "lifespan": "7810ab7f926d",
+      "description": "43270a0cec07"
+    },
+    "manmohan-singh": {
+      "name": "3c2b22e594fc",
+      "role": "2211155b045f",
+      "lifespan": "7e6b8ce04fbc",
+      "description": "f5f10a899b6b"
+    },
+    "rahul-gandhi": {
+      "name": "b5d3765c4f35",
+      "role": "fdbdff83aff8",
+      "lifespan": "b369a1ba8081",
+      "description": "b11e1c8460c1"
+    },
+    "arvind-kejriwal": {
+      "name": "478c52c602d2",
+      "role": "58f4075ff030",
+      "lifespan": "efe9a56b9dc4",
+      "description": "ca0aeced3b4d"
+    },
+    "yogi-adityanath": {
+      "name": "515a0e55acc1",
+      "role": "c53809be8cff",
+      "lifespan": "e3358d1ebfef",
+      "description": "c3eb32f8bca5"
     }
   }
 }

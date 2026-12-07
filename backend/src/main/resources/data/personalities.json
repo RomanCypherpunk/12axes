@@ -11730,5 +11730,130 @@
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg",
     "imageNote": "Retrato de Stephen Hawking via Wikimedia Commons.",
     "religions": []
+  },
+  {
+    "id": "subhas-chandra-bose",
+    "name": "Subhas Chandra Bose",
+    "role": "Líder da independência armada",
+    "category": "politico",
+    "lifespan": "1897–1945",
+    "description": "Ex-presidente do Congresso que rompeu com Gandhi, buscou apoio do Eixo e comandou o Exército Nacional Indiano contra os britânicos, defendendo um Estado forte, planejamento econômico e industrialização.",
+    "imagePath": "/personalities/portraits/subhas-chandra-bose.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Subhas_Chandra_Bose_NRB.jpg",
+    "imageNote": "Retrato de Subhas Chandra Bose via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "bhagat-singh",
+    "name": "Bhagat Singh",
+    "role": "Revolucionário socialista",
+    "category": "ativista",
+    "lifespan": "1907–1931",
+    "description": "Revolucionário executado pelos britânicos aos 23 anos, defensor da luta armada anti-imperialista, do socialismo marxista, do ateísmo e do fim das divisões de casta e religião.",
+    "imagePath": "/personalities/portraits/bhagat-singh.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lahore_conspiracy_case_poster_9th_Oct_193o_jindal_sunam_12x9_copy_%28cropped%29.jpg",
+    "imageNote": "Retrato de Bhagat Singh via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "periyar",
+    "name": "Periyar E. V. Ramasamy",
+    "role": "Reformador racionalista tâmil",
+    "category": "ativista",
+    "lifespan": "1879–1973",
+    "description": "Líder do Movimento do Autorrespeito e fundador do Dravidar Kazhagam, combateu o sistema de castas, o bramanismo e a religião, defendendo racionalismo, direitos das mulheres e a identidade dravídica.",
+    "imagePath": "/personalities/portraits/periyar.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:C._N._Annadurai_and_E._V._Ramasami_%28cropped%29.JPG",
+    "imageNote": "Retrato de Periyar E. V. Ramasamy via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "rabindranath-tagore",
+    "name": "Rabindranath Tagore",
+    "role": "Poeta e pensador bengali",
+    "category": "intelectual",
+    "lifespan": "1861–1941",
+    "description": "Primeiro asiático a receber o Nobel de Literatura, defendeu humanismo universalista, reforma social, educação livre e espiritualidade aberta, criticando o nacionalismo, o militarismo e o culto à máquina.",
+    "imagePath": "/personalities/portraits/rabindranath-tagore.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1926_Rabindrath_Tagore.jpg",
+    "imageNote": "Retrato de Rabindranath Tagore via Wikimedia Commons.",
+    "religions": [
+      "hinduism"
+    ]
+  },
+  {
+    "id": "ms-golwalkar",
+    "name": "M. S. Golwalkar",
+    "role": "Segundo chefe do RSS",
+    "category": "teorico",
+    "lifespan": "1906–1973",
+    "description": "Chefe do RSS por mais de três décadas, formulou o nacionalismo cultural hindu: nação unida pela cultura hindu, Estado unitário, disciplina, rejeição do secularismo ocidental e do comunismo.",
+    "imagePath": "/personalities/portraits/ms-golwalkar.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:M_S_Golwalkar.jpg",
+    "imageNote": "Retrato de M. S. Golwalkar via Wikimedia Commons.",
+    "religions": [
+      "hinduism",
+      "only"
+    ]
+  },
+  {
+    "id": "manmohan-singh",
+    "name": "Manmohan Singh",
+    "role": "Primeiro-ministro e economista",
+    "category": "politico",
+    "lifespan": "1932–2024",
+    "description": "Economista que, como ministro das Finanças, conduziu a abertura de 1991 e, como primeiro-ministro (2004–2014), combinou crescimento de mercado, programas sociais, secularismo e o acordo nuclear com os EUA.",
+    "imagePath": "/personalities/portraits/manmohan-singh.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_the_Prime_Minister_Dr._Manmohan_Singh_%283x4_cropped%29.jpg",
+    "imageNote": "Retrato de Manmohan Singh via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "rahul-gandhi",
+    "name": "Rahul Gandhi",
+    "role": "Líder da oposição indiana",
+    "category": "politico",
+    "lifespan": "1970–",
+    "description": "Principal rosto do Congresso Nacional Indiano, defende a Constituição, o secularismo, o federalismo, transferências de renda, censo de castas e ampliação de cotas, e critica o governo Modi e o grande capital próximo dele.",
+    "imagePath": "/personalities/portraits/rahul-gandhi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi.png",
+    "imageNote": "Retrato de Rahul Gandhi via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "arvind-kejriwal",
+    "name": "Arvind Kejriwal",
+    "role": "Fundador do Partido Aam Aadmi",
+    "category": "politico",
+    "lifespan": "1968–",
+    "description": "Ex-auditor fiscal do movimento anticorrupção, governou Délhi com foco em escolas, clínicas de bairro, água e energia subsidiadas, descentralização participativa e um nacionalismo moderado, de pouca carga ideológica.",
+    "imagePath": "/personalities/portraits/arvind-kejriwal.jpg",
+    "imageSourceName": "Aam Aadmi Party (arquivo)",
+    "imageSourceUrl": "https://archive.aamaadmiparty.org/wp-content/uploads/2017/07/Arvind-Kejriwal-2.jpg",
+    "imageNote": "Retrato de Arvind Kejriwal do arquivo do Aam Aadmi Party; licença não informada.",
+    "religions": []
+  },
+  {
+    "id": "yogi-adityanath",
+    "name": "Yogi Adityanath",
+    "role": "Monge e governador hindu",
+    "category": "politico",
+    "lifespan": "1972–",
+    "description": "Monge à frente do templo de Gorakhnath e ministro-chefe de Uttar Pradesh desde 2017, associa Hindutva, polícia dura, leis contra conversão e abate de vacas a obras de infraestrutura e atração de investimentos.",
+    "imagePath": "/personalities/portraits/yogi-adityanath.jpg",
+    "imageSourceName": "Google Imagens (miniatura)",
+    "imageSourceUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs88AVia9usaJ637KrO_p5sQ2IumMiYABiSdikfw1eKGlTMRf-cujTjZU&s=10",
+    "imageNote": "Retrato de Yogi Adityanath indicado pelo autor; licença não informada.",
+    "religions": [
+      "hinduism",
+      "only"
+    ]
   }
 ]

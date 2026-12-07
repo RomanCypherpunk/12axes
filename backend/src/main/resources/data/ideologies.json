@@ -4047,5 +4047,18 @@
     "countryId": "eua-california",
     "personalityId": "palmer-luckey",
     "religions": []
+  },
+  {
+    "id": "nacionalismo-hindu",
+    "name": "Nacionalismo Hindu",
+    "category": "Direita",
+    "description": "Corrente do Hindutva, formulada por Savarkar e Golwalkar, que define a nação indiana pela cultura hindu e defende unidade nacional, Estado forte, defesa assertiva, valores tradicionais, restrição a conversões e autossuficiência econômica.",
+    "phrase": "Quero uma Índia unida pela civilização hindu, forte na defesa, firme na ordem e fiel às suas tradições.",
+    "countryId": "india",
+    "personalityId": "yogi-adityanath",
+    "religions": [
+      "hinduism",
+      "only"
+    ]
   }
 ]
