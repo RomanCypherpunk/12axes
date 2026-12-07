@@ -7741,6 +7741,22 @@
     "nahdlatul-ulama": {
       "name": "45684585f192",
       "description": "6e29b051f083"
+    },
+    "umno": {
+      "name": "b312fa9d36e6",
+      "description": "c56a4a1e2118"
+    },
+    "pas-malasia": {
+      "name": "083fed6f8e70",
+      "description": "2624229f500a"
+    },
+    "pkr": {
+      "name": "d3964fc0343f",
+      "description": "af8db48e0a4b"
+    },
+    "dap": {
+      "name": "880039c32a68",
+      "description": "59f5795eb1d2"
     }
   },
   "personalities": {
@@ -12095,6 +12111,30 @@
       "role": "6e8971c11232",
       "lifespan": "d5b313acdfb2",
       "description": "70595a1413f7"
+    },
+    "mahathir-mohamad": {
+      "name": "f66f19c9e2de",
+      "role": "9801dc8d51ab",
+      "lifespan": "5d325466f8f7",
+      "description": "50b12d4d03ee"
+    },
+    "anwar-ibrahim": {
+      "name": "ca7e8f5660f2",
+      "role": "37e296570dd8",
+      "lifespan": "47833d6edf22",
+      "description": "ccaf7abcda10"
+    },
+    "tunku-abdul-rahman": {
+      "name": "c5cddc8b762d",
+      "role": "7498575407ae",
+      "lifespan": "219f0f5f7100",
+      "description": "1c908ceb344a"
+    },
+    "najib-razak": {
+      "name": "d638bb2ffa1a",
+      "role": "8478700f147c",
+      "lifespan": "095e1a96dc41",
+      "description": "442a9f53277b"
     }
   }
 }

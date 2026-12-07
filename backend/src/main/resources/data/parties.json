@@ -3693,5 +3693,67 @@
     "religions": [
       "sunni"
     ]
+  },
+  {
+    "id": "umno",
+    "name": "Organização Nacional dos Malaios Unidos (UMNO)",
+    "category": "Partido",
+    "description": "Partido do nacionalismo malaio fundado em 1946, governou ininterruptamente até 2018; defende os privilégios bumiputera, o islã como religião oficial, a monarquia e o desenvolvimento, e hoje integra o governo de Anwar.",
+    "logoPath": "/parties/logos/umno.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:UMNO_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "malasia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "pas-malasia",
+    "name": "Partido Islâmico da Malásia (PAS)",
+    "category": "Partido",
+    "description": "Partido islamista fundado em 1951, busca um Estado guiado pela sharia, com punições hudud e moral conservadora; governa estados do norte e é a maior bancada da oposição ao governo federal.",
+    "logoPath": "/parties/logos/pas-malasia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:PAS_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "malasia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "pkr",
+    "name": "Partido da Justiça Popular (PKR)",
+    "category": "Partido",
+    "description": "Partido multiétnico nascido do movimento Reformasi em 1999 e liderado por Anwar Ibrahim; prega justiça social, combate à corrupção, liberdades civis e ajuda baseada em necessidade, e lidera o governo desde 2022.",
+    "logoPath": "/parties/logos/pkr.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Parti_Keadilan_Rakyat_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "malasia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "dap",
+    "name": "Partido da Ação Democrática (DAP)",
+    "category": "Partido",
+    "description": "Partido secular de centro-esquerda com forte apoio urbano e chinês, defende uma Malásia igual para todos, Estado secular, liberdades civis, social-democracia e combate à corrupção; integra o governo desde 2022.",
+    "logoPath": "/parties/logos/dap.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Democratic_Action_Party_Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "malasia",
+    "historical": false,
+    "period": "",
+    "religions": []
   }
 ]

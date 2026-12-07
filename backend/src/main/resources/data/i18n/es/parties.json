@@ -1474,5 +1474,29 @@
     "name": "Nahdlatul Ulama (NU)",
     "description": "La mayor organización musulmana del mundo, fundada en 1926 por ulemas tradicionalistas; sostiene escuelas y obras sociales, defiende un islam suní de raíces locales, acepta la Pancasila y se opone al salafismo y al extremismo.",
     "category": "Movimiento"
+  },
+  {
+    "id": "umno",
+    "name": "Organización Nacional de los Malayos Unidos (UMNO)",
+    "description": "Partido del nacionalismo malayo fundado en 1946, gobernó sin interrupción hasta 2018; defiende los privilegios bumiputera, el islam como religión oficial, la monarquía y el desarrollo, y hoy integra el gobierno de Anwar.",
+    "category": "Partido"
+  },
+  {
+    "id": "pas-malasia",
+    "name": "Partido Islámico de Malasia (PAS)",
+    "description": "Partido islamista fundado en 1951 que busca un Estado guiado por la sharía, con penas hudud y moral conservadora; gobierna estados del norte y es la mayor fuerza opositora en el parlamento federal.",
+    "category": "Partido"
+  },
+  {
+    "id": "pkr",
+    "name": "Partido de la Justicia Popular (PKR)",
+    "description": "Partido multiétnico nacido del movimiento Reformasi en 1999 y liderado por Anwar Ibrahim; defiende justicia social, lucha anticorrupción, libertades civiles y ayudas según necesidad, y encabeza el gobierno desde 2022.",
+    "category": "Partido"
+  },
+  {
+    "id": "dap",
+    "name": "Partido de Acción Democrática (DAP)",
+    "description": "Partido laico de centroizquierda con fuerte apoyo urbano y chino, defiende una Malasia igual para todos, Estado laico, libertades civiles, socialdemocracia y lucha anticorrupción; gobierna en coalición desde 2022.",
+    "category": "Partido"
   }
 ]

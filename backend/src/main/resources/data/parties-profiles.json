@@ -4180,5 +4180,73 @@
       "moral": 20.0,
       "tecnologia": 46.5
     }
+  },
+  {
+    "partyId": "pas-malasia",
+    "vector": {
+      "estrutura": 60.9,
+      "representacao": 70.5,
+      "poder": 70.8,
+      "imigracao": 63.1,
+      "diplomacia": 46.7,
+      "intervencao": 47.2,
+      "economia": 58.4,
+      "controle": 67.4,
+      "comercio": 63.3,
+      "religiao": 0.3,
+      "moral": 11.2,
+      "tecnologia": 39.4
+    }
+  },
+  {
+    "partyId": "pkr",
+    "vector": {
+      "estrutura": 44.5,
+      "representacao": 81.1,
+      "poder": 63.0,
+      "imigracao": 43.4,
+      "diplomacia": 29.2,
+      "intervencao": 59.6,
+      "economia": 53.7,
+      "controle": 61.4,
+      "comercio": 40.7,
+      "religiao": 21.9,
+      "moral": 22.5,
+      "tecnologia": 57.3
+    }
+  },
+  {
+    "partyId": "dap",
+    "vector": {
+      "estrutura": 52.9,
+      "representacao": 88.2,
+      "poder": 53.5,
+      "imigracao": 22.4,
+      "diplomacia": 26.6,
+      "intervencao": 57.5,
+      "economia": 50.7,
+      "controle": 54.0,
+      "comercio": 25.1,
+      "religiao": 60.9,
+      "moral": 35.9,
+      "tecnologia": 54.9
+    }
+  },
+  {
+    "partyId": "umno",
+    "vector": {
+      "estrutura": 19.2,
+      "representacao": 47.5,
+      "poder": 86.2,
+      "imigracao": 64.4,
+      "diplomacia": 37.1,
+      "intervencao": 58.6,
+      "economia": 49.0,
+      "controle": 71.8,
+      "comercio": 55.3,
+      "religiao": 14.3,
+      "moral": 18.9,
+      "tecnologia": 63.0
+    }
   }
 ]
