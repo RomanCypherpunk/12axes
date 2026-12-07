@@ -13530,5 +13530,90 @@
       "moral": 9.1,
       "tecnologia": 59.7
     }
+  },
+  {
+    "personalityId": "ali-shariati",
+    "vector": {
+      "estrutura": 29.2,
+      "representacao": 53.3,
+      "poder": 56.6,
+      "imigracao": 45.8,
+      "diplomacia": 56.1,
+      "intervencao": 53.7,
+      "economia": 87.6,
+      "controle": 77.9,
+      "comercio": 81.0,
+      "religiao": 19.5,
+      "moral": 30.8,
+      "tecnologia": 31.1
+    }
+  },
+  {
+    "personalityId": "mahmoud-ahmadinejad",
+    "vector": {
+      "estrutura": 13.0,
+      "representacao": 54.3,
+      "poder": 85.5,
+      "imigracao": 63.6,
+      "diplomacia": 59.5,
+      "intervencao": 37.1,
+      "economia": 73.0,
+      "controle": 82.8,
+      "comercio": 64.9,
+      "religiao": 1.7,
+      "moral": 14.1,
+      "tecnologia": 63.0
+    }
+  },
+  {
+    "personalityId": "ali-khamenei",
+    "vector": {
+      "estrutura": 8.7,
+      "representacao": 30.1,
+      "poder": 86.5,
+      "imigracao": 73.9,
+      "diplomacia": 75.0,
+      "intervencao": 21.7,
+      "economia": 55.5,
+      "controle": 74.8,
+      "comercio": 79.4,
+      "religiao": 1.5,
+      "moral": 11.2,
+      "tecnologia": 58.5
+    }
+  },
+  {
+    "personalityId": "mohammad-mossadegh",
+    "vector": {
+      "estrutura": 26.7,
+      "representacao": 76.3,
+      "poder": 51.1,
+      "imigracao": 55.3,
+      "diplomacia": 32.0,
+      "intervencao": 67.6,
+      "economia": 67.4,
+      "controle": 75.5,
+      "comercio": 72.7,
+      "religiao": 55.5,
+      "moral": 24.6,
+      "tecnologia": 54.7
+    }
+  },
+  {
+    "personalityId": "masoud-pezeshkian",
+    "vector": {
+      "estrutura": 25.1,
+      "representacao": 72.9,
+      "poder": 70.8,
+      "imigracao": 54.8,
+      "diplomacia": 43.5,
+      "intervencao": 54.9,
+      "economia": 51.5,
+      "controle": 57.3,
+      "comercio": 49.5,
+      "religiao": 17.8,
+      "moral": 22.7,
+      "tecnologia": 49.7
+    }
   }
 ]

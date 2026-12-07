@@ -1426,5 +1426,23 @@
     "name": "Bloc Québécois (BQ)",
     "description": "Nur in Quebec antretende Bundespartei, 1991 gegründet; sie steht für die Souveränität der Provinz, die französische Sprache, Laizität, mehr Provinzkompetenzen, sozialdemokratische Politik und Umweltschutz.",
     "category": "Partei"
+  },
+  {
+    "id": "frente-nacional-ira",
+    "name": "Nationale Front (Ära Mossadegh)",
+    "description": "1949 von Mohammad Mossadegh gegründetes Bündnis aus Nationalisten, Liberalen und Sozialisten für die Verstaatlichung des Öls, freie Wahlen und konstitutionelle Monarchie, bis es nach dem Putsch von 1953 zerschlagen wurde.",
+    "category": "Bewegung"
+  },
+  {
+    "id": "partido-tudeh",
+    "name": "Tudeh-Partei",
+    "description": "1941 gegründete, an Moskau ausgerichtete kommunistische Partei Irans; sie organisierte Gewerkschaften, Intellektuelle und ein Militärnetz, forderte Landreform und Antiimperialismus und wurde erst vom Schah, dann von der Islamischen Republik unterdrückt.",
+    "category": "Partei"
+  },
+  {
+    "id": "mujahedin-do-povo",
+    "name": "Volksmudschahedin (MEK)",
+    "description": "1965 gegründete Organisation aus schiitischem Islam und Marxismus; sie führte den bewaffneten Kampf gegen den Schah, brach mit Chomeini, wurde vom Regime massakriert und stellte sich unter Massud Radschawi im Krieg an die Seite des Irak.",
+    "category": "Bewaffnete Organisation"
   }
 ]

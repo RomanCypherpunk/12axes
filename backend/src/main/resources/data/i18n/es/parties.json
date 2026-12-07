@@ -1426,5 +1426,23 @@
     "name": "Bloque Quebequés (BQ)",
     "description": "Partido federal que solo se presenta en Quebec, fundado en 1991; defiende la soberanía de la provincia, el francés, el laicismo del Estado, más competencias provinciales, políticas socialdemócratas y el ecologismo.",
     "category": "Partido"
+  },
+  {
+    "id": "frente-nacional-ira",
+    "name": "Frente Nacional (era Mosaddeq)",
+    "description": "Coalición fundada por Mohammad Mosaddeq en 1949 que unió a nacionalistas, liberales y socialistas por la nacionalización del petróleo, elecciones libres y la monarquía constitucional, hasta ser aplastada tras el golpe de 1953.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "partido-tudeh",
+    "name": "Partido Tudeh",
+    "description": "Partido comunista iraní fundado en 1941 y alineado con Moscú; organizó sindicatos, intelectuales y una red militar, defendió la reforma agraria y el antiimperialismo, y fue reprimido por el sah y luego por la República Islámica.",
+    "category": "Partido"
+  },
+  {
+    "id": "mujahedin-do-povo",
+    "name": "Muyahidines del Pueblo (MEK)",
+    "description": "Organización fundada en 1965 que combinaba islam chií y marxismo; libró la lucha armada contra el sah, rompió con Jomeini, fue masacrada por el régimen y, bajo Masud Rayaví, se alió con Irak en la guerra.",
+    "category": "Organización armada"
   }
 ]

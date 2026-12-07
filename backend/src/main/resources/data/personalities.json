@@ -11130,5 +11130,78 @@
     "religions": [
       "sunni"
     ]
+  },
+  {
+    "id": "ali-khamenei",
+    "name": "Ali Khamenei",
+    "role": "2º líder supremo do Irã",
+    "category": "religioso",
+    "lifespan": "1939–2026",
+    "description": "Clérigo xiita, presidente do Irã nos anos 1980 e líder supremo de 1989 até ser morto em 2026; comandou a teocracia, a Guarda Revolucionária e o programa nuclear, reprimiu protestos e liderou o eixo contra Estados Unidos e Israel.",
+    "imagePath": "/personalities/portraits/ali-khamenei.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
+    "imageNote": "Retrato de Ali Khamenei via Wikimedia Commons.",
+    "religions": [
+      "shia"
+    ]
+  },
+  {
+    "id": "mohammad-mossadegh",
+    "name": "Mohammad Mossadegh",
+    "role": "Nacionalizou o petróleo do Irã",
+    "category": "politico",
+    "lifespan": "1882–1967",
+    "description": "Primeiro-ministro do Irã de 1951 a 1953, líder da Frente Nacional; nacionalizou o petróleo explorado pelos britânicos, defendeu a monarquia constitucional e a soberania e foi derrubado em golpe apoiado pela CIA e pelo MI6.",
+    "imagePath": "/personalities/portraits/mohammad-mossadegh.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dr_Mohammad_Mosaddeq.jpg",
+    "imageNote": "Retrato de Mohammad Mossadegh via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "ali-shariati",
+    "name": "Ali Shariati",
+    "role": "Ideólogo da Revolução do Irã",
+    "category": "teorico",
+    "lifespan": "1933–1977",
+    "description": "Sociólogo iraniano formado em Paris, reinterpretou o xiismo como ideologia revolucionária contra o xá, o imperialismo e a injustiça, criticando o clero conservador, o marxismo e a imitação do Ocidente; morreu exilado antes da revolução.",
+    "imagePath": "/personalities/portraits/ali-shariati.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dr_Ali_Shariati.jpg",
+    "imageNote": "Retrato de Ali Shariati via Wikimedia Commons.",
+    "religions": [
+      "shia"
+    ]
+  },
+  {
+    "id": "mahmoud-ahmadinejad",
+    "name": "Mahmoud Ahmadinejad",
+    "role": "6º Presidente do Irã",
+    "category": "politico",
+    "lifespan": "1956–",
+    "description": "Presidente do Irã de 2005 a 2013, populista conservador; distribuiu subsídios em dinheiro, expandiu o programa nuclear, confrontou o Ocidente, negou o Holocausto e viu sua contestada reeleição de 2009 provocar protestos reprimidos.",
+    "imagePath": "/personalities/portraits/mahmoud-ahmadinejad.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mahmoud_Ahmadinejad_2019_02.jpg",
+    "imageNote": "Retrato de Mahmoud Ahmadinejad via Wikimedia Commons.",
+    "religions": [
+      "shia"
+    ]
+  },
+  {
+    "id": "masoud-pezeshkian",
+    "name": "Masoud Pezeshkian",
+    "role": "9º Presidente do Irã",
+    "category": "politico",
+    "lifespan": "1954–",
+    "description": "Cirurgião cardíaco e ex-ministro da Saúde, eleito presidente do Irã em 2024 com apoio reformista; promete moderação, diálogo com o Ocidente e menos coerção sobre o véu, mantendo lealdade ao líder supremo.",
+    "imagePath": "/personalities/portraits/masoud-pezeshkian.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_2025_%28cropped%29.jpg",
+    "imageNote": "Retrato de Masoud Pezeshkian via Wikimedia Commons.",
+    "religions": [
+      "shia"
+    ]
   }
 ]

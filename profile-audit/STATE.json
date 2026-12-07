@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T15:53:51Z",
+  "lastUpdated": "2026-12-07T17:02:45Z",
   "personality": {
-    "totalProfiles": 796,
+    "totalProfiles": 801,
     "pending": [],
     "done": [
       "lenin",
@@ -800,7 +800,12 @@
       "jiang-xueqin",
       "sneako",
       "dean-withers",
-      "myron-gaines"
+      "myron-gaines",
+      "ali-shariati",
+      "mahmoud-ahmadinejad",
+      "ali-khamenei",
+      "mohammad-mossadegh",
+      "masoud-pezeshkian"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1494,7 +1499,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 238,
+    "totalProfiles": 241,
     "pending": [],
     "done": [
       "nsdap",
@@ -1734,7 +1739,10 @@
       "partido-trabalhista-australia",
       "partido-nacional-australia",
       "bloco-quebequense",
-      "novo-partido-democratico-canada"
+      "novo-partido-democratico-canada",
+      "frente-nacional-ira",
+      "partido-tudeh",
+      "mujahedin-do-povo"
     ]
   }
 }

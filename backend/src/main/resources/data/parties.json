@@ -3573,5 +3573,49 @@
     "historical": false,
     "period": "",
     "religions": []
+  },
+  {
+    "id": "frente-nacional-ira",
+    "name": "Frente Nacional (era Mossadegh)",
+    "category": "Movimento",
+    "description": "Coalizão fundada por Mohammad Mossadegh em 1949, uniu nacionalistas, liberais e socialistas pela nacionalização do petróleo, por eleições livres e pela monarquia constitucional, até ser esmagada após o golpe de 1953.",
+    "logoPath": "/parties/logos/frente-nacional-ira.png",
+    "logoSourceName": "Wikimedia Commons",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:The_flag_of_Iran%27s_National_Front.jpg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "ira-pahlavi",
+    "historical": true,
+    "period": "1949–1953",
+    "religions": []
+  },
+  {
+    "id": "partido-tudeh",
+    "name": "Partido Tudeh",
+    "category": "Partido",
+    "description": "Partido comunista iraniano fundado em 1941, alinhado a Moscou; organizou sindicatos, intelectuais e uma rede militar, defendeu reforma agrária e anti-imperialismo, e foi reprimido pelo xá e depois pela República Islâmica.",
+    "logoPath": "/parties/logos/partido-tudeh.png",
+    "logoSourceName": "Wikimedia Commons",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%B4%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%DB%8C-%D8%AD%D8%B2%D8%A8-%D8%AA%D9%88%D8%AF%D9%87.jpg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "ira-pahlavi",
+    "historical": true,
+    "period": "1941–1983",
+    "religions": []
+  },
+  {
+    "id": "mujahedin-do-povo",
+    "name": "Mujahedin do Povo (MEK)",
+    "category": "Organização armada",
+    "description": "Organização fundada em 1965 que combinava islamismo xiita e marxismo; fez luta armada contra o xá, rompeu com Khomeini, foi massacrada pelo regime e, sob Massoud Rajavi, aliou-se ao Iraque na guerra.",
+    "logoPath": "/parties/logos/mujahedin-do-povo.png",
+    "logoSourceName": "Wikimedia Commons",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:PMOI.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "ira-pahlavi",
+    "historical": true,
+    "period": "1965–1988",
+    "religions": [
+      "shia"
+    ]
   }
 ]
