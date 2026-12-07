@@ -13122,5 +13122,107 @@
       "moral": 14.3,
       "tecnologia": 57.4
     }
+  },
+  {
+    "personalityId": "gennady-zyuganov",
+    "vector": {
+      "estrutura": 26.3,
+      "representacao": 75.4,
+      "poder": 62.2,
+      "imigracao": 65.3,
+      "diplomacia": 68.4,
+      "intervencao": 30.7,
+      "economia": 85.2,
+      "controle": 91.0,
+      "comercio": 77.4,
+      "religiao": 51.9,
+      "moral": 22.0,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "personalityId": "vladimir-zhirinovsky",
+    "vector": {
+      "estrutura": 5.9,
+      "representacao": 36.4,
+      "poder": 70.0,
+      "imigracao": 88.0,
+      "diplomacia": 91.2,
+      "intervencao": 7.8,
+      "economia": 64.1,
+      "controle": 75.7,
+      "comercio": 77.6,
+      "religiao": 37.5,
+      "moral": 35.5,
+      "tecnologia": 77.3
+    }
+  },
+  {
+    "personalityId": "alexei-navalny",
+    "vector": {
+      "estrutura": 66.0,
+      "representacao": 93.0,
+      "poder": 28.5,
+      "imigracao": 55.3,
+      "diplomacia": 30.2,
+      "intervencao": 54.0,
+      "economia": 44.8,
+      "controle": 44.5,
+      "comercio": 26.3,
+      "religiao": 62.6,
+      "moral": 50.8,
+      "tecnologia": 63.2
+    }
+  },
+  {
+    "personalityId": "boris-nemtsov",
+    "vector": {
+      "estrutura": 62.4,
+      "representacao": 91.8,
+      "poder": 30.9,
+      "imigracao": 37.4,
+      "diplomacia": 31.2,
+      "intervencao": 56.8,
+      "economia": 35.9,
+      "controle": 21.6,
+      "comercio": 19.1,
+      "religiao": 68.6,
+      "moral": 50.8,
+      "tecnologia": 71.2
+    }
+  },
+  {
+    "personalityId": "yevgeny-prigozhin",
+    "vector": {
+      "estrutura": 23.8,
+      "representacao": 38.0,
+      "poder": 71.5,
+      "imigracao": 67.8,
+      "diplomacia": 90.4,
+      "intervencao": 15.7,
+      "economia": 46.2,
+      "controle": 72.1,
+      "comercio": 71.7,
+      "religiao": 55.3,
+      "moral": 27.1,
+      "tecnologia": 71.4
+    }
+  },
+  {
+    "personalityId": "ramzan-kadyrov",
+    "vector": {
+      "estrutura": 44.4,
+      "representacao": 20.6,
+      "poder": 93.7,
+      "imigracao": 63.5,
+      "diplomacia": 84.5,
+      "intervencao": 15.7,
+      "economia": 52.2,
+      "controle": 71.0,
+      "comercio": 59.8,
+      "religiao": 2.7,
+      "moral": 6.4,
+      "tecnologia": 49.0
+    }
   }
 ]

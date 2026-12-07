@@ -3473,5 +3473,35 @@
     "historical": true,
     "period": "1920–1991",
     "religions": []
+  },
+  {
+    "id": "rodina",
+    "name": "Rodina",
+    "category": "Partido",
+    "description": "Partido nacional-conservador refundado em 2012 e ligado a Aleksei Zhuravlyov; apoia Putin e a guerra na Ucrânia, defende uma Rússia imperial, restrição à imigração, valores ortodoxos e Estado forte na economia.",
+    "logoPath": "/parties/logos/rodina.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Partia_logo_new.svg",
+    "logoNote": "Símbolo oficial da Rodina mostrado no infobox da Wikipédia, via Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "russia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "orthodox"
+    ]
+  },
+  {
+    "id": "russia-do-futuro",
+    "name": "Rússia do Futuro",
+    "category": "Partido",
+    "description": "Partido de Alexei Navalny e Leonid Volkov, sucessor do Partido do Progresso, que teve o registro recusado repetidas vezes; defendia eleições livres, combate à corrupção, Judiciário independente, descentralização e economia de mercado.",
+    "logoPath": "/parties/logos/russia-do-futuro.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Russia_of_the_Future_logo.svg",
+    "logoNote": "Símbolo oficial da Rússia do Futuro mostrado no infobox da Wikipédia, via Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "russia",
+    "historical": true,
+    "period": "2018–2021",
+    "religions": []
   }
 ]

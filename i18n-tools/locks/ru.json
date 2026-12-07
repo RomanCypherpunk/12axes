@@ -7669,6 +7669,14 @@
     "partido-comunista-da-gra-bretanha": {
       "name": "11c773eba0c8",
       "description": "2d06d0e62e99"
+    },
+    "rodina": {
+      "name": "0c5798d9bf4c",
+      "description": "96bf804713fb"
+    },
+    "russia-do-futuro": {
+      "name": "a13554d90e8e",
+      "description": "383f73931a83"
     }
   },
   "personalities": {
@@ -11831,6 +11839,42 @@
       "name": "8a253d853a2f",
       "role": "1bcb4ecbb2d1",
       "description": "99a5c2923f89"
+    },
+    "alexei-navalny": {
+      "name": "9954c5d56185",
+      "role": "dd3027b3c91b",
+      "lifespan": "5b8ad14c5c97",
+      "description": "a642be521c98"
+    },
+    "gennady-zyuganov": {
+      "name": "73e7f0e02040",
+      "role": "efe860907b4a",
+      "lifespan": "31fe487a962c",
+      "description": "c1aff1692790"
+    },
+    "vladimir-zhirinovsky": {
+      "name": "e244750b8dee",
+      "role": "6cc3669ef649",
+      "lifespan": "9b8c46d05a0b",
+      "description": "9993be28a3e6"
+    },
+    "boris-nemtsov": {
+      "name": "2609e6aa408d",
+      "role": "5b5f73ecc354",
+      "lifespan": "e28b86c2f272",
+      "description": "b439b54ec85e"
+    },
+    "yevgeny-prigozhin": {
+      "name": "75ab4b86d905",
+      "role": "f14576063b00",
+      "lifespan": "35484a99bab3",
+      "description": "fc41b0983d51"
+    },
+    "ramzan-kadyrov": {
+      "name": "4f65c3692a14",
+      "role": "d8f43544108d",
+      "lifespan": "6b7b96e52d36",
+      "description": "906d4a1db5aa"
     }
   }
 }
