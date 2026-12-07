@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T13:09:16Z",
+  "lastUpdated": "2026-12-07T14:44:48Z",
   "personality": {
-    "totalProfiles": 778,
+    "totalProfiles": 786,
     "pending": [],
     "done": [
       "lenin",
@@ -782,7 +782,15 @@
       "alexei-navalny",
       "boris-nemtsov",
       "yevgeny-prigozhin",
-      "ramzan-kadyrov"
+      "ramzan-kadyrov",
+      "bob-katter",
+      "gough-whitlam",
+      "bob-hawke",
+      "paul-keating",
+      "john-curtin",
+      "peter-dutton",
+      "peter-singer",
+      "pierre-trudeau"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,

@@ -13224,5 +13224,141 @@
       "moral": 6.4,
       "tecnologia": 49.0
     }
+  },
+  {
+    "personalityId": "bob-katter",
+    "vector": {
+      "estrutura": 75.9,
+      "representacao": 82.3,
+      "poder": 41.1,
+      "imigracao": 72.9,
+      "diplomacia": 68.0,
+      "intervencao": 35.3,
+      "economia": 68.6,
+      "controle": 85.5,
+      "comercio": 92.5,
+      "religiao": 23.4,
+      "moral": 10.6,
+      "tecnologia": 47.8
+    }
+  },
+  {
+    "personalityId": "gough-whitlam",
+    "vector": {
+      "estrutura": 23.1,
+      "representacao": 84.8,
+      "poder": 34.0,
+      "imigracao": 22.0,
+      "diplomacia": 18.3,
+      "intervencao": 55.1,
+      "economia": 72.9,
+      "controle": 72.8,
+      "comercio": 38.8,
+      "religiao": 66.4,
+      "moral": 72.1,
+      "tecnologia": 59.2
+    }
+  },
+  {
+    "personalityId": "bob-hawke",
+    "vector": {
+      "estrutura": 22.0,
+      "representacao": 80.0,
+      "poder": 53.0,
+      "imigracao": 22.0,
+      "diplomacia": 35.9,
+      "intervencao": 33.9,
+      "economia": 55.4,
+      "controle": 51.6,
+      "comercio": 21.8,
+      "religiao": 70.0,
+      "moral": 68.5,
+      "tecnologia": 65.6
+    }
+  },
+  {
+    "personalityId": "paul-keating",
+    "vector": {
+      "estrutura": 29.0,
+      "representacao": 76.3,
+      "poder": 51.1,
+      "imigracao": 30.4,
+      "diplomacia": 33.6,
+      "intervencao": 48.4,
+      "economia": 50.7,
+      "controle": 54.0,
+      "comercio": 14.7,
+      "religiao": 49.7,
+      "moral": 43.5,
+      "tecnologia": 57.1
+    }
+  },
+  {
+    "personalityId": "john-curtin",
+    "vector": {
+      "estrutura": 25.5,
+      "representacao": 82.4,
+      "poder": 68.5,
+      "imigracao": 80.4,
+      "diplomacia": 58.5,
+      "intervencao": 40.1,
+      "economia": 78.1,
+      "controle": 89.0,
+      "comercio": 78.2,
+      "religiao": 65.2,
+      "moral": 23.3,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "personalityId": "peter-dutton",
+    "vector": {
+      "estrutura": 37.0,
+      "representacao": 75.2,
+      "poder": 68.4,
+      "imigracao": 65.5,
+      "diplomacia": 58.5,
+      "intervencao": 21.0,
+      "economia": 33.5,
+      "controle": 31.1,
+      "comercio": 37.0,
+      "religiao": 46.3,
+      "moral": 28.6,
+      "tecnologia": 61.1
+    }
+  },
+  {
+    "personalityId": "peter-singer",
+    "vector": {
+      "estrutura": 39.8,
+      "representacao": 80.0,
+      "poder": 36.3,
+      "imigracao": 26.0,
+      "diplomacia": 20.0,
+      "intervencao": 58.2,
+      "economia": 72.1,
+      "controle": 61.1,
+      "comercio": 25.4,
+      "religiao": 89.5,
+      "moral": 81.1,
+      "tecnologia": 52.5
+    }
+  },
+  {
+    "personalityId": "pierre-trudeau",
+    "vector": {
+      "estrutura": 31.4,
+      "representacao": 79.9,
+      "poder": 40.4,
+      "imigracao": 17.7,
+      "diplomacia": 21.9,
+      "intervencao": 56.3,
+      "economia": 64.6,
+      "controle": 70.4,
+      "comercio": 57.9,
+      "religiao": 58.5,
+      "moral": 62.0,
+      "tecnologia": 52.5
+    }
   }
 ]
