@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T17:21:52Z",
+  "lastUpdated": "2026-12-07T19:21:27Z",
   "personality": {
-    "totalProfiles": 808,
+    "totalProfiles": 817,
     "pending": [],
     "done": [
       "lenin",
@@ -812,7 +812,16 @@
       "mahathir-mohamad",
       "tunku-abdul-rahman",
       "anwar-ibrahim",
-      "najib-razak"
+      "najib-razak",
+      "adnan-menderes",
+      "ekrem-imamoglu",
+      "mehmed-ii",
+      "solimao-o-magnifico",
+      "abdulhamid-ii",
+      "turgut-ozal",
+      "alparslan-turkes",
+      "ziya-gokalp",
+      "said-nursi"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1506,7 +1515,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 250,
+    "totalProfiles": 253,
     "pending": [],
     "done": [
       "nsdap",
@@ -1758,7 +1767,10 @@
       "pas-malasia",
       "pkr",
       "dap",
-      "umno"
+      "umno",
+      "chp",
+      "partido-democrata-turquia",
+      "dem"
     ]
   }
 }

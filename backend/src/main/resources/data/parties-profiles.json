@@ -4248,5 +4248,56 @@
       "moral": 18.9,
       "tecnologia": 63.0
     }
+  },
+  {
+    "partyId": "chp",
+    "vector": {
+      "estrutura": 26.7,
+      "representacao": 90.8,
+      "poder": 45.9,
+      "imigracao": 57.8,
+      "diplomacia": 37.3,
+      "intervencao": 55.1,
+      "economia": 67.4,
+      "controle": 56.4,
+      "comercio": 47.8,
+      "religiao": 68.8,
+      "moral": 54.2,
+      "tecnologia": 45.0
+    }
+  },
+  {
+    "partyId": "partido-democrata-turquia",
+    "vector": {
+      "estrutura": 14.4,
+      "representacao": 61.0,
+      "poder": 79.1,
+      "imigracao": 71.5,
+      "diplomacia": 66.9,
+      "intervencao": 16.0,
+      "economia": 39.6,
+      "controle": 70.4,
+      "comercio": 49.5,
+      "religiao": 39.2,
+      "moral": 14.3,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "partyId": "dem",
+    "vector": {
+      "estrutura": 81.7,
+      "representacao": 92.2,
+      "poder": 24.0,
+      "imigracao": 11.7,
+      "diplomacia": 9.2,
+      "intervencao": 73.7,
+      "economia": 87.0,
+      "controle": 74.9,
+      "comercio": 65.9,
+      "religiao": 76.4,
+      "moral": 78.7,
+      "tecnologia": 23.8
+    }
   }
 ]

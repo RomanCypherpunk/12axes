@@ -1498,5 +1498,23 @@
     "name": "Partido de Acción Democrática (DAP)",
     "description": "Partido laico de centroizquierda con fuerte apoyo urbano y chino, defiende una Malasia igual para todos, Estado laico, libertades civiles, socialdemocracia y lucha anticorrupción; gobierna en coalición desde 2022.",
     "category": "Partido"
+  },
+  {
+    "id": "chp",
+    "name": "Partido Republicano del Pueblo (CHP)",
+    "description": "Partido fundado por Atatürk, hoy laico y de centroizquierda: defiende el Estado de derecho, el parlamentarismo, los derechos sociales y el acercamiento a Europa. Encabezó la oposición a Erdoğan hasta que un fallo judicial lo dividió en 2026.",
+    "category": "Partido"
+  },
+  {
+    "id": "dem",
+    "name": "Partido de la Igualdad y la Democracia de los Pueblos (DEM)",
+    "description": "Principal partido prokurdo de Turquía, sucesor del HDP; defiende los derechos kurdos, la autonomía democrática local, el feminismo, la ecología y el pluralismo desde la izquierda, y media en el proceso de paz con el PKK.",
+    "category": "Partido"
+  },
+  {
+    "id": "partido-democrata-turquia",
+    "name": "Partido Demócrata (Turquía)",
+    "description": "Partido de Menderes y Bayar que puso fin al partido único al ganar en 1950; combinó liberalismo económico, apoyo al campo, tolerancia religiosa y alineamiento con la OTAN, persiguió a opositores y fue clausurado tras el golpe de 1960.",
+    "category": "Partido"
   }
 ]

@@ -3755,5 +3755,49 @@
     "historical": false,
     "period": "",
     "religions": []
+  },
+  {
+    "id": "chp",
+    "name": "Partido Republicano do Povo (CHP)",
+    "category": "Partido",
+    "description": "Partido fundado por Atatürk, hoje de centro-esquerda secular: defende Estado de direito, parlamentarismo, direitos sociais e aproximação com a Europa. Foi a principal oposição a Erdoğan até a cisão de 2026 provocada por decisão judicial.",
+    "logoPath": "/parties/logos/chp.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Cumhuriyet_Halk_Partisi_Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "turquia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "dem",
+    "name": "Partido da Igualdade e Democracia dos Povos (DEM)",
+    "category": "Partido",
+    "description": "Principal partido pró-curdo da Turquia, sucessor do HDP; defende direitos curdos, autonomia democrática local, feminismo, ecologia e pluralismo, com orientação de esquerda, e atua como interlocutor no processo de paz com o PKK.",
+    "logoPath": "/parties/logos/dem.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:DEM_PART%C4%B0_LOGOSU.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "turquia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "partido-democrata-turquia",
+    "name": "Partido Democrata (Turquia)",
+    "category": "Partido",
+    "description": "Partido de Menderes e Bayar que encerrou o governo de partido único ao vencer em 1950; combinou liberalismo econômico, apoio ao campo, tolerância religiosa e alinhamento com a OTAN, endureceu contra opositores e foi fechado após o golpe.",
+    "logoPath": "/parties/logos/partido-democrata-turquia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Demokrat_Parti_%281946%29_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "turquia",
+    "historical": true,
+    "period": "1946–1960",
+    "religions": [
+      "sunni"
+    ]
   }
 ]

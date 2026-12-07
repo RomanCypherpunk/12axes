@@ -7757,6 +7757,18 @@
     "dap": {
       "name": "880039c32a68",
       "description": "59f5795eb1d2"
+    },
+    "chp": {
+      "name": "460a67c495a5",
+      "description": "23283eda906f"
+    },
+    "dem": {
+      "name": "71e00e81fa2d",
+      "description": "92e8de4330e0"
+    },
+    "partido-democrata-turquia": {
+      "name": "e3882d757473",
+      "description": "3aabbfaee339"
     }
   },
   "personalities": {
@@ -12135,6 +12147,60 @@
       "role": "8478700f147c",
       "lifespan": "095e1a96dc41",
       "description": "442a9f53277b"
+    },
+    "ekrem-imamoglu": {
+      "name": "de6d9512e5c1",
+      "role": "2e9dffe52fac",
+      "lifespan": "b369a1ba8081",
+      "description": "3e022d2f7db2"
+    },
+    "mehmed-ii": {
+      "name": "b9c4aa506634",
+      "role": "367c6ea1e638",
+      "lifespan": "59a859cfc304",
+      "description": "888543035605"
+    },
+    "solimao-o-magnifico": {
+      "name": "62ec593dfd59",
+      "role": "8aad07d9e73f",
+      "lifespan": "7f5dec300d2c",
+      "description": "9c13d1c77e7c"
+    },
+    "abdulhamid-ii": {
+      "name": "493f1171449e",
+      "role": "f9385cd5465e",
+      "lifespan": "d7fcc9670fbc",
+      "description": "1289dc2d23d2"
+    },
+    "adnan-menderes": {
+      "name": "118a90c4b611",
+      "role": "53f32f429dac",
+      "lifespan": "c1d278ed5d5f",
+      "description": "c8c1eed57bb3"
+    },
+    "turgut-ozal": {
+      "name": "ed75e0c74364",
+      "role": "52994bd24d76",
+      "lifespan": "378698343f7c",
+      "description": "3bbf8fffc4c3"
+    },
+    "alparslan-turkes": {
+      "name": "907966a035e0",
+      "role": "b7f380bba519",
+      "lifespan": "161d6cecd656",
+      "description": "9b5463c7b07a"
+    },
+    "ziya-gokalp": {
+      "name": "cb3f5e812541",
+      "role": "ffe1b0c55497",
+      "lifespan": "24ad5a7df7de",
+      "description": "15499d0d2451"
+    },
+    "said-nursi": {
+      "name": "6e30e978ffc4",
+      "role": "c1abb669c7da",
+      "lifespan": "4be2885f5a6d",
+      "description": "995968506057"
     }
   }
 }
