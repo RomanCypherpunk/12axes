@@ -1534,5 +1534,23 @@
     "name": "Montoneros",
     "description": "Linksperonistische Guerilla mit radikalkatholischen und nationalistischen Wurzeln, die den nationalen Sozialismus mit Waffen anstrebte; sie brach 1974 mit Perón und wurde von der Repression der Diktatur zerschlagen.",
     "category": "Bewaffnete Organisation"
+  },
+  {
+    "id": "solidariedade",
+    "name": "Solidarność",
+    "description": "1980 in Danzig entstandene unabhängige Gewerkschaft und Massenbewegung gegen das kommunistische Regime; sie vereinte Arbeiter, Intellektuelle und die katholische Kirche für Freiheitsrechte, Selbstverwaltung und Demokratie ohne Gewalt.",
+    "category": "Bewegung"
+  },
+  {
+    "id": "pzpr",
+    "name": "Polnische Vereinigte Arbeiterpartei (PZPR)",
+    "description": "Kommunistische Partei, die Polen als dominierende Kraft mit Planwirtschaft und Bindung an die Sowjetunion regierte; sie erlebte wiederholte Arbeiteraufstände und löste sich nach der Wahlniederlage von 1989 auf.",
+    "category": "Partei"
+  },
+  {
+    "id": "konfederacja",
+    "name": "Konföderation (Konfederacja)",
+    "description": "Polnisches Bündnis aus Wirtschaftslibertären und Nationalisten mit Neuer Hoffnung und Nationaler Bewegung; niedrige Steuern, Souveränität gegenüber der Europäischen Union, strenge Zuwanderungsbegrenzung und traditionelle Werte.",
+    "category": "Partei"
   }
 ]

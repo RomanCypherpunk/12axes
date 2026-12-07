@@ -3843,5 +3843,51 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "solidariedade",
+    "name": "Solidariedade (Solidarność)",
+    "category": "Movimento",
+    "description": "Sindicato independente surgido em Gdansk em 1980 e movimento de massas contra o regime comunista; uniu operários, intelectuais e Igreja Católica em defesa de liberdades, autogestão e democracia por meios não violentos.",
+    "logoPath": "/parties/logos/solidariedade.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Solidarity_%28Polish_trade_union%29_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia-socialista",
+    "historical": true,
+    "period": "1980–1989",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "pzpr",
+    "name": "Partido Operário Unificado Polonês (PZPR)",
+    "category": "Partido",
+    "description": "Partido comunista que governou a Polônia em regime de partido dominante, com economia planificada e alinhamento à União Soviética; enfrentou revoltas operárias e dissolveu-se após a derrota eleitoral de 1989.",
+    "logoPath": "/parties/logos/pzpr.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Polish_United_Workers%27_Party.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia-socialista",
+    "historical": true,
+    "period": "1948–1990",
+    "religions": []
+  },
+  {
+    "id": "konfederacja",
+    "name": "Confederação (Konfederacja)",
+    "category": "Partido",
+    "description": "Aliança polonesa de libertários econômicos e nacionalistas, reunindo Nova Esperança e Movimento Nacional; defende impostos baixos, soberania frente à União Europeia, forte restrição à imigração e valores tradicionais.",
+    "logoPath": "/parties/logos/konfederacja.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Confederation_Liberty_and_Independence.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ]
   }
 ]

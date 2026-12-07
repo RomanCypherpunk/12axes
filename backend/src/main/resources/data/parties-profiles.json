@@ -4350,5 +4350,56 @@
       "moral": 86.2,
       "tecnologia": 43.8
     }
+  },
+  {
+    "partyId": "solidariedade",
+    "vector": {
+      "estrutura": 53.1,
+      "representacao": 93.4,
+      "poder": 39.5,
+      "imigracao": 37.4,
+      "diplomacia": 16.4,
+      "intervencao": 64.1,
+      "economia": 76.6,
+      "controle": 64.0,
+      "comercio": 50.5,
+      "religiao": 21.9,
+      "moral": 18.9,
+      "tecnologia": 35.8
+    }
+  },
+  {
+    "partyId": "pzpr",
+    "vector": {
+      "estrutura": 7.8,
+      "representacao": 35.5,
+      "poder": 84.0,
+      "imigracao": 64.1,
+      "diplomacia": 51.8,
+      "intervencao": 46.1,
+      "economia": 87.7,
+      "controle": 92.5,
+      "comercio": 75.3,
+      "religiao": 92.3,
+      "moral": 38.7,
+      "tecnologia": 70.2
+    }
+  },
+  {
+    "partyId": "konfederacja",
+    "vector": {
+      "estrutura": 35.4,
+      "representacao": 78.4,
+      "poder": 33.1,
+      "imigracao": 84.2,
+      "diplomacia": 64.5,
+      "intervencao": 53.9,
+      "economia": 21.8,
+      "controle": 17.3,
+      "comercio": 49.7,
+      "religiao": 20.4,
+      "moral": 8.0,
+      "tecnologia": 56.1
+    }
   }
 ]

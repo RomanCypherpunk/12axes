@@ -7781,6 +7781,18 @@
     "montoneros": {
       "name": "840d4fd1ef22",
       "description": "d8b977a6ed2f"
+    },
+    "solidariedade": {
+      "name": "0f8860e981c3",
+      "description": "69e17c301619"
+    },
+    "pzpr": {
+      "name": "c5246b4de5c5",
+      "description": "01ffe4cb0902"
+    },
+    "konfederacja": {
+      "name": "5213a8e5e6c3",
+      "description": "33bc929504dc"
     }
   },
   "personalities": {
@@ -12273,6 +12285,60 @@
       "role": "4886b61c31a1",
       "lifespan": "ed8141287529",
       "description": "1fe1df2bebf0"
+    },
+    "joao-paulo-ii": {
+      "name": "4ae7a570f13b",
+      "role": "a71dc204ad28",
+      "lifespan": "8f91c300f92b",
+      "description": "96ded03df18f"
+    },
+    "lech-walesa": {
+      "name": "078f98e73904",
+      "role": "8f1a6a4e8424",
+      "lifespan": "26847d68fc37",
+      "description": "2604502524e1"
+    },
+    "jaroslaw-kaczynski": {
+      "name": "32f5201ea8e7",
+      "role": "a5a1215e733f",
+      "lifespan": "f2fbbf4b95e4",
+      "description": "a13f5c811ef9"
+    },
+    "karol-nawrocki": {
+      "name": "365a1f17d3b5",
+      "role": "df2c72072465",
+      "lifespan": "39a49ca198ce",
+      "description": "3881153daed5"
+    },
+    "slawomir-mentzen": {
+      "name": "c8810edab1a0",
+      "role": "e2721fbb8701",
+      "lifespan": "8b23c54d3375",
+      "description": "1f4ab753afc1"
+    },
+    "adrian-zandberg": {
+      "name": "50bddd08e3be",
+      "role": "5cb546e12d8a",
+      "lifespan": "e70ff1848359",
+      "description": "06ff41c7dbb8"
+    },
+    "wojciech-jaruzelski": {
+      "name": "61df54c9c589",
+      "role": "16d8ed00c217",
+      "lifespan": "d64110c195f0",
+      "description": "08ac283fb291"
+    },
+    "tadeusz-kosciuszko": {
+      "name": "f167049b5bbc",
+      "role": "a0ab272b54b4",
+      "lifespan": "ffcd687e58d2",
+      "description": "672b0ddb6ad2"
+    },
+    "leszek-balcerowicz": {
+      "name": "b6db7a93e1cf",
+      "role": "f05c1c3bed74",
+      "lifespan": "47833d6edf22",
+      "description": "e26e15e6fb84"
     }
   }
 }

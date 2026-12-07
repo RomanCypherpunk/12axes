@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T19:39:11Z",
+  "lastUpdated": "2026-12-07T19:48:25Z",
   "personality": {
-    "totalProfiles": 827,
+    "totalProfiles": 836,
     "pending": [],
     "done": [
       "lenin",
@@ -831,7 +831,16 @@
       "juan-manuel-de-rosas",
       "hipolito-yrigoyen",
       "ernesto-laclau",
-      "alberto-benegas-lynch"
+      "alberto-benegas-lynch",
+      "wojciech-jaruzelski",
+      "tadeusz-kosciuszko",
+      "joao-paulo-ii",
+      "lech-walesa",
+      "jaroslaw-kaczynski",
+      "karol-nawrocki",
+      "slawomir-mentzen",
+      "adrian-zandberg",
+      "leszek-balcerowicz"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1525,7 +1534,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 256,
+    "totalProfiles": 259,
     "pending": [],
     "done": [
       "nsdap",
@@ -1783,7 +1792,10 @@
       "dem",
       "pro-argentina",
       "montoneros",
-      "fit-u"
+      "fit-u",
+      "solidariedade",
+      "pzpr",
+      "konfederacja"
     ]
   }
 }

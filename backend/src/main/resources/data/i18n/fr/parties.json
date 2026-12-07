@@ -1534,5 +1534,23 @@
     "name": "Montoneros",
     "description": "Guérilla de la gauche péroniste, issue du catholicisme radical et du nationalisme, qui visait le socialisme national par la lutte armée ; elle rompit avec Perón en 1974 et fut décimée par la répression de la dictature.",
     "category": "Organisation armée"
+  },
+  {
+    "id": "solidariedade",
+    "name": "Solidarność",
+    "description": "Syndicat indépendant né à Gdańsk en 1980 et mouvement de masse contre le régime communiste ; il unit ouvriers, intellectuels et Église catholique pour les libertés, l’autogestion et la démocratie par des moyens non violents.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "pzpr",
+    "name": "Parti ouvrier unifié polonais (POUP)",
+    "description": "Parti communiste qui gouverna la Pologne en parti dominant, avec une économie planifiée et un alignement sur l’Union soviétique ; il affronta des révoltes ouvrières et se dissout après sa défaite électorale de 1989.",
+    "category": "Parti"
+  },
+  {
+    "id": "konfederacja",
+    "name": "Confédération (Konfederacja)",
+    "description": "Alliance polonaise de libertariens économiques et de nationalistes réunissant Nouvel Espoir et le Mouvement national ; impôts bas, souveraineté face à l’Union européenne, forte restriction de l’immigration et valeurs traditionnelles.",
+    "category": "Parti"
   }
 ]
