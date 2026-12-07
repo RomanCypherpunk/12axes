@@ -3799,5 +3799,49 @@
     "religions": [
       "sunni"
     ]
+  },
+  {
+    "id": "pro-argentina",
+    "name": "Proposta Republicana (PRO)",
+    "category": "Partido",
+    "description": "Partido de centro-direita fundado por Mauricio Macri, governa a cidade de Buenos Aires desde 2007 e presidiu o país de 2015 a 2019; defende mercado, gestão eficiente, segurança e abertura ao mundo.",
+    "logoPath": "/parties/logos/pro-argentina.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://es.wikipedia.org/wiki/File:Logo_Propuesta_Republicana_2026.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "argentina",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "fit-u",
+    "name": "Frente de Esquerda (FIT-U)",
+    "category": "Partido",
+    "description": "Aliança trotskista argentina que reúne PTS, Partido Obrero e outras forças; defende governo dos trabalhadores, não pagamento da dívida, estatização sob controle operário, direitos das mulheres e oposição ao FMI.",
+    "logoPath": "/parties/logos/fit-u.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://es.wikipedia.org/wiki/File:Logo_Frente_de_Izquierda_y_de_Trabajadores-Unidad.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "argentina",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "montoneros",
+    "name": "Montoneros",
+    "category": "Organização armada",
+    "description": "Guerrilha da esquerda peronista, de origem católica radical e nacionalista, que defendia o socialismo nacional pela luta armada; rompeu com Perón em 1974 e foi dizimada pela repressão da ditadura.",
+    "logoPath": "/parties/logos/montoneros.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Seal_of_Montoneros.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "argentina-regime-militar",
+    "historical": true,
+    "period": "1970–1983",
+    "religions": [
+      "catholic"
+    ]
   }
 ]

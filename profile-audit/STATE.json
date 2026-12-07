@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T19:29:40Z",
+  "lastUpdated": "2026-12-07T19:39:11Z",
   "personality": {
-    "totalProfiles": 818,
+    "totalProfiles": 827,
     "pending": [],
     "done": [
       "lenin",
@@ -822,7 +822,16 @@
       "alparslan-turkes",
       "ziya-gokalp",
       "said-nursi",
-      "arthur-do-val"
+      "arthur-do-val",
+      "domingo-faustino-sarmiento",
+      "san-martin",
+      "arturo-frondizi",
+      "agustin-laje",
+      "axel-kicillof",
+      "juan-manuel-de-rosas",
+      "hipolito-yrigoyen",
+      "ernesto-laclau",
+      "alberto-benegas-lynch"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1516,7 +1525,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 253,
+    "totalProfiles": 256,
     "pending": [],
     "done": [
       "nsdap",
@@ -1771,7 +1780,10 @@
       "umno",
       "chp",
       "partido-democrata-turquia",
-      "dem"
+      "dem",
+      "pro-argentina",
+      "montoneros",
+      "fit-u"
     ]
   }
 }
