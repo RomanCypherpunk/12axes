@@ -4,7 +4,9 @@ import com.twelveaxes.model.AxisResult;
 import com.twelveaxes.model.Ideology;
 import com.twelveaxes.model.IdeologyMatch;
 import com.twelveaxes.model.IdeologyProfile;
+import com.twelveaxes.model.PersonalityProfile;
 import com.twelveaxes.model.SpectrumScore;
+import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -15,12 +17,12 @@ import org.springframework.stereotype.Service;
 @Service
 public class IdeologyMatcherService {
     private static final int TOP_MATCHES = 4;
-    // Quantas ideologias de cada espectro entram na media: uma so seria instavel, todas puniriam categorias grandes e variadas.
-    private static final int SPECTRUM_SAMPLE = 3;
-
     private final QuizDataService dataService;
     private final ProfileMatchScorer profileMatchScorer;
     private final RequestMemo<List<Object>, List<IdeologyCandidate>> rankingMemo = new RequestMemo<>();
+
+    // Mediana de cada espectro (chave: categoria em PT). So depende do catalogo, entao e calculada uma vez.
+    private volatile Map<String, Map<String, Double>> spectrumMedians;
 
     public IdeologyMatcherService(QuizDataService dataService, ProfileMatchScorer profileMatchScorer) {
         this.dataService = dataService;
@@ -63,25 +65,69 @@ public class IdeologyMatcherService {
                 .toList();
     }
 
-    // Um valor por espectro (categoria), a partir do mesmo ranking das ideologias.
+    // Um valor por espectro (categoria): a compatibilidade do usuario com o perfil mediano dele.
     public List<SpectrumScore> findSpectra(List<AxisResult> axisResults, String lang, String religion) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
-        Map<String, List<IdeologyCandidate>> byCategory = new LinkedHashMap<>();
-        rankCandidates(userVector, QuizDataService.normalizeLang(lang), religion)
-                .forEach(candidate -> byCategory
-                        .computeIfAbsent(candidate.ideology().category(), ignored -> new java.util.ArrayList<>())
-                        .add(candidate));
-        return byCategory.entrySet().stream()
+        String normalizedLang = QuizDataService.normalizeLang(lang);
+        Map<String, String> ptCategories = ptCategories();
+        Map<String, Map<String, Double>> medians = spectrumMedians();
+        Map<String, Ideology> closestByCategory = new LinkedHashMap<>();
+        rankCandidates(userVector, normalizedLang, religion)
+                .forEach(candidate -> closestByCategory.putIfAbsent(candidate.ideology().category(), candidate.ideology()));
+        return closestByCategory.entrySet().stream()
                 .map(entry -> {
-                    double average = entry.getValue().stream()
-                            .limit(SPECTRUM_SAMPLE)
-                            .mapToDouble(IdeologyCandidate::compatibility)
-                            .average()
-                            .orElse(0.0);
-                    Ideology closest = entry.getValue().getFirst().ideology();
-                    return new SpectrumScore(entry.getKey(), Math.round(average * 10.0) / 10.0, closest.id(), closest.name());
+                    Ideology closest = entry.getValue();
+                    double compatibility = profileMatchScorer.compatibility(userVector, medians.get(ptCategories.get(closest.id())));
+                    return new SpectrumScore(entry.getKey(), Math.round(compatibility * 10.0) / 10.0, closest.id(), closest.name());
                 })
+                .sorted(Comparator.comparingDouble(SpectrumScore::compatibility).reversed()
+                        .thenComparing(SpectrumScore::category))
                 .toList();
+    }
+
+    private Map<String, String> ptCategories() {
+        Map<String, String> categories = new LinkedHashMap<>();
+        dataService.getIdeologies(QuizDataService.LANG_PT)
+                .forEach(ideology -> categories.put(ideology.id(), ideology.category()));
+        return categories;
+    }
+
+    // Entram na mediana as ideologias da categoria e as personalidades cuja ideologia mais proxima e dessa categoria.
+    private Map<String, Map<String, Double>> spectrumMedians() {
+        Map<String, Map<String, Double>> cached = spectrumMedians;
+        if (cached != null) {
+            return cached;
+        }
+        List<Ideology> ideologies = dataService.getIdeologies(QuizDataService.LANG_PT);
+        Map<String, List<Map<String, Double>>> members = new LinkedHashMap<>();
+        ideologies.forEach(ideology -> members
+                .computeIfAbsent(ideology.category(), ignored -> new ArrayList<>())
+                .add(targetVectorFor(ideology)));
+        dataService.getPersonalityProfiles().values().stream()
+                .map(PersonalityProfile::vector)
+                .filter(vector -> vector != null && !vector.isEmpty())
+                .forEach(vector -> {
+                    Ideology nearest = ideologies.stream()
+                            .max(Comparator.comparingDouble((Ideology ideology) ->
+                                    profileMatchScorer.compatibility(vector, targetVectorFor(ideology))))
+                            .orElseThrow();
+                    members.get(nearest.category()).add(vector);
+                });
+        Map<String, Map<String, Double>> medians = new LinkedHashMap<>();
+        members.forEach((category, vectors) -> medians.put(category, medianOf(vectors)));
+        spectrumMedians = medians;
+        return medians;
+    }
+
+    // Mediana eixo a eixo (eixo ausente num perfil conta como 50).
+    private Map<String, Double> medianOf(List<Map<String, Double>> vectors) {
+        Map<String, Double> median = new LinkedHashMap<>();
+        profileMatchScorer.neutralVector().keySet().forEach(axis -> {
+            double[] values = vectors.stream().mapToDouble(vector -> vector.getOrDefault(axis, 50.0)).sorted().toArray();
+            int middle = values.length / 2;
+            median.put(axis, values.length % 2 == 1 ? values[middle] : (values[middle - 1] + values[middle]) / 2.0);
+        });
+        return median;
     }
 
     // Vetor de 12 eixos (leftPercent) de uma ideologia, o mesmo que entra no matching.

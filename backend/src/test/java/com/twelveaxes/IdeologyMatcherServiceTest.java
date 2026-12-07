@@ -30,6 +30,15 @@ class IdeologyMatcherServiceTest {
     private IdeologyMatcherService matcherService;
 
     @Test
+    void spectraCoverEveryCategoryFromMostToLeastCompatible() {
+        var axes = scoringService.scoreFromLeftPercents(java.util.Collections.nCopies(12, 50.0), QuizDataService.LANG_PT);
+        var spectra = matcherService.findSpectra(axes, QuizDataService.LANG_PT, null);
+
+        assertThat(spectra).hasSize(8).allSatisfy(spectrum -> assertThat(spectrum.compatibility()).isBetween(0.0, 100.0));
+        assertThat(spectra).isSortedAccordingTo((a, b) -> Double.compare(b.compatibility(), a.compatibility()));
+    }
+
+    @Test
     void everyIdeologyHasAnExplicitProfile() {
         var profileIds = dataService.getIdeologyProfiles().keySet();
         var ideologyIds = dataService.getIdeologies().stream()

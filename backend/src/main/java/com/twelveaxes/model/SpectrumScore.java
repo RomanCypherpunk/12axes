@@ -1,11 +1,11 @@
 package com.twelveaxes.model;
 
 /**
- * Inclinacao do usuario a um espectro politico (categoria de ideologia): a media da compatibilidade com as
- * ideologias mais proximas dele nessa categoria.
+ * Compatibilidade do usuario com um espectro politico (categoria de ideologia): a compatibilidade com o perfil
+ * mediano das ideologias e personalidades desse espectro.
  *
  * @param category categoria no idioma pedido
- * @param compatibility media de 0 a 100
+ * @param compatibility de 0 a 100
  * @param ideologyId ideologia mais compativel da categoria
  * @param ideologyName nome dela
  */
