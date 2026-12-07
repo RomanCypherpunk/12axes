@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T00:41:01Z",
+  "lastUpdated": "2026-12-07T09:26:11Z",
   "personality": {
     "totalProfiles": 759,
     "pending": [],
@@ -1444,7 +1444,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 222,
+    "totalProfiles": 225,
     "pending": [],
     "done": [
       "nsdap",
@@ -1668,7 +1668,10 @@
       "se-acabo-la-fiesta",
       "reconquista-portugal",
       "confederacao-da-coroa-polonesa",
-      "sanseito"
+      "sanseito",
+      "fuerza-popular",
+      "cambio-90",
+      "udi"
     ]
   }
 }

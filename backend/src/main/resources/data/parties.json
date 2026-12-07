@@ -3335,5 +3335,49 @@
     "historical": false,
     "period": "",
     "religions": ["other"]
+  },
+  {
+    "id": "fuerza-popular",
+    "name": "Fuerza Popular",
+    "category": "Partido",
+    "description": "Partido peruano liderado por Keiko Fujimori, herdeiro do fujimorismo: mão dura contra o crime, economia de mercado, conservadorismo moral e assistência social popular. Levou Keiko à presidência em 2026.",
+    "logoPath": "/parties/logos/fuerza-popular.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Popular_Force_(2024).svg",
+    "logoNote": "Símbolo de Fuerza Popular via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "peru",
+    "historical": false,
+    "period": "",
+    "religions": ["catholic", "protestant"]
+  },
+  {
+    "id": "cambio-90",
+    "name": "Cambio 90",
+    "category": "Movimento",
+    "description": "Movimento peruano criado para eleger Alberto Fujimori em 1990, veículo do seu governo: choque econômico, privatizações, guerra ao Sendero Luminoso, o autogolpe de 1992 e um poder personalista sem estrutura partidária.",
+    "logoPath": "/parties/logos/cambio-90.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_cambio_90.svg",
+    "logoNote": "Símbolo de Cambio 90 via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "peru-fujimorista",
+    "historical": true,
+    "period": "1990–2000",
+    "religions": []
+  },
+  {
+    "id": "udi",
+    "name": "União Democrática Independente (UDI)",
+    "category": "Partido",
+    "description": "Partido chileno fundado por Jaime Guzmán em 1983, defensor do legado do regime de Pinochet: gremialismo católico, economia de mercado, Constituição de 1980, conservadorismo moral, segurança e trabalho popular nas periferias.",
+    "logoPath": "/parties/logos/udi.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:UDI_2017.svg",
+    "logoNote": "Símbolo de União Democrática Independente (UDI) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "chile",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ]
   }
 ]

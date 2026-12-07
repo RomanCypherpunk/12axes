@@ -3772,5 +3772,56 @@
       "moral": 11.5,
       "tecnologia": 18.0
     }
+  },
+  {
+    "partyId": "fuerza-popular",
+    "vector": {
+      "estrutura": 22.8,
+      "representacao": 57.4,
+      "poder": 69.6,
+      "imigracao": 72.6,
+      "diplomacia": 49.0,
+      "intervencao": 42.2,
+      "economia": 29.3,
+      "controle": 27.9,
+      "comercio": 28.7,
+      "religiao": 22.6,
+      "moral": 12.7,
+      "tecnologia": 53.7
+    }
+  },
+  {
+    "partyId": "cambio-90",
+    "vector": {
+      "estrutura": 15.5,
+      "representacao": 19.0,
+      "poder": 85.8,
+      "imigracao": 44.0,
+      "diplomacia": 68.0,
+      "intervencao": 42.0,
+      "economia": 17.1,
+      "controle": 17.0,
+      "comercio": 12.5,
+      "religiao": 51.8,
+      "moral": 21.2,
+      "tecnologia": 69.0
+    }
+  },
+  {
+    "partyId": "udi",
+    "vector": {
+      "estrutura": 29.9,
+      "representacao": 64.1,
+      "poder": 67.1,
+      "imigracao": 69.0,
+      "diplomacia": 55.0,
+      "intervencao": 41.0,
+      "economia": 20.4,
+      "controle": 22.8,
+      "comercio": 21.5,
+      "religiao": 19.0,
+      "moral": 12.7,
+      "tecnologia": 53.7
+    }
   }
 ]
