@@ -2098,5 +2098,53 @@
     "name": "Hong Kong britannique",
     "description": "Colonie britannique dirigée par un gouverneur nommé par Londres : port franc, impôts bas, État de droit à l’anglaise et fonction publique solide, sans suffrage complet jusqu’au bout, rétrocédée à la Chine en 1997.",
     "category": "Colonie de libre marché"
+  },
+  {
+    "id": "eua-de-wilson",
+    "name": "Les États-Unis de Wilson",
+    "description": "Gouvernement de Woodrow Wilson : réformes progressistes, Réserve fédérale et impôt sur le revenu, baisse des droits de douane, ségrégation raciale, entrée dans la Première Guerre mondiale, répression de la dissidence et projet de Société des Nations.",
+    "category": "République progressiste en guerre"
+  },
+  {
+    "id": "reino-unido-de-lloyd-george",
+    "name": "Le Royaume-Uni de Lloyd George",
+    "description": "Coalition de guerre et d’après-guerre : économie dirigée, conscription et censure, vote des femmes, logement public, traité de Versailles, empire à son apogée territorial et guerre d’indépendance irlandaise.",
+    "category": "Monarchie parlementaire en guerre"
+  },
+  {
+    "id": "reino-unido-de-churchill",
+    "name": "Le Royaume-Uni de Churchill",
+    "description": "Gouvernement de coalition dans la Seconde Guerre mondiale : mobilisation totale, rationnement et économie planifiée, censure et internement, défense de l’empire, alliance avec les États-Unis et l’Union soviétique et rapport Beveridge.",
+    "category": "Démocratie en guerre totale"
+  },
+  {
+    "id": "reino-da-servia",
+    "name": "Royaume de Serbie",
+    "description": "Monarchie balkanique orthodoxe de petits propriétaires paysans, au régime parlementaire dès 1903, nationalisme panslave, expansion lors des guerres balkaniques et résistance à l’Autriche-Hongrie pendant la Première Guerre mondiale.",
+    "category": "Monarchie balkanique nationaliste"
+  },
+  {
+    "id": "reino-da-romenia",
+    "name": "Royaume de Roumanie",
+    "description": "Monarchie Hohenzollern-Sigmaringen : pays agraire et orthodoxe, libéralisme oligarchique, unification de la Grande Roumanie en 1918, protectionnisme industriel, antisémitisme, réforme agraire et dérive autoritaire dans les années 1930.",
+    "category": "Monarchie agraire nationaliste"
+  },
+  {
+    "id": "belgica-de-alberto-i",
+    "name": "La Belgique d’Albert Ier",
+    "description": "Monarchie constitutionnelle industrielle sous le roi Albert Ier : neutralité violée en 1914 et résistance à l’occupation, suffrage universel masculin, société très catholique et pilarisée, question linguistique et domination coloniale au Congo.",
+    "category": "Monarchie constitutionnelle libérale-catholique"
+  },
+  {
+    "id": "china-de-chiang-kai-shek",
+    "name": "La Chine de Tchang Kaï-chek",
+    "description": "République dirigée par le Kuomintang sur le continent : tutelle du parti unique, nationalisme et Trois principes du peuple, mouvement de la Vie nouvelle, répression des communistes, guerre contre le Japon et guerre civile jusqu’en 1949.",
+    "category": "République nationaliste à parti unique"
+  },
+  {
+    "id": "segunda-republica-polonesa",
+    "name": "Deuxième République de Pologne",
+    "description": "Pologne restaurée de l’entre-deux-guerres : débuts parlementaires puis, après le coup d’État de Piłsudski en 1926, régime autoritaire de la Sanacja, nationalisme, poids catholique, industrie d’État, minorités sous pression et défense face à de puissants voisins.",
+    "category": "République nationaliste autoritaire"
   }
 ]

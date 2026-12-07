@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-12-07",
   "personality": {
-    "totalProfiles": 770,
+    "totalProfiles": 772,
     "pending": [],
     "done": [
       "lenin",
@@ -774,7 +774,9 @@
       "aneurin-bevan",
       "tony-benn",
       "neville-chamberlain",
-      "charles-james-fox"
+      "charles-james-fox",
+      "georges-clemenceau",
+      "alberto-i-da-belgica"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1100,7 +1102,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 350,
+    "totalProfiles": 358,
     "pending": [],
     "done": [
       "brasil",
@@ -1452,7 +1454,15 @@
       "republica-social-italiana",
       "japao-kamakura",
       "grande-manchester",
-      "hong-kong-britanico"
+      "hong-kong-britanico",
+      "eua-de-wilson",
+      "reino-unido-de-lloyd-george",
+      "reino-unido-de-churchill",
+      "reino-da-servia",
+      "reino-da-romenia",
+      "belgica-de-alberto-i",
+      "china-de-chiang-kai-shek",
+      "segunda-republica-polonesa"
     ]
   },
   "totalProfiles": 1207,

@@ -5516,5 +5516,139 @@
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong_(1959%E2%80%931997).svg",
     "flagNote": "Bandeira colonial de 1959 a 1997.",
     "religions": []
+  },
+  {
+    "id": "eua-de-wilson",
+    "name": "Estados Unidos de Wilson",
+    "category": "República progressista em guerra",
+    "description": "Governo de Woodrow Wilson: reformas progressistas, Federal Reserve e imposto de renda, tarifas menores, segregação racial, entrada na Primeira Guerra, repressão a dissidentes e o projeto da Liga das Nações.",
+    "flagPath": "/countries/flags/eua-de-wilson.png",
+    "historical": true,
+    "period": "1913–1921",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_%281912-1959%29.svg",
+    "flagNote": "Bandeira de 48 estrelas, em uso de 1912 a 1959.",
+    "religions": [
+      "protestant"
+    ]
+  },
+  {
+    "id": "reino-unido-de-lloyd-george",
+    "name": "Reino Unido de Lloyd George",
+    "category": "Monarquia parlamentar em guerra",
+    "description": "Coalizão de guerra e pós-guerra: economia dirigida, conscrição e censura, voto ampliado às mulheres, moradia pública, o Tratado de Versalhes, o império em seu auge territorial e a guerra de independência irlandesa.",
+    "flagPath": "/countries/flags/reino-unido-de-lloyd-george.png",
+    "historical": true,
+    "period": "1916–1922",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+    "flagNote": "Union Jack, em uso desde 1801.",
+    "religions": [
+      "protestant"
+    ]
+  },
+  {
+    "id": "reino-unido-de-churchill",
+    "name": "Reino Unido de Churchill",
+    "category": "Democracia em guerra total",
+    "description": "Governo de coalizão na Segunda Guerra: mobilização total, racionamento e economia planejada, censura e internamentos, defesa do império, aliança com Estados Unidos e União Soviética e o Relatório Beveridge.",
+    "flagPath": "/countries/flags/reino-unido-de-churchill.png",
+    "historical": true,
+    "period": "1940–1945",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg",
+    "flagNote": "Union Jack, em uso desde 1801.",
+    "religions": [
+      "protestant"
+    ]
+  },
+  {
+    "id": "reino-da-servia",
+    "name": "Reino da Sérvia",
+    "category": "Monarquia balcânica nacionalista",
+    "description": "Monarquia ortodoxa dos Bálcãs, agrária e de pequenos proprietários, com parlamentarismo a partir de 1903, nacionalismo pan-eslavo, expansão nas guerras balcânicas e resistência à Áustria-Hungria na Primeira Guerra.",
+    "flagPath": "/countries/flags/reino-da-servia.png",
+    "historical": true,
+    "period": "1882–1918",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:State_Flag_of_Serbia_%281882-1918%29.svg",
+    "flagNote": "Bandeira estatal do reino.",
+    "religions": [
+      "orthodox"
+    ]
+  },
+  {
+    "id": "reino-da-romenia",
+    "name": "Reino da Romênia",
+    "category": "Monarquia agrária nacionalista",
+    "description": "Monarquia dos Hohenzollern-Sigmaringen: país agrário e ortodoxo, liberalismo oligárquico, unificação da Grande Romênia em 1918, protecionismo industrial, antissemitismo, reforma agrária e deriva autoritária nos anos 1930.",
+    "flagPath": "/countries/flags/reino-da-romenia.png",
+    "historical": true,
+    "period": "1881–1947",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg",
+    "flagNote": "Tricolor usado pelo reino.",
+    "religions": [
+      "orthodox"
+    ]
+  },
+  {
+    "id": "belgica-de-alberto-i",
+    "name": "Bélgica de Alberto I",
+    "category": "Monarquia constitucional liberal-católica",
+    "description": "Monarquia constitucional industrial sob o rei Alberto I: neutralidade violada em 1914 e resistência à ocupação, sufrágio masculino universal, forte peso católico e dos pilares sociais, questão linguística e domínio colonial no Congo.",
+    "flagPath": "/countries/flags/belgica-de-alberto-i.png",
+    "historical": true,
+    "period": "1909–1934",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
+    "flagNote": "Tricolor belga, em uso desde 1831.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "china-de-chiang-kai-shek",
+    "name": "China de Chiang Kai-shek",
+    "category": "República de partido único nacionalista",
+    "description": "República governada pelo Kuomintang no continente: tutela de partido único, nacionalismo e os Três Princípios do Povo, Movimento Vida Nova, repressão aos comunistas, guerra contra o Japão e guerra civil até 1949.",
+    "flagPath": "/countries/flags/china-de-chiang-kai-shek.png",
+    "historical": true,
+    "period": "1928–1949",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_China.svg",
+    "flagNote": "Bandeira da República da China.",
+    "religions": []
+  },
+  {
+    "id": "segunda-republica-polonesa",
+    "name": "Segunda República Polonesa",
+    "category": "República nacionalista autoritária",
+    "description": "Polônia restaurada entre guerras: começo parlamentar e, após o golpe de Piłsudski em 1926, regime autoritário da Sanacja, nacionalismo, peso católico, indústria estatal, minorias sob pressão e defesa contra vizinhos poderosos.",
+    "flagPath": "/countries/flags/segunda-republica-polonesa.png",
+    "historical": true,
+    "period": "1918–1939",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland_%281928%E2%80%931980%29.svg",
+    "flagNote": "Bandeira polonesa de 1928.",
+    "religions": [
+      "catholic"
+    ]
   }
 ]

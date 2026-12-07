@@ -10784,5 +10784,33 @@
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_James_Fox_by_Karl_Anton_Hickel.jpg",
     "imageNote": "Retrato de Charles James Fox via Wikipédia/Wikimedia Commons.",
     "religions": []
+  },
+  {
+    "id": "georges-clemenceau",
+    "name": "Georges Clemenceau",
+    "role": "Premiê francês na 1ª Guerra",
+    "category": "politico",
+    "lifespan": "1841–1929",
+    "description": "Republicano radical, anticlerical e defensor de Dreyfus, chefiou o governo francês na reta final da Primeira Guerra, reprimiu greves e derrotismo e exigiu garantias duras contra a Alemanha em Versalhes.",
+    "imagePath": "/personalities/portraits/georges-clemenceau.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Georges_Clemenceau_par_Nadar.jpg",
+    "imageNote": "Retrato de Georges Clemenceau via Wikipédia/Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "alberto-i-da-belgica",
+    "name": "Alberto I da Bélgica",
+    "role": "3º Rei dos Belgas",
+    "category": "politico",
+    "lifespan": "1875–1934",
+    "description": "Rei dos belgas de 1909 a 1934, comandou o exército contra a invasão alemã na Primeira Guerra, defendeu a neutralidade e depois a paz moderada, apoiou o sufrágio universal masculino, a ciência e reformas no Congo.",
+    "imagePath": "/personalities/portraits/alberto-i-da-belgica.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Albert_I_of_Belgium_%28cropped%29.jpg",
+    "imageNote": "Retrato de Alberto I da Bélgica via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
   }
 ]
