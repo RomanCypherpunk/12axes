@@ -3823,5 +3823,107 @@
       "moral": 12.7,
       "tecnologia": 53.7
     }
+  },
+  {
+    "partyId": "ukip",
+    "vector": {
+      "estrutura": 36.6,
+      "representacao": 84.4,
+      "poder": 39.1,
+      "imigracao": 81.9,
+      "diplomacia": 56.7,
+      "intervencao": 48.0,
+      "economia": 26.3,
+      "controle": 26.3,
+      "comercio": 34.6,
+      "religiao": 43.0,
+      "moral": 25.9,
+      "tecnologia": 51.3
+    }
+  },
+  {
+    "partyId": "whigs",
+    "vector": {
+      "estrutura": 41.6,
+      "representacao": 56.2,
+      "poder": 53.5,
+      "imigracao": 57.0,
+      "diplomacia": 63.3,
+      "intervencao": 18.4,
+      "economia": 19.5,
+      "controle": 24.1,
+      "comercio": 22.0,
+      "religiao": 20.2,
+      "moral": 12.7,
+      "tecnologia": 61.0
+    }
+  },
+  {
+    "partyId": "restore-britain",
+    "vector": {
+      "estrutura": 28.2,
+      "representacao": 76.0,
+      "poder": 42.7,
+      "imigracao": 95.0,
+      "diplomacia": 65.7,
+      "intervencao": 39.6,
+      "economia": 22.8,
+      "controle": 21.6,
+      "comercio": 53.6,
+      "religiao": 18.0,
+      "moral": 16.4,
+      "tecnologia": 57.3
+    }
+  },
+  {
+    "partyId": "your-party",
+    "vector": {
+      "estrutura": 56.7,
+      "representacao": 93.4,
+      "poder": 25.2,
+      "imigracao": 13.7,
+      "diplomacia": 10.4,
+      "intervencao": 72.5,
+      "economia": 94.8,
+      "controle": 88.6,
+      "comercio": 70.3,
+      "religiao": 61.6,
+      "moral": 78.0,
+      "tecnologia": 35.7
+    }
+  },
+  {
+    "partyId": "british-national-party",
+    "vector": {
+      "estrutura": 25.1,
+      "representacao": 63.3,
+      "poder": 50.6,
+      "imigracao": 96.1,
+      "diplomacia": 68.0,
+      "intervencao": 55.0,
+      "economia": 62.4,
+      "controle": 72.2,
+      "comercio": 93.6,
+      "religiao": 27.6,
+      "moral": 9.2,
+      "tecnologia": 34.7
+    }
+  },
+  {
+    "partyId": "partido-comunista-da-gra-bretanha",
+    "vector": {
+      "estrutura": 32.8,
+      "representacao": 70.0,
+      "poder": 44.7,
+      "imigracao": 21.6,
+      "diplomacia": 29.1,
+      "intervencao": 73.5,
+      "economia": 94.9,
+      "controle": 91.3,
+      "comercio": 75.3,
+      "religiao": 88.9,
+      "moral": 66.0,
+      "tecnologia": 71.4
+    }
   }
 ]

@@ -5485,5 +5485,36 @@
       "buddhism",
       "other"
     ]
+  },
+  {
+    "id": "grande-manchester",
+    "name": "Grande Manchester (Reino Unido)",
+    "category": "Região metropolitana pós-industrial",
+    "description": "Berço da Revolução Industrial e hoje polo de serviços, mídia e universidades, a região tem autoridade combinada com prefeito eleito, forte tradição trabalhista e sindical, diversidade migrante e transporte público retomado ao controle local.",
+    "flagPath": "/countries/flags/grande-manchester.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "flagKind": null,
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Unofficial_County_Flag_of_Greater_Manchester.svg",
+    "flagNote": "Bandeira do condado (não oficial), usada como referência visual.",
+    "religions": []
+  },
+  {
+    "id": "hong-kong-britanico",
+    "name": "Hong Kong Britânico",
+    "category": "Colônia de livre mercado",
+    "description": "Colônia britânica governada por um governador nomeado por Londres: porto franco, impostos baixos, estado de direito inglês e serviço civil forte, sem sufrágio pleno até o fim, devolvida à China em 1997.",
+    "flagPath": "/countries/flags/hong-kong-britanico.png",
+    "historical": true,
+    "period": "1841–1997",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong_(1959%E2%80%931997).svg",
+    "flagNote": "Bandeira colonial de 1959 a 1997.",
+    "religions": []
   }
 ]

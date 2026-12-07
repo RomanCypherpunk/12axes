@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T09:26:11Z",
+  "lastUpdated": "2026-12-07",
   "personality": {
     "totalProfiles": 759,
     "pending": [],
@@ -1089,7 +1089,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 348,
+    "totalProfiles": 350,
     "pending": [],
     "done": [
       "brasil",
@@ -1439,12 +1439,14 @@
       "califado-de-cordoba",
       "reino-do-afeganistao",
       "republica-social-italiana",
-      "japao-kamakura"
+      "japao-kamakura",
+      "grande-manchester",
+      "hong-kong-britanico"
     ]
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 225,
+    "totalProfiles": 231,
     "pending": [],
     "done": [
       "nsdap",
@@ -1671,7 +1673,13 @@
       "sanseito",
       "fuerza-popular",
       "cambio-90",
-      "udi"
+      "udi",
+      "ukip",
+      "whigs",
+      "restore-britain",
+      "your-party",
+      "british-national-party",
+      "partido-comunista-da-gra-bretanha"
     ]
   }
 }

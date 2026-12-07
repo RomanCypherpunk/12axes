@@ -5914,5 +5914,39 @@
       "moral": 15.9,
       "tecnologia": 21.6
     }
+  },
+  {
+    "countryId": "grande-manchester",
+    "vector": {
+      "estrutura": 72.1,
+      "representacao": 88.7,
+      "poder": 45.4,
+      "imigracao": 23.2,
+      "diplomacia": 31.4,
+      "intervencao": 51.6,
+      "economia": 72.9,
+      "controle": 66.9,
+      "comercio": 38.8,
+      "religiao": 65.2,
+      "moral": 78.0,
+      "tecnologia": 58.5
+    }
+  },
+  {
+    "countryId": "hong-kong-britanico",
+    "vector": {
+      "estrutura": 23.8,
+      "representacao": 26.4,
+      "poder": 79.7,
+      "imigracao": 34.6,
+      "diplomacia": 50.2,
+      "intervencao": 34.2,
+      "economia": 25.1,
+      "controle": 19.2,
+      "comercio": 3.6,
+      "religiao": 60.0,
+      "moral": 27.0,
+      "tecnologia": 72.4
+    }
   }
 ]

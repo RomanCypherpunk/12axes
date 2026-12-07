@@ -3379,5 +3379,99 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "ukip",
+    "name": "Partido da Independência do Reino Unido (UKIP)",
+    "category": "Partido",
+    "description": "Partido eurocético britânico que, sob Nigel Farage, pressionou pelo referendo do Brexit: saída da União Europeia, controle da imigração, soberania parlamentar, impostos baixos, referendos populares e retórica contra a elite política.",
+    "logoPath": "/parties/logos/ukip.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_UKIP.svg",
+    "logoNote": "Símbolo de Partido da Independência do Reino Unido (UKIP) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "reino-unido",
+    "historical": true,
+    "period": "1993–2018",
+    "religions": []
+  },
+  {
+    "id": "whigs",
+    "name": "Whigs",
+    "category": "Partido",
+    "description": "Facção e depois partido britânico que defendia a supremacia do Parlamento sobre a Coroa, a sucessão protestante, os interesses comerciais, a tolerância aos dissidentes e, no século XIX, a reforma eleitoral e a abolição da escravidão.",
+    "logoPath": "/parties/logos/whigs.png",
+    "logoSourceName": "Modern Whig Institute",
+    "logoSourceUrl": "https://images.squarespace-cdn.com/content/v1/5f4af70fd276113482f4a97a/1599334889463-6UVO0CJ3ZPVPPJ85TGQL/MWI+Primary+Logo+Blue+Buff.png",
+    "logoNote": "Emblema moderno nas cores whig (azul e camurça), usado como referência visual; os Whigs históricos não tinham logo.",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
+    "historical": true,
+    "period": "1678–1859",
+    "religions": [
+      "protestant"
+    ]
+  },
+  {
+    "id": "restore-britain",
+    "name": "Restore Britain",
+    "category": "Partido",
+    "description": "Partido britânico lançado por Rupert Lowe em 2026, à direita do Reform UK: deportação em massa de imigrantes ilegais, fim do asilo, saída da Convenção Europeia de Direitos Humanos, cortes de impostos e Estado menor.",
+    "logoPath": "/parties/logos/restore-britain.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Restore_Britain_logo.svg",
+    "logoNote": "Símbolo de Restore Britain via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "reino-unido",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
+  },
+  {
+    "id": "your-party",
+    "name": "Your Party",
+    "category": "Partido",
+    "description": "Partido britânico de esquerda fundado em 2025 por Jeremy Corbyn e Zarah Sultana: socialismo, redistribuição de riqueza, propriedade pública, serviços universais, direitos dos trabalhadores, solidariedade à Palestina e oposição à militarização.",
+    "logoPath": "/parties/logos/your-party.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Your_Party_logo.svg",
+    "logoNote": "Símbolo de Your Party via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "reino-unido",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "british-national-party",
+    "name": "Partido Nacional Britânico (BNP)",
+    "category": "Partido",
+    "description": "Partido britânico de extrema direita e nacionalismo étnico: fim da imigração e repatriação, hostilidade ao Islã e ao multiculturalismo, saída da União Europeia, protecionismo econômico, pena de morte e defesa de serviços para britânicos nativos.",
+    "logoPath": "/parties/logos/british-national-party.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:British_National_Party.svg",
+    "logoNote": "Símbolo de Partido Nacional Britânico (BNP) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "reino-unido",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
+  },
+  {
+    "id": "partido-comunista-da-gra-bretanha",
+    "name": "Partido Comunista da Grã-Bretanha",
+    "category": "Partido",
+    "description": "Principal partido comunista britânico, ligado ao Comintern e à União Soviética por décadas: socialismo marxista-leninista, nacionalização, força nos sindicatos, antifascismo, anticolonialismo e, a partir dos anos 1950, um caminho parlamentar ao socialismo.",
+    "logoPath": "/parties/logos/partido-comunista-da-gra-bretanha.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Recreation_of_the_CPGB_logo.svg",
+    "logoNote": "Símbolo de Partido Comunista da Grã-Bretanha via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "reino-unido",
+    "historical": true,
+    "period": "1920–1991",
+    "religions": []
   }
 ]
