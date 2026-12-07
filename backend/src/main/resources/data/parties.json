@@ -3617,5 +3617,81 @@
     "religions": [
       "shia"
     ]
+  },
+  {
+    "id": "pdi-p",
+    "name": "Partido Democrático Indonésio de Luta (PDI-P)",
+    "category": "Partido",
+    "description": "Partido nacionalista secular liderado por Megawati Sukarnoputri desde sua fundação em 1999; herdeiro do sukarnismo, defende a Pancasila, o pluralismo religioso, o nacionalismo econômico e a atenção aos pobres.",
+    "logoPath": "/parties/logos/pdi-p.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:PDI_Perjuangan.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "gerindra",
+    "name": "Gerindra",
+    "category": "Partido",
+    "description": "Partido fundado em 2008 como veículo de Prabowo Subianto; combina nacionalismo, Estado forte, autossuficiência e proteção a camponeses, e lidera desde 2024 uma ampla coalizão de governo.",
+    "logoPath": "/parties/logos/gerindra.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Partai_Gerakan_Indonesia_Raya_Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "golkar-nova-ordem",
+    "name": "Golkar (Nova Ordem)",
+    "category": "Partido",
+    "description": "Organização de grupos funcionais que serviu de máquina eleitoral de Suharto; ligada a militares e burocratas, venceu eleições controladas sustentando desenvolvimento econômico, estabilidade, anticomunismo e a Pancasila como ideologia única.",
+    "logoPath": "/parties/logos/golkar-nova-ordem.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Golkar.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia-de-suharto",
+    "historical": true,
+    "period": "1964–1998",
+    "religions": [
+      "sunni"
+    ]
+  },
+  {
+    "id": "partido-comunista-da-indonesia",
+    "name": "Partido Comunista da Indonésia (PKI)",
+    "category": "Partido",
+    "description": "Um dos maiores partidos comunistas fora do bloco socialista, apoiou Sukarno e a reforma agrária com ampla base camponesa e sindical, até ser aniquilado nos massacres de 1965 e 1966 e proibido.",
+    "logoPath": "/parties/logos/partido-comunista-da-indonesia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Communist_Party_of_Indonesia.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia",
+    "historical": true,
+    "period": "1920–1966",
+    "religions": []
+  },
+  {
+    "id": "nahdlatul-ulama",
+    "name": "Nahdlatul Ulama (NU)",
+    "category": "Movimento",
+    "description": "Maior organização muçulmana do mundo, fundada em 1926 por ulemás tradicionalistas; mantém escolas e obras sociais, defende o islã sunita de raízes locais, aceita a Pancasila e se opõe ao salafismo e ao extremismo.",
+    "logoPath": "/parties/logos/nahdlatul-ulama.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Nahdlatul_Ulama_Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "indonesia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ]
   }
 ]

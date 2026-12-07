@@ -13615,5 +13615,56 @@
       "moral": 22.7,
       "tecnologia": 49.7
     }
+  },
+  {
+    "personalityId": "prabowo-subianto",
+    "vector": {
+      "estrutura": 21.6,
+      "representacao": 59.8,
+      "poder": 80.3,
+      "imigracao": 60.9,
+      "diplomacia": 49.0,
+      "intervencao": 55.6,
+      "economia": 68.1,
+      "controle": 79.9,
+      "comercio": 63.5,
+      "religiao": 28.0,
+      "moral": 25.9,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "personalityId": "mohammad-hatta",
+    "vector": {
+      "estrutura": 56.5,
+      "representacao": 86.0,
+      "poder": 51.8,
+      "imigracao": 42.2,
+      "diplomacia": 19.5,
+      "intervencao": 69.4,
+      "economia": 77.4,
+      "controle": 71.3,
+      "comercio": 61.1,
+      "religiao": 29.0,
+      "moral": 22.5,
+      "tecnologia": 49.0
+    }
+  },
+  {
+    "personalityId": "joko-widodo",
+    "vector": {
+      "estrutura": 26.3,
+      "representacao": 69.3,
+      "poder": 81.5,
+      "imigracao": 52.7,
+      "diplomacia": 36.1,
+      "intervencao": 57.7,
+      "economia": 53.8,
+      "controle": 62.2,
+      "comercio": 54.1,
+      "religiao": 27.0,
+      "moral": 27.3,
+      "tecnologia": 57.1
+    }
   }
 ]
