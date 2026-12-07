@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T19:57:26Z",
+  "lastUpdated": "2026-12-07T20:09:17Z",
   "personality": {
     "totalProfiles": 838,
     "pending": [],
@@ -849,7 +849,7 @@
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 312,
+    "totalProfiles": 313,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1164,7 +1164,8 @@
       "capitalismo-de-estado",
       "modernismo-reacionario",
       "extropianismo",
-      "distributismo-de-livre-mercado"
+      "distributismo-de-livre-mercado",
+      "tecnolibertarianismo"
     ]
   },
   "country": {
