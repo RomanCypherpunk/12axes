@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T00:18:24Z",
+  "lastUpdated": "2026-12-07T00:41:01Z",
   "personality": {
     "totalProfiles": 759,
     "pending": [],
@@ -770,7 +770,7 @@
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 307,
+    "totalProfiles": 312,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1080,7 +1080,12 @@
       "nazismo-esoterico",
       "nacionalismo-franquista",
       "nacionalismo-salazarista",
-      "fascismo-japones"
+      "fascismo-japones",
+      "socialismo-de-guilda",
+      "capitalismo-de-estado",
+      "modernismo-reacionario",
+      "extropianismo",
+      "distributismo-de-livre-mercado"
     ]
   },
   "country": {

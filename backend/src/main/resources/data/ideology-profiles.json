@@ -5217,5 +5217,90 @@
       "moral": 13.6,
       "tecnologia": 75.0
     }
+  },
+  {
+    "ideologyId": "socialismo-de-guilda",
+    "vector": {
+      "estrutura": 72.7,
+      "representacao": 93.4,
+      "poder": 29.5,
+      "imigracao": 23.2,
+      "diplomacia": 20.0,
+      "intervencao": 67.7,
+      "economia": 83.7,
+      "controle": 73.5,
+      "comercio": 69.6,
+      "religiao": 68.8,
+      "moral": 68.5,
+      "tecnologia": 29.8
+    }
+  },
+  {
+    "ideologyId": "capitalismo-de-estado",
+    "vector": {
+      "estrutura": 22.6,
+      "representacao": 25.7,
+      "poder": 78.3,
+      "imigracao": 71.5,
+      "diplomacia": 71.6,
+      "intervencao": 36.0,
+      "economia": 51.4,
+      "controle": 81.3,
+      "comercio": 64.9,
+      "religiao": 68.1,
+      "moral": 34.7,
+      "tecnologia": 77.3
+    }
+  },
+  {
+    "ideologyId": "modernismo-reacionario",
+    "vector": {
+      "estrutura": 20.2,
+      "representacao": 10.2,
+      "poder": 74.8,
+      "imigracao": 78.5,
+      "diplomacia": 94.0,
+      "intervencao": 15.7,
+      "economia": 57.9,
+      "controle": 81.9,
+      "comercio": 83.0,
+      "religiao": 67.2,
+      "moral": 23.6,
+      "tecnologia": 82.1
+    }
+  },
+  {
+    "ideologyId": "extropianismo",
+    "vector": {
+      "estrutura": 75.0,
+      "representacao": 77.4,
+      "poder": 14.2,
+      "imigracao": 19.1,
+      "diplomacia": 26.4,
+      "intervencao": 69.9,
+      "economia": 24.8,
+      "controle": 21.3,
+      "comercio": 18.1,
+      "religiao": 86.0,
+      "moral": 66.2,
+      "tecnologia": 90.0
+    }
+  },
+  {
+    "ideologyId": "distributismo-de-livre-mercado",
+    "vector": {
+      "estrutura": 78.2,
+      "representacao": 77.2,
+      "poder": 35.5,
+      "imigracao": 51.0,
+      "diplomacia": 29.3,
+      "intervencao": 63.5,
+      "economia": 25.1,
+      "controle": 21.6,
+      "comercio": 26.2,
+      "religiao": 30.5,
+      "moral": 19.4,
+      "tecnologia": 30.1
+    }
   }
 ]

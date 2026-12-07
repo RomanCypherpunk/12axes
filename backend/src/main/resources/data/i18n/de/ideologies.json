@@ -2147,5 +2147,40 @@
     "description": "Showa-Etatismus: der Ultranationalismus der 1930er und 1940er Jahre um den göttlichen Kaiser und das Kokutai, mit militärischer Vormundschaft, Ende der Parteien, gelenkter Wirtschaft im Bund mit den Zaibatsu und Expansion hin zu einer asiatischen Ordnung.",
     "phrase": "Ich will ein Volk, das wie eine Familie unter dem göttlichen Kaiser vereint ist, mit dem Militär an der Spitze, gelenkter Wirtschaft und einer von Japan geführten asiatischen Ordnung.",
     "category": "Dritte Position"
+  },
+  {
+    "id": "socialismo-de-guilda",
+    "name": "Gildensozialismus",
+    "description": "Britische Strömung des frühen 20. Jahrhunderts, in der Arbeitergilden jede Industrie leiten, mit Gemeineigentum und einem begrenzten Staat, der die Verbraucher vertritt. Sie lehnt Lohnarbeit und staatliche Bürokratie ab.",
+    "phrase": "Ich will, dass jedes Gewerbe von seiner Arbeitergilde geführt wird, mit Gemeineigentum, Demokratie in der Werkstatt und einem zurückhaltenden Staat.",
+    "category": "Linke"
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "Staatskapitalismus",
+    "description": "System, in dem der Staat strategische Unternehmen besitzt oder kontrolliert und sie in einer Marktwirtschaft gewinnorientiert führt, mit Staatsfonds, öffentlichen Banken und Planung, und das Privatkapital den Zielen der Regierung unterordnet.",
+    "phrase": "Ich will einen Staat als Aktionär, der Schlüsselbranchen lenkt, am Markt um Gewinn konkurriert und das Privatkapital an den nationalen Plan bindet.",
+    "category": "Dritte Position"
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "Reaktionärer Modernismus",
+    "description": "Deutsche Strömung der Weimarer Zeit, die den Kult um Technik und Industrie mit der Ablehnung von Liberalismus, aufklärerischer Vernunft und Demokratie verband und Krieg, Nation, Hierarchie und Willen verherrlichte, so bei Jünger und Spengler.",
+    "phrase": "Ich will eine stählerne, hierarchische und kriegerische Nation, die die Maschine beherrscht, ohne sich Liberalismus, Aufklärung oder Wahlurne zu beugen.",
+    "category": "Dritte Position"
+  },
+  {
+    "id": "extropianismo",
+    "name": "Extropianismus",
+    "description": "Von Max More formulierte Richtung des Transhumanismus, die biologische Grenzen überwinden, das Leben verlängern und die Intelligenz durch Wissenschaft erweitern will, mit rationalem Optimismus, individueller Selbstbestimmung und spontaner Ordnung.",
+    "phrase": "Ich will Altern und Grenzen des Körpers durch Wissenschaft überwinden, in einer offenen Gesellschaft, in der jeder wählt, wie er sich verwandelt.",
+    "category": "Libertär"
+  },
+  {
+    "id": "distributismo-de-livre-mercado",
+    "name": "Marktwirtschaftlicher Distributismus",
+    "description": "Variante des Distributismus, die Eigentum und Kleinbetriebe mit Marktmitteln verbreiten will: Abbau von Privilegien, Subventionen und Hürden, die Monopole begünstigen, mit niedrigen Steuern, lokaler Macht und ohne staatliche Umverteilung.",
+    "phrase": "Ich will Familien, denen ihre Lebensgrundlage gehört, ohne Privilegien für Monopole, mit freiem Markt, niedrigen Steuern und lokaler Macht.",
+    "category": "Libertär"
   }
 ]

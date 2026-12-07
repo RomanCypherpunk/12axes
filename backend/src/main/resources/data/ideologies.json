@@ -3974,5 +3974,68 @@
       "buddhism",
       "other"
     ]
+  },
+  {
+    "id": "socialismo-de-guilda",
+    "name": "Socialismo de Guilda",
+    "category": "Esquerda",
+    "description": "Corrente britânica do início do século XX em que guildas de trabalhadores administram cada indústria, com propriedade social e um Estado limitado que representa os consumidores, rejeitando o salariado e a burocracia estatal.",
+    "phrase": "Quero cada ofício governado por sua guilda de trabalhadores, com propriedade social, democracia na oficina e um Estado contido.",
+    "vector": null,
+    "countryId": "reino-unido",
+    "personalityId": "bertrand-russell",
+    "religions": []
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "Capitalismo de Estado",
+    "category": "Terceira Posição",
+    "description": "Sistema em que o Estado é dono ou controlador das empresas estratégicas e as opera pelo lucro em economia de mercado, com fundos soberanos, bancos públicos e planejamento, subordinando o capital privado aos objetivos do governo.",
+    "phrase": "Quero um Estado acionista que comande os setores estratégicos, dispute o mercado pelo lucro e submeta o capital privado ao plano nacional.",
+    "vector": null,
+    "countryId": "china",
+    "personalityId": "deng-xiaoping",
+    "religions": []
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "Modernismo Reacionário",
+    "category": "Terceira Posição",
+    "description": "Corrente da Alemanha de Weimar que uniu o culto à técnica e à indústria à rejeição do liberalismo, da razão iluminista e da democracia, exaltando a guerra, a nação, a hierarquia e a vontade, como em Jünger e Spengler.",
+    "phrase": "Quero uma nação de aço, hierárquica e guerreira, que domine a máquina sem se curvar ao liberalismo, ao Iluminismo ou às urnas.",
+    "vector": null,
+    "countryId": "republica-de-weimar",
+    "personalityId": "ernst-junger",
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ]
+  },
+  {
+    "id": "extropianismo",
+    "name": "Extropianismo",
+    "category": "Libertário",
+    "description": "Vertente do transumanismo formulada por Max More que busca superar os limites biológicos, estender a vida e expandir a inteligência pela ciência, com otimismo racional, autodeterminação individual e ordem espontânea.",
+    "phrase": "Quero superar a velhice e os limites do corpo pela ciência, numa sociedade aberta em que cada um escolhe como se transformar.",
+    "vector": null,
+    "countryId": "eua-california",
+    "personalityId": "max-more",
+    "religions": []
+  },
+  {
+    "id": "distributismo-de-livre-mercado",
+    "name": "Distributismo de Livre Mercado",
+    "category": "Libertário",
+    "description": "Variante do distributismo que busca difundir a propriedade e a pequena empresa por meios de mercado: fim de privilégios, subsídios e barreiras que favorecem monopólios, impostos baixos, poder local e rejeição da redistribuição estatal.",
+    "phrase": "Quero famílias donas do próprio sustento, sem privilégios a monopólios, com mercado livre, impostos baixos e poder local.",
+    "vector": null,
+    "countryId": "suica",
+    "personalityId": "wilhelm-ropke",
+    "religions": [
+      "catholic",
+      "protestant",
+      "orthodox"
+    ]
   }
 ]

@@ -2147,5 +2147,40 @@
     "description": "Estatismo Showa: el ultranacionalismo de los años 1930 y 1940 centrado en el emperador divino y el kokutai, con tutela militar, fin de los partidos, economía dirigida aliada a los zaibatsu y expansión hacia un orden asiático.",
     "phrase": "Quiero un pueblo unido como una familia bajo el emperador divino, con los militares al mando, una economía dirigida y un orden asiático liderado por Japón.",
     "category": "Tercera posición"
+  },
+  {
+    "id": "socialismo-de-guilda",
+    "name": "Socialismo gremial",
+    "description": "Corriente británica de inicios del siglo XX en la que gremios de trabajadores dirigen cada industria, con propiedad social y un Estado limitado que representa a los consumidores, y que rechaza el trabajo asalariado y la burocracia estatal.",
+    "phrase": "Quiero cada oficio dirigido por su gremio de trabajadores, con propiedad social, democracia en el taller y un Estado contenido.",
+    "category": "Izquierda"
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "Capitalismo de Estado",
+    "description": "Sistema en el que el Estado posee o controla empresas estratégicas y las gestiona con fines de lucro en una economía de mercado, con fondos soberanos, banca pública y planificación, subordinando el capital privado a los objetivos del gobierno.",
+    "phrase": "Quiero un Estado accionista que mande en los sectores estratégicos, compita en el mercado por ganancias y ate el capital privado al plan nacional.",
+    "category": "Tercera posición"
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "Modernismo reaccionario",
+    "description": "Corriente alemana de Weimar que unió el culto a la técnica y la industria con el rechazo del liberalismo, la razón ilustrada y la democracia, exaltando la guerra, la nación, la jerarquía y la voluntad, como en Jünger y Spengler.",
+    "phrase": "Quiero una nación de acero, jerárquica y guerrera, que domine la máquina sin doblegarse ante el liberalismo, la Ilustración ni las urnas.",
+    "category": "Tercera posición"
+  },
+  {
+    "id": "extropianismo",
+    "name": "Extropianismo",
+    "description": "Rama del transhumanismo formulada por Max More que busca superar los límites biológicos, prolongar la vida y expandir la inteligencia mediante la ciencia, con optimismo racional, autodirección individual y orden espontáneo.",
+    "phrase": "Quiero superar el envejecimiento y los límites del cuerpo con la ciencia, en una sociedad abierta donde cada persona elija cómo transformarse.",
+    "category": "Libertario"
+  },
+  {
+    "id": "distributismo-de-livre-mercado",
+    "name": "Distributismo de libre mercado",
+    "description": "Variante del distributismo que busca difundir la propiedad y la pequeña empresa por vías de mercado: acabar con privilegios, subsidios y barreras que favorecen monopolios, con impuestos bajos, poder local y sin redistribución estatal.",
+    "phrase": "Quiero familias dueñas de su sustento, sin privilegios para los monopolios, con libre mercado, impuestos bajos y poder local.",
+    "category": "Libertario"
   }
 ]

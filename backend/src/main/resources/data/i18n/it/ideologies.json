@@ -2147,5 +2147,40 @@
     "description": "Statalismo Showa: l'ultranazionalismo degli anni 1930 e 1940 incentrato sull'imperatore divino e sul kokutai, con tutela militare, fine dei partiti, economia diretta alleata agli zaibatsu ed espansione verso un ordine asiatico.",
     "phrase": "Voglio un popolo unito come una famiglia sotto l'imperatore divino, con i militari al comando, un'economia diretta e un ordine asiatico guidato dal Giappone.",
     "category": "Terza posizione"
+  },
+  {
+    "id": "socialismo-de-guilda",
+    "name": "Socialismo delle gilde",
+    "description": "Corrente britannica del primo Novecento in cui le gilde dei lavoratori gestiscono ogni industria, con proprietà sociale e uno Stato limitato che rappresenta i consumatori, rifiutando sia il lavoro salariato sia la burocrazia statale.",
+    "phrase": "Voglio ogni mestiere gestito dalla gilda dei suoi lavoratori, con proprietà sociale, democrazia in officina e uno Stato contenuto.",
+    "category": "Sinistra"
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "Capitalismo di Stato",
+    "description": "Sistema in cui lo Stato possiede o controlla imprese strategiche e le gestisce a scopo di profitto in un'economia di mercato, con fondi sovrani, banche pubbliche e pianificazione, subordinando il capitale privato agli obiettivi del governo.",
+    "phrase": "Voglio uno Stato azionista che comandi i settori strategici, competa sul mercato per il profitto e vincoli il capitale privato al piano nazionale.",
+    "category": "Terza posizione"
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "Modernismo reazionario",
+    "description": "Corrente tedesca di Weimar che unì il culto della tecnica e dell'industria al rifiuto del liberalismo, della ragione illuminista e della democrazia, esaltando guerra, nazione, gerarchia e volontà, come in Jünger e Spengler.",
+    "phrase": "Voglio una nazione d'acciaio, gerarchica e guerriera, che domini la macchina senza piegarsi al liberalismo, all'Illuminismo o alle urne.",
+    "category": "Terza posizione"
+  },
+  {
+    "id": "extropianismo",
+    "name": "Estropianismo",
+    "description": "Filone del transumanesimo formulato da Max More che mira a superare i limiti biologici, prolungare la vita ed espandere l'intelligenza con la scienza, con ottimismo razionale, autodirezione individuale e ordine spontaneo.",
+    "phrase": "Voglio superare l'invecchiamento e i limiti del corpo con la scienza, in una società aperta dove ognuno scelga come trasformarsi.",
+    "category": "Libertario"
+  },
+  {
+    "id": "distributismo-de-livre-mercado",
+    "name": "Distributismo di libero mercato",
+    "description": "Variante del distributismo che mira a diffondere la proprietà e la piccola impresa con mezzi di mercato: abolire privilegi, sussidi e barriere che favoriscono i monopoli, con tasse basse, potere locale e nessuna redistribuzione statale.",
+    "phrase": "Voglio famiglie padrone del proprio sostentamento, senza privilegi per i monopoli, con libero mercato, tasse basse e potere locale.",
+    "category": "Libertario"
   }
 ]

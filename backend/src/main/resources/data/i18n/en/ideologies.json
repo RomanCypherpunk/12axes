@@ -2153,5 +2153,40 @@
     "category": "Third Position",
     "description": "Showa statism: the ultranationalism of the 1930s and 1940s centered on the divine emperor and the kokutai, with military tutelage, the end of parties, a directed economy allied with the zaibatsu and expansion toward an Asian order.",
     "phrase": "I want a people united as a family under the divine emperor, with the military in command, a directed economy and an Asian order led by Japan."
+  },
+  {
+    "id": "socialismo-de-guilda",
+    "name": "Guild Socialism",
+    "category": "Left",
+    "description": "Early twentieth century British current in which workers' guilds run each industry, with social ownership and a limited state representing consumers, rejecting both wage labour and state bureaucracy.",
+    "phrase": "I want each trade run by its workers' guild, with social ownership, democracy in the workshop and a restrained state."
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "State Capitalism",
+    "category": "Third Position",
+    "description": "System in which the state owns or controls strategic firms and runs them for profit within a market economy, with sovereign funds, public banks and planning, subordinating private capital to government goals.",
+    "phrase": "I want a shareholder state that commands strategic sectors, competes in the market for profit and binds private capital to the national plan."
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "Reactionary Modernism",
+    "category": "Third Position",
+    "description": "Weimar German current that joined the cult of technology and industry to the rejection of liberalism, Enlightenment reason and democracy, exalting war, the nation, hierarchy and will, as in Jünger and Spengler.",
+    "phrase": "I want a nation of steel, hierarchical and warlike, that masters the machine without bowing to liberalism, the Enlightenment or the ballot."
+  },
+  {
+    "id": "extropianismo",
+    "name": "Extropianism",
+    "category": "Libertarian",
+    "description": "Strand of transhumanism formulated by Max More that seeks to overcome biological limits, extend life and expand intelligence through science, with rational optimism, individual self-direction and spontaneous order.",
+    "phrase": "I want to overcome ageing and the limits of the body through science, in an open society where each person chooses how to transform."
+  },
+  {
+    "id": "distributismo-de-livre-mercado",
+    "name": "Free-Market Distributism",
+    "category": "Libertarian",
+    "description": "Variant of distributism that seeks to spread property and small business through market means: ending privileges, subsidies and barriers that favour monopolies, with low taxes, local power and no state redistribution.",
+    "phrase": "I want families who own their livelihood, with no privileges for monopolies, a free market, low taxes and local power."
   }
 ]
