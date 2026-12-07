@@ -6101,5 +6101,39 @@
       "moral": 26.2,
       "tecnologia": 56.1
     }
+  },
+  {
+    "countryId": "ontario",
+    "vector": {
+      "estrutura": 63.2,
+      "representacao": 77.2,
+      "poder": 49.3,
+      "imigracao": 38.2,
+      "diplomacia": 40.7,
+      "intervencao": 36.3,
+      "economia": 37.6,
+      "controle": 45.7,
+      "comercio": 51.3,
+      "religiao": 56.4,
+      "moral": 52.0,
+      "tecnologia": 64.2
+    }
+  },
+  {
+    "countryId": "nova-franca",
+    "vector": {
+      "estrutura": 18.2,
+      "representacao": 7.5,
+      "poder": 87.7,
+      "imigracao": 75.4,
+      "diplomacia": 81.7,
+      "intervencao": 7.8,
+      "economia": 45.5,
+      "controle": 79.9,
+      "comercio": 86.1,
+      "religiao": 1.5,
+      "moral": 6.4,
+      "tecnologia": 39.4
+    }
   }
 ]

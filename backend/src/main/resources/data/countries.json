@@ -5665,5 +5665,34 @@
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg",
     "flagNote": "Bandeira da República Federal da Alemanha, adotada em 1949 e mantida após a reunificação.",
     "religions": []
+  },
+  {
+    "id": "nova-franca",
+    "name": "Nova França",
+    "category": "Colônia católica senhorial",
+    "description": "Colônia francesa na América do Norte até 1763, governada em nome do rei, organizada em senhorios, com Igreja católica poderosa, comércio de peles monopolista, alianças indígenas e guerras contra os britânicos.",
+    "flagPath": "/countries/flags/nova-franca.png",
+    "historical": true,
+    "period": "1534–1763",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Pavillon_royal_de_la_France.svg",
+    "flagNote": "Pavilhão real francês, usado na colônia durante o Antigo Regime.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "ontario",
+    "name": "Ontário (Canadá)",
+    "category": "Província industrial federada",
+    "description": "Província mais populosa do Canadá e centro industrial e financeiro do país, é multicultural, tem saúde pública, forte setor automotivo e é governada desde 2018 pelos conservadores progressistas de Doug Ford.",
+    "flagPath": "/countries/flags/ontario.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": []
   }
 ]

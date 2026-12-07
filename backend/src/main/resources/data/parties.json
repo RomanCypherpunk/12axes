@@ -3531,5 +3531,47 @@
     "historical": false,
     "period": "",
     "religions": []
+  },
+  {
+    "id": "partido-nacional-australia",
+    "name": "Partido Nacional da Austrália",
+    "category": "Partido",
+    "description": "Partido do interior e do agronegócio, fundado como Country Party em 1920; conservador, parceiro dos liberais na Coalizão, defende o campo, a mineração, gastos regionais e ceticismo com metas climáticas.",
+    "logoPath": "/parties/logos/partido-nacional-australia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:The%20National%20Party%20of%20Australia%20Logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "australia",
+    "historical": false,
+    "period": "",
+    "religions": ["protestant", "catholic"]
+  },
+  {
+    "id": "novo-partido-democratico-canada",
+    "name": "Novo Partido Democrático (NDP)",
+    "category": "Partido",
+    "description": "Partido social-democrata ligado aos sindicatos, sucessor da CCF desde 1961; defende saúde e remédios públicos, moradia, impostos sobre grandes fortunas, direitos indígenas, ambientalismo e política externa pacífica.",
+    "logoPath": "/parties/logos/novo-partido-democratico-canada.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Orange%20NDP%20logo%20English.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "canada",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "bloco-quebequense",
+    "name": "Bloco Quebequense (BQ)",
+    "category": "Partido",
+    "description": "Partido federal que só disputa no Quebec, fundado em 1991; defende a soberania da província, o francês, a laicidade do Estado, mais poderes provinciais, políticas social-democratas e ambientalismo.",
+    "logoPath": "/parties/logos/bloco-quebequense.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:BlocQuebecois%20Logo2015.png",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "canada",
+    "historical": false,
+    "period": "",
+    "religions": []
   }
 ]

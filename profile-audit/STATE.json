@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T15:26:03Z",
+  "lastUpdated": "2026-12-07T15:39:30Z",
   "personality": {
     "totalProfiles": 792,
     "pending": [],
@@ -1122,7 +1122,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 359,
+    "totalProfiles": 361,
     "pending": [],
     "done": [
       "brasil",
@@ -1483,12 +1483,14 @@
       "belgica-de-alberto-i",
       "china-de-chiang-kai-shek",
       "segunda-republica-polonesa",
-      "alemanha-ocidental"
+      "alemanha-ocidental",
+      "ontario",
+      "nova-franca"
     ]
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 235,
+    "totalProfiles": 238,
     "pending": [],
     "done": [
       "nsdap",
@@ -1725,7 +1727,10 @@
       "russia-do-futuro",
       "rodina",
       "partido-liberal-australia",
-      "partido-trabalhista-australia"
+      "partido-trabalhista-australia",
+      "partido-nacional-australia",
+      "bloco-quebequense",
+      "novo-partido-democratico-canada"
     ]
   }
 }

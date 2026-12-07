@@ -1408,5 +1408,23 @@
     "name": "Liberal Party of Australia",
     "category": "Party",
     "description": "The main centre-right party, founded by Robert Menzies in 1944; it defends free enterprise, lower taxes, border security and the United States alliance, and brings together liberal and conservative wings."
+  },
+  {
+    "id": "partido-nacional-australia",
+    "name": "National Party of Australia",
+    "category": "Party",
+    "description": "Party of rural Australia and agribusiness, founded as the Country Party in 1920; conservative and the Liberals’ Coalition partner, it champions farming, mining, regional spending and scepticism of climate targets."
+  },
+  {
+    "id": "novo-partido-democratico-canada",
+    "name": "New Democratic Party (NDP)",
+    "category": "Party",
+    "description": "Union-linked social democratic party, successor to the CCF since 1961; it advocates public health care and drug coverage, housing, taxes on great wealth, Indigenous rights, environmentalism and a peaceful foreign policy."
+  },
+  {
+    "id": "bloco-quebequense",
+    "name": "Bloc Québécois (BQ)",
+    "category": "Party",
+    "description": "Federal party running only in Quebec, founded in 1991; it defends the province’s sovereignty, the French language, state secularism, greater provincial powers, social-democratic policies and environmentalism."
   }
 ]
