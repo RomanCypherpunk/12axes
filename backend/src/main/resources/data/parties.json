@@ -3503,5 +3503,33 @@
     "historical": true,
     "period": "2018–2021",
     "religions": []
+  },
+  {
+    "id": "partido-trabalhista-australia",
+    "name": "Partido Trabalhista Australiano (ALP)",
+    "category": "Partido",
+    "description": "Partido mais antigo da Austrália, ligado aos sindicatos; de centro-esquerda, defende saúde pública, direitos trabalhistas, transição energética e economia de mercado aberta, mantendo a aliança com os Estados Unidos.",
+    "logoPath": "/parties/logos/partido-trabalhista-australia.png",
+    "logoSourceName": "Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:ALP_logo_2017.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "australia",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "partido-liberal-australia",
+    "name": "Partido Liberal da Austrália",
+    "category": "Partido",
+    "description": "Principal partido de centro-direita, fundado por Robert Menzies em 1944; defende livre iniciativa, impostos menores, segurança de fronteiras, aliança com os Estados Unidos e reúne alas liberal e conservadora.",
+    "logoPath": "/parties/logos/partido-liberal-australia.png",
+    "logoSourceName": "Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Liberal_Party_of_Australia_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "australia",
+    "historical": false,
+    "period": "",
+    "religions": []
   }
 ]

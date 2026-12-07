@@ -3959,5 +3959,39 @@
       "moral": 10.0,
       "tecnologia": 57.1
     }
+  },
+  {
+    "partyId": "partido-liberal-australia",
+    "vector": {
+      "estrutura": 46.9,
+      "representacao": 79.9,
+      "poder": 53.5,
+      "imigracao": 51.3,
+      "diplomacia": 58.5,
+      "intervencao": 19.6,
+      "economia": 27.5,
+      "controle": 33.5,
+      "comercio": 23.9,
+      "religiao": 45.7,
+      "moral": 40.0,
+      "tecnologia": 63.5
+    }
+  },
+  {
+    "partyId": "partido-trabalhista-australia",
+    "vector": {
+      "estrutura": 36.2,
+      "representacao": 80.0,
+      "poder": 60.1,
+      "imigracao": 35.1,
+      "diplomacia": 38.3,
+      "intervencao": 32.7,
+      "economia": 62.6,
+      "controle": 63.5,
+      "comercio": 33.7,
+      "religiao": 61.6,
+      "moral": 72.1,
+      "tecnologia": 60.9
+    }
   }
 ]

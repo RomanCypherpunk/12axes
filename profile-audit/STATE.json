@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T14:44:48Z",
+  "lastUpdated": "2026-12-07T15:26:03Z",
   "personality": {
-    "totalProfiles": 786,
+    "totalProfiles": 792,
     "pending": [],
     "done": [
       "lenin",
@@ -790,7 +790,13 @@
       "john-curtin",
       "peter-dutton",
       "peter-singer",
-      "pierre-trudeau"
+      "pierre-trudeau",
+      "tommy-douglas",
+      "maxime-bernier",
+      "helmut-schmidt",
+      "gustav-stresemann",
+      "stephen-harper",
+      "rene-levesque"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1482,7 +1488,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 233,
+    "totalProfiles": 235,
     "pending": [],
     "done": [
       "nsdap",
@@ -1717,7 +1723,9 @@
       "british-national-party",
       "partido-comunista-da-gra-bretanha",
       "russia-do-futuro",
-      "rodina"
+      "rodina",
+      "partido-liberal-australia",
+      "partido-trabalhista-australia"
     ]
   }
 }
