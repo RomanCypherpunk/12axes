@@ -9,7 +9,8 @@ const run = promisify(execFile);
 const STRIP_TYPES = '--experimental-strip-types';
 
 // Catalogue pages are generated HTML, so Vite's SPA fallback cannot render them.
-export function catalogueDevPlugin(): Plugin {
+// `only` limita os perfis gerados (as listas continuam completas); o teste de navegação não precisa de todos.
+export function catalogueDevPlugin({ only }: { only?: string[] } = {}): Plugin {
   return {
     name: 'catalogue-pages-dev',
     apply: 'serve',
@@ -40,7 +41,7 @@ export function catalogueDevPlugin(): Plugin {
         try {
           const locale = /^\/(en|es|de|it|ru|fr)(?:\/|$)/.exec(path)?.[1] ?? 'pt';
           if (!generations.has(locale)) {
-            generations.set(locale, run(process.execPath, [STRIP_TYPES, join(scripts, 'generate-pages.mjs'), '--catalogue-only', `--locales=${locale}`]));
+            generations.set(locale, run(process.execPath, [STRIP_TYPES, join(scripts, 'generate-pages.mjs'), '--catalogue-only', `--locales=${locale}`, ...(only ? [`--only=${only.join(',')}`] : [])]));
           }
           await generations.get(locale);
           const file = stylesheet || treeData || path.endsWith('.html') ? path : `${path}.html`;

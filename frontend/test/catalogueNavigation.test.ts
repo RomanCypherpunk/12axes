@@ -21,14 +21,14 @@ describe('local catalogue navigation', () => {
     server = await createServer({
       configFile: false,
       root: fileURLToPath(new URL('..', import.meta.url)),
-      plugins: [catalogueDevPlugin()],
+      // Só o perfil que os testes abrem: gerar todos levava mais de um minuto, e o build já gera o catálogo inteiro.
+      plugins: [catalogueDevPlugin({ only: ['donald-trump'] })],
       server: { host: '127.0.0.1', port: 0 }
     });
     await server.listen();
     base = server.resolvedUrls!.local[0];
 
-    // A cold cache generates every catalogue page; allow extra time on CI runners. Since the wiki pages are rendered with the
-    // results components (about 1,400 profiles x 7 languages), a full generation takes a few minutes.
+    // The first request of each language generates its lists; allow extra time on CI runners.
     expect(await warmUp(`${base}ideologies`)).toBe(200);
     // The English pages are generated separately; warming them here keeps the first test below from paying for a cold start.
     expect(await warmUp(`${base}en/ideologies`)).toBe(200);

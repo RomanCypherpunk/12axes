@@ -5,6 +5,8 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { availableParallelism } from 'node:os';
+import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
 import { IDEOLOGIES_CSS } from './ideologies-index.mjs';
 import { SITE_HEADER_CSS } from './site-header.mjs';
 import { writeTreeData } from './tree-data.mjs';
@@ -24,6 +26,10 @@ import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
+
+// O React só é carregado depois daqui (import dinâmico do servidor da wiki). Em modo de desenvolvimento a renderização
+// fica bem mais lenta e o HTML sai igual; atribuição direta porque o vitest repassa NODE_ENV=test para este processo.
+process.env.NODE_ENV = 'production';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -184,6 +190,10 @@ const ALL_LOCALES = ['pt', 'en', 'es', 'de', 'it', 'ru', 'fr'];
 // `--locales=pt,en` gera só esses idiomas (o servidor de desenvolvimento pede só o que a página aberta usa).
 const LOCALES_ARG = process.argv.find((arg) => arg.startsWith('--locales='));
 const LOCALES = LOCALES_ARG ? ALL_LOCALES.filter((l) => LOCALES_ARG.slice(10).split(',').includes(l)) : ALL_LOCALES;
+// `--only=id,id` gera só esses perfis (as listas continuam completas); usado pelo teste de navegação.
+const ONLY_ARG = process.argv.find((arg) => arg.startsWith('--only='));
+const ONLY = ONLY_ARG ? new Set(ONLY_ARG.slice(7).split(',')) : null;
+const wanted = (list) => (ONLY ? list.filter((item) => ONLY.has(item.id)) : list);
 
 function groupBy(list, keyFn) {
   const map = new Map();
@@ -542,11 +552,9 @@ function buildHomeVariants() {
   writeFileSync(join(DIST, 'fr.html'), cdnifyShareImage(withSeoHome(homeVariant(index, 'fr', FR.home), 'fr')));
 }
 
-const allPaths = [];
+// ── Páginas de um idioma ──────────────────────────────────────────────────────
 // Personalidades: páginas montadas com os componentes da página de resultados (scripts/wiki-ssr.mjs, src/wiki).
-await buildWikiServer();
-const WIKI_ASSETS = wikiAssets(DIST, CATALOGUE_ONLY);
-for (const locale of LOCALES) {
+async function renderLocale(locale, WIKI_ASSETS) {
   const L = buildLocaleContext(locale);
   const wikiServer = await loadWikiServer(locale);
   const wikiCatalogs = wikiServer.loadCatalogs(DATA_DIR, locale);
@@ -568,42 +576,76 @@ for (const locale of LOCALES) {
     wikiIndexPage(wikiServer, wikiCatalogs, L, 'country', { ...wikiCtx, title: L.s.countriesIndexTitle(L.countries.length), description: L.s.countriesIndexDesc(L.countries.length) }),
     wikiIndexPage(wikiServer, wikiCatalogs, L, 'personality', { ...wikiCtx, title: L.s.personalitiesIndexTitle(L.personalities.length), description: L.s.personalitiesIndexDesc(L.personalities.length) }),
     wikiIndexPage(wikiServer, wikiCatalogs, L, 'party', { ...wikiCtx, title: L.s.partiesIndexTitle(L.parties.length), description: L.s.partiesIndexDesc(L.parties.length) }),
-    ...wikiCatalogs.ideologies.map((i) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'ideology', i, wikiCtx)),
-    ...wikiCatalogs.countries.map((c) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'country', c, wikiCtx)),
-    ...wikiCatalogs.personalities.map((p) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'personality', p, wikiCtx)),
-    ...wikiCatalogs.parties.map((p) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'party', p, wikiCtx))
+    ...wanted(wikiCatalogs.ideologies).map((i) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'ideology', i, wikiCtx)),
+    ...wanted(wikiCatalogs.countries).map((c) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'country', c, wikiCtx)),
+    ...wanted(wikiCatalogs.personalities).map((p) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'personality', p, wikiCtx)),
+    ...wanted(wikiCatalogs.parties).map((p) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'party', p, wikiCtx))
   ];
-  for (const page of pages) allPaths.push(writePage(L.s.prefix, page));
+  return pages.map((page) => writePage(L.s.prefix, page));
 }
 
-if (!CATALOGUE_ONLY) buildHomeVariants();
-
-writeFileSync(join(DIST, 'ideologies.css'), IDEOLOGIES_CSS + SITE_HEADER_CSS);
-writeFileSync(join(DIST, 'personalities.css'), PERSONALITIES_CSS + SITE_HEADER_CSS);
-writeFileSync(join(DIST, 'wiki-shell.css'), WIKI_SHELL_CSS);
-writeFileSync(join(DIST, 'profile.css'), PROFILE_CSS + COUNTRY_PAGE_CSS + PARTY_PAGE_CSS + SITE_HEADER_CSS);
-writeFileSync(join(DIST, 'countries.css'), COUNTRIES_CSS + SITE_HEADER_CSS);
-writeFileSync(join(DIST, 'parties.css'), PARTIES_CSS + SITE_HEADER_CSS);
-writeFileSync(join(DIST, 'books.css'), BOOKS_CSS + SITE_HEADER_CSS);
-writeFileSync(join(DIST, 'policy.css'), POLICY_CSS + SITE_HEADER_CSS);
-
-// Dados prontos da visualização em teia (/tree/*): similaridade, layout e vizinhos calculados aqui, não no navegador.
-const treeFiles = writeTreeData(DATA_DIR, DIST);
-
-const booksPtPath = join(DIST, 'books.html');
-if (existsSync(booksPtPath)) {
-  writeFileSync(join(DIST, 'livros.html'), readFileSync(booksPtPath, 'utf8'));
+/** Um idioma numa thread própria (este mesmo arquivo, que lá só renderiza o idioma pedido). */
+function renderInWorker(locale, assets) {
+  return new Promise((done, fail) => {
+    const worker = new Worker(new URL(import.meta.url), { argv: process.argv.slice(2), workerData: { locale, assets } });
+    worker.once('message', done);
+    worker.once('error', fail);
+    worker.once('exit', (code) => code !== 0 && fail(new Error(`generate-pages: o idioma ${locale} saiu com código ${code}`)));
+  });
 }
 
-const today = new Date().toISOString().slice(0, 10);
-const sitemapUrls = ['/', '/en', '/es', '/de', '/it', '/ru', '/fr', ...allPaths]
-  .map((p) => `  <url><loc>${SITE}${p}</loc><lastmod>${today}</lastmod></url>`)
-  .join('\n');
-writeFileSync(
-  join(DIST, 'sitemap.xml'),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls}\n</urlset>\n`
-);
+/** Caminhos de todas as páginas escritas, na ordem de LOCALES (é a ordem do sitemap). */
+async function renderAll(assets) {
+  if (LOCALES.length === 1) return renderLocale(LOCALES[0], assets);
+  const results = new Array(LOCALES.length);
+  let next = 0;
+  const drain = async () => {
+    while (next < LOCALES.length) {
+      const i = next++;
+      results[i] = await renderInWorker(LOCALES[i], assets);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(availableParallelism(), LOCALES.length) }, drain));
+  return results.flat();
+}
 
-writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+async function main() {
+  // O pacote do servidor é escrito uma vez, antes das threads que o importam.
+  await buildWikiServer();
+  const allPaths = await renderAll(wikiAssets(DIST, CATALOGUE_ONLY));
 
-console.log(`Geradas ${allPaths.length} páginas (${LOCALES.join(', ')}) + sitemap.xml + robots.txt + ideologies.css + personalities.css + profile.css + countries.css + parties.css + books.css + ${treeFiles} arquivos de tree-data em dist/`);
+  if (!CATALOGUE_ONLY) buildHomeVariants();
+
+  writeFileSync(join(DIST, 'ideologies.css'), IDEOLOGIES_CSS + SITE_HEADER_CSS);
+  writeFileSync(join(DIST, 'personalities.css'), PERSONALITIES_CSS + SITE_HEADER_CSS);
+  writeFileSync(join(DIST, 'wiki-shell.css'), WIKI_SHELL_CSS);
+  writeFileSync(join(DIST, 'profile.css'), PROFILE_CSS + COUNTRY_PAGE_CSS + PARTY_PAGE_CSS + SITE_HEADER_CSS);
+  writeFileSync(join(DIST, 'countries.css'), COUNTRIES_CSS + SITE_HEADER_CSS);
+  writeFileSync(join(DIST, 'parties.css'), PARTIES_CSS + SITE_HEADER_CSS);
+  writeFileSync(join(DIST, 'books.css'), BOOKS_CSS + SITE_HEADER_CSS);
+  writeFileSync(join(DIST, 'policy.css'), POLICY_CSS + SITE_HEADER_CSS);
+
+  // Dados prontos da visualização em teia (/tree/*): similaridade, layout e vizinhos calculados aqui, não no navegador.
+  const treeFiles = writeTreeData(DATA_DIR, DIST);
+
+  const booksPtPath = join(DIST, 'books.html');
+  if (existsSync(booksPtPath)) {
+    writeFileSync(join(DIST, 'livros.html'), readFileSync(booksPtPath, 'utf8'));
+  }
+
+  const today = new Date().toISOString().slice(0, 10);
+  const sitemapUrls = ['/', '/en', '/es', '/de', '/it', '/ru', '/fr', ...allPaths]
+    .map((p) => `  <url><loc>${SITE}${p}</loc><lastmod>${today}</lastmod></url>`)
+    .join('\n');
+  writeFileSync(
+    join(DIST, 'sitemap.xml'),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls}\n</urlset>\n`
+  );
+
+  writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
+  console.log(`Geradas ${allPaths.length} páginas (${LOCALES.join(', ')}) + sitemap.xml + robots.txt + ideologies.css + personalities.css + profile.css + countries.css + parties.css + books.css + ${treeFiles} arquivos de tree-data em dist/`);
+}
+
+if (isMainThread) await main();
+else parentPort.postMessage(await renderLocale(workerData.locale, workerData.assets));
