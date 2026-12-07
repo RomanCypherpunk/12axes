@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-05T15:24:25Z",
+  "lastUpdated": "2026-12-07T00:18:24Z",
   "personality": {
-    "totalProfiles": 756,
+    "totalProfiles": 759,
     "pending": [],
     "done": [
       "lenin",
@@ -760,14 +760,17 @@
       "viktor-yanukovych",
       "grzegorz-braun",
       "jozef-tiso",
-      "ante-pavelic"
+      "ante-pavelic",
+      "kita-ikki",
+      "hideki-tojo",
+      "yukio-mishima"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 306,
+    "totalProfiles": 307,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1076,11 +1079,12 @@
       "anarquismo-individualista",
       "nazismo-esoterico",
       "nacionalismo-franquista",
-      "nacionalismo-salazarista"
+      "nacionalismo-salazarista",
+      "fascismo-japones"
     ]
   },
   "country": {
-    "totalProfiles": 347,
+    "totalProfiles": 348,
     "pending": [],
     "done": [
       "brasil",
@@ -1429,12 +1433,13 @@
       "imperio-safavida",
       "califado-de-cordoba",
       "reino-do-afeganistao",
-      "republica-social-italiana"
+      "republica-social-italiana",
+      "japao-kamakura"
     ]
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 221,
+    "totalProfiles": 222,
     "pending": [],
     "done": [
       "nsdap",
@@ -1657,7 +1662,8 @@
       "falange-espanola-de-las-jons",
       "se-acabo-la-fiesta",
       "reconquista-portugal",
-      "confederacao-da-coroa-polonesa"
+      "confederacao-da-coroa-polonesa",
+      "sanseito"
     ]
   }
 }

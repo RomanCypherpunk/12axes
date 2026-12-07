@@ -3321,5 +3321,19 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "sanseito",
+    "name": "Sanseito",
+    "category": "Partido",
+    "description": "Partido nacionalista japonês de 2020, liderado por Sohei Kamiya sob o lema Japoneses em primeiro lugar: restringe imigração e capital estrangeiro, quer nova Constituição e defesa própria, corta impostos e rejeita o globalismo.",
+    "logoPath": "/parties/logos/sanseito.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Sanseito_Logo_(2025).svg",
+    "logoNote": "Símbolo de Sanseito via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "japao",
+    "historical": false,
+    "period": "",
+    "religions": ["other"]
   }
 ]

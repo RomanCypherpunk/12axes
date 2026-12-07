@@ -5279,6 +5279,11 @@
       "name": "23c5e0446c3e",
       "description": "23671c61bf01",
       "phrase": "9e82501eb71e"
+    },
+    "fascismo-japones": {
+      "name": "3f2c008666d5",
+      "description": "1858e8e7c57e",
+      "phrase": "a64ab139593c"
     }
   },
   "countries": {
@@ -6669,6 +6674,10 @@
     "republica-social-italiana": {
       "name": "d832c43bea5e",
       "description": "fa10d9fac1af"
+    },
+    "japao-kamakura": {
+      "name": "75e3149c0f80",
+      "description": "754f09b54c93"
     }
   },
   "parties": {
@@ -7555,6 +7564,10 @@
     "confederacao-da-coroa-polonesa": {
       "name": "bee5177d2a83",
       "description": "cb956d382c9c"
+    },
+    "sanseito": {
+      "name": "3346eb951f81",
+      "description": "be26d84a7f08"
     }
   },
   "personalities": {
@@ -11634,6 +11647,24 @@
       "name": "3ad5353aa648",
       "role": "97a8e5a57bdd",
       "description": "dcac492b59dc"
+    },
+    "kita-ikki": {
+      "name": "b89302b3bc42",
+      "role": "675f6314b3e8",
+      "lifespan": "6cfe4a0f7f7f",
+      "description": "4eb19dd7aaa5"
+    },
+    "hideki-tojo": {
+      "name": "5e779a65738a",
+      "role": "03919cffb3af",
+      "lifespan": "2bd9e6d55b08",
+      "description": "465c8d1918e5"
+    },
+    "yukio-mishima": {
+      "name": "f091341cfe24",
+      "role": "64c8c3f4e4d3",
+      "lifespan": "35bf6fc30e19",
+      "description": "e3a8b18b3d9e"
     }
   }
 }

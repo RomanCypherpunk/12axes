@@ -12850,5 +12850,56 @@
       "moral": 8.1,
       "tecnologia": 66.6
     }
+  },
+  {
+    "personalityId": "kita-ikki",
+    "vector": {
+      "estrutura": 13.0,
+      "representacao": 31.7,
+      "poder": 79.5,
+      "imigracao": 78.8,
+      "diplomacia": 93.6,
+      "intervencao": 6.6,
+      "economia": 87.6,
+      "controle": 87.4,
+      "comercio": 81.0,
+      "religiao": 24.4,
+      "moral": 28.3,
+      "tecnologia": 63.0
+    }
+  },
+  {
+    "personalityId": "hideki-tojo",
+    "vector": {
+      "estrutura": 8.3,
+      "representacao": 13.0,
+      "poder": 90.5,
+      "imigracao": 84.5,
+      "diplomacia": 93.5,
+      "intervencao": 10.1,
+      "economia": 52.2,
+      "controle": 86.4,
+      "comercio": 87.1,
+      "religiao": 20.8,
+      "moral": 18.8,
+      "tecnologia": 71.4
+    }
+  },
+  {
+    "personalityId": "yukio-mishima",
+    "vector": {
+      "estrutura": 25.0,
+      "representacao": 29.7,
+      "poder": 48.9,
+      "imigracao": 89.3,
+      "diplomacia": 84.5,
+      "intervencao": 30.0,
+      "economia": 52.2,
+      "controle": 69.8,
+      "comercio": 81.2,
+      "religiao": 18.1,
+      "moral": 35.0,
+      "tecnologia": 24.0
+    }
   }
 ]

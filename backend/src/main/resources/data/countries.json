@@ -5467,5 +5467,23 @@
       "catholic",
       "other"
     ]
+  },
+  {
+    "id": "japao-kamakura",
+    "name": "Japão Kamakura",
+    "category": "Xogunato feudal guerreiro",
+    "description": "Primeiro xogunato do Japão, fundado por Minamoto no Yoritomo: a classe samurai governava por vassalagem e feudos, ao lado da corte imperial, com os regentes Hojo, o código Joei, o avanço do Zen e a resistência às invasões mongóis.",
+    "flagPath": "/countries/flags/japao-kamakura.png",
+    "historical": true,
+    "period": "1185–1333",
+    "vector": null,
+    "flagKind": "historical-symbol",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kamakura,_Kanagawa.svg",
+    "flagNote": "Bandeira da atual cidade de Kamakura, usada como referência visual; o Japão Kamakura não tinha bandeira nacional.",
+    "religions": [
+      "buddhism",
+      "other"
+    ]
   }
 ]

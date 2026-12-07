@@ -3960,5 +3960,19 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "fascismo-japones",
+    "name": "Fascismo Japonês",
+    "category": "Terceira Posição",
+    "description": "Estatismo Showa: ultranacionalismo dos anos 1930 e 1940 centrado no imperador divino e no kokutai, com tutela militar, fim dos partidos, economia dirigida em aliança com os zaibatsu e expansão para uma ordem asiática.",
+    "phrase": "Quero um povo unido como família sob o imperador divino, com militares no comando, economia dirigida e uma ordem asiática liderada pelo Japão.",
+    "vector": null,
+    "countryId": "imperio-do-japao",
+    "personalityId": "kita-ikki",
+    "religions": [
+      "buddhism",
+      "other"
+    ]
   }
 ]
