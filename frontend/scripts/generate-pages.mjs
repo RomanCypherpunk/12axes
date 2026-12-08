@@ -575,21 +575,22 @@ async function renderLocale(locale, WIKI_ASSETS) {
     truncate,
     profiles: { ideology: ideologyProfiles, country: countryProfiles, personality: personalityProfiles, party: partyProfiles }
   };
-  const pages = [
-    ...buildIndexes(L),
-    ...policyPages(L, { site: SITE, gaSnippet: GOOGLE_ANALYTICS_SNIPPET, escapeHtml }),
-    // Listas e perfis: componentes da página de resultados (scripts/wiki-ssr.mjs, src/wiki).
-    wikiValuesIndexPage(wikiServer, wikiCatalogs, L, wikiCtx),
-    wikiIndexPage(wikiServer, wikiCatalogs, L, 'ideology', { ...wikiCtx, title: L.s.ideologiesIndexTitle(L.ideologies.length), description: L.s.ideologiesIndexDesc(L.ideologies.length) }),
-    wikiIndexPage(wikiServer, wikiCatalogs, L, 'country', { ...wikiCtx, title: L.s.countriesIndexTitle(L.countries.length), description: L.s.countriesIndexDesc(L.countries.length) }),
-    wikiIndexPage(wikiServer, wikiCatalogs, L, 'personality', { ...wikiCtx, title: L.s.personalitiesIndexTitle(L.personalities.length), description: L.s.personalitiesIndexDesc(L.personalities.length) }),
-    wikiIndexPage(wikiServer, wikiCatalogs, L, 'party', { ...wikiCtx, title: L.s.partiesIndexTitle(L.parties.length), description: L.s.partiesIndexDesc(L.parties.length) }),
-    ...wanted(wikiCatalogs.ideologies).map((i) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'ideology', i, wikiCtx)),
-    ...wanted(wikiCatalogs.countries).map((c) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'country', c, wikiCtx)),
-    ...wanted(wikiCatalogs.personalities).map((p) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'personality', p, wikiCtx)),
-    ...wanted(wikiCatalogs.parties).map((p) => wikiProfilePage(wikiServer, wikiCatalogs, L, 'party', p, wikiCtx))
-  ];
-  return pages.map((page) => writePage(L.s.prefix, page));
+  // Cada página é gravada assim que fica pronta: juntar as de um idioma inteiro antes estourava a memória da thread.
+  const written = [];
+  const write = (page) => written.push(writePage(L.s.prefix, page));
+  buildIndexes(L).forEach(write);
+  policyPages(L, { site: SITE, gaSnippet: GOOGLE_ANALYTICS_SNIPPET, escapeHtml }).forEach(write);
+  // Listas e perfis: componentes da página de resultados (scripts/wiki-ssr.mjs, src/wiki).
+  write(wikiValuesIndexPage(wikiServer, wikiCatalogs, L, wikiCtx));
+  write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'ideology', { ...wikiCtx, title: L.s.ideologiesIndexTitle(L.ideologies.length), description: L.s.ideologiesIndexDesc(L.ideologies.length) }));
+  write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'country', { ...wikiCtx, title: L.s.countriesIndexTitle(L.countries.length), description: L.s.countriesIndexDesc(L.countries.length) }));
+  write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'personality', { ...wikiCtx, title: L.s.personalitiesIndexTitle(L.personalities.length), description: L.s.personalitiesIndexDesc(L.personalities.length) }));
+  write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'party', { ...wikiCtx, title: L.s.partiesIndexTitle(L.parties.length), description: L.s.partiesIndexDesc(L.parties.length) }));
+  for (const i of wanted(wikiCatalogs.ideologies)) write(wikiProfilePage(wikiServer, wikiCatalogs, L, 'ideology', i, wikiCtx));
+  for (const c of wanted(wikiCatalogs.countries)) write(wikiProfilePage(wikiServer, wikiCatalogs, L, 'country', c, wikiCtx));
+  for (const p of wanted(wikiCatalogs.personalities)) write(wikiProfilePage(wikiServer, wikiCatalogs, L, 'personality', p, wikiCtx));
+  for (const p of wanted(wikiCatalogs.parties)) write(wikiProfilePage(wikiServer, wikiCatalogs, L, 'party', p, wikiCtx));
+  return written;
 }
 
 /** Um idioma numa thread própria (este mesmo arquivo, que lá só renderiza o idioma pedido). */
