@@ -522,19 +522,19 @@ const en: ExampleResult[] = [
       name: 'Marxist Socialism',
       category: 'Radical Left',
       description: 'Marx\'s original doctrine, analyzing history as class struggle and predicting capitalism\'s overcoming through proletarian revolution, with abolition of private ownership of the means of production and strong criticism of religion.',
-      longDescription: 'Marx\'s original doctrine, analyzing history as class struggle and predicting capitalism\'s overcoming through proletarian revolution, with abolition of private ownership of the means of production and strong criticism of religion. Compatibility indicates how close your answers are to this profile.',
+      longDescription: 'Marx\'s original doctrine, analyzing history as class struggle and predicting capitalism\'s overcoming through proletarian revolution, with abolition of private ownership of the means of production and strong criticism of religion.',
       phrase: 'I want the proletarian revolution, abolishing private ownership of the means of production and overcoming religion as the opium of the people.',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
-      countryId: 'berlim',
-      name: 'Berlin (Germany)',
-      category: 'Progressive metropolitan city-state',
-      description: 'Germany\'s capital and a city-state, Berlin made Die Linke its strongest party for the first time in 2026. It stands out for interventionist rent policy (a 2021 referendum to expropriate large landlords), bohemian culture and diverse immigration.',
-      flagPath: '/countries/flags/berlim.png',
-      historical: false,
-      period: '',
-      compatibility: 87
+      countryId: 'segunda-republica-espanhola',
+      name: 'Second Spanish Republic',
+      category: 'Secular parliamentary republic in conflict',
+      description: 'Marked by the conservative biennium, the Popular Front victory, and the Spanish Civil War, the Republic defended secularism and parliamentary democracy with Soviet support and international brigades against Francoist fascism.',
+      flagPath: '/countries/flags/segunda-republica-espanhola.png',
+      historical: true,
+      period: '1933–1939',
+      compatibility: 89
     },
     personality: {
       personalityId: 'karl-marx',
@@ -552,8 +552,8 @@ const en: ExampleResult[] = [
         label: 'Representation',
         leftPole: 'Democracy',
         rightPole: 'Autocracy',
-        leftPercent: 51,
-        rightPercent: 49,
+        leftPercent: 50,
+        rightPercent: 50,
         dominantPole: 'Democracy',
         intensity: 'Balanced'
       },
@@ -562,18 +562,18 @@ const en: ExampleResult[] = [
         label: 'Economy',
         leftPole: 'Public',
         rightPole: 'Private',
-        leftPercent: 85,
-        rightPercent: 15,
+        leftPercent: 89,
+        rightPercent: 11,
         dominantPole: 'Public',
-        intensity: 'Strong'
+        intensity: 'Very strong'
       },
       {
         axisId: 'moral',
         label: 'Morality',
         leftPole: 'Progressive',
         rightPole: 'Traditionalist',
-        leftPercent: 77,
-        rightPercent: 23,
+        leftPercent: 72,
+        rightPercent: 28,
         dominantPole: 'Progressive',
         intensity: 'Strong'
       }
@@ -581,12 +581,12 @@ const en: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'populismo-de-esquerda',
-      name: 'Left-Wing Populism',
+      ideologyId: 'socialismo-liberal',
+      name: 'Liberal Socialism',
       category: 'Left',
-      description: 'Current that mobilizes the people against economic elites, defending redistribution, public control, national sovereignty, plebiscitary democracy, and broad social policy in popular anti-establishment language.',
-      longDescription: 'Current that mobilizes the people against economic elites, defending redistribution, public control, national sovereignty, plebiscitary democracy, and broad social policy in popular anti-establishment language. Compatibility indicates how close your answers are to this profile.',
-      phrase: 'I want the people mobilized against economic elites, with popular plebiscites and the state redistributing wealth to those below.',
+      description: 'Current that unites socialist goals of equality and social justice with the defense of individual freedoms and democracy, combining strong social protection with pluralism, civil rights, and a mixed economy.',
+      longDescription: 'Current that unites socialist goals of equality and social justice with the defense of individual freedoms and democracy, combining strong social protection with pluralism, civil rights, and a mixed economy.',
+      phrase: 'I want a society that unites socialist equality with full individual freedoms, with democratic pluralism and a mixed economy.',
       compatibility: 98
     },
     country: {
@@ -597,17 +597,17 @@ const en: ExampleResult[] = [
       flagPath: '/countries/flags/pais-de-gales.png',
       historical: false,
       period: '',
-      compatibility: 90
+      compatibility: 98
     },
     personality: {
-      personalityId: 'lula-da-silva',
-      name: 'Lula da Silva',
-      role: 'President of Brazil',
+      personalityId: 'zohran-mamdani',
+      name: 'Zohran Mamdani',
+      role: 'Mayor of New York City',
       category: 'politico',
-      lifespan: '1945–',
-      description: 'A Brazilian statesman, Lula rose from union activism to Brazil\'s presidency, leading the left with social programs, anti-poverty policies, and a development project with a strong state presence.',
-      imagePath: '/personalities/portraits/lula-da-silva.jpg',
-      compatibility: 97
+      lifespan: '1991–',
+      description: 'Mayor of New York City and Uganda-born democratic socialist, Mamdani champions rent freezes, city-owned grocery stores, free buses, and sanctuary-city protections for immigrants, while moderating in office by keeping the police commissioner in place.',
+      imagePath: '/personalities/portraits/zohran-mamdani.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -615,28 +615,28 @@ const en: ExampleResult[] = [
         label: 'Representation',
         leftPole: 'Democracy',
         rightPole: 'Autocracy',
-        leftPercent: 66,
-        rightPercent: 34,
+        leftPercent: 86,
+        rightPercent: 14,
         dominantPole: 'Democracy',
-        intensity: 'Leaning'
+        intensity: 'Strong'
       },
       {
         axisId: 'economia',
         label: 'Economy',
         leftPole: 'Public',
         rightPole: 'Private',
-        leftPercent: 93,
-        rightPercent: 7,
+        leftPercent: 82,
+        rightPercent: 18,
         dominantPole: 'Public',
-        intensity: 'Very strong'
+        intensity: 'Strong'
       },
       {
         axisId: 'moral',
         label: 'Morality',
         leftPole: 'Progressive',
         rightPole: 'Traditionalist',
-        leftPercent: 75,
-        rightPercent: 25,
+        leftPercent: 85,
+        rightPercent: 15,
         dominantPole: 'Progressive',
         intensity: 'Strong'
       }
@@ -644,33 +644,33 @@ const en: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'terceira-via',
-      name: 'Third Way',
+      ideologyId: 'liberalismo-pragmatico',
+      name: 'Pragmatic Liberalism',
       category: 'Center',
-      description: '1990s renewal of the center-left under Blair, Clinton and Giddens that accepts globalized markets and fiscal discipline, replaces welfare with work activation, is tough on crime and backs liberal interventions.',
-      longDescription: '1990s renewal of the center-left under Blair, Clinton and Giddens that accepts globalized markets and fiscal discipline, replaces welfare with work activation, is tough on crime and backs liberal interventions. Compatibility indicates how close your answers are to this profile.',
-      phrase: 'I want a globalized market with a state that invests in education, trades welfare for work, and is tough on crime and its causes.',
+      description: 'Liberalism that defends democracy, individual rights and a market economy, but tests each policy against evidence: it accepts regulation, a safety net and targeted intervention when they fix market failures, as in Clinton\'s Third Way.',
+      longDescription: 'Liberalism that defends democracy, individual rights and a market economy, but tests each policy against evidence: it accepts regulation, a safety net and targeted intervention when they fix market failures, as in Clinton\'s Third Way.',
+      phrase: 'I want a liberal democracy with open markets and free trade, where regulation and a safety net enter only when evidence shows they work.',
       compatibility: 98
     },
     country: {
-      countryId: 'inglaterra',
-      name: 'England (United Kingdom)',
-      category: 'Liberal-conservative constituent country',
-      description: 'The largest constituent country of the United Kingdom, England is governed directly by Westminster with no parliament of its own, with an established Church of England, a public health service (NHS), a financial centre in London, a Brexit majority and a growing populist vote.',
-      flagPath: '/countries/flags/inglaterra.png',
+      countryId: 'argentina',
+      name: 'Argentina',
+      category: 'Federal republic with market reforms',
+      description: 'A presidential federal republic, Argentina under Javier Milei since 2023 pursues fiscal restraint, deregulation and privatization while retaining public services and aligning with the United States and Israel, breaking with Peronism.',
+      flagPath: '/countries/flags/argentina.png',
       historical: false,
       period: '',
       compatibility: 96
     },
     personality: {
-      personalityId: 'macron',
-      name: 'Emmanuel Macron',
-      role: 'President of France',
+      personalityId: 'bill-clinton',
+      name: 'Bill Clinton',
+      role: '42nd U.S. President',
       category: 'politico',
-      lifespan: '1977–',
-      description: 'A French statesman, Macron reached France\'s presidency as a centrist, liberal reformer, defending markets, European integration, and economic reforms, seeking to overcome the traditional divide between left and right.',
-      imagePath: '/personalities/portraits/macron.jpg',
-      compatibility: 97
+      lifespan: '1946–',
+      description: 'President of the United States (1993–2001), Clinton promoted a \'Third Way\' combining fiscal discipline and welfare reform with investment in education and technology, liberalized trade through NAFTA and China\'s WTO accession, and oversaw a period of strong economic growth despite being impeached over a personal scandal.',
+      imagePath: '/personalities/portraits/bill-clinton.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -688,9 +688,9 @@ const en: ExampleResult[] = [
         label: 'Economy',
         leftPole: 'Public',
         rightPole: 'Private',
-        leftPercent: 53,
-        rightPercent: 47,
-        dominantPole: 'Public',
+        leftPercent: 46,
+        rightPercent: 54,
+        dominantPole: 'Private',
         intensity: 'Balanced'
       },
       {
@@ -698,10 +698,10 @@ const en: ExampleResult[] = [
         label: 'Morality',
         leftPole: 'Progressive',
         rightPole: 'Traditionalist',
-        leftPercent: 76,
-        rightPercent: 24,
+        leftPercent: 56,
+        rightPercent: 44,
         dominantPole: 'Progressive',
-        intensity: 'Strong'
+        intensity: 'Balanced'
       }
     ]
   },
@@ -710,20 +710,20 @@ const en: ExampleResult[] = [
       ideologyId: 'populismo-de-direita',
       name: 'Right-Wing Populism',
       category: 'Right',
-      description: 'Current that mobilizes the people against political and cultural elites, combining nationalism, immigration restriction, traditional values, public religion, strong security, and anti-establishment economic pragmatism around...',
-      longDescription: 'Current that mobilizes the people against political and cultural elites, combining nationalism, immigration restriction, traditional values, public religion, strong security, and anti-establishment economic pragmatism around personalist leaders. Compatibility indicates how close your answers are to this profile.',
+      description: 'Current that mobilizes the people against political and cultural elites, combining nationalism, immigration restriction, traditional values, public religion, strong security, and anti-establishment economic pragmatism around personalist leaders.',
+      longDescription: 'Current that mobilizes the people against political and cultural elites, combining nationalism, immigration restriction, traditional values, public religion, strong security, and anti-establishment economic pragmatism around personalist leaders.',
       phrase: 'I want a people united against elites distant from them, with controlled borders, traditional values and a leader who restores order.',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
-      countryId: 'polonia',
-      name: 'Poland',
-      category: 'National-Catholic republic',
-      description: 'A parliamentary republic in Eastern Europe, Poland combines democracy, a strong Catholic and nationalist identity, and a growing market economy, with politics marked by tensions between conservatism and liberalism.',
-      flagPath: '/countries/flags/polonia.png',
-      historical: false,
-      period: '',
-      compatibility: 91
+      countryId: 'imperio-alemao',
+      name: 'German Empire',
+      category: 'Constitutional-militarist monarchy',
+      description: 'The German imperial state from 1871 to 1918 united Prussian-led federalism, limited constitutional monarchy, male suffrage for the Reichstag, strong Kaiser and chancellor authority, rapid industrialization, militarism, and the foreign policy of a rising power.',
+      flagPath: '/countries/flags/imperio-alemao.png',
+      historical: true,
+      period: '1871–1918',
+      compatibility: 94
     },
     personality: {
       personalityId: 'donald-trump',
@@ -733,7 +733,7 @@ const en: ExampleResult[] = [
       lifespan: '1946–',
       description: 'An entrepreneur and US president, Trump leads the nationalist populism of the MAGA movement, with tariff protectionism, restrictive immigration policy, and anti-establishment rhetoric that redefined the right.',
       imagePath: '/personalities/portraits/donald-trump.jpg',
-      compatibility: 97
+      compatibility: 98
     },
     axes: [
       {
@@ -741,30 +741,30 @@ const en: ExampleResult[] = [
         label: 'Representation',
         leftPole: 'Democracy',
         rightPole: 'Autocracy',
-        leftPercent: 49,
-        rightPercent: 51,
+        leftPercent: 39,
+        rightPercent: 61,
         dominantPole: 'Autocracy',
-        intensity: 'Balanced'
+        intensity: 'Leaning'
       },
       {
         axisId: 'economia',
         label: 'Economy',
         leftPole: 'Public',
         rightPole: 'Private',
-        leftPercent: 35,
-        rightPercent: 65,
+        leftPercent: 25,
+        rightPercent: 75,
         dominantPole: 'Private',
-        intensity: 'Leaning'
+        intensity: 'Strong'
       },
       {
         axisId: 'moral',
         label: 'Morality',
         leftPole: 'Progressive',
         rightPole: 'Traditionalist',
-        leftPercent: 8,
-        rightPercent: 92,
+        leftPercent: 21,
+        rightPercent: 79,
         dominantPole: 'Traditionalist',
-        intensity: 'Very strong'
+        intensity: 'Strong'
       }
     ]
   },
@@ -774,19 +774,19 @@ const en: ExampleResult[] = [
       name: 'Authoritarian Neoliberalism',
       category: 'Far-Right',
       description: 'Regime that introduces radical free-market policies under a military dictatorship, with privatizations, trade opening and Chicago School economists, restricting unions, parties and opponents in the name of order and anticommunism.',
-      longDescription: 'Regime that introduces radical free-market policies under a military dictatorship, with privatizations, trade opening and Chicago School economists, restricting unions, parties and opponents in the name of order and anticommunism. Compatibility indicates how close your answers are to this profile.',
+      longDescription: 'Regime that introduces radical free-market policies under a military dictatorship, with privatizations, trade opening and Chicago School economists, restricting unions, parties and opponents in the name of order and anticommunism.',
       phrase: 'I want open markets, privatizations and fiscal discipline under a strong government, with political order and restrictions on the opposition.',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
-      countryId: 'bahrein',
-      name: 'Bahrain',
-      category: 'Sunni Gulf monarchy',
-      description: 'A Persian Gulf monarchy ruled by the Sunni Al Khalifa dynasty over a Shia majority, Bahrain combines a liberalized financial hub, a parliament with limited powers, repression of the opposition since 2011, and alignment with Saudi Arabia and the US.',
-      flagPath: '/countries/flags/bahrein.gif',
-      historical: false,
-      period: '',
-      compatibility: 91
+      countryId: 'chile-de-pinochet',
+      name: 'Pinochet\'s Chile',
+      category: 'Neoliberal military dictatorship',
+      description: 'A military dictatorship born of the 1973 coup, Pinochet\'s Chile united severe political repression with the pioneering adoption of neoliberal free-market reforms, deeply marking the country\'s economy and memory.',
+      flagPath: '/countries/flags/chile-de-pinochet.png',
+      historical: true,
+      period: '1973–1990',
+      compatibility: 98
     },
     personality: {
       personalityId: 'augusto-pinochet',
@@ -804,28 +804,28 @@ const en: ExampleResult[] = [
         label: 'Representation',
         leftPole: 'Democracy',
         rightPole: 'Autocracy',
-        leftPercent: 4,
-        rightPercent: 96,
+        leftPercent: 14,
+        rightPercent: 86,
         dominantPole: 'Autocracy',
-        intensity: 'Very strong'
+        intensity: 'Strong'
       },
       {
         axisId: 'economia',
         label: 'Economy',
         leftPole: 'Public',
         rightPole: 'Private',
-        leftPercent: 17,
-        rightPercent: 83,
+        leftPercent: 12,
+        rightPercent: 88,
         dominantPole: 'Private',
-        intensity: 'Strong'
+        intensity: 'Very strong'
       },
       {
         axisId: 'moral',
         label: 'Morality',
         leftPole: 'Progressive',
         rightPole: 'Traditionalist',
-        leftPercent: 10,
-        rightPercent: 90,
+        leftPercent: 11,
+        rightPercent: 89,
         dominantPole: 'Traditionalist',
         intensity: 'Very strong'
       }
@@ -836,20 +836,20 @@ const en: ExampleResult[] = [
       ideologyId: 'fascismo',
       name: 'Fascism',
       category: 'Third Position',
-      description: 'Ultranationalist doctrine of national rebirth that rejects liberalism and Marxism, exalts the totalitarian state and the leadership of a single chief, sees action and violence as a means of regeneration, and treats the nation as...',
-      longDescription: 'Ultranationalist doctrine of national rebirth that rejects liberalism and Marxism, exalts the totalitarian state and the leadership of a single chief, sees action and violence as a means of regeneration, and treats the nation as a secular religion, with variants beyond the Italian regime that gave it its name. Compatibility indicates how close your answers are to this profile.',
+      description: 'Ultranationalist doctrine of national rebirth that rejects liberalism and Marxism, exalts the totalitarian state and the leadership of a single chief, sees action and violence as a means of regeneration, and treats the nation as a secular religion, with variants beyond the Italian regime that gave it its name.',
+      longDescription: 'Ultranationalist doctrine of national rebirth that rejects liberalism and Marxism, exalts the totalitarian state and the leadership of a single chief, sees action and violence as a means of regeneration, and treats the nation as a secular religion, with variants beyond the Italian regime that gave it its name.',
       phrase: 'I want a nation exalted under a strong state and a single leader, with militarism, mass mobilization and corporations serving the fatherland.',
       compatibility: 98
     },
     country: {
-      countryId: 'russia',
-      name: 'Russia',
-      category: 'Statist-rentier authoritarianism',
-      description: 'A Eurasian presidential republic, Russia concentrates power in an authoritarian, nationalist regime, with an economy dependent on natural resources, a strong military apparatus, and a foreign policy of confrontation with the West.',
-      flagPath: '/countries/flags/russia.gif',
-      historical: false,
-      period: '',
-      compatibility: 93
+      countryId: 'republica-social-italiana',
+      name: 'Italian Social Republic',
+      category: 'Fascist collaborationist dictatorship',
+      description: 'Nazi puppet state in northern Italy, created by Mussolini after the 1943 armistice and under German occupation. A republican fascist regime promising the "socialization" of the economy, fighting a civil war against the partisans until 1945.',
+      flagPath: '/countries/flags/republica-social-italiana.png',
+      historical: true,
+      period: '1943–1945',
+      compatibility: 98
     },
     personality: {
       personalityId: 'mussolini',
@@ -859,7 +859,7 @@ const en: ExampleResult[] = [
       lifespan: '1883–1945',
       description: 'The creator of fascism, Mussolini ruled Italy as a totalitarian dictatorship built on a leader cult and a corporatist state. An atheist and anticlerical in his youth, he made the Church a political ally through the 1929 Lateran Pacts, more from expediency than faith.',
       imagePath: '/personalities/portraits/mussolini.jpg',
-      compatibility: 96
+      compatibility: 98
     },
     axes: [
       {
@@ -867,8 +867,8 @@ const en: ExampleResult[] = [
         label: 'Representation',
         leftPole: 'Democracy',
         rightPole: 'Autocracy',
-        leftPercent: 2,
-        rightPercent: 98,
+        leftPercent: 11,
+        rightPercent: 89,
         dominantPole: 'Autocracy',
         intensity: 'Very strong'
       },
@@ -877,52 +877,52 @@ const en: ExampleResult[] = [
         label: 'Economy',
         leftPole: 'Public',
         rightPole: 'Private',
-        leftPercent: 80,
-        rightPercent: 20,
+        leftPercent: 66,
+        rightPercent: 34,
         dominantPole: 'Public',
-        intensity: 'Strong'
+        intensity: 'Leaning'
       },
       {
         axisId: 'moral',
         label: 'Morality',
         leftPole: 'Progressive',
         rightPole: 'Traditionalist',
-        leftPercent: 10,
-        rightPercent: 90,
+        leftPercent: 23,
+        rightPercent: 77,
         dominantPole: 'Traditionalist',
-        intensity: 'Very strong'
+        intensity: 'Strong'
       }
     ]
   },
   {
     ideology: {
-      ideologyId: 'anarcocapitalismo',
-      name: 'Anarcho-Capitalism',
+      ideologyId: 'minarquismo',
+      name: 'Minarchism',
       category: 'Libertarian',
-      description: 'Current that proposes abolishing the state and organizing all of society through contracts and free markets, with security, justice, and services provided by competing private companies under absolute property rights.',
-      longDescription: 'Current that proposes abolishing the state and organizing all of society through contracts and free markets, with security, justice, and services provided by competing private companies under absolute property rights. Compatibility indicates how close your answers are to this profile.',
-      phrase: 'I want to abolish the state and organize everything through contracts and free markets, with security and justice sold by private companies.',
-      compatibility: 99
+      description: 'Libertarian branch that defends a minimal state limited to police, courts, and defense, leaving everything else to the market and private initiative, to protect individual rights without oppressing freedom.',
+      longDescription: 'Libertarian branch that defends a minimal state limited to police, courts, and defense, leaving everything else to the market and private initiative, to protect individual rights without oppressing freedom.',
+      phrase: 'I want a minimal state, restricted to police, courts and defense, leaving everything else to the free market and private initiative.',
+      compatibility: 98
     },
     country: {
-      countryId: 'eua-new-hampshire',
-      name: 'New Hampshire (United States)',
-      category: 'Libertarian-fiscal region',
-      description: 'A small state in the northeastern United States, New Hampshire is known for its strong libertarian culture, low taxation, absence of a state income tax, and a motto that exalts liberty above all.',
-      flagPath: '/countries/flags/eua-new-hampshire.png',
+      countryId: 'suica-zug',
+      name: 'Zug (Switzerland)',
+      category: 'Crypto-fiscal region',
+      description: 'Switzerland\'s smallest canton and one of the lowest-taxed jurisdictions in the world, Zug attracts holdings and foundations through low taxation, hosts the Crypto Valley around Ethereum and accepts tax payments in bitcoin, under cantonal direct democracy.',
+      flagPath: '/countries/flags/suica-zug.png',
       historical: false,
       period: '',
-      compatibility: 87
+      compatibility: 95
     },
     personality: {
-      personalityId: 'rothbard',
-      name: 'Murray Rothbard',
-      role: 'Father of anarcho-capitalism',
+      personalityId: 'milton-friedman',
+      name: 'Milton Friedman',
+      role: 'Father of monetarism',
       category: 'economista',
-      lifespan: '1926–1995',
-      description: 'An American economist, Rothbard was the main formulator of anarcho-capitalism, defending the abolition of the state, absolute private property, and the provision of security and justice by the free market.',
-      imagePath: '/personalities/portraits/rothbard.jpg',
-      compatibility: 97
+      lifespan: '1912–2006',
+      description: 'An American economist, Friedman led neoliberalism and monetarism, defending free markets, monetary stability, and a smaller state as essential conditions of freedom and prosperity.',
+      imagePath: '/personalities/portraits/milton-friedman.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -930,18 +930,18 @@ const en: ExampleResult[] = [
         label: 'Representation',
         leftPole: 'Democracy',
         rightPole: 'Autocracy',
-        leftPercent: 87,
-        rightPercent: 13,
+        leftPercent: 68,
+        rightPercent: 32,
         dominantPole: 'Democracy',
-        intensity: 'Strong'
+        intensity: 'Leaning'
       },
       {
         axisId: 'economia',
         label: 'Economy',
         leftPole: 'Public',
         rightPole: 'Private',
-        leftPercent: 2,
-        rightPercent: 98,
+        leftPercent: 11,
+        rightPercent: 89,
         dominantPole: 'Private',
         intensity: 'Very strong'
       },
@@ -950,10 +950,10 @@ const en: ExampleResult[] = [
         label: 'Morality',
         leftPole: 'Progressive',
         rightPole: 'Traditionalist',
-        leftPercent: 65,
-        rightPercent: 35,
+        leftPercent: 50,
+        rightPercent: 50,
         dominantPole: 'Progressive',
-        intensity: 'Leaning'
+        intensity: 'Balanced'
       }
     ]
   },
@@ -963,19 +963,19 @@ const en: ExampleResult[] = [
       name: 'Anarchism',
       category: 'Anarchist',
       description: 'Philosophy that rejects the state and all coercive authority, defending the free organization of society through voluntary associations, cooperation, and self-management, with freedom and equality as central values.',
-      longDescription: 'Philosophy that rejects the state and all coercive authority, defending the free organization of society through voluntary associations, cooperation, and self-management, with freedom and equality as central values. Compatibility indicates how close your answers are to this profile.',
+      longDescription: 'Philosophy that rejects the state and all coercive authority, defending the free organization of society through voluntary associations, cooperation, and self-management, with freedom and equality as central values.',
       phrase: 'I want a stateless society, organized by voluntary associations and mutual aid, where freedom and equality replace all coercive authority.',
-      compatibility: 95
+      compatibility: 98
     },
     country: {
-      countryId: 'eua-oregon',
-      name: 'Oregon (United States)',
-      category: 'Ecological-progressive region',
-      description: 'West Coast state, Oregon combines voting by mail, citizen initiatives, environmentalism and one of the least religious populations in the country, with liberal laws on drugs and assisted dying and an economy of forestry, technology and wine.',
-      flagPath: '/countries/flags/eua-oregon.png',
-      historical: false,
-      period: '',
-      compatibility: 95
+      countryId: 'aragao-e-catalunha-anarquistas-revolucao-espanhola',
+      name: 'Anarchist Aragon and Catalonia',
+      category: 'Collectivist-self-managed anarchism',
+      description: 'During the Spanish Revolution, regions of Aragon and Catalonia lived an anarchist experiment of collectivizing land and factories, with workers\' self-management and social organization without a central state.',
+      flagPath: '/countries/flags/aragao-e-catalunha-anarquistas-revolucao-espanhola.png',
+      historical: true,
+      period: '1936–1939',
+      compatibility: 98
     },
     personality: {
       personalityId: 'bakunin',
@@ -985,7 +985,7 @@ const en: ExampleResult[] = [
       lifespan: '1814–1876',
       description: 'A Russian revolutionary, Bakunin was the great theorist of collectivist anarchism, opposing the state and authoritarian Marxism and defending spontaneous social revolution and the free federation of communities and workers.',
       imagePath: '/personalities/portraits/bakunin.jpg',
-      compatibility: 96
+      compatibility: 98
     },
     axes: [
       {
@@ -993,18 +993,18 @@ const en: ExampleResult[] = [
         label: 'Representation',
         leftPole: 'Democracy',
         rightPole: 'Autocracy',
-        leftPercent: 67,
-        rightPercent: 33,
+        leftPercent: 80,
+        rightPercent: 20,
         dominantPole: 'Democracy',
-        intensity: 'Leaning'
+        intensity: 'Strong'
       },
       {
         axisId: 'economia',
         label: 'Economy',
         leftPole: 'Public',
         rightPole: 'Private',
-        leftPercent: 73,
-        rightPercent: 27,
+        leftPercent: 81,
+        rightPercent: 19,
         dominantPole: 'Public',
         intensity: 'Strong'
       },
@@ -1013,10 +1013,10 @@ const en: ExampleResult[] = [
         label: 'Morality',
         leftPole: 'Progressive',
         rightPole: 'Traditionalist',
-        leftPercent: 93,
-        rightPercent: 7,
+        leftPercent: 81,
+        rightPercent: 19,
         dominantPole: 'Progressive',
-        intensity: 'Very strong'
+        intensity: 'Strong'
       }
     ]
   }
