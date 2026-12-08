@@ -33,5 +33,15 @@
 .sh a:focus-visible,.sh button:focus-visible,.sh input:focus-visible{outline:3px solid #880912;outline-offset:3px}
 @media (max-width:1180px){.sh .sh-links{gap:16px;font-size:14px}}
 @media (max-width:1000px){.sh .sh-links>a:not([aria-current]){display:none}}
+/* Telas estreitas: o botão do teste dá lugar ao menu, que lista as páginas e leva o botão no fim. */
+.sh .sh-menu{display:none;position:relative}
+.sh .sh-menu>summary{display:grid;place-items:center;width:40px;height:40px;cursor:pointer;list-style:none;color:#101010;border-radius:10px}
+.sh .sh-menu>summary::-webkit-details-marker{display:none}
+.sh .sh-menu>summary svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.sh .sh-menu-list{position:absolute;right:0;top:calc(100% + 8px);z-index:60;display:flex;flex-direction:column;min-width:220px;max-height:calc(100vh - 90px);overflow:auto;padding:8px;border:1px solid #E2DDCF;border-radius:14px;background:#FFFDF8;box-shadow:0 12px 32px -12px rgba(0,0,0,.28)}
+.sh .sh-menu-list>a:not(.sh-btn){padding:11px 12px;border-radius:10px;text-decoration:none;color:#101010}
+.sh .sh-menu-list>a[aria-current]{font-weight:700;background:#F1EDE3}
+.sh .sh-menu-list>.sh-btn{margin-top:6px;flex:none}
+@media (max-width:1000px){.sh:has(.sh-menu) .sh-links>a,.sh:has(.sh-menu) .sh-links>a[aria-current],.sh .sh-start{display:none}.sh .sh-menu{display:block}}
 @media (max-width:560px){.sh .sh-wrap{padding:0 16px;gap:12px}.sh .sh-btn-ghost{display:none}.sh .sh-links>a[aria-current]{display:none}}
-@media (max-width:400px){.sh .sh-wrap{gap:8px}.sh .sh-btn{padding:10px 14px}.sh .sh-btn svg{display:none}}
+@media (max-width:400px){.sh .sh-wrap{gap:8px}.sh .sh-btn{padding:10px 14px}.sh .sh-actions>.sh-btn svg{display:none}}

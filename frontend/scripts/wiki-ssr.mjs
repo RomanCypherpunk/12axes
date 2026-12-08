@@ -68,7 +68,9 @@ export function wikiAssets(dist, dev) {
   return { css: css.map((file) => `/${file}`), js: `/${entry.file}` };
 }
 
-const json = (value) => JSON.stringify(value).replace(/</g, '\\u003c');
+// Créditos de imagem não aparecem nas páginas da wiki: fora dos dados embutidos, que se repetem em milhares de páginas.
+const UNUSED_PROPS = /^(image|flag|logo)(SourceName|SourceUrl|Note)$|^flagKind$/;
+const json = (value) => JSON.stringify(value, (key, item) => (UNUSED_PROPS.test(key) ? undefined : item)).replace(/</g, '\\u003c');
 
 function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, gaSnippet, escapeHtml, body, props, assets, webView, current }) {
   const head = catalogHead(L, { site, basePath, title, description, ogType, ogImage, css: '/wiki-shell.css', jsonLd, gaSnippet, escapeHtml }).replace(

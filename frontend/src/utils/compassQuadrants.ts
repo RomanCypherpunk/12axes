@@ -41,6 +41,17 @@ function mixHex(from: string, to: string, amount: number): string {
 }
 
 /**
+ * As linhas de dentro da grade, num quadrado de `side` px, como caminho SVG. Cada linha cai no meio de um pixel inteiro: o
+ * degradê repetido do CSS parava em frações de pixel e a imagem de compartilhar saía com linhas faltando.
+ */
+export function compassGridPath(side: number): string {
+  return Array.from({ length: COMPASS_CELLS - 1 }, (_, index) => {
+    const at = Math.round(((index + 1) * side) / COMPASS_CELLS) + 0.5;
+    return `M${at} 0V${side}M0 ${at}H${side}`;
+  }).join('');
+}
+
+/**
  * A cor de cada quadradinho (coluna e linha a partir do canto de cima à esquerda): os quatro quadrantes em degradê onde se
  * cruzam e, no alto, o encontro do vermelho e do azul com o roxo da Terceira Posição.
  */

@@ -9,7 +9,7 @@ import { religiousPoleIcon } from '../data/religionIcons';
 import { qrModules } from './qrMatrix';
 import type { Religion } from './religion';
 import { shortResultUrl } from './shortLinks';
-import { COMPASS_CELLS, compassBlendCells } from './compassQuadrants';
+import { COMPASS_CELLS, compassBlendCells, compassGridPath } from './compassQuadrants';
 import { computeCompass, type CompassPosition } from './politicalCompass';
 
 /**
@@ -844,15 +844,13 @@ function buildShareCompass(position: CompassPosition, color: { base: string; bg:
   // As duas linhas do "+": a cor do espectro do cartão, 50% mais escura.
   const axisInk = mixHex(color.base, '#000000', 0.5);
   const mark = (style: Style) => el('i', { position: 'absolute', display: 'block', ...style });
+  const lines = svgEl('svg', { viewBox: `0 0 ${COMPASS_SIDE} ${COMPASS_SIDE}`, width: COMPASS_SIDE, height: COMPASS_SIDE });
+  lines.append(svgEl('path', { d: compassGridPath(COMPASS_SIDE), stroke: gridLine, 'stroke-width': 1, fill: 'none' }));
+  Object.assign(lines.style, { position: 'absolute', inset: '0' });
   grid.append(
     blend,
-    mark({
-      inset: '0',
-      borderRadius: '10px',
-      backgroundImage: `linear-gradient(to right, ${gridLine} 1px, transparent 1px), linear-gradient(to bottom, ${gridLine} 1px, transparent 1px)`,
-      backgroundSize: '5% 5%',
-      boxShadow: `inset 0 0 0 1px ${gridLine}`
-    }),
+    lines,
+    mark({ inset: '0', borderRadius: '10px', boxShadow: `inset 0 0 0 1px ${gridLine}` }),
     mark({ left: '-2%', right: '-2%', top: '50%', height: '2px', marginTop: '-1px', background: axisInk }),
     mark({ top: '-2%', bottom: '-2%', left: '50%', width: '2px', marginLeft: '-1px', background: axisInk })
   );
