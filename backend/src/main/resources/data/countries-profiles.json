@@ -6135,5 +6135,73 @@
       "moral": 6.4,
       "tecnologia": 39.4
     }
+  },
+  {
+    "countryId": "china-ming",
+    "vector": {
+      "estrutura": 9.9,
+      "representacao": 6.3,
+      "poder": 93.7,
+      "imigracao": 81.3,
+      "diplomacia": 84.4,
+      "intervencao": 16.7,
+      "economia": 58.1,
+      "controle": 72.1,
+      "comercio": 87.1,
+      "religiao": 28.9,
+      "moral": 10.0,
+      "tecnologia": 34.6
+    }
+  },
+  {
+    "countryId": "japao-muromachi",
+    "vector": {
+      "estrutura": 64.5,
+      "representacao": 9.3,
+      "poder": 74.2,
+      "imigracao": 63.5,
+      "diplomacia": 83.5,
+      "intervencao": 49.1,
+      "economia": 33.1,
+      "controle": 74.5,
+      "comercio": 36.0,
+      "religiao": 15.8,
+      "moral": 30.2,
+      "tecnologia": 43.0
+    }
+  },
+  {
+    "countryId": "japao-yamato",
+    "vector": {
+      "estrutura": 12.3,
+      "representacao": 6.3,
+      "poder": 84.1,
+      "imigracao": 42.9,
+      "diplomacia": 82.9,
+      "intervencao": 14.9,
+      "economia": 74.1,
+      "controle": 83.5,
+      "comercio": 70.7,
+      "religiao": 6.2,
+      "moral": 24.3,
+      "tecnologia": 57.1
+    }
+  },
+  {
+    "countryId": "china-de-beiyang",
+    "vector": {
+      "estrutura": 22.6,
+      "representacao": 15.4,
+      "poder": 88.1,
+      "imigracao": 73.8,
+      "diplomacia": 72.8,
+      "intervencao": 34.8,
+      "economia": 33.1,
+      "controle": 57.9,
+      "comercio": 64.5,
+      "religiao": 35.1,
+      "moral": 11.7,
+      "tecnologia": 64.2
+    }
   }
 ]
