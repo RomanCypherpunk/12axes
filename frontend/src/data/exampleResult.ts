@@ -3560,12 +3560,75 @@ const fr: ExampleResult[] = [
 const zh: ExampleResult[] = [
   {
     ideology: {
-      ideologyId: 'socialismo-marxista',
-      name: '马克思主义社会主义',
+      ideologyId: 'socialismo-chines',
+      name: '中国社会主义',
       category: '激进左翼',
-      description: '马克思的原初学说，把历史分析为阶级斗争，预言资本主义将被无产阶级革命超越，废除生产资料私有制，并强烈批判宗教。',
-      longDescription: '马克思的原初学说，把历史分析为阶级斗争，预言资本主义将被无产阶级革命超越，废除生产资料私有制，并强烈批判宗教。',
-      phrase: '我希望无产阶级革命废除生产资料私有制，超越作为人民鸦片的宗教。',
+      description: '与习近平相联系的21世纪中共学说，结合党的集中领导和社会主义现代化，主张民族复兴、公有制为主体，以及容纳私营企业和科技创新的社会主义市场经济。',
+      longDescription: '与习近平相联系的21世纪中共学说，结合党的集中领导和社会主义现代化，主张民族复兴、公有制为主体，以及容纳私营企业和科技创新的社会主义市场经济。',
+      phrase: '我希望在党的领导下实现中国现代化，把计划与市场结合，靠科技自立自强走向共同富裕。',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'chongqing',
+      name: '重庆（中国）',
+      category: '工业统制型市镇',
+      description: '中国面积最大的直辖市，重庆兼有重工业、汽车生产基地和开往欧洲的货运班列，以及薄熙来的“重庆模式”（公租房、打黑、唱红歌），该模式于2012年终结。',
+      flagPath: '/countries/flags/chongqing.png',
+      historical: false,
+      period: '',
+      compatibility: 99
+    },
+    personality: {
+      personalityId: 'jiang-zemin',
+      name: '江泽民',
+      role: '中国前领导人',
+      category: 'politico',
+      lifespan: '1926–2022',
+      description: '1989至2002年任中共中央总书记，江泽民在天安门事件后维护一党执政，取缔法轮功，提出“三个代表”，推动入世和国企改革。',
+      imagePath: '/personalities/portraits/jiang-zemin.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 12,
+        rightPercent: 88,
+        dominantPole: '专制',
+        intensity: '非常明显'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 68,
+        rightPercent: 32,
+        dominantPole: '公有',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 35,
+        rightPercent: 65,
+        dominantPole: '传统主义',
+        intensity: '偏向'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'socialismo',
+      name: '社会主义',
+      category: '左翼',
+      description: '主张生产资料社会或集体所有、以经济计划克服资本主义剥削的广义学说，革命和改良两条道路都接受。',
+      longDescription: '主张生产资料社会或集体所有、以经济计划克服资本主义剥削的广义学说，革命和改良两条道路都接受。',
+      phrase: '我希望社会没有剥削，生产资料归集体，以经济计划取代资本主义市场。',
       compatibility: 98
     },
     country: {
@@ -3623,158 +3686,32 @@ const zh: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'populismo-de-esquerda',
-      name: '左翼民粹主义',
-      category: '左翼',
-      description: '动员人民反对经济精英的流派，以反建制的大众话语主张再分配、公共控制、国家主权、公投式民主和广泛社会政策。',
-      longDescription: '动员人民反对经济精英的流派，以反建制的大众话语主张再分配、公共控制、国家主权、公投式民主和广泛社会政策。',
-      phrase: '我希望动员人民反对经济精英，通过全民公决，由国家把财富再分配给底层。',
-      compatibility: 98
-    },
-    country: {
-      countryId: 'cidade-do-mexico',
-      name: '墨西哥城（墨西哥）',
-      category: '进步社会型地区',
-      description: '墨西哥首都和联邦实体，1997年起由左翼执政，现由国家复兴运动党的布鲁加达主政。率先实现堕胎合法化（2007年）和同性婚姻（2009年），社会项目多，城市、政府和文化分量重。',
-      flagPath: '/countries/flags/cidade-do-mexico.png',
-      historical: false,
-      period: '',
-      compatibility: 96
-    },
-    personality: {
-      personalityId: 'lula-da-silva',
-      name: '卢拉',
-      role: '巴西总统',
-      category: 'politico',
-      lifespan: '1945–',
-      description: '巴西政治家卢拉从工会活动走到总统之位，以社会项目、扶贫政策和强国家的发展方案引领左翼。',
-      imagePath: '/personalities/portraits/lula-da-silva.jpg',
-      compatibility: 98
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: '代议方式',
-        leftPole: '民主',
-        rightPole: '专制',
-        leftPercent: 78,
-        rightPercent: 22,
-        dominantPole: '民主',
-        intensity: '明显'
-      },
-      {
-        axisId: 'economia',
-        label: '经济',
-        leftPole: '公有',
-        rightPole: '私有',
-        leftPercent: 79,
-        rightPercent: 21,
-        dominantPole: '公有',
-        intensity: '明显'
-      },
-      {
-        axisId: 'moral',
-        label: '道德',
-        leftPole: '进步主义',
-        rightPole: '传统主义',
-        leftPercent: 69,
-        rightPercent: 31,
-        dominantPole: '进步主义',
-        intensity: '偏向'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'terceira-via',
-      name: '第三条道路',
+      ideologyId: 'tridemismo',
+      name: '三民主义',
       category: '中间派',
-      description: '1990年代布莱尔、克林顿和吉登斯推动的中左翼革新，接受全球化市场和财政纪律，以促进就业取代福利，对犯罪强硬并支持自由派干预。',
-      longDescription: '1990年代布莱尔、克林顿和吉登斯推动的中左翼革新，接受全球化市场和财政纪律，以促进就业取代福利，对犯罪强硬并支持自由派干预。',
-      phrase: '我希望市场全球化，国家投资教育、以工作换福利，对犯罪及其根源毫不手软。',
+      description: '孙中山的共和学说，以民族、民权、民生三大主义表述，其纲领设想过渡性的训政、主权在民和社会经济改革。',
+      longDescription: '孙中山的共和学说，以民族、民权、民生三大主义表述，其纲领设想过渡性的训政、主权在民和社会经济改革。',
+      phrase: '我希望解放民族，经革命训政后把政权交给人民，以国家建设保障民生。',
       compatibility: 98
     },
     country: {
-      countryId: 'inglaterra',
-      name: '英格兰（英国）',
-      category: '自由保守构成国',
-      description: '英国最大的构成国，英格兰没有自己的议会、由威斯敏斯特直接治理，有国教英格兰教会、国民医疗服务体系和伦敦金融中心，脱欧公投中多数赞成，民粹票数上升。',
-      flagPath: '/countries/flags/inglaterra.png',
-      historical: false,
-      period: '',
-      compatibility: 96
-    },
-    personality: {
-      personalityId: 'macron',
-      name: '埃马纽埃尔·马克龙',
-      role: '法国总统',
-      category: 'politico',
-      lifespan: '1977–',
-      description: '法国政治家马克龙以中间派自由改革者身份当选总统，主张市场、欧洲一体化和经济改革，试图超越左右对立。',
-      imagePath: '/personalities/portraits/macron.jpg',
-      compatibility: 98
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: '代议方式',
-        leftPole: '民主',
-        rightPole: '专制',
-        leftPercent: 65,
-        rightPercent: 35,
-        dominantPole: '民主',
-        intensity: '偏向'
-      },
-      {
-        axisId: 'economia',
-        label: '经济',
-        leftPole: '公有',
-        rightPole: '私有',
-        leftPercent: 44,
-        rightPercent: 56,
-        dominantPole: '私有',
-        intensity: '均衡'
-      },
-      {
-        axisId: 'moral',
-        label: '道德',
-        leftPole: '进步主义',
-        rightPole: '传统主义',
-        leftPercent: 69,
-        rightPercent: 31,
-        dominantPole: '进步主义',
-        intensity: '偏向'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'populismo-de-direita',
-      name: '右翼民粹主义',
-      category: '右翼',
-      description: '动员人民反对政治和文化精英的流派，以个人化领袖为中心，结合民族主义、限制移民、传统价值、公共宗教、强力安全和反建制的经济实用主义。',
-      longDescription: '动员人民反对政治和文化精英的流派，以个人化领袖为中心，结合民族主义、限制移民、传统价值、公共宗教、强力安全和反建制的经济实用主义。',
-      phrase: '我希望人民团结起来反对脱离群众的精英，边境受控、价值传统，由领袖恢复秩序。',
-      compatibility: 98
-    },
-    country: {
-      countryId: 'imperio-alemao',
-      name: '德意志帝国',
-      category: '立宪军国君主国',
-      description: '1871年至1918年的德意志帝国结合普鲁士主导的联邦制、有限立宪君主制、帝国议会男子普选、皇帝与首相的强大权威、快速工业化、军国主义和崛起大国的外交。',
-      flagPath: '/countries/flags/imperio-alemao.png',
+      countryId: 'mexico-de-cardenas',
+      name: '卡德纳斯时期的墨西哥',
+      category: '民族农业民粹',
+      description: '卡德纳斯主义鼎盛时期的政府，以石油国有化、村社土改、吸纳工农、大众世俗化和强势总统领导标志着墨西哥革命的制度化。',
+      flagPath: '/countries/flags/mexico-de-cardenas.png',
       historical: true,
-      period: '1871–1918',
+      period: '1934–1940',
       compatibility: 94
     },
     personality: {
-      personalityId: 'donald-trump',
-      name: '唐纳德·特朗普',
-      role: '美国第47任总统',
+      personalityId: 'sun-yat-sen',
+      name: '孙中山',
+      role: '现代中国之父',
       category: 'politico',
-      lifespan: '1946–',
-      description: '企业家、美国总统特朗普领导MAGA运动的民族民粹主义，以关税保护、限制移民和反建制话语重新定义右翼。',
-      imagePath: '/personalities/portraits/donald-trump.jpg',
+      lifespan: '1866–1925',
+      description: '中国政治家孙中山领导推翻帝制的革命、建立中华民国，提出融民族、民权、民生于一体的三民主义。',
+      imagePath: '/personalities/portraits/sun-yat-sen.jpg',
       compatibility: 98
     },
     axes: [
@@ -3783,9 +3720,9 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 39,
-        rightPercent: 61,
-        dominantPole: '专制',
+        leftPercent: 58,
+        rightPercent: 42,
+        dominantPole: '民主',
         intensity: '偏向'
       },
       {
@@ -3793,134 +3730,8 @@ const zh: ExampleResult[] = [
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 25,
-        rightPercent: 75,
-        dominantPole: '私有',
-        intensity: '明显'
-      },
-      {
-        axisId: 'moral',
-        label: '道德',
-        leftPole: '进步主义',
-        rightPole: '传统主义',
-        leftPercent: 21,
-        rightPercent: 79,
-        dominantPole: '传统主义',
-        intensity: '明显'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'neoliberalismo-autoritario',
-      name: '威权新自由主义',
-      category: '极右翼',
-      description: '在军事独裁下推行激进自由市场政策的政体，实行私有化、贸易开放、任用芝加哥学派经济学家，以秩序和反共之名限制工会、政党和反对者。',
-      longDescription: '在军事独裁下推行激进自由市场政策的政体，实行私有化、贸易开放、任用芝加哥学派经济学家，以秩序和反共之名限制工会、政党和反对者。',
-      phrase: '我希望在强力政府下开放市场、私有化、严守财政纪律，维持政治秩序并限制反对派。',
-      compatibility: 98
-    },
-    country: {
-      countryId: 'chile-de-pinochet',
-      name: '皮诺切特时期的智利',
-      category: '新自由主义军事独裁',
-      description: '1973年政变产生的军事独裁，皮诺切特的智利把严酷政治镇压与率先推行新自由主义市场改革结合起来，深刻影响了国家经济和记忆。',
-      flagPath: '/countries/flags/chile-de-pinochet.png',
-      historical: true,
-      period: '1973–1990',
-      compatibility: 98
-    },
-    personality: {
-      personalityId: 'augusto-pinochet',
-      name: '奥古斯托·皮诺切特',
-      role: '智利独裁者',
-      category: 'politico',
-      lifespan: '1915–2006',
-      description: '智利将军和独裁者皮诺切特推翻阿连德，建立反共军政府，结合政治镇压、威权保守和新自由主义改革。',
-      imagePath: '/personalities/portraits/augusto-pinochet.jpg',
-      compatibility: 98
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: '代议方式',
-        leftPole: '民主',
-        rightPole: '专制',
-        leftPercent: 14,
-        rightPercent: 86,
-        dominantPole: '专制',
-        intensity: '明显'
-      },
-      {
-        axisId: 'economia',
-        label: '经济',
-        leftPole: '公有',
-        rightPole: '私有',
-        leftPercent: 12,
-        rightPercent: 88,
-        dominantPole: '私有',
-        intensity: '非常明显'
-      },
-      {
-        axisId: 'moral',
-        label: '道德',
-        leftPole: '进步主义',
-        rightPole: '传统主义',
-        leftPercent: 11,
-        rightPercent: 89,
-        dominantPole: '传统主义',
-        intensity: '非常明显'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'fascismo',
-      name: '法西斯主义',
-      category: '第三立场',
-      description: '鼓吹民族复兴的极端民族主义学说，拒斥自由主义和马克思主义，颂扬极权国家和唯一领袖，视行动和暴力为再生手段，把民族当作世俗宗教；除得名于意大利政权的版本外还有多种变体。',
-      longDescription: '鼓吹民族复兴的极端民族主义学说，拒斥自由主义和马克思主义，颂扬极权国家和唯一领袖，视行动和暴力为再生手段，把民族当作世俗宗教；除得名于意大利政权的版本外还有多种变体。',
-      phrase: '我希望民族在强力国家和唯一领袖之下得到颂扬，实行军国主义、群众动员，以法团服务祖国。',
-      compatibility: 98
-    },
-    country: {
-      countryId: 'republica-social-italiana',
-      name: '意大利社会共和国',
-      category: '法西斯通敌独裁',
-      description: '1943年停战后墨索里尼在德占意大利北部建立的纳粹傀儡国。是许诺经济“社会化”的共和法西斯政权，与游击队打内战直至1945年。',
-      flagPath: '/countries/flags/republica-social-italiana.png',
-      historical: true,
-      period: '1943–1945',
-      compatibility: 98
-    },
-    personality: {
-      personalityId: 'mussolini',
-      name: '贝尼托·墨索里尼',
-      role: '法西斯主义创始人',
-      category: 'politico',
-      lifespan: '1883–1945',
-      description: '法西斯主义创始人，墨索里尼以领袖崇拜和法团国家实行极权独裁。青年时无神论反教权，后因1929年《拉特兰条约》与教会结盟，出于权宜多于信仰。',
-      imagePath: '/personalities/portraits/mussolini.jpg',
-      compatibility: 98
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: '代议方式',
-        leftPole: '民主',
-        rightPole: '专制',
-        leftPercent: 11,
-        rightPercent: 89,
-        dominantPole: '专制',
-        intensity: '非常明显'
-      },
-      {
-        axisId: 'economia',
-        label: '经济',
-        leftPole: '公有',
-        rightPole: '私有',
-        leftPercent: 66,
-        rightPercent: 34,
+        leftPercent: 70,
+        rightPercent: 30,
         dominantPole: '公有',
         intensity: '偏向'
       },
@@ -3929,41 +3740,41 @@ const zh: ExampleResult[] = [
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 23,
-        rightPercent: 77,
+        leftPercent: 35,
+        rightPercent: 65,
         dominantPole: '传统主义',
-        intensity: '明显'
+        intensity: '偏向'
       }
     ]
   },
   {
     ideology: {
-      ideologyId: 'anarcocapitalismo',
-      name: '无政府资本主义',
-      category: '自由意志主义',
-      description: '主张废除国家、全社会通过契约和自由市场组织起来的流派，安全、司法和服务由相互竞争的私营公司在绝对产权下提供。',
-      longDescription: '主张废除国家、全社会通过契约和自由市场组织起来的流派，安全、司法和服务由相互竞争的私营公司在绝对产权下提供。',
-      phrase: '我希望废除国家，一切靠契约和自由市场组织，安全与司法由私营公司出售。',
+      ideologyId: 'confucionismo',
+      name: '儒家思想',
+      category: '右翼',
+      description: '把政治秩序建立在君主德行、礼制等级和孝道之上的学说，推崇贤能官僚和道德教化，胜过强制性法律或民众参与。',
+      longDescription: '把政治秩序建立在君主德行、礼制等级和孝道之上的学说，推崇贤能官僚和道德教化，胜过强制性法律或民众参与。',
+      phrase: '我希望秩序建立在君德、孝道和贤能官僚之上，而非强制法律或投票。',
       compatibility: 98
     },
     country: {
-      countryId: 'eua-new-hampshire',
-      name: '新罕布什尔州（美国）',
-      category: '自由意志财税地区',
-      description: '美国东北部小州，新罕布什尔以浓厚的自由意志主义文化、低税、不征州所得税和把自由置于一切之上的州训闻名。',
-      flagPath: '/countries/flags/eua-new-hampshire.png',
+      countryId: 'tadjiquistao',
+      name: '塔吉克斯坦',
+      category: '世俗世袭独裁',
+      description: '塔吉克斯坦自1992年起由拉赫蒙执政，权力逐步移交其子，反对党被取缔，打压伊斯兰主义者和头巾，经济靠侨汇和铝业，依赖俄中。',
+      flagPath: '/countries/flags/tadjiquistao.png',
       historical: false,
       period: '',
-      compatibility: 92
+      compatibility: 95
     },
     personality: {
-      personalityId: 'rothbard',
-      name: '默里·罗斯巴德',
-      role: '无政府资本主义之父',
-      category: 'economista',
-      lifespan: '1926–1995',
-      description: '美国经济学家罗斯巴德是无政府资本主义的主要阐述者，主张废除国家、绝对私有产权，由自由市场提供安全和司法。',
-      imagePath: '/personalities/portraits/rothbard.jpg',
+      personalityId: 'confucio',
+      name: '孔子',
+      role: '儒家创始人',
+      category: 'religioso',
+      lifespan: '551–479 BC',
+      description: '中国古代哲人孔子创立以德行、社会和谐、尊重等级和传统为基础的伦理，数千年来塑造中国文化、道德和政治。',
+      imagePath: '/personalities/portraits/confucio.jpg',
       compatibility: 98
     },
     axes: [
@@ -3972,9 +3783,9 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 78,
-        rightPercent: 22,
-        dominantPole: '民主',
+        leftPercent: 22,
+        rightPercent: 78,
+        dominantPole: '专制',
         intensity: '明显'
       },
       {
@@ -3982,8 +3793,197 @@ const zh: ExampleResult[] = [
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 6,
-        rightPercent: 94,
+        leftPercent: 59,
+        rightPercent: 41,
+        dominantPole: '公有',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 24,
+        rightPercent: 76,
+        dominantPole: '传统主义',
+        intensity: '明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'militarismo',
+      name: '军国主义',
+      category: '极右翼',
+      description: '以军队为政治权力核心的政体，由军政府或军队等级体系治理，强调集权、纪律、秩序和扩张，文官政治服从军事指挥。',
+      longDescription: '以军队为政治权力核心的政体，由军政府或军队等级体系治理，强调集权、纪律、秩序和扩张，文官政治服从军事指挥。',
+      phrase: '我希望国家由军队指挥，以纪律和秩序为核心价值，文官政治服从军令。',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'china-de-chiang-kai-shek',
+      name: '蒋介石时期的中国',
+      category: '民族主义一党共和国',
+      description: '国民党统治大陆的中华民国：一党训政、民族主义和三民主义、新生活运动、清剿共产党、抗日战争，以及持续到1949年的内战。',
+      flagPath: '/countries/flags/china-de-chiang-kai-shek.png',
+      historical: true,
+      period: '1928–1949',
+      compatibility: 100
+    },
+    personality: {
+      personalityId: 'chiang-kai-shek',
+      name: '蒋介石',
+      role: '国民党领袖',
+      category: 'politico',
+      lifespan: '1887–1975',
+      description: '国民党和中华民国领导人蒋介石领导对共产党和日本占领的斗争，1949年败退后在台湾实行一党统治和戒严，坚决反共、威权发展。',
+      imagePath: '/personalities/portraits/chiang-kai-shek.png',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 12,
+        rightPercent: 88,
+        dominantPole: '专制',
+        intensity: '非常明显'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 39,
+        rightPercent: 61,
+        dominantPole: '私有',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 12,
+        rightPercent: 88,
+        dominantPole: '传统主义',
+        intensity: '非常明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'capitalismo-de-estado',
+      name: '国家资本主义',
+      category: '第三立场',
+      description: '国家拥有或控制战略企业并在市场经济中以营利方式经营的制度，借主权基金、公共银行和计划使私人资本服从政府目标。',
+      longDescription: '国家拥有或控制战略企业并在市场经济中以营利方式经营的制度，借主权基金、公共银行和计划使私人资本服从政府目标。',
+      phrase: '我希望国家作为股东掌控战略部门，在市场中逐利竞争，让私人资本服从国家计划。',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'tadjiquistao',
+      name: '塔吉克斯坦',
+      category: '世俗世袭独裁',
+      description: '塔吉克斯坦自1992年起由拉赫蒙执政，权力逐步移交其子，反对党被取缔，打压伊斯兰主义者和头巾，经济靠侨汇和铝业，依赖俄中。',
+      flagPath: '/countries/flags/tadjiquistao.png',
+      historical: false,
+      period: '',
+      compatibility: 96
+    },
+    personality: {
+      personalityId: 'chiang-ching-kuo',
+      name: '蒋经国',
+      role: '台湾总统',
+      category: 'politico',
+      lifespan: '1910–1988',
+      description: '蒋介石之子，曾留苏，掌管国民党情治系统，历任台湾行政院长和总统（1978–88年），推行十大建设，晚年解除戒严、开启民主转型。',
+      imagePath: '/personalities/portraits/chiang-ching-kuo.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 30,
+        rightPercent: 70,
+        dominantPole: '专制',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 59,
+        rightPercent: 41,
+        dominantPole: '公有',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 18,
+        rightPercent: 82,
+        dominantPole: '传统主义',
+        intensity: '明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'minarquismo',
+      name: '最小政府主义',
+      category: '自由意志主义',
+      description: '自由意志主义分支，主张国家仅限于警察、法院和国防，其余交给市场和私人积极性，保护个人权利而不压迫自由。',
+      longDescription: '自由意志主义分支，主张国家仅限于警察、法院和国防，其余交给市场和私人积极性，保护个人权利而不压迫自由。',
+      phrase: '我希望政府最小化，仅限警察、法院和国防，其余留给自由市场和私人积极性。',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'suica-zug',
+      name: '楚格州（瑞士）',
+      category: '加密财政地区',
+      description: '瑞士最小的州之一，也是全球税率最低的地区之一，楚格以低税吸引控股公司和基金会，是以太坊所在的“加密谷”，接受比特币缴税，实行州直接民主。',
+      flagPath: '/countries/flags/suica-zug.png',
+      historical: false,
+      period: '',
+      compatibility: 95
+    },
+    personality: {
+      personalityId: 'milton-friedman',
+      name: '米尔顿·弗里德曼',
+      role: '货币主义之父',
+      category: 'economista',
+      lifespan: '1912–2006',
+      description: '美国经济学家弗里德曼引领新自由主义和货币主义，认为自由市场、货币稳定和更小的政府是自由与繁荣的必要条件。',
+      imagePath: '/personalities/portraits/milton-friedman.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 68,
+        rightPercent: 32,
+        dominantPole: '民主',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 11,
+        rightPercent: 89,
         dominantPole: '私有',
         intensity: '非常明显'
       },
@@ -3992,8 +3992,8 @@ const zh: ExampleResult[] = [
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 54,
-        rightPercent: 46,
+        leftPercent: 50,
+        rightPercent: 50,
         dominantPole: '进步主义',
         intensity: '均衡'
       }
@@ -4001,32 +4001,32 @@ const zh: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'anarquismo',
-      name: '无政府主义',
+      ideologyId: 'anarcodistributismo',
+      name: '无政府分配主义',
       category: '无政府主义',
-      description: '拒绝国家和一切强制权威的哲学，主张通过自愿结社、合作和自我管理自由组织社会，以自由和平等为核心价值。',
-      longDescription: '拒绝国家和一切强制权威的哲学，主张通过自愿结社、合作和自我管理自由组织社会，以自由和平等为核心价值。',
-      phrase: '我希望建立无国家社会，以自愿结社和互助组织起来，让自由和平等取代一切强制权威。',
+      description: '无政府主义与分配主义的综合，主张广泛分配财产和小规模生产，由没有国家和大垄断的自治社区和合作社组织。',
+      longDescription: '无政府主义与分配主义的综合，主张广泛分配财产和小规模生产，由没有国家和大垄断的自治社区和合作社组织。',
+      phrase: '我希望财产广泛分配给合作社和自治社区，小规模生产，没有国家和垄断。',
       compatibility: 98
     },
     country: {
-      countryId: 'aragao-e-catalunha-anarquistas-revolucao-espanhola',
-      name: '无政府主义的阿拉贡与加泰罗尼亚',
-      category: '集体自治无政府主义',
-      description: '西班牙革命期间，阿拉贡和加泰罗尼亚部分地区进行无政府主义实验，土地和工厂集体化、工人自治，不设中央国家组织社会。',
-      flagPath: '/countries/flags/aragao-e-catalunha-anarquistas-revolucao-espanhola.png',
-      historical: true,
-      period: '1936–1939',
-      compatibility: 98
+      countryId: 'eua-oregon',
+      name: '俄勒冈州（美国）',
+      category: '生态进步地区',
+      description: '西海岸州，俄勒冈实行邮寄投票和公民倡议，环保意识强、宗教色彩在全美最淡之列，毒品和协助死亡法律宽松，经济靠林业、科技和葡萄酒。',
+      flagPath: '/countries/flags/eua-oregon.png',
+      historical: false,
+      period: '',
+      compatibility: 91
     },
     personality: {
-      personalityId: 'bakunin',
-      name: '米哈伊尔·巴枯宁',
-      role: '集体无政府主义创始人',
-      category: 'teorico',
-      lifespan: '1814–1876',
-      description: '俄国革命家巴枯宁是集体无政府主义大理论家，反对国家和威权马克思主义，主张自发社会革命和社区与劳动者的自由联合。',
-      imagePath: '/personalities/portraits/bakunin.jpg',
+      personalityId: 'zhuangzi',
+      name: '庄子',
+      role: '道家哲学家',
+      category: 'filosofo',
+      lifespan: '约369–约286 BC',
+      description: '战国道家哲人、《庄子》作者，推崇逍遥自在、相对主义和简朴自然的生活，拒绝出仕，鄙夷世俗道德和国家野心。',
+      imagePath: '/personalities/portraits/zhuangzi.jpg',
       compatibility: 98
     },
     axes: [
@@ -4035,8 +4035,8 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 80,
-        rightPercent: 20,
+        leftPercent: 86,
+        rightPercent: 14,
         dominantPole: '民主',
         intensity: '明显'
       },
@@ -4045,18 +4045,18 @@ const zh: ExampleResult[] = [
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 81,
-        rightPercent: 19,
-        dominantPole: '公有',
-        intensity: '明显'
+        leftPercent: 48,
+        rightPercent: 52,
+        dominantPole: '私有',
+        intensity: '均衡'
       },
       {
         axisId: 'moral',
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 81,
-        rightPercent: 19,
+        leftPercent: 73,
+        rightPercent: 27,
         dominantPole: '进步主义',
         intensity: '明显'
       }
