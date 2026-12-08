@@ -236,12 +236,15 @@ public class IdeologyMatcherService {
         boolean it = QuizDataService.LANG_IT.equals(lang);
         boolean ru = QuizDataService.LANG_RU.equals(lang);
         boolean fr = QuizDataService.LANG_FR.equals(lang);
+        boolean zh = QuizDataService.LANG_ZH.equals(lang);
         DescriptionParts parts = splitDescription(cleanDescription(rawDescription));
         StringBuilder description = new StringBuilder(parts.summary());
-        if (!parts.summary().endsWith(".")) {
-            description.append(".");
+        if (!parts.summary().endsWith(".") && !parts.summary().endsWith("。")) {
+            description.append(zh ? "。" : ".");
         }
-        description.append(fr
+        description.append(zh
+                ? "匹配度表示你的回答与这一画像有多接近。"
+                : fr
                 ? " La compatibilité indique à quel point vos réponses se rapprochent de ce profil."
                 : ru
                 ? " Совместимость показывает, насколько ваши ответы близки к этому профилю."

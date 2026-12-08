@@ -170,6 +170,7 @@ public class ScoringService {
         return switch (QuizDataService.normalizeLang(lang)) {
             case QuizDataService.LANG_EN -> List.of("Balanced", "Leaning", "Strong", "Very strong").get(level);
             case QuizDataService.LANG_ES -> List.of("Equilibrado", "Inclinado", "Fuerte", "Muy fuerte").get(level);
+            case QuizDataService.LANG_ZH -> List.of("均衡", "偏向", "明显", "非常明显").get(level);
             case QuizDataService.LANG_FR -> List.of("Équilibré", "Tendance", "Fort", "Très fort").get(level);
             case QuizDataService.LANG_RU -> List.of("Сбалансированно", "Умеренно", "Сильно", "Очень сильно").get(level);
             case QuizDataService.LANG_IT -> List.of("Equilibrato", "Tendente", "Forte", "Molto forte").get(level);

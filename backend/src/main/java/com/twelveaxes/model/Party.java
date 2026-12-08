@@ -56,6 +56,11 @@ public record Party(
                 countryId, newCountryName, newCountryFlagPath, historical, period, religions);
     }
 
+    public Party withPeriod(String newPeriod) {
+        return new Party(id, name, category, description, logoPath, logoSourceName, logoSourceUrl, logoNote,
+                countryId, countryName, countryFlagPath, historical, newPeriod, religions);
+    }
+
     public Party withText(String newName, String newCategory, String newDescription) {
         return new Party(id, newName, newCategory, newDescription, logoPath, logoSourceName, logoSourceUrl,
                 logoNote, countryId, countryName, countryFlagPath, historical, period, religions);

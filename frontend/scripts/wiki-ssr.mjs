@@ -100,6 +100,7 @@ const COUNTRY_KIND = {
   de: { current: 'Heutiges Land', historical: 'Historisches Regime' },
   it: { current: 'Paese attuale', historical: 'Regime storico' },
   fr: { current: 'Pays actuel', historical: 'Régime historique' },
+  zh: { current: '现今国家', historical: '历史政权' },
   ru: { current: 'Современная страна', historical: 'Исторический режим' }
 };
 

@@ -71,6 +71,16 @@ describe('idioma pelo caminho', () => {
     expect(langForcedByPath('/francais')).toBeNull();
   });
 
+  it('chinês: /zh e /zh/compare forçam o idioma e o seletor troca as rotas', () => {
+    expect(langForcedByPath('/zh')).toBe('zh');
+    expect(langForcedByPath('/zh/compare/')).toBe('zh');
+    expect(langSwitchPath('/zh/compare', 'pt')).toBe('/compare');
+    expect(langSwitchPath('/compare', 'zh')).toBe('/zh/compare');
+    expect(langSwitchPath('/zh', 'de')).toBe('/de');
+    expect(langSwitchPath('/zh', 'pt')).toBe('/br');
+    expect(langForcedByPath('/zhongwen')).toBeNull();
+  });
+
   it('o toggle troca entre /compare e /en/compare', () => {
     expect(langSwitchPath('/compare', 'en')).toBe('/en/compare');
     expect(langSwitchPath('/en/compare/', 'pt')).toBe('/compare');

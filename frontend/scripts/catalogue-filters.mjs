@@ -8,6 +8,7 @@ import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
+import { ZH } from './locales/zh.mjs';
 
 export const FILTER_STR = {
   pt: {
@@ -92,6 +93,7 @@ FILTER_STR.de = { ...FILTER_STR.en, ...DE.filters };
 FILTER_STR.it = { ...FILTER_STR.en, ...IT.filters };
 FILTER_STR.ru = { ...FILTER_STR.en, ...RU.filters };
 FILTER_STR.fr = { ...FILTER_STR.en, ...FR.filters };
+FILTER_STR.zh = { ...FILTER_STR.en, ...ZH.filters };
 
 // Gera a string compacta de polos para busca instantânea no client-side.
 // Formato: "estrutura:l representacao:r:s poder:r ..." onde :s indica posição forte (>= 60 ou <= 40).

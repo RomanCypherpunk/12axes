@@ -3557,5 +3557,512 @@ const fr: ExampleResult[] = [
   }
 ];
 
+const zh: ExampleResult[] = [
+  {
+    ideology: {
+      ideologyId: 'socialismo-marxista',
+      name: '马克思主义社会主义',
+      category: '激进左翼',
+      description: '马克思的原初学说，把历史分析为阶级斗争，预言资本主义将被无产阶级革命超越，废除生产资料私有制，并强烈批判宗教。',
+      longDescription: '马克思的原初学说，把历史分析为阶级斗争，预言资本主义将被无产阶级革命超越，废除生产资料私有制，并强烈批判宗教。匹配度表示你的回答与这一画像有多接近。',
+      phrase: '我希望无产阶级革命废除生产资料私有制，超越作为人民鸦片的宗教。',
+      compatibility: 99
+    },
+    country: {
+      countryId: 'berlim',
+      name: '柏林（德国）',
+      category: '进步派都会城邦',
+      description: '德国首都和城市州，柏林2026年首次使左翼党成为第一大党。以干预式房租政策（2021年征收大房东房产公投）、波希米亚文化和多元移民著称。',
+      flagPath: '/countries/flags/berlim.png',
+      historical: false,
+      period: '',
+      compatibility: 87
+    },
+    personality: {
+      personalityId: 'karl-marx',
+      name: '卡尔·马克思',
+      role: '科学社会主义创始人',
+      category: 'economista',
+      lifespan: '1818–1883',
+      description: '德国哲学家和经济学家马克思创立历史唯物主义和资本主义批判，分析阶级斗争和劳动剥削，是社会主义和共产主义最大的思想来源。',
+      imagePath: '/personalities/portraits/karl-marx.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 51,
+        rightPercent: 49,
+        dominantPole: '民主',
+        intensity: '均衡'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 85,
+        rightPercent: 15,
+        dominantPole: '公有',
+        intensity: '明显'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 77,
+        rightPercent: 23,
+        dominantPole: '进步主义',
+        intensity: '明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'populismo-de-esquerda',
+      name: '左翼民粹主义',
+      category: '左翼',
+      description: '动员人民反对经济精英的流派，以反建制的大众话语主张再分配、公共控制、国家主权、公投式民主和广泛社会政策。',
+      longDescription: '动员人民反对经济精英的流派，以反建制的大众话语主张再分配、公共控制、国家主权、公投式民主和广泛社会政策。匹配度表示你的回答与这一画像有多接近。',
+      phrase: '我希望动员人民反对经济精英，通过全民公决，由国家把财富再分配给底层。',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'pais-de-gales',
+      name: '威尔士（英国）',
+      category: '劳工与民族主义构成国',
+      description: '拥有自己议会（Senedd）的英国构成国，威尔士实行威尔士语和英语双语，有后工业时代的劳工和工会传统、全民公费医疗，2026年起由民族主义的威尔士党执政。',
+      flagPath: '/countries/flags/pais-de-gales.png',
+      historical: false,
+      period: '',
+      compatibility: 90
+    },
+    personality: {
+      personalityId: 'lula-da-silva',
+      name: '卢拉',
+      role: '巴西总统',
+      category: 'politico',
+      lifespan: '1945–',
+      description: '巴西政治家卢拉从工会活动走到总统之位，以社会项目、扶贫政策和强国家的发展方案引领左翼。',
+      imagePath: '/personalities/portraits/lula-da-silva.jpg',
+      compatibility: 97
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 66,
+        rightPercent: 34,
+        dominantPole: '民主',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 93,
+        rightPercent: 7,
+        dominantPole: '公有',
+        intensity: '非常明显'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 75,
+        rightPercent: 25,
+        dominantPole: '进步主义',
+        intensity: '明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'terceira-via',
+      name: '第三条道路',
+      category: '中间派',
+      description: '1990年代布莱尔、克林顿和吉登斯推动的中左翼革新，接受全球化市场和财政纪律，以促进就业取代福利，对犯罪强硬并支持自由派干预。',
+      longDescription: '1990年代布莱尔、克林顿和吉登斯推动的中左翼革新，接受全球化市场和财政纪律，以促进就业取代福利，对犯罪强硬并支持自由派干预。匹配度表示你的回答与这一画像有多接近。',
+      phrase: '我希望市场全球化，国家投资教育、以工作换福利，对犯罪及其根源毫不手软。',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'inglaterra',
+      name: '英格兰（英国）',
+      category: '自由保守构成国',
+      description: '英国最大的构成国，英格兰没有自己的议会、由威斯敏斯特直接治理，有国教英格兰教会、国民医疗服务体系和伦敦金融中心，脱欧公投中多数赞成，民粹票数上升。',
+      flagPath: '/countries/flags/inglaterra.png',
+      historical: false,
+      period: '',
+      compatibility: 96
+    },
+    personality: {
+      personalityId: 'macron',
+      name: '埃马纽埃尔·马克龙',
+      role: '法国总统',
+      category: 'politico',
+      lifespan: '1977–',
+      description: '法国政治家马克龙以中间派自由改革者身份当选总统，主张市场、欧洲一体化和经济改革，试图超越左右对立。',
+      imagePath: '/personalities/portraits/macron.jpg',
+      compatibility: 97
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 74,
+        rightPercent: 26,
+        dominantPole: '民主',
+        intensity: '明显'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 53,
+        rightPercent: 47,
+        dominantPole: '公有',
+        intensity: '均衡'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 76,
+        rightPercent: 24,
+        dominantPole: '进步主义',
+        intensity: '明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'populismo-de-direita',
+      name: '右翼民粹主义',
+      category: '右翼',
+      description: '动员人民反对政治和文化精英的流派，以个人化领袖为中心，结合民族主义、限制移民、传统价值、公共宗教、强力安全和反建制的经济实用主义。',
+      longDescription: '动员人民反对政治和文化精英的流派，以个人化领袖为中心，结合民族主义、限制移民、传统价值、公共宗教、强力安全和反建制的经济实用主义。匹配度表示你的回答与这一画像有多接近。',
+      phrase: '我希望人民团结起来反对脱离群众的精英，边境受控、价值传统，由领袖恢复秩序。',
+      compatibility: 99
+    },
+    country: {
+      countryId: 'polonia',
+      name: '波兰',
+      category: '民族天主教共和国',
+      description: '东欧议会制共和国，波兰兼有民主、强烈的天主教和民族认同以及增长中的市场经济，政治以保守与自由之间的张力为特征。',
+      flagPath: '/countries/flags/polonia.png',
+      historical: false,
+      period: '',
+      compatibility: 91
+    },
+    personality: {
+      personalityId: 'donald-trump',
+      name: '唐纳德·特朗普',
+      role: '美国第47任总统',
+      category: 'politico',
+      lifespan: '1946–',
+      description: '企业家、美国总统特朗普领导MAGA运动的民族民粹主义，以关税保护、限制移民和反建制话语重新定义右翼。',
+      imagePath: '/personalities/portraits/donald-trump.jpg',
+      compatibility: 97
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 49,
+        rightPercent: 51,
+        dominantPole: '专制',
+        intensity: '均衡'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 35,
+        rightPercent: 65,
+        dominantPole: '私有',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 8,
+        rightPercent: 92,
+        dominantPole: '传统主义',
+        intensity: '非常明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'neoliberalismo-autoritario',
+      name: '威权新自由主义',
+      category: '极右翼',
+      description: '在军事独裁下推行激进自由市场政策的政体，实行私有化、贸易开放、任用芝加哥学派经济学家，以秩序和反共之名限制工会、政党和反对者。',
+      longDescription: '在军事独裁下推行激进自由市场政策的政体，实行私有化、贸易开放、任用芝加哥学派经济学家，以秩序和反共之名限制工会、政党和反对者。匹配度表示你的回答与这一画像有多接近。',
+      phrase: '我希望在强力政府下开放市场、私有化、严守财政纪律，维持政治秩序并限制反对派。',
+      compatibility: 99
+    },
+    country: {
+      countryId: 'bahrein',
+      name: '巴林',
+      category: '逊尼派海湾君主国',
+      description: '波斯湾君主国，由逊尼派哈利法家族统治什叶派多数，巴林兼有自由化的金融中心、权力有限的议会、2011年以来对反对派的镇压以及与沙特和美国的结盟。',
+      flagPath: '/countries/flags/bahrein.gif',
+      historical: false,
+      period: '',
+      compatibility: 91
+    },
+    personality: {
+      personalityId: 'augusto-pinochet',
+      name: '奥古斯托·皮诺切特',
+      role: '智利独裁者',
+      category: 'politico',
+      lifespan: '1915–2006',
+      description: '智利将军和独裁者皮诺切特推翻阿连德，建立反共军政府，结合政治镇压、威权保守和新自由主义改革。',
+      imagePath: '/personalities/portraits/augusto-pinochet.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 4,
+        rightPercent: 96,
+        dominantPole: '专制',
+        intensity: '非常明显'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 17,
+        rightPercent: 83,
+        dominantPole: '私有',
+        intensity: '明显'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 10,
+        rightPercent: 90,
+        dominantPole: '传统主义',
+        intensity: '非常明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'fascismo',
+      name: '法西斯主义',
+      category: '第三立场',
+      description: '鼓吹民族复兴的极端民族主义学说，拒斥自由主义和马克思主义，颂扬极权国家和唯一领袖，视行动和暴力为再生手段，把民族当作世俗宗教；除得名于意大利政权的版本外还有多种变体。',
+      longDescription: '鼓吹民族复兴的极端民族主义学说，拒斥自由主义和马克思主义，颂扬极权国家和唯一领袖，视行动和暴力为再生手段，把民族当作世俗宗教；除得名于意大利政权的版本外还有多种变体。匹配度表示你的回答与这一画像有多接近。',
+      phrase: '我希望民族在强力国家和唯一领袖之下得到颂扬，实行军国主义、群众动员，以法团服务祖国。',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'russia',
+      name: '俄罗斯',
+      category: '国家食利威权',
+      description: '欧亚总统制共和国，俄罗斯权力集中于威权民族主义政权，经济依赖自然资源，军事力量强大，对西方采取对抗外交。',
+      flagPath: '/countries/flags/russia.gif',
+      historical: false,
+      period: '',
+      compatibility: 93
+    },
+    personality: {
+      personalityId: 'mussolini',
+      name: '贝尼托·墨索里尼',
+      role: '法西斯主义创始人',
+      category: 'politico',
+      lifespan: '1883–1945',
+      description: '法西斯主义创始人，墨索里尼以领袖崇拜和法团国家实行极权独裁。青年时无神论反教权，后因1929年《拉特兰条约》与教会结盟，出于权宜多于信仰。',
+      imagePath: '/personalities/portraits/mussolini.jpg',
+      compatibility: 96
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 2,
+        rightPercent: 98,
+        dominantPole: '专制',
+        intensity: '非常明显'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 80,
+        rightPercent: 20,
+        dominantPole: '公有',
+        intensity: '明显'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 10,
+        rightPercent: 90,
+        dominantPole: '传统主义',
+        intensity: '非常明显'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'anarcocapitalismo',
+      name: '无政府资本主义',
+      category: '自由意志主义',
+      description: '主张废除国家、全社会通过契约和自由市场组织起来的流派，安全、司法和服务由相互竞争的私营公司在绝对产权下提供。',
+      longDescription: '主张废除国家、全社会通过契约和自由市场组织起来的流派，安全、司法和服务由相互竞争的私营公司在绝对产权下提供。匹配度表示你的回答与这一画像有多接近。',
+      phrase: '我希望废除国家，一切靠契约和自由市场组织，安全与司法由私营公司出售。',
+      compatibility: 99
+    },
+    country: {
+      countryId: 'eua-new-hampshire',
+      name: '新罕布什尔州（美国）',
+      category: '自由意志财税地区',
+      description: '美国东北部小州，新罕布什尔以浓厚的自由意志主义文化、低税、不征州所得税和把自由置于一切之上的州训闻名。',
+      flagPath: '/countries/flags/eua-new-hampshire.png',
+      historical: false,
+      period: '',
+      compatibility: 87
+    },
+    personality: {
+      personalityId: 'rothbard',
+      name: '默里·罗斯巴德',
+      role: '无政府资本主义之父',
+      category: 'economista',
+      lifespan: '1926–1995',
+      description: '美国经济学家罗斯巴德是无政府资本主义的主要阐述者，主张废除国家、绝对私有产权，由自由市场提供安全和司法。',
+      imagePath: '/personalities/portraits/rothbard.jpg',
+      compatibility: 97
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 87,
+        rightPercent: 13,
+        dominantPole: '民主',
+        intensity: '明显'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 2,
+        rightPercent: 98,
+        dominantPole: '私有',
+        intensity: '非常明显'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 65,
+        rightPercent: 35,
+        dominantPole: '进步主义',
+        intensity: '偏向'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'anarquismo',
+      name: '无政府主义',
+      category: '无政府主义',
+      description: '拒绝国家和一切强制权威的哲学，主张通过自愿结社、合作和自我管理自由组织社会，以自由和平等为核心价值。',
+      longDescription: '拒绝国家和一切强制权威的哲学，主张通过自愿结社、合作和自我管理自由组织社会，以自由和平等为核心价值。匹配度表示你的回答与这一画像有多接近。',
+      phrase: '我希望建立无国家社会，以自愿结社和互助组织起来，让自由和平等取代一切强制权威。',
+      compatibility: 95
+    },
+    country: {
+      countryId: 'eua-oregon',
+      name: '俄勒冈州（美国）',
+      category: '生态进步地区',
+      description: '西海岸州，俄勒冈实行邮寄投票和公民倡议，环保意识强、宗教色彩在全美最淡之列，毒品和协助死亡法律宽松，经济靠林业、科技和葡萄酒。',
+      flagPath: '/countries/flags/eua-oregon.png',
+      historical: false,
+      period: '',
+      compatibility: 95
+    },
+    personality: {
+      personalityId: 'bakunin',
+      name: '米哈伊尔·巴枯宁',
+      role: '集体无政府主义创始人',
+      category: 'teorico',
+      lifespan: '1814–1876',
+      description: '俄国革命家巴枯宁是集体无政府主义大理论家，反对国家和威权马克思主义，主张自发社会革命和社区与劳动者的自由联合。',
+      imagePath: '/personalities/portraits/bakunin.jpg',
+      compatibility: 96
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: '代议方式',
+        leftPole: '民主',
+        rightPole: '专制',
+        leftPercent: 67,
+        rightPercent: 33,
+        dominantPole: '民主',
+        intensity: '偏向'
+      },
+      {
+        axisId: 'economia',
+        label: '经济',
+        leftPole: '公有',
+        rightPole: '私有',
+        leftPercent: 73,
+        rightPercent: 27,
+        dominantPole: '公有',
+        intensity: '明显'
+      },
+      {
+        axisId: 'moral',
+        label: '道德',
+        leftPole: '进步主义',
+        rightPole: '传统主义',
+        leftPercent: 93,
+        rightPercent: 7,
+        dominantPole: '进步主义',
+        intensity: '非常明显'
+      }
+    ]
+  }
+];
 
-export const EXAMPLE_RESULTS: ExampleResult[] = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : en;
+
+export const EXAMPLE_RESULTS: ExampleResult[] = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : en;

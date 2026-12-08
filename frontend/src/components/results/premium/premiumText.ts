@@ -660,4 +660,83 @@ const fr: PremiumText = {
   saveCopied: 'Lien copié',
 };
 
-export const P: PremiumText = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : en;
+const zh: PremiumText = {
+  title: '完整报告',
+  devBadge: '开发模式：仅在本机免付费开放。',
+  loading: '正在准备你的完整报告……',
+  error: '无法加载报告，请稍后再试。',
+  retry: '重试',
+  historical: '历史',
+  axisTitle: '逐轴完整分析',
+  positions: { you: '你', ideology: '意识形态', personality: '人物', country: '国家' },
+  levelLabels: { equilibrado: '均衡', inclinado: '偏向', forte: '明显', muito_forte: '非常明显' },
+  disagreeTitle: '你分歧最大之处',
+  disagreeKinds: { ideology: '与你的意识形态', personality: '与你的匹配人物', country: '与你的匹配国家' },
+  disagreeLegendProfile: '画像',
+  gapRank: (position) => (position === 1 ? '最大差距' : `第${position}大差距`),
+  governmentTitle: '你的理想政府',
+  governmentRolesTitle: '每个人在你政府中的角色',
+  governmentSwap: {
+    aria: (seat) => `更换担任${seat}的人`,
+    title: (seat) => `更换：${seat}`,
+    lead: (category) => `${category}类别中仅次于现任、最接近你的人物。选一位来组建你的理想政府。`,
+    current: '现任',
+    none: '该类别没有其他可更换的人物。',
+    swapped: '由你更换',
+    searchLabel: '或搜索任意其他人物',
+    holdsNow: (seat) => `目前担任：${seat}。将互换位置。`,
+    searchPlaceholder: '输入姓名',
+    searchNone: '没有找到叫这个名字的人。',
+    searchError: '暂时无法搜索，请稍后再试。',
+    searching: '搜索中……'
+  },
+  governmentRolesLead: '每个职位都根据你在对它影响最大的坐标轴上的立场来描述，让你明白结果为何如此。',
+  roleAxis: {
+    estrutura: '在国家结构上，',
+    representacao: '政治上，',
+    poder: '在权力问题上，',
+    imigracao: '在移民问题上，',
+    diplomacia: '在外交上，',
+    intervencao: '在干预问题上，',
+    economia: '在经济上，',
+    controle: '在管制问题上，',
+    comercio: '在贸易上，',
+    religiao: '在宗教问题上，',
+    moral: '在道德观上，',
+    tecnologia: '在科技问题上，'
+  },
+  roleSubject: '此人',
+  governmentWhy: (area, pct) => `作为${area}类别中最接近你的人物担任此职：匹配度${pct}%。`,
+  governmentWhySwapped: (pct) => `经你更换后担任此职：与你结果的匹配度为${pct}%。`,
+  timelineTitle: '你的思想时间线',
+  timelineEraNames: { antiguidade: '古代', medieval: '中世纪', moderna: '近代早期', xix: '19世纪', xx: '20世纪', xxi: '21世纪' },
+  timelineRange: (from, to) => {
+    const year = (value: number) => (value < 0 ? `公元前${-value}年` : `${value}年`);
+    if (from === null && to !== null) return `至${year(to)}`;
+    if (to === null && from !== null) return `${year(from)}至今`;
+    return `${year(from ?? 0)}至${year(to ?? 0)}`;
+  },
+  timelineCurrent: '现今',
+  timelineBestEra: '最匹配的时代：',
+  seats: {
+    lider: '政治领袖',
+    vice: '政治副领袖',
+    economia: '经济主管',
+    educacao: '教育主管',
+    estrategia: '政治战略主管',
+    filosofia: '哲学顾问',
+    social: '社会事务协调人',
+    industria: '工业与创新协调人',
+    cultura: '文化顾问'
+  },
+  countriesTitle: '10个适合你居住的国家或地区',
+  areasTitle: '各领域最接近的国家',
+  areaLabels: { politico: '政治制度', externa: '外交政策', territorial: '领土组织', economico: '经济制度', sociedade: '社会与文化', tecnologia: '科技与自然' },
+  saveTitle: '保存你的访问权限',
+  saveIntro: '若想在其他设备上打开本报告，或在清除浏览器数据后找回，请保存下方链接。任何拿到链接的人都能打开这份结果的报告，请妥善保管。',
+  saveField: '报告访问链接',
+  saveCopy: '复制链接',
+  saveCopied: '链接已复制'
+};
+
+export const P: PremiumText = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : en;

@@ -233,3 +233,19 @@ a {
     scroll-behavior: auto !important;
   }
 }
+
+/* Chinês: Sora e Poppins não têm ideogramas; usa a fonte CJK do próprio aparelho (nada é baixado). */
+:root:lang(zh) {
+  --font-display: "Sora", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+  --font-body: "Poppins", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+}
+
+/* O chinês quebra entre quaisquer caracteres: mantém inteiros o destaque do título da home e a sigla do seletor. */
+:root:lang(zh) h1 .e-accent {
+  display: inline-block;
+}
+
+:root:lang(zh) .e-lang-code,
+:root:lang(zh) .sh-lang-code {
+  white-space: nowrap;
+}

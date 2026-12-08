@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { t } from '../../../i18n';
+import { LANG, t } from '../../../i18n';
 import type { AxisResult, CountryMatch, Disagreement, PersonalityMatch } from '../../../types/quiz';
 import { resolveCountryFlagSrc } from '../../../utils/countryFlags';
 import { catStyle } from '../../../utils/ideologyColors';
@@ -90,7 +90,7 @@ export function DisagreementPanel({ disagreements, results, countries, personali
                     <div className="e-dcard-body">
                       <p className="e-big">
                         {Math.round(Math.abs(axis.difference))}
-                        <small>pts</small>
+                        <small>{t.comparePageUnitPoints}</small>
                       </p>
                       <p className="e-cap">{divergenceText(axis.axisId, axis.label, axis.userLeftPercent, axis.profileLeftPercent, item.profileName)}</p>
                     </div>

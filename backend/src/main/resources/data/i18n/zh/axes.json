@@ -1,0 +1,74 @@
+[
+  {
+    "id": "estrutura",
+    "label": "国家结构",
+    "leftPole": "联邦制",
+    "rightPole": "单一制"
+  },
+  {
+    "id": "representacao",
+    "label": "代议方式",
+    "leftPole": "民主",
+    "rightPole": "专制"
+  },
+  {
+    "id": "poder",
+    "label": "权力",
+    "leftPole": "安全",
+    "rightPole": "自由"
+  },
+  {
+    "id": "imigracao",
+    "label": "移民",
+    "leftPole": "同化",
+    "rightPole": "多元文化"
+  },
+  {
+    "id": "diplomacia",
+    "label": "外交",
+    "leftPole": "军事主义",
+    "rightPole": "和平主义"
+  },
+  {
+    "id": "intervencao",
+    "label": "干预",
+    "leftPole": "不干预",
+    "rightPole": "民族主义"
+  },
+  {
+    "id": "economia",
+    "label": "经济",
+    "leftPole": "公有",
+    "rightPole": "私有"
+  },
+  {
+    "id": "controle",
+    "label": "管制",
+    "leftPole": "计划经济",
+    "rightPole": "自由市场"
+  },
+  {
+    "id": "comercio",
+    "label": "贸易",
+    "leftPole": "保护主义",
+    "rightPole": "全球主义"
+  },
+  {
+    "id": "religiao",
+    "label": "宗教",
+    "leftPole": "世俗",
+    "rightPole": "宗教"
+  },
+  {
+    "id": "moral",
+    "label": "道德",
+    "leftPole": "进步主义",
+    "rightPole": "传统主义"
+  },
+  {
+    "id": "tecnologia",
+    "label": "科技",
+    "leftPole": "科技",
+    "rightPole": "生物"
+  }
+]

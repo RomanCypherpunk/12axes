@@ -1,0 +1,679 @@
+[
+  {
+    "id": "economicos",
+    "label": "经济"
+  },
+  {
+    "id": "socialismo-de-mercado",
+    "name": "市场社会主义",
+    "description": "公有或集体所有的企业在市场中竞争，辅以总体规划和基本自由的价格。"
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "国家资本主义",
+    "description": "市场和利润在国家主导下运行，国家作规划、掌握战略部门，并与私营企业并存。"
+  },
+  {
+    "id": "desenvolvimentismo",
+    "name": "发展主义",
+    "description": "以公共投资和规划推动工业化，在本国工业成长期间予以保护。"
+  },
+  {
+    "id": "liberalismo-social",
+    "name": "社会自由主义",
+    "description": "以市场为基础的经济，保障人人享有基本服务，并以规则缩小不平等。"
+  },
+  {
+    "id": "pragmatismo",
+    "name": "实用主义",
+    "description": "在公有与私有、计划与市场、保护与开放之间没有固定偏好，逐案判断。"
+  },
+  {
+    "id": "sindicalismo",
+    "name": "工团主义",
+    "description": "由工会和劳动者组织来组织经济，管理生产并代表各行业谈判。"
+  },
+  {
+    "id": "social-democracia",
+    "name": "社会民主主义",
+    "description": "拥有强大社会保障网、广泛公共服务和收入再分配的市场经济。"
+  },
+  {
+    "id": "distributismo",
+    "name": "分配主义",
+    "description": "财产广泛分散于家庭和小生产者，而非集中于大企业或单一中心。"
+  },
+  {
+    "id": "liberalismo",
+    "name": "自由主义",
+    "description": "以私有财产和自由竞争为经济基础，规则清晰、干预有限。"
+  },
+  {
+    "id": "nacional-liberalismo",
+    "name": "民族自由主义",
+    "description": "国内经济实行自由市场和小政府，对外开放程度以国家利益衡量。"
+  },
+  {
+    "id": "ordoliberalismo",
+    "name": "秩序自由主义",
+    "description": "在保护竞争、防止垄断的严格规则内实行自由市场。"
+  },
+  {
+    "id": "liberal-desenvolvimentismo",
+    "name": "自由发展主义",
+    "description": "以市场和私人积极性驱动增长，对工业和基础设施给予定向公共支持。"
+  },
+  {
+    "id": "corporativismo",
+    "name": "法团主义",
+    "description": "经济各部门组成雇主和劳动者的法团，协商并协调全国生产。"
+  },
+  {
+    "id": "liberalismo-austriaco",
+    "name": "奥地利学派自由主义",
+    "description": "价格自由、个人选择，私有产权牢固，对经济干预极少。"
+  },
+  {
+    "id": "liberalismo-classico",
+    "name": "古典自由主义",
+    "description": "自由市场、私有财产和自由贸易，国家专注于维护法律、契约和安全。"
+  },
+  {
+    "id": "sociedade",
+    "label": "社会"
+  },
+  {
+    "id": "tradicionalismo-religioso",
+    "name": "宗教传统主义",
+    "description": "认为信仰和世代相传的传统维系社会，应当指导习俗和法律。"
+  },
+  {
+    "id": "moderado",
+    "name": "温和派",
+    "description": "在习俗的传统与变革之间、在宗教与世俗之间没有明显倾向。"
+  },
+  {
+    "id": "progressismo",
+    "name": "进步主义",
+    "description": "支持习俗变革和扩大个人权利，宗教与公共生活分离。"
+  },
+  {
+    "id": "politicos",
+    "label": "代议"
+  },
+  {
+    "id": "autocracia",
+    "name": "独裁政治",
+    "description": "权力集中于一人或一个集团，没有自由选举和制度约束。"
+  },
+  {
+    "id": "anarquismo",
+    "name": "无政府主义",
+    "description": "社会无需中央政府，靠自愿协议和自我管理组织起来。"
+  },
+  {
+    "id": "minarquismo",
+    "name": "最小政府主义",
+    "description": "公权力缩减到最低限度：治安、司法和国防，仅此而已。"
+  },
+  {
+    "id": "democracia",
+    "name": "代议制民主",
+    "description": "政府由自由选举产生，权利有保障、权力受限制。"
+  },
+  {
+    "id": "conselhos",
+    "name": "委员会共产主义",
+    "description": "由劳动者和社区自下而上选出的委员会作决定。"
+  },
+  {
+    "id": "monarquismo-absoluto",
+    "name": "专制主义",
+    "description": "君主或独裁者一人掌握全部权力，没有选举、宪法限制和制衡。"
+  },
+  {
+    "id": "tecnocracia",
+    "name": "技术官僚主义",
+    "description": "决策由专家和专业知识主导，而非政治角逐。"
+  },
+  {
+    "id": "federalismo",
+    "name": "联邦主义",
+    "description": "权力在中央政府与自治地区之间划分。"
+  },
+  {
+    "id": "confederalismo",
+    "name": "邦联主义",
+    "description": "主权地区或人民以盟约联合，中央权力薄弱。"
+  },
+  {
+    "id": "municipalismo",
+    "name": "市政自治主义",
+    "description": "高度分权：最重要的政治决定属于城市和地方社区，彼此协调。"
+  },
+  {
+    "id": "comunalismo",
+    "name": "社群公有主义",
+    "description": "地方社区自我治理，经济和决策共有共享，没有中央国家。"
+  },
+  {
+    "id": "neocameralismo",
+    "name": "新官房主义",
+    "description": "领土像公司一样经营，管理层向股东负责。"
+  },
+  {
+    "id": "aristocracia",
+    "name": "贵族政治",
+    "description": "由按出身、传统或公认才能选出的精英统治。"
+  },
+  {
+    "id": "partocracia",
+    "name": "党治政体",
+    "description": "由单一或占支配地位的政党执政，控制国家和社会。"
+  },
+  {
+    "id": "teocracia",
+    "name": "神权政治",
+    "description": "由宗教领袖或宗教法统治。"
+  },
+  {
+    "id": "externa",
+    "label": "地缘政治"
+  },
+  {
+    "id": "imperialismo",
+    "name": "帝国主义",
+    "description": "以武力和政治手段扩大本国对其他领土和人民的影响或控制。"
+  },
+  {
+    "id": "realismo-politico",
+    "name": "政治现实主义",
+    "description": "国家间关系由利益和实力决定，而非理想。"
+  },
+  {
+    "id": "neutralidade-armada",
+    "name": "武装中立",
+    "description": "不介入他人的战争，同时保持强大军队保卫本土。"
+  },
+  {
+    "id": "pacifismo",
+    "name": "和平主义",
+    "description": "反对以战争和军事力量为手段，把和平与谈判放在首位。"
+  },
+  {
+    "id": "internacionalismo",
+    "name": "国际主义",
+    "description": "各国通过共同机构和协定合作，贸易开放。"
+  },
+  {
+    "id": "isolacionismo",
+    "name": "孤立主义",
+    "description": "使国家远离对外同盟和冲突，专注自身，边境更封闭。"
+  },
+  {
+    "id": "tecnologicos",
+    "label": "科技"
+  },
+  {
+    "id": "primitivismo",
+    "name": "原始主义",
+    "description": "拒斥工业和现代技术，主张亲近自然的小规模生活。"
+  },
+  {
+    "id": "ambientalismo",
+    "name": "环保主义",
+    "description": "接受技术，但以环境保护为限。"
+  },
+  {
+    "id": "cosmopolitismo",
+    "name": "世界主义",
+    "description": "视人类为一个共同体，主张开放边境和人员自由流动。"
+  },
+  {
+    "id": "multiculturalismo",
+    "name": "多元文化主义",
+    "description": "重视多种文化在同一国家共存，各自保留传统。"
+  },
+  {
+    "id": "nacionalismo-etnico",
+    "name": "族裔民族主义",
+    "description": "以共同出身和血统界定民族，主张严格限制移民。"
+  },
+  {
+    "id": "nao-intervencionismo",
+    "name": "不干涉主义",
+    "description": "不干涉他国事务，避免在本国边界之外参战或卷入。"
+  },
+  {
+    "id": "democracia-direta",
+    "name": "直接民主",
+    "description": "重要决定由公民通过全民公决直接作出，权力下放。"
+  },
+  {
+    "id": "democracia-digital",
+    "name": "数字民主",
+    "description": "借助数字手段参与和决策，公民在网络平台上直接投票和提案。"
+  },
+  {
+    "id": "liberalismo-pragmatico",
+    "name": "实用自由主义",
+    "description": "以市场为经济基础，按形势需要制定务实规则和调整，贸易适度开放。"
+  },
+  {
+    "id": "fascismo",
+    "name": "法西斯主义",
+    "description": "强力国家和一党统治，民族高于个人，控制经济和社会。"
+  },
+  {
+    "id": "hipercentralismo",
+    "name": "超中央集权",
+    "description": "一切权力集中于中央政府，地区和城市没有任何自治。"
+  },
+  {
+    "id": "centralismo",
+    "name": "中央集权主义",
+    "description": "强有力的中央政府决定要务，地区和城市从属于它。"
+  },
+  {
+    "id": "unitarismo",
+    "name": "单一制主义",
+    "description": "单一制国家，由中央决定最重要事项，将行政和部分抉择下放给地区和城市。"
+  },
+  {
+    "id": "regionalismo",
+    "name": "地区主义",
+    "description": "地区享有自治，但国家仍保有共同的中央。"
+  },
+  {
+    "id": "patchwork",
+    "name": "拼图城邦",
+    "description": "由大体私营的主权城市和社区拼合而成，各有各的规则。"
+  },
+  {
+    "id": "territorial",
+    "label": "结构"
+  },
+  {
+    "id": "libertarianismo",
+    "name": "自由意志主义",
+    "description": "国家不介入私人生活：法律少、监控少、个人自由广泛。"
+  },
+  {
+    "id": "liberalismo-social-civil",
+    "name": "社会自由主义",
+    "description": "公民自由受法律保护，国家保障权利并限制权力滥用。"
+  },
+  {
+    "id": "legalismo",
+    "name": "法治主义",
+    "description": "法律之内的自由与秩序：权利有保障、规则得执行，国家既不缺位也不盯人。"
+  },
+  {
+    "id": "paternalismo",
+    "name": "父爱主义",
+    "description": "国家保护并引导公民，给予经济扶持、维护习俗，甚至违背其个人选择。"
+  },
+  {
+    "id": "moralismo",
+    "name": "道德主义",
+    "description": "法律强制推行通常源于宗教的习俗和道德，惩罚违背者。"
+  },
+  {
+    "id": "securitismo",
+    "name": "安全至上主义",
+    "description": "安全与秩序高于一切：更多警力、监控和惩罚，但在体制之内。"
+  },
+  {
+    "id": "regimentalismo",
+    "name": "军营式管制",
+    "description": "纪律严明、等级分明的社会，强调服从、秩序和强力指挥，少有参与。"
+  },
+  {
+    "id": "totalismo",
+    "name": "全面控制主义",
+    "description": "国家控制从经济到私人生活的一切领域，不容异议。"
+  },
+  {
+    "id": "controle-social",
+    "label": "管制"
+  },
+  {
+    "id": "intervencionismo",
+    "name": "干涉主义",
+    "description": "为捍卫本国利益或价值观而在境外进行政治或军事干预。"
+  },
+  {
+    "id": "globalismo",
+    "name": "全球主义",
+    "description": "通过联合国等全球组织合作，各国共享决策和规则。"
+  },
+  {
+    "id": "messianismo",
+    "name": "弥赛亚主义",
+    "description": "认定国家负有宗教或历史使命，以此为传播其信仰、价值或天命辩护。"
+  },
+  {
+    "id": "colonialismo",
+    "name": "殖民主义",
+    "description": "占领并统治海外领土，移民定居，把当地人民视为从属。"
+  },
+  {
+    "id": "nacionalismo",
+    "name": "民族主义",
+    "description": "优先本民族的利益和主权，包括在对外贸易中。"
+  },
+  {
+    "id": "nacionalismo-civico",
+    "name": "公民民族主义",
+    "description": "民族是共享同一法律和制度的公民共同体，不论出身。"
+  },
+  {
+    "id": "nacionalismo-cultural",
+    "name": "文化民族主义",
+    "description": "民族即其文化、语言和习俗，须加以保存并由新来者接受。"
+  },
+  {
+    "id": "nacionalismo-religioso",
+    "name": "宗教民族主义",
+    "description": "民族认同源于其信仰，国家必须捍卫并弘扬它。"
+  },
+  {
+    "id": "pan-islamismo",
+    "name": "泛伊斯兰主义",
+    "description": "穆斯林共同体是一个单一民族，以信仰联合，超越国界。"
+  },
+  {
+    "id": "tribalismo",
+    "name": "部落主义",
+    "description": "忠诚属于氏族、部落或出身社群，它先于国家和民族。"
+  },
+  {
+    "id": "individualismo",
+    "name": "个人主义",
+    "description": "个人先于民族和群体，拥有自主和自行抉择的自由。"
+  },
+  {
+    "id": "comunitarismo",
+    "name": "社群主义",
+    "description": "家庭、邻里和传统等地方社群的价值与纽带赋予社会生活意义。"
+  },
+  {
+    "id": "nacionalismo-regional",
+    "name": "地区民族主义",
+    "description": "拥有自身语言、历史和自治的地区认同，先于国家认同。"
+  },
+  {
+    "id": "nacao",
+    "label": "民族"
+  },
+  {
+    "id": "patriotismo",
+    "name": "爱国主义",
+    "description": "热爱并忠于自己的国家及其制度和象征，不以族裔或宗教为基础。"
+  },
+  {
+    "id": "nacionalismo-anticolonial",
+    "name": "反殖民民族主义",
+    "description": "民族在反抗外来统治中确立自身：解放、主权和自主发展。"
+  },
+  {
+    "id": "nacionalismo-modernizador",
+    "name": "现代化民族主义",
+    "description": "民族通过现代化确立自身：强力国家、自主工业和技术进步，以追赶或超越列强。"
+  },
+  {
+    "id": "socialismo",
+    "name": "无产阶级国际主义",
+    "description": "阶级团结先于民族：把劳动者联合起来的是劳动与平等，而非国界。"
+  },
+  {
+    "id": "socialismo-de-estado",
+    "name": "工人民族主义",
+    "description": "民族即工人阶级：强大集权的国家服务劳动者、控制经济并领导社会。"
+  },
+  {
+    "id": "agrarianismo",
+    "name": "重农主义思潮",
+    "description": "以乡村生活和农业为社会基础，土地归耕种者所有。"
+  },
+  {
+    "id": "tecnocapitalismo",
+    "name": "技术资本主义",
+    "description": "创新和大型科技公司驱动进步，市场自由、监管很少。"
+  },
+  {
+    "id": "cybercomunismo",
+    "name": "赛博共产主义",
+    "description": "技术和自动化服务于计划的公有经济，让人人富足。"
+  },
+  {
+    "id": "transhumanismo",
+    "name": "超人类主义",
+    "description": "用科学技术超越人体和心智的局限，如延长寿命、人机融合。"
+  },
+  {
+    "id": "neutralidade-tecnologica",
+    "name": "中立",
+    "description": "对技术与自然没有强烈立场：逐案权衡，既不排斥也不颂扬技术。"
+  },
+  {
+    "id": "aceleracionismo",
+    "name": "加速主义",
+    "description": "尽可能无节制地加速技术进步及其带来的变化，以此改造社会。"
+  },
+  {
+    "id": "industrialismo-nacional",
+    "name": "国家工业主义",
+    "description": "工业服务于民族：保护国内生产，运用国家力量实现工业化。"
+  },
+  {
+    "id": "industrialismo-capitalista",
+    "name": "资本主义工业主义",
+    "description": "工业和技术进步由私人积极性和资本推动，市场自由。"
+  },
+  {
+    "id": "industrialismo-socialista",
+    "name": "社会主义工业主义",
+    "description": "工业化和技术进步由国家和公有制主导，服务于集体。"
+  },
+  {
+    "id": "industrialismo",
+    "name": "工业主义",
+    "description": "以工业和技术进步为国家引擎，视成效结合国家与私人力量。"
+  },
+  {
+    "id": "modernismo",
+    "name": "现代主义",
+    "description": "相信技术和科学进步是通向更公正、现代、理性社会的动力。"
+  },
+  {
+    "id": "socialismo-estatal",
+    "name": "国家社会主义经济",
+    "description": "国家拥有并计划整个经济，集中控制生产、价格和贸易。"
+  },
+  {
+    "id": "socialismo-classico",
+    "name": "社会主义",
+    "description": "生产资料社会所有和经济平等，辅以计划和再分配。"
+  },
+  {
+    "id": "social-distributismo",
+    "name": "社会分配主义",
+    "description": "财产广泛分配给家庭和合作社，国家保障权利和社会保护。"
+  },
+  {
+    "id": "distributismo-de-mercado",
+    "name": "市场分配主义",
+    "description": "财产广泛分配给家庭和小生产者，置于自由的地方市场之中。"
+  },
+  {
+    "id": "mutualismo",
+    "name": "互助主义",
+    "description": "财产归劳动者的自由市场：小生产者与合作社交换、互助信贷、小政府。"
+  },
+  {
+    "id": "cameralismo",
+    "name": "官房主义",
+    "description": "国家像管理大家庭一样经营经济：公共财政、鼓励生产、高效官僚。"
+  },
+  {
+    "id": "terceira-via",
+    "name": "第三条道路",
+    "description": "资本主义与社会主义之间的中间路线：市场加社会政策，避免两个极端。"
+  },
+  {
+    "id": "liberalismo-keynesiano",
+    "name": "凯恩斯自由主义",
+    "description": "自由市场，由国家出手稳定经济、维持就业和需求。"
+  },
+  {
+    "id": "feudalismo",
+    "name": "封建主义",
+    "description": "以土地以及领主与农民间效劳和庇护关系为基础的地方等级经济。"
+  },
+  {
+    "id": "socialismo-internacionalista",
+    "name": "国际主义社会主义",
+    "description": "公有计划经济，各国人民合作、贸易开放，超越国界。"
+  },
+  {
+    "id": "protecionismo",
+    "name": "保护主义",
+    "description": "保护主义资本主义：私有财产和市场，以关税和壁垒保护国内生产。"
+  },
+  {
+    "id": "mercantilismo",
+    "name": "重商主义",
+    "description": "国家引导私营企业使国家富强：多出口少进口，运用关税、专营和生产管制。"
+  },
+  {
+    "id": "nacionalismo-economico",
+    "name": "民族主义",
+    "description": "经济服务于民族：国家引导发展、保护国内生产，优先本国利益。"
+  },
+  {
+    "id": "trabalhismo",
+    "name": "劳工主义",
+    "description": "以劳动为经济中心：劳动权利、强大工会和保护劳动者的国家。"
+  },
+  {
+    "id": "progressismo-social",
+    "name": "社会进步主义",
+    "description": "兼顾文化变革与社会正义：扩大权利和自由，同时再分配、保护弱者。"
+  },
+  {
+    "id": "liberalismo-conservador",
+    "name": "保守自由主义",
+    "description": "自由市场结合传统习俗和价值观，对社会变革持谨慎态度。"
+  },
+  {
+    "id": "conservadorismo-liberal",
+    "name": "自由保守主义",
+    "description": "在自由制度内保存传统：渐进改革、权利有保障、政府受限。"
+  },
+  {
+    "id": "conservadorismo-progressista",
+    "name": "进步保守主义",
+    "description": "传统价值加社会改革：国家扶助家庭和弱者，而不与习俗决裂。"
+  },
+  {
+    "id": "conservadorismo",
+    "name": "保守主义",
+    "description": "审慎并尊重传统、家庭和制度，变化缓慢，对移民持谨慎态度。"
+  },
+  {
+    "id": "conservadorismo-tradicionalista",
+    "name": "传统主义保守主义",
+    "description": "世代相传的习俗、信仰和社群生活重于物质进步和现代化。"
+  },
+  {
+    "id": "reacionarismo",
+    "name": "反动主义",
+    "description": "扭转现代变革，恢复过去的社会秩序、习俗和等级。"
+  },
+  {
+    "id": "paleoconservadorismo",
+    "name": "旧保守主义",
+    "description": "坚持传统、国家主权和限制移民，反对干涉主义和全球主义。"
+  },
+  {
+    "id": "neorreacionarismo",
+    "name": "新反动主义",
+    "description": "批判现代民主、回归等级制，并结合高科技和碎片化权力。"
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "反动现代主义",
+    "description": "技术和现代化服务于等级分明、反自由主义、民族认同强烈的秩序。"
+  },
+  {
+    "id": "secularismo",
+    "name": "世俗主义",
+    "description": "以理性、科学和人权为公共生活基础，宗教与国家分离。"
+  },
+  {
+    "id": "ateismo-moderado",
+    "name": "温和无神论",
+    "description": "不带讨伐色彩的无神论：无宗教信仰，对习俗不走极端，视宗教为私事。"
+  },
+  {
+    "id": "ateismo-tradicionalista",
+    "name": "传统主义无神论",
+    "description": "无宗教信仰，却依恋传统、家庭和秩序作为共同生活基础，不诉诸上帝。"
+  },
+  {
+    "id": "conservadorismo-secular",
+    "name": "世俗保守主义",
+    "description": "不以宗教为根基而捍卫传统、秩序和民族认同。"
+  },
+  {
+    "id": "tradicionalismo-universalista",
+    "name": "普世传统主义",
+    "description": "向所有民族开放的传统信仰和习俗，欢迎外来者。"
+  },
+  {
+    "id": "progressismo-assimilacionista",
+    "name": "同化型进步主义",
+    "description": "进步的习俗和世俗国家，要求新来者接受本国价值观。"
+  },
+  {
+    "id": "progressismo-religioso",
+    "name": "宗教进步主义",
+    "description": "以信仰激励社会正义、权利、接纳和习俗改革。"
+  },
+  {
+    "id": "iluminismo",
+    "name": "启蒙思想",
+    "description": "以理性、科学、宽容和进步对抗教条与专制，主张个人权利和自由。"
+  },
+  {
+    "id": "objetivismo",
+    "name": "客观主义",
+    "description": "以理性和自利指引人生，唯有自由资本主义尊重个人权利。"
+  },
+  {
+    "id": "nietzschianismo",
+    "name": "尼采主义",
+    "description": "肯定生命、创造自己的价值，超越群氓道德，推崇卓异个体。"
+  },
+  {
+    "id": "marxismo",
+    "name": "马克思主义",
+    "description": "文化、习俗和制度反映权力关系，社会解放须在改造经济的同时改造它们。"
+  },
+  {
+    "id": "stratocracia",
+    "name": "军人政体",
+    "description": "由军人执政，军队指挥层掌握国家权力。"
+  },
+  {
+    "id": "anarco-monarquismo",
+    "name": "无政府君主主义",
+    "description": "没有现代国家：自由社群在根植传统的国王象征性或自愿的权威之下。"
+  },
+  {
+    "id": "neutralidade-politica",
+    "name": "政治中立",
+    "description": "立场混合，对谁应执政、人民应有多大发言权没有明显倾向。"
+  }
+]

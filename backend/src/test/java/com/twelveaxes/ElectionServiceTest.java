@@ -77,7 +77,7 @@ class ElectionServiceTest {
 
     @Test
     void otherLanguagesSeeNoElection() {
-        for (String lang : new String[] {"en", "de", "it", "ru", "fr"}) {
+        for (String lang : new String[] {"en", "de", "it", "ru", "fr", "zh"}) {
             assertThat(electionService.findActive(neutralAxes(lang), lang)).as(lang).isEmpty();
         }
     }

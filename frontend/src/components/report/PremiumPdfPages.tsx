@@ -6,6 +6,7 @@ import { resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import { divergenceText } from '../results/MatchInsight';
 import { buildSeatRole, holderPositions, selectRoleAxes } from '../../utils/governmentRoleText';
 import { CENTER, ORDER, place, TABLE_R, useRoleTexts } from '../results/premium/GovernmentPanel';
+import { LANG, t } from '../../i18n';
 import { P } from '../results/premium/premiumText';
 import { bestTimelineEra, eraCompatibility, eraHighlights, timelineEntryInfo } from '../results/premium/TimelinePanel';
 import { Img, PageHeader, Ring, SectionHead } from './pdfParts';
@@ -136,7 +137,7 @@ export function PremiumPdfPages({ premium, axes, axisResults, topName, closing }
                         <b className="rx-axis-name">{axis.label}</b>
                         <p className="rx-big">
                           {Math.round(Math.abs(axis.difference))}
-                          <small>pts</small>
+                          <small>{t.comparePageUnitPoints}</small>
                         </p>
                         <div className="rx-mbar">
                           <i className="rx-mfill" style={{ left: `min(${at(axis.userLeftPercent)}, ${at(axis.profileLeftPercent)})`, width: `${Math.abs(axis.userLeftPercent - axis.profileLeftPercent)}%` }} />
@@ -209,7 +210,7 @@ export function PremiumPdfPages({ premium, axes, axisResults, topName, closing }
                     <p>{role.intro}</p>
                     {role.lines.map((line) => (
                       <p key={line.axisId}>
-                        {P.roleAxis[line.axisId]} {line.text}
+                        {P.roleAxis[line.axisId]}{LANG === 'zh' ? '' : ' '}{line.text}
                       </p>
                     ))}
                   </li>

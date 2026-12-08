@@ -32,6 +32,8 @@ public final class EraResolver {
     private static final int ALIVE_YEAR = 2000;
 
     private static final Pattern DIGITS = Pattern.compile("\\d+");
+    private static final Pattern BC_MARK = Pattern.compile("a\\. C\\.|BC\\b|v\\. Chr\\.|av\\. J\\.-C\\.|до н\\. э\\.|公元前");
+    private static final Pattern AD_MARK = Pattern.compile("d\\. C\\.|AD\\b|n\\. Chr\\.|apr\\. J\\.-C\\.|(?<!до )н\\. э\\.|公元(?!前)");
 
     private EraResolver() {
     }
@@ -48,12 +50,14 @@ public final class EraResolver {
         if (lifespan == null) {
             return ALIVE_YEAR;
         }
-        String[] parts = lifespan.split("[–—-]");
+        String text = normalizeEra(lifespan);
+        String[] parts = text.split("[–—-]");
         if (parts.length < 2) {
             return ALIVE_YEAR;
         }
         String last = parts[parts.length - 1];
-        return firstNumber(last).map(year -> last.contains("a.C.") ? -year : year).orElse(ALIVE_YEAR);
+        boolean allBc = text.contains("a.C.") && !text.contains("d.C.");
+        return firstNumber(last).map(year -> allBc || last.contains("a.C.") ? -year : year).orElse(ALIVE_YEAR);
     }
 
     /**
@@ -64,8 +68,9 @@ public final class EraResolver {
         if (period == null || period.isBlank()) {
             return Optional.empty();
         }
-        String[] parts = period.split("–");
-        boolean allBc = period.contains("a.C.") && !period.contains("d.C.");
+        String text = normalizeEra(period);
+        String[] parts = text.split("–");
+        boolean allBc = text.contains("a.C.") && !text.contains("d.C.");
         for (String part : parts) {
             Optional<Integer> year = firstNumber(part);
             if (year.isPresent()) {
@@ -73,6 +78,11 @@ public final class EraResolver {
             }
         }
         return Optional.empty();
+    }
+
+    /** Os lifespans e periodos chegam no idioma do site: volta as marcas para a.C./d.C. */
+    private static String normalizeEra(String text) {
+        return BC_MARK.matcher(AD_MARK.matcher(text).replaceAll("d.C.")).replaceAll("a.C.");
     }
 
     private static Optional<Integer> firstNumber(String text) {

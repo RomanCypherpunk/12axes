@@ -33,7 +33,8 @@ const ROLE_FILES: Record<string, () => Promise<{ default: RoleTexts }>> = {
   de: () => import('./governmentRoles.de.json'),
   it: () => import('./governmentRoles.it.json'),
   ru: () => import('./governmentRoles.ru.json'),
-  fr: () => import('./governmentRoles.fr.json')
+  fr: () => import('./governmentRoles.fr.json'),
+  zh: () => import('./governmentRoles.zh.json')
 };
 
 export function useRoleTexts(): RoleTexts | null {
@@ -240,7 +241,7 @@ export function GovernmentPanel({
                     <p>{role.intro}</p>
                     {role.lines.map((line) => (
                       <p key={line.axisId} className="e-gov-rline">
-                        {P.roleAxis[line.axisId]} {line.text}
+                        {P.roleAxis[line.axisId]}{LANG === 'zh' ? '' : ' '}{line.text}
                       </p>
                     ))}
                     <p className="e-gov-rwhy">

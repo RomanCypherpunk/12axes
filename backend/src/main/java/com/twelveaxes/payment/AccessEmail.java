@@ -70,7 +70,15 @@ public final class AccessEmail {
                     "Ouvrir mon rapport",
                     "Conservez cet e-mail : le lien est votre accès au rapport. Ne le partagez pas publiquement.",
                     "En cas de problème, répondez simplement à ce message.",
-                    "L'équipe 12 Axes")
+                    "L'équipe 12 Axes"),
+            "zh", new Texts(
+                    "你的 12 Axes 完整报告",
+                    "你的完整报告已解锁",
+                    "感谢购买！点击下方按钮打开你的完整报告。链接适用于你付费的那份结果，可在任何设备上打开。",
+                    "打开我的报告",
+                    "请保存这封邮件：链接就是你访问报告的凭证，请勿公开分享。",
+                    "如有任何问题，直接回复本邮件即可。",
+                    "12 Axes 团队")
     );
 
     private AccessEmail() {

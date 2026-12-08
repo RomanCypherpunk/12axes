@@ -195,6 +195,33 @@ const STRINGS = {
       anarquismo: 'Anarchiste'
     } as Record<IdeologyColorKey, string>,
     intensity: ['Équilibré', 'Tendance', 'Fort', 'Très fort']
+  },
+  zh: {
+    kinds: { ideologies: '意识形态', personalities: '人物', countries: '国家', parties: '政党' },
+    title: '关系网',
+    search: { ideologies: '搜索意识形态……', personalities: '搜索人物……', countries: '搜索国家……', parties: '搜索政党……' },
+    books: '书籍',
+    start: '开始',
+    closest: '最接近',
+    viewProfile: '查看完整档案',
+    listView: '列表视图',
+    close: '关闭',
+    loading: '正在构建关系网……',
+    top: '威权主义',
+    bottom: '无政府主义',
+    left: '左翼',
+    right: '右翼',
+    regions: {
+      'esq-radical': '激进左翼',
+      esquerda: '左翼',
+      centro: '中间派',
+      direita: '右翼',
+      'ext-direita': '极右翼',
+      terceira: '第三立场',
+      libertario: '自由意志主义',
+      anarquismo: '无政府主义'
+    } as Record<IdeologyColorKey, string>,
+    intensity: ['均衡', '偏向', '明显', '非常明显']
   }
 };
 
@@ -380,7 +407,8 @@ function TreeHeader({ kind, locale, onNavigate, search }: HeaderProps) {
               { code: 'fr', prefix: '/fr', hreflang: 'fr', label: 'Français', short: 'FR', flag: <><path fill="#0055a4" d="M22 3.72A30 30 0 0 0 22 60.28Z" /><path fill="#f4f5f0" d="M22 3.72A30 30 0 0 1 42 3.72V60.28A30 30 0 0 1 22 60.28Z" /><path fill="#ef4135" d="M42 3.72A30 30 0 0 1 42 60.28Z" /></> },
               { code: 'ru', prefix: '/ru', hreflang: 'ru', label: 'Русский', short: 'RU', flag: <><path fill="#f4f5f0" d="M3.72 22A30 30 0 0 1 60.28 22Z" /><path fill="#0039a6" d="M3.72 22H60.28A30 30 0 0 1 60.28 42H3.72A30 30 0 0 1 3.72 22Z" /><path fill="#d52b1e" d="M3.72 42H60.28A30 30 0 0 1 3.72 42Z" /></> },
               { code: 'it', prefix: '/it', hreflang: 'it', label: 'Italiano', short: 'IT', flag: <><path fill="#009246" d="M22 3.72A30 30 0 0 0 22 60.28Z" /><path fill="#f4f5f0" d="M22 3.72A30 30 0 0 1 42 3.72V60.28A30 30 0 0 1 22 60.28Z" /><path fill="#ce2b37" d="M42 3.72A30 30 0 0 1 42 60.28Z" /></> },
-              { code: 'de', prefix: '/de', hreflang: 'de', label: 'Deutsch', short: 'DE', flag: <><path fill="#1f1f1f" d="M3.7 22A30 30 0 0 1 60.3 22Z" /><path fill="#dd0000" d="M3.7 22H60.3A30 30 0 0 1 60.3 42H3.7A30 30 0 0 1 3.7 22Z" /><path fill="#ffce00" d="M3.7 42A30 30 0 0 0 60.3 42Z" /></> }
+              { code: 'de', prefix: '/de', hreflang: 'de', label: 'Deutsch', short: 'DE', flag: <><path fill="#1f1f1f" d="M3.7 22A30 30 0 0 1 60.3 22Z" /><path fill="#dd0000" d="M3.7 22H60.3A30 30 0 0 1 60.3 42H3.7A30 30 0 0 1 3.7 22Z" /><path fill="#ffce00" d="M3.7 42A30 30 0 0 0 60.3 42Z" /></> },
+              { code: 'zh', prefix: '/zh', hreflang: 'zh-Hans', label: '中文', short: '中文', flag: <><circle cx="32" cy="32" r="30" fill="#de2910" /><path fill="#ffde00" d="M20 13l2.700 8.300h8.700l-7 5.100 2.700 8.300-7.100-5.100-7.100 5.100 2.700-8.300-7-5.100h8.700z" /><circle cx="35" cy="14" r="2.600" fill="#ffde00" /><circle cx="40" cy="21" r="2.600" fill="#ffde00" /><circle cx="40" cy="30" r="2.600" fill="#ffde00" /><circle cx="35" cy="37" r="2.600" fill="#ffde00" /></> }
             ];
             const current = options.find((option) => option.code === locale) ?? options[0];
             const flag = (children: ReactNode) => (

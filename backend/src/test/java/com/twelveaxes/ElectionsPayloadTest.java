@@ -45,7 +45,7 @@ class ElectionsPayloadTest {
 
     @Test
     void otherLanguagesGetAnEmptyListNeverAMissingField() throws Exception {
-        for (String lang : new String[] {"en", "de", "it", "ru", "fr"}) {
+        for (String lang : new String[] {"en", "de", "it", "ru", "fr", "zh"}) {
             mockMvc.perform(get("/api/results/by-axes").param("v", CENTRO).param("lang", lang))
                     .andExpect(status().isOk())
                     .andExpect(jsonPath("$.elections").isArray())

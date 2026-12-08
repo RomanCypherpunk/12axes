@@ -2,6 +2,7 @@
 // agrupados por época, com busca, filtro, bandeira e a faixa de 12 ícones de polo.
 // Reaproveita o CSS do catálogo de personalidades e troca o retrato pela bandeira.
 import { pluralIndex } from './plural.mjs';
+import { normalizeEra } from './year-text.mjs';
 import { siteHeader } from './site-header.mjs';
 import { ARROW, dna, dnaLegend } from './ideologies-index.mjs';
 import { poleSprite } from './pole-icons.mjs';
@@ -12,6 +13,7 @@ import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
+import { ZH } from './locales/zh.mjs';
 
 // Épocas, na ordem do catálogo. Cada regime entra na época do ano de início;
 // `until` é o ano (exclusivo) que fecha a época. A Antiguidade fecha em 300
@@ -29,11 +31,12 @@ const CURRENT = { key: 'atuais', c: '#102E24', cb: '#DCE6E0' };
 // "27 a.C.–476 d.C.", "março–maio de 1871", "1922–1991", "2024–"). Anos a.C.
 // são negativos; sem ano final, fim = início; sem número nenhum, null.
 export function periodRange(period = '') {
-  const parts = period.split('–');
+  const text = normalizeEra(period);
+  const parts = text.split('–');
   const nums = parts.map((part) => part.match(/\d+/)).map((m) => (m ? Number(m[0]) : null));
   const years = nums.filter((n) => n !== null);
   if (years.length === 0) return null;
-  const allBc = period.includes('a.C.') && !period.includes('d.C.');
+  const allBc = text.includes('a.C.') && !text.includes('d.C.');
   const sign = (i) => (allBc || parts[i].includes('a.C.') ? -1 : 1);
   const idx = nums.map((n, i) => (n === null ? -1 : i)).filter((i) => i >= 0);
   const start = sign(idx[0]) * nums[idx[0]];
@@ -138,6 +141,7 @@ STR.de = { ...STR.en, ...DE.countriesIndex };
 STR.it = { ...STR.en, ...IT.countriesIndex };
 STR.ru = { ...STR.en, ...RU.countriesIndex };
 STR.fr = { ...STR.en, ...FR.countriesIndex };
+STR.zh = { ...STR.en, ...ZH.countriesIndex };
 
 export function countriesIndexPage(L, { locale, site, gaSnippet, escapeHtml, profiles, title, description }) {
   const t = STR[locale];

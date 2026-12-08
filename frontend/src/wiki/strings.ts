@@ -4,7 +4,7 @@
 
 import type { Strings } from '../i18n';
 
-export type WikiLang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru';
+export type WikiLang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh';
 export type WikiKind = 'personality' | 'ideology' | 'country' | 'party';
 
 const pct = (value: number): number => Math.round(value);
@@ -66,6 +66,12 @@ const NOUNS: Record<WikiLang, Record<WikiKind, Noun>> = {
     ideology: { plural: 'идеологий', of: 'идеологий', none: 'Ни одна идеология', median: 'Медиана идеологий' },
     country: { plural: 'стран', of: 'стран', none: 'Ни одна страна', median: 'Медиана стран' },
     party: { plural: 'партий', of: 'партий', none: 'Ни одна партия', median: 'Медиана партий' }
+  },
+  zh: {
+    personality: { plural: '人物', of: '的人物', none: '没有任何人物', median: '人物中位数' },
+    ideology: { plural: '意识形态', of: '的意识形态', none: '没有任何意识形态', median: '意识形态中位数' },
+    country: { plural: '国家', of: '的国家', none: '没有任何国家', median: '国家中位数' },
+    party: { plural: '政党', of: '的政党', none: '没有任何政党', median: '政党中位数' }
   }
 };
 
@@ -246,6 +252,31 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     personalitiesSectionTitle: 'Ближайшие личности',
     partiesSectionTitle: 'Ближайшие партии',
     valuesSectionTitle: 'Примерные ценности'
+  }),
+  zh: (n, k) => ({
+    areasGeneralTitle: '总体匹配',
+    resultsNavAreas: '匹配度',
+    axesSectionTitle: '12轴画像',
+    signatureTitle: `${n}的独特之处`,
+    signatureUnusualLabel: '最少见的立场',
+    signatureCommonLabel: '最常见的立场',
+    signatureMedian: k.median,
+    signatureUnusualLead: (pole, percent) => `在偏向${pole}这一点上，${n}超过了资料库中${pct(percent)}%${k.of}。`,
+    signatureUnusualLeadMax: (pole) => `资料库中${k.none}像${n}这样偏向${pole}。`,
+    signatureUnusualLeadBalanced: (axis, pole, percent) =>
+      `在“${axis}”上，${n}的立场居中。即便如此，偏向${pole}的程度仍超过资料库中${pct(percent)}%${k.of}。`,
+    signatureCommonNote: (pole) => `在这里，${n}处于共识地带：既不偏向${pole}，也不偏向另一极。`,
+    signatureCommonNoteBalanced: (axis) => `${n}在“${axis}”上居中，资料库整体也是如此。这是画像中最不突出的地方。`,
+    signatureYou: n,
+    signatureBigCap: (pole) => `${k.of}偏向${pole}的程度不及${n}。`,
+    tensionLabel: '内在张力',
+    tensionUnique: `资料库中${k.none}同时持有这两种立场。`,
+    tensionRareShort: (count, total) => `${total}个${k.plural}中只有${count}个同时持有这两种立场。`,
+    closenessYou: n,
+    countriesSectionTitle: '最接近的国家',
+    personalitiesSectionTitle: '最接近的人物',
+    partiesSectionTitle: '最接近的政党',
+    valuesSectionTitle: '大致价值观'
   })
 };
 
@@ -257,7 +288,8 @@ const TENDS: Record<WikiLang, [RegExp, (name: string) => string]> = {
   de: [/^Du neigst dazu/, (n) => `${n} neigt dazu`],
   it: [/^Tendi/, (n) => `${n} tende`],
   fr: [/^Vous tendez/, (n) => `${n} tend`],
-  ru: [/^Вы склонны/, (n) => `${n}: склонность`]
+  ru: [/^Вы склонны/, (n) => `${n}: склонность`],
+  zh: [/^你倾向于/, (n) => `${n}倾向于`]
 };
 
 type CompassTexts = Pick<Strings, 'compassSpectrumDescriptions' | 'compassEconomicDescriptions' | 'compassSocialDescriptions'>;
@@ -339,6 +371,12 @@ export const WIKI_TEXT: Record<WikiLang, WikiText> = {
     nearestCountry: 'Ближайшая страна', compare: 'Сравнить с…', ctaTitle: 'А на кого похожи вы?',
     ctaText: (n) => `Пройдите тест и узнайте свою совместимость: ${n}, идеологии, страны и личности по 12 осям.`,
     ctaButton: 'Пройти тест', all: 'Все', showing: (s, t) => `Показано ${s} из ${t}`, more: 'Показать ещё'
+  },
+  zh: {
+    nearestSpectrum: '最接近的光谱', nearestIdeology: '最接近的意识形态', nearestPerson: '最接近的人物',
+    nearestCountry: '最接近的国家', compare: '与……对比', ctaTitle: '那你和谁相像？',
+    ctaText: (n) => `做个测试，看看你在12条轴上与${n}以及各种意识形态、国家和人物的匹配度。`,
+    ctaButton: '开始测试', all: '全部', showing: (s, t) => `显示${s} / ${t}`, more: '显示更多'
   }
 };
 
@@ -393,6 +431,12 @@ export const WIKI_LIST_TEXT: Record<WikiLang, Record<WikiKind, WikiListText>> = 
     ideology: { title: 'Политические идеологии', lead: (c) => `${c} политических течений, у каждого полный профиль по 12 осям.`, search: 'Искать идеологию', panel: 'Все идеологии', empty: 'Ничего не найдено.' },
     country: { title: 'Страны и режимы', lead: (c) => `${c} стран, регионов и исторических режимов, у каждого полный профиль по 12 осям.`, search: 'Искать страну или режим', panel: 'Все страны', empty: 'Ничего не найдено.' },
     party: { title: 'Партии и организации', lead: (c) => `${c} партий, движений и организаций, у каждой полный профиль по 12 осям.`, search: 'Искать партию или страну', panel: 'Все партии', empty: 'Ничего не найдено.' }
+  },
+  zh: {
+    personality: { title: '政治人物', lead: (c) => `${c}位领导人、思想家和活动家，每个都有完整的12轴画像。`, search: '搜索姓名或身份', panel: '全部人物', empty: '没有找到人物。' },
+    ideology: { title: '政治意识形态', lead: (c) => `${c}个政治流派，每个都有完整的12轴画像。`, search: '搜索意识形态', panel: '全部意识形态', empty: '没有找到意识形态。' },
+    country: { title: '国家与政权', lead: (c) => `${c}个国家、地区和历史政权，每个都有完整的12轴画像。`, search: '搜索国家或政权', panel: '全部国家', empty: '没有找到国家。' },
+    party: { title: '政党与组织', lead: (c) => `${c}个政党、运动和组织，每个都有完整的12轴画像。`, search: '搜索政党或国家', panel: '全部政党', empty: '没有找到政党。' }
   }
 };
 
@@ -410,6 +454,7 @@ export const WIKI_VALUES_TEXT: Record<WikiLang, WikiValuesText> = {
   it: { title: 'Valori politici', lead: (c) => `Tutti i ${c} valori a cui può indicare il tuo risultato, in 8 categorie, con la posizione di ciascuno sugli assi.`, search: 'Cerca valore', panel: 'Tutti i valori', empty: 'Nessun valore trovato.', pageTitle: (c, k) => `Valori politici: ${c} valori in ${k} categorie | 12 Axes`, pageDescription: (c, k) => `Tutti i ${c} valori politici di 12 Axes in ${k} categorie, con la posizione di ciascuno sugli assi. Scopri i tuoi nel test gratuito.` },
   fr: { title: 'Valeurs politiques', lead: (c) => `Les ${c} valeurs que peut indiquer votre résultat, en 8 catégories, avec la position de chacune sur les axes.`, search: 'Chercher une valeur', panel: 'Toutes les valeurs', empty: 'Aucune valeur trouvée.', pageTitle: (c, k) => `Valeurs politiques : ${c} valeurs en ${k} catégories | 12 Axes`, pageDescription: (c, k) => `Les ${c} valeurs politiques de 12 Axes en ${k} catégories, avec la position de chacune sur les axes. Découvrez les vôtres dans le test gratuit.` },
   ru: { title: 'Политические ценности', lead: (c) => `Все ${c} ценностей, на которые может указать ваш результат, в 8 категориях, с положением каждой на осях.`, search: 'Искать ценность', panel: 'Все ценности', empty: 'Ничего не найдено.', pageTitle: (c, k) => `Политические ценности: ${c} ценностей в ${k} категориях | 12 Axes`, pageDescription: (c, k) => `Все ${c} политических ценностей 12 Axes в ${k} категориях, с положением каждой на осях. Узнайте свои в бесплатном тесте.` },
+  zh: { title: '政治价值观', lead: (c) => `测试结果可能指向的${c}种价值观，分为8类，附各自在坐标轴上的位置。`, search: '搜索价值观', panel: '全部价值观', empty: '没有找到价值观。', pageTitle: (c, k) => `政治价值观：${k}类共${c}种 | 12 Axes`, pageDescription: (c, k) => `12 Axes的${c}种政治价值观，分为${k}类，附各自在坐标轴上的位置。到免费测试中找出你的价值观。` }
 };
 
 /** Textos do botão "Filtrar" das listas. */
@@ -431,4 +476,5 @@ export const WIKI_FILTER_TEXT: Record<WikiLang, WikiFilterText> = {
   it: { title: 'Filtra', clear: 'Cancella filtri', religion: 'Religione', era: 'Epoca', current: 'Attuale', historical: 'Storico', religions: { catholic: 'Cattolicesimo', protestant: 'Protestantesimo', orthodox: 'Ortodossia', sunni: 'Islam sunnita', shia: 'Islam sciita', judaism: 'Ebraismo', buddhism: 'Buddhismo', hinduism: 'Induismo', other: 'Altra', none: 'Nessuna religione' } },
   ru: { title: 'Фильтр', clear: 'Сбросить', religion: 'Религия', era: 'Эпоха', current: 'Современные', historical: 'Исторические', religions: { catholic: 'Католицизм', protestant: 'Протестантизм', orthodox: 'Православие', sunni: 'Суннитский ислам', shia: 'Шиитский ислам', judaism: 'Иудаизм', buddhism: 'Буддизм', hinduism: 'Индуизм', other: 'Другая', none: 'Без религии' } },
   fr: { title: 'Filtrer', clear: 'Effacer les filtres', religion: 'Religion', era: 'Époque', current: 'Actuel', historical: 'Historique', religions: { catholic: 'Catholicisme', protestant: 'Protestantisme', orthodox: 'Orthodoxie', sunni: 'Islam sunnite', shia: 'Islam chiite', judaism: 'Judaïsme', buddhism: 'Bouddhisme', hinduism: 'Hindouisme', other: 'Autre', none: 'Sans religion' } },
+  zh: { title: '筛选', clear: '清除筛选', religion: '宗教', era: '时代', current: '现今', historical: '历史', religions: { catholic: '天主教', protestant: '新教', orthodox: '东正教', sunni: '伊斯兰教逊尼派', shia: '伊斯兰教什叶派', judaism: '犹太教', buddhism: '佛教', hinduism: '印度教', other: '其他', none: '无宗教' } }
 };

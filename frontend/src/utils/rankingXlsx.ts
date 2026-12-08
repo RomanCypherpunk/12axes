@@ -1,7 +1,7 @@
 import type { PremiumRanking, RankingRow } from '../types/quiz';
 import { resolveIdeologyColor } from './ideologyColors';
 
-type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr';
+type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr' | 'zh';
 type Kind = keyof PremiumRanking;
 
 interface SheetText {
@@ -56,6 +56,12 @@ const TEXT: Record<Lang, Record<Kind, SheetText>> = {
     personalities: { name: 'Personnalités', subject: 'Personnalité', hasHistorical: false },
     countries: { name: 'Pays', subject: 'Pays', hasHistorical: true },
     parties: { name: 'Partis', subject: 'Parti', hasHistorical: true }
+  },
+  zh: {
+    ideologies: { name: '意识形态', subject: '意识形态', hasHistorical: false },
+    personalities: { name: '人物', subject: '人物', hasHistorical: false },
+    countries: { name: '国家', subject: '国家', hasHistorical: true },
+    parties: { name: '政党', subject: '政党', hasHistorical: true }
   }
 };
 
@@ -66,7 +72,8 @@ const COLUMNS: Record<Lang, { position: string; category: string; historical: st
   de: { position: 'Platz', category: 'Kategorie', historical: 'Historisch', compatibility: 'Übereinstimmung', yes: 'Ja', no: 'Nein' },
   it: { position: 'Posizione', category: 'Categoria', historical: 'Storico', compatibility: 'Compatibilità', yes: 'Sì', no: 'No' },
   ru: { position: 'Позиция', category: 'Категория', historical: 'Исторический', compatibility: 'Совместимость', yes: 'Да', no: 'Нет' },
-  fr: { position: 'Rang', category: 'Catégorie', historical: 'Historique', compatibility: 'Compatibilité', yes: 'Oui', no: 'Non' }
+  fr: { position: 'Rang', category: 'Catégorie', historical: 'Historique', compatibility: 'Compatibilité', yes: 'Oui', no: 'Non' },
+  zh: { position: '排名', category: '类别', historical: '历史', compatibility: '匹配度', yes: '是', no: '否' }
 };
 
 export interface RankingSheet {

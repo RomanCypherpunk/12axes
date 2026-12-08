@@ -3,6 +3,7 @@
 
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { yearText } from '../../../scripts/year-text.mjs';
 import type { Lang, WikiCatalogs } from './result.ts';
 import type { Vector } from './score.ts';
 import type { ValueCategory, ValueText } from './values.ts';
@@ -24,7 +25,13 @@ function localized<T extends Item>(dataDir: string, lang: Lang, file: string): T
   if (lang === 'pt') return base;
   const english = overlayItems(dataDir, 'en', file);
   const generated = lang === 'en' ? null : overlayItems(dataDir, lang, file);
-  return base.map((item) => ({ ...item, ...(english?.get(item.id) ?? {}), ...(generated?.get(item.id) ?? {}) }) as T);
+  return base.map((item) => {
+    const merged: Record<string, unknown> = { ...item, ...(english?.get(item.id) ?? {}), ...(generated?.get(item.id) ?? {}) };
+    for (const field of ['lifespan', 'period']) {
+      if (typeof merged[field] === 'string') merged[field] = yearText(merged[field], lang);
+    }
+    return merged as T;
+  });
 }
 
 function vectors(dataDir: string, file: string, key: string): { map: Map<string, Vector>; order: string[] } {

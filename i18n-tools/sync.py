@@ -31,6 +31,8 @@ NOT_TEXT = {'ideologies': {'countryId', 'personalityId'}, 'personalities': {'cat
 CHUNK_CHARS = 14000
 ROLE_MAX, ROLE_WORDS = 30, 5
 DESC_MAX, DESC_WORDS = 280, 45
+# Escritas sem espaço entre palavras: o limite é só de caracteres (um ideograma vale cerca de uma palavra).
+CHAR_LIMITS = {'zh': (14, 140)}  # (role, description)
 TOKEN = re.compile(r'\{[^{}]*\}|<[^<>]+>')
 
 
@@ -165,10 +167,12 @@ def cmd_extract(lang, force=False):
     print(f'{len(chunks)} lotes em {work / "in"}')
 
 
-def check_item(name, item_id, source, translated):
+def check_item(name, item_id, source, translated, lang=None):
     """Devolve (erros, avisos) de um item traduzido."""
     errors, warnings = [], []
     where = f'{name}/{item_id}'
+    role_max, desc_max = CHAR_LIMITS.get(lang, (ROLE_MAX, DESC_MAX))
+    role_words, desc_words = (role_max, desc_max) if lang in CHAR_LIMITS else (ROLE_WORDS, DESC_WORDS)
     if set(source) != set(translated):
         errors.append(f'{where}: campos {sorted(translated)} em vez de {sorted(source)}')
         return errors, warnings
@@ -188,9 +192,9 @@ def check_item(name, item_id, source, translated):
             warnings.append(f'{where}.{field}: anos diferentes do original')
         if value == original and len(original) > 40:
             warnings.append(f'{where}.{field}: igual ao inglês')
-        if name == 'personalities' and field == 'role' and (len(value) > ROLE_MAX or len(value.split()) > ROLE_WORDS):
-            errors.append(f'{where}.role: "{value}" passa de {ROLE_MAX} caracteres ou {ROLE_WORDS} palavras')
-        if field == 'description' and name in ('personalities', 'parties') and (len(value) > DESC_MAX or len(value.split()) > DESC_WORDS):
+        if name == 'personalities' and field == 'role' and (len(value) > role_max or len(value.split()) > role_words):
+            errors.append(f'{where}.role: "{value}" passa de {role_max} caracteres ou {role_words} palavras')
+        if field == 'description' and name in ('personalities', 'parties') and (len(value) > desc_max or len(value.split()) > desc_words):
             warnings.append(f'{where}.description: {len(value)} caracteres, {len(value.split())} palavras')
     return errors, warnings
 
@@ -219,7 +223,7 @@ def cmd_apply(lang):
             if any(digest(sent.get(k)) != digest(v) for k, v in expected.items()):
                 errors.append(f'{name}/{item_id}: o inglês mudou depois do extract; extraia de novo')
                 continue
-            problems, notes = check_item(name, item_id, expected, fields)
+            problems, notes = check_item(name, item_id, expected, fields, lang)
             warnings += notes
             if problems or not expected:
                 errors += problems or [f'{name}/{item_id}: nenhum campo válido']
