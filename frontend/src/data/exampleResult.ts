@@ -1595,32 +1595,32 @@ const de: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'liberalismo-de-estado',
-      name: 'Staatsliberalismus',
+      ideologyId: 'socialismo',
+      name: 'Sozialismus',
       category: 'Linke',
-      description: 'Liberale Strömung, die dem Staat eine aktive Rolle in der Wirtschaft und bei der Sicherung von Rechten zugesteht und individuelle Freiheiten und Märkte mit Regulierung und einer Politik für das Gemeinwohl und die Gleichheit verbindet.',
-      longDescription: 'Liberale Strömung, die dem Staat eine aktive Rolle in der Wirtschaft und bei der Sicherung von Rechten zugesteht und individuelle Freiheiten und Märkte mit Regulierung und einer Politik für das Gemeinwohl und die Gleichheit verbindet.',
-      phrase: 'Ich will eine Marktgesellschaft mit aktivem Staat, der die Wirtschaft reguliert und Rechte ausweitet, um das Wohl aller zu sichern.',
+      description: 'Breite Lehre, die gesellschaftliches oder kollektives Eigentum an den Produktionsmitteln und Wirtschaftsplanung fordert, um die kapitalistische Ausbeutung zu überwinden, und sowohl den revolutionären als auch den reformistischen Weg dorthin akzeptiert.',
+      longDescription: 'Breite Lehre, die gesellschaftliches oder kollektives Eigentum an den Produktionsmitteln und Wirtschaftsplanung fordert, um die kapitalistische Ausbeutung zu überwinden, und sowohl den revolutionären als auch den reformistischen Weg dorthin akzeptiert.',
+      phrase: 'Ich will eine Gesellschaft ohne Ausbeutung, mit kollektiven Produktionsmitteln und Wirtschaftsplanung statt kapitalistischem Markt.',
       compatibility: 98
     },
     country: {
-      countryId: 'londres',
-      name: 'London (Vereinigtes Königreich)',
-      category: 'Kosmopolitische Labour-Region',
-      description: 'Als britische Hauptstadt und größtes Finanzzentrum Europas ist London weltoffen und stimmte gegen den Brexit. Seit 2016 vom Labour-Politiker Sadiq Khan regiert, hat es eine stadtweite Ultra-Low-Emission-Zone (ULEZ) und Ziele für bezahlbaren Wohnraum.',
-      flagPath: '/countries/flags/londres.png',
+      countryId: 'berlim',
+      name: 'Berlin (Deutschland)',
+      category: 'Progressiver metropolitaner Stadtstaat',
+      description: 'Als Hauptstadt und Stadtstaat machte Berlin 2026 erstmals Die Linke zur stärksten Partei. Bekannt ist es für interventionistische Mietpolitik (Volksentscheid 2021 zur Enteignung großer Vermieter), Bohème-Kultur und vielfältige Zuwanderung.',
+      flagPath: '/countries/flags/berlim.png',
       historical: false,
       period: '',
-      compatibility: 96
+      compatibility: 94
     },
     personality: {
-      personalityId: 'olaf-scholz',
-      name: 'Olaf Scholz',
-      role: 'Ex-Bundeskanzler',
-      category: 'politico',
-      lifespan: '1958–',
-      description: 'Sozialdemokrat und Bundeskanzler von 2021 bis 2025: Scholz rief die Zeitenwende aus, mit 100 Milliarden Euro für die Bundeswehr und Waffen für die Ukraine, hob den Mindestlohn auf 12 Euro an und verteidigte die Schuldenbremse, bis die Ampelkoalition zerbrach.',
-      imagePath: '/personalities/portraits/olaf-scholz.jpg',
+      personalityId: 'friedrich-engels',
+      name: 'Friedrich Engels',
+      role: 'Mitautor des Manifests',
+      category: 'teorico',
+      lifespan: '1820–1895',
+      description: 'Deutscher revolutionärer Theoretiker: Engels verfasste mit Marx das Kommunistische Manifest, finanzierte Marx mit der Fabrik seiner Familie, führte die Unterdrückung der Frau und den Staat auf das Privateigentum zurück und studierte den Krieg als revolutionäre Kunst.',
+      imagePath: '/personalities/portraits/friedrich-engels.jpg',
       compatibility: 98
     },
     axes: [
@@ -1629,8 +1629,8 @@ const de: ExampleResult[] = [
         label: 'Repräsentation',
         leftPole: 'Demokratie',
         rightPole: 'Autokratie',
-        leftPercent: 82,
-        rightPercent: 18,
+        leftPercent: 76,
+        rightPercent: 24,
         dominantPole: 'Demokratie',
         intensity: 'Stark'
       },
@@ -1639,18 +1639,18 @@ const de: ExampleResult[] = [
         label: 'Wirtschaft',
         leftPole: 'Öffentlich',
         rightPole: 'Privat',
-        leftPercent: 66,
-        rightPercent: 34,
+        leftPercent: 85,
+        rightPercent: 15,
         dominantPole: 'Öffentlich',
-        intensity: 'Tendenz'
+        intensity: 'Stark'
       },
       {
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progressiv',
         rightPole: 'Traditionalistisch',
-        leftPercent: 78,
-        rightPercent: 22,
+        leftPercent: 76,
+        rightPercent: 24,
         dominantPole: 'Progressiv',
         intensity: 'Stark'
       }
