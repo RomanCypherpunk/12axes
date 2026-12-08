@@ -91,8 +91,8 @@ class WikiParityFixtureTest {
                 .isEqualTo(fresh);
     }
 
-    // Religião com que a wiki calcula o resultado de um perfil: as religiões selecionáveis dele; sem nenhuma, "other" se
-    // ele tiver só "other"; senão nenhuma.
+    // Religião com que a wiki calcula o resultado de um perfil: as religiões selecionáveis dele, mais "other" se ele tiver
+    // essa marca; sem nenhuma das duas, nenhuma.
     static String religionOf(JsonNode metadata, String id) {
         for (JsonNode item : metadata) {
             if (!item.get("id").asText().equals(id)) {
@@ -100,11 +100,11 @@ class WikiParityFixtureTest {
             }
             List<String> religions = new ArrayList<>();
             item.path("religions").forEach(value -> religions.add(value.asText()));
-            List<String> selectable = religions.stream().filter(SELECTABLE::contains).toList();
-            if (!selectable.isEmpty()) {
-                return String.join(",", selectable);
+            List<String> preference = new ArrayList<>(religions.stream().filter(SELECTABLE::contains).toList());
+            if (religions.contains("other")) {
+                preference.add("other");
             }
-            return religions.contains("other") ? "other" : null;
+            return preference.isEmpty() ? null : String.join(",", preference);
         }
         return null;
     }
