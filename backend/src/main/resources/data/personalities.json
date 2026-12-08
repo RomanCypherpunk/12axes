@@ -10970,7 +10970,9 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bob_Katter.jpg",
     "imageNote": "Retrato de Bob Katter via Wikipédia/Wikimedia Commons.",
-    "religions": ["catholic"]
+    "religions": [
+      "catholic"
+    ]
   },
   {
     "id": "peter-singer",
@@ -11009,7 +11011,9 @@
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Premier_Tommy_Douglas_%28F1257_s1057_it2743%29.jpg",
     "imageNote": "Retrato de Tommy Douglas via Wikipédia/Wikimedia Commons.",
-    "religions": ["protestant"]
+    "religions": [
+      "protestant"
+    ]
   },
   {
     "id": "stephen-harper",
@@ -11100,7 +11104,9 @@
     "imageSourceName": "YouTube",
     "imageSourceUrl": "https://yt3.ggpht.com/6toBVYgJkJ3Pii24sO5EwAh8ilmb62z2lDM8YyX-gRveBlpl5tPB-fnaBQaaRriMVUsW53n1Tu_Ylw=s1024-c-fcrop64=1,000011e9ffffbc97-nd-v1",
     "imageNote": "Foto de divulgação de Jiang Xueqin (YouTube).",
-    "religions": ["other"]
+    "religions": [
+      "other"
+    ]
   },
   {
     "id": "sneako",
@@ -11946,7 +11952,9 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E8%B0%B7%E5%AE%97%E5%B9%A3%E2%91%A0_%28cropped%29.jpg",
     "imageNote": "Retrato de Sōhei Kamiya via Wikimedia Commons.",
-    "religions": ["other"]
+    "religions": [
+      "other"
+    ]
   },
   {
     "id": "paul-samuelson",
@@ -11998,6 +12006,19 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz%2C_2019_%28cropped%29.jpg",
     "imageNote": "Retrato de Joseph Stiglitz via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "rodrigo-loconte",
+    "name": "Rodrigo Loconte",
+    "role": "Economista e analista político",
+    "category": "intelectual",
+    "lifespan": "2000–",
+    "description": "Economista e youtuber brasileiro, criador do canal Loconte e da Pragmapédia, Loconte se diz pragmático: defende Estado indutor, política industrial com metas, protecionismo seletivo, bem-estar social e propriedade privada regulada.",
+    "imagePath": "/personalities/portraits/rodrigo-loconte.jpg",
+    "imageSourceName": "Imagem local",
+    "imageSourceUrl": "https://loconte.com.br/sobre",
+    "imageNote": "Imagem local fornecida no projeto para retratar Rodrigo Loconte.",
     "religions": []
   }
 ]
