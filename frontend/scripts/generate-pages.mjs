@@ -37,6 +37,9 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const DATA_DIR = resolve(ROOT, '../backend/src/main/resources/data');
 const CATALOGUE_ONLY = process.argv.includes('--catalogue-only');
+// O Cloudflare Pages (que define CF_PAGES) só serve os arquivos que o HTML da Vercel pede a ele. Lá as páginas não são
+// geradas: eram quase 90% dos arquivos do deploy, e o plano aceita no máximo 20 mil.
+const ASSETS_ONLY = Boolean(process.env.CF_PAGES);
 const DIST = join(ROOT, CATALOGUE_ONLY ? 'node_modules/.cache/catalogue-pages' : 'dist');
 const SITE = 'https://12axes.vercel.app';
 const GOOGLE_ANALYTICS_SNIPPET = `<!-- Google tag (gtag.js) -->
@@ -619,11 +622,13 @@ async function renderAll(assets) {
 }
 
 async function main() {
-  // O pacote do servidor é escrito uma vez, antes das threads que o importam.
-  await buildWikiServer();
-  const allPaths = await renderAll(wikiAssets(DIST, CATALOGUE_ONLY));
-
-  if (!CATALOGUE_ONLY) buildHomeVariants();
+  let allPaths = [];
+  if (!ASSETS_ONLY) {
+    // O pacote do servidor é escrito uma vez, antes das threads que o importam.
+    await buildWikiServer();
+    allPaths = await renderAll(wikiAssets(DIST, CATALOGUE_ONLY));
+    if (!CATALOGUE_ONLY) buildHomeVariants();
+  }
 
   writeFileSync(join(DIST, 'ideologies.css'), IDEOLOGIES_CSS + SITE_HEADER_CSS);
   writeFileSync(join(DIST, 'personalities.css'), PERSONALITIES_CSS + SITE_HEADER_CSS);
@@ -636,6 +641,11 @@ async function main() {
 
   // Dados prontos da visualização em teia (/tree/*): similaridade, layout e vizinhos calculados aqui, não no navegador.
   const treeFiles = writeTreeData(DATA_DIR, DIST);
+
+  if (ASSETS_ONLY) {
+    console.log(`CF_PAGES: sem páginas HTML; gravados o CSS do catálogo e ${treeFiles} arquivos de tree-data em dist/`);
+    return;
+  }
 
   const booksPtPath = join(DIST, 'books.html');
   if (existsSync(booksPtPath)) {

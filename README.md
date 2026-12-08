@@ -249,7 +249,7 @@ The backend suite covers the question pool, the three formats, every catalog vec
 |------|----------|---------------|
 | Backend | Render | `render.yaml` and `backend/Dockerfile` |
 | HTML | Vercel | `frontend/vercel.json`, output `dist` |
-| JS, CSS and fonts | Cloudflare Pages | Git-connected, root `frontend`, build `npm run build`, output `dist` |
+| JS, CSS and fonts | Cloudflare Pages | Git-connected, root `frontend`, build `npm run build`, output `dist`. The build skips the HTML pages there (`CF_PAGES`) to stay under the 20,000-file limit |
 | Images, icons, catalog CSS, tree data | Cloudflare Pages | Same deploy as `/assets`; the HTML points to it through `VITE_ASSETS_CDN` |
 
 #### Paid report (Stripe)
