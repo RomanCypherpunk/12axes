@@ -305,7 +305,8 @@ export function buildShareIdentity(result: QuizResult, bgColor: string, ink: str
       display: 'flex',
       alignItems: 'center',
       color: P,
-      marginTop: '-8px'
+      // O devanágari tem sinais acima da linha: sem folga, o título encosta na categoria.
+      marginTop: LANG === 'hi' ? '6px' : '-8px'
     }, result.topMatch.name)
   );
   return wrap;
@@ -637,7 +638,7 @@ function buildShareBottom(result: QuizResult, color: { base: string; bg: string 
           sublabel: parts?.[2],
           pct: country.compatibility,
           avatar: resolveCountryFlagSrc(country.flagPath),
-          initials: country.name.slice(0, 2).toUpperCase()
+          initials: (LANG === 'hi' ? Array.from(country.name)[0] : country.name.slice(0, 2)).toUpperCase()
         };
       }),
       color,

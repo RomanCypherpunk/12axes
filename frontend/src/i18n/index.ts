@@ -3,7 +3,7 @@
 // para que quiz e resultados sejam rebuscados já no idioma novo.
 import type { PersonalityCategory, ProfileDimension } from '../types/quiz';
 
-export type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr' | 'zh';
+export type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr' | 'zh' | 'hi';
 
 /** Prefixo das rotas do idioma: vazio em português, /en, /es, /de, /it, /ru e /fr nos demais. */
 export function langPrefix(lang: Lang): string {
@@ -11,12 +11,12 @@ export function langPrefix(lang: Lang): string {
 }
 
 /** Locale de datas e números (Intl). */
-export const INTL_LOCALE: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es', de: 'de-DE', it: 'it-IT', ru: 'ru-RU', fr: 'fr-FR', zh: 'zh-CN' };
+export const INTL_LOCALE: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es', de: 'de-DE', it: 'it-IT', ru: 'ru-RU', fr: 'fr-FR', zh: 'zh-CN', hi: 'hi-IN' };
 
 /** Idiomas com rota própria (/en, /es, /de, /it, /ru, /fr); o português fica na raiz. */
-export const PREFIXED_LANGS: Lang[] = ['en', 'es', 'de', 'it', 'ru', 'fr', 'zh'];
+export const PREFIXED_LANGS: Lang[] = ['en', 'es', 'de', 'it', 'ru', 'fr', 'zh', 'hi'];
 
-const isLang = (value: string | null): value is Lang => value === 'pt' || value === 'en' || value === 'es' || value === 'de' || value === 'it' || value === 'ru' || value === 'fr' || value === 'zh';
+const isLang = (value: string | null): value is Lang => value === 'pt' || value === 'en' || value === 'es' || value === 'de' || value === 'it' || value === 'ru' || value === 'fr' || value === 'zh' || value === 'hi';
 
 const STORAGE_KEY = '12axes-lang';
 
@@ -73,6 +73,7 @@ export function resolveLang(): Lang {
   if (browser.startsWith('it')) return 'it';
   if (browser.startsWith('ru')) return 'ru';
   if (browser.startsWith('zh')) return 'zh';
+  if (browser.startsWith('hi')) return 'hi';
   return browser.startsWith('fr') ? 'fr' : 'en';
 }
 
@@ -703,7 +704,8 @@ async function loadStrings(): Promise<Strings> {
     it: () => import('./it').then((module) => module.it),
     ru: () => import('./ru').then((module) => module.ru),
     fr: () => import('./fr').then((module) => module.fr),
-    zh: () => import('./zh').then((module) => module.zh)
+    zh: () => import('./zh').then((module) => module.zh),
+    hi: () => import('./hi').then((module) => module.hi)
   };
   const [partial, { mergeStrings }] = await Promise.all([partialLoaders[LANG](), import('./mergeStrings')]);
   return mergeStrings<Strings>(en, partial);

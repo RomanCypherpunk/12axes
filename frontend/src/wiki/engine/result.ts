@@ -16,7 +16,7 @@ import { normalizeReligion } from './religion.ts';
 import { round1, type Vector } from './score.ts';
 import { resolveValues, type ValueCategory, type ValueText } from './values.ts';
 
-export type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh';
+export type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh' | 'hi';
 
 export interface IdeologyItem { id: string; name: string; category: string; description: string; phrase?: string; religions?: string[] }
 export interface PersonalityItem {
@@ -59,6 +59,7 @@ const INTENSITY: Record<Lang, string[]> = {
   en: ['Balanced', 'Leaning', 'Strong', 'Very strong'],
   es: ['Equilibrado', 'Inclinado', 'Fuerte', 'Muy fuerte'],
   zh: ['均衡', '偏向', '明显', '非常明显'],
+  hi: ['संतुलित', 'झुकाव', 'प्रबल', 'बहुत प्रबल'],
   fr: ['Équilibré', 'Tendance', 'Fort', 'Très fort'],
   ru: ['Сбалансированно', 'Умеренно', 'Сильно', 'Очень сильно'],
   it: ['Equilibrato', 'Tendente', 'Forte', 'Molto forte'],
@@ -91,6 +92,7 @@ export function axisResults(vector: Vector, catalogs: WikiCatalogs): AxisResult[
 
 const COMPATIBILITY_NOTE: Record<Lang, string> = {
   zh: '匹配度表示你的回答与这一画像有多接近。',
+  hi: ' अनुकूलता बताती है कि आपके जवाब इस प्रोफ़ाइल के कितने क़रीब हैं।',
   fr: ' La compatibilité indique à quel point vos réponses se rapprochent de ce profil.',
   ru: ' Совместимость показывает, насколько ваши ответы близки к этому профилю.',
   it: ' La compatibilità indica quanto le tue risposte sono vicine a questo profilo.',
@@ -133,7 +135,7 @@ function abbreviate(value: string, max: number): string {
 
 export function shortDescription(raw: string | undefined): string {
   const parts = splitDescription(cleanDescription(raw));
-  const sentences = parts.summary.split(/(?<=[.!?])\s+/);
+  const sentences = parts.summary.split(/(?<=[.!?।])\s+/);
   let summary = sentences.length === 0 ? parts.summary : sentences[0];
   if (sentences.length > 1 && summary.length < 140) summary = summary + ' ' + sentences[1];
   return abbreviate(summary, 230);
@@ -142,7 +144,7 @@ export function shortDescription(raw: string | undefined): string {
 export function longDescription(raw: string | undefined, lang: Lang): string {
   const parts = splitDescription(cleanDescription(raw));
   let description = parts.summary;
-  if (!parts.summary.endsWith('.') && !parts.summary.endsWith('。')) description += lang === 'zh' ? '。' : '.';
+  if (!parts.summary.endsWith('.') && !parts.summary.endsWith('。') && !parts.summary.endsWith('।')) description += lang === 'zh' ? '。' : lang === 'hi' ? '।' : '.';
   description += COMPATIBILITY_NOTE[lang];
   if (!parts.empty) {
     description +=

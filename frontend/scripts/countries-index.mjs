@@ -14,6 +14,7 @@ import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 
 // Épocas, na ordem do catálogo. Cada regime entra na época do ano de início;
 // `until` é o ano (exclusivo) que fecha a época. A Antiguidade fecha em 300
@@ -142,6 +143,7 @@ STR.it = { ...STR.en, ...IT.countriesIndex };
 STR.ru = { ...STR.en, ...RU.countriesIndex };
 STR.fr = { ...STR.en, ...FR.countriesIndex };
 STR.zh = { ...STR.en, ...ZH.countriesIndex };
+STR.hi = { ...STR.en, ...HI.countriesIndex };
 
 export function countriesIndexPage(L, { locale, site, gaSnippet, escapeHtml, profiles, title, description }) {
   const t = STR[locale];

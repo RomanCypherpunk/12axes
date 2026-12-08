@@ -234,6 +234,23 @@ a {
   }
 }
 
+/* Hindi: Sora não tem devanágari (a Poppins tem, mas o pacote baixa só o latino); usa a fonte do aparelho. */
+:root:lang(hi) {
+  --font-display: "Sora", "Nirmala UI", "Kohinoor Devanagari", "Noto Sans Devanagari", sans-serif;
+  --font-body: "Poppins", "Nirmala UI", "Kohinoor Devanagari", "Noto Sans Devanagari", sans-serif;
+}
+
+/* Os sinais acima e abaixo da linha encostam nos títulos de entrelinha apertada. */
+:root:lang(hi) h1,
+:root:lang(hi) h2 {
+  line-height: 1.3 !important;
+}
+
+/* O espaçamento negativo entre letras desmonta a linha superior do devanágari. */
+:root:lang(hi) * {
+  letter-spacing: normal !important;
+}
+
 /* Chinês: Sora e Poppins não têm ideogramas; usa a fonte CJK do próprio aparelho (nada é baixado). */
 :root:lang(zh) {
   --font-display: "Sora", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;

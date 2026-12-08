@@ -23,7 +23,7 @@ class ArchetypeBankTest {
             "economia", Set.of("economia", "controle", "comercio"),
             "mundo", Set.of("diplomacia", "intervencao"),
             "tecnologia", Set.of("tecnologia"));
-    static final List<String> LANGS = List.of("pt", "en", "es", "de", "it", "ru", "fr", "zh");
+    static final List<String> LANGS = List.of("pt", "en", "es", "de", "it", "ru", "fr", "zh", "hi");
 
     @Autowired
     private QuizDataService dataService;

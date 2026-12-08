@@ -17,7 +17,8 @@ const FLAG_SVGS = [
   '<svg class="sh-flag sh-flag-ru" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="#f4f5f0" d="M3.72 22A30 30 0 0 1 60.28 22Z"/><path fill="#0039a6" d="M3.72 22H60.28A30 30 0 0 1 60.28 42H3.72A30 30 0 0 1 3.72 22Z"/><path fill="#d52b1e" d="M3.72 42H60.28A30 30 0 0 1 3.72 42Z"/></svg>',
   '<svg class="sh-flag sh-flag-it" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="#009246" d="M22 3.72A30 30 0 0 0 22 60.28Z"/><path fill="#f4f5f0" d="M22 3.72A30 30 0 0 1 42 3.72V60.28A30 30 0 0 1 22 60.28Z"/><path fill="#ce2b37" d="M42 3.72A30 30 0 0 1 42 60.28Z"/></svg>',
   '<svg class="sh-flag sh-flag-de" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path fill="#1f1f1f" d="M3.7 22A30 30 0 0 1 60.3 22Z"/><path fill="#dd0000" d="M3.7 22H60.3A30 30 0 0 1 60.3 42H3.7A30 30 0 0 1 3.7 22Z"/><path fill="#ffce00" d="M3.7 42A30 30 0 0 0 60.3 42Z"/></svg>',
-  '<svg class="sh-flag sh-flag-cn" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="30" fill="#de2910"/><path fill="#ffde00" d="M20 13l2.7 8.3h8.7l-7 5.1 2.7 8.3-7.1-5.1-7.1 5.1 2.7-8.3-7-5.1h8.7z"/><circle cx="35" cy="14" r="2.6" fill="#ffde00"/><circle cx="40" cy="21" r="2.6" fill="#ffde00"/><circle cx="40" cy="30" r="2.6" fill="#ffde00"/><circle cx="35" cy="37" r="2.6" fill="#ffde00"/></svg>'
+  '<svg class="sh-flag sh-flag-cn" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="30" fill="#de2910"/><path fill="#ffde00" d="M20 13l2.7 8.3h8.7l-7 5.1 2.7 8.3-7.1-5.1-7.1 5.1 2.7-8.3-7-5.1h8.7z"/><circle cx="35" cy="14" r="2.6" fill="#ffde00"/><circle cx="40" cy="21" r="2.6" fill="#ffde00"/><circle cx="40" cy="30" r="2.6" fill="#ffde00"/><circle cx="35" cy="37" r="2.6" fill="#ffde00"/></svg>',
+  '<svg class="sh-flag sh-flag-in" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="30" fill="#fff"/><path fill="#ff9933" d="M4.2 21A30 30 0 0 1 59.8 21Z"/><path fill="#138808" d="M4.2 43A30 30 0 0 0 59.8 43Z"/><circle cx="32" cy="32" r="8" fill="none" stroke="#000080" stroke-width="2"/><circle cx="32" cy="32" r="2" fill="#000080"/><path stroke="#000080" stroke-width="1" d="M32 24v16M24 32h16M26.3 26.3l11.4 11.4M37.7 26.3L26.3 37.7"/></svg>'
 ];
 const LANG_OPTIONS = [
   { code: 'pt', prefix: '', hreflang: 'pt-BR', label: 'Português', short: 'PT' },
@@ -27,7 +28,8 @@ const LANG_OPTIONS = [
   { code: 'ru', prefix: '/ru', hreflang: 'ru', label: 'Русский', short: 'RU' },
   { code: 'it', prefix: '/it', hreflang: 'it', label: 'Italiano', short: 'IT' },
   { code: 'de', prefix: '/de', hreflang: 'de', label: 'Deutsch', short: 'DE' },
-  { code: 'zh', prefix: '/zh', hreflang: 'zh-Hans', label: '中文', short: '中文' }
+  { code: 'zh', prefix: '/zh', hreflang: 'zh-Hans', label: '中文', short: '中文' },
+  { code: 'hi', prefix: '/hi', hreflang: 'hi', label: 'हिन्दी', short: 'HI' }
 ];
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

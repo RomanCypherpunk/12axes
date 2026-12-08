@@ -18,7 +18,7 @@ class YearTextTest {
 
     @Test
     void localizedYearsAreStillReadByTheTimeline() {
-        for (String lang : List.of("pt", "en", "es", "de", "it", "ru", "fr", "zh")) {
+        for (String lang : List.of("pt", "en", "es", "de", "it", "ru", "fr", "zh", "hi")) {
             assertEquals(-322, EraResolver.yearOfDeath(YearText.localize("384–322 a.C.", lang)), lang);
             assertEquals(14, EraResolver.yearOfDeath(YearText.localize("63 a.C.–14 d.C.", lang)), lang);
             assertEquals(-509, EraResolver.startYear(YearText.localize("509–27 a.C.", lang)).orElseThrow(), lang);

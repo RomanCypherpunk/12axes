@@ -13,6 +13,7 @@ import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 
 // Tipos (campo `category` em PT, valor fechado do backend), na ordem de exibição.
 const KINDS = [
@@ -113,6 +114,7 @@ STR.it = { ...STR.en, ...IT.partiesIndex };
 STR.ru = { ...STR.en, ...RU.partiesIndex };
 STR.fr = { ...STR.en, ...FR.partiesIndex };
 STR.zh = { ...STR.en, ...ZH.partiesIndex };
+STR.hi = { ...STR.en, ...HI.partiesIndex };
 
 export function partiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, profiles, title, description }) {
   const t = STR[locale];

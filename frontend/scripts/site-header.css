@@ -45,3 +45,7 @@
 @media (max-width:1000px){.sh:has(.sh-menu) .sh-links>a,.sh:has(.sh-menu) .sh-links>a[aria-current],.sh .sh-start{display:none}.sh .sh-menu{display:block}}
 @media (max-width:560px){.sh .sh-wrap{padding:0 16px;gap:12px}.sh .sh-btn-ghost{display:none}.sh .sh-links>a[aria-current]{display:none}}
 @media (max-width:400px){.sh .sh-wrap{gap:8px}.sh .sh-btn{padding:10px 14px}.sh .sh-actions>.sh-btn svg{display:none}}
+
+/* Hindi: o espaçamento negativo e a entrelinha apertada desmontam o devanágari. */
+:root:lang(hi) * { letter-spacing: normal !important; }
+:root:lang(hi) h1, :root:lang(hi) h2 { line-height: 1.3 !important; }

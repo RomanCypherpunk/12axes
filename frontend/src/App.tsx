@@ -67,7 +67,7 @@ const INITIAL_VARIANT: QuizVariant = FULL_MODE ? 'extreme' : 'short';
 // demanda: o catálogo inteiro só é baixado por quem abre essa rota.
 const COMPARE_MODE =
   typeof window !== 'undefined' &&
-  ['/compare', '/en/compare', '/es/compare', '/de/compare', '/it/compare', '/ru/compare', '/fr/compare', '/zh/compare'].includes(window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/');
+  ['/compare', '/en/compare', '/es/compare', '/de/compare', '/it/compare', '/ru/compare', '/fr/compare', '/zh/compare', '/hi/compare'].includes(window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/');
 
 // /compare/people: duas pessoas pelo link do resultado de cada uma (vetores na própria URL).
 const COMPARE_PEOPLE_MODE =

@@ -34,7 +34,8 @@ const ROLE_FILES: Record<string, () => Promise<{ default: RoleTexts }>> = {
   it: () => import('./governmentRoles.it.json'),
   ru: () => import('./governmentRoles.ru.json'),
   fr: () => import('./governmentRoles.fr.json'),
-  zh: () => import('./governmentRoles.zh.json')
+  zh: () => import('./governmentRoles.zh.json'),
+  hi: () => import('./governmentRoles.hi.json')
 };
 
 export function useRoleTexts(): RoleTexts | null {

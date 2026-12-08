@@ -4,7 +4,7 @@
 
 import type { Strings } from '../i18n';
 
-export type WikiLang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh';
+export type WikiLang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh' | 'hi';
 export type WikiKind = 'personality' | 'ideology' | 'country' | 'party';
 
 const pct = (value: number): number => Math.round(value);
@@ -72,6 +72,12 @@ const NOUNS: Record<WikiLang, Record<WikiKind, Noun>> = {
     ideology: { plural: '意识形态', of: '的意识形态', none: '没有任何意识形态', median: '意识形态中位数' },
     country: { plural: '国家', of: '的国家', none: '没有任何国家', median: '国家中位数' },
     party: { plural: '政党', of: '的政党', none: '没有任何政党', median: '政党中位数' }
+  },
+  hi: {
+    personality: { plural: 'व्यक्तित्व', of: 'व्यक्तित्वों', none: 'कोई भी व्यक्तित्व', median: 'व्यक्तित्वों की माध्यिका' },
+    ideology: { plural: 'विचारधाराएँ', of: 'विचारधाराओं', none: 'कोई भी विचारधारा', median: 'विचारधाराओं की माध्यिका' },
+    country: { plural: 'देश', of: 'देशों', none: 'कोई भी देश', median: 'देशों की माध्यिका' },
+    party: { plural: 'दल', of: 'दलों', none: 'कोई भी दल', median: 'दलों की माध्यिका' }
   }
 };
 
@@ -277,6 +283,31 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     personalitiesSectionTitle: '最接近的人物',
     partiesSectionTitle: '最接近的政党',
     valuesSectionTitle: '大致价值观'
+  }),
+  hi: (n, k) => ({
+    areasGeneralTitle: 'कुल अनुकूलता',
+    resultsNavAreas: 'अनुकूलता',
+    axesSectionTitle: '12 अक्षों पर प्रोफ़ाइल',
+    signatureTitle: `${n} को क्या अलग करता है`,
+    signatureUnusualLabel: 'सबसे अनोखा रुख़',
+    signatureCommonLabel: 'सबसे आम रुख़',
+    signatureMedian: k.median,
+    signatureUnusualLead: (pole, percent) => `सूची के ${pct(percent)}% ${k.of} से अधिक ${n} का झुकाव ${pole} की ओर है।`,
+    signatureUnusualLeadMax: (pole) => `सूची में ${k.none} का झुकाव ${pole} की ओर ${n} जितना नहीं है।`,
+    signatureUnusualLeadBalanced: (axis, pole, percent) =>
+      `${axis} पर ${n} का रुख़ बीच का है। फिर भी यह सूची के ${pct(percent)}% ${k.of} से ज़्यादा ${pole} की ओर है।`,
+    signatureCommonNote: (pole) => `यहाँ ${n} साझा ज़मीन पर है: झुकाव न ${pole} की ओर, न विपरीत ध्रुव की ओर।`,
+    signatureCommonNoteBalanced: (axis) => `${axis} पर ${n} भी बीच में है और सूची भी। यहाँ प्रोफ़ाइल सबसे कम अलग दिखती है।`,
+    signatureYou: n,
+    signatureBigCap: (pole) => `${k.of} का झुकाव ${pole} की ओर ${n} से कम है।`,
+    tensionLabel: 'भीतरी तनाव',
+    tensionUnique: `सूची में ${k.none} में ये दोनों रुख़ एक साथ नहीं मिलते।`,
+    tensionRareShort: (count, total) => `${total} में से सिर्फ़ ${count} ${k.plural} में ये दोनों रुख़ मिलते हैं।`,
+    closenessYou: n,
+    countriesSectionTitle: 'सबसे क़रीबी देश',
+    personalitiesSectionTitle: 'सबसे क़रीबी व्यक्तित्व',
+    partiesSectionTitle: 'सबसे क़रीबी दल',
+    valuesSectionTitle: 'अनुमानित मूल्य'
   })
 };
 
@@ -289,7 +320,8 @@ const TENDS: Record<WikiLang, [RegExp, (name: string) => string]> = {
   it: [/^Tendi/, (n) => `${n} tende`],
   fr: [/^Vous tendez/, (n) => `${n} tend`],
   ru: [/^Вы склонны/, (n) => `${n}: склонность`],
-  zh: [/^你倾向于/, (n) => `${n}倾向于`]
+  zh: [/^你倾向于/, (n) => `${n}倾向于`],
+  hi: [/^आपका झुकाव/, (n) => `${n} का झुकाव`]
 };
 
 type CompassTexts = Pick<Strings, 'compassSpectrumDescriptions' | 'compassEconomicDescriptions' | 'compassSocialDescriptions'>;
@@ -377,6 +409,12 @@ export const WIKI_TEXT: Record<WikiLang, WikiText> = {
     nearestCountry: '最接近的国家', compare: '与……对比', ctaTitle: '那你和谁相像？',
     ctaText: (n) => `做个测试，看看你在12条轴上与${n}以及各种意识形态、国家和人物的匹配度。`,
     ctaButton: '开始测试', all: '全部', showing: (s, t) => `显示${s} / ${t}`, more: '显示更多'
+  },
+  hi: {
+    nearestSpectrum: 'सबसे क़रीबी स्पेक्ट्रम', nearestIdeology: 'सबसे क़रीबी विचारधारा', nearestPerson: 'सबसे क़रीबी व्यक्तित्व',
+    nearestCountry: 'सबसे क़रीबी देश', compare: 'तुलना करें…', ctaTitle: 'और आप किससे मिलते हैं?',
+    ctaText: (n) => `प्रश्नोत्तरी दें और 12 अक्षों पर ${n}, विचारधाराओं, देशों और व्यक्तित्वों से अपनी अनुकूलता देखें।`,
+    ctaButton: 'टेस्ट दें', all: 'सभी', showing: (s, t) => `${t} में से ${s} दिख रहे हैं`, more: 'और दिखाएँ'
   }
 };
 
@@ -437,6 +475,12 @@ export const WIKI_LIST_TEXT: Record<WikiLang, Record<WikiKind, WikiListText>> = 
     ideology: { title: '政治意识形态', lead: (c) => `${c}个政治流派，每个都有完整的12轴画像。`, search: '搜索意识形态', panel: '全部意识形态', empty: '没有找到意识形态。' },
     country: { title: '国家与政权', lead: (c) => `${c}个国家、地区和历史政权，每个都有完整的12轴画像。`, search: '搜索国家或政权', panel: '全部国家', empty: '没有找到国家。' },
     party: { title: '政党与组织', lead: (c) => `${c}个政党、运动和组织，每个都有完整的12轴画像。`, search: '搜索政党或国家', panel: '全部政党', empty: '没有找到政党。' }
+  },
+  hi: {
+    personality: { title: 'राजनीतिक व्यक्तित्व', lead: (c) => `${c} नेता, विचारक और कार्यकर्ता, हर एक की 12 अक्षों पर पूरी प्रोफ़ाइल।`, search: 'नाम या पद खोजें', panel: 'सभी व्यक्तित्व', empty: 'कोई व्यक्तित्व नहीं मिला।' },
+    ideology: { title: 'राजनीतिक विचारधाराएँ', lead: (c) => `${c} राजनीतिक धाराएँ, हर एक की 12 अक्षों पर पूरी प्रोफ़ाइल।`, search: 'विचारधारा खोजें', panel: 'सभी विचारधाराएँ', empty: 'कोई विचारधारा नहीं मिली।' },
+    country: { title: 'देश और शासन', lead: (c) => `${c} देश, क्षेत्र और ऐतिहासिक शासन, हर एक की 12 अक्षों पर पूरी प्रोफ़ाइल।`, search: 'देश या शासन खोजें', panel: 'सभी देश', empty: 'कोई देश नहीं मिला।' },
+    party: { title: 'दल और संगठन', lead: (c) => `${c} दल, आंदोलन और संगठन, हर एक की 12 अक्षों पर पूरी प्रोफ़ाइल।`, search: 'दल या देश खोजें', panel: 'सभी दल', empty: 'कोई दल नहीं मिला।' }
   }
 };
 
@@ -454,7 +498,8 @@ export const WIKI_VALUES_TEXT: Record<WikiLang, WikiValuesText> = {
   it: { title: 'Valori politici', lead: (c) => `Tutti i ${c} valori a cui può indicare il tuo risultato, in 8 categorie, con la posizione di ciascuno sugli assi.`, search: 'Cerca valore', panel: 'Tutti i valori', empty: 'Nessun valore trovato.', pageTitle: (c, k) => `Valori politici: ${c} valori in ${k} categorie | 12 Axes`, pageDescription: (c, k) => `Tutti i ${c} valori politici di 12 Axes in ${k} categorie, con la posizione di ciascuno sugli assi. Scopri i tuoi nel test gratuito.` },
   fr: { title: 'Valeurs politiques', lead: (c) => `Les ${c} valeurs que peut indiquer votre résultat, en 8 catégories, avec la position de chacune sur les axes.`, search: 'Chercher une valeur', panel: 'Toutes les valeurs', empty: 'Aucune valeur trouvée.', pageTitle: (c, k) => `Valeurs politiques : ${c} valeurs en ${k} catégories | 12 Axes`, pageDescription: (c, k) => `Les ${c} valeurs politiques de 12 Axes en ${k} catégories, avec la position de chacune sur les axes. Découvrez les vôtres dans le test gratuit.` },
   ru: { title: 'Политические ценности', lead: (c) => `Все ${c} ценностей, на которые может указать ваш результат, в 8 категориях, с положением каждой на осях.`, search: 'Искать ценность', panel: 'Все ценности', empty: 'Ничего не найдено.', pageTitle: (c, k) => `Политические ценности: ${c} ценностей в ${k} категориях | 12 Axes`, pageDescription: (c, k) => `Все ${c} политических ценностей 12 Axes в ${k} категориях, с положением каждой на осях. Узнайте свои в бесплатном тесте.` },
-  zh: { title: '政治价值观', lead: (c) => `测试结果可能指向的${c}种价值观，分为8类，附各自在坐标轴上的位置。`, search: '搜索价值观', panel: '全部价值观', empty: '没有找到价值观。', pageTitle: (c, k) => `政治价值观：${k}类共${c}种 | 12 Axes`, pageDescription: (c, k) => `12 Axes的${c}种政治价值观，分为${k}类，附各自在坐标轴上的位置。到免费测试中找出你的价值观。` }
+  zh: { title: '政治价值观', lead: (c) => `测试结果可能指向的${c}种价值观，分为8类，附各自在坐标轴上的位置。`, search: '搜索价值观', panel: '全部价值观', empty: '没有找到价值观。', pageTitle: (c, k) => `政治价值观：${k}类共${c}种 | 12 Axes`, pageDescription: (c, k) => `12 Axes的${c}种政治价值观，分为${k}类，附各自在坐标轴上的位置。到免费测试中找出你的价值观。` },
+  hi: { title: 'राजनीतिक मूल्य', lead: (c) => `सभी ${c} मूल्य जिनकी ओर आपका नतीजा इशारा कर सकता है, 8 श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ।`, search: 'मूल्य खोजें', panel: 'सभी मूल्य', empty: 'कोई मूल्य नहीं मिला।', pageTitle: (c, k) => `राजनीतिक मूल्य: ${k} श्रेणियों में ${c} मूल्य | 12 Axes`, pageDescription: (c, k) => `12 Axes के सभी ${c} राजनीतिक मूल्य ${k} श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ। मुफ़्त टेस्ट में अपने मूल्य जानें।` }
 };
 
 /** Textos do botão "Filtrar" das listas. */
@@ -476,5 +521,6 @@ export const WIKI_FILTER_TEXT: Record<WikiLang, WikiFilterText> = {
   it: { title: 'Filtra', clear: 'Cancella filtri', religion: 'Religione', era: 'Epoca', current: 'Attuale', historical: 'Storico', religions: { catholic: 'Cattolicesimo', protestant: 'Protestantesimo', orthodox: 'Ortodossia', sunni: 'Islam sunnita', shia: 'Islam sciita', judaism: 'Ebraismo', buddhism: 'Buddhismo', hinduism: 'Induismo', other: 'Altra', none: 'Nessuna religione' } },
   ru: { title: 'Фильтр', clear: 'Сбросить', religion: 'Религия', era: 'Эпоха', current: 'Современные', historical: 'Исторические', religions: { catholic: 'Католицизм', protestant: 'Протестантизм', orthodox: 'Православие', sunni: 'Суннитский ислам', shia: 'Шиитский ислам', judaism: 'Иудаизм', buddhism: 'Буддизм', hinduism: 'Индуизм', other: 'Другая', none: 'Без религии' } },
   fr: { title: 'Filtrer', clear: 'Effacer les filtres', religion: 'Religion', era: 'Époque', current: 'Actuel', historical: 'Historique', religions: { catholic: 'Catholicisme', protestant: 'Protestantisme', orthodox: 'Orthodoxie', sunni: 'Islam sunnite', shia: 'Islam chiite', judaism: 'Judaïsme', buddhism: 'Bouddhisme', hinduism: 'Hindouisme', other: 'Autre', none: 'Sans religion' } },
-  zh: { title: '筛选', clear: '清除筛选', religion: '宗教', era: '时代', current: '现今', historical: '历史', religions: { catholic: '天主教', protestant: '新教', orthodox: '东正教', sunni: '伊斯兰教逊尼派', shia: '伊斯兰教什叶派', judaism: '犹太教', buddhism: '佛教', hinduism: '印度教', other: '其他', none: '无宗教' } }
+  zh: { title: '筛选', clear: '清除筛选', religion: '宗教', era: '时代', current: '现今', historical: '历史', religions: { catholic: '天主教', protestant: '新教', orthodox: '东正教', sunni: '伊斯兰教逊尼派', shia: '伊斯兰教什叶派', judaism: '犹太教', buddhism: '佛教', hinduism: '印度教', other: '其他', none: '无宗教' } },
+  hi: { title: 'फ़िल्टर', clear: 'फ़िल्टर हटाएँ', religion: 'धर्म', era: 'युग', current: 'मौजूदा', historical: 'ऐतिहासिक', religions: { catholic: 'कैथोलिक', protestant: 'प्रोटेस्टेंट', orthodox: 'ऑर्थोडॉक्स', sunni: 'सुन्नी इस्लाम', shia: 'शिया इस्लाम', judaism: 'यहूदी धर्म', buddhism: 'बौद्ध धर्म', hinduism: 'हिंदू धर्म', other: 'अन्य', none: 'कोई धर्म नहीं' } }
 };

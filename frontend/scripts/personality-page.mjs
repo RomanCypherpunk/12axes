@@ -14,6 +14,7 @@ import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 
 const STR = {
   pt: {
@@ -115,6 +116,7 @@ STR.it = { ...STR.en, ...IT.personalityPage };
 STR.ru = { ...STR.en, ...RU.personalityPage };
 STR.fr = { ...STR.en, ...FR.personalityPage };
 STR.zh = { ...STR.en, ...ZH.personalityPage };
+STR.hi = { ...STR.en, ...HI.personalityPage };
 
 const ARR = '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
 const pct = (x) => Math.round(x);
@@ -184,6 +186,7 @@ AXIS_INFO.it = { ...AXIS_INFO.en, ...IT.axisInfo };
 AXIS_INFO.ru = { ...AXIS_INFO.en, ...RU.axisInfo };
 AXIS_INFO.fr = { ...AXIS_INFO.en, ...FR.axisInfo };
 AXIS_INFO.zh = { ...AXIS_INFO.en, ...ZH.axisInfo };
+AXIS_INFO.hi = { ...AXIS_INFO.en, ...HI.axisInfo };
 
 // Barras dos 12 eixos, iguais às da tela de resultados (AxesSection.tsx):
 // ícones de polo preenchidos, cinza quando equilibrado e helper "?" que abre

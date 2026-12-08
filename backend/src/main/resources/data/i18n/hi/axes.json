@@ -1,0 +1,74 @@
+[
+  {
+    "id": "estrutura",
+    "label": "संरचना",
+    "leftPole": "संघीय",
+    "rightPole": "एकात्मक"
+  },
+  {
+    "id": "representacao",
+    "label": "प्रतिनिधित्व",
+    "leftPole": "लोकतंत्र",
+    "rightPole": "निरंकुशता"
+  },
+  {
+    "id": "poder",
+    "label": "सत्ता",
+    "leftPole": "सुरक्षा",
+    "rightPole": "स्वतंत्रता"
+  },
+  {
+    "id": "imigracao",
+    "label": "आप्रवासन",
+    "leftPole": "आत्मसातीकरण",
+    "rightPole": "बहुसंस्कृति"
+  },
+  {
+    "id": "diplomacia",
+    "label": "कूटनीति",
+    "leftPole": "सैन्यवादी",
+    "rightPole": "शांतिवादी"
+  },
+  {
+    "id": "intervencao",
+    "label": "हस्तक्षेप",
+    "leftPole": "अहस्तक्षेपवादी",
+    "rightPole": "राष्ट्रवादी"
+  },
+  {
+    "id": "economia",
+    "label": "अर्थव्यवस्था",
+    "leftPole": "सार्वजनिक",
+    "rightPole": "निजी"
+  },
+  {
+    "id": "controle",
+    "label": "नियंत्रण",
+    "leftPole": "नियोजन",
+    "rightPole": "मुक्त बाज़ार"
+  },
+  {
+    "id": "comercio",
+    "label": "व्यापार",
+    "leftPole": "संरक्षणवाद",
+    "rightPole": "वैश्वीकरण"
+  },
+  {
+    "id": "religiao",
+    "label": "धर्म",
+    "leftPole": "ग़ैर-धार्मिक",
+    "rightPole": "धार्मिक"
+  },
+  {
+    "id": "moral",
+    "label": "नैतिकता",
+    "leftPole": "प्रगतिशील",
+    "rightPole": "परंपरावादी"
+  },
+  {
+    "id": "tecnologia",
+    "label": "प्रौद्योगिकी",
+    "leftPole": "तकनीक",
+    "rightPole": "जैविकी"
+  }
+]

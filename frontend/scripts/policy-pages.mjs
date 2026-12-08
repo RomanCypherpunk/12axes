@@ -11,6 +11,7 @@ import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 import { SELLER } from './seller.mjs';
 
 const SUPPORT_EMAIL = (process.env.SUPPORT_EMAIL ?? '12axes.quiz@gmail.com').trim();
@@ -51,6 +52,10 @@ const CONTACT = {
   zh: {
     email: `发送邮件至<a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>`,
     page: `通过<a href="${ISSUES_URL}">GitHub上的项目联系页面</a>（请勿在该页面发布付款信息）`
+  },
+  hi: {
+    email: `<a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a> पर ईमेल से`,
+    page: `<a href="${ISSUES_URL}">GitHub पर परियोजना के संपर्क पेज</a> के ज़रिए (वहाँ भुगतान की जानकारी न लिखें)`
   }
 };
 const contact = (locale) => (SUPPORT_EMAIL ? CONTACT[locale].email : CONTACT[locale].page);
@@ -201,18 +206,21 @@ LABELS.it = { ...LABELS.en, ...IT.policyLabels };
 LABELS.ru = { ...LABELS.en, ...RU.policyLabels };
 LABELS.fr = { ...LABELS.en, ...FR.policyLabels };
 LABELS.zh = { ...LABELS.en, ...ZH.policyLabels };
+LABELS.hi = { ...LABELS.en, ...HI.policyLabels };
 PAGES.es = ES.policyPages;
 PAGES.de = DE.policyPages;
 PAGES.it = IT.policyPages;
 PAGES.ru = RU.policyPages;
 PAGES.fr = FR.policyPages;
 PAGES.zh = ZH.policyPages;
+PAGES.hi = HI.policyPages;
 UPDATED.es = ES.policyUpdated;
 UPDATED.de = DE.policyUpdated;
 UPDATED.it = IT.policyUpdated;
 UPDATED.ru = RU.policyUpdated;
 UPDATED.fr = FR.policyUpdated;
 UPDATED.zh = ZH.policyUpdated;
+UPDATED.hi = HI.policyUpdated;
 
 function body(paragraphs, escapeHtml) {
   const html = [];

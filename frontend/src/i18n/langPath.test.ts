@@ -81,6 +81,16 @@ describe('idioma pelo caminho', () => {
     expect(langForcedByPath('/zhongwen')).toBeNull();
   });
 
+  it('hindi: /hi e /hi/compare forçam o idioma e o seletor troca as rotas', () => {
+    expect(langForcedByPath('/hi')).toBe('hi');
+    expect(langForcedByPath('/hi/compare/')).toBe('hi');
+    expect(langSwitchPath('/hi/compare', 'pt')).toBe('/compare');
+    expect(langSwitchPath('/compare', 'hi')).toBe('/hi/compare');
+    expect(langSwitchPath('/hi', 'de')).toBe('/de');
+    expect(langSwitchPath('/hi', 'pt')).toBe('/br');
+    expect(langForcedByPath('/hindi')).toBeNull();
+  });
+
   it('o toggle troca entre /compare e /en/compare', () => {
     expect(langSwitchPath('/compare', 'en')).toBe('/en/compare');
     expect(langSwitchPath('/en/compare/', 'pt')).toBe('/compare');

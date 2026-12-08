@@ -10,6 +10,7 @@ import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 
 export const AMAZON_BR_HOST = 'www.amazon.com.br';
 export const AMAZON_BR_TAG = '12axes-20';
@@ -121,6 +122,7 @@ STR.it = { ...STR.en, ...IT.booksIndex };
 STR.ru = { ...STR.en, ...RU.booksIndex };
 STR.fr = { ...STR.en, ...FR.booksIndex };
 STR.zh = { ...STR.en, ...ZH.booksIndex };
+STR.hi = { ...STR.en, ...HI.booksIndex };
 
 function formatYear(year, t) {
   if (year === null || year === undefined) return '';

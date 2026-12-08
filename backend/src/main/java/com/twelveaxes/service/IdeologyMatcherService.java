@@ -221,7 +221,7 @@ public class IdeologyMatcherService {
 
     private String shortDescription(String rawDescription) {
         DescriptionParts parts = splitDescription(cleanDescription(rawDescription));
-        String[] sentences = parts.summary().split("(?<=[.!?])\\s+");
+        String[] sentences = parts.summary().split("(?<=[.!?।])\\s+");
         String summary = sentences.length == 0 ? parts.summary() : sentences[0];
         if (sentences.length > 1 && summary.length() < 140) {
             summary = summary + " " + sentences[1];
@@ -237,12 +237,15 @@ public class IdeologyMatcherService {
         boolean ru = QuizDataService.LANG_RU.equals(lang);
         boolean fr = QuizDataService.LANG_FR.equals(lang);
         boolean zh = QuizDataService.LANG_ZH.equals(lang);
+        boolean hi = QuizDataService.LANG_HI.equals(lang);
         DescriptionParts parts = splitDescription(cleanDescription(rawDescription));
         StringBuilder description = new StringBuilder(parts.summary());
-        if (!parts.summary().endsWith(".") && !parts.summary().endsWith("。")) {
-            description.append(zh ? "。" : ".");
+        if (!parts.summary().endsWith(".") && !parts.summary().endsWith("。") && !parts.summary().endsWith("।")) {
+            description.append(zh ? "。" : hi ? "।" : ".");
         }
-        description.append(zh
+        description.append(hi
+                ? " अनुकूलता बताती है कि आपके जवाब इस प्रोफ़ाइल के कितने क़रीब हैं।"
+                : zh
                 ? "匹配度表示你的回答与这一画像有多接近。"
                 : fr
                 ? " La compatibilité indique à quel point vos réponses se rapprochent de ce profil."

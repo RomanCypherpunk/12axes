@@ -8,6 +8,7 @@ const WORDS = {
   ru: ['до н. э.', 'н. э.', 'н. в.', 'ок.', 'март–май 1871', 'V век–ок. 524'],
   fr: ['av. J.-C.', 'apr. J.-C.', '', 'v.', 'mars–mai 1871', 'Ve siècle–v. 524'],
   zh: ['公元前', '公元', '至今', '约', '1871年3月–5月', '5世纪–约524'],
+  hi: ['ई.पू.', 'ई.', 'वर्तमान', 'लगभग', 'मार्च–मई 1871', '5वीं सदी–लगभग 524'],
 };
 
 export function yearText(text, lang) {
@@ -30,5 +31,5 @@ export function yearText(text, lang) {
 
 // Volta as marcas de qualquer idioma para a.C./d.C., para quem precisa ler o ano.
 export const normalizeEra = (text) => text
-  .replace(/d\. C\.|AD\b|n\. Chr\.|apr\. J\.-C\.|(?<!до )н\. э\.|公元(?!前)/g, 'd.C.')
-  .replace(/a\. C\.|BC\b|v\. Chr\.|av\. J\.-C\.|до н\. э\.|公元前/g, 'a.C.');
+  .replace(/d\. C\.|AD\b|n\. Chr\.|apr\. J\.-C\.|(?<!до )н\. э\.|公元(?!前)|ई\.(?!पू)/g, 'd.C.')
+  .replace(/a\. C\.|BC\b|v\. Chr\.|av\. J\.-C\.|до н\. э\.|公元前|ई\.पू\./g, 'a.C.');

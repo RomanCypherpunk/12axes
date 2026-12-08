@@ -13,6 +13,7 @@ import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 
 // Mesma paleta de frontend/src/utils/ideologyColors.ts, na ordem do espectro.
 export const SPECTRUM = [
@@ -27,6 +28,14 @@ export const SPECTRUM = [
 ];
 
 export const CATEGORY_KEY = {
+  'उग्र वामपंथ': 'esq-radical',
+  'वामपंथ': 'esquerda',
+  'मध्यमार्ग': 'centro',
+  'दक्षिणपंथ': 'direita',
+  'धुर दक्षिणपंथ': 'ext-direita',
+  'तीसरा रास्ता': 'terceira',
+  'स्वतंत्रतावादी': 'libertario',
+  'अराजकतावादी': 'anarquismo',
   激进左翼: 'esq-radical',
   左翼: 'esquerda',
   中间派: 'centro',
@@ -174,6 +183,7 @@ STR.it = { ...STR.en, ...IT.ideologiesIndex };
 STR.ru = { ...STR.en, ...RU.ideologiesIndex };
 STR.fr = { ...STR.en, ...FR.ideologiesIndex };
 STR.zh = { ...STR.en, ...ZH.ideologiesIndex };
+STR.hi = { ...STR.en, ...HI.ideologiesIndex };
 
 export const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
 
@@ -273,7 +283,7 @@ export function ideologiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, pr
     <meta name="theme-color" content="#F4F1E8" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
-    <meta name="copyright" content="${{ pt: '© 2026 12 Axes. Todos os direitos reservados', en: '© 2026 12 Axes. All rights reserved', es: '© 2026 12 Axes. Todos los derechos reservados', de: '© 2026 12 Axes. Alle Rechte vorbehalten', it: '© 2026 12 Axes. Tutti i diritti riservati', ru: '© 2026 12 Axes. Все права защищены', fr: '© 2026 12 Axes. Tous droits réservés', zh: '© 2026 12 Axes. 版权所有' }[L.locale]}" />
+    <meta name="copyright" content="${{ pt: '© 2026 12 Axes. Todos os direitos reservados', en: '© 2026 12 Axes. All rights reserved', es: '© 2026 12 Axes. Todos los derechos reservados', de: '© 2026 12 Axes. Alle Rechte vorbehalten', it: '© 2026 12 Axes. Tutti i diritti riservati', ru: '© 2026 12 Axes. Все права защищены', fr: '© 2026 12 Axes. Tous droits réservés', zh: '© 2026 12 Axes. 版权所有', hi: '© 2026 12 Axes. सर्वाधिकार सुरक्षित' }[L.locale]}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${url}" />
     <link rel="alternate" hreflang="pt-BR" href="${site}${basePath}" />
@@ -284,6 +294,7 @@ export function ideologiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, pr
     <link rel="alternate" hreflang="ru" href="${site}/ru${basePath}" />
     <link rel="alternate" hreflang="fr" href="${site}/fr${basePath}" />
     <link rel="alternate" hreflang="zh-Hans" href="${site}/zh${basePath}" />
+    <link rel="alternate" hreflang="hi" href="${site}/hi${basePath}" />
     <link rel="alternate" hreflang="x-default" href="${site}/en${basePath}" />
     ${iconLinks()}
     <meta property="og:type" content="website" />

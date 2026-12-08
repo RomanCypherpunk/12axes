@@ -31,7 +31,7 @@ export interface WikiValuesIndexProps {
 const COIN_COLORS = { '--cat': 'var(--floresta)', '--cat-bg': '#DCE6E0' } as CSSProperties;
 
 // Sem acento e em minúsculas, para a busca achar "Nação" digitando "nacao".
-const fold = (value: string): string => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const fold = (value: string): string => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 /** Filtro por categoria e busca por nome ou descrição (sem acento, sem caixa). */
 export function filterValues(items: WikiValueItem[], group: string | null, query: string, filter: WikiFilterState = EMPTY_FILTER): WikiValueItem[] {

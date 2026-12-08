@@ -32,8 +32,8 @@ public final class EraResolver {
     private static final int ALIVE_YEAR = 2000;
 
     private static final Pattern DIGITS = Pattern.compile("\\d+");
-    private static final Pattern BC_MARK = Pattern.compile("a\\. C\\.|BC\\b|v\\. Chr\\.|av\\. J\\.-C\\.|до н\\. э\\.|公元前");
-    private static final Pattern AD_MARK = Pattern.compile("d\\. C\\.|AD\\b|n\\. Chr\\.|apr\\. J\\.-C\\.|(?<!до )н\\. э\\.|公元(?!前)");
+    private static final Pattern BC_MARK = Pattern.compile("a\\. C\\.|BC\\b|v\\. Chr\\.|av\\. J\\.-C\\.|до н\\. э\\.|公元前|ई\\.पू\\.");
+    private static final Pattern AD_MARK = Pattern.compile("d\\. C\\.|AD\\b|n\\. Chr\\.|apr\\. J\\.-C\\.|(?<!до )н\\. э\\.|公元(?!前)|ई\\.(?!पू)");
 
     private EraResolver() {
     }

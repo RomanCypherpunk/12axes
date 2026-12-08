@@ -8,7 +8,7 @@ import { buildTreeLayout } from './tree-layout.mjs';
 import { CATEGORY_KEY } from './ideologies-index.mjs';
 
 export const TREE_KINDS = ['ideologies', 'personalities', 'countries', 'parties'];
-const LOCALES = ['pt', 'en', 'es', 'de', 'it', 'ru', 'fr', 'zh'];
+const LOCALES = ['pt', 'en', 'es', 'de', 'it', 'ru', 'fr', 'zh', 'hi'];
 
 // Centro de cada região da bússola política (direita, autoritário), em 0–100.
 const REGION_CENTERS = {
@@ -84,7 +84,8 @@ export function buildTreeData(dataDir) {
     it: generatedAxes('it'),
     ru: generatedAxes('ru'),
     fr: generatedAxes('fr'),
-    zh: generatedAxes('zh')
+    zh: generatedAxes('zh'),
+    hi: generatedAxes('hi')
   };
 
   // Referências do espectro: categoria de cada ideologia, para etiquetar os demais catálogos como o quiz faz.

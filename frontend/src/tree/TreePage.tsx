@@ -222,6 +222,33 @@ const STRINGS = {
       anarquismo: '无政府主义'
     } as Record<IdeologyColorKey, string>,
     intensity: ['均衡', '偏向', '明显', '非常明显']
+  },
+  hi: {
+    kinds: { ideologies: 'विचारधाराएँ', personalities: 'व्यक्तित्व', countries: 'देश', parties: 'दल' },
+    title: 'संबंध-जाल',
+    search: { ideologies: 'विचारधारा खोजें…', personalities: 'व्यक्तित्व खोजें…', countries: 'देश खोजें…', parties: 'दल खोजें…' },
+    books: 'किताबें',
+    start: 'शुरू करें',
+    closest: 'सबसे क़रीबी',
+    viewProfile: 'पूरी प्रोफ़ाइल देखें',
+    listView: 'सूची दृश्य',
+    close: 'बंद करें',
+    loading: 'संबंध-जाल बन रहा है…',
+    top: 'सत्तावाद',
+    bottom: 'अराजकतावाद',
+    left: 'वाम',
+    right: 'दक्षिण',
+    regions: {
+      'esq-radical': 'उग्र वामपंथ',
+      esquerda: 'वामपंथ',
+      centro: 'मध्यमार्ग',
+      direita: 'दक्षिणपंथ',
+      'ext-direita': 'धुर दक्षिणपंथ',
+      terceira: 'तीसरा रास्ता',
+      libertario: 'स्वतंत्रतावादी',
+      anarquismo: 'अराजकतावादी'
+    } as Record<IdeologyColorKey, string>,
+    intensity: ['संतुलित', 'झुकाव', 'प्रबल', 'बहुत प्रबल']
   }
 };
 
@@ -408,7 +435,8 @@ function TreeHeader({ kind, locale, onNavigate, search }: HeaderProps) {
               { code: 'ru', prefix: '/ru', hreflang: 'ru', label: 'Русский', short: 'RU', flag: <><path fill="#f4f5f0" d="M3.72 22A30 30 0 0 1 60.28 22Z" /><path fill="#0039a6" d="M3.72 22H60.28A30 30 0 0 1 60.28 42H3.72A30 30 0 0 1 3.72 22Z" /><path fill="#d52b1e" d="M3.72 42H60.28A30 30 0 0 1 3.72 42Z" /></> },
               { code: 'it', prefix: '/it', hreflang: 'it', label: 'Italiano', short: 'IT', flag: <><path fill="#009246" d="M22 3.72A30 30 0 0 0 22 60.28Z" /><path fill="#f4f5f0" d="M22 3.72A30 30 0 0 1 42 3.72V60.28A30 30 0 0 1 22 60.28Z" /><path fill="#ce2b37" d="M42 3.72A30 30 0 0 1 42 60.28Z" /></> },
               { code: 'de', prefix: '/de', hreflang: 'de', label: 'Deutsch', short: 'DE', flag: <><path fill="#1f1f1f" d="M3.7 22A30 30 0 0 1 60.3 22Z" /><path fill="#dd0000" d="M3.7 22H60.3A30 30 0 0 1 60.3 42H3.7A30 30 0 0 1 3.7 22Z" /><path fill="#ffce00" d="M3.7 42A30 30 0 0 0 60.3 42Z" /></> },
-              { code: 'zh', prefix: '/zh', hreflang: 'zh-Hans', label: '中文', short: '中文', flag: <><circle cx="32" cy="32" r="30" fill="#de2910" /><path fill="#ffde00" d="M20 13l2.700 8.300h8.700l-7 5.100 2.700 8.300-7.100-5.100-7.100 5.100 2.700-8.300-7-5.100h8.700z" /><circle cx="35" cy="14" r="2.600" fill="#ffde00" /><circle cx="40" cy="21" r="2.600" fill="#ffde00" /><circle cx="40" cy="30" r="2.600" fill="#ffde00" /><circle cx="35" cy="37" r="2.600" fill="#ffde00" /></> }
+              { code: 'zh', prefix: '/zh', hreflang: 'zh-Hans', label: '中文', short: '中文', flag: <><circle cx="32" cy="32" r="30" fill="#de2910" /><path fill="#ffde00" d="M20 13l2.700 8.300h8.700l-7 5.100 2.700 8.300-7.100-5.100-7.100 5.100 2.700-8.300-7-5.100h8.700z" /><circle cx="35" cy="14" r="2.600" fill="#ffde00" /><circle cx="40" cy="21" r="2.600" fill="#ffde00" /><circle cx="40" cy="30" r="2.600" fill="#ffde00" /><circle cx="35" cy="37" r="2.600" fill="#ffde00" /></> },
+              { code: 'hi', prefix: '/hi', hreflang: 'hi', label: 'हिन्दी', short: 'HI', flag: <><circle cx="32" cy="32" r="30" fill="#fff" /><path fill="#ff9933" d="M4.200 21A30 30 0 0 1 59.800 21z" /><path fill="#138808" d="M4.200 43A30 30 0 0 0 59.800 43z" /><circle cx="32" cy="32" r="8" fill="none" stroke="#000080" strokeWidth="2" /><circle cx="32" cy="32" r="2" fill="#000080" /><path stroke="#000080" strokeWidth="1" d="M32 24v16M24 32h16M26.300 26.300l11.400 11.400M37.700 26.300L26.300 37.700" /></> }
             ];
             const current = options.find((option) => option.code === locale) ?? options[0];
             const flag = (children: ReactNode) => (

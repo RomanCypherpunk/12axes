@@ -58,7 +58,7 @@ public final class GlossaryResolver {
     // Só casa palavra inteira: "IA" não pode sublinhar o meio de "ideia".
     private static Pattern compile(String match) {
         return Pattern.compile(
-                "(?<![\\p{L}\\p{N}])" + Pattern.quote(match) + "(?![\\p{L}\\p{N}])",
+                "(?<![\\p{L}\\p{M}\\p{N}])" + Pattern.quote(match) + "(?![\\p{L}\\p{M}\\p{N}])",
                 Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE
         );
     }

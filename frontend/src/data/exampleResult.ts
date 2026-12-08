@@ -4064,4 +4064,511 @@ const zh: ExampleResult[] = [
   }
 ];
 
-export const EXAMPLE_RESULTS: ExampleResult[] = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : en;
+const hi: ExampleResult[] = [
+  {
+    ideology: {
+      ideologyId: 'marxismo-leninismo',
+      name: 'मार्क्सवाद-लेनिनवाद',
+      category: 'उग्र वामपंथ',
+      description: 'मार्क्सवाद की क्रांतिकारी शाखा, जो अग्रदल द्वारा सत्ता पर क़ब्ज़े और सर्वहारा की तानाशाही, नियोजित अर्थव्यवस्था और सामूहिकीकरण की पैरवी करती है; 20वीं सदी के साम्यवादी शासनों की नींव।',
+      longDescription: 'मार्क्सवाद की क्रांतिकारी शाखा, जो अग्रदल द्वारा सत्ता पर क़ब्ज़े और सर्वहारा की तानाशाही, नियोजित अर्थव्यवस्था और सामूहिकीकरण की पैरवी करती है; 20वीं सदी के साम्यवादी शासनों की नींव।',
+      phrase: 'मुझे अग्रदल के शासन वाला समाज चाहिए, सर्वहारा की तानाशाही और नियोजित, सामूहिक अर्थव्यवस्था के साथ।',
+      compatibility: 100
+    },
+    country: {
+      countryId: 'china-maoista',
+      name: 'माओवादी चीन',
+      category: 'एकदलीय सामूहिकतावादी साम्यवाद',
+      description: 'माओ के दौर में क्रांतिकारी चीन सामूहिक अर्थव्यवस्था और निरंतर जन-लामबंदी वाला एकदलीय कम्युनिस्ट राज्य था, जिसकी पहचान महान छलांग और सांस्कृतिक क्रांति जैसे अभियान रहे।',
+      flagPath: '/countries/flags/china-maoista.png',
+      historical: true,
+      period: '1949–1976',
+      compatibility: 96
+    },
+    personality: {
+      personalityId: 'lenin',
+      name: 'व्लादिमीर लेनिन',
+      role: 'रूसी क्रांति के नेता',
+      category: 'politico',
+      lifespan: '1870–1924',
+      description: '1917 की रूसी क्रांति के नेता और सोवियत संघ के संस्थापक लेनिन ने अग्रदल, सर्वहारा की तानाशाही और पूँजीवाद की अंतिम अवस्था के रूप में साम्राज्यवाद का सिद्धांत गढ़ा, जिसने 20वीं सदी का साम्यवाद आकार दिया।',
+      imagePath: '/personalities/portraits/lenin.jpg',
+      compatibility: 99
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'प्रतिनिधित्व',
+        leftPole: 'लोकतंत्र',
+        rightPole: 'निरंकुशता',
+        leftPercent: 30,
+        rightPercent: 70,
+        dominantPole: 'निरंकुशता',
+        intensity: 'झुकाव'
+      },
+      {
+        axisId: 'economia',
+        label: 'अर्थव्यवस्था',
+        leftPole: 'सार्वजनिक',
+        rightPole: 'निजी',
+        leftPercent: 92,
+        rightPercent: 8,
+        dominantPole: 'सार्वजनिक',
+        intensity: 'बहुत प्रबल'
+      },
+      {
+        axisId: 'moral',
+        label: 'नैतिकता',
+        leftPole: 'प्रगतिशील',
+        rightPole: 'परंपरावादी',
+        leftPercent: 52,
+        rightPercent: 48,
+        dominantPole: 'प्रगतिशील',
+        intensity: 'संतुलित'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'nacionalismo-progressista',
+      name: 'प्रगतिशील राष्ट्रवाद',
+      category: 'वामपंथ',
+      description: 'राष्ट्रीय संप्रभुता, आर्थिक संरक्षण और जन-समावेश को प्रगतिशील सामाजिक सुधारों से जोड़ने वाली धारा, जो ऐसा राज्य चाहती है जो अधिकार, समानता और समावेश बढ़ाते हुए राष्ट्र की रक्षा करे।',
+      longDescription: 'राष्ट्रीय संप्रभुता, आर्थिक संरक्षण और जन-समावेश को प्रगतिशील सामाजिक सुधारों से जोड़ने वाली धारा, जो ऐसा राज्य चाहती है जो अधिकार, समानता और समावेश बढ़ाते हुए राष्ट्र की रक्षा करे।',
+      phrase: 'मुझे संप्रभु, आर्थिक रूप से संरक्षित राष्ट्र चाहिए, जो प्रगतिशील सामाजिक सुधारों से अधिकार और समानता बढ़ाए।',
+      compatibility: 100
+    },
+    country: {
+      countryId: 'cidade-do-mexico',
+      name: 'मेक्सिको सिटी (मेक्सिको)',
+      category: 'प्रगतिशील सामाजिक क्षेत्र',
+      description: 'राजधानी और संघीय इकाई, 1997 से वाम शासित, अब मोरेना की क्लारा ब्रुगादा; गर्भपात (2007) और समलैंगिक विवाह (2009) वैध करने में अग्रणी, सामाजिक कार्यक्रम और भारी शहरी-सांस्कृतिक वज़न।',
+      flagPath: '/countries/flags/cidade-do-mexico.png',
+      historical: false,
+      period: '',
+      compatibility: 95
+    },
+    personality: {
+      personalityId: 'jawaharlal-nehru',
+      name: 'जवाहरलाल नेहरू',
+      role: 'भारत के पहले प्रधानमंत्री',
+      category: 'politico',
+      lifespan: '1889–1964',
+      description: 'स्वतंत्र भारत के पहले प्रधानमंत्री ने धर्मनिरपेक्ष लोकतांत्रिक गणराज्य रचा, फ़ेबियन-प्रेरित समाजवादी नियोजन व सरकारी औद्योगीकरण अपनाया, गुटनिरपेक्ष आंदोलन का नेतृत्व किया और कश्मीर व चीन से संघर्ष झेले।',
+      imagePath: '/personalities/portraits/jawaharlal-nehru.jpg',
+      compatibility: 97
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'प्रतिनिधित्व',
+        leftPole: 'लोकतंत्र',
+        rightPole: 'निरंकुशता',
+        leftPercent: 88,
+        rightPercent: 12,
+        dominantPole: 'लोकतंत्र',
+        intensity: 'बहुत प्रबल'
+      },
+      {
+        axisId: 'economia',
+        label: 'अर्थव्यवस्था',
+        leftPole: 'सार्वजनिक',
+        rightPole: 'निजी',
+        leftPercent: 63,
+        rightPercent: 37,
+        dominantPole: 'सार्वजनिक',
+        intensity: 'झुकाव'
+      },
+      {
+        axisId: 'moral',
+        label: 'नैतिकता',
+        leftPole: 'प्रगतिशील',
+        rightPole: 'परंपरावादी',
+        leftPercent: 76,
+        rightPercent: 24,
+        dominantPole: 'प्रगतिशील',
+        intensity: 'प्रबल'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'social-democracia',
+      name: 'सामाजिक लोकतंत्र',
+      category: 'वामपंथ',
+      description: 'लोकतंत्र के ज़रिए पूँजीवाद और सामाजिक न्याय का मेल चाहने वाली धारा, जो असमानता घटाने के लिए विनियमित बाज़ार, मज़बूत कल्याणकारी राज्य, श्रम अधिकार और पुनर्वितरण की पैरवी करती है।',
+      longDescription: 'लोकतंत्र के ज़रिए पूँजीवाद और सामाजिक न्याय का मेल चाहने वाली धारा, जो असमानता घटाने के लिए विनियमित बाज़ार, मज़बूत कल्याणकारी राज्य, श्रम अधिकार और पुनर्वितरण की पैरवी करती है।',
+      phrase: 'मुझे विनियमित बाज़ार और मज़बूत कल्याणकारी राज्य वाला समाज चाहिए, लोकतांत्रिक तरीक़े से श्रम अधिकारों और पुनर्वितरण के साथ।',
+      compatibility: 100
+    },
+    country: {
+      countryId: 'islandia',
+      name: 'आइसलैंड',
+      category: 'सामाजिक-शांतिवादी गणतंत्र',
+      description: 'नॉर्डिक संसदीय गणराज्य आइसलैंड स्थिर लोकतंत्र, कल्याणकारी राज्य, खुली बाज़ार अर्थव्यवस्था, बेहद धर्मनिरपेक्ष व प्रगतिशील समाज, गहरे संस्थागत भरोसे और स्थायी सेना के बिना शांतिपूर्ण विदेश नीति को जोड़ता है।',
+      flagPath: '/countries/flags/islandia.png',
+      historical: false,
+      period: '',
+      compatibility: 97
+    },
+    personality: {
+      personalityId: 'enrico-berlinguer',
+      name: 'एनरिको बर्लिंगुएर',
+      role: 'यूरोकम्युनिज़्म के जनक',
+      category: 'politico',
+      lifespan: '1922–1984',
+      description: 'इटली की कम्युनिस्ट पार्टी के नेता के रूप में बर्लिंगुएर ने समाजवाद का लोकतांत्रिक, बहुलवादी रास्ता सुझाया, सोवियत मॉडल से दूरी बनाई और ईसाई लोकतंत्रवादियों से "ऐतिहासिक समझौते" का प्रस्ताव रखा।',
+      imagePath: '/personalities/portraits/enrico-berlinguer.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'प्रतिनिधित्व',
+        leftPole: 'लोकतंत्र',
+        rightPole: 'निरंकुशता',
+        leftPercent: 83,
+        rightPercent: 17,
+        dominantPole: 'लोकतंत्र',
+        intensity: 'प्रबल'
+      },
+      {
+        axisId: 'economia',
+        label: 'अर्थव्यवस्था',
+        leftPole: 'सार्वजनिक',
+        rightPole: 'निजी',
+        leftPercent: 63,
+        rightPercent: 37,
+        dominantPole: 'सार्वजनिक',
+        intensity: 'झुकाव'
+      },
+      {
+        axisId: 'moral',
+        label: 'नैतिकता',
+        leftPole: 'प्रगतिशील',
+        rightPole: 'परंपरावादी',
+        leftPercent: 69,
+        rightPercent: 31,
+        dominantPole: 'प्रगतिशील',
+        intensity: 'झुकाव'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'centrismo',
+      name: 'मध्यमार्ग',
+      category: 'मध्यमार्ग',
+      description: 'वाम और दक्षिण के बीच संतुलन चाहने वाला राजनीतिक रुख़, जो संयम, व्यावहारिकता और सहमति को महत्व देता है और अतियों से बचने व क्रमिक सुधारों के लिए अलग-अलग धाराओं के तत्व जोड़ता है।',
+      longDescription: 'वाम और दक्षिण के बीच संतुलन चाहने वाला राजनीतिक रुख़, जो संयम, व्यावहारिकता और सहमति को महत्व देता है और अतियों से बचने व क्रमिक सुधारों के लिए अलग-अलग धाराओं के तत्व जोड़ता है।',
+      phrase: 'मुझे वाम और दक्षिण के बीच संयम और व्यावहारिकता चाहिए, जो अतियों से बचने वाले क्रमिक सुधारों में हर धारा का सर्वश्रेष्ठ जोड़े।',
+      compatibility: 100
+    },
+    country: {
+      countryId: 'alemanha',
+      name: 'जर्मनी',
+      category: 'सामाजिक-निर्यातक गणतंत्र',
+      description: 'संसदीय संघीय गणराज्य जर्मनी यूरोप की सबसे बड़ी अर्थव्यवस्था है, सामाजिक बाज़ार अर्थव्यवस्था, मज़बूत निर्यात उद्योग और यूरोपीय संघ में केंद्रीय भूमिका के साथ, जहाँ लोकतांत्रिक स्थिरता और भू-राजनीतिक वज़न मिलते हैं।',
+      flagPath: '/countries/flags/alemanha.gif',
+      historical: false,
+      period: '',
+      compatibility: 97
+    },
+    personality: {
+      personalityId: 'masaryk',
+      name: 'तोमाश गारिग मसारिक',
+      role: 'चेकोस्लोवाकिया के संस्थापक',
+      category: 'politico',
+      lifespan: '1850–1937',
+      description: 'चेक राजनेता-दार्शनिक मसारिक चेकोस्लोवाकिया के संस्थापक और पहले राष्ट्रपति थे, जिन्होंने मानवतावादी लोकतंत्र, अल्पसंख्यक अधिकार और राष्ट्रीय राजनीति के आधार के रूप में नैतिक मूल्यों की पैरवी की।',
+      imagePath: '/personalities/portraits/masaryk.jpg',
+      compatibility: 97
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'प्रतिनिधित्व',
+        leftPole: 'लोकतंत्र',
+        rightPole: 'निरंकुशता',
+        leftPercent: 76,
+        rightPercent: 24,
+        dominantPole: 'लोकतंत्र',
+        intensity: 'प्रबल'
+      },
+      {
+        axisId: 'economia',
+        label: 'अर्थव्यवस्था',
+        leftPole: 'सार्वजनिक',
+        rightPole: 'निजी',
+        leftPercent: 49,
+        rightPercent: 51,
+        dominantPole: 'निजी',
+        intensity: 'संतुलित'
+      },
+      {
+        axisId: 'moral',
+        label: 'नैतिकता',
+        leftPole: 'प्रगतिशील',
+        rightPole: 'परंपरावादी',
+        leftPercent: 52,
+        rightPercent: 48,
+        dominantPole: 'प्रगतिशील',
+        intensity: 'संतुलित'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'anarcopacifismo',
+      name: 'अराजक शांतिवाद',
+      category: 'अराजकतावादी',
+      description: 'राज्य और हर हिंसा को नकारने वाली अराजकतावादी शाखा, जो अहिंसक साधनों, सविनय अवज्ञा और स्वैच्छिक सहयोग को स्वतंत्र, न्यायपूर्ण समाज का रास्ता मानती है।',
+      longDescription: 'राज्य और हर हिंसा को नकारने वाली अराजकतावादी शाखा, जो अहिंसक साधनों, सविनय अवज्ञा और स्वैच्छिक सहयोग को स्वतंत्र, न्यायपूर्ण समाज का रास्ता मानती है।',
+      phrase: 'मुझे राज्य और हिंसा से मुक्त समाज चाहिए, स्वतंत्र लोगों के बीच सविनय अवज्ञा और स्वैच्छिक सहयोग से बना।',
+      compatibility: 100
+    },
+    country: {
+      countryId: 'aragao-e-catalunha-anarquistas-revolucao-espanhola',
+      name: 'अराजकतावादी आरागोन और कातालोनिया',
+      category: 'सामूहिकतावादी-स्वप्रबंधित अराजकतावाद',
+      description: 'स्पेनी क्रांति के दौरान आरागोन और कातालोनिया के इलाक़ों में ज़मीन और कारख़ानों के सामूहिकीकरण, मज़दूरों के स्वप्रबंधन और केंद्रीय राज्य के बिना सामाजिक संगठन का अराजकतावादी प्रयोग हुआ।',
+      flagPath: '/countries/flags/aragao-e-catalunha-anarquistas-revolucao-espanhola.png',
+      historical: true,
+      period: '1936–1939',
+      compatibility: 91
+    },
+    personality: {
+      personalityId: 'elisee-reclus',
+      name: 'एलीज़े रक्लू',
+      role: 'अराजकतावादी भूगोलवेत्ता',
+      category: 'teorico',
+      lifespan: '1830–1905',
+      description: 'फ़्रांसीसी भूगोलवेत्ता, कम्यूनार्ड और "सार्वभौम भूगोल" के लेखक। अराजक-साम्यवाद, राज्य व संपत्ति के उन्मूलन, शाकाहार, जनों की समानता और प्रकृति से सामंजस्य के पक्षधर।',
+      imagePath: '/personalities/portraits/elisee-reclus.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'प्रतिनिधित्व',
+        leftPole: 'लोकतंत्र',
+        rightPole: 'निरंकुशता',
+        leftPercent: 91,
+        rightPercent: 9,
+        dominantPole: 'लोकतंत्र',
+        intensity: 'बहुत प्रबल'
+      },
+      {
+        axisId: 'economia',
+        label: 'अर्थव्यवस्था',
+        leftPole: 'सार्वजनिक',
+        rightPole: 'निजी',
+        leftPercent: 86,
+        rightPercent: 14,
+        dominantPole: 'सार्वजनिक',
+        intensity: 'प्रबल'
+      },
+      {
+        axisId: 'moral',
+        label: 'नैतिकता',
+        leftPole: 'प्रगतिशील',
+        rightPole: 'परंपरावादी',
+        leftPercent: 88,
+        rightPercent: 12,
+        dominantPole: 'प्रगतिशील',
+        intensity: 'बहुत प्रबल'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'nacionalismo',
+      name: 'राष्ट्रवाद',
+      category: 'दक्षिणपंथ',
+      description: 'राष्ट्र को केंद्रीय मूल्य मानने वाली विचारधारा, जो उसकी संप्रभुता, एकता और पहचान की रक्षा करती और बाहरी प्रभावों व वैश्विकतावाद से आगे जनता और राष्ट्र-राज्य के हित रखती है।',
+      longDescription: 'राष्ट्र को केंद्रीय मूल्य मानने वाली विचारधारा, जो उसकी संप्रभुता, एकता और पहचान की रक्षा करती और बाहरी प्रभावों व वैश्विकतावाद से आगे जनता और राष्ट्र-राज्य के हित रखती है।',
+      phrase: 'मुझे राष्ट्रीय पहचान में घुला-मिला समाज चाहिए, मज़बूत व्यवस्था और जन-संप्रभुता के नाम पर बाहर से संरक्षित अर्थव्यवस्था के साथ।',
+      compatibility: 100
+    },
+    country: {
+      countryId: 'india',
+      name: 'भारत',
+      category: 'हिंदू-बहुल संघीय गणतंत्र',
+      description: 'दुनिया का सबसे बड़ा लोकतंत्र, 1.4 अरब लोगों का संघीय संसदीय गणराज्य, 2014 से नरेंद्र मोदी और BJP का शासन, उभरता हिंदू राष्ट्रवाद, तेज़ी से बढ़ती अर्थव्यवस्था और रणनीतिक स्वायत्तता की विदेश नीति।',
+      flagPath: '/countries/flags/india.png',
+      historical: false,
+      period: '',
+      compatibility: 94
+    },
+    personality: {
+      personalityId: 'friedrich-list',
+      name: 'फ़्रीडरिख़ लिस्ट',
+      role: 'संरक्षणवादी अर्थशास्त्री',
+      category: 'economista',
+      lifespan: '1789–1846',
+      description: 'जर्मन अर्थशास्त्री लिस्ट ने आर्थिक राष्ट्रवाद और शिशु उद्योग की सुरक्षा की पैरवी की: पिछड़े देशों को विकसित होकर अमीर देशों तक पहुँचने के लिए शुल्क और मज़बूत राज्य चाहिए।',
+      imagePath: '/personalities/portraits/friedrich-list.jpg',
+      compatibility: 97
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'प्रतिनिधित्व',
+        leftPole: 'लोकतंत्र',
+        rightPole: 'निरंकुशता',
+        leftPercent: 53,
+        rightPercent: 47,
+        dominantPole: 'लोकतंत्र',
+        intensity: 'संतुलित'
+      },
+      {
+        axisId: 'economia',
+        label: 'अर्थव्यवस्था',
+        leftPole: 'सार्वजनिक',
+        rightPole: 'निजी',
+        leftPercent: 48,
+        rightPercent: 52,
+        dominantPole: 'निजी',
+        intensity: 'संतुलित'
+      },
+      {
+        axisId: 'moral',
+        label: 'नैतिकता',
+        leftPole: 'प्रगतिशील',
+        rightPole: 'परंपरावादी',
+        leftPercent: 29,
+        rightPercent: 71,
+        dominantPole: 'परंपरावादी',
+        intensity: 'झुकाव'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'nacionalismo-hindu',
+      name: 'हिंदू राष्ट्रवाद',
+      category: 'दक्षिणपंथ',
+      description: 'सावरकर और गोलवलकर से आकार पाई हिंदुत्व धारा, जो भारतीय राष्ट्र को हिंदू संस्कृति से परिभाषित करती है और राष्ट्रीय एकता, मज़बूत राज्य, दृढ़ रक्षा, पारंपरिक मूल्य, धर्मांतरण पर सीमाएँ और आर्थिक आत्मनिर्भरता की पक्षधर है।',
+      longDescription: 'सावरकर और गोलवलकर से आकार पाई हिंदुत्व धारा, जो भारतीय राष्ट्र को हिंदू संस्कृति से परिभाषित करती है और राष्ट्रीय एकता, मज़बूत राज्य, दृढ़ रक्षा, पारंपरिक मूल्य, धर्मांतरण पर सीमाएँ और आर्थिक आत्मनिर्भरता की पक्षधर है।',
+      phrase: 'मुझे हिंदू सभ्यता से एकजुट भारत चाहिए, रक्षा में मज़बूत, व्यवस्था में दृढ़ और अपनी परंपराओं के प्रति निष्ठावान।',
+      compatibility: 100
+    },
+    country: {
+      countryId: 'india',
+      name: 'भारत',
+      category: 'हिंदू-बहुल संघीय गणतंत्र',
+      description: 'दुनिया का सबसे बड़ा लोकतंत्र, 1.4 अरब लोगों का संघीय संसदीय गणराज्य, 2014 से नरेंद्र मोदी और BJP का शासन, उभरता हिंदू राष्ट्रवाद, तेज़ी से बढ़ती अर्थव्यवस्था और रणनीतिक स्वायत्तता की विदेश नीति।',
+      flagPath: '/countries/flags/india.png',
+      historical: false,
+      period: '',
+      compatibility: 93
+    },
+    personality: {
+      personalityId: 'narendra-modi',
+      name: 'नरेंद्र मोदी',
+      role: 'भारत के प्रधानमंत्री',
+      category: 'politico',
+      lifespan: '1950–',
+      description: '2014 से प्रधानमंत्री और BJP नेता मोदी हिंदू राष्ट्रवाद, बाज़ार सुधार व डिजिटल ढाँचे को संरक्षणवाद व कल्याण योजनाओं से जोड़ते हैं, सत्ता केंद्रित करते हैं, कश्मीर की स्वायत्तता हटाई और रणनीतिक स्वायत्तता के पक्षधर हैं।',
+      imagePath: '/personalities/portraits/narendra-modi.jpg',
+      compatibility: 97
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'प्रतिनिधित्व',
+        leftPole: 'लोकतंत्र',
+        rightPole: 'निरंकुशता',
+        leftPercent: 57,
+        rightPercent: 43,
+        dominantPole: 'लोकतंत्र',
+        intensity: 'संतुलित'
+      },
+      {
+        axisId: 'economia',
+        label: 'अर्थव्यवस्था',
+        leftPole: 'सार्वजनिक',
+        rightPole: 'निजी',
+        leftPercent: 38,
+        rightPercent: 62,
+        dominantPole: 'निजी',
+        intensity: 'झुकाव'
+      },
+      {
+        axisId: 'moral',
+        label: 'नैतिकता',
+        leftPole: 'प्रगतिशील',
+        rightPole: 'परंपरावादी',
+        leftPercent: 25,
+        rightPercent: 75,
+        dominantPole: 'परंपरावादी',
+        intensity: 'प्रबल'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'minarquismo',
+      name: 'न्यूनतम राज्यवाद',
+      category: 'स्वतंत्रतावादी',
+      description: 'पुलिस, अदालत और रक्षा तक सीमित न्यूनतम राज्य की पैरवी करने वाली स्वतंत्रतावादी शाखा, जो बाक़ी सब बाज़ार और निजी पहल पर छोड़ती है, ताकि आज़ादी दबाए बिना व्यक्तिगत अधिकार बचें।',
+      longDescription: 'पुलिस, अदालत और रक्षा तक सीमित न्यूनतम राज्य की पैरवी करने वाली स्वतंत्रतावादी शाखा, जो बाक़ी सब बाज़ार और निजी पहल पर छोड़ती है, ताकि आज़ादी दबाए बिना व्यक्तिगत अधिकार बचें।',
+      phrase: 'मुझे पुलिस, अदालत और रक्षा तक सीमित न्यूनतम राज्य चाहिए, बाक़ी सब मुक्त बाज़ार और निजी पहल पर।',
+      compatibility: 100
+    },
+    country: {
+      countryId: 'eua-new-hampshire',
+      name: 'न्यू हैम्पशायर (अमेरिका)',
+      category: 'स्वतंत्रतावादी-कर क्षेत्र',
+      description: 'पूर्वोत्तर अमेरिका का छोटा राज्य न्यू हैम्पशायर मज़बूत स्वतंत्रतावादी संस्कृति, कम कराधान, राज्य आयकर न होने और आज़ादी को सबसे ऊपर रखने वाले आदर्श-वाक्य के लिए जाना जाता है।',
+      flagPath: '/countries/flags/eua-new-hampshire.png',
+      historical: false,
+      period: '',
+      compatibility: 93
+    },
+    personality: {
+      personalityId: 'robert-nozick',
+      name: 'रॉबर्ट नोज़िक',
+      role: 'स्वतंत्रतावादी दार्शनिक',
+      category: 'filosofo',
+      lifespan: '1938–2002',
+      description: 'अमेरिकी दार्शनिक नोज़िक ने "अराजकता, राज्य और आदर्शलोक" में स्वतंत्रतावाद व न्यूनतम राज्य की रक्षा की: राज्य-सत्ता का औचित्य सिर्फ़ व्यक्तिगत अधिकारों की सुरक्षा है।',
+      imagePath: '/personalities/portraits/robert-nozick.jpg',
+      compatibility: 99
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'प्रतिनिधित्व',
+        leftPole: 'लोकतंत्र',
+        rightPole: 'निरंकुशता',
+        leftPercent: 78,
+        rightPercent: 22,
+        dominantPole: 'लोकतंत्र',
+        intensity: 'प्रबल'
+      },
+      {
+        axisId: 'economia',
+        label: 'अर्थव्यवस्था',
+        leftPole: 'सार्वजनिक',
+        rightPole: 'निजी',
+        leftPercent: 9,
+        rightPercent: 91,
+        dominantPole: 'निजी',
+        intensity: 'बहुत प्रबल'
+      },
+      {
+        axisId: 'moral',
+        label: 'नैतिकता',
+        leftPole: 'प्रगतिशील',
+        rightPole: 'परंपरावादी',
+        leftPercent: 60,
+        rightPercent: 40,
+        dominantPole: 'प्रगतिशील',
+        intensity: 'झुकाव'
+      }
+    ]
+  }
+];
+
+export const EXAMPLE_RESULTS: ExampleResult[] = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : LANG === 'hi' ? hi : en;

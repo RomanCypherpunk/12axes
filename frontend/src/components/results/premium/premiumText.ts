@@ -739,4 +739,83 @@ const zh: PremiumText = {
   saveCopied: '链接已复制'
 };
 
-export const P: PremiumText = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : en;
+const hi: PremiumText = {
+  title: 'पूरी रिपोर्ट',
+  devBadge: 'डेवलपमेंट मोड: सिर्फ़ इसी मशीन पर बिना भुगतान खुला है।',
+  loading: 'आपकी पूरी रिपोर्ट तैयार हो रही है…',
+  error: 'रिपोर्ट लोड नहीं हो सकी। कृपया थोड़ी देर में फिर कोशिश करें।',
+  retry: 'फिर कोशिश करें',
+  historical: 'ऐतिहासिक',
+  axisTitle: 'अक्ष-दर-अक्ष पूरा विश्लेषण',
+  positions: { you: 'आप', ideology: 'विचारधारा', personality: 'व्यक्तित्व', country: 'देश' },
+  levelLabels: { equilibrado: 'संतुलित', inclinado: 'झुकाव', forte: 'प्रबल', muito_forte: 'बहुत प्रबल' },
+  disagreeTitle: 'जहाँ आपकी सबसे ज़्यादा असहमति है',
+  disagreeKinds: { ideology: 'आपकी विचारधारा के साथ', personality: 'आपके मेल वाले व्यक्तित्व के साथ', country: 'आपके मेल वाले देश के साथ' },
+  disagreeLegendProfile: 'प्रोफ़ाइल',
+  gapRank: (position) => (position === 1 ? 'सबसे बड़ा अंतर' : position === 2 ? 'दूसरा सबसे बड़ा अंतर' : position === 3 ? 'तीसरा सबसे बड़ा अंतर' : `अंतर में स्थान ${position}`),
+  governmentTitle: 'आपकी आदर्श सरकार',
+  governmentRolesTitle: 'आपकी सरकार में किसकी क्या भूमिका',
+  governmentSwap: {
+    aria: (seat) => `${seat} पद का व्यक्ति बदलें`,
+    title: (seat) => `बदलें: ${seat}`,
+    lead: (category) => `${category} श्रेणी में मौजूदा व्यक्ति के बाद आपके सबसे क़रीबी व्यक्तित्व। अपनी आदर्श सरकार बनाने के लिए किसी एक को चुनें।`,
+    current: 'मौजूदा',
+    none: 'इस श्रेणी में बदलने के लिए कोई और नहीं है।',
+    swapped: 'आपने बदला',
+    searchLabel: 'या कोई भी दूसरा व्यक्तित्व खोजें',
+    holdsNow: (seat) => `अभी इस पद पर: ${seat}। दोनों की जगह आपस में बदल जाएगी।`,
+    searchPlaceholder: 'नाम लिखें',
+    searchNone: 'इस नाम का कोई नहीं मिला।',
+    searchError: 'अभी खोज नहीं हो सकती। थोड़ी देर में फिर कोशिश करें।',
+    searching: 'खोज जारी है…'
+  },
+  governmentRolesLead: 'हर पद का वर्णन उन अक्षों पर आपके रुख़ से किया गया है जिनका उस पर सबसे ज़्यादा असर है, ताकि आप समझें कि नतीजा ऐसा क्यों है।',
+  roleAxis: {
+    estrutura: 'राज्य के ढाँचे पर,',
+    representacao: 'राजनीति में,',
+    poder: 'सत्ता के सवाल पर,',
+    imigracao: 'आप्रवासन पर,',
+    diplomacia: 'कूटनीति में,',
+    intervencao: 'हस्तक्षेप के सवाल पर,',
+    economia: 'अर्थव्यवस्था में,',
+    controle: 'आर्थिक नियंत्रण पर,',
+    comercio: 'व्यापार में,',
+    religiao: 'धर्म के सवाल पर,',
+    moral: 'नैतिक मूल्यों पर,',
+    tecnologia: 'प्रौद्योगिकी पर,'
+  },
+  roleSubject: 'यह व्यक्ति',
+  governmentWhy: (area, pct) => `${area} श्रेणी में आपके सबसे क़रीबी व्यक्तित्व के नाते यह पद: अनुकूलता ${pct}%।`,
+  governmentWhySwapped: (pct) => `आपके बदलाव से इस पद पर: आपके नतीजे से अनुकूलता ${pct}%।`,
+  timelineTitle: 'आपकी वैचारिक समयरेखा',
+  timelineEraNames: { antiguidade: 'प्राचीन काल', medieval: 'मध्य युग', moderna: 'प्रारंभिक आधुनिक काल', xix: '19वीं सदी', xx: '20वीं सदी', xxi: '21वीं सदी' },
+  timelineRange: (from, to) => {
+    const year = (value: number) => (value < 0 ? `${-value} ई.पू.` : `${value}`);
+    if (from === null && to !== null) return `${year(to)} तक`;
+    if (to === null && from !== null) return `${year(from)} से आज तक`;
+    return `${year(from ?? 0)}–${year(to ?? 0)}`;
+  },
+  timelineCurrent: 'वर्तमान',
+  timelineBestEra: 'सबसे अनुकूल युग:',
+  seats: {
+    lider: 'राजनीतिक नेता',
+    vice: 'उप राजनीतिक नेता',
+    economia: 'अर्थव्यवस्था प्रमुख',
+    educacao: 'शिक्षा प्रमुख',
+    estrategia: 'राजनीतिक रणनीति प्रमुख',
+    filosofia: 'दर्शन सलाहकार',
+    social: 'सामाजिक मामलों के समन्वयक',
+    industria: 'उद्योग और नवाचार समन्वयक',
+    cultura: 'संस्कृति सलाहकार'
+  },
+  countriesTitle: 'रहने के लिए 10 देश या क्षेत्र',
+  areasTitle: 'हर क्षेत्र में सबसे क़रीबी देश',
+  areaLabels: { politico: 'राजनीतिक व्यवस्था', externa: 'विदेश नीति', territorial: 'क्षेत्रीय संगठन', economico: 'आर्थिक व्यवस्था', sociedade: 'समाज और संस्कृति', tecnologia: 'प्रौद्योगिकी और प्रकृति' },
+  saveTitle: 'अपनी पहुँच सहेजें',
+  saveIntro: 'यह रिपोर्ट किसी दूसरे उपकरण पर, या ब्राउज़र का डेटा मिटाने के बाद खोलने के लिए नीचे का लिंक सहेज लें। जिसके पास लिंक होगा वह इस नतीजे की रिपोर्ट खोल सकेगा, इसलिए इसे सँभालकर रखें।',
+  saveField: 'रिपोर्ट तक पहुँच का लिंक',
+  saveCopy: 'लिंक कॉपी करें',
+  saveCopied: 'लिंक कॉपी हो गया'
+};
+
+export const P: PremiumText = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : LANG === 'hi' ? hi : en;

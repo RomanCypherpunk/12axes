@@ -9,7 +9,7 @@ describe('yearText', () => {
   });
 
   it('o resultado volta a ser legível como a.C./d.C.', () => {
-    for (const lang of ['en', 'es', 'de', 'it', 'ru', 'fr', 'zh']) {
+    for (const lang of ['en', 'es', 'de', 'it', 'ru', 'fr', 'zh', 'hi']) {
       expect(normalizeEra(yearText('63 a.C.–14 d.C.', lang))).toMatch(/a\.C\..*d\.C\./);
     }
   });

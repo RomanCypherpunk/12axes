@@ -145,6 +145,21 @@ class QuizLocalizationTest {
     }
 
     @Test
+    void quizInHindiHasHindiLabelsAndNeverFallsBack() {
+        QuizPayload quiz = dataService.getQuiz("extreme", "hi");
+        var otherTexts = java.util.stream.Stream.of("pt", "en")
+                .flatMap(lang -> dataService.getQuiz("extreme", lang).questions().stream().map(question -> question.text()))
+                .toList();
+
+        assertThat(quiz.description()).contains("राजनीतिक अक्षों");
+        assertThat(quiz.answerOptions()).anySatisfy(option -> assertThat(option.label()).isEqualTo("पूरी तरह सहमत"));
+        assertThat(quiz.questions()).noneMatch(question -> otherTexts.contains(question.text()));
+        assertThat(quiz.questions()).allMatch(question -> question.help() != null);
+        assertThat(quiz.questions()).anyMatch(question -> !question.terms().isEmpty());
+        assertThat(QuizDataService.normalizeLang("hi-IN")).isEqualTo("hi");
+    }
+
+    @Test
     void chineseVariantsNormalizeToChinese() {
         assertThat(QuizDataService.normalizeLang("zh")).isEqualTo("zh");
         assertThat(QuizDataService.normalizeLang("zh-CN")).isEqualTo("zh");

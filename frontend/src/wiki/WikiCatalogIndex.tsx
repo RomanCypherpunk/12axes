@@ -41,7 +41,7 @@ export interface WikiCatalogIndexProps {
 export const PAGE_SIZE = 24;
 
 // Sem acento e em minúsculas, para a busca achar "Lênin" digitando "lenin".
-const fold = (value: string): string => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const fold = (value: string): string => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
 /** Filtro por grupo e busca por nome ou subtítulo (sem acento, sem caixa). */
 export function filterItems(items: WikiListItem[], group: string | null, query: string, filter: WikiFilterState = EMPTY_FILTER): WikiListItem[] {

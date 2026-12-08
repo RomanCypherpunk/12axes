@@ -28,6 +28,7 @@ import { IT } from './locales/it.mjs';
 import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
+import { HI } from './locales/hi.mjs';
 
 // O React só é carregado depois daqui (import dinâmico do servidor da wiki). Em modo de desenvolvimento a renderização
 // fica bem mais lenta e o HTML sai igual; atribuição direta porque o vitest repassa NODE_ENV=test para este processo.
@@ -191,8 +192,9 @@ STR.it = { ...STR.en, ...IT.site };
 STR.ru = { ...STR.en, ...RU.site };
 STR.fr = { ...STR.en, ...FR.site };
 STR.zh = { ...STR.en, ...ZH.site };
+STR.hi = { ...STR.en, ...HI.site };
 
-const ALL_LOCALES = ['pt', 'en', 'es', 'de', 'it', 'ru', 'fr', 'zh'];
+const ALL_LOCALES = ['pt', 'en', 'es', 'de', 'it', 'ru', 'fr', 'zh', 'hi'];
 // `--locales=pt,en` gera só esses idiomas (o servidor de desenvolvimento pede só o que a página aberta usa).
 const LOCALES_ARG = process.argv.find((arg) => arg.startsWith('--locales='));
 const LOCALES = LOCALES_ARG ? ALL_LOCALES.filter((l) => LOCALES_ARG.slice(10).split(',').includes(l)) : ALL_LOCALES;
@@ -390,6 +392,7 @@ function homeVariant(index, locale, c) {
     <link rel="alternate" hreflang="ru" href="https://12axes.vercel.app/ru" />
     <link rel="alternate" hreflang="fr" href="https://12axes.vercel.app/fr" />
     <link rel="alternate" hreflang="zh-Hans" href="https://12axes.vercel.app/zh" />
+    <link rel="alternate" hreflang="hi" href="https://12axes.vercel.app/hi" />
     <link rel="alternate" hreflang="x-default" href="https://12axes.vercel.app/en" />
 
     `;
@@ -459,7 +462,7 @@ function homeVariant(index, locale, c) {
     name: '12 Axes',
     alternateName: ['12 Eixos', '12axes', '12 Axes Political Test'],
     url,
-    inLanguage: [locale, ...['pt-BR', 'en', 'es', 'de', 'it', 'ru', 'fr', 'zh'].filter((l) => l !== locale)]
+    inLanguage: [locale, ...['pt-BR', 'en', 'es', 'de', 'it', 'ru', 'fr', 'zh', 'hi'].filter((l) => l !== locale)]
   };
 
   const jsonLdBlocks = [JSON.stringify(webApp), JSON.stringify(faqLd), JSON.stringify(webSite)];
@@ -561,6 +564,7 @@ function buildHomeVariants() {
   writeFileSync(join(DIST, 'ru.html'), cdnifyShareImage(withSeoHome(homeVariant(index, 'ru', RU.home), 'ru')));
   writeFileSync(join(DIST, 'fr.html'), cdnifyShareImage(withSeoHome(homeVariant(index, 'fr', FR.home), 'fr')));
   writeFileSync(join(DIST, 'zh.html'), cdnifyShareImage(withSeoHome(homeVariant(index, 'zh', ZH.home), 'zh')));
+  writeFileSync(join(DIST, 'hi.html'), cdnifyShareImage(withSeoHome(homeVariant(index, 'hi', HI.home), 'hi')));
 }
 
 // ── Páginas de um idioma ──────────────────────────────────────────────────────
@@ -653,7 +657,7 @@ async function main() {
   }
 
   const today = new Date().toISOString().slice(0, 10);
-  const sitemapUrls = ['/', '/en', '/es', '/de', '/it', '/ru', '/fr', '/zh', ...allPaths]
+  const sitemapUrls = ['/', '/en', '/es', '/de', '/it', '/ru', '/fr', '/zh', '/hi', ...allPaths]
     .map((p) => `  <url><loc>${SITE}${p}</loc><lastmod>${today}</lastmod></url>`)
     .join('\n');
   writeFileSync(

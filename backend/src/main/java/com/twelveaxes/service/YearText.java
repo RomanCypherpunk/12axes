@@ -20,7 +20,8 @@ public final class YearText {
             "it", new Words("a.C.", "d.C.", "oggi", "c.", "marzo–maggio 1871", "V secolo–c. 524"),
             "ru", new Words("до н. э.", "н. э.", "н. в.", "ок.", "март–май 1871", "V век–ок. 524"),
             "fr", new Words("av. J.-C.", "apr. J.-C.", "", "v.", "mars–mai 1871", "Ve siècle–v. 524"),
-            "zh", new Words("公元前", "公元", "至今", "约", "1871年3月–5月", "5世纪–约524"));
+            "zh", new Words("公元前", "公元", "至今", "约", "1871年3月–5月", "5世纪–约524"),
+            "hi", new Words("ई.पू.", "ई.", "वर्तमान", "लगभग", "मार्च–मई 1871", "5वीं सदी–लगभग 524"));
 
     private static final Pattern ZH_YEAR = Pattern.compile("([\\d/]+) ([ad])\\.C\\.");
 

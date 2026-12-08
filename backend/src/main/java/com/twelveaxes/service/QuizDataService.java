@@ -49,8 +49,9 @@ public class QuizDataService {
     public static final String LANG_RU = "ru";
     public static final String LANG_FR = "fr";
     public static final String LANG_ZH = "zh";
+    public static final String LANG_HI = "hi";
     /** Idiomas gerados por i18n-tools/sync.py a partir do inglês: o que faltar neles usa o inglês. */
-    public static final java.util.List<String> GENERATED_LANGS = java.util.List.of(LANG_ES, LANG_DE, LANG_IT, LANG_RU, LANG_FR, LANG_ZH);
+    public static final java.util.List<String> GENERATED_LANGS = java.util.List.of(LANG_ES, LANG_DE, LANG_IT, LANG_RU, LANG_FR, LANG_ZH, LANG_HI);
 
     private final ObjectMapper objectMapper;
     private Map<String, LocaleBundle> bundles;
@@ -164,7 +165,8 @@ public class QuizDataService {
         LocaleBundle ru = buildLocaleBundle(en, LANG_RU);
         LocaleBundle fr = buildLocaleBundle(en, LANG_FR);
         LocaleBundle zh = buildLocaleBundle(en, LANG_ZH);
-        bundles = Map.of(LANG_PT, pt, LANG_EN, en, LANG_ES, es, LANG_DE, de, LANG_IT, it, LANG_RU, ru, LANG_FR, fr, LANG_ZH, zh);
+        LocaleBundle hi = buildLocaleBundle(en, LANG_HI);
+        bundles = Map.of(LANG_PT, pt, LANG_EN, en, LANG_ES, es, LANG_DE, de, LANG_IT, it, LANG_RU, ru, LANG_FR, fr, LANG_ZH, zh, LANG_HI, hi);
 
         List<Book> bookList = readJson("data/books.json", new TypeReference<>() {});
         List<String> unknownBookAuthors = bookList.stream()
@@ -352,6 +354,9 @@ public class QuizDataService {
         if (normalized.equals(LANG_ZH) || normalized.startsWith("zh-")) {
             return LANG_ZH;
         }
+        if (normalized.equals(LANG_HI) || normalized.startsWith("hi-")) {
+            return LANG_HI;
+        }
         return switch (normalized) {
             case LANG_EN, "en-us", "en-gb" -> LANG_EN;
             default -> LANG_PT;
@@ -482,6 +487,7 @@ public class QuizDataService {
             case LANG_EN -> "A quiz of " + questionCount + " questions to estimate your position on the 12 political axes.";
             case LANG_ES -> "Un cuestionario de " + questionCount + " preguntas para estimar tu posición en los 12 ejes políticos.";
             case LANG_ZH -> "这套测试共" + questionCount + "道题，用来估计你在12条政治轴上的位置。";
+            case LANG_HI -> "12 राजनीतिक अक्षों पर आपकी स्थिति आँकने के लिए " + questionCount + " सवालों की प्रश्नोत्तरी।";
             case LANG_FR -> "Un test de " + questionCount + " questions pour estimer votre position sur les 12 axes politiques.";
             case LANG_RU -> "Тест из " + questionCount + " вопросов, который оценивает вашу позицию по 12 политическим осям.";
             case LANG_IT -> "Un test di " + questionCount + " domande per stimare la tua posizione sui 12 assi politici.";
@@ -667,6 +673,15 @@ public class QuizDataService {
     }
 
     private String labelFor(AnswerValue value, String lang) {
+        if (LANG_HI.equals(lang)) {
+            return switch (value) {
+                case STRONGLY_AGREE -> "पूरी तरह सहमत";
+                case AGREE -> "सहमत";
+                case NEUTRAL -> "तटस्थ या निर्भर करता है";
+                case DISAGREE -> "असहमत";
+                case STRONGLY_DISAGREE -> "पूरी तरह असहमत";
+            };
+        }
         if (LANG_ZH.equals(lang)) {
             return switch (value) {
                 case STRONGLY_AGREE -> "非常同意";

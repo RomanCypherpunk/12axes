@@ -9,7 +9,8 @@
       "it": "Società",
       "ru": "Общество",
       "fr": "Société",
-      "zh": "社会"
+      "zh": "社会",
+    "hi": "समाज"
     },
     "text": {
       "pt": "A sociedade deve se apoiar em quê?",
@@ -19,7 +20,8 @@
       "it": "Su che cosa dovrebbe fondarsi la società?",
       "ru": "На чем должно держаться общество?",
       "fr": "Sur quoi la société doit-elle reposer ?",
-      "zh": "社会应当建立在什么之上？"
+      "zh": "社会应当建立在什么之上？",
+    "hi": "समाज किस पर टिका होना चाहिए?"
     },
     "options": [
       {
@@ -33,7 +35,8 @@
           "it": "Uguaglianza di classe, senza religione",
           "ru": "Равенство классов, без религии",
           "fr": "Égalité des classes, sans religion",
-          "zh": "阶级平等，不要宗教"
+          "zh": "阶级平等，不要宗教",
+        "hi": "धर्म के बिना वर्ग समानता"
         },
         "effects": {
           "moral": 60,
@@ -52,7 +55,8 @@
           "it": "Patria socialista, ordine e disciplina",
           "ru": "Социалистическая родина, порядок и дисциплина",
           "fr": "Patrie socialiste, ordre et discipline",
-          "zh": "社会主义祖国、秩序与纪律"
+          "zh": "社会主义祖国、秩序与纪律",
+        "hi": "समाजवादी मातृभूमि, व्यवस्था और अनुशासन"
         },
         "effects": {
           "moral": 37,
@@ -71,7 +75,8 @@
           "it": "Fede al servizio della giustizia sociale",
           "ru": "Вера на службе социальной справедливости",
           "fr": "Foi religieuse au service de la justice sociale",
-          "zh": "宗教信仰服务于社会正义"
+          "zh": "宗教信仰服务于社会正义",
+        "hi": "सामाजिक न्याय की सेवा में धार्मिक आस्था"
         },
         "effects": {
           "moral": 22,
@@ -90,7 +95,8 @@
           "it": "Diritti civili, diversità e Stato laico",
           "ru": "Права, разнообразие и светское государство",
           "fr": "Droits civiques, diversité et État laïque",
-          "zh": "公民权利、多元与世俗国家"
+          "zh": "公民权利、多元与世俗国家",
+        "hi": "नागरिक अधिकार, विविधता और धर्मनिरपेक्ष राज्य"
         },
         "effects": {
           "moral": 78,
@@ -109,7 +115,8 @@
           "it": "Solidarietà, lavoro e welfare sociale",
           "ru": "Солидарность, труд и социальная защита",
           "fr": "Solidarité, travail et protection sociale",
-          "zh": "团结、劳动与社会福利"
+          "zh": "团结、劳动与社会福利",
+        "hi": "एकजुटता, श्रम और सामाजिक कल्याण"
         },
         "effects": {
           "moral": 64,
@@ -128,7 +135,8 @@
           "it": "Popolo, comunità e fede religiosa",
           "ru": "Народ, община и религиозная вера",
           "fr": "Peuple, communauté et foi religieuse",
-          "zh": "人民、社群与宗教信仰"
+          "zh": "人民、社群与宗教信仰",
+        "hi": "जनता, समुदाय और धार्मिक आस्था"
         },
         "effects": {
           "moral": 48,
@@ -147,7 +155,8 @@
           "it": "Cambiamento graduale, senza radicalismi",
           "ru": "Постепенные перемены, без радикализма",
           "fr": "Changement graduel, sans radicalisme",
-          "zh": "渐进变革，不走极端"
+          "zh": "渐进变革，不走极端",
+        "hi": "क्रमिक बदलाव, कोई अतिवाद नहीं"
         },
         "effects": {
           "moral": 42,
@@ -166,7 +175,8 @@
           "it": "Libertà individuale e istituzioni aperte",
           "ru": "Свобода личности и открытые институты",
           "fr": "Liberté individuelle et institutions ouvertes",
-          "zh": "个人自由与开放的制度"
+          "zh": "个人自由与开放的制度",
+        "hi": "व्यक्तिगत स्वतंत्रता और खुली संस्थाएँ"
         },
         "effects": {
           "moral": 66,
@@ -185,7 +195,8 @@
           "it": "Tradizione e fede, con moderazione",
           "ru": "Традиция и вера, умеренно",
           "fr": "Tradition et foi, avec modération",
-          "zh": "传统与信仰，但要适度"
+          "zh": "传统与信仰，但要适度",
+        "hi": "परंपरा और आस्था, संयम के साथ"
         },
         "effects": {
           "moral": 26,
@@ -204,7 +215,8 @@
           "it": "Famiglia, fede e nazione",
           "ru": "Семья, вера и нация",
           "fr": "Famille, foi et nation",
-          "zh": "家庭、信仰与国家"
+          "zh": "家庭、信仰与国家",
+        "hi": "परिवार, आस्था और राष्ट्र"
         },
         "effects": {
           "moral": 16,
@@ -223,7 +235,8 @@
           "it": "Merito, iniziativa e libertà individuale",
           "ru": "Заслуги, инициатива и личная свобода",
           "fr": "Mérite, initiative et liberté individuelle",
-          "zh": "才能、进取与个人自由"
+          "zh": "才能、进取与个人自由",
+        "hi": "योग्यता, पहल और व्यक्तिगत स्वतंत्रता"
         },
         "effects": {
           "moral": 41,
@@ -242,7 +255,8 @@
           "it": "Tradizione e fede, confini non chiusi",
           "ru": "Традиция и вера, границы не закрыты",
           "fr": "Tradition et foi, frontières non fermées",
-          "zh": "传统与信仰，但不闭关锁国"
+          "zh": "传统与信仰，但不闭关锁国",
+        "hi": "परंपरा और आस्था, पर सीमाएँ बंद नहीं"
         },
         "effects": {
           "moral": 21,
@@ -261,7 +275,8 @@
           "it": "Fede, tradizione e autorità sopra ogni cosa",
           "ru": "Вера, традиция и власть превыше всего",
           "fr": "Foi, tradition et autorité avant tout",
-          "zh": "信仰、传统与权威高于一切"
+          "zh": "信仰、传统与权威高于一切",
+        "hi": "आस्था, परंपरा और सत्ता सबसे ऊपर"
         },
         "effects": {
           "moral": 9,
@@ -280,7 +295,8 @@
           "it": "Ordine, disciplina e forza nazionale",
           "ru": "Порядок, дисциплина и сила нации",
           "fr": "Ordre, discipline et force nationale",
-          "zh": "秩序、纪律与国家实力"
+          "zh": "秩序、纪律与国家实力",
+        "hi": "व्यवस्था, अनुशासन और राष्ट्रीय शक्ति"
         },
         "effects": {
           "moral": 20,
@@ -299,7 +315,8 @@
           "it": "Gerarchia naturale, ragione sopra la fede",
           "ru": "Естественная иерархия, разум выше веры",
           "fr": "Hiérarchie naturelle, raison avant la foi",
-          "zh": "自然等级，理性高于信仰"
+          "zh": "自然等级，理性高于信仰",
+        "hi": "स्वाभाविक श्रेणीक्रम, आस्था से ऊपर तर्क"
         },
         "effects": {
           "moral": 33,
@@ -318,7 +335,8 @@
           "it": "Una nazione unita da fede e tradizione",
           "ru": "Нация, объединённая верой и традицией",
           "fr": "Une nation unie par la foi et la tradition",
-          "zh": "以信仰和传统凝聚国族"
+          "zh": "以信仰和传统凝聚国族",
+        "hi": "आस्था और परंपरा से जुड़ा राष्ट्र"
         },
         "effects": {
           "moral": 10,
@@ -337,7 +355,8 @@
           "it": "Popolo e nazione uniti oltre le classi",
           "ru": "Народ и нация выше классов",
           "fr": "Peuple et nation unis au-dessus des classes",
-          "zh": "人民与国家团结，超越阶级"
+          "zh": "人民与国家团结，超越阶级",
+        "hi": "वर्गों से ऊपर एकजुट जनता और राष्ट्र"
         },
         "effects": {
           "moral": 19,
@@ -356,7 +375,8 @@
           "it": "Una nazione moderna, laica e disciplinata",
           "ru": "Современная, светская, дисциплинированная нация",
           "fr": "Une nation moderne, laïque et disciplinée",
-          "zh": "现代、世俗、有纪律的国家"
+          "zh": "现代、世俗、有纪律的国家",
+        "hi": "आधुनिक, धर्मनिरपेक्ष, अनुशासित राष्ट्र"
         },
         "effects": {
           "moral": 29,
@@ -375,7 +395,8 @@
           "it": "Ognuno vive come vuole, senza Stato",
           "ru": "Каждый живёт как хочет, без государства",
           "fr": "Chacun vit comme il veut, sans État",
-          "zh": "人人随心生活，不要国家"
+          "zh": "人人随心生活，不要国家",
+        "hi": "हर कोई मनचाहे जिए, राज्य नहीं"
         },
         "effects": {
           "moral": 65,
@@ -394,7 +415,8 @@
           "it": "Libertà con tradizione e confini chiusi",
           "ru": "Свобода с традицией и закрытыми границами",
           "fr": "Liberté avec tradition et frontières closes",
-          "zh": "自由兼顾传统与封闭边境"
+          "zh": "自由兼顾传统与封闭边境",
+        "hi": "परंपरा और बंद सीमाओं के साथ स्वतंत्रता"
         },
         "effects": {
           "moral": 19,
@@ -413,7 +435,8 @@
           "it": "Libertà economica prima delle cause morali",
           "ru": "Экономическая свобода выше моральных идеалов",
           "fr": "Liberté économique avant les causes morales",
-          "zh": "经济自由高于道德议题"
+          "zh": "经济自由高于道德议题",
+        "hi": "नैतिक मुद्दों से ऊपर आर्थिक स्वतंत्रता"
         },
         "effects": {
           "moral": 52,
@@ -432,7 +455,8 @@
           "it": "Né dèi, né padroni, né confini",
           "ru": "Ни богов, ни господ, ни границ",
           "fr": "Ni dieux, ni maîtres, ni frontières",
-          "zh": "不要神明、主人与国界"
+          "zh": "不要神明、主人与国界",
+        "hi": "न ईश्वर, न मालिक, न सीमाएँ"
         },
         "effects": {
           "moral": 82,
@@ -451,7 +475,8 @@
           "it": "Comunità libere e fede religiosa",
           "ru": "Свободные общины и религиозная вера",
           "fr": "Communautés libres et foi religieuse",
-          "zh": "自由社群与宗教信仰"
+          "zh": "自由社群与宗教信仰",
+        "hi": "मुक्त समुदाय और धार्मिक आस्था"
         },
         "effects": {
           "moral": 58,
@@ -470,7 +495,8 @@
           "it": "Individuo libero, senza morale imposta",
           "ru": "Свободная личность, без навязанной морали",
           "fr": "Individu libre, sans morale imposée",
-          "zh": "自由的个人，不受道德强加"
+          "zh": "自由的个人，不受道德强加",
+        "hi": "स्वतंत्र व्यक्ति, थोपी हुई नैतिकता नहीं"
         },
         "effects": {
           "moral": 65,
@@ -490,7 +516,8 @@
       "it": "Potere",
       "ru": "Власть",
       "fr": "Pouvoir",
-      "zh": "权力"
+      "zh": "权力",
+    "hi": "सत्ता"
     },
     "text": {
       "pt": "Como o poder deve ser organizado?",
@@ -500,7 +527,8 @@
       "it": "Come dovrebbe essere organizzato il potere?",
       "ru": "Как должна быть устроена власть?",
       "fr": "Comment le pouvoir doit-il être organisé ?",
-      "zh": "权力应当如何组织？"
+      "zh": "权力应当如何组织？",
+    "hi": "सत्ता कैसे संगठित होनी चाहिए?"
     },
     "options": [
       {
@@ -514,7 +542,8 @@
           "it": "Un partito rivoluzionario alla guida dello Stato",
           "ru": "Революционная партия во главе государства",
           "fr": "Un parti révolutionnaire à la tête de l’État",
-          "zh": "革命政党领导国家"
+          "zh": "革命政党领导国家",
+        "hi": "राज्य का नेतृत्व करती क्रांतिकारी पार्टी"
         },
         "effects": {
           "representacao": 20,
@@ -533,7 +562,8 @@
           "it": "Consigli operai guidati dal partito",
           "ru": "Советы рабочих под руководством партии",
           "fr": "Conseils ouvriers guidés par le parti",
-          "zh": "由党指导的工人委员会"
+          "zh": "由党指导的工人委员会",
+        "hi": "पार्टी के मार्गदर्शन में मज़दूर परिषदें"
         },
         "effects": {
           "representacao": 49,
@@ -552,7 +582,8 @@
           "it": "Popoli federati sotto un partito socialista",
           "ru": "Федерация народов под социалистической партией",
           "fr": "Fédération de peuples sous un parti socialiste",
-          "zh": "社会主义政党领导下的各民族联邦"
+          "zh": "社会主义政党领导下的各民族联邦",
+        "hi": "समाजवादी पार्टी के तहत जनों का महासंघ"
         },
         "effects": {
           "representacao": 33,
@@ -571,7 +602,8 @@
           "it": "Democrazia centrata sulla giustizia sociale",
           "ru": "Демократия ради социальной справедливости",
           "fr": "Démocratie centrée sur la justice sociale",
-          "zh": "以社会正义为重心的民主"
+          "zh": "以社会正义为重心的民主",
+        "hi": "सामाजिक न्याय पर केंद्रित लोकतंत्र"
         },
         "effects": {
           "representacao": 81,
@@ -590,7 +622,8 @@
           "it": "Democrazia partecipativa e potere locale",
           "ru": "Демократия участия и местная власть",
           "fr": "Démocratie participative et pouvoir local",
-          "zh": "参与式民主与地方权力"
+          "zh": "参与式民主与地方权力",
+        "hi": "सहभागी लोकतंत्र और स्थानीय सत्ता"
         },
         "effects": {
           "representacao": 87,
@@ -609,7 +642,8 @@
           "it": "Un governo forte che guida il popolo",
           "ru": "Сильное правительство, ведущее народ",
           "fr": "Un gouvernement fort qui guide le peuple",
-          "zh": "引领人民的强势政府"
+          "zh": "引领人民的强势政府",
+        "hi": "जनता का नेतृत्व करती मज़बूत सरकार"
         },
         "effects": {
           "representacao": 40,
@@ -628,7 +662,8 @@
           "it": "Democrazia con pesi e contrappesi",
           "ru": "Демократия с сдержками и противовесами",
           "fr": "Démocratie avec contre-pouvoirs",
-          "zh": "有制衡机制的民主"
+          "zh": "有制衡机制的民主",
+        "hi": "नियंत्रण और संतुलन वाला लोकतंत्र"
         },
         "effects": {
           "representacao": 78,
@@ -647,7 +682,8 @@
           "it": "Potere condiviso tra regioni autonome",
           "ru": "Власть, разделённая между автономными регионами",
           "fr": "Pouvoir partagé entre régions autonomes",
-          "zh": "权力由自治地区分享"
+          "zh": "权力由自治地区分享",
+        "hi": "स्वायत्त क्षेत्रों में बँटी सत्ता"
         },
         "effects": {
           "representacao": 79,
@@ -666,7 +702,8 @@
           "it": "Un governo forte ma eletto",
           "ru": "Сильное, но избранное правительство",
           "fr": "Un gouvernement fort mais élu",
-          "zh": "强势但经选举产生的政府"
+          "zh": "强势但经选举产生的政府",
+        "hi": "मज़बूत पर निर्वाचित सरकार"
         },
         "effects": {
           "representacao": 55,
@@ -685,7 +722,8 @@
           "it": "Democrazia con autorità e ordine",
           "ru": "Демократия с властью и порядком",
           "fr": "Démocratie avec autorité et ordre",
-          "zh": "有权威、有秩序的民主"
+          "zh": "有权威、有秩序的民主",
+        "hi": "सत्ता और व्यवस्था वाला लोकतंत्र"
         },
         "effects": {
           "representacao": 72,
@@ -704,7 +742,8 @@
           "it": "Élite capaci, con voto limitato",
           "ru": "Способные элиты, ограниченное голосование",
           "fr": "Des élites capables, vote limité",
-          "zh": "由能干的精英治理，投票权受限"
+          "zh": "由能干的精英治理，投票权受限",
+        "hi": "सक्षम अभिजात, सीमित मतदान"
         },
         "effects": {
           "representacao": 30,
@@ -723,7 +762,8 @@
           "it": "Governo limitato, costituzione salda",
           "ru": "Ограниченное правительство, твёрдая конституция",
           "fr": "Gouvernement limité, constitution ferme",
-          "zh": "有限政府，坚实的宪法"
+          "zh": "有限政府，坚实的宪法",
+        "hi": "सीमित सरकार, दृढ़ संविधान"
         },
         "effects": {
           "representacao": 72,
@@ -742,7 +782,8 @@
           "it": "Un capo o monarca con potere assoluto",
           "ru": "Вождь или монарх с абсолютной властью",
           "fr": "Un chef ou monarque au pouvoir absolu",
-          "zh": "拥有绝对权力的领袖或君主"
+          "zh": "拥有绝对权力的领袖或君主",
+        "hi": "पूर्ण शक्ति वाला नेता या राजा"
         },
         "effects": {
           "representacao": 8,
@@ -761,7 +802,8 @@
           "it": "Autorità forte sostenuta dai militari",
           "ru": "Сильная власть при поддержке армии",
           "fr": "Autorité forte appuyée par l’armée",
-          "zh": "军队支持的强权威"
+          "zh": "军队支持的强权威",
+        "hi": "सेना के सहारे मज़बूत सत्ता"
         },
         "effects": {
           "representacao": 24,
@@ -780,7 +822,8 @@
           "it": "Comunità locali sotto autorità tradizionale",
           "ru": "Местные общины под традиционной властью",
           "fr": "Communautés locales sous autorité traditionnelle",
-          "zh": "传统权威下的地方社群"
+          "zh": "传统权威下的地方社群",
+        "hi": "पारंपरिक सत्ता के तहत स्थानीय समुदाय"
         },
         "effects": {
           "representacao": 20,
@@ -799,7 +842,8 @@
           "it": "Un partito unico al servizio della nazione",
           "ru": "Единая партия на службе нации",
           "fr": "Un parti unique au service de la nation",
-          "zh": "服务国家的一党制"
+          "zh": "服务国家的一党制",
+        "hi": "राष्ट्र की सेवा में एक ही पार्टी"
         },
         "effects": {
           "representacao": 14,
@@ -818,7 +862,8 @@
           "it": "Uno Stato corporativo sotto un solo capo",
           "ru": "Корпоративное государство под одним вождём",
           "fr": "Un État corporatiste sous un seul chef",
-          "zh": "单一领袖下的法团主义国家"
+          "zh": "单一领袖下的法团主义国家",
+        "hi": "एक नेता के तहत निगमवादी राज्य"
         },
         "effects": {
           "representacao": 29,
@@ -837,7 +882,8 @@
           "it": "Uno Stato forte con regioni autonome",
           "ru": "Сильное государство с автономными регионами",
           "fr": "Un État fort avec régions autonomes",
-          "zh": "强国家加地区自治"
+          "zh": "强国家加地区自治",
+        "hi": "स्वायत्त क्षेत्रों वाला मज़बूत राज्य"
         },
         "effects": {
           "representacao": 19,
@@ -856,7 +902,8 @@
           "it": "Nessuno Stato: contratti e mercato",
           "ru": "Без государства: договоры и рынок",
           "fr": "Pas d’État : contrats et marché",
-          "zh": "不要国家：靠契约和市场"
+          "zh": "不要国家：靠契约和市场",
+        "hi": "राज्य नहीं: अनुबंध और बाज़ार"
         },
         "effects": {
           "representacao": 82,
@@ -875,7 +922,8 @@
           "it": "Uno Stato minimo che protegge solo i diritti",
           "ru": "Минимальное государство, защищающее права",
           "fr": "Un État minimal qui protège seulement les droits",
-          "zh": "只保护权利的最小国家"
+          "zh": "只保护权利的最小国家",
+        "hi": "सिर्फ़ अधिकारों की रक्षा करता न्यूनतम राज्य"
         },
         "effects": {
           "representacao": 76,
@@ -894,7 +942,8 @@
           "it": "Città private e microstati indipendenti",
           "ru": "Частные города и независимые микрогосударства",
           "fr": "Villes privées et micro-États indépendants",
-          "zh": "私有城市与独立微型国家"
+          "zh": "私有城市与独立微型国家",
+        "hi": "निजी शहर और स्वतंत्र सूक्ष्म-राज्य"
         },
         "effects": {
           "representacao": 42,
@@ -913,7 +962,8 @@
           "it": "Libera associazione di lavoratori organizzati",
           "ru": "Свободный союз организованных рабочих",
           "fr": "Libre association de travailleurs organisés",
-          "zh": "有组织劳动者的自由联合"
+          "zh": "有组织劳动者的自由联合",
+        "hi": "संगठित मज़दूरों का स्वतंत्र संघ"
         },
         "effects": {
           "representacao": 86,
@@ -932,7 +982,8 @@
           "it": "Consigli operai, senza partito",
           "ru": "Советы рабочих, без партии",
           "fr": "Conseils ouvriers, sans parti",
-          "zh": "工人委员会，不要政党"
+          "zh": "工人委员会，不要政党",
+        "hi": "मज़दूर परिषदें, कोई पार्टी नहीं"
         },
         "effects": {
           "representacao": 86,
@@ -951,7 +1002,8 @@
           "it": "Individui liberi, senza Stato né padroni",
           "ru": "Свободные люди, без государства и хозяев",
           "fr": "Individus libres, sans État ni patrons",
-          "zh": "自由的个人，没有国家和老板"
+          "zh": "自由的个人，没有国家和老板",
+        "hi": "स्वतंत्र व्यक्ति, न राज्य, न मालिक"
         },
         "effects": {
           "representacao": 61,
@@ -971,7 +1023,8 @@
       "it": "Economia",
       "ru": "Экономика",
       "fr": "Économie",
-      "zh": "经济"
+      "zh": "经济",
+    "hi": "अर्थव्यवस्था"
     },
     "text": {
       "pt": "Quem deve controlar a produção?",
@@ -981,7 +1034,8 @@
       "it": "Chi dovrebbe controllare la produzione?",
       "ru": "Кто должен контролировать производство?",
       "fr": "Qui doit contrôler la production ?",
-      "zh": "生产应当由谁掌控？"
+      "zh": "生产应当由谁掌控？",
+    "hi": "उत्पादन पर किसका नियंत्रण हो?"
     },
     "options": [
       {
@@ -995,7 +1049,8 @@
           "it": "Pianificazione centrale e socializzazione",
           "ru": "Централизованное планирование и обобществление",
           "fr": "Planification centrale et socialisation",
-          "zh": "中央计划与公有化"
+          "zh": "中央计划与公有化",
+        "hi": "केंद्रीय नियोजन और सामाजीकरण"
         },
         "effects": {
           "economia": 92,
@@ -1014,7 +1069,8 @@
           "it": "Stato strategico e apertura economica",
           "ru": "Стратегическое государство и открытая экономика",
           "fr": "État stratégique et ouverture économique",
-          "zh": "战略型国家加经济开放"
+          "zh": "战略型国家加经济开放",
+        "hi": "रणनीतिक राज्य और आर्थिक खुलापन"
         },
         "effects": {
           "economia": 79,
@@ -1033,7 +1089,8 @@
           "it": "Economia di mercato guidata dal partito",
           "ru": "Рыночная экономика под руководством партии",
           "fr": "Économie de marché dirigée par le parti",
-          "zh": "党指导下的市场经济"
+          "zh": "党指导下的市场经济",
+        "hi": "पार्टी द्वारा निर्देशित बाज़ार अर्थव्यवस्था"
         },
         "effects": {
           "economia": 59,
@@ -1052,7 +1109,8 @@
           "it": "Settori strategici di proprietà statale",
           "ru": "Государство владеет стратегическими отраслями",
           "fr": "Secteurs stratégiques propriété de l’État",
-          "zh": "战略部门国有"
+          "zh": "战略部门国有",
+        "hi": "रणनीतिक क्षेत्रों पर सरकारी स्वामित्व"
         },
         "effects": {
           "economia": 90,
@@ -1071,7 +1129,8 @@
           "it": "Mercati aperti con Stato sociale",
           "ru": "Открытые рынки и социальное государство",
           "fr": "Marchés ouverts avec État-providence",
-          "zh": "开放市场加福利国家"
+          "zh": "开放市场加福利国家",
+        "hi": "कल्याणकारी राज्य के साथ खुले बाज़ार"
         },
         "effects": {
           "economia": 64,
@@ -1090,7 +1149,8 @@
           "it": "Cooperative, Stato sociale e regolazione",
           "ru": "Кооперативы, соцгосударство и регулирование",
           "fr": "Coopératives, État-providence et régulation",
-          "zh": "合作社、福利国家与监管"
+          "zh": "合作社、福利国家与监管",
+        "hi": "सहकारिता, कल्याणकारी राज्य और विनियमन"
         },
         "effects": {
           "economia": 76,
@@ -1109,7 +1169,8 @@
           "it": "Economia mista, Stato e mercato insieme",
           "ru": "Смешанная экономика: государство и рынок",
           "fr": "Économie mixte, État et marché ensemble",
-          "zh": "混合经济，国家与市场并行"
+          "zh": "混合经济，国家与市场并行",
+        "hi": "मिश्रित अर्थव्यवस्था, राज्य और बाज़ार साथ"
         },
         "effects": {
           "economia": 56,
@@ -1128,7 +1189,8 @@
           "it": "Mercati con regole e rete di protezione",
           "ru": "Рынок с правилами и сеткой защиты",
           "fr": "Marchés avec règles et filet de sécurité",
-          "zh": "有规则、有安全网的市场"
+          "zh": "有规则、有安全网的市场",
+        "hi": "नियमों और सुरक्षा जाल वाला बाज़ार"
         },
         "effects": {
           "economia": 40,
@@ -1147,7 +1209,8 @@
           "it": "Industria nazionale guidata dallo Stato",
           "ru": "Государство ведёт национальную промышленность",
           "fr": "Industrie nationale guidée par l’État",
-          "zh": "国家引导的民族工业"
+          "zh": "国家引导的民族工业",
+        "hi": "राज्य के मार्गदर्शन में राष्ट्रीय उद्योग"
         },
         "effects": {
           "economia": 66,
@@ -1166,7 +1229,8 @@
           "it": "Libero mercato e tasse basse",
           "ru": "Свободный рынок и низкие налоги",
           "fr": "Libre marché et impôts bas",
-          "zh": "自由市场与低税收"
+          "zh": "自由市场与低税收",
+        "hi": "मुक्त बाज़ार और कम कर"
         },
         "effects": {
           "economia": 28,
@@ -1185,7 +1249,8 @@
           "it": "Economia di mercato con giustizia sociale",
           "ru": "Рынок с социальной справедливостью",
           "fr": "Économie de marché avec justice sociale",
-          "zh": "兼顾社会正义的市场经济"
+          "zh": "兼顾社会正义的市场经济",
+        "hi": "सामाजिक न्याय वाली बाज़ार अर्थव्यवस्था"
         },
         "effects": {
           "economia": 52,
@@ -1204,7 +1269,8 @@
           "it": "Libero mercato, industria nazionale protetta",
           "ru": "Свободный рынок, но защита своей индустрии",
           "fr": "Libre marché, industrie nationale protégée",
-          "zh": "自由市场，保护民族工业"
+          "zh": "自由市场，保护民族工业",
+        "hi": "मुक्त बाज़ार, संरक्षित राष्ट्रीय उद्योग"
         },
         "effects": {
           "economia": 33,
@@ -1223,7 +1289,8 @@
           "it": "Economia nazionale diretta dallo Stato",
           "ru": "Государство направляет национальную экономику",
           "fr": "Économie nationale dirigée par l’État",
-          "zh": "国家主导的民族经济"
+          "zh": "国家主导的民族经济",
+        "hi": "राज्य द्वारा निर्देशित राष्ट्रीय अर्थव्यवस्था"
         },
         "effects": {
           "economia": 56,
@@ -1242,7 +1309,8 @@
           "it": "Imprese nazionali protette dallo Stato",
           "ru": "Национальные компании под защитой государства",
           "fr": "Entreprises nationales protégées par l’État",
-          "zh": "受国家庇护的本国企业"
+          "zh": "受国家庇护的本国企业",
+        "hi": "राज्य से संरक्षित राष्ट्रीय कंपनियाँ"
         },
         "effects": {
           "economia": 36,
@@ -1261,7 +1329,8 @@
           "it": "Libero mercato e proprietà sopra ogni cosa",
           "ru": "Свободный рынок и собственность превыше всего",
           "fr": "Libre marché et propriété avant tout",
-          "zh": "自由市场与财产权至上"
+          "zh": "自由市场与财产权至上",
+        "hi": "मुक्त बाज़ार और संपत्ति सबसे ऊपर"
         },
         "effects": {
           "economia": 22,
@@ -1280,7 +1349,8 @@
           "it": "Datori di lavoro e sindacati uniti dallo Stato",
           "ru": "Хозяева и профсоюзы, объединённые государством",
           "fr": "Patrons et syndicats unis par l’État",
-          "zh": "国家把雇主和工会团结起来"
+          "zh": "国家把雇主和工会团结起来",
+        "hi": "राज्य द्वारा एकजुट मालिक और श्रमसंघ"
         },
         "effects": {
           "economia": 59,
@@ -1299,7 +1369,8 @@
           "it": "Economia nazionalista guidata dallo Stato",
           "ru": "Государство ведёт националистическую экономику",
           "fr": "Économie nationaliste menée par l’État",
-          "zh": "国家引领的民族主义经济"
+          "zh": "国家引领的民族主义经济",
+        "hi": "राज्य के नेतृत्व में राष्ट्रवादी अर्थव्यवस्था"
         },
         "effects": {
           "economia": 83,
@@ -1318,7 +1389,8 @@
           "it": "Stato forte con proprietà privata",
           "ru": "Сильное государство и частная собственность",
           "fr": "État fort avec propriété privée",
-          "zh": "强国家与私有财产并存"
+          "zh": "强国家与私有财产并存",
+        "hi": "निजी संपत्ति के साथ मज़बूत राज्य"
         },
         "effects": {
           "economia": 46,
@@ -1337,7 +1409,8 @@
           "it": "Libero scambio e tasse minime",
           "ru": "Свободная торговля и минимальные налоги",
           "fr": "Libre-échange et impôts minimaux",
-          "zh": "自由贸易与最低税负"
+          "zh": "自由贸易与最低税负",
+        "hi": "मुक्त व्यापार और न्यूनतम कर"
         },
         "effects": {
           "economia": 9,
@@ -1356,7 +1429,8 @@
           "it": "Libero mercato e innovazione, poche regole",
           "ru": "Свободный рынок и инновации, мало правил",
           "fr": "Libre marché et innovation, peu de règles",
-          "zh": "自由市场与创新，少设规则"
+          "zh": "自由市场与创新，少设规则",
+        "hi": "मुक्त बाज़ार और नवाचार, कम नियम"
         },
         "effects": {
           "economia": 21,
@@ -1375,7 +1449,8 @@
           "it": "Libero mercato con imposta sulla terra",
           "ru": "Свободный рынок с налогом на землю",
           "fr": "Libre marché avec impôt foncier",
-          "zh": "自由市场加土地税"
+          "zh": "自由市场加土地税",
+        "hi": "भूमि कर के साथ मुक्त बाज़ार"
         },
         "effects": {
           "economia": 45,
@@ -1394,7 +1469,8 @@
           "it": "Comuni autosufficienti, terra comune",
           "ru": "Самодостаточные коммуны, общая земля",
           "fr": "Communes autosuffisantes, terre commune",
-          "zh": "自给自足的公社，土地公有"
+          "zh": "自给自足的公社，土地公有",
+        "hi": "आत्मनिर्भर कम्यून, साझी ज़मीन"
         },
         "effects": {
           "economia": 85,
@@ -1413,7 +1489,8 @@
           "it": "Sindacati e consigli controllano la produzione",
           "ru": "Профсоюзы и советы управляют производством",
           "fr": "Syndicats et conseils contrôlent la production",
-          "zh": "工会和委员会掌控生产"
+          "zh": "工会和委员会掌控生产",
+        "hi": "संघ और परिषदें उत्पादन चलाएँ"
         },
         "effects": {
           "economia": 83,
@@ -1432,7 +1509,8 @@
           "it": "Cooperative che commerciano liberamente",
           "ru": "Кооперативы со свободной торговлей",
           "fr": "Coopératives qui commercent librement",
-          "zh": "合作社之间自由交换"
+          "zh": "合作社之间自由交换",
+        "hi": "स्वतंत्र रूप से व्यापार करती सहकारिताएँ"
         },
         "effects": {
           "economia": 55,
@@ -1452,7 +1530,8 @@
       "it": "Mondo",
       "ru": "Мир",
       "fr": "Monde",
-      "zh": "世界"
+      "zh": "世界",
+    "hi": "विश्व"
     },
     "text": {
       "pt": "Como o país deve agir no mundo?",
@@ -1462,7 +1541,8 @@
       "it": "Come dovrebbe agire il paese all'estero?",
       "ru": "Как стране следует действовать за рубежом?",
       "fr": "Comment le pays doit-il agir à l’étranger ?",
-      "zh": "国家在国际上应当如何行事？"
+      "zh": "国家在国际上应当如何行事？",
+    "hi": "देश को विदेश में कैसे काम करना चाहिए?"
     },
     "options": [
       {
@@ -1476,7 +1556,8 @@
           "it": "Un blocco socialista contro l'imperialismo",
           "ru": "Социалистический блок против империализма",
           "fr": "Un bloc socialiste contre l’impérialisme",
-          "zh": "结成反帝的社会主义阵营"
+          "zh": "结成反帝的社会主义阵营",
+        "hi": "साम्राज्यवाद के ख़िलाफ़ समाजवादी खेमा"
         },
         "effects": {
           "diplomacia": 62,
@@ -1494,7 +1575,8 @@
           "it": "Sostenere le rivoluzioni nel mondo",
           "ru": "Поддерживать революции по всему миру",
           "fr": "Soutenir les révolutions dans le monde",
-          "zh": "支持世界各地的革命"
+          "zh": "支持世界各地的革命",
+        "hi": "दुनिया भर की क्रांतियों का समर्थन"
         },
         "effects": {
           "diplomacia": 79,
@@ -1512,7 +1594,8 @@
           "it": "Sovranità socialista, senza blocchi",
           "ru": "Социалистический суверенитет, вне блоков",
           "fr": "Souveraineté socialiste, sans bloc",
-          "zh": "社会主义主权，不结盟"
+          "zh": "社会主义主权，不结盟",
+        "hi": "समाजवादी संप्रभुता, किसी खेमे में नहीं"
         },
         "effects": {
           "diplomacia": 46,
@@ -1530,7 +1613,8 @@
           "it": "Diplomazia e cooperazione internazionale",
           "ru": "Дипломатия и международное сотрудничество",
           "fr": "Diplomatie et coopération internationale",
-          "zh": "外交与国际合作"
+          "zh": "外交与国际合作",
+        "hi": "कूटनीति और अंतरराष्ट्रीय सहयोग"
         },
         "effects": {
           "diplomacia": 34,
@@ -1548,7 +1632,8 @@
           "it": "Pace e solidarietà tra i popoli",
           "ru": "Мир и солидарность между народами",
           "fr": "Paix et solidarité entre les peuples",
-          "zh": "各国人民和平团结"
+          "zh": "各国人民和平团结",
+        "hi": "जनों के बीच शांति और एकजुटता"
         },
         "effects": {
           "diplomacia": 19,
@@ -1566,7 +1651,8 @@
           "it": "Sovranità nazionale e integrazione regionale",
           "ru": "Суверенитет и региональная интеграция",
           "fr": "Souveraineté nationale et intégration régionale",
-          "zh": "国家主权与区域一体化"
+          "zh": "国家主权与区域一体化",
+        "hi": "राष्ट्रीय संप्रभुता और क्षेत्रीय एकीकरण"
         },
         "effects": {
           "diplomacia": 55,
@@ -1584,7 +1670,8 @@
           "it": "Diplomazia prima della forza",
           "ru": "Дипломатия прежде силы",
           "fr": "La diplomatie avant la force",
-          "zh": "外交优先于武力"
+          "zh": "外交优先于武力",
+        "hi": "बल से पहले कूटनीति"
         },
         "effects": {
           "diplomacia": 38,
@@ -1602,7 +1689,8 @@
           "it": "Neutralità e mediazione dei conflitti",
           "ru": "Нейтралитет и посредничество в конфликтах",
           "fr": "Neutralité et médiation des conflits",
-          "zh": "中立并调停冲突"
+          "zh": "中立并调停冲突",
+        "hi": "तटस्थता और संघर्षों में मध्यस्थता"
         },
         "effects": {
           "diplomacia": 22,
@@ -1620,7 +1708,8 @@
           "it": "Difesa forte e alleanze affidabili",
           "ru": "Сильная оборона и надёжные союзы",
           "fr": "Défense solide et alliances fiables",
-          "zh": "强大国防与可靠同盟"
+          "zh": "强大国防与可靠同盟",
+        "hi": "मज़बूत रक्षा और भरोसेमंद गठबंधन"
         },
         "effects": {
           "diplomacia": 54,
@@ -1638,7 +1727,8 @@
           "it": "Difesa forte e alleati vicini",
           "ru": "Сильная оборона и близкие союзники",
           "fr": "Défense solide et alliés proches",
-          "zh": "强大国防与紧密盟友"
+          "zh": "强大国防与紧密盟友",
+        "hi": "मज़बूत रक्षा और क़रीबी सहयोगी"
         },
         "effects": {
           "diplomacia": 54,
@@ -1656,7 +1746,8 @@
           "it": "Una potenza militare influente",
           "ru": "Влиятельная военная держава",
           "fr": "Une puissance militaire influente",
-          "zh": "有影响力的军事强国"
+          "zh": "有影响力的军事强国",
+        "hi": "प्रभावशाली सैन्य शक्ति"
         },
         "effects": {
           "diplomacia": 73,
@@ -1674,7 +1765,8 @@
           "it": "Commercio e diplomazia, niente guerre",
           "ru": "Торговля и дипломатия, без войн",
           "fr": "Commerce et diplomatie, pas de guerres",
-          "zh": "贸易与外交，不打仗"
+          "zh": "贸易与外交，不打仗",
+        "hi": "व्यापार और कूटनीति, कोई युद्ध नहीं"
         },
         "effects": {
           "diplomacia": 34,
@@ -1692,7 +1784,8 @@
           "it": "Un impero militare in espansione",
           "ru": "Растущая военная империя",
           "fr": "Un empire militaire en expansion",
-          "zh": "不断扩张的军事帝国"
+          "zh": "不断扩张的军事帝国",
+        "hi": "फैलता हुआ सैन्य साम्राज्य"
         },
         "effects": {
           "diplomacia": 88,
@@ -1710,7 +1803,8 @@
           "it": "Una nazione forte e armata contro i nemici",
           "ru": "Сильная вооружённая нация против врагов",
           "fr": "Une nation forte et armée face à ses ennemis",
-          "zh": "武装起来的强国对抗敌人"
+          "zh": "武装起来的强国对抗敌人",
+        "hi": "शत्रुओं के सामने सशस्त्र मज़बूत राष्ट्र"
         },
         "effects": {
           "diplomacia": 74,
@@ -1728,7 +1822,8 @@
           "it": "Regni e città alleati, senza impero",
           "ru": "Союз королевств и городов, без империи",
           "fr": "Royaumes et cités alliés, sans empire",
-          "zh": "王国与城邦结盟，不建帝国"
+          "zh": "王国与城邦结盟，不建帝国",
+        "hi": "सहयोगी राज्य और नगर, साम्राज्य नहीं"
         },
         "effects": {
           "diplomacia": 58,
@@ -1746,7 +1841,8 @@
           "it": "Un mondo multipolare di civiltà sovrane",
           "ru": "Многополярный мир суверенных цивилизаций",
           "fr": "Monde multipolaire de civilisations souveraines",
-          "zh": "主权文明并立的多极世界"
+          "zh": "主权文明并立的多极世界",
+        "hi": "संप्रभु सभ्यताओं वाली बहुध्रुवीय दुनिया"
         },
         "effects": {
           "diplomacia": 75,
@@ -1764,7 +1860,8 @@
           "it": "Un impero potente ed espansionista",
           "ru": "Могучая экспансионистская империя",
           "fr": "Un empire puissant et expansionniste",
-          "zh": "强大的扩张型帝国"
+          "zh": "强大的扩张型帝国",
+        "hi": "शक्तिशाली, विस्तारवादी साम्राज्य"
         },
         "effects": {
           "diplomacia": 90,
@@ -1782,7 +1879,8 @@
           "it": "Sovranità e realismo politico",
           "ru": "Суверенитет и политический реализм",
           "fr": "Souveraineté et réalisme politique",
-          "zh": "主权与政治现实主义"
+          "zh": "主权与政治现实主义",
+        "hi": "संप्रभुता और राजनीतिक यथार्थवाद"
         },
         "effects": {
           "diplomacia": 54,
@@ -1800,7 +1898,8 @@
           "it": "Commercio con tutti, alleanze con nessuno",
           "ru": "Торговля со всеми, союзов ни с кем",
           "fr": "Commerce avec tous, alliances avec personne",
-          "zh": "与各国通商，不结任何同盟"
+          "zh": "与各国通商，不结任何同盟",
+        "hi": "सबसे व्यापार, किसी से गठबंधन नहीं"
         },
         "effects": {
           "diplomacia": 15,
@@ -1818,7 +1917,8 @@
           "it": "Libero scambio e pace tra le nazioni",
           "ru": "Свободная торговля и мир между нациями",
           "fr": "Libre-échange et paix entre les nations",
-          "zh": "自由贸易与国际和平"
+          "zh": "自由贸易与国际和平",
+        "hi": "राष्ट्रों के बीच मुक्त व्यापार और शांति"
         },
         "effects": {
           "diplomacia": 30,
@@ -1836,7 +1936,8 @@
           "it": "Difesa forte contro i regimi ostili",
           "ru": "Сильная оборона против враждебных режимов",
           "fr": "Défense solide contre les régimes hostiles",
-          "zh": "以强大国防对抗敌对政权"
+          "zh": "以强大国防对抗敌对政权",
+        "hi": "शत्रु शासनों के ख़िलाफ़ मज़बूत रक्षा"
         },
         "effects": {
           "diplomacia": 68,
@@ -1854,7 +1955,8 @@
           "it": "Solidarietà tra i popoli, niente eserciti",
           "ru": "Солидарность народов, без армий",
           "fr": "Solidarité entre les peuples, sans armées",
-          "zh": "各国人民团结，不要军队"
+          "zh": "各国人民团结，不要军队",
+        "hi": "जनों में एकजुटता, कोई सेना नहीं"
         },
         "effects": {
           "diplomacia": 18,
@@ -1872,7 +1974,8 @@
           "it": "Pace e non intervento, sempre",
           "ru": "Мир и невмешательство, всегда",
           "fr": "Paix et non-intervention, toujours",
-          "zh": "永远和平、不干涉"
+          "zh": "永远和平、不干涉",
+        "hi": "हमेशा शांति और अहस्तक्षेप"
         },
         "effects": {
           "diplomacia": 2,
@@ -1890,7 +1993,8 @@
           "it": "Milizie popolari, niente esercito",
           "ru": "Народные ополчения, без армии",
           "fr": "Milices populaires, sans armée",
-          "zh": "人民民兵，不设军队"
+          "zh": "人民民兵，不设军队",
+        "hi": "जन मिलिशिया, कोई सेना नहीं"
         },
         "effects": {
           "diplomacia": 41,
@@ -1909,7 +2013,8 @@
       "it": "Tecnologia",
       "ru": "Технологии",
       "fr": "Technologie",
-      "zh": "科技"
+      "zh": "科技",
+    "hi": "प्रौद्योगिकी"
     },
     "text": {
       "pt": "Qual deve ser o papel da tecnologia?",
@@ -1919,7 +2024,8 @@
       "it": "Che ruolo dovrebbe avere la tecnologia?",
       "ru": "Какую роль должны играть технологии?",
       "fr": "Quel rôle la technologie doit-elle jouer ?",
-      "zh": "科技应当扮演什么角色？"
+      "zh": "科技应当扮演什么角色？",
+    "hi": "प्रौद्योगिकी की क्या भूमिका हो?"
     },
     "options": [
       {
@@ -1933,7 +2039,8 @@
           "it": "Terra e comunità condivise",
           "ru": "Общая земля и община",
           "fr": "Terre et communauté partagées",
-          "zh": "土地共享与社群生活"
+          "zh": "土地共享与社群生活",
+        "hi": "साझी ज़मीन और समुदाय"
         },
         "effects": {
           "tecnologia": 22
@@ -1950,7 +2057,8 @@
           "it": "Tecnologia sotto il controllo dello Stato",
           "ru": "Технологии под контролем государства",
           "fr": "Technologie sous contrôle de l’État",
-          "zh": "科技由国家掌控"
+          "zh": "科技由国家掌控",
+        "hi": "राज्य के नियंत्रण में तकनीक"
         },
         "effects": {
           "tecnologia": 59
@@ -1967,7 +2075,8 @@
           "it": "Industrializzare e pianificare il progresso",
           "ru": "Индустриализировать и планировать прогресс",
           "fr": "Industrialiser et planifier le progrès",
-          "zh": "实现工业化，有计划地进步"
+          "zh": "实现工业化，有计划地进步",
+        "hi": "औद्योगीकरण और नियोजित प्रगति"
         },
         "effects": {
           "tecnologia": 74
@@ -1984,7 +2093,8 @@
           "it": "La natura prima del profitto",
           "ru": "Природа важнее прибыли",
           "fr": "La nature avant le profit",
-          "zh": "自然高于利润"
+          "zh": "自然高于利润",
+        "hi": "मुनाफ़े से ऊपर प्रकृति"
         },
         "effects": {
           "tecnologia": 27
@@ -2001,7 +2111,8 @@
           "it": "Equilibrio tra progresso e natura",
           "ru": "Баланс прогресса и природы",
           "fr": "Équilibre entre progrès et nature",
-          "zh": "兼顾进步与自然"
+          "zh": "兼顾进步与自然",
+        "hi": "प्रगति और प्रकृति में संतुलन"
         },
         "effects": {
           "tecnologia": 52
@@ -2018,7 +2129,8 @@
           "it": "Scienza e tecnologia per tutti",
           "ru": "Наука и технологии для всех",
           "fr": "Science et technologie pour tous",
-          "zh": "科技惠及所有人"
+          "zh": "科技惠及所有人",
+        "hi": "सबके लिए विज्ञान और तकनीक"
         },
         "effects": {
           "tecnologia": 69
@@ -2035,7 +2147,8 @@
           "it": "Cautela di fronte al cambiamento rapido",
           "ru": "Осторожность с быстрыми переменами",
           "fr": "Prudence face au changement rapide",
-          "zh": "对急速变化保持谨慎"
+          "zh": "对急速变化保持谨慎",
+        "hi": "तेज़ बदलाव को लेकर सावधानी"
         },
         "effects": {
           "tecnologia": 27
@@ -2052,7 +2165,8 @@
           "it": "Innovazione con regolazione",
           "ru": "Инновации с регулированием",
           "fr": "Innovation avec régulation",
-          "zh": "有监管的创新"
+          "zh": "有监管的创新",
+        "hi": "विनियमन के साथ नवाचार"
         },
         "effects": {
           "tecnologia": 53
@@ -2069,7 +2183,8 @@
           "it": "Esperti e scienza a guida del progresso",
           "ru": "Эксперты и наука ведут прогресс",
           "fr": "Experts et science à la tête du progrès",
-          "zh": "由专家和科学引领进步"
+          "zh": "由专家和科学引领进步",
+        "hi": "प्रगति का मार्गदर्शन विशेषज्ञ और विज्ञान करें"
         },
         "effects": {
           "tecnologia": 70
@@ -2086,7 +2201,8 @@
           "it": "Tecnologia con valori tradizionali",
           "ru": "Технологии с традиционными ценностями",
           "fr": "Technologie et valeurs traditionnelles",
-          "zh": "科技与传统价值并行"
+          "zh": "科技与传统价值并行",
+        "hi": "पारंपरिक मूल्यों के साथ तकनीक"
         },
         "effects": {
           "tecnologia": 28
@@ -2103,7 +2219,8 @@
           "it": "Progresso graduale, con responsabilità",
           "ru": "Постепенный прогресс, с ответственностью",
           "fr": "Progrès graduel, avec responsabilité",
-          "zh": "渐进而负责任的进步"
+          "zh": "渐进而负责任的进步",
+        "hi": "ज़िम्मेदारी के साथ क्रमिक प्रगति"
         },
         "effects": {
           "tecnologia": 55
@@ -2120,7 +2237,8 @@
           "it": "Innovazione libera, guidata dal mercato",
           "ru": "Свободные инновации, движимые рынком",
           "fr": "Innovation libre, portée par le marché",
-          "zh": "市场驱动的自由创新"
+          "zh": "市场驱动的自由创新",
+        "hi": "मुक्त, बाज़ार-प्रेरित नवाचार"
         },
         "effects": {
           "tecnologia": 70
@@ -2137,7 +2255,8 @@
           "it": "Ritorno alla terra e alle vecchie usanze",
           "ru": "Назад к земле и старым обычаям",
           "fr": "Retour à la terre et aux anciennes coutumes",
-          "zh": "回归土地与旧有生活方式"
+          "zh": "回归土地与旧有生活方式",
+        "hi": "ज़मीन और पुराने तरीक़ों की ओर वापसी"
         },
         "effects": {
           "tecnologia": 22
@@ -2154,7 +2273,8 @@
           "it": "Tecnologia sotto il controllo dell'autorità",
           "ru": "Технологии под контролем власти",
           "fr": "Technologie sous le contrôle de l’autorité",
-          "zh": "科技受当权者控制"
+          "zh": "科技受当权者控制",
+        "hi": "सत्ता के नियंत्रण में तकनीक"
         },
         "effects": {
           "tecnologia": 56
@@ -2171,7 +2291,8 @@
           "it": "Tecnologia per la potenza nazionale",
           "ru": "Технологии ради мощи нации",
           "fr": "Technologie pour la puissance nationale",
-          "zh": "科技服务于国家实力"
+          "zh": "科技服务于国家实力",
+        "hi": "राष्ट्रीय शक्ति के लिए तकनीक"
         },
         "effects": {
           "tecnologia": 74
@@ -2188,7 +2309,8 @@
           "it": "Tradizione e spirito sopra la tecnologia",
           "ru": "Традиция и дух выше технологий",
           "fr": "Tradition et esprit au-dessus de la technologie",
-          "zh": "传统与精神高于科技"
+          "zh": "传统与精神高于科技",
+        "hi": "तकनीक से ऊपर परंपरा और आत्मा"
         },
         "effects": {
           "tecnologia": 28
@@ -2205,7 +2327,8 @@
           "it": "Progresso guidato dalla tradizione",
           "ru": "Прогресс под руководством традиции",
           "fr": "Progrès guidé par la tradition",
-          "zh": "以传统引导进步"
+          "zh": "以传统引导进步",
+        "hi": "परंपरा के मार्गदर्शन में प्रगति"
         },
         "effects": {
           "tecnologia": 52
@@ -2222,7 +2345,8 @@
           "it": "Modernizzare e industrializzare la nazione",
           "ru": "Модернизировать и индустриализировать нацию",
           "fr": "Moderniser et industrialiser la nation",
-          "zh": "让国家现代化、工业化"
+          "zh": "让国家现代化、工业化",
+        "hi": "राष्ट्र का आधुनिकीकरण और औद्योगीकरण"
         },
         "effects": {
           "tecnologia": 74
@@ -2239,7 +2363,8 @@
           "it": "Innovazione con responsabilità individuale",
           "ru": "Инновации с личной ответственностью",
           "fr": "Innovation avec responsabilité individuelle",
-          "zh": "创新伴随个人责任"
+          "zh": "创新伴随个人责任",
+        "hi": "व्यक्तिगत ज़िम्मेदारी के साथ नवाचार"
         },
         "effects": {
           "tecnologia": 58
@@ -2256,7 +2381,8 @@
           "it": "Innovazione libera, senza regolazione",
           "ru": "Свободные инновации, без регулирования",
           "fr": "Innovation libre, sans régulation",
-          "zh": "自由创新，不设监管"
+          "zh": "自由创新，不设监管",
+        "hi": "मुक्त नवाचार, कोई विनियमन नहीं"
         },
         "effects": {
           "tecnologia": 73
@@ -2273,7 +2399,8 @@
           "it": "Accelerare la tecnologia, senza freni",
           "ru": "Ускорять технологии, без тормозов",
           "fr": "Accélérer la technologie, sans frein",
-          "zh": "全速发展科技，不踩刹车"
+          "zh": "全速发展科技，不踩刹车",
+        "hi": "बिना ब्रेक तकनीक की रफ़्तार बढ़ाएँ"
         },
         "effects": {
           "tecnologia": 89
@@ -2290,7 +2417,8 @@
           "it": "Vita semplice e comunitaria vicino alla terra",
           "ru": "Простая общинная жизнь у земли",
           "fr": "Vie simple et communautaire près de la terre",
-          "zh": "亲近土地的简朴公社生活"
+          "zh": "亲近土地的简朴公社生活",
+        "hi": "ज़मीन के पास सादा सामुदायिक जीवन"
         },
         "effects": {
           "tecnologia": 18
@@ -2307,7 +2435,8 @@
           "it": "Tecnologia al servizio delle comunità",
           "ru": "Технологии на службе общин",
           "fr": "Technologie au service des communautés",
-          "zh": "科技服务于社群"
+          "zh": "科技服务于社群",
+        "hi": "समुदायों की सेवा में तकनीक"
         },
         "effects": {
           "tecnologia": 50
@@ -2324,7 +2453,8 @@
           "it": "Tecnologia libera per liberare tutti",
           "ru": "Свободные технологии для освобождения всех",
           "fr": "Technologie libre pour libérer tous",
-          "zh": "用自由的科技解放所有人"
+          "zh": "用自由的科技解放所有人",
+        "hi": "सबको मुक्त करने वाली खुली तकनीक"
         },
         "effects": {
           "tecnologia": 72

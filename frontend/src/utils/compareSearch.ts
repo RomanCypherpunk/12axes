@@ -13,7 +13,7 @@ const FOLDED: Record<string, string> = { ł: 'l', ø: 'o', đ: 'd', ı: 'i', æ:
 function normalize(text: string): string {
   return text
     .normalize('NFD')
-    .replace(/\p{M}/gu, '')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[łøđıæœß]/g, (letter) => FOLDED[letter])
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
