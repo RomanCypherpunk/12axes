@@ -2164,5 +2164,29 @@
     "name": "Ontario (Canadá)",
     "description": "La provincia más poblada de Canadá y su centro industrial y financiero, es multicultural, tiene sanidad pública y un fuerte sector automotor, y la gobiernan desde 2018 los conservadores progresistas de Doug Ford.",
     "category": "Provincia industrial federada"
+  },
+  {
+    "id": "china-ming",
+    "name": "China Ming",
+    "description": "Imperio han restaurado por Zhu Yuanzhang: autocracia imperial, burocracia confuciana de exámenes, la Gran Muralla, registro de hogares, prohibición marítima, base agraria y los viajes de Zheng He.",
+    "category": "Imperio dinástico confuciano"
+  },
+  {
+    "id": "japao-muromachi",
+    "name": "Japón Muromachi",
+    "description": "Shogunato Ashikaga en Kioto: poder central débil frente a señores provinciales, comercio con la China Ming, gremios, auge del zen y de la cultura Higashiyama, y guerra civil después de 1467.",
+    "category": "Shogunato feudal descentralizado"
+  },
+  {
+    "id": "japao-yamato",
+    "name": "Japón Yamato",
+    "description": "Antiguo reino que unificó el archipiélago: soberano sagrado, clanes aristocráticos, influencia china y coreana, adopción del budismo, la Constitución de los Diecisiete Artículos y las reformas centralizadoras Taika.",
+    "category": "Antigua monarquía centralizadora"
+  },
+  {
+    "id": "china-de-beiyang",
+    "name": "China de Beiyang",
+    "description": "Primera república china, dirigida por los militares de Beiyang: parlamento frágil, golpes de Estado, restauraciones fallidas, señores de la guerra, dependencia de préstamos extranjeros y el Movimiento del Cuatro de Mayo.",
+    "category": "República militarizada fragmentada"
   }
 ]

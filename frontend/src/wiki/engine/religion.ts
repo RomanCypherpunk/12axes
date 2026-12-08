@@ -54,11 +54,11 @@ export function religionAllows(religions: string[] | null | undefined, preferenc
 
 /**
  * Religião com que a wiki calcula o resultado de um perfil (a mesma do gabarito WikiParityFixtureTest.religionOf): as
- * religiões selecionáveis dele; sem nenhuma, "other" se ele tiver só "other"; senão nenhuma.
+ * religiões selecionáveis dele, mais "other" se ele tiver essa marca; sem nenhuma das duas, nenhuma.
  */
 export function profileReligion(religions: string[] | null | undefined): string | null {
   const list = religions ?? [];
-  const selectable = list.filter((religion) => SELECTABLE.includes(religion));
-  if (selectable.length > 0) return selectable.join(',');
-  return list.includes(OTHER) ? OTHER : null;
+  const preference = list.filter((religion) => SELECTABLE.includes(religion));
+  if (list.includes(OTHER)) preference.push(OTHER);
+  return preference.length > 0 ? preference.join(',') : null;
 }

@@ -2164,5 +2164,29 @@
     "name": "Ontario (Kanada)",
     "description": "Kanadas bevölkerungsreichste Provinz und sein Industrie- und Finanzzentrum: multikulturell, mit öffentlicher Krankenversorgung und starker Autoindustrie, seit 2018 von Doug Fords Progressiv-Konservativen regiert.",
     "category": "Industrielle Bundesprovinz"
+  },
+  {
+    "id": "china-ming",
+    "name": "China der Ming",
+    "description": "Von Zhu Yuanzhang wiederhergestelltes Han-Reich: kaiserliche Autokratie, konfuzianische Prüfungsbürokratie, die Große Mauer, Haushaltsregistrierung, Seeverbot, agrarische Basis und die Fahrten von Zheng He.",
+    "category": "Konfuzianisches dynastisches Kaiserreich"
+  },
+  {
+    "id": "japao-muromachi",
+    "name": "Japan der Muromachi-Zeit",
+    "description": "Ashikaga-Shogunat in Kyoto: schwache Zentralmacht gegenüber Provinzherren, Handel mit dem China der Ming, Gilden, Blüte des Zen und der Higashiyama-Kultur und Bürgerkrieg nach 1467.",
+    "category": "Dezentrales feudales Shogunat"
+  },
+  {
+    "id": "japao-yamato",
+    "name": "Japan der Yamato-Zeit",
+    "description": "Antikes Königreich, das den Archipel einte: sakraler Herrscher, Adelsclans, chinesischer und koreanischer Einfluss, Übernahme des Buddhismus, die Siebzehn-Artikel-Verfassung und die zentralisierenden Taika-Reformen.",
+    "category": "Antike zentralisierende Monarchie"
+  },
+  {
+    "id": "china-de-beiyang",
+    "name": "China der Beiyang-Regierung",
+    "description": "Erste chinesische Republik unter Führung der Beiyang-Militärs: schwaches Parlament, Staatsstreiche, gescheiterte Restaurationen, Herrschaft der Warlords, Abhängigkeit von ausländischen Krediten und die Bewegung des Vierten Mai.",
+    "category": "Zersplitterte militarisierte Republik"
   }
 ]

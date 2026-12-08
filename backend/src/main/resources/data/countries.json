@@ -5694,5 +5694,73 @@
     "period": "",
     "vector": null,
     "religions": []
+  },
+  {
+    "id": "china-ming",
+    "name": "China Dinastia Ming",
+    "category": "Império dinástico confuciano",
+    "description": "Império Han restaurado por Zhu Yuanzhang: autocracia imperial, burocracia de exames confucianos, Grande Muralha, registro das famílias, proibição marítima, agricultura como base e as viagens de Zheng He.",
+    "flagPath": "/countries/flags/china-ming.png",
+    "historical": true,
+    "period": "1368–1644",
+    "vector": null,
+    "flagKind": "historical-symbol",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Ming_Signet_Seal.jpg",
+    "flagNote": "Bandeira ilustrativa moderna com o caractere Ming (a dinastia não tinha bandeira nacional).",
+    "religions": [
+      "other"
+    ]
+  },
+  {
+    "id": "japao-muromachi",
+    "name": "Japão Muromachi",
+    "category": "Xogunato feudal descentralizado",
+    "description": "Xogunato dos Ashikaga em Quioto: poder central fraco diante dos senhores provinciais, comércio com a China Ming, guildas, florescimento do Zen e da cultura Higashiyama e a guerra civil após 1467.",
+    "flagPath": "/countries/flags/japao-muromachi.png",
+    "historical": true,
+    "period": "1336–1573",
+    "vector": null,
+    "flagKind": "historical-symbol",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Ashikaga_mon.svg",
+    "flagNote": "Brasão do clã Ashikaga.",
+    "religions": [
+      "buddhism",
+      "other"
+    ]
+  },
+  {
+    "id": "japao-yamato",
+    "name": "Japão Yamato",
+    "category": "Monarquia antiga em centralização",
+    "description": "Reino antigo que unificou o arquipélago: soberano sagrado, clãs aristocráticos, influência chinesa e coreana, adoção do Budismo, a Constituição de dezessete artigos e as reformas Taika centralizadoras.",
+    "flagPath": "/countries/flags/japao-yamato.png",
+    "historical": true,
+    "period": "c. 250–710",
+    "vector": null,
+    "flagKind": "historical-symbol",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Imperial_Seal_of_Japan.svg",
+    "flagNote": "Bandeira ilustrativa moderna com o crisântemo imperial, posterior à época.",
+    "religions": [
+      "other",
+      "buddhism"
+    ]
+  },
+  {
+    "id": "china-de-beiyang",
+    "name": "China de Beiyang",
+    "category": "República militarizada fragmentada",
+    "description": "Primeira república chinesa, dirigida por militares de Beiyang: parlamento frágil, golpes, restaurações fracassadas, senhores da guerra, dependência de empréstimos estrangeiros e o Movimento Quatro de Maio.",
+    "flagPath": "/countries/flags/china-de-beiyang.png",
+    "historical": true,
+    "period": "1912–1928",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_China_%281912%E2%80%931928%29.svg",
+    "flagNote": "Bandeira das cinco cores.",
+    "religions": []
   }
 ]
