@@ -196,7 +196,12 @@ class AxisAnalysisServiceTest {
                 .filter(personality -> ReligionFilter.allows(personality.religions(), null)).count());
         assertThat(ranking.countries()).isNotEmpty();
         for (List<RankingRow> rows : List.of(ranking.ideologies(), ranking.personalities(), ranking.countries(), ranking.parties())) {
-            assertThat(rows).extracting(RankingRow::compatibility).isSortedAccordingTo(Comparator.reverseOrder());
+            // Personalidades empatam na porcentagem exibida e desempatam pela categoria.
+            if (rows == ranking.personalities()) {
+                assertThat(rows).extracting(row -> Math.round(row.compatibility())).isSortedAccordingTo(Comparator.reverseOrder());
+            } else {
+                assertThat(rows).extracting(RankingRow::compatibility).isSortedAccordingTo(Comparator.reverseOrder());
+            }
             assertThat(rows).extracting(RankingRow::id).doesNotHaveDuplicates();
             assertThat(rows).allSatisfy(row -> assertThat(row.name()).isNotBlank());
         }

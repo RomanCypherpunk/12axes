@@ -144,14 +144,16 @@ public class DimensionMatcherService {
             return null;
         }
 
-        Comparator<Scored> byScore = Comparator.comparingDouble(Scored::score).reversed();
-        Comparator<Scored> byName = Comparator.comparing(scored -> scored.personality().name());
+        Comparator<Scored> order = PersonalityOrder.by(
+                Scored::score,
+                scored -> scored.personality().category(),
+                scored -> scored.personality().name());
 
         List<Scored> scored = personalities.stream()
                 .map(personality -> new Scored(
                         personality,
                         profileMatchScorer.compatibility(userVector, targetVectorFor(personality))))
-                .sorted(byScore.thenComparing(byName))
+                .sorted(order)
                 .toList();
 
         // O percentil compara a nota com as dos demais da mesma area de atuacao.

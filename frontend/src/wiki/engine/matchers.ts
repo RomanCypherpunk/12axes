@@ -46,14 +46,29 @@ const vectorOf = (vectors: Map<string, Vector>, id: string): Vector => {
 const byScoreThenName = <T extends CatalogItem>(a: Ranked<T>, b: Ranked<T>): number =>
   b.compatibility - a.compatibility || javaCompare(a.item.name, b.item.name);
 
+/** PersonalityOrder do backend: mesma porcentagem inteira empata e a categoria desempata. */
+const CATEGORY_PRIORITY = ['politico', 'teorico', 'filosofo', 'economista', 'religioso', 'intelectual', 'empresario', 'ativista'];
+const priorityOf = (category: string): number => {
+  const index = CATEGORY_PRIORITY.indexOf(category);
+  return index < 0 ? CATEGORY_PRIORITY.length : index;
+};
+
+export const byPersonalityOrder = <T extends CatalogItem & { category?: string }>(a: Ranked<T>, b: Ranked<T>): number =>
+  Math.round(round1(b.compatibility)) - Math.round(round1(a.compatibility)) ||
+  priorityOf(a.item.category ?? '') - priorityOf(b.item.category ?? '') ||
+  byScoreThenName(a, b);
+
 /** Ranking completo de um catálogo, como computeRanking de cada *MatcherService. */
-export function rankCatalog<T extends CatalogItem>(user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null): Ranked<T>[] {
+export function rankCatalog<T extends CatalogItem>(
+  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null,
+  order: (a: Ranked<T>, b: Ranked<T>) => number = byScoreThenName
+): Ranked<T>[] {
   const scores = items.map((item) => compatibility(user, vectorOf(vectors, item.id)));
   const ranks = percentiles(scores);
   return items
     .map((item, index) => ({ item, compatibility: scores[index], percentile: ranks[index] }))
     .filter((ranked) => religionAllows(ranked.item.religions, religion))
-    .sort(byScoreThenName);
+    .sort(order);
 }
 
 /** Os três mais distantes, do menos ao mais distante (findBottomMatches). */
@@ -98,7 +113,8 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
     if (pool.length === 0) continue;
     const scored = pool
       .map((item) => ({ item, compatibility: spec.weights ? weightedCompatibility(user, vectorOf(vectors, item.id), spec.weights) : compatibility(user, vectorOf(vectors, item.id), spec.axes), percentile: 0 }))
-      .sort(byScoreThenName);
+      // Só as dimensões de personalidade filtram por área de atuação.
+      .sort(spec.categories ? byPersonalityOrder : byScoreThenName);
     const all = scored.map((entry) => entry.compatibility);
     const best = scored[0];
     out.push({ dimension: spec.dimension, ranked: { item: best.item, compatibility: round1(best.compatibility), percentile: percentile(best.compatibility, all) } });

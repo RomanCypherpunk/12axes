@@ -10,7 +10,7 @@ import type {
   PersonalityMatch,
   QuizResult
 } from '../../types/quiz';
-import { axisDimensions, bottomOf, IDEOLOGY_TOP, PERSONALITY_TOP, COUNTRY_TOP, PARTY_TOP, personalityDimensions, rankCatalog, type Ranked } from './matchers.ts';
+import { axisDimensions, bottomOf, byPersonalityOrder, IDEOLOGY_TOP, PERSONALITY_TOP, COUNTRY_TOP, PARTY_TOP, personalityDimensions, rankCatalog, type Ranked } from './matchers.ts';
 import { rankOutliers, strongestTension, type AxisText } from './outliers.ts';
 import { normalizeReligion } from './religion.ts';
 import { round1, type Vector } from './score.ts';
@@ -244,7 +244,7 @@ export function computeResult(vector: Vector, rawReligion: string | null, catalo
   if (ideologies.length === 0) throw new Error('Nenhuma ideologia disponivel para matching');
   const matches = ideologies.slice(0, IDEOLOGY_TOP).map((ranked) => ideologyMatch(ranked, lang));
 
-  const people = rankCatalog(user, catalogs.personalities, vectors.personality, religion);
+  const people = rankCatalog(user, catalogs.personalities, vectors.personality, religion, byPersonalityOrder);
   const personalityMatches = people.slice(0, PERSONALITY_TOP).map((ranked) => personalityMatch(ranked, vectors.personality));
   const topPersonality = personalityMatches[0];
 

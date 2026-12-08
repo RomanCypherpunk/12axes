@@ -205,9 +205,10 @@ class DimensionMatcherServiceTest {
         var porCategoria = personalityMatcherService.findBestPerCategory(
                 perfilDeTeste(), QuizDataService.LANG_PT);
 
-        assertThat(porCategoria).isSortedAccordingTo(
-                java.util.Comparator.comparingDouble(
-                        (com.twelveaxes.model.PersonalityMatch match) -> match.compatibility()).reversed());
+        // Ordem pela porcentagem exibida; no empate vale a categoria (PersonalityOrderTest).
+        assertThat(porCategoria)
+                .extracting(match -> Math.round(match.compatibility()))
+                .isSortedAccordingTo(java.util.Comparator.reverseOrder());
     }
 
     @Test

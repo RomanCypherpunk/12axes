@@ -5,7 +5,6 @@ import com.twelveaxes.model.BookRecommendation;
 import com.twelveaxes.model.PersonalityMatch;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
-import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -44,7 +43,7 @@ public class BookRecommendationService {
                 .forEach(match -> candidates.putIfAbsent(match.personalityId(), match));
 
         return candidates.values().stream()
-                .sorted(Comparator.comparingDouble(PersonalityMatch::compatibility).reversed())
+                .sorted(PersonalityOrder.by(PersonalityMatch::compatibility, PersonalityMatch::category, PersonalityMatch::name))
                 .limit(MAX_BOOKS)
                 .map(match -> toRecommendation(match, books.get(match.personalityId()), normalizedLang))
                 .toList();

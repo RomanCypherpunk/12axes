@@ -51,7 +51,7 @@ class PremiumReportServiceTest {
                 dataService.getPersonalities("pt").stream().map(personality -> personality.category())
                         .filter(category -> category != null).collect(Collectors.toSet()));
         assertThat(report.personalitiesByArea())
-                .extracting(PersonalityMatch::compatibility)
+                .extracting(match -> Math.round(match.compatibility()))
                 .isSortedAccordingTo(Comparator.reverseOrder());
     }
 
