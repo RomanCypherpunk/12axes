@@ -1025,32 +1025,32 @@ const en: ExampleResult[] = [
 const es: ExampleResult[] = [
   {
     ideology: {
-      ideologyId: 'socialismo-marxista',
-      name: 'Socialismo marxista',
+      ideologyId: 'marxismo-leninismo',
+      name: 'Marxismo-leninismo',
       category: 'Izquierda radical',
-      description: 'Doctrina original de Marx, que analiza la historia como lucha de clases y predice la superación del capitalismo mediante la revolución proletaria, con abolición de la propiedad privada de los medios de producción y fuerte crítica...',
-      longDescription: 'Doctrina original de Marx, que analiza la historia como lucha de clases y predice la superación del capitalismo mediante la revolución proletaria, con abolición de la propiedad privada de los medios de producción y fuerte crítica de la religión. La compatibilidad indica cuán cerca están tus respuestas de este perfil.',
-      phrase: 'Quiero la revolución proletaria, que abola la propiedad privada de los medios de producción y supere la religión como opio del pueblo.',
-      compatibility: 99
+      description: 'Rama revolucionaria del marxismo que defiende la toma del poder por un partido de vanguardia y la dictadura del proletariado, con economía planificada y colectivización; fue el fundamento de los regímenes comunistas del siglo XX.',
+      longDescription: 'Rama revolucionaria del marxismo que defiende la toma del poder por un partido de vanguardia y la dictadura del proletariado, con economía planificada y colectivización; fue el fundamento de los regímenes comunistas del siglo XX.',
+      phrase: 'Quiero una sociedad gobernada por un partido de vanguardia, con dictadura del proletariado y una economía planificada y colectivizada.',
+      compatibility: 98
     },
     country: {
-      countryId: 'berlim',
-      name: 'Berlín (Alemania)',
-      category: 'Ciudad-estado metropolitana y progresista',
-      description: 'Capital de Alemania y ciudad-estado, Berlín eligió en 2026 por primera vez a Die Linke como primera fuerza. Destaca por una política de alquileres intervencionista (referéndum de 2021 para expropiar a grandes arrendadores), cultura bohemia e inmigración diversa.',
-      flagPath: '/countries/flags/berlim.png',
-      historical: false,
-      period: '',
-      compatibility: 87
+      countryId: 'uniao-sovietica-urss',
+      name: 'Unión Soviética (URSS)',
+      category: 'Socialismo planificado de partido único',
+      description: 'Primer Estado socialista del mundo, la URSS fue una federación de partido único con economía planificada y poder centralizado, que se convirtió en superpotencia global y polo del comunismo durante la Guerra Fría.',
+      flagPath: '/countries/flags/uniao-sovietica-urss.png',
+      historical: true,
+      period: '1922–1991',
+      compatibility: 98
     },
     personality: {
-      personalityId: 'karl-marx',
-      name: 'Karl Marx',
-      role: 'Padre del marxismo',
-      category: 'economista',
-      lifespan: '1818–1883',
-      description: 'Filósofo y economista alemán, Marx creó el materialismo histórico y la crítica del capitalismo, analizando la lucha de clases y la explotación del trabajo, y se convirtió en la mayor referencia del socialismo y el comunismo.',
-      imagePath: '/personalities/portraits/karl-marx.jpg',
+      personalityId: 'che-guevara',
+      name: 'Che Guevara',
+      role: 'Ícono de la Revolución cubana',
+      category: 'ativista',
+      lifespan: '1928–1967',
+      description: 'Revolucionario argentino que lideró la guerrilla junto a Fidel Castro en Cuba, defendiendo la lucha armada y el internacionalismo revolucionario. Ministro cubano, murió intentando exportar la revolución a Bolivia y se convirtió en ícono global de la izquierda radical.',
+      imagePath: '/personalities/portraits/che-guevara.jpg',
       compatibility: 98
     },
     axes: [
@@ -1059,81 +1059,18 @@ const es: ExampleResult[] = [
         label: 'Representación',
         leftPole: 'Democracia',
         rightPole: 'Autocracia',
-        leftPercent: 51,
-        rightPercent: 49,
-        dominantPole: 'Democracia',
-        intensity: 'Equilibrado'
+        leftPercent: 16,
+        rightPercent: 84,
+        dominantPole: 'Autocracia',
+        intensity: 'Fuerte'
       },
       {
         axisId: 'economia',
         label: 'Economía',
         leftPole: 'Público',
         rightPole: 'Privado',
-        leftPercent: 85,
-        rightPercent: 15,
-        dominantPole: 'Público',
-        intensity: 'Fuerte'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
-        leftPercent: 77,
-        rightPercent: 23,
-        dominantPole: 'Progresista',
-        intensity: 'Fuerte'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'populismo-de-esquerda',
-      name: 'Populismo de izquierda',
-      category: 'Izquierda',
-      description: 'Corriente que moviliza al pueblo contra las élites económicas, y defiende la redistribución, el control público, la soberanía nacional, la democracia plebiscitaria y una amplia política social, con un lenguaje popular y...',
-      longDescription: 'Corriente que moviliza al pueblo contra las élites económicas, y defiende la redistribución, el control público, la soberanía nacional, la democracia plebiscitaria y una amplia política social, con un lenguaje popular y antisistema. La compatibilidad indica cuán cerca están tus respuestas de este perfil.',
-      phrase: 'Quiero al pueblo movilizado contra las élites económicas, con plebiscitos populares y un Estado que redistribuya la riqueza hacia los de abajo.',
-      compatibility: 98
-    },
-    country: {
-      countryId: 'pais-de-gales',
-      name: 'Gales (Reino Unido)',
-      category: 'Nación constituyente laborista y nacionalista',
-      description: 'País constituyente del Reino Unido con parlamento propio (Senedd), Gales combina el bilingüismo oficial galés-inglés, una tradición obrera y sindical posindustrial, salud pública universal y un gobierno nacionalista del Plaid Cymru desde 2026.',
-      flagPath: '/countries/flags/pais-de-gales.png',
-      historical: false,
-      period: '',
-      compatibility: 90
-    },
-    personality: {
-      personalityId: 'lula-da-silva',
-      name: 'Lula da Silva',
-      role: 'Presidente de Brasil',
-      category: 'politico',
-      lifespan: '1945–',
-      description: 'Estadista brasileño, Lula pasó del activismo sindical a la presidencia de Brasil, liderando la izquierda con programas sociales, políticas contra la pobreza y un proyecto de desarrollo con fuerte presencia del Estado.',
-      imagePath: '/personalities/portraits/lula-da-silva.jpg',
-      compatibility: 97
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Representación',
-        leftPole: 'Democracia',
-        rightPole: 'Autocracia',
-        leftPercent: 66,
-        rightPercent: 34,
-        dominantPole: 'Democracia',
-        intensity: 'Inclinado'
-      },
-      {
-        axisId: 'economia',
-        label: 'Economía',
-        leftPole: 'Público',
-        rightPole: 'Privado',
-        leftPercent: 93,
-        rightPercent: 7,
+        leftPercent: 92,
+        rightPercent: 8,
         dominantPole: 'Público',
         intensity: 'Muy fuerte'
       },
@@ -1142,42 +1079,42 @@ const es: ExampleResult[] = [
         label: 'Moral',
         leftPole: 'Progresista',
         rightPole: 'Tradicionalista',
-        leftPercent: 75,
-        rightPercent: 25,
+        leftPercent: 50,
+        rightPercent: 50,
         dominantPole: 'Progresista',
-        intensity: 'Fuerte'
+        intensity: 'Equilibrado'
       }
     ]
   },
   {
     ideology: {
-      ideologyId: 'terceira-via',
-      name: 'Tercera vía',
-      category: 'Centro',
-      description: 'Renovación de la centroizquierda en los años 90 bajo Blair, Clinton y Giddens, que acepta los mercados globalizados y la disciplina fiscal, cambia la asistencia social por la activación laboral, es dura con el crimen y respalda...',
-      longDescription: 'Renovación de la centroizquierda en los años 90 bajo Blair, Clinton y Giddens, que acepta los mercados globalizados y la disciplina fiscal, cambia la asistencia social por la activación laboral, es dura con el crimen y respalda las intervenciones liberales. La compatibilidad indica cuán cerca están tus respuestas de este perfil.',
-      phrase: 'Quiero un mercado globalizado con un Estado que invierta en educación, cambie la asistencia por el trabajo y sea duro con el crimen y sus causas.',
+      ideologyId: 'social-democracia',
+      name: 'Socialdemocracia',
+      category: 'Izquierda',
+      description: 'Corriente que busca conciliar capitalismo y justicia social mediante la democracia, y defiende mercados regulados, un Estado de bienestar fuerte, derechos laborales y redistribución para reducir las desigualdades sociales.',
+      longDescription: 'Corriente que busca conciliar capitalismo y justicia social mediante la democracia, y defiende mercados regulados, un Estado de bienestar fuerte, derechos laborales y redistribución para reducir las desigualdades sociales.',
+      phrase: 'Quiero una sociedad de mercados regulados y un Estado de bienestar fuerte, con derechos laborales y redistribución por medios democráticos.',
       compatibility: 98
     },
     country: {
-      countryId: 'inglaterra',
-      name: 'Inglaterra (Reino Unido)',
-      category: 'País constituyente liberal y conservador',
-      description: 'El mayor país constitutivo del Reino Unido, Inglaterra se rige directamente desde Westminster sin parlamento propio, con Iglesia de Inglaterra oficial, servicio público de salud (NHS), centro financiero en Londres, mayoría pro-Brexit y un voto populista en ascenso.',
-      flagPath: '/countries/flags/inglaterra.png',
+      countryId: 'londres',
+      name: 'Londres (Reino Unido)',
+      category: 'Región cosmopolita y laborista',
+      description: 'Capital británica y mayor centro financiero de Europa, Londres es cosmopolita y votó contra el Brexit. Gobernada desde 2016 por el laborista Sadiq Khan, tiene una zona de ultra bajas emisiones (ULEZ) en toda la ciudad y objetivos de vivienda asequible.',
+      flagPath: '/countries/flags/londres.png',
       historical: false,
       period: '',
-      compatibility: 96
+      compatibility: 97
     },
     personality: {
-      personalityId: 'macron',
-      name: 'Emmanuel Macron',
-      role: 'Presidente de Francia',
+      personalityId: 'pedro-sanchez',
+      name: 'Pedro Sánchez',
+      role: 'Presidente del Gobierno',
       category: 'politico',
-      lifespan: '1977–',
-      description: 'Estadista francés, Macron llegó a la presidencia de Francia como reformista centrista y liberal, defendiendo los mercados, la integración europea y las reformas económicas, y buscando superar la división tradicional entre izquierda y derecha.',
-      imagePath: '/personalities/portraits/macron.jpg',
-      compatibility: 97
+      lifespan: '1972–',
+      description: 'Líder del PSOE y presidente del Gobierno desde 2018, Sánchez gobierna en coalición con la izquierda y apoyo independentista; impulsa aborto, eutanasia, regularización de migrantes y un tope del 2% a los alquileres, y rechaza el objetivo OTAN de gasto militar del 5% del PIB.',
+      imagePath: '/personalities/portraits/pedro-sanchez.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -1195,72 +1132,9 @@ const es: ExampleResult[] = [
         label: 'Economía',
         leftPole: 'Público',
         rightPole: 'Privado',
-        leftPercent: 53,
-        rightPercent: 47,
+        leftPercent: 66,
+        rightPercent: 34,
         dominantPole: 'Público',
-        intensity: 'Equilibrado'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
-        leftPercent: 76,
-        rightPercent: 24,
-        dominantPole: 'Progresista',
-        intensity: 'Fuerte'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'populismo-de-direita',
-      name: 'Populismo de derecha',
-      category: 'Derecha',
-      description: 'Corriente que moviliza al pueblo contra las élites políticas y culturales, y combina nacionalismo, restricción de la inmigración, valores tradicionales, religión pública, seguridad fuerte y pragmatismo económico antisistema en...',
-      longDescription: 'Corriente que moviliza al pueblo contra las élites políticas y culturales, y combina nacionalismo, restricción de la inmigración, valores tradicionales, religión pública, seguridad fuerte y pragmatismo económico antisistema en torno a líderes personalistas. La compatibilidad indica cuán cerca están tus respuestas de este perfil.',
-      phrase: 'Quiero un pueblo unido contra élites distantes de él, con fronteras controladas, valores tradicionales y un líder que restablezca el orden.',
-      compatibility: 99
-    },
-    country: {
-      countryId: 'polonia',
-      name: 'Polonia',
-      category: 'República nacionalcatólica',
-      description: 'República parlamentaria de Europa del Este, Polonia combina democracia, una fuerte identidad católica y nacionalista y una economía de mercado en crecimiento, con una política marcada por tensiones entre conservadurismo y liberalismo.',
-      flagPath: '/countries/flags/polonia.png',
-      historical: false,
-      period: '',
-      compatibility: 91
-    },
-    personality: {
-      personalityId: 'donald-trump',
-      name: 'Donald Trump',
-      role: '47.º presidente de EE.UU.',
-      category: 'politico',
-      lifespan: '1946–',
-      description: 'Empresario y presidente estadounidense, Trump lidera el populismo nacionalista del movimiento MAGA, con proteccionismo arancelario, política migratoria restrictiva y retórica antiestablishment que redefinió la derecha.',
-      imagePath: '/personalities/portraits/donald-trump.jpg',
-      compatibility: 97
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Representación',
-        leftPole: 'Democracia',
-        rightPole: 'Autocracia',
-        leftPercent: 49,
-        rightPercent: 51,
-        dominantPole: 'Autocracia',
-        intensity: 'Equilibrado'
-      },
-      {
-        axisId: 'economia',
-        label: 'Economía',
-        leftPole: 'Público',
-        rightPole: 'Privado',
-        leftPercent: 35,
-        rightPercent: 65,
-        dominantPole: 'Privado',
         intensity: 'Inclinado'
       },
       {
@@ -1268,41 +1142,167 @@ const es: ExampleResult[] = [
         label: 'Moral',
         leftPole: 'Progresista',
         rightPole: 'Tradicionalista',
-        leftPercent: 8,
-        rightPercent: 92,
-        dominantPole: 'Tradicionalista',
-        intensity: 'Muy fuerte'
+        leftPercent: 84,
+        rightPercent: 16,
+        dominantPole: 'Progresista',
+        intensity: 'Fuerte'
       }
     ]
   },
   {
     ideology: {
-      ideologyId: 'neoliberalismo-autoritario',
-      name: 'Neoliberalismo autoritario',
-      category: 'Extrema derecha',
-      description: 'Régimen que introduce políticas de libre mercado radicales bajo una dictadura militar, con privatizaciones, apertura comercial y economistas de la Escuela de Chicago, y restringe sindicatos, partidos y opositores en nombre del...',
-      longDescription: 'Régimen que introduce políticas de libre mercado radicales bajo una dictadura militar, con privatizaciones, apertura comercial y economistas de la Escuela de Chicago, y restringe sindicatos, partidos y opositores en nombre del orden y el anticomunismo. La compatibilidad indica cuán cerca están tus respuestas de este perfil.',
-      phrase: 'Quiero mercados abiertos, privatizaciones y disciplina fiscal bajo un gobierno fuerte, con orden político y restricciones a la oposición.',
-      compatibility: 99
+      ideologyId: 'centrismo-social',
+      name: 'Centrismo social',
+      category: 'Centro',
+      description: 'Rama centrista que acepta la economía de mercado pero prioriza la protección social, los servicios públicos, las reformas graduales y el consenso institucional para reducir la desigualdad sin ruptura política ni polarización permanente.',
+      longDescription: 'Rama centrista que acepta la economía de mercado pero prioriza la protección social, los servicios públicos, las reformas graduales y el consenso institucional para reducir la desigualdad sin ruptura política ni polarización permanente.',
+      phrase: 'Quiero un mercado equilibrado por una fuerte protección social, con reformas graduales y consenso institucional que reduzcan la desigualdad.',
+      compatibility: 98
     },
     country: {
-      countryId: 'bahrein',
-      name: 'Baréin',
-      category: 'Monarquía suní del Golfo',
-      description: 'Monarquía del golfo Pérsico gobernada por la dinastía suní Al Jalifa sobre una mayoría chií, Baréin combina un centro financiero liberalizado, un parlamento de poderes limitados, represión de la oposición desde 2011 y alineamiento con Arabia Saudita y EE. UU.',
-      flagPath: '/countries/flags/bahrein.gif',
+      countryId: 'guiana',
+      name: 'Guyana',
+      category: 'República presidencialista petrolera en ascenso',
+      description: 'República presidencialista sudamericana de habla inglesa, Guyana vive desde 2019 un auge petrolero marino, con uno de los mayores crecimientos del mundo, una política dividida entre indoguyaneses y afroguyaneses y una disputa por el Esequibo con Venezuela.',
+      flagPath: '/countries/flags/guiana.png',
       historical: false,
       period: '',
-      compatibility: 91
+      compatibility: 99
     },
     personality: {
-      personalityId: 'augusto-pinochet',
-      name: 'Augusto Pinochet',
-      role: 'Dictador de Chile',
+      personalityId: 'adolfo-suarez',
+      name: 'Adolfo Suárez',
+      role: 'Arquitecto de la Transición',
       category: 'politico',
-      lifespan: '1915–2006',
-      description: 'General y dictador chileno, Pinochet derrocó a Allende e instauró un régimen militar anticomunista, combinando represión política, conservadurismo autoritario y reformas neoliberales.',
-      imagePath: '/personalities/portraits/augusto-pinochet.jpg',
+      lifespan: '1932–2014',
+      description: 'Exministro del Movimiento franquista que fue presidente del Gobierno de España (1976–1981) durante la Transición: impulsó la Ley para la Reforma Política, legalizó el Partido Comunista, firmó los Pactos de la Moncloa y siguió sentado durante el intento de golpe de 1981.',
+      imagePath: '/personalities/portraits/adolfo-suarez.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Representación',
+        leftPole: 'Democracia',
+        rightPole: 'Autocracia',
+        leftPercent: 74,
+        rightPercent: 26,
+        dominantPole: 'Democracia',
+        intensity: 'Fuerte'
+      },
+      {
+        axisId: 'economia',
+        label: 'Economía',
+        leftPole: 'Público',
+        rightPole: 'Privado',
+        leftPercent: 59,
+        rightPercent: 41,
+        dominantPole: 'Público',
+        intensity: 'Inclinado'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progresista',
+        rightPole: 'Tradicionalista',
+        leftPercent: 26,
+        rightPercent: 74,
+        dominantPole: 'Tradicionalista',
+        intensity: 'Fuerte'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'conservadorismo-pragmatico',
+      name: 'Conservadurismo pragmático',
+      category: 'Derecha',
+      description: 'Conservadurismo que protege instituciones, familia y orden sin rigidez doctrinal: admite reformas graduales y concesiones para conservar lo esencial, en la línea de Burke y Disraeli, en lugar de restaurar un pasado idealizado.',
+      longDescription: 'Conservadurismo que protege instituciones, familia y orden sin rigidez doctrinal: admite reformas graduales y concesiones para conservar lo esencial, en la línea de Burke y Disraeli, en lugar de restaurar un pasado idealizado.',
+      phrase: 'Quiero conservar la familia, la fe cívica y las instituciones mediante reformas graduales, con parlamento, orden y un mercado atemperado por el deber de una sola nación.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'lituania',
+      name: 'Lituania',
+      category: 'República semipresidencialista atlantista',
+      description: 'República semipresidencialista báltica, Lituania salió de la URSS en 1990 y pertenece a la UE, el euro y la OTAN, con fuerte hostilidad hacia Rusia, alto gasto militar, apoyo a Ucrania, una economía abierta y una sociedad de mayoría católica en proceso de secularización.',
+      flagPath: '/countries/flags/lituania.png',
+      historical: false,
+      period: '',
+      compatibility: 97
+    },
+    personality: {
+      personalityId: 'alberto-nunez-feijoo',
+      name: 'Alberto Núñez Feijóo',
+      role: 'Presidente del PP',
+      category: 'politico',
+      lifespan: '1961–',
+      description: 'Líder del PP desde 2022 y presidente de la Xunta de Galicia (2009–2022). Candidato a la presidencia, propone eximir del IRPF al salario mínimo, auditar el gasto, inmigración con cupos y expulsiones, revisar la eutanasia y votar contra la ley trans, pero mantiene el aborto.',
+      imagePath: '/personalities/portraits/alberto-nunez-feijoo.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Representación',
+        leftPole: 'Democracia',
+        rightPole: 'Autocracia',
+        leftPercent: 84,
+        rightPercent: 16,
+        dominantPole: 'Democracia',
+        intensity: 'Fuerte'
+      },
+      {
+        axisId: 'economia',
+        label: 'Economía',
+        leftPole: 'Público',
+        rightPole: 'Privado',
+        leftPercent: 48,
+        rightPercent: 52,
+        dominantPole: 'Privado',
+        intensity: 'Equilibrado'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progresista',
+        rightPole: 'Tradicionalista',
+        leftPercent: 43,
+        rightPercent: 57,
+        dominantPole: 'Tradicionalista',
+        intensity: 'Equilibrado'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'nacionalismo-franquista',
+      name: 'Nacionalismo Franquista',
+      category: 'Extrema derecha',
+      description: 'Doctrina de Francisco Franco en España (1939–1975): nacionalcatolicismo, Estado unitario bajo el Caudillo, partido único (FET y de las JONS), Ejército e Iglesia como pilares, anticomunismo, autarquía inicial y después tecnocracia del Opus Dei.',
+      longDescription: 'Doctrina de Francisco Franco en España (1939–1975): nacionalcatolicismo, Estado unitario bajo el Caudillo, partido único (FET y de las JONS), Ejército e Iglesia como pilares, anticomunismo, autarquía inicial y después tecnocracia del Opus Dei.',
+      phrase: 'Quiero una España una y católica bajo el Caudillo, con Ejército e Iglesia como pilares, partido único, sindicato vertical y fin de los nacionalismos regionales.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'espanha-franquista',
+      name: 'España franquista',
+      category: 'Dictadura nacionalcatólica',
+      description: 'Nacida de la Guerra Civil, la España de Franco fue un régimen autoritario, católico y corporativista que unió nacionalismo y represión política, y duró hasta la transición democrática tras la muerte del dictador.',
+      flagPath: '/countries/flags/espanha-franquista.png',
+      historical: true,
+      period: '1939–1975',
+      compatibility: 98
+    },
+    personality: {
+      personalityId: 'francisco-franco',
+      name: 'Francisco Franco',
+      role: 'Caudillo de España',
+      category: 'politico',
+      lifespan: '1892–1975',
+      description: 'General y dictador español, Franco ganó la Guerra Civil y gobernó durante décadas un régimen nacionalista, católico y autoritario, reprimiendo a los opositores y preservando un orden corporativista hasta su muerte.',
+      imagePath: '/personalities/portraits/francisco-franco.jpg',
       compatibility: 98
     },
     axes: [
@@ -1321,18 +1321,18 @@ const es: ExampleResult[] = [
         label: 'Economía',
         leftPole: 'Público',
         rightPole: 'Privado',
-        leftPercent: 17,
-        rightPercent: 83,
+        leftPercent: 41,
+        rightPercent: 59,
         dominantPole: 'Privado',
-        intensity: 'Fuerte'
+        intensity: 'Inclinado'
       },
       {
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
         rightPole: 'Tradicionalista',
-        leftPercent: 10,
-        rightPercent: 90,
+        leftPercent: 2,
+        rightPercent: 98,
         dominantPole: 'Tradicionalista',
         intensity: 'Muy fuerte'
       }
@@ -1340,33 +1340,33 @@ const es: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'fascismo',
-      name: 'Fascismo',
+      ideologyId: 'falangismo',
+      name: 'Falangismo',
       category: 'Tercera posición',
-      description: 'Doctrina ultranacionalista de renacimiento nacional que rechaza el liberalismo y el marxismo, exalta el Estado totalitario y un jefe único, ve la acción violenta como regeneración y trata la nación como religión secular, con...',
-      longDescription: 'Doctrina ultranacionalista de renacimiento nacional que rechaza el liberalismo y el marxismo, exalta el Estado totalitario y un jefe único, ve la acción violenta como regeneración y trata la nación como religión secular, con variantes más allá del régimen italiano. La compatibilidad indica cuán cerca están tus respuestas de este perfil.',
-      phrase: 'Quiero una nación exaltada bajo un Estado fuerte y un líder único, con militarismo, movilización de masas y corporaciones al servicio de la patria.',
+      description: 'Nacionalismo autoritario español de inspiración católica y sindicalista, creado por José Antonio Primo de Rivera sobre el corporativismo de la dictadura de su padre, Miguel; defiende un Estado corporativo, la unidad nacional y la jerarquía, y fue pilar del franquismo.',
+      longDescription: 'Nacionalismo autoritario español de inspiración católica y sindicalista, creado por José Antonio Primo de Rivera sobre el corporativismo de la dictadura de su padre, Miguel; defiende un Estado corporativo, la unidad nacional y la jerarquía, y fue pilar del franquismo.',
+      phrase: 'Quiero un Estado católico y corporativo, unido bajo un jefe autoritario, con sindicatos verticales que organicen el trabajo y comercio protegido.',
       compatibility: 98
     },
     country: {
-      countryId: 'russia',
-      name: 'Rusia',
-      category: 'Autoritarismo estatista y rentista',
-      description: 'República presidencialista euroasiática, Rusia concentra el poder en un régimen autoritario y nacionalista, con una economía dependiente de los recursos naturales, un fuerte aparato militar y una política exterior de confrontación con Occidente.',
-      flagPath: '/countries/flags/russia.gif',
-      historical: false,
-      period: '',
-      compatibility: 93
+      countryId: 'reino-da-romenia',
+      name: 'Reino de Rumania',
+      category: 'Monarquía agraria nacionalista',
+      description: 'Monarquía Hohenzollern-Sigmaringen: país agrario y ortodoxo, liberalismo oligárquico, la unificación de la Gran Rumania de 1918, proteccionismo industrial, antisemitismo, reforma agraria y deriva autoritaria en los años 1930.',
+      flagPath: '/countries/flags/reino-da-romenia.png',
+      historical: true,
+      period: '1881–1947',
+      compatibility: 99
     },
     personality: {
-      personalityId: 'mussolini',
-      name: 'Benito Mussolini',
-      role: 'Fundador del fascismo',
+      personalityId: 'jose-antonio-primo-de-rivera',
+      name: 'José Antonio Primo de Rivera',
+      role: 'Fundador de la Falange',
       category: 'politico',
-      lifespan: '1883–1945',
-      description: 'Creador del fascismo, Mussolini gobernó Italia con una dictadura totalitaria basada en el culto al líder y un Estado corporativista. Ateo y anticlerical de joven, hizo de la Iglesia un aliado político en los Pactos de Letrán (1929), por conveniencia más que por fe.',
-      imagePath: '/personalities/portraits/mussolini.jpg',
-      compatibility: 96
+      lifespan: '1903–1936',
+      description: 'Fundador de la Falange Española, Primo de Rivera creó el sindicalismo nacional, defendiendo un Estado corporativista, nacionalista y católico contra el liberalismo y el marxismo, y se convirtió en mártir de la derecha franquista.',
+      imagePath: '/personalities/portraits/jose-antonio-primo-de-rivera.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -1374,62 +1374,62 @@ const es: ExampleResult[] = [
         label: 'Representación',
         leftPole: 'Democracia',
         rightPole: 'Autocracia',
-        leftPercent: 2,
-        rightPercent: 98,
+        leftPercent: 21,
+        rightPercent: 79,
         dominantPole: 'Autocracia',
-        intensity: 'Muy fuerte'
+        intensity: 'Fuerte'
       },
       {
         axisId: 'economia',
         label: 'Economía',
         leftPole: 'Público',
         rightPole: 'Privado',
-        leftPercent: 80,
-        rightPercent: 20,
-        dominantPole: 'Público',
-        intensity: 'Fuerte'
+        leftPercent: 42,
+        rightPercent: 58,
+        dominantPole: 'Privado',
+        intensity: 'Inclinado'
       },
       {
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
         rightPole: 'Tradicionalista',
-        leftPercent: 10,
-        rightPercent: 90,
+        leftPercent: 15,
+        rightPercent: 85,
         dominantPole: 'Tradicionalista',
-        intensity: 'Muy fuerte'
+        intensity: 'Fuerte'
       }
     ]
   },
   {
     ideology: {
-      ideologyId: 'anarcocapitalismo',
-      name: 'Anarcocapitalismo',
+      ideologyId: 'conservadorismo-libertario',
+      name: 'Conservadurismo libertario',
       category: 'Libertario',
-      description: 'Corriente que propone abolir el Estado y organizar toda la sociedad mediante contratos y mercados libres, con seguridad, justicia y servicios prestados por empresas privadas en competencia, bajo derechos de propiedad absolutos.',
-      longDescription: 'Corriente que propone abolir el Estado y organizar toda la sociedad mediante contratos y mercados libres, con seguridad, justicia y servicios prestados por empresas privadas en competencia, bajo derechos de propiedad absolutos. La compatibilidad indica cuán cerca están tus respuestas de este perfil.',
-      phrase: 'Quiero abolir el Estado y organizar todo mediante contratos y mercados libres, con seguridad y justicia vendidas por empresas privadas.',
-      compatibility: 99
+      description: 'Síntesis que une mercados libres y Estado mínimo con la defensa de la tradición, la familia y el orden, y valora la libertad individual y la responsabilidad personal junto con la preservación de las costumbres y las instituciones.',
+      longDescription: 'Síntesis que une mercados libres y Estado mínimo con la defensa de la tradición, la familia y el orden, y valora la libertad individual y la responsabilidad personal junto con la preservación de las costumbres y las instituciones.',
+      phrase: 'Quiero libertad económica y un Estado mínimo junto con la tradición, la familia y las costumbres que sostienen el orden social.',
+      compatibility: 98
     },
     country: {
-      countryId: 'eua-new-hampshire',
-      name: 'Nuevo Hampshire (Estados Unidos)',
-      category: 'Región libertaria y fiscal',
-      description: 'Pequeño estado del noreste de Estados Unidos, Nuevo Hampshire es conocido por su fuerte cultura libertaria, los impuestos bajos, la ausencia de impuesto estatal sobre la renta y un lema que exalta la libertad por encima de todo.',
-      flagPath: '/countries/flags/eua-new-hampshire.png',
+      countryId: 'suica-zug',
+      name: 'Zug (Suiza)',
+      category: 'Región criptofiscal',
+      description: 'Cantón más pequeño de Suiza y una de las jurisdicciones con menos impuestos del mundo, Zug atrae holdings y fundaciones con baja tributación, alberga el Crypto Valley en torno a Ethereum y acepta pagos de impuestos en bitcoin, bajo democracia directa cantonal.',
+      flagPath: '/countries/flags/suica-zug.png',
       historical: false,
       period: '',
-      compatibility: 87
+      compatibility: 92
     },
     personality: {
-      personalityId: 'rothbard',
-      name: 'Murray Rothbard',
-      role: 'Padre del anarcocapitalismo',
+      personalityId: 'javier-milei',
+      name: 'Javier Milei',
+      role: 'Presidente de Argentina',
       category: 'economista',
-      lifespan: '1926–1995',
-      description: 'Economista estadounidense, Rothbard fue el principal formulador del anarcocapitalismo, defendiendo la abolición del Estado, la propiedad privada absoluta y la provisión de seguridad y justicia por el libre mercado.',
-      imagePath: '/personalities/portraits/rothbard.jpg',
-      compatibility: 97
+      lifespan: '1970–',
+      description: 'Estadista y economista argentino, Milei defiende el anarcocapitalismo y el liberalismo radical, proponiendo recortar drásticamente el Estado, dolarizar la economía y combatir la inflación, y llegó a la presidencia de Argentina.',
+      imagePath: '/personalities/portraits/javier-milei.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -1437,18 +1437,18 @@ const es: ExampleResult[] = [
         label: 'Representación',
         leftPole: 'Democracia',
         rightPole: 'Autocracia',
-        leftPercent: 87,
-        rightPercent: 13,
+        leftPercent: 65,
+        rightPercent: 35,
         dominantPole: 'Democracia',
-        intensity: 'Fuerte'
+        intensity: 'Inclinado'
       },
       {
         axisId: 'economia',
         label: 'Economía',
         leftPole: 'Público',
         rightPole: 'Privado',
-        leftPercent: 2,
-        rightPercent: 98,
+        leftPercent: 9,
+        rightPercent: 91,
         dominantPole: 'Privado',
         intensity: 'Muy fuerte'
       },
@@ -1457,42 +1457,42 @@ const es: ExampleResult[] = [
         label: 'Moral',
         leftPole: 'Progresista',
         rightPole: 'Tradicionalista',
-        leftPercent: 65,
-        rightPercent: 35,
-        dominantPole: 'Progresista',
+        leftPercent: 31,
+        rightPercent: 69,
+        dominantPole: 'Tradicionalista',
         intensity: 'Inclinado'
       }
     ]
   },
   {
     ideology: {
-      ideologyId: 'anarquismo',
-      name: 'Anarquismo',
+      ideologyId: 'anarcossindicalismo',
+      name: 'Anarcosindicalismo',
       category: 'Anarquista',
-      description: 'Filosofía que rechaza el Estado y toda autoridad coercitiva, y defiende la organización libre de la sociedad mediante asociaciones voluntarias, cooperación y autogestión, con la libertad y la igualdad como valores centrales.',
-      longDescription: 'Filosofía que rechaza el Estado y toda autoridad coercitiva, y defiende la organización libre de la sociedad mediante asociaciones voluntarias, cooperación y autogestión, con la libertad y la igualdad como valores centrales. La compatibilidad indica cuán cerca están tus respuestas de este perfil.',
-      phrase: 'Quiero una sociedad sin Estado, organizada por asociaciones voluntarias y ayuda mutua, donde libertad e igualdad sustituyan toda autoridad coercitiva.',
-      compatibility: 95
+      description: 'Corriente que ve en los sindicatos revolucionarios la base para derrocar el capitalismo mediante la acción directa y la huelga general, y organiza la producción por los propios trabajadores en una sociedad libre y sin Estado.',
+      longDescription: 'Corriente que ve en los sindicatos revolucionarios la base para derrocar el capitalismo mediante la acción directa y la huelga general, y organiza la producción por los propios trabajadores en una sociedad libre y sin Estado.',
+      phrase: 'Quiero sindicatos revolucionarios que derroquen el capitalismo mediante la acción directa y la huelga general, con los trabajadores controlando la producción, sin Estado.',
+      compatibility: 98
     },
     country: {
-      countryId: 'eua-oregon',
-      name: 'Oregón (Estados Unidos)',
-      category: 'Región ecologista y progresista',
-      description: 'Estado de la costa oeste, Oregón combina voto por correo, iniciativas ciudadanas, ecologismo y una de las poblaciones menos religiosas del país, con leyes liberales sobre drogas y muerte asistida y una economía de silvicultura, tecnología y vino.',
-      flagPath: '/countries/flags/eua-oregon.png',
-      historical: false,
-      period: '',
-      compatibility: 95
+      countryId: 'aragao-e-catalunha-anarquistas-revolucao-espanhola',
+      name: 'Aragón y Cataluña anarquistas',
+      category: 'Anarquismo colectivista y autogestionado',
+      description: 'Durante la Revolución española, regiones de Aragón y Cataluña vivieron un experimento anarquista de colectivización de tierras y fábricas, con autogestión obrera y organización social sin un Estado central.',
+      flagPath: '/countries/flags/aragao-e-catalunha-anarquistas-revolucao-espanhola.png',
+      historical: true,
+      period: '1936–1939',
+      compatibility: 98
     },
     personality: {
-      personalityId: 'bakunin',
-      name: 'Mikhail Bakunin',
-      role: 'Anarquista colectivista',
-      category: 'teorico',
-      lifespan: '1814–1876',
-      description: 'Revolucionario ruso, Bakunin fue el gran teórico del anarquismo colectivista, opuesto al Estado y al marxismo autoritario, y defendió la revolución social espontánea y la libre federación de comunidades y trabajadores.',
-      imagePath: '/personalities/portraits/bakunin.jpg',
-      compatibility: 96
+      personalityId: 'durruti',
+      name: 'Buenaventura Durruti',
+      role: 'Líder anarquista español',
+      category: 'ativista',
+      lifespan: '1896–1936',
+      description: 'Revolucionario anarcosindicalista español, Durruti fue figura central de la Revolución española, al frente de milicias obreras y de la colectivización durante la guerra civil, y símbolo del anarquismo militante.',
+      imagePath: '/personalities/portraits/durruti.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -1500,18 +1500,18 @@ const es: ExampleResult[] = [
         label: 'Representación',
         leftPole: 'Democracia',
         rightPole: 'Autocracia',
-        leftPercent: 67,
-        rightPercent: 33,
+        leftPercent: 78,
+        rightPercent: 22,
         dominantPole: 'Democracia',
-        intensity: 'Inclinado'
+        intensity: 'Fuerte'
       },
       {
         axisId: 'economia',
         label: 'Economía',
         leftPole: 'Público',
         rightPole: 'Privado',
-        leftPercent: 73,
-        rightPercent: 27,
+        leftPercent: 78,
+        rightPercent: 22,
         dominantPole: 'Público',
         intensity: 'Fuerte'
       },
@@ -1520,10 +1520,10 @@ const es: ExampleResult[] = [
         label: 'Moral',
         leftPole: 'Progresista',
         rightPole: 'Tradicionalista',
-        leftPercent: 93,
-        rightPercent: 7,
+        leftPercent: 86,
+        rightPercent: 14,
         dominantPole: 'Progresista',
-        intensity: 'Muy fuerte'
+        intensity: 'Fuerte'
       }
     ]
   }
