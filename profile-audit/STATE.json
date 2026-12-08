@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-07T20:32:48Z",
+  "lastUpdated": "2026-12-08T11:08:43Z",
   "personality": {
-    "totalProfiles": 847,
+    "totalProfiles": 854,
     "pending": [],
     "done": [
       "lenin",
@@ -851,14 +851,21 @@
       "manmohan-singh",
       "rahul-gandhi",
       "arvind-kejriwal",
-      "yogi-adityanath"
+      "yogi-adityanath",
+      "saigo-takamori",
+      "fukuzawa-yukichi",
+      "ito-hirobumi",
+      "junichiro-koizumi",
+      "kotoku-shusui",
+      "kakuei-tanaka",
+      "sohei-kamiya"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 315,
+    "totalProfiles": 316,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1176,7 +1183,8 @@
       "distributismo-de-livre-mercado",
       "tecnolibertarianismo",
       "nacionalismo-hindu",
-      "liberalismo-modernizador"
+      "liberalismo-modernizador",
+      "nacionalismo-xintoista"
     ]
   },
   "country": {
@@ -1548,7 +1556,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 262,
+    "totalProfiles": 265,
     "pending": [],
     "done": [
       "nsdap",
@@ -1812,7 +1820,10 @@
       "konfederacja",
       "aam-aadmi-party",
       "cpi-m",
-      "dmk"
+      "dmk",
+      "nippon-ishin",
+      "partido-democratico-para-o-povo",
+      "partido-comunista-japones"
     ]
   }
 }

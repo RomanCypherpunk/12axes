@@ -3931,5 +3931,47 @@
     "historical": false,
     "period": "",
     "religions": []
+  },
+  {
+    "id": "partido-comunista-japones",
+    "name": "Partido Comunista Japonês (JCP)",
+    "category": "Partido",
+    "description": "Fundado em 1922, é um dos maiores partidos comunistas sem poder: socialismo por via parlamentar, pacifismo e defesa do artigo 9, fim da aliança militar com os EUA, direitos trabalhistas, igualdade de gênero e fim da energia nuclear.",
+    "logoPath": "/parties/logos/partido-comunista-japones.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_JCP.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "japao",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "nippon-ishin",
+    "name": "Partido da Inovação do Japão (Ishin)",
+    "category": "Partido",
+    "description": "Nascido em Osaka com Tōru Hashimoto, defende reforma administrativa, cortes na máquina pública, desregulação, descentralização regional, ensino gratuito, defesa mais forte e revisão constitucional; é parceiro de governo do PLD desde 2025.",
+    "logoPath": "/parties/logos/nippon-ishin.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Nippon_Ishin_no_Kai.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "japao",
+    "historical": false,
+    "period": "",
+    "religions": []
+  },
+  {
+    "id": "partido-democratico-para-o-povo",
+    "name": "Partido Democrático para o Povo (DPFP)",
+    "category": "Partido",
+    "description": "Centrista, liderado por Yūichirō Tamaki, foca em aumentar a renda disponível: corte de impostos, investimento em educação e tecnologia, apoio sindical do setor privado, energia nuclear e uma política de segurança realista.",
+    "logoPath": "/parties/logos/partido-democratico-para-o-povo.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_Democratic_Party_For_the_People.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "japao",
+    "historical": false,
+    "period": "",
+    "religions": []
   }
 ]

@@ -11855,5 +11855,96 @@
       "hinduism",
       "only"
     ]
+  },
+  {
+    "id": "saigo-takamori",
+    "name": "Saigō Takamori",
+    "role": "Samurai líder da Restauração",
+    "category": "politico",
+    "lifespan": "1828–1877",
+    "description": "Um dos líderes da Restauração Meiji, rompeu com o novo governo em defesa da honra samurai, da virtude confuciana e de uma política externa dura, e morreu comandando a Rebelião de Satsuma.",
+    "imagePath": "/personalities/portraits/saigo-takamori.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Saigo_Takamori_%28b%29.jpg",
+    "imageNote": "Retrato de Saigō Takamori via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "fukuzawa-yukichi",
+    "name": "Fukuzawa Yukichi",
+    "role": "Educador e pensador liberal",
+    "category": "intelectual",
+    "lifespan": "1835–1901",
+    "description": "Principal pensador do Iluminismo japonês e fundador da Universidade Keio, defendeu independência individual, ciência ocidental, livre iniciativa, igualdade de oportunidades e o fortalecimento nacional para se equiparar ao Ocidente.",
+    "imagePath": "/personalities/portraits/fukuzawa-yukichi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fukuzawa_Yukichi_1891_%28cropped%29.jpg",
+    "imageNote": "Retrato de Fukuzawa Yukichi via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "ito-hirobumi",
+    "name": "Itō Hirobumi",
+    "role": "Primeiro premiê do Japão",
+    "category": "politico",
+    "lifespan": "1841–1909",
+    "description": "Estadista Meiji, principal autor da Constituição de 1889 e primeiro primeiro-ministro, conciliou soberania imperial com um parlamento limitado, modernização industrial e diplomacia cautelosa, e foi o primeiro residente-geral na Coreia.",
+    "imagePath": "/personalities/portraits/ito-hirobumi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:IT%C5%8C_Hirobumi.jpg",
+    "imageNote": "Retrato de Itō Hirobumi via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "kotoku-shusui",
+    "name": "Kōtoku Shūsui",
+    "role": "Anarquista e anti-imperialista",
+    "category": "ativista",
+    "lifespan": "1871–1911",
+    "description": "Jornalista pioneiro do socialismo japonês, denunciou o imperialismo, opôs-se à Guerra Russo-Japonesa, passou ao anarcocomunismo e à ação direta e foi executado no Incidente de Alta Traição.",
+    "imagePath": "/personalities/portraits/kotoku-shusui.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:KotokuShusui.jpg",
+    "imageNote": "Retrato de Kōtoku Shūsui via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "kakuei-tanaka",
+    "name": "Kakuei Tanaka",
+    "role": "Premiê do Japão (1972–1974)",
+    "category": "politico",
+    "lifespan": "1918–1993",
+    "description": "Líder do PLD que propôs remodelar o arquipélago com grandes obras, levando indústria e renda ao interior, ampliou a previdência, normalizou relações com a China e caiu em meio a escândalos de corrupção.",
+    "imagePath": "/personalities/portraits/kakuei-tanaka.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Kakuei_Tanaka_19720707.jpg",
+    "imageNote": "Retrato de Kakuei Tanaka via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "junichiro-koizumi",
+    "name": "Junichiro Koizumi",
+    "role": "Premiê reformista do Japão",
+    "category": "politico",
+    "lifespan": "1942–",
+    "description": "Primeiro-ministro de 2001 a 2006, privatizou os correios, cortou obras públicas e desregulou a economia, reforçou a aliança com os EUA, enviou tropas ao Iraque e visitou o santuário Yasukuni.",
+    "imagePath": "/personalities/portraits/junichiro-koizumi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426_%28cropped%29.jpg",
+    "imageNote": "Retrato de Junichiro Koizumi via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "sohei-kamiya",
+    "name": "Sōhei Kamiya",
+    "role": "Líder do partido Sanseito",
+    "category": "politico",
+    "lifespan": "1977–",
+    "description": "Fundador e líder do Sanseito, defende o lema \"Japoneses em primeiro lugar\", restrição à imigração, impostos menores, soberania alimentar, defesa forte, educação patriótica e ceticismo quanto ao globalismo e às vacinas.",
+    "imagePath": "/personalities/portraits/sohei-kamiya.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E8%B0%B7%E5%AE%97%E5%B9%A3%E2%91%A0_%28cropped%29.jpg",
+    "imageNote": "Retrato de Sōhei Kamiya via Wikimedia Commons.",
+    "religions": ["other"]
   }
 ]

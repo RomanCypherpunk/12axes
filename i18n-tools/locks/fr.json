@@ -5324,6 +5324,11 @@
       "name": "35b12b6cb4c4",
       "description": "479881ad65f8",
       "phrase": "80617e60e535"
+    },
+    "nacionalismo-xintoista": {
+      "name": "1868106abe53",
+      "description": "77651112dae2",
+      "phrase": "458c3aedf4e0"
     }
   },
   "countries": {
@@ -7820,6 +7825,18 @@
     "dmk": {
       "name": "f5c237955384",
       "description": "689329ad3818"
+    },
+    "partido-comunista-japones": {
+      "name": "b3f3713ac8b7",
+      "description": "634fb5c7405f"
+    },
+    "nippon-ishin": {
+      "name": "6754f0fdd285",
+      "description": "c26574e801ac"
+    },
+    "partido-democratico-para-o-povo": {
+      "name": "02f7c5dbb9c0",
+      "description": "9fe5c21de6da"
     }
   },
   "personalities": {
@@ -12432,6 +12449,48 @@
       "role": "523dd4871f7a",
       "lifespan": "401a55d31da6",
       "description": "43fe6bbe0ea6"
+    },
+    "saigo-takamori": {
+      "name": "5869557090f3",
+      "role": "38067488c5fc",
+      "lifespan": "5555ee673f19",
+      "description": "5c75879bc274"
+    },
+    "fukuzawa-yukichi": {
+      "name": "8b9be301525f",
+      "role": "b2b116d274ad",
+      "lifespan": "e75a75ed5ed7",
+      "description": "3c2721c7dd5c"
+    },
+    "ito-hirobumi": {
+      "name": "0454bcf81a74",
+      "role": "93e20c257572",
+      "lifespan": "99fcae0f3c9b",
+      "description": "3f3e3ebfebb1"
+    },
+    "kakuei-tanaka": {
+      "name": "b0cf13195150",
+      "role": "346e676ac793",
+      "lifespan": "deb76f9e772d",
+      "description": "7f1be0495ba3"
+    },
+    "junichiro-koizumi": {
+      "name": "a7c3e80e98d0",
+      "role": "cc159d209969",
+      "lifespan": "27eb924a3389",
+      "description": "0bc47eb723cc"
+    },
+    "sohei-kamiya": {
+      "name": "5e6907d78f5a",
+      "role": "f7d3c94a3c6b",
+      "lifespan": "1af763acccac",
+      "description": "3b0cbfef065e"
+    },
+    "kotoku-shusui": {
+      "name": "247ac77b7e42",
+      "role": "5610c20ff4ae",
+      "lifespan": "e2bd388be039",
+      "description": "72aeecfb86c8"
     }
   }
 }

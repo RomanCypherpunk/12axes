@@ -4070,5 +4070,17 @@
     "countryId": "coreia-do-sul",
     "personalityId": "renan-santos",
     "religions": []
+  },
+  {
+    "id": "nacionalismo-xintoista",
+    "name": "Nacionalismo Xintoísta",
+    "category": "Direita",
+    "description": "Corrente que funda a nação japonesa no xintó e na linhagem imperial: o imperador como eixo sagrado da unidade, reverência aos ancestrais e santuários, tradição e família, harmonia com a natureza, defesa soberana e reserva à influência estrangeira.",
+    "phrase": "Quero um Japão fiel ao imperador, aos ancestrais e aos santuários, unido pela tradição e soberano para se defender.",
+    "countryId": "imperio-do-japao",
+    "personalityId": "sohei-kamiya",
+    "religions": [
+      "other"
+    ]
   }
 ]
