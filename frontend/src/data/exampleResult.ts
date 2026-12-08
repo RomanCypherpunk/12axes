@@ -272,14 +272,14 @@ const pt: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'reino-da-saxonia',
-      name: 'Reino da Saxônia',
-      category: 'Monarquia constitucional-industrial',
-      description: 'Estado germânico luterano de vanguarda fabril e mineira, com dinastia católica, que preservou tradições parlamentares dentro da Confederação Germânica e do Império Alemão.',
-      flagPath: '/countries/flags/reino-da-saxonia.png',
+      countryId: 'florenca-renascentista',
+      name: 'Florença Renascentista',
+      category: 'República mercantil-mecenática',
+      description: 'Cidade-Estado do Renascimento italiano, Florença uniu capitalismo bancário e comercial, disputas facciosas entre guildas e famílias como os Médici e um mecenato que revolucionou as artes, as letras e o pensamento político.',
+      flagPath: '/countries/flags/florenca-renascentista.png',
       historical: true,
-      period: '1806–1918',
-      compatibility: 95
+      period: '1115–1532',
+      compatibility: 94
     },
     personality: {
       personalityId: 'jair-bolsonaro',
@@ -842,14 +842,14 @@ const en: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'republica-social-italiana',
-      name: 'Italian Social Republic',
-      category: 'Fascist collaborationist dictatorship',
-      description: 'Nazi puppet state in northern Italy, created by Mussolini after the 1943 armistice and under German occupation. A republican fascist regime promising the "socialization" of the economy, fighting a civil war against the partisans until 1945.',
-      flagPath: '/countries/flags/republica-social-italiana.png',
+      countryId: 'china-ming',
+      name: 'Ming China',
+      category: 'Confucian dynastic empire',
+      description: 'Han empire restored by Zhu Yuanzhang: imperial autocracy, a Confucian examination bureaucracy, the Great Wall, household registration, the sea ban, an agrarian base and the voyages of Zheng He.',
+      flagPath: '/countries/flags/china-ming.png',
       historical: true,
-      period: '1943–1945',
-      compatibility: 98
+      period: '1368–1644',
+      compatibility: 95
     },
     personality: {
       personalityId: 'mussolini',
@@ -1160,14 +1160,14 @@ const es: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'guiana',
-      name: 'Guyana',
-      category: 'República presidencialista petrolera en ascenso',
-      description: 'República presidencialista sudamericana de habla inglesa, Guyana vive desde 2019 un auge petrolero marino, con uno de los mayores crecimientos del mundo, una política dividida entre indoguyaneses y afroguyaneses y una disputa por el Esequibo con Venezuela.',
-      flagPath: '/countries/flags/guiana.png',
-      historical: false,
-      period: '',
-      compatibility: 99
+      countryId: 'belgica-de-alberto-i',
+      name: 'Bélgica de Alberto I',
+      category: 'Monarquía constitucional liberal-católica',
+      description: 'Monarquía constitucional industrial bajo el rey Alberto I: neutralidad violada en 1914 y resistencia a la ocupación, sufragio universal masculino, sociedad muy católica y pilarizada, la cuestión lingüística y dominio colonial en el Congo.',
+      flagPath: '/countries/flags/belgica-de-alberto-i.png',
+      historical: true,
+      period: '1909–1934',
+      compatibility: 97
     },
     personality: {
       personalityId: 'adolfo-suarez',
@@ -1349,14 +1349,14 @@ const es: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'reino-da-romenia',
-      name: 'Reino de Rumania',
-      category: 'Monarquía agraria nacionalista',
-      description: 'Monarquía Hohenzollern-Sigmaringen: país agrario y ortodoxo, liberalismo oligárquico, la unificación de la Gran Rumania de 1918, proteccionismo industrial, antisemitismo, reforma agraria y deriva autoritaria en los años 1930.',
-      flagPath: '/countries/flags/reino-da-romenia.png',
+      countryId: 'china-de-chiang-kai-shek',
+      name: 'China de Chiang Kai-shek',
+      category: 'República nacionalista de partido único',
+      description: 'República gobernada por el Kuomintang en el continente: tutela de partido único, nacionalismo y los Tres Principios del Pueblo, el Movimiento Vida Nueva, represión de los comunistas, guerra contra Japón y guerra civil hasta 1949.',
+      flagPath: '/countries/flags/china-de-chiang-kai-shek.png',
       historical: true,
-      period: '1881–1947',
-      compatibility: 99
+      period: '1928–1949',
+      compatibility: 98
     },
     personality: {
       personalityId: 'jose-antonio-primo-de-rivera',
@@ -1856,14 +1856,14 @@ const de: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'brasil-era-vargas',
-      name: 'Brasilien (Vargas-Ära)',
-      category: 'National-arbeiterorientierter Staat',
-      description: 'Unter Vargas erlebte Brasilien ein nationalistisches, entwicklungsorientiertes Regime, das staatlich gelenkte Industrialisierung, Arbeitsgesetzgebung und Machtzentralisierung förderte und die Grundlagen des brasilianischen Trabalhismo legte.',
-      flagPath: '/countries/flags/brasil-era-vargas.png',
+      countryId: 'imperio-alemao',
+      name: 'Deutsches Kaiserreich',
+      category: 'Konstitutionell-militaristische Monarchie',
+      description: 'Der deutsche Kaiserstaat von 1871 bis 1918 vereinte preußisch geführten Föderalismus, beschränkte konstitutionelle Monarchie, Männerwahlrecht zum Reichstag, starke Autorität von Kaiser und Kanzler, rasche Industrialisierung, Militarismus und die Außenpolitik einer aufstrebenden Macht.',
+      flagPath: '/countries/flags/imperio-alemao.png',
       historical: true,
-      period: '1930–1945',
-      compatibility: 97
+      period: '1871–1918',
+      compatibility: 96
     },
     personality: {
       personalityId: 'bismarck',
@@ -2174,14 +2174,14 @@ const it: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'senegal',
-      name: 'Senegal',
-      category: 'Repubblica presidenziale sovranista',
-      description: 'Repubblica dell\'Africa occidentale a maggioranza musulmana sufi, il Senegal è una democrazia laica stabile che dal 2024, con Bassirou Diomaye Faye e Ousmane Sonko, persegue un sovranismo di sinistra: ha rimosso le truppe francesi e critica il franco CFA.',
-      flagPath: '/countries/flags/senegal.png',
+      countryId: 'timor-leste',
+      name: 'Timor Est',
+      category: 'Giovane democrazia semipresidenziale',
+      description: 'Giovane democrazia semipresidenziale, Timor Est ha ottenuto l\'indipendenza dall\'Indonesia nel 2002 dopo 24 anni di occupazione, è a maggioranza cattolica, usa il dollaro USA, dipende dal suo fondo sovrano petrolifero ed è entrato nell\'ASEAN nel 2025.',
+      flagPath: '/countries/flags/timor-leste.png',
       historical: false,
       period: '',
-      compatibility: 95
+      compatibility: 93
     },
     personality: {
       personalityId: 'aldo-moro',
@@ -2546,96 +2546,33 @@ const it: ExampleResult[] = [
 const ru: ExampleResult[] = [
   {
     ideology: {
-      ideologyId: 'socialismo-marxista',
-      name: 'Марксистский социализм',
+      ideologyId: 'marxismo-leninismo',
+      name: 'Марксизм-ленинизм',
       category: 'Радикальные левые',
-      description: 'Исходная доктрина Маркса, анализирующая историю как классовую борьбу и предсказывающая преодоление капитализма пролетарской революцией, с упразднением частной собственности на средства производства и резкой критикой религии.',
-      longDescription: 'Исходная доктрина Маркса, анализирующая историю как классовую борьбу и предсказывающая преодоление капитализма пролетарской революцией, с упразднением частной собственности на средства производства и резкой критикой религии. Совместимость показывает, насколько ваши ответы близки к этому профилю.',
-      phrase: 'Я хочу пролетарскую революцию, упраздняющую частную собственность на средства производства и преодолевающую религию как опиум народа.',
-      compatibility: 99
-    },
-    country: {
-      countryId: 'berlim',
-      name: 'Берлин (Германия)',
-      category: 'Прогрессивный столичный город-земля',
-      description: 'Столица Германии и город-земля, Берлин в 2026 году впервые сделал сильнейшей партией Левую (Die Linke). Известен интервенционистской арендной политикой (референдум 2021 года об экспроприации крупных арендодателей), богемной культурой и разнообразной иммиграцией.',
-      flagPath: '/countries/flags/berlim.png',
-      historical: false,
-      period: '',
-      compatibility: 87
-    },
-    personality: {
-      personalityId: 'karl-marx',
-      name: 'Карл Маркс',
-      role: 'Отец научного социализма',
-      category: 'economista',
-      lifespan: '1818–1883',
-      description: 'Немецкий философ и экономист, Маркс создал исторический материализм и критику капитализма, проанализировав классовую борьбу и эксплуатацию труда, и стал величайшим ориентиром социализма и коммунизма.',
-      imagePath: '/personalities/portraits/karl-marx.jpg',
-      compatibility: 98
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Представительство',
-        leftPole: 'Демократия',
-        rightPole: 'Автократия',
-        leftPercent: 51,
-        rightPercent: 49,
-        dominantPole: 'Демократия',
-        intensity: 'Сбалансированно'
-      },
-      {
-        axisId: 'economia',
-        label: 'Экономика',
-        leftPole: 'Государство',
-        rightPole: 'Частное',
-        leftPercent: 85,
-        rightPercent: 15,
-        dominantPole: 'Государство',
-        intensity: 'Сильно'
-      },
-      {
-        axisId: 'moral',
-        label: 'Мораль',
-        leftPole: 'Прогрессизм',
-        rightPole: 'Традиционализм',
-        leftPercent: 77,
-        rightPercent: 23,
-        dominantPole: 'Прогрессизм',
-        intensity: 'Сильно'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'populismo-de-esquerda',
-      name: 'Левый популизм',
-      category: 'Левые',
-      description: 'Течение, мобилизующее народ против экономических элит и отстаивающее перераспределение, общественный контроль, национальный суверенитет, плебисцитарную демократию и широкую социальную политику языком народного антиистеблишмента.',
-      longDescription: 'Течение, мобилизующее народ против экономических элит и отстаивающее перераспределение, общественный контроль, национальный суверенитет, плебисцитарную демократию и широкую социальную политику языком народного антиистеблишмента. Совместимость показывает, насколько ваши ответы близки к этому профилю.',
-      phrase: 'Я хочу народ, мобилизованный против экономических элит, с народными плебисцитами и государством, перераспределяющим богатство тем, кто внизу.',
+      description: 'Революционное направление марксизма, выступающее за захват власти партией-авангардом и диктатуру пролетариата, с плановой экономикой и коллективизацией; основа коммунистических режимов XX века.',
+      longDescription: 'Революционное направление марксизма, выступающее за захват власти партией-авангардом и диктатуру пролетариата, с плановой экономикой и коллективизацией; основа коммунистических режимов XX века.',
+      phrase: 'Я хочу общество, которым правит партия-авангард, с диктатурой пролетариата и плановой, коллективизированной экономикой.',
       compatibility: 98
     },
     country: {
-      countryId: 'pais-de-gales',
-      name: 'Уэльс (Великобритания)',
-      category: 'Лейбористская и националистическая составная нация',
-      description: 'Составная страна Великобритании с собственным парламентом (Сенедд), Уэльс сочетает официальное валлийско-английское двуязычие, постиндустриальную традицию лейборизма и профсоюзов, всеобщее государственное здравоохранение и националистическое правительство «Плейд Кимру» с 2026 года.',
-      flagPath: '/countries/flags/pais-de-gales.png',
-      historical: false,
-      period: '',
-      compatibility: 90
+      countryId: 'uniao-sovietica-urss',
+      name: 'Советский Союз (СССР)',
+      category: 'Однопартийный плановый социализм',
+      description: 'Первое в мире социалистическое государство, СССР был однопартийной федерацией с плановой экономикой и централизованной властью, ставшей мировой сверхдержавой и полюсом коммунизма во время холодной войны.',
+      flagPath: '/countries/flags/uniao-sovietica-urss.png',
+      historical: true,
+      period: '1922–1991',
+      compatibility: 96
     },
     personality: {
-      personalityId: 'lula-da-silva',
-      name: 'Лула да Силва',
-      role: 'Президент Бразилии',
+      personalityId: 'lenin',
+      name: 'Владимир Ленин',
+      role: 'Лидер Русской революции',
       category: 'politico',
-      lifespan: '1945–',
-      description: 'Бразильский государственный деятель, Лула поднялся от профсоюзной активности до президентства Бразилии, возглавив левых с социальными программами, политикой против бедности и проектом развития с сильным присутствием государства.',
-      imagePath: '/personalities/portraits/lula-da-silva.jpg',
-      compatibility: 97
+      lifespan: '1870–1924',
+      description: 'Вождь Русской революции 1917 года и основатель Советского Союза, Ленин теоретически обосновал партию-авангард, диктатуру пролетариата и империализм как высшую стадию капитализма, определив коммунизм XX века.',
+      imagePath: '/personalities/portraits/lenin.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -2643,18 +2580,18 @@ const ru: ExampleResult[] = [
         label: 'Представительство',
         leftPole: 'Демократия',
         rightPole: 'Автократия',
-        leftPercent: 66,
-        rightPercent: 34,
-        dominantPole: 'Демократия',
-        intensity: 'Умеренно'
+        leftPercent: 22,
+        rightPercent: 78,
+        dominantPole: 'Автократия',
+        intensity: 'Сильно'
       },
       {
         axisId: 'economia',
         label: 'Экономика',
         leftPole: 'Государство',
         rightPole: 'Частное',
-        leftPercent: 93,
-        rightPercent: 7,
+        leftPercent: 89,
+        rightPercent: 11,
         dominantPole: 'Государство',
         intensity: 'Очень сильно'
       },
@@ -2663,10 +2600,73 @@ const ru: ExampleResult[] = [
         label: 'Мораль',
         leftPole: 'Прогрессизм',
         rightPole: 'Традиционализм',
-        leftPercent: 75,
-        rightPercent: 25,
+        leftPercent: 54,
+        rightPercent: 46,
         dominantPole: 'Прогрессизм',
-        intensity: 'Сильно'
+        intensity: 'Сбалансированно'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'social-democracia',
+      name: 'Социал-демократия',
+      category: 'Левые',
+      description: 'Течение, стремящееся примирить капитализм и социальную справедливость через демократию, отстаивая регулируемые рынки, сильное государство всеобщего благосостояния, трудовые права и перераспределение для сокращения социальных неравенств.',
+      longDescription: 'Течение, стремящееся примирить капитализм и социальную справедливость через демократию, отстаивая регулируемые рынки, сильное государство всеобщего благосостояния, трудовые права и перераспределение для сокращения социальных неравенств.',
+      phrase: 'Я хочу общество регулируемых рынков и сильного государства всеобщего благосостояния, с трудовыми правами и перераспределением демократическими средствами.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'bolivia',
+      name: 'Боливия',
+      category: 'Многонационально-народная республика',
+      description: 'Андская президентская республика, Боливия отмечена руководством коренных народов, защитой природных ресурсов и проектом многонационального государства, соединяющим экономический национализм и широкое народное участие.',
+      flagPath: '/countries/flags/bolivia.gif',
+      historical: false,
+      period: '',
+      compatibility: 94
+    },
+    personality: {
+      personalityId: 'mikhail-gorbachev',
+      name: 'Михаил Горбачев',
+      role: 'Последний лидер СССР',
+      category: 'politico',
+      lifespan: '1931–2022',
+      description: 'Последний лидер Советского Союза, Горбачев начал перестройку и гласность, либерализовал экономику и прессу, сократил ядерный арсенал вместе с Западом и допустил падение Берлинской стены, ускорив крах коммунистического блока.',
+      imagePath: '/personalities/portraits/mikhail-gorbachev.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Представительство',
+        leftPole: 'Демократия',
+        rightPole: 'Автократия',
+        leftPercent: 71,
+        rightPercent: 29,
+        dominantPole: 'Демократия',
+        intensity: 'Умеренно'
+      },
+      {
+        axisId: 'economia',
+        label: 'Экономика',
+        leftPole: 'Государство',
+        rightPole: 'Частное',
+        leftPercent: 70,
+        rightPercent: 30,
+        dominantPole: 'Государство',
+        intensity: 'Умеренно'
+      },
+      {
+        axisId: 'moral',
+        label: 'Мораль',
+        leftPole: 'Прогрессизм',
+        rightPole: 'Традиционализм',
+        leftPercent: 42,
+        rightPercent: 58,
+        dominantPole: 'Традиционализм',
+        intensity: 'Умеренно'
       }
     ]
   },
@@ -2675,30 +2675,30 @@ const ru: ExampleResult[] = [
       ideologyId: 'terceira-via',
       name: 'Третий путь',
       category: 'Центр',
-      description: 'Обновление левоцентризма 1990-х годов при Блэре, Клинтоне и Гидденсе, принимающее глобализированные рынки и бюджетную дисциплину, заменяющее пособия активацией занятости, жесткое к преступности и поддерживающее либеральные...',
-      longDescription: 'Обновление левоцентризма 1990-х годов при Блэре, Клинтоне и Гидденсе, принимающее глобализированные рынки и бюджетную дисциплину, заменяющее пособия активацией занятости, жесткое к преступности и поддерживающее либеральные интервенции. Совместимость показывает, насколько ваши ответы близки к этому профилю.',
+      description: 'Обновление левоцентризма 1990-х годов при Блэре, Клинтоне и Гидденсе, принимающее глобализированные рынки и бюджетную дисциплину, заменяющее пособия активацией занятости, жесткое к преступности и поддерживающее либеральные интервенции.',
+      longDescription: 'Обновление левоцентризма 1990-х годов при Блэре, Клинтоне и Гидденсе, принимающее глобализированные рынки и бюджетную дисциплину, заменяющее пособия активацией занятости, жесткое к преступности и поддерживающее либеральные интервенции.',
       phrase: 'Я хочу глобализированный рынок с государством, инвестирующим в образование, меняющим пособия на работу и жестким к преступности и ее причинам.',
       compatibility: 98
     },
     country: {
-      countryId: 'inglaterra',
-      name: 'Англия (Великобритания)',
-      category: 'Либерально-консервативная составная страна',
-      description: 'Крупнейшая составная страна Великобритании, Англия управляется непосредственно Вестминстером без собственного парламента, с государственной Англиканской церковью, государственной службой здравоохранения (NHS), финансовым центром в Лондоне, большинством за Брексит и растущим популистским голосованием.',
-      flagPath: '/countries/flags/inglaterra.png',
+      countryId: 'madrid',
+      name: 'Мадридское сообщество (Испания)',
+      category: 'Либерально-консервативный регион',
+      description: 'Автономное сообщество вокруг испанской столицы, Мадрид с 1995 года управляется Народной партией и при Изабель Диас Аюсо стал витриной низких налогов, экономической свободы, выбора школы и привлечения капитала и латиноамериканских иммигрантов.',
+      flagPath: '/countries/flags/madrid.png',
       historical: false,
       period: '',
       compatibility: 96
     },
     personality: {
-      personalityId: 'macron',
-      name: 'Эмманюэль Макрон',
-      role: 'Президент Франции',
+      personalityId: 'boris-yeltsin',
+      name: 'Борис Ельцин',
+      role: 'Первый президент России',
       category: 'politico',
-      lifespan: '1977–',
-      description: 'Французский государственный деятель, Макрон пришел к президентству Франции как центристский, либеральный реформатор, отстаивая рынки, европейскую интеграцию и экономические реформы и стремясь преодолеть традиционное деление на левых и правых.',
-      imagePath: '/personalities/portraits/macron.jpg',
-      compatibility: 97
+      lifespan: '1931–2007',
+      description: 'Первый президент постсоветской России, порвал с Коммунистической партией, возглавил сопротивление путчу 1991 года и распустил СССР. Провёл шоковую терапию, обстрелял парламент в 1993 году и начал первую чеченскую войну.',
+      imagePath: '/personalities/portraits/boris-yeltsin.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -2706,81 +2706,18 @@ const ru: ExampleResult[] = [
         label: 'Представительство',
         leftPole: 'Демократия',
         rightPole: 'Автократия',
-        leftPercent: 74,
-        rightPercent: 26,
+        leftPercent: 64,
+        rightPercent: 36,
         dominantPole: 'Демократия',
-        intensity: 'Сильно'
+        intensity: 'Умеренно'
       },
       {
         axisId: 'economia',
         label: 'Экономика',
         leftPole: 'Государство',
         rightPole: 'Частное',
-        leftPercent: 53,
-        rightPercent: 47,
-        dominantPole: 'Государство',
-        intensity: 'Сбалансированно'
-      },
-      {
-        axisId: 'moral',
-        label: 'Мораль',
-        leftPole: 'Прогрессизм',
-        rightPole: 'Традиционализм',
-        leftPercent: 76,
-        rightPercent: 24,
-        dominantPole: 'Прогрессизм',
-        intensity: 'Сильно'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'populismo-de-direita',
-      name: 'Правый популизм',
-      category: 'Правые',
-      description: 'Течение, мобилизующее народ против политических и культурных элит и сочетающее национализм, ограничение иммиграции, традиционные ценности, публичную религию, сильную безопасность и антиистеблишментский экономический прагматизм...',
-      longDescription: 'Течение, мобилизующее народ против политических и культурных элит и сочетающее национализм, ограничение иммиграции, традиционные ценности, публичную религию, сильную безопасность и антиистеблишментский экономический прагматизм вокруг персоналистских лидеров. Совместимость показывает, насколько ваши ответы близки к этому профилю.',
-      phrase: 'Я хочу народ, объединенный против далеких от него элит, с контролируемыми границами, традиционными ценностями и лидером, восстанавливающим порядок.',
-      compatibility: 99
-    },
-    country: {
-      countryId: 'polonia',
-      name: 'Польша',
-      category: 'Национально-католическая республика',
-      description: 'Парламентская республика в Восточной Европе, Польша сочетает демократию, сильную католическую и националистическую идентичность и растущую рыночную экономику, с политикой, отмеченной напряжением между консерватизмом и либерализмом.',
-      flagPath: '/countries/flags/polonia.png',
-      historical: false,
-      period: '',
-      compatibility: 91
-    },
-    personality: {
-      personalityId: 'donald-trump',
-      name: 'Дональд Трамп',
-      role: '47-й президент США',
-      category: 'politico',
-      lifespan: '1946–',
-      description: 'Предприниматель и президент США, Трамп возглавляет националистический популизм движения MAGA, с тарифным протекционизмом, ограничительной иммиграционной политикой и антиистеблишментской риторикой, переопределившей правых.',
-      imagePath: '/personalities/portraits/donald-trump.jpg',
-      compatibility: 97
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Представительство',
-        leftPole: 'Демократия',
-        rightPole: 'Автократия',
-        leftPercent: 49,
-        rightPercent: 51,
-        dominantPole: 'Автократия',
-        intensity: 'Сбалансированно'
-      },
-      {
-        axisId: 'economia',
-        label: 'Экономика',
-        leftPole: 'Государство',
-        rightPole: 'Частное',
-        leftPercent: 35,
-        rightPercent: 65,
+        leftPercent: 34,
+        rightPercent: 66,
         dominantPole: 'Частное',
         intensity: 'Умеренно'
       },
@@ -2789,41 +2726,41 @@ const ru: ExampleResult[] = [
         label: 'Мораль',
         leftPole: 'Прогрессизм',
         rightPole: 'Традиционализм',
-        leftPercent: 8,
-        rightPercent: 92,
+        leftPercent: 31,
+        rightPercent: 69,
         dominantPole: 'Традиционализм',
-        intensity: 'Очень сильно'
+        intensity: 'Умеренно'
       }
     ]
   },
   {
     ideology: {
-      ideologyId: 'neoliberalismo-autoritario',
-      name: 'Авторитарный неолиберализм',
-      category: 'Крайне правые',
-      description: 'Режим, вводящий радикальную политику свободного рынка при военной диктатуре, с приватизацией, открытием торговли и экономистами Чикагской школы, ограничивая профсоюзы, партии и оппонентов во имя порядка и антикоммунизма.',
-      longDescription: 'Режим, вводящий радикальную политику свободного рынка при военной диктатуре, с приватизацией, открытием торговли и экономистами Чикагской школы, ограничивая профсоюзы, партии и оппонентов во имя порядка и антикоммунизма. Совместимость показывает, насколько ваши ответы близки к этому профилю.',
-      phrase: 'Я хочу открытые рынки, приватизацию и бюджетную дисциплину при сильном правительстве, с политическим порядком и ограничениями для оппозиции.',
-      compatibility: 99
+      ideologyId: 'monarquismo-iluminista',
+      name: 'Просвещенная монархия',
+      category: 'Правые',
+      description: 'Просвещенный абсолютизм: суверенный монарх, правящий разумом, «все для народа, ничего посредством народа», с бюрократией экспертов, образованием и реформами против Церкви и дворянства, от Фридриха II до Иосифа II.',
+      longDescription: 'Просвещенный абсолютизм: суверенный монарх, правящий разумом, «все для народа, ничего посредством народа», с бюрократией экспертов, образованием и реформами против Церкви и дворянства, от Фридриха II до Иосифа II.',
+      phrase: 'Я хочу просвещенного монарха, первого слугу государства, реформирующего разумом, с мудрецами и терпимостью: все для народа, ничего посредством народа.',
+      compatibility: 98
     },
     country: {
-      countryId: 'bahrein',
-      name: 'Бахрейн',
-      category: 'Суннитская монархия Персидского залива',
-      description: 'Монархия Персидского залива, которой правит суннитская династия Аль Халифа над шиитским большинством, Бахрейн сочетает либерализованный финансовый центр, парламент с ограниченными полномочиями, репрессии против оппозиции с 2011 года и ориентацию на Саудовскую Аравию и США.',
-      flagPath: '/countries/flags/bahrein.gif',
+      countryId: 'ruanda',
+      name: 'Руанда',
+      category: 'Авторитарное государство развития',
+      description: 'Авторитарное государство развития под Полом Кагаме с 2000 года, Руанда восстановилась после геноцида 1994 года, запрещает этнический дискурс, ограничивает оппозицию, растет с упором на технологии и, по данным ООН, поддерживает M23 в Конго.',
+      flagPath: '/countries/flags/ruanda.png',
       historical: false,
       period: '',
-      compatibility: 91
+      compatibility: 95
     },
     personality: {
-      personalityId: 'augusto-pinochet',
-      name: 'Аугусто Пиночет',
-      role: 'Диктатор Чили',
+      personalityId: 'pedro-o-grande',
+      name: 'Петр Великий',
+      role: 'Царь России',
       category: 'politico',
-      lifespan: '1915–2006',
-      description: 'Чилийский генерал и диктатор, Пиночет свергнул Альенде и установил антикоммунистический военный режим, соединив политические репрессии, авторитарный консерватизм и неолиберальные реформы.',
-      imagePath: '/personalities/portraits/augusto-pinochet.jpg',
+      lifespan: '1672–1725',
+      description: 'Царь России с 1682 по 1725 год, Петр I принудительно модернизировал Российскую империю, европеизировал дворянство, создал флот и подчинил Православную церковь государству.',
+      imagePath: '/personalities/portraits/pedro-o-grande.jpg',
       compatibility: 98
     },
     axes: [
@@ -2842,10 +2779,73 @@ const ru: ExampleResult[] = [
         label: 'Экономика',
         leftPole: 'Государство',
         rightPole: 'Частное',
-        leftPercent: 17,
-        rightPercent: 83,
-        dominantPole: 'Частное',
+        leftPercent: 55,
+        rightPercent: 45,
+        dominantPole: 'Государство',
+        intensity: 'Сбалансированно'
+      },
+      {
+        axisId: 'moral',
+        label: 'Мораль',
+        leftPole: 'Прогрессизм',
+        rightPole: 'Традиционализм',
+        leftPercent: 48,
+        rightPercent: 52,
+        dominantPole: 'Традиционализм',
+        intensity: 'Сбалансированно'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'teocratismo-cristao',
+      name: 'Христианский теократизм',
+      category: 'Крайне правые',
+      description: 'Христианская теократическая доктрина, подчиняющая политическую власть религиозной, считающая, что божественный закон и Церковь должны управлять государством и нравами, от средневекового и папского ультрамонтанства до современных проектов реконструкционизма.',
+      longDescription: 'Христианская теократическая доктрина, подчиняющая политическую власть религиозной, считающая, что божественный закон и Церковь должны управлять государством и нравами, от средневекового и папского ультрамонтанства до современных проектов реконструкционизма.',
+      phrase: 'Я хочу общество, которым правит божественный закон, с Церковью выше государства и нравами, подчиненными религиозной власти.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'imperio-etiope',
+      name: 'Эфиопская империя',
+      category: 'Православная феодальная имперская монархия',
+      description: 'Монархия Соломоновой династии, одной из старейших в мире, Эфиопская империя сопротивлялась европейской колонизации при Адуа в 1896 году, имела государственную православную церковь, феодальную систему и модернизацию при Хайле Селассие вплоть до переворота Дерга в 1974 году.',
+      flagPath: '/countries/flags/imperio-etiope.png',
+      historical: true,
+      period: 'ок. 1270–1974',
+      compatibility: 97
+    },
+    personality: {
+      personalityId: 'nicolau-ii',
+      name: 'Николай II',
+      role: 'Последний царь России',
+      category: 'politico',
+      lifespan: '1868–1918',
+      description: 'Последний царь России, Николай II правил как самодержец, неохотно уступавший власть, привел страну к поражению в Первой мировой войне на фоне экономического и социального кризиса и был низложен и казнен большевиками в 1918 году после Русской революции.',
+      imagePath: '/personalities/portraits/nicolau-ii.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Представительство',
+        leftPole: 'Демократия',
+        rightPole: 'Автократия',
+        leftPercent: 22,
+        rightPercent: 78,
+        dominantPole: 'Автократия',
         intensity: 'Сильно'
+      },
+      {
+        axisId: 'economia',
+        label: 'Экономика',
+        leftPole: 'Государство',
+        rightPole: 'Частное',
+        leftPercent: 29,
+        rightPercent: 71,
+        dominantPole: 'Частное',
+        intensity: 'Умеренно'
       },
       {
         axisId: 'moral',
@@ -2861,33 +2861,33 @@ const ru: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'fascismo',
-      name: 'Фашизм',
+      ideologyId: 'quarta-teoria-politica',
+      name: 'Четвертая политическая теория',
       category: 'Третья позиция',
-      description: 'Ультранационалистическая доктрина национального возрождения, отвергающая либерализм и марксизм, превозносящая тоталитарное государство и руководство единого вождя, видящая в действии и насилии средство обновления и относящаяся к...',
-      longDescription: 'Ультранационалистическая доктрина национального возрождения, отвергающая либерализм и марксизм, превозносящая тоталитарное государство и руководство единого вождя, видящая в действии и насилии средство обновления и относящаяся к нации как к светской религии; имеет варианты за пределами итальянского режима, давшего ей имя. Совместимость показывает, насколько ваши ответы близки к этому профилю.',
-      phrase: 'Я хочу возвеличенную нацию под сильным государством и единым вождем, с милитаризмом, массовой мобилизацией и корпорациями, служащими отечеству.',
+      description: 'Теория Александра Дугина, отвергающая либерализм, коммунизм и фашизм и предлагающая многополярный мир, основанный на цивилизациях, традиции и коллективной идентичности, против глобализма и западной гегемонии.',
+      longDescription: 'Теория Александра Дугина, отвергающая либерализм, коммунизм и фашизм и предлагающая многополярный мир, основанный на цивилизациях, традиции и коллективной идентичности, против глобализма и западной гегемонии.',
+      phrase: 'Я хочу многополярный мир цивилизаций, укорененных в традиции и коллективной идентичности, поднятый против глобализма и западной гегемонии.',
       compatibility: 98
     },
     country: {
-      countryId: 'russia',
-      name: 'Россия',
-      category: 'Этатистско-рентный авторитаризм',
-      description: 'Евразийская президентская республика, Россия сосредоточивает власть в авторитарном, националистическом режиме, с экономикой, зависимой от природных ресурсов, сильным военным аппаратом и внешней политикой противостояния Западу.',
-      flagPath: '/countries/flags/russia.gif',
-      historical: false,
-      period: '',
-      compatibility: 93
+      countryId: 'esparta',
+      name: 'Спарта',
+      category: 'Дисциплинарная военная олигархия',
+      description: 'Милитаристский город-государство Древней Греции, Спарта организовала все общество вокруг войны, со смешанным режимом царей и совета, жесткой дисциплиной, аскетизмом и господством над обширным покоренным населением.',
+      flagPath: '/countries/flags/esparta.png',
+      historical: true,
+      period: 'ок. 900–192 BC',
+      compatibility: 98
     },
     personality: {
-      personalityId: 'mussolini',
-      name: 'Бенито Муссолини',
-      role: 'Основатель фашизма',
-      category: 'politico',
-      lifespan: '1883–1945',
-      description: 'Создатель фашизма, Муссолини правил Италией как тоталитарной диктатурой, построенной на культе вождя и корпоративном государстве. В молодости атеист и антиклерикал, он сделал Церковь политическим союзником Латеранскими соглашениями 1929 года, скорее из расчета, чем из веры.',
-      imagePath: '/personalities/portraits/mussolini.jpg',
-      compatibility: 96
+      personalityId: 'aleksandr-dugin',
+      name: 'Александр Дугин',
+      role: 'Теоретик евразийства',
+      category: 'teorico',
+      lifespan: '1962–',
+      description: 'Российский философ, Дугин сформулировал Четвертую политическую теорию и евразийство, предложив многополярный мир, основанный на цивилизациях и традиции, против либерализма и глобализма, и повлиял на националистические правые.',
+      imagePath: '/personalities/portraits/aleksandr-dugin.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -2895,28 +2895,28 @@ const ru: ExampleResult[] = [
         label: 'Представительство',
         leftPole: 'Демократия',
         rightPole: 'Автократия',
-        leftPercent: 2,
-        rightPercent: 98,
+        leftPercent: 20,
+        rightPercent: 80,
         dominantPole: 'Автократия',
-        intensity: 'Очень сильно'
+        intensity: 'Сильно'
       },
       {
         axisId: 'economia',
         label: 'Экономика',
         leftPole: 'Государство',
         rightPole: 'Частное',
-        leftPercent: 80,
-        rightPercent: 20,
+        leftPercent: 66,
+        rightPercent: 34,
         dominantPole: 'Государство',
-        intensity: 'Сильно'
+        intensity: 'Умеренно'
       },
       {
         axisId: 'moral',
         label: 'Мораль',
         leftPole: 'Прогрессизм',
         rightPole: 'Традиционализм',
-        leftPercent: 10,
-        rightPercent: 90,
+        leftPercent: 12,
+        rightPercent: 88,
         dominantPole: 'Традиционализм',
         intensity: 'Очень сильно'
       }
@@ -2928,9 +2928,9 @@ const ru: ExampleResult[] = [
       name: 'Анархо-капитализм',
       category: 'Либертарианцы',
       description: 'Течение, предлагающее упразднить государство и организовать все общество через договоры и свободные рынки, где безопасность, правосудие и услуги предоставляют конкурирующие частные компании при абсолютных правах собственности.',
-      longDescription: 'Течение, предлагающее упразднить государство и организовать все общество через договоры и свободные рынки, где безопасность, правосудие и услуги предоставляют конкурирующие частные компании при абсолютных правах собственности. Совместимость показывает, насколько ваши ответы близки к этому профилю.',
+      longDescription: 'Течение, предлагающее упразднить государство и организовать все общество через договоры и свободные рынки, где безопасность, правосудие и услуги предоставляют конкурирующие частные компании при абсолютных правах собственности.',
       phrase: 'Я хочу упразднить государство и организовать все через договоры и свободные рынки, где безопасность и правосудие продают частные компании.',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
       countryId: 'eua-new-hampshire',
@@ -2940,7 +2940,7 @@ const ru: ExampleResult[] = [
       flagPath: '/countries/flags/eua-new-hampshire.png',
       historical: false,
       period: '',
-      compatibility: 87
+      compatibility: 92
     },
     personality: {
       personalityId: 'rothbard',
@@ -2950,7 +2950,7 @@ const ru: ExampleResult[] = [
       lifespan: '1926–1995',
       description: 'Американский экономист, Ротбард был главным формулировщиком анархо-капитализма, отстаивая упразднение государства, абсолютную частную собственность и предоставление безопасности и правосудия свободным рынком.',
       imagePath: '/personalities/portraits/rothbard.jpg',
-      compatibility: 97
+      compatibility: 98
     },
     axes: [
       {
@@ -2958,8 +2958,8 @@ const ru: ExampleResult[] = [
         label: 'Представительство',
         leftPole: 'Демократия',
         rightPole: 'Автократия',
-        leftPercent: 87,
-        rightPercent: 13,
+        leftPercent: 78,
+        rightPercent: 22,
         dominantPole: 'Демократия',
         intensity: 'Сильно'
       },
@@ -2968,8 +2968,8 @@ const ru: ExampleResult[] = [
         label: 'Экономика',
         leftPole: 'Государство',
         rightPole: 'Частное',
-        leftPercent: 2,
-        rightPercent: 98,
+        leftPercent: 6,
+        rightPercent: 94,
         dominantPole: 'Частное',
         intensity: 'Очень сильно'
       },
@@ -2978,42 +2978,42 @@ const ru: ExampleResult[] = [
         label: 'Мораль',
         leftPole: 'Прогрессизм',
         rightPole: 'Традиционализм',
-        leftPercent: 65,
-        rightPercent: 35,
+        leftPercent: 54,
+        rightPercent: 46,
         dominantPole: 'Прогрессизм',
-        intensity: 'Умеренно'
+        intensity: 'Сбалансированно'
       }
     ]
   },
   {
     ideology: {
-      ideologyId: 'anarquismo',
-      name: 'Анархизм',
+      ideologyId: 'anarquismo-kropotkiniano',
+      name: 'Анархизм Кропоткина',
       category: 'Анархисты',
-      description: 'Философия, отвергающая государство и всякую принудительную власть и отстаивающая свободную организацию общества через добровольные ассоциации, сотрудничество и самоуправление, со свободой и равенством как центральными ценностями.',
-      longDescription: 'Философия, отвергающая государство и всякую принудительную власть и отстаивающая свободную организацию общества через добровольные ассоциации, сотрудничество и самоуправление, со свободой и равенством как центральными ценностями. Совместимость показывает, насколько ваши ответы близки к этому профилю.',
-      phrase: 'Я хочу безгосударственное общество, организованное добровольными ассоциациями и взаимопомощью, где свобода и равенство заменяют всякую принудительную власть.',
-      compatibility: 95
+      description: 'Течение Петра Кропоткина, видящее во взаимопомощи закон природы и предлагающее федерированные коммуны, соединение земледелия и промышленности, науку на службе всем и этику солидарности без государства.',
+      longDescription: 'Течение Петра Кропоткина, видящее во взаимопомощи закон природы и предлагающее федерированные коммуны, соединение земледелия и промышленности, науку на службе всем и этику солидарности без государства.',
+      phrase: 'Я хочу свободные коммуны, федерированные взаимопомощью, соединяющие поле и завод, где все делится по потребности и нет никакого государства.',
+      compatibility: 98
     },
     country: {
-      countryId: 'eua-oregon',
-      name: 'Орегон (Соединенные Штаты)',
-      category: 'Эколого-прогрессивный регион',
-      description: 'Штат Западного побережья, Орегон сочетает голосование по почте, гражданские инициативы, экологизм и одно из наименее религиозных населений страны, с либеральными законами о наркотиках и помощи в уходе из жизни и экономикой лесного хозяйства, технологий и вина.',
-      flagPath: '/countries/flags/eua-oregon.png',
-      historical: false,
-      period: '',
-      compatibility: 95
+      countryId: 'aragao-e-catalunha-anarquistas-revolucao-espanhola',
+      name: 'Анархистские Арагон и Каталония',
+      category: 'Коллективистский самоуправляемый анархизм',
+      description: 'Во время Испанской революции регионы Арагон и Каталония пережили анархистский эксперимент коллективизации земли и фабрик, с рабочим самоуправлением и общественной организацией без центрального государства.',
+      flagPath: '/countries/flags/aragao-e-catalunha-anarquistas-revolucao-espanhola.png',
+      historical: true,
+      period: '1936–1939',
+      compatibility: 98
     },
     personality: {
-      personalityId: 'bakunin',
-      name: 'Михаил Бакунин',
-      role: 'Теоретик анархизма',
+      personalityId: 'kropotkin',
+      name: 'Петр Кропоткин',
+      role: 'Отец анархо-коммунизма',
       category: 'teorico',
-      lifespan: '1814–1876',
-      description: 'Российский революционер, Бакунин был великим теоретиком коллективистского анархизма, выступавшим против государства и авторитарного марксизма и отстаивавшим стихийную социальную революцию и свободную федерацию общин и трудящихся.',
-      imagePath: '/personalities/portraits/bakunin.jpg',
-      compatibility: 96
+      lifespan: '1842–1921',
+      description: 'Российский теоретик анархизма, Кропоткин развил анархо-коммунизм и идею взаимопомощи как фактора эволюции, отстаивая безгосударственное общество, основанное на сотрудничестве, науке и свободной ассоциации.',
+      imagePath: '/personalities/portraits/kropotkin.jpg',
+      compatibility: 98
     },
     axes: [
       {
@@ -3021,18 +3021,18 @@ const ru: ExampleResult[] = [
         label: 'Представительство',
         leftPole: 'Демократия',
         rightPole: 'Автократия',
-        leftPercent: 67,
-        rightPercent: 33,
+        leftPercent: 79,
+        rightPercent: 21,
         dominantPole: 'Демократия',
-        intensity: 'Умеренно'
+        intensity: 'Сильно'
       },
       {
         axisId: 'economia',
         label: 'Экономика',
         leftPole: 'Государство',
         rightPole: 'Частное',
-        leftPercent: 73,
-        rightPercent: 27,
+        leftPercent: 79,
+        rightPercent: 21,
         dominantPole: 'Государство',
         intensity: 'Сильно'
       },
@@ -3041,10 +3041,10 @@ const ru: ExampleResult[] = [
         label: 'Мораль',
         leftPole: 'Прогрессизм',
         rightPole: 'Традиционализм',
-        leftPercent: 93,
-        rightPercent: 7,
+        leftPercent: 81,
+        rightPercent: 19,
         dominantPole: 'Прогрессизм',
-        intensity: 'Очень сильно'
+        intensity: 'Сильно'
       }
     ]
   }
@@ -3251,14 +3251,14 @@ const fr: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'eua-new-deal',
-      name: 'États-Unis du New Deal',
-      category: 'République sociale et interventionniste',
-      description: 'Sous Franklin Roosevelt, les États-Unis étendirent le pouvoir fédéral avec la Sécurité sociale, la régulation bancaire, les grands travaux et des syndicats renforcés, tout en conservant le capitalisme, la ségrégation raciale dans le Sud et en se mobilisant pour la Seconde Guerre mondiale.',
-      flagPath: '/countries/flags/eua-new-deal.png',
-      historical: true,
-      period: '1933–1945',
-      compatibility: 96
+      countryId: 'hungria',
+      name: 'Hongrie',
+      category: 'République nationale et illibérale',
+      description: 'République parlementaire d’Europe de l’Est, la Hongrie est gouvernée selon ce qu’on appelle une démocratie illibérale, unissant nationalisme, conservatisme chrétien, souveraineté face à l’Union européenne et fort contrôle des médias et des institutions.',
+      flagPath: '/countries/flags/hungria.gif',
+      historical: false,
+      period: '',
+      compatibility: 95
     },
     personality: {
       personalityId: 'charles-de-gaulle',
@@ -3377,14 +3377,14 @@ const fr: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'bahrein',
-      name: 'Bahreïn',
-      category: 'Monarchie sunnite du Golfe',
-      description: 'Monarchie du golfe Persique dirigée par la dynastie sunnite des Al Khalifa sur une majorité chiite, Bahreïn combine un centre financier libéralisé, un parlement aux pouvoirs limités, la répression de l’opposition depuis 2011 et l’alignement sur l’Arabie saoudite et les États-Unis.',
-      flagPath: '/countries/flags/bahrein.gif',
+      countryId: 'el-salvador',
+      name: 'Salvador',
+      category: 'République sécuritaire et numérique',
+      description: 'République présidentielle d’Amérique centrale, le Salvador s’est fait connaître par sa politique de sécurité ferme contre les gangs et son adoption du bitcoin, unissant un fort soutien populaire et la concentration du pouvoir dans l’exécutif.',
+      flagPath: '/countries/flags/el-salvador.png',
       historical: false,
       period: '',
-      compatibility: 95
+      compatibility: 94
     },
     personality: {
       personalityId: 'napoleao-iii',
@@ -3564,19 +3564,19 @@ const zh: ExampleResult[] = [
       name: '马克思主义社会主义',
       category: '激进左翼',
       description: '马克思的原初学说，把历史分析为阶级斗争，预言资本主义将被无产阶级革命超越，废除生产资料私有制，并强烈批判宗教。',
-      longDescription: '马克思的原初学说，把历史分析为阶级斗争，预言资本主义将被无产阶级革命超越，废除生产资料私有制，并强烈批判宗教。匹配度表示你的回答与这一画像有多接近。',
+      longDescription: '马克思的原初学说，把历史分析为阶级斗争，预言资本主义将被无产阶级革命超越，废除生产资料私有制，并强烈批判宗教。',
       phrase: '我希望无产阶级革命废除生产资料私有制，超越作为人民鸦片的宗教。',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
-      countryId: 'berlim',
-      name: '柏林（德国）',
-      category: '进步派都会城邦',
-      description: '德国首都和城市州，柏林2026年首次使左翼党成为第一大党。以干预式房租政策（2021年征收大房东房产公投）、波希米亚文化和多元移民著称。',
-      flagPath: '/countries/flags/berlim.png',
-      historical: false,
-      period: '',
-      compatibility: 87
+      countryId: 'segunda-republica-espanhola',
+      name: '西班牙第二共和国',
+      category: '冲突中的世俗议会共和国',
+      description: '经历保守派两年、人民阵线胜利和内战，共和国捍卫世俗和议会民主，在苏联支持和国际纵队帮助下对抗佛朗哥法西斯。',
+      flagPath: '/countries/flags/segunda-republica-espanhola.png',
+      historical: true,
+      period: '1933–1939',
+      compatibility: 89
     },
     personality: {
       personalityId: 'karl-marx',
@@ -3594,8 +3594,8 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 51,
-        rightPercent: 49,
+        leftPercent: 50,
+        rightPercent: 50,
         dominantPole: '民主',
         intensity: '均衡'
       },
@@ -3604,18 +3604,18 @@ const zh: ExampleResult[] = [
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 85,
-        rightPercent: 15,
+        leftPercent: 89,
+        rightPercent: 11,
         dominantPole: '公有',
-        intensity: '明显'
+        intensity: '非常明显'
       },
       {
         axisId: 'moral',
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 77,
-        rightPercent: 23,
+        leftPercent: 72,
+        rightPercent: 28,
         dominantPole: '进步主义',
         intensity: '明显'
       }
@@ -3627,19 +3627,19 @@ const zh: ExampleResult[] = [
       name: '左翼民粹主义',
       category: '左翼',
       description: '动员人民反对经济精英的流派，以反建制的大众话语主张再分配、公共控制、国家主权、公投式民主和广泛社会政策。',
-      longDescription: '动员人民反对经济精英的流派，以反建制的大众话语主张再分配、公共控制、国家主权、公投式民主和广泛社会政策。匹配度表示你的回答与这一画像有多接近。',
+      longDescription: '动员人民反对经济精英的流派，以反建制的大众话语主张再分配、公共控制、国家主权、公投式民主和广泛社会政策。',
       phrase: '我希望动员人民反对经济精英，通过全民公决，由国家把财富再分配给底层。',
       compatibility: 98
     },
     country: {
-      countryId: 'pais-de-gales',
-      name: '威尔士（英国）',
-      category: '劳工与民族主义构成国',
-      description: '拥有自己议会（Senedd）的英国构成国，威尔士实行威尔士语和英语双语，有后工业时代的劳工和工会传统、全民公费医疗，2026年起由民族主义的威尔士党执政。',
-      flagPath: '/countries/flags/pais-de-gales.png',
+      countryId: 'cidade-do-mexico',
+      name: '墨西哥城（墨西哥）',
+      category: '进步社会型地区',
+      description: '墨西哥首都和联邦实体，1997年起由左翼执政，现由国家复兴运动党的布鲁加达主政。率先实现堕胎合法化（2007年）和同性婚姻（2009年），社会项目多，城市、政府和文化分量重。',
+      flagPath: '/countries/flags/cidade-do-mexico.png',
       historical: false,
       period: '',
-      compatibility: 90
+      compatibility: 96
     },
     personality: {
       personalityId: 'lula-da-silva',
@@ -3649,7 +3649,7 @@ const zh: ExampleResult[] = [
       lifespan: '1945–',
       description: '巴西政治家卢拉从工会活动走到总统之位，以社会项目、扶贫政策和强国家的发展方案引领左翼。',
       imagePath: '/personalities/portraits/lula-da-silva.jpg',
-      compatibility: 97
+      compatibility: 98
     },
     axes: [
       {
@@ -3657,30 +3657,30 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 66,
-        rightPercent: 34,
+        leftPercent: 78,
+        rightPercent: 22,
         dominantPole: '民主',
-        intensity: '偏向'
+        intensity: '明显'
       },
       {
         axisId: 'economia',
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 93,
-        rightPercent: 7,
+        leftPercent: 79,
+        rightPercent: 21,
         dominantPole: '公有',
-        intensity: '非常明显'
+        intensity: '明显'
       },
       {
         axisId: 'moral',
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 75,
-        rightPercent: 25,
+        leftPercent: 69,
+        rightPercent: 31,
         dominantPole: '进步主义',
-        intensity: '明显'
+        intensity: '偏向'
       }
     ]
   },
@@ -3690,7 +3690,7 @@ const zh: ExampleResult[] = [
       name: '第三条道路',
       category: '中间派',
       description: '1990年代布莱尔、克林顿和吉登斯推动的中左翼革新，接受全球化市场和财政纪律，以促进就业取代福利，对犯罪强硬并支持自由派干预。',
-      longDescription: '1990年代布莱尔、克林顿和吉登斯推动的中左翼革新，接受全球化市场和财政纪律，以促进就业取代福利，对犯罪强硬并支持自由派干预。匹配度表示你的回答与这一画像有多接近。',
+      longDescription: '1990年代布莱尔、克林顿和吉登斯推动的中左翼革新，接受全球化市场和财政纪律，以促进就业取代福利，对犯罪强硬并支持自由派干预。',
       phrase: '我希望市场全球化，国家投资教育、以工作换福利，对犯罪及其根源毫不手软。',
       compatibility: 98
     },
@@ -3712,7 +3712,7 @@ const zh: ExampleResult[] = [
       lifespan: '1977–',
       description: '法国政治家马克龙以中间派自由改革者身份当选总统，主张市场、欧洲一体化和经济改革，试图超越左右对立。',
       imagePath: '/personalities/portraits/macron.jpg',
-      compatibility: 97
+      compatibility: 98
     },
     axes: [
       {
@@ -3720,19 +3720,19 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 74,
-        rightPercent: 26,
+        leftPercent: 65,
+        rightPercent: 35,
         dominantPole: '民主',
-        intensity: '明显'
+        intensity: '偏向'
       },
       {
         axisId: 'economia',
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 53,
-        rightPercent: 47,
-        dominantPole: '公有',
+        leftPercent: 44,
+        rightPercent: 56,
+        dominantPole: '私有',
         intensity: '均衡'
       },
       {
@@ -3740,10 +3740,10 @@ const zh: ExampleResult[] = [
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 76,
-        rightPercent: 24,
+        leftPercent: 69,
+        rightPercent: 31,
         dominantPole: '进步主义',
-        intensity: '明显'
+        intensity: '偏向'
       }
     ]
   },
@@ -3753,19 +3753,19 @@ const zh: ExampleResult[] = [
       name: '右翼民粹主义',
       category: '右翼',
       description: '动员人民反对政治和文化精英的流派，以个人化领袖为中心，结合民族主义、限制移民、传统价值、公共宗教、强力安全和反建制的经济实用主义。',
-      longDescription: '动员人民反对政治和文化精英的流派，以个人化领袖为中心，结合民族主义、限制移民、传统价值、公共宗教、强力安全和反建制的经济实用主义。匹配度表示你的回答与这一画像有多接近。',
+      longDescription: '动员人民反对政治和文化精英的流派，以个人化领袖为中心，结合民族主义、限制移民、传统价值、公共宗教、强力安全和反建制的经济实用主义。',
       phrase: '我希望人民团结起来反对脱离群众的精英，边境受控、价值传统，由领袖恢复秩序。',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
-      countryId: 'polonia',
-      name: '波兰',
-      category: '民族天主教共和国',
-      description: '东欧议会制共和国，波兰兼有民主、强烈的天主教和民族认同以及增长中的市场经济，政治以保守与自由之间的张力为特征。',
-      flagPath: '/countries/flags/polonia.png',
-      historical: false,
-      period: '',
-      compatibility: 91
+      countryId: 'imperio-alemao',
+      name: '德意志帝国',
+      category: '立宪军国君主国',
+      description: '1871年至1918年的德意志帝国结合普鲁士主导的联邦制、有限立宪君主制、帝国议会男子普选、皇帝与首相的强大权威、快速工业化、军国主义和崛起大国的外交。',
+      flagPath: '/countries/flags/imperio-alemao.png',
+      historical: true,
+      period: '1871–1918',
+      compatibility: 94
     },
     personality: {
       personalityId: 'donald-trump',
@@ -3775,7 +3775,7 @@ const zh: ExampleResult[] = [
       lifespan: '1946–',
       description: '企业家、美国总统特朗普领导MAGA运动的民族民粹主义，以关税保护、限制移民和反建制话语重新定义右翼。',
       imagePath: '/personalities/portraits/donald-trump.jpg',
-      compatibility: 97
+      compatibility: 98
     },
     axes: [
       {
@@ -3783,30 +3783,30 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 49,
-        rightPercent: 51,
+        leftPercent: 39,
+        rightPercent: 61,
         dominantPole: '专制',
-        intensity: '均衡'
+        intensity: '偏向'
       },
       {
         axisId: 'economia',
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 35,
-        rightPercent: 65,
+        leftPercent: 25,
+        rightPercent: 75,
         dominantPole: '私有',
-        intensity: '偏向'
+        intensity: '明显'
       },
       {
         axisId: 'moral',
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 8,
-        rightPercent: 92,
+        leftPercent: 21,
+        rightPercent: 79,
         dominantPole: '传统主义',
-        intensity: '非常明显'
+        intensity: '明显'
       }
     ]
   },
@@ -3816,19 +3816,19 @@ const zh: ExampleResult[] = [
       name: '威权新自由主义',
       category: '极右翼',
       description: '在军事独裁下推行激进自由市场政策的政体，实行私有化、贸易开放、任用芝加哥学派经济学家，以秩序和反共之名限制工会、政党和反对者。',
-      longDescription: '在军事独裁下推行激进自由市场政策的政体，实行私有化、贸易开放、任用芝加哥学派经济学家，以秩序和反共之名限制工会、政党和反对者。匹配度表示你的回答与这一画像有多接近。',
+      longDescription: '在军事独裁下推行激进自由市场政策的政体，实行私有化、贸易开放、任用芝加哥学派经济学家，以秩序和反共之名限制工会、政党和反对者。',
       phrase: '我希望在强力政府下开放市场、私有化、严守财政纪律，维持政治秩序并限制反对派。',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
-      countryId: 'bahrein',
-      name: '巴林',
-      category: '逊尼派海湾君主国',
-      description: '波斯湾君主国，由逊尼派哈利法家族统治什叶派多数，巴林兼有自由化的金融中心、权力有限的议会、2011年以来对反对派的镇压以及与沙特和美国的结盟。',
-      flagPath: '/countries/flags/bahrein.gif',
-      historical: false,
-      period: '',
-      compatibility: 91
+      countryId: 'chile-de-pinochet',
+      name: '皮诺切特时期的智利',
+      category: '新自由主义军事独裁',
+      description: '1973年政变产生的军事独裁，皮诺切特的智利把严酷政治镇压与率先推行新自由主义市场改革结合起来，深刻影响了国家经济和记忆。',
+      flagPath: '/countries/flags/chile-de-pinochet.png',
+      historical: true,
+      period: '1973–1990',
+      compatibility: 98
     },
     personality: {
       personalityId: 'augusto-pinochet',
@@ -3846,28 +3846,28 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 4,
-        rightPercent: 96,
+        leftPercent: 14,
+        rightPercent: 86,
         dominantPole: '专制',
-        intensity: '非常明显'
+        intensity: '明显'
       },
       {
         axisId: 'economia',
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 17,
-        rightPercent: 83,
+        leftPercent: 12,
+        rightPercent: 88,
         dominantPole: '私有',
-        intensity: '明显'
+        intensity: '非常明显'
       },
       {
         axisId: 'moral',
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 10,
-        rightPercent: 90,
+        leftPercent: 11,
+        rightPercent: 89,
         dominantPole: '传统主义',
         intensity: '非常明显'
       }
@@ -3879,19 +3879,19 @@ const zh: ExampleResult[] = [
       name: '法西斯主义',
       category: '第三立场',
       description: '鼓吹民族复兴的极端民族主义学说，拒斥自由主义和马克思主义，颂扬极权国家和唯一领袖，视行动和暴力为再生手段，把民族当作世俗宗教；除得名于意大利政权的版本外还有多种变体。',
-      longDescription: '鼓吹民族复兴的极端民族主义学说，拒斥自由主义和马克思主义，颂扬极权国家和唯一领袖，视行动和暴力为再生手段，把民族当作世俗宗教；除得名于意大利政权的版本外还有多种变体。匹配度表示你的回答与这一画像有多接近。',
+      longDescription: '鼓吹民族复兴的极端民族主义学说，拒斥自由主义和马克思主义，颂扬极权国家和唯一领袖，视行动和暴力为再生手段，把民族当作世俗宗教；除得名于意大利政权的版本外还有多种变体。',
       phrase: '我希望民族在强力国家和唯一领袖之下得到颂扬，实行军国主义、群众动员，以法团服务祖国。',
       compatibility: 98
     },
     country: {
-      countryId: 'russia',
-      name: '俄罗斯',
-      category: '国家食利威权',
-      description: '欧亚总统制共和国，俄罗斯权力集中于威权民族主义政权，经济依赖自然资源，军事力量强大，对西方采取对抗外交。',
-      flagPath: '/countries/flags/russia.gif',
-      historical: false,
-      period: '',
-      compatibility: 93
+      countryId: 'republica-social-italiana',
+      name: '意大利社会共和国',
+      category: '法西斯通敌独裁',
+      description: '1943年停战后墨索里尼在德占意大利北部建立的纳粹傀儡国。是许诺经济“社会化”的共和法西斯政权，与游击队打内战直至1945年。',
+      flagPath: '/countries/flags/republica-social-italiana.png',
+      historical: true,
+      period: '1943–1945',
+      compatibility: 98
     },
     personality: {
       personalityId: 'mussolini',
@@ -3901,7 +3901,7 @@ const zh: ExampleResult[] = [
       lifespan: '1883–1945',
       description: '法西斯主义创始人，墨索里尼以领袖崇拜和法团国家实行极权独裁。青年时无神论反教权，后因1929年《拉特兰条约》与教会结盟，出于权宜多于信仰。',
       imagePath: '/personalities/portraits/mussolini.jpg',
-      compatibility: 96
+      compatibility: 98
     },
     axes: [
       {
@@ -3909,8 +3909,8 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 2,
-        rightPercent: 98,
+        leftPercent: 11,
+        rightPercent: 89,
         dominantPole: '专制',
         intensity: '非常明显'
       },
@@ -3919,20 +3919,20 @@ const zh: ExampleResult[] = [
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 80,
-        rightPercent: 20,
+        leftPercent: 66,
+        rightPercent: 34,
         dominantPole: '公有',
-        intensity: '明显'
+        intensity: '偏向'
       },
       {
         axisId: 'moral',
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 10,
-        rightPercent: 90,
+        leftPercent: 23,
+        rightPercent: 77,
         dominantPole: '传统主义',
-        intensity: '非常明显'
+        intensity: '明显'
       }
     ]
   },
@@ -3942,9 +3942,9 @@ const zh: ExampleResult[] = [
       name: '无政府资本主义',
       category: '自由意志主义',
       description: '主张废除国家、全社会通过契约和自由市场组织起来的流派，安全、司法和服务由相互竞争的私营公司在绝对产权下提供。',
-      longDescription: '主张废除国家、全社会通过契约和自由市场组织起来的流派，安全、司法和服务由相互竞争的私营公司在绝对产权下提供。匹配度表示你的回答与这一画像有多接近。',
+      longDescription: '主张废除国家、全社会通过契约和自由市场组织起来的流派，安全、司法和服务由相互竞争的私营公司在绝对产权下提供。',
       phrase: '我希望废除国家，一切靠契约和自由市场组织，安全与司法由私营公司出售。',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
       countryId: 'eua-new-hampshire',
@@ -3954,7 +3954,7 @@ const zh: ExampleResult[] = [
       flagPath: '/countries/flags/eua-new-hampshire.png',
       historical: false,
       period: '',
-      compatibility: 87
+      compatibility: 92
     },
     personality: {
       personalityId: 'rothbard',
@@ -3964,7 +3964,7 @@ const zh: ExampleResult[] = [
       lifespan: '1926–1995',
       description: '美国经济学家罗斯巴德是无政府资本主义的主要阐述者，主张废除国家、绝对私有产权，由自由市场提供安全和司法。',
       imagePath: '/personalities/portraits/rothbard.jpg',
-      compatibility: 97
+      compatibility: 98
     },
     axes: [
       {
@@ -3972,8 +3972,8 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 87,
-        rightPercent: 13,
+        leftPercent: 78,
+        rightPercent: 22,
         dominantPole: '民主',
         intensity: '明显'
       },
@@ -3982,8 +3982,8 @@ const zh: ExampleResult[] = [
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 2,
-        rightPercent: 98,
+        leftPercent: 6,
+        rightPercent: 94,
         dominantPole: '私有',
         intensity: '非常明显'
       },
@@ -3992,10 +3992,10 @@ const zh: ExampleResult[] = [
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 65,
-        rightPercent: 35,
+        leftPercent: 54,
+        rightPercent: 46,
         dominantPole: '进步主义',
-        intensity: '偏向'
+        intensity: '均衡'
       }
     ]
   },
@@ -4005,19 +4005,19 @@ const zh: ExampleResult[] = [
       name: '无政府主义',
       category: '无政府主义',
       description: '拒绝国家和一切强制权威的哲学，主张通过自愿结社、合作和自我管理自由组织社会，以自由和平等为核心价值。',
-      longDescription: '拒绝国家和一切强制权威的哲学，主张通过自愿结社、合作和自我管理自由组织社会，以自由和平等为核心价值。匹配度表示你的回答与这一画像有多接近。',
+      longDescription: '拒绝国家和一切强制权威的哲学，主张通过自愿结社、合作和自我管理自由组织社会，以自由和平等为核心价值。',
       phrase: '我希望建立无国家社会，以自愿结社和互助组织起来，让自由和平等取代一切强制权威。',
-      compatibility: 95
+      compatibility: 98
     },
     country: {
-      countryId: 'eua-oregon',
-      name: '俄勒冈州（美国）',
-      category: '生态进步地区',
-      description: '西海岸州，俄勒冈实行邮寄投票和公民倡议，环保意识强、宗教色彩在全美最淡之列，毒品和协助死亡法律宽松，经济靠林业、科技和葡萄酒。',
-      flagPath: '/countries/flags/eua-oregon.png',
-      historical: false,
-      period: '',
-      compatibility: 95
+      countryId: 'aragao-e-catalunha-anarquistas-revolucao-espanhola',
+      name: '无政府主义的阿拉贡与加泰罗尼亚',
+      category: '集体自治无政府主义',
+      description: '西班牙革命期间，阿拉贡和加泰罗尼亚部分地区进行无政府主义实验，土地和工厂集体化、工人自治，不设中央国家组织社会。',
+      flagPath: '/countries/flags/aragao-e-catalunha-anarquistas-revolucao-espanhola.png',
+      historical: true,
+      period: '1936–1939',
+      compatibility: 98
     },
     personality: {
       personalityId: 'bakunin',
@@ -4027,7 +4027,7 @@ const zh: ExampleResult[] = [
       lifespan: '1814–1876',
       description: '俄国革命家巴枯宁是集体无政府主义大理论家，反对国家和威权马克思主义，主张自发社会革命和社区与劳动者的自由联合。',
       imagePath: '/personalities/portraits/bakunin.jpg',
-      compatibility: 96
+      compatibility: 98
     },
     axes: [
       {
@@ -4035,18 +4035,18 @@ const zh: ExampleResult[] = [
         label: '代议方式',
         leftPole: '民主',
         rightPole: '专制',
-        leftPercent: 67,
-        rightPercent: 33,
+        leftPercent: 80,
+        rightPercent: 20,
         dominantPole: '民主',
-        intensity: '偏向'
+        intensity: '明显'
       },
       {
         axisId: 'economia',
         label: '经济',
         leftPole: '公有',
         rightPole: '私有',
-        leftPercent: 73,
-        rightPercent: 27,
+        leftPercent: 81,
+        rightPercent: 19,
         dominantPole: '公有',
         intensity: '明显'
       },
@@ -4055,14 +4055,13 @@ const zh: ExampleResult[] = [
         label: '道德',
         leftPole: '进步主义',
         rightPole: '传统主义',
-        leftPercent: 93,
-        rightPercent: 7,
+        leftPercent: 81,
+        rightPercent: 19,
         dominantPole: '进步主义',
-        intensity: '非常明显'
+        intensity: '明显'
       }
     ]
   }
 ];
-
 
 export const EXAMPLE_RESULTS: ExampleResult[] = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : en;
