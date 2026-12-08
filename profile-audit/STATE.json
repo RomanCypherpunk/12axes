@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-08T11:08:43Z",
+  "lastUpdated": "2026-12-08T11:28:15Z",
   "personality": {
-    "totalProfiles": 854,
+    "totalProfiles": 858,
     "pending": [],
     "done": [
       "lenin",
@@ -858,7 +858,11 @@
       "junichiro-koizumi",
       "kotoku-shusui",
       "kakuei-tanaka",
-      "sohei-kamiya"
+      "sohei-kamiya",
+      "paul-samuelson",
+      "hyman-minsky",
+      "robert-lucas",
+      "joseph-stiglitz"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,

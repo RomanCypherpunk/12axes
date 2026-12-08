@@ -11947,5 +11947,57 @@
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%A5%9E%E8%B0%B7%E5%AE%97%E5%B9%A3%E2%91%A0_%28cropped%29.jpg",
     "imageNote": "Retrato de Sōhei Kamiya via Wikimedia Commons.",
     "religions": ["other"]
+  },
+  {
+    "id": "paul-samuelson",
+    "name": "Paul Samuelson",
+    "role": "Pai da síntese neoclássica",
+    "category": "economista",
+    "lifespan": "1915–2009",
+    "description": "Primeiro norte-americano a receber o Nobel de Economia, formalizou a economia moderna e a síntese neoclássica, defendendo uma economia mista: mercados e livre comércio com política fiscal ativa, regulação e proteção social.",
+    "imagePath": "/personalities/portraits/paul-samuelson.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_A._Samuelson%2C_economist%2C_edited.jpg",
+    "imageNote": "Retrato de Paul Samuelson via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "hyman-minsky",
+    "name": "Hyman Minsky",
+    "role": "Teórico das crises financeiras",
+    "category": "economista",
+    "lifespan": "1919–1996",
+    "description": "Economista pós-keynesiano da hipótese da instabilidade financeira: a estabilidade estimula o endividamento e gera crises. Defendeu banco central emprestador de última instância, regulação forte e o Estado como empregador de última instância.",
+    "imagePath": "/personalities/portraits/hyman-minsky.jpg",
+    "imageSourceName": "Google Imagens (miniatura)",
+    "imageSourceUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxuzLZQ7dkU8cW2XctAISLCNwqP3YHxPV6zN2FHB_jxGF2CCtu5Yl1-fDx&s=10",
+    "imageNote": "Retrato de Hyman Minsky indicado pelo autor; licença não informada.",
+    "religions": []
+  },
+  {
+    "id": "robert-lucas",
+    "name": "Robert Lucas Jr.",
+    "role": "Economista de Chicago",
+    "category": "economista",
+    "lifespan": "1937–2023",
+    "description": "Nobel de 1995 e líder da nova economia clássica de Chicago, com as expectativas racionais criticou a política de estabilização keynesiana e defendeu regras, inflação baixa, menos impostos sobre o capital e livre comércio.",
+    "imagePath": "/personalities/portraits/robert-lucas.jpg",
+    "imageSourceName": "NobelPrize.org",
+    "imageSourceUrl": "https://www.nobelprize.org/images/lucas-13470-content-portrait-mobile-tiny.jpg",
+    "imageNote": "Retrato de Robert Lucas Jr. do site do Prêmio Nobel; licença não informada.",
+    "religions": []
+  },
+  {
+    "id": "joseph-stiglitz",
+    "name": "Joseph Stiglitz",
+    "role": "Crítico do neoliberalismo",
+    "category": "economista",
+    "lifespan": "1943–",
+    "description": "Nobel de 2001 pelos estudos sobre informação assimétrica e ex-economista-chefe do Banco Mundial, critica o fundamentalismo de mercado e a globalização desregulada e defende regulação, investimento público, tributação progressiva e redução das desigualdades.",
+    "imagePath": "/personalities/portraits/joseph-stiglitz.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_E._Stiglitz%2C_2019_%28cropped%29.jpg",
+    "imageNote": "Retrato de Joseph Stiglitz via Wikimedia Commons.",
+    "religions": []
   }
 ]

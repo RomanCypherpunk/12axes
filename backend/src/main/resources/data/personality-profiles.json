@@ -14516,5 +14516,73 @@
       "moral": 13.6,
       "tecnologia": 28.7
     }
+  },
+  {
+    "personalityId": "paul-samuelson",
+    "vector": {
+      "estrutura": 38.6,
+      "representacao": 78.7,
+      "poder": 38.0,
+      "imigracao": 29.1,
+      "diplomacia": 35.0,
+      "intervencao": 48.0,
+      "economia": 57.9,
+      "controle": 54.0,
+      "comercio": 22.8,
+      "religiao": 75.7,
+      "moral": 63.9,
+      "tecnologia": 64.4
+    }
+  },
+  {
+    "personalityId": "hyman-minsky",
+    "vector": {
+      "estrutura": 32.7,
+      "representacao": 81.2,
+      "poder": 35.1,
+      "imigracao": 29.2,
+      "diplomacia": 26.6,
+      "intervencao": 55.1,
+      "economia": 66.2,
+      "controle": 62.4,
+      "comercio": 34.7,
+      "religiao": 77.1,
+      "moral": 67.3,
+      "tecnologia": 44.2
+    }
+  },
+  {
+    "personalityId": "robert-lucas",
+    "vector": {
+      "estrutura": 55.2,
+      "representacao": 74.0,
+      "poder": 35.6,
+      "imigracao": 29.4,
+      "diplomacia": 37.1,
+      "intervencao": 60.4,
+      "economia": 27.5,
+      "controle": 21.6,
+      "comercio": 9.6,
+      "religiao": 73.1,
+      "moral": 53.7,
+      "tecnologia": 74.8
+    }
+  },
+  {
+    "personalityId": "joseph-stiglitz",
+    "vector": {
+      "estrutura": 38.6,
+      "representacao": 88.4,
+      "poder": 38.7,
+      "imigracao": 28.0,
+      "diplomacia": 13.5,
+      "intervencao": 63.5,
+      "economia": 74.1,
+      "controle": 80.0,
+      "comercio": 49.5,
+      "religiao": 72.3,
+      "moral": 74.5,
+      "tecnologia": 44.2
+    }
   }
 ]
