@@ -1535,20 +1535,20 @@ const de: ExampleResult[] = [
       ideologyId: 'socialismo-marxista',
       name: 'Marxistischer Sozialismus',
       category: 'Radikale Linke',
-      description: 'Ursprüngliche Lehre von Marx: Geschichte als Klassenkampf analysieren und die Überwindung des Kapitalismus durch die proletarische Revolution vorhersagen, mit Abschaffung des Privateigentums an den Produktionsmitteln und scharfer...',
-      longDescription: 'Ursprüngliche Lehre von Marx: Geschichte als Klassenkampf analysieren und die Überwindung des Kapitalismus durch die proletarische Revolution vorhersagen, mit Abschaffung des Privateigentums an den Produktionsmitteln und scharfer Religionskritik. Die Übereinstimmung zeigt, wie nah deine Antworten an diesem Profil liegen.',
+      description: 'Ursprüngliche Lehre von Marx: Geschichte als Klassenkampf analysieren und die Überwindung des Kapitalismus durch die proletarische Revolution vorhersagen, mit Abschaffung des Privateigentums an den Produktionsmitteln und scharfer Religionskritik.',
+      longDescription: 'Ursprüngliche Lehre von Marx: Geschichte als Klassenkampf analysieren und die Überwindung des Kapitalismus durch die proletarische Revolution vorhersagen, mit Abschaffung des Privateigentums an den Produktionsmitteln und scharfer Religionskritik.',
       phrase: 'Ich will die proletarische Revolution, die das Privateigentum an den Produktionsmitteln abschafft und die Religion als Opium des Volkes überwindet.',
-      compatibility: 99
+      compatibility: 98
     },
     country: {
-      countryId: 'berlim',
-      name: 'Berlin (Deutschland)',
-      category: 'Progressiver metropolitaner Stadtstaat',
-      description: 'Als Hauptstadt und Stadtstaat machte Berlin 2026 erstmals Die Linke zur stärksten Partei. Bekannt ist es für interventionistische Mietpolitik (Volksentscheid 2021 zur Enteignung großer Vermieter), Bohème-Kultur und vielfältige Zuwanderung.',
-      flagPath: '/countries/flags/berlim.png',
-      historical: false,
-      period: '',
-      compatibility: 87
+      countryId: 'segunda-republica-espanhola',
+      name: 'Zweite Spanische Republik',
+      category: 'Säkulare parlamentarische Republik im Konflikt',
+      description: 'Geprägt vom konservativen Biennium, dem Sieg der Volksfront und dem Spanischen Bürgerkrieg, verteidigte die Republik Laizismus und parlamentarische Demokratie mit sowjetischer Unterstützung und Internationalen Brigaden gegen den franquistischen Faschismus.',
+      flagPath: '/countries/flags/segunda-republica-espanhola.png',
+      historical: true,
+      period: '1933–1939',
+      compatibility: 89
     },
     personality: {
       personalityId: 'karl-marx',
@@ -1558,6 +1558,447 @@ const de: ExampleResult[] = [
       lifespan: '1818–1883',
       description: 'Der deutsche Philosoph und Ökonom Marx schuf den historischen Materialismus und die Kritik des Kapitalismus, analysierte Klassenkampf und Ausbeutung der Arbeit und wurde zum größten Bezugspunkt von Sozialismus und Kommunismus.',
       imagePath: '/personalities/portraits/karl-marx.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Repräsentation',
+        leftPole: 'Demokratie',
+        rightPole: 'Autokratie',
+        leftPercent: 50,
+        rightPercent: 50,
+        dominantPole: 'Demokratie',
+        intensity: 'Ausgeglichen'
+      },
+      {
+        axisId: 'economia',
+        label: 'Wirtschaft',
+        leftPole: 'Öffentlich',
+        rightPole: 'Privat',
+        leftPercent: 89,
+        rightPercent: 11,
+        dominantPole: 'Öffentlich',
+        intensity: 'Sehr stark'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progressiv',
+        rightPole: 'Traditionalistisch',
+        leftPercent: 72,
+        rightPercent: 28,
+        dominantPole: 'Progressiv',
+        intensity: 'Stark'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'liberalismo-de-estado',
+      name: 'Staatsliberalismus',
+      category: 'Linke',
+      description: 'Liberale Strömung, die dem Staat eine aktive Rolle in der Wirtschaft und bei der Sicherung von Rechten zugesteht und individuelle Freiheiten und Märkte mit Regulierung und einer Politik für das Gemeinwohl und die Gleichheit verbindet.',
+      longDescription: 'Liberale Strömung, die dem Staat eine aktive Rolle in der Wirtschaft und bei der Sicherung von Rechten zugesteht und individuelle Freiheiten und Märkte mit Regulierung und einer Politik für das Gemeinwohl und die Gleichheit verbindet.',
+      phrase: 'Ich will eine Marktgesellschaft mit aktivem Staat, der die Wirtschaft reguliert und Rechte ausweitet, um das Wohl aller zu sichern.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'londres',
+      name: 'London (Vereinigtes Königreich)',
+      category: 'Kosmopolitische Labour-Region',
+      description: 'Als britische Hauptstadt und größtes Finanzzentrum Europas ist London weltoffen und stimmte gegen den Brexit. Seit 2016 vom Labour-Politiker Sadiq Khan regiert, hat es eine stadtweite Ultra-Low-Emission-Zone (ULEZ) und Ziele für bezahlbaren Wohnraum.',
+      flagPath: '/countries/flags/londres.png',
+      historical: false,
+      period: '',
+      compatibility: 96
+    },
+    personality: {
+      personalityId: 'olaf-scholz',
+      name: 'Olaf Scholz',
+      role: 'Ex-Bundeskanzler',
+      category: 'politico',
+      lifespan: '1958–',
+      description: 'Sozialdemokrat und Bundeskanzler von 2021 bis 2025: Scholz rief die Zeitenwende aus, mit 100 Milliarden Euro für die Bundeswehr und Waffen für die Ukraine, hob den Mindestlohn auf 12 Euro an und verteidigte die Schuldenbremse, bis die Ampelkoalition zerbrach.',
+      imagePath: '/personalities/portraits/olaf-scholz.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Repräsentation',
+        leftPole: 'Demokratie',
+        rightPole: 'Autokratie',
+        leftPercent: 82,
+        rightPercent: 18,
+        dominantPole: 'Demokratie',
+        intensity: 'Stark'
+      },
+      {
+        axisId: 'economia',
+        label: 'Wirtschaft',
+        leftPole: 'Öffentlich',
+        rightPole: 'Privat',
+        leftPercent: 66,
+        rightPercent: 34,
+        dominantPole: 'Öffentlich',
+        intensity: 'Tendenz'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progressiv',
+        rightPole: 'Traditionalistisch',
+        leftPercent: 78,
+        rightPercent: 22,
+        dominantPole: 'Progressiv',
+        intensity: 'Stark'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'ordoliberalismo',
+      name: 'Ordoliberalismus',
+      category: 'Mitte',
+      description: 'Deutsche liberale Freiburger Schule (Eucken, Rüstow, Müller-Armack): freier Markt innerhalb fester, vom Staat garantierter Regeln, gegen Monopole und zentrale Planung, mit christlich-ethischer Grundlage und Sozialpolitik. Ursprung der sozialen Marktwirtschaft.',
+      longDescription: 'Deutsche liberale Freiburger Schule (Eucken, Rüstow, Müller-Armack): freier Markt innerhalb fester, vom Staat garantierter Regeln, gegen Monopole und zentrale Planung, mit christlich-ethischer Grundlage und Sozialpolitik. Ursprung der sozialen Marktwirtschaft.',
+      phrase: 'Ich will einen freien Markt, der durch feste staatliche Regeln diszipliniert wird, die Monopole verhindern und die soziale Marktwirtschaft tragen.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'madrid',
+      name: 'Autonome Gemeinschaft Madrid (Spanien)',
+      category: 'Liberal-konservative Region',
+      description: 'Die Autonome Gemeinschaft um die spanische Hauptstadt wird seit 1995 von der Volkspartei regiert und wurde unter Isabel Díaz Ayuso zum Schaufenster für niedrige Steuern, wirtschaftliche Freiheit, Schulwahl und die Anziehung von Kapital und lateinamerikanischen Einwanderern.',
+      flagPath: '/countries/flags/madrid.png',
+      historical: false,
+      period: '',
+      compatibility: 96
+    },
+    personality: {
+      personalityId: 'ludwig-erhard',
+      name: 'Ludwig Erhard',
+      role: 'Vater des Wirtschaftswunders',
+      category: 'economista',
+      lifespan: '1897–1977',
+      description: 'Als Vater des deutschen Wirtschaftswunders setzte Erhard die ordoliberale soziale Marktwirtschaft um, die regulierten freien Wettbewerb, Geldwertstabilität und Sozialstaat verband, und regierte später als Bundeskanzler.',
+      imagePath: '/personalities/portraits/ludwig-erhard.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Repräsentation',
+        leftPole: 'Demokratie',
+        rightPole: 'Autokratie',
+        leftPercent: 80,
+        rightPercent: 20,
+        dominantPole: 'Demokratie',
+        intensity: 'Stark'
+      },
+      {
+        axisId: 'economia',
+        label: 'Wirtschaft',
+        leftPole: 'Öffentlich',
+        rightPole: 'Privat',
+        leftPercent: 32,
+        rightPercent: 68,
+        dominantPole: 'Privat',
+        intensity: 'Tendenz'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progressiv',
+        rightPole: 'Traditionalistisch',
+        leftPercent: 40,
+        rightPercent: 60,
+        dominantPole: 'Traditionalistisch',
+        intensity: 'Tendenz'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'nacionalismo',
+      name: 'Nationalismus',
+      category: 'Rechte',
+      description: 'Ideologie, die die Nation zum zentralen Wert macht, ihre Souveränität, Einheit und Identität verteidigt und die Interessen des Volkes und des Nationalstaats über äußere Einflüsse und Globalismus stellt.',
+      longDescription: 'Ideologie, die die Nation zum zentralen Wert macht, ihre Souveränität, Einheit und Identität verteidigt und die Interessen des Volkes und des Nationalstaats über äußere Einflüsse und Globalismus stellt.',
+      phrase: 'Ich will eine in die nationale Identität assimilierte Gesellschaft, mit strenger Ordnung und einer nach außen geschützten Wirtschaft im Namen der Souveränität des Volkes.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'republica-de-veneza',
+      name: 'Republik Venedig',
+      category: 'Oligarchisch-merkantile Republik',
+      description: 'Venedig, eine mächtige mittelalterliche Handelsrepublik, wurde von einer Handelsoligarchie regiert, die den Mittelmeerhandel beherrschte, und vereinte jahrhundertelang stabile Institutionen, eine starke Flotte und immense Wirtschaftsmacht.',
+      flagPath: '/countries/flags/republica-de-veneza.png',
+      historical: true,
+      period: '697–1797',
+      compatibility: 96
+    },
+    personality: {
+      personalityId: 'hegel',
+      name: 'Georg Wilhelm Friedrich Hegel',
+      role: 'Deutscher Idealist',
+      category: 'filosofo',
+      lifespan: '1770–1831',
+      description: 'Der deutsche Philosoph Hegel verstand die Geschichte als dialektische Entfaltung der Freiheit und sah im vernünftigen Staat, über der bürgerlichen Gesellschaft und dem isolierten Individuum, die konkrete Verwirklichung der Sittlichkeit.',
+      imagePath: '/personalities/portraits/hegel.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Repräsentation',
+        leftPole: 'Demokratie',
+        rightPole: 'Autokratie',
+        leftPercent: 38,
+        rightPercent: 62,
+        dominantPole: 'Autokratie',
+        intensity: 'Tendenz'
+      },
+      {
+        axisId: 'economia',
+        label: 'Wirtschaft',
+        leftPole: 'Öffentlich',
+        rightPole: 'Privat',
+        leftPercent: 54,
+        rightPercent: 46,
+        dominantPole: 'Öffentlich',
+        intensity: 'Ausgeglichen'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progressiv',
+        rightPole: 'Traditionalistisch',
+        leftPercent: 29,
+        rightPercent: 71,
+        dominantPole: 'Traditionalistisch',
+        intensity: 'Tendenz'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'neoliberalismo-autoritario',
+      name: 'Autoritärer Neoliberalismus',
+      category: 'Extreme Rechte',
+      description: 'Regime, das unter einer Militärdiktatur radikale Freimarktpolitik einführt, mit Privatisierungen, Handelsöffnung und Ökonomen der Chicagoer Schule, und im Namen von Ordnung und Antikommunismus Gewerkschaften, Parteien und Gegner einschränkt.',
+      longDescription: 'Regime, das unter einer Militärdiktatur radikale Freimarktpolitik einführt, mit Privatisierungen, Handelsöffnung und Ökonomen der Chicagoer Schule, und im Namen von Ordnung und Antikommunismus Gewerkschaften, Parteien und Gegner einschränkt.',
+      phrase: 'Ich will offene Märkte, Privatisierungen und Haushaltsdisziplin unter einer starken Regierung, mit politischer Ordnung und Beschränkungen für die Opposition.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'chile-de-pinochet',
+      name: 'Pinochets Chile',
+      category: 'Neoliberale Militärdiktatur',
+      description: 'Pinochets Chile, eine aus dem Putsch von 1973 hervorgegangene Militärdiktatur, vereinte schwere politische Repression mit der Pionierrolle bei der Einführung neoliberaler Freimarktreformen und prägte Wirtschaft und Erinnerung des Landes tief.',
+      flagPath: '/countries/flags/chile-de-pinochet.png',
+      historical: true,
+      period: '1973–1990',
+      compatibility: 98
+    },
+    personality: {
+      personalityId: 'augusto-pinochet',
+      name: 'Augusto Pinochet',
+      role: 'Diktator Chiles',
+      category: 'politico',
+      lifespan: '1915–2006',
+      description: 'Der chilenische General und Diktator Pinochet stürzte Allende und errichtete ein antikommunistisches Militärregime, das politische Repression, autoritären Konservatismus und neoliberale Reformen verband.',
+      imagePath: '/personalities/portraits/augusto-pinochet.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Repräsentation',
+        leftPole: 'Demokratie',
+        rightPole: 'Autokratie',
+        leftPercent: 14,
+        rightPercent: 86,
+        dominantPole: 'Autokratie',
+        intensity: 'Stark'
+      },
+      {
+        axisId: 'economia',
+        label: 'Wirtschaft',
+        leftPole: 'Öffentlich',
+        rightPole: 'Privat',
+        leftPercent: 12,
+        rightPercent: 88,
+        dominantPole: 'Privat',
+        intensity: 'Sehr stark'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progressiv',
+        rightPole: 'Traditionalistisch',
+        leftPercent: 11,
+        rightPercent: 89,
+        dominantPole: 'Traditionalistisch',
+        intensity: 'Sehr stark'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'corporativismo',
+      name: 'Korporatismus',
+      category: 'Dritte Position',
+      description: 'Modell, das die Gesellschaft in Korporationen von Arbeitern und Arbeitgebern gliedert, die in den Staat eingebunden sind, und statt Konflikt oder freiem Wettbewerb Klassenharmonie und gelenkte wirtschaftliche Zusammenarbeit anstrebt.',
+      longDescription: 'Modell, das die Gesellschaft in Korporationen von Arbeitern und Arbeitgebern gliedert, die in den Staat eingebunden sind, und statt Konflikt oder freiem Wettbewerb Klassenharmonie und gelenkte wirtschaftliche Zusammenarbeit anstrebt.',
+      phrase: 'Ich will eine Gesellschaft, die in Korporationen von Arbeitgebern und Arbeitern gegliedert und in den Staat eingebunden ist, in gelenkter Harmonie zwischen den Klassen.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'brasil-era-vargas',
+      name: 'Brasilien (Vargas-Ära)',
+      category: 'National-arbeiterorientierter Staat',
+      description: 'Unter Vargas erlebte Brasilien ein nationalistisches, entwicklungsorientiertes Regime, das staatlich gelenkte Industrialisierung, Arbeitsgesetzgebung und Machtzentralisierung förderte und die Grundlagen des brasilianischen Trabalhismo legte.',
+      flagPath: '/countries/flags/brasil-era-vargas.png',
+      historical: true,
+      period: '1930–1945',
+      compatibility: 97
+    },
+    personality: {
+      personalityId: 'bismarck',
+      name: 'Otto von Bismarck',
+      role: 'Reichsgründer',
+      category: 'politico',
+      lifespan: '1815–1898',
+      description: 'Bismarck, der Einiger Deutschlands, schuf den ersten modernen Wohlfahrtsstaat, nutzte konservative Sozialreformen, um den Sozialismus einzudämmen und die Ordnung zu stärken, und steuerte jahrzehntelang die europäische Diplomatie.',
+      imagePath: '/personalities/portraits/bismarck.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Repräsentation',
+        leftPole: 'Demokratie',
+        rightPole: 'Autokratie',
+        leftPercent: 24,
+        rightPercent: 76,
+        dominantPole: 'Autokratie',
+        intensity: 'Stark'
+      },
+      {
+        axisId: 'economia',
+        label: 'Wirtschaft',
+        leftPole: 'Öffentlich',
+        rightPole: 'Privat',
+        leftPercent: 55,
+        rightPercent: 45,
+        dominantPole: 'Öffentlich',
+        intensity: 'Ausgeglichen'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progressiv',
+        rightPole: 'Traditionalistisch',
+        leftPercent: 39,
+        rightPercent: 61,
+        dominantPole: 'Traditionalistisch',
+        intensity: 'Tendenz'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'libertarianismo-hoppeano',
+      name: 'Hoppeanischer Libertarismus',
+      category: 'Libertär',
+      description: 'Mit Hans-Hermann Hoppe verbundene Strömung, die Anarchokapitalismus, absolutes Privateigentum und Demokratiekritik vereint und gesellschaftliche Ordnungen auf Grundlage von Vertrag, freiwilligem Zusammenschluss und privater Autorität verteidigt.',
+      longDescription: 'Mit Hans-Hermann Hoppe verbundene Strömung, die Anarchokapitalismus, absolutes Privateigentum und Demokratiekritik vereint und gesellschaftliche Ordnungen auf Grundlage von Vertrag, freiwilligem Zusammenschluss und privater Autorität verteidigt.',
+      phrase: 'Ich will eine Ordnung absoluten Privateigentums, geregelt durch Verträge und durch Gemeinschaften, die ihre eigenen Regeln setzen, ohne Demokratie und ohne Staat.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'liechtenstein',
+      name: 'Liechtenstein',
+      category: 'Liberale Rentier-Monarchie',
+      description: 'Liechtenstein, ein winziges europäisches Fürstentum, ist eine wohlhabende konstitutionelle Monarchie mit starker lokaler Autonomie, einer liberalen Wirtschaft auf Basis von Finanzwesen und Industrie und einem der höchsten Pro-Kopf-Einkommen der Welt.',
+      flagPath: '/countries/flags/liechtenstein.png',
+      historical: false,
+      period: '',
+      compatibility: 90
+    },
+    personality: {
+      personalityId: 'hoppe',
+      name: 'Hans-Hermann Hoppe',
+      role: 'Anarchokapitalist',
+      category: 'economista',
+      lifespan: '1949–',
+      description: 'Der deutsche Ökonom Hoppe radikalisierte den Anarchokapitalismus, verteidigte absolutes Privateigentum und kritisierte die Demokratie als ein System, das die Freiheit aushöhlt, und schlug Gesellschaftsordnungen auf Grundlage freiwilliger Verträge vor.',
+      imagePath: '/personalities/portraits/hoppe.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: 'Repräsentation',
+        leftPole: 'Demokratie',
+        rightPole: 'Autokratie',
+        leftPercent: 42,
+        rightPercent: 58,
+        dominantPole: 'Autokratie',
+        intensity: 'Tendenz'
+      },
+      {
+        axisId: 'economia',
+        label: 'Wirtschaft',
+        leftPole: 'Öffentlich',
+        rightPole: 'Privat',
+        leftPercent: 2,
+        rightPercent: 98,
+        dominantPole: 'Privat',
+        intensity: 'Sehr stark'
+      },
+      {
+        axisId: 'moral',
+        label: 'Moral',
+        leftPole: 'Progressiv',
+        rightPole: 'Traditionalistisch',
+        leftPercent: 28,
+        rightPercent: 72,
+        dominantPole: 'Traditionalistisch',
+        intensity: 'Stark'
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'anarquismo-egoista',
+      name: 'Egoistischer Anarchismus',
+      category: 'Anarchistisch',
+      description: 'Von Max Stirner in Der Einzige und sein Eigentum (1844) begründete Strömung, die Staat, Moral, Religion und Rechte als Spuk verwirft und freiwillige Vereine von Egoisten vorschlägt, die sich nur so lange zusammenschließen, wie es ihnen nützt.',
+      longDescription: 'Von Max Stirner in Der Einzige und sein Eigentum (1844) begründete Strömung, die Staat, Moral, Religion und Rechte als Spuk verwirft und freiwillige Vereine von Egoisten vorschlägt, die sich nur so lange zusammenschließen, wie es ihnen nützt.',
+      phrase: 'Ich will den Einzigen, frei von Gott, Moral und Staat, verbündet mit Egoisten nur so lange, wie es sich lohnt, und im Besitz nur dessen, was seine Macht hält.',
+      compatibility: 98
+    },
+    country: {
+      countryId: 'eua-new-hampshire',
+      name: 'New Hampshire (Vereinigte Staaten)',
+      category: 'Libertär-fiskalische Region',
+      description: 'New Hampshire, ein kleiner Bundesstaat im Nordosten der Vereinigten Staaten, ist bekannt für seine starke libertäre Kultur, niedrige Steuern, das Fehlen einer staatlichen Einkommensteuer und ein Motto, das die Freiheit über alles stellt.',
+      flagPath: '/countries/flags/eua-new-hampshire.png',
+      historical: false,
+      period: '',
+      compatibility: 92
+    },
+    personality: {
+      personalityId: 'max-stirner',
+      name: 'Max Stirner',
+      role: 'Egoistischer Anarchist',
+      category: 'filosofo',
+      lifespan: '1806–1856',
+      description: 'Der deutsche Philosoph Stirner ist der große Bezugspunkt des egoistischen Anarchismus, verwirft Staat, Moral und Institutionen als unterdrückende Abstraktionen und stellt das souveräne Individuum und seine Interessen in den Mittelpunkt von allem.',
+      imagePath: '/personalities/portraits/max-stirner.jpg',
       compatibility: 98
     },
     axes: [
@@ -1576,73 +2017,10 @@ const de: ExampleResult[] = [
         label: 'Wirtschaft',
         leftPole: 'Öffentlich',
         rightPole: 'Privat',
-        leftPercent: 85,
-        rightPercent: 15,
-        dominantPole: 'Öffentlich',
-        intensity: 'Stark'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progressiv',
-        rightPole: 'Traditionalistisch',
-        leftPercent: 77,
-        rightPercent: 23,
-        dominantPole: 'Progressiv',
-        intensity: 'Stark'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'populismo-de-esquerda',
-      name: 'Linkspopulismus',
-      category: 'Linke',
-      description: 'Strömung, die das Volk gegen die wirtschaftlichen Eliten mobilisiert und Umverteilung, öffentliche Kontrolle, nationale Souveränität, plebiszitäre Demokratie und eine breite Sozialpolitik in volksnaher, systemkritischer Sprache...',
-      longDescription: 'Strömung, die das Volk gegen die wirtschaftlichen Eliten mobilisiert und Umverteilung, öffentliche Kontrolle, nationale Souveränität, plebiszitäre Demokratie und eine breite Sozialpolitik in volksnaher, systemkritischer Sprache verteidigt. Die Übereinstimmung zeigt, wie nah deine Antworten an diesem Profil liegen.',
-      phrase: 'Ich will das Volk gegen die wirtschaftlichen Eliten mobilisiert, mit Volksabstimmungen und einem Staat, der den Reichtum nach unten umverteilt.',
-      compatibility: 98
-    },
-    country: {
-      countryId: 'pais-de-gales',
-      name: 'Wales (Vereinigtes Königreich)',
-      category: 'Teilnation mit Arbeiter- und nationalistischer Prägung',
-      description: 'Als Teilland des Vereinigten Königreichs mit eigenem Parlament (Senedd) verbindet Wales offizielle walisisch-englische Zweisprachigkeit, eine postindustrielle Arbeiter- und Gewerkschaftstradition, allgemeine öffentliche Gesundheitsversorgung und seit 2026 eine nationalistische Regierung der Plaid Cymru.',
-      flagPath: '/countries/flags/pais-de-gales.png',
-      historical: false,
-      period: '',
-      compatibility: 90
-    },
-    personality: {
-      personalityId: 'lula-da-silva',
-      name: 'Lula da Silva',
-      role: 'Präsident Brasiliens',
-      category: 'politico',
-      lifespan: '1945–',
-      description: 'Der brasilianische Staatsmann Lula stieg vom Gewerkschaftsaktivisten zum Präsidenten Brasiliens auf und führt die Linke mit Sozialprogrammen, Armutsbekämpfung und einem Entwicklungsprojekt mit starker Staatspräsenz.',
-      imagePath: '/personalities/portraits/lula-da-silva.jpg',
-      compatibility: 97
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Repräsentation',
-        leftPole: 'Demokratie',
-        rightPole: 'Autokratie',
-        leftPercent: 66,
-        rightPercent: 34,
-        dominantPole: 'Demokratie',
+        leftPercent: 32,
+        rightPercent: 68,
+        dominantPole: 'Privat',
         intensity: 'Tendenz'
-      },
-      {
-        axisId: 'economia',
-        label: 'Wirtschaft',
-        leftPole: 'Öffentlich',
-        rightPole: 'Privat',
-        leftPercent: 93,
-        rightPercent: 7,
-        dominantPole: 'Öffentlich',
-        intensity: 'Sehr stark'
       },
       {
         axisId: 'moral',
@@ -1653,384 +2031,6 @@ const de: ExampleResult[] = [
         rightPercent: 25,
         dominantPole: 'Progressiv',
         intensity: 'Stark'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'terceira-via',
-      name: 'Dritter Weg',
-      category: 'Mitte',
-      description: 'Erneuerung der Mitte-links-Politik in den 1990er Jahren unter Blair, Clinton und Giddens: Sie akzeptiert globalisierte Märkte und Haushaltsdisziplin, ersetzt Sozialleistungen durch Arbeitsaktivierung, ist hart gegenüber...',
-      longDescription: 'Erneuerung der Mitte-links-Politik in den 1990er Jahren unter Blair, Clinton und Giddens: Sie akzeptiert globalisierte Märkte und Haushaltsdisziplin, ersetzt Sozialleistungen durch Arbeitsaktivierung, ist hart gegenüber Kriminalität und unterstützt liberale Interventionen. Die Übereinstimmung zeigt, wie nah deine Antworten an diesem Profil liegen.',
-      phrase: 'Ich will einen globalisierten Markt mit einem Staat, der in Bildung investiert, Sozialleistungen gegen Arbeit tauscht und hart gegen Kriminalität und ihre Ursachen ist.',
-      compatibility: 98
-    },
-    country: {
-      countryId: 'inglaterra',
-      name: 'England (Vereinigtes Königreich)',
-      category: 'Liberal-konservatives Teilland',
-      description: 'Das größte Teilland des Vereinigten Königreichs wird direkt von Westminster regiert, ohne eigenes Parlament, mit Staatskirche Church of England, staatlichem Gesundheitsdienst (NHS), Finanzzentrum London, Brexit-Mehrheit und wachsendem populistischem Votum.',
-      flagPath: '/countries/flags/inglaterra.png',
-      historical: false,
-      period: '',
-      compatibility: 96
-    },
-    personality: {
-      personalityId: 'macron',
-      name: 'Emmanuel Macron',
-      role: 'Präsident Frankreichs',
-      category: 'politico',
-      lifespan: '1977–',
-      description: 'Der französische Staatsmann Macron gelangte als zentristischer, liberaler Reformer ins Präsidentenamt, verteidigt Märkte, europäische Integration und Wirtschaftsreformen und will die traditionelle Spaltung zwischen links und rechts überwinden.',
-      imagePath: '/personalities/portraits/macron.jpg',
-      compatibility: 97
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Repräsentation',
-        leftPole: 'Demokratie',
-        rightPole: 'Autokratie',
-        leftPercent: 74,
-        rightPercent: 26,
-        dominantPole: 'Demokratie',
-        intensity: 'Stark'
-      },
-      {
-        axisId: 'economia',
-        label: 'Wirtschaft',
-        leftPole: 'Öffentlich',
-        rightPole: 'Privat',
-        leftPercent: 53,
-        rightPercent: 47,
-        dominantPole: 'Öffentlich',
-        intensity: 'Ausgeglichen'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progressiv',
-        rightPole: 'Traditionalistisch',
-        leftPercent: 76,
-        rightPercent: 24,
-        dominantPole: 'Progressiv',
-        intensity: 'Stark'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'populismo-de-direita',
-      name: 'Rechtspopulismus',
-      category: 'Rechte',
-      description: 'Strömung, die das Volk gegen politische und kulturelle Eliten mobilisiert und Nationalismus, Einwanderungsbeschränkung, traditionelle Werte, öffentliche Religion, starke Sicherheit und systemkritischen wirtschaftlichen...',
-      longDescription: 'Strömung, die das Volk gegen politische und kulturelle Eliten mobilisiert und Nationalismus, Einwanderungsbeschränkung, traditionelle Werte, öffentliche Religion, starke Sicherheit und systemkritischen wirtschaftlichen Pragmatismus um personalistische Führer verbindet. Die Übereinstimmung zeigt, wie nah deine Antworten an diesem Profil liegen.',
-      phrase: 'Ich will ein Volk, vereint gegen Eliten, die ihm fern sind, mit kontrollierten Grenzen, traditionellen Werten und einem Führer, der die Ordnung wiederherstellt.',
-      compatibility: 99
-    },
-    country: {
-      countryId: 'polonia',
-      name: 'Polen',
-      category: 'Nationalkatholische Republik',
-      description: 'Polen, eine parlamentarische Republik in Osteuropa, verbindet Demokratie, eine starke katholische und nationalistische Identität und eine wachsende Marktwirtschaft, mit einer von Spannungen zwischen Konservatismus und Liberalismus geprägten Politik.',
-      flagPath: '/countries/flags/polonia.png',
-      historical: false,
-      period: '',
-      compatibility: 91
-    },
-    personality: {
-      personalityId: 'donald-trump',
-      name: 'Donald Trump',
-      role: '47. US-Präsident',
-      category: 'politico',
-      lifespan: '1946–',
-      description: 'Der Unternehmer und US-Präsident Trump führt den nationalistischen Populismus der MAGA-Bewegung an, mit Schutzzoll-Protektionismus, restriktiver Einwanderungspolitik und Anti-Establishment-Rhetorik, die die Rechte neu definiert hat.',
-      imagePath: '/personalities/portraits/donald-trump.jpg',
-      compatibility: 97
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Repräsentation',
-        leftPole: 'Demokratie',
-        rightPole: 'Autokratie',
-        leftPercent: 49,
-        rightPercent: 51,
-        dominantPole: 'Autokratie',
-        intensity: 'Ausgeglichen'
-      },
-      {
-        axisId: 'economia',
-        label: 'Wirtschaft',
-        leftPole: 'Öffentlich',
-        rightPole: 'Privat',
-        leftPercent: 35,
-        rightPercent: 65,
-        dominantPole: 'Privat',
-        intensity: 'Tendenz'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progressiv',
-        rightPole: 'Traditionalistisch',
-        leftPercent: 8,
-        rightPercent: 92,
-        dominantPole: 'Traditionalistisch',
-        intensity: 'Sehr stark'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'neoliberalismo-autoritario',
-      name: 'Autoritärer Neoliberalismus',
-      category: 'Extreme Rechte',
-      description: 'Regime, das unter einer Militärdiktatur radikale Freimarktpolitik einführt, mit Privatisierungen, Handelsöffnung und Ökonomen der Chicagoer Schule, und im Namen von Ordnung und Antikommunismus Gewerkschaften, Parteien und Gegner...',
-      longDescription: 'Regime, das unter einer Militärdiktatur radikale Freimarktpolitik einführt, mit Privatisierungen, Handelsöffnung und Ökonomen der Chicagoer Schule, und im Namen von Ordnung und Antikommunismus Gewerkschaften, Parteien und Gegner einschränkt. Die Übereinstimmung zeigt, wie nah deine Antworten an diesem Profil liegen.',
-      phrase: 'Ich will offene Märkte, Privatisierungen und Haushaltsdisziplin unter einer starken Regierung, mit politischer Ordnung und Beschränkungen für die Opposition.',
-      compatibility: 99
-    },
-    country: {
-      countryId: 'bahrein',
-      name: 'Bahrain',
-      category: 'Sunnitische Golfmonarchie',
-      description: 'Die Golfmonarchie Bahrain wird von der sunnitischen Dynastie Al Chalifa über eine schiitische Mehrheit regiert und verbindet ein liberalisiertes Finanzzentrum, ein Parlament mit begrenzten Befugnissen, Unterdrückung der Opposition seit 2011 und die Anlehnung an Saudi-Arabien und die USA.',
-      flagPath: '/countries/flags/bahrein.gif',
-      historical: false,
-      period: '',
-      compatibility: 91
-    },
-    personality: {
-      personalityId: 'augusto-pinochet',
-      name: 'Augusto Pinochet',
-      role: 'Diktator Chiles',
-      category: 'politico',
-      lifespan: '1915–2006',
-      description: 'Der chilenische General und Diktator Pinochet stürzte Allende und errichtete ein antikommunistisches Militärregime, das politische Repression, autoritären Konservatismus und neoliberale Reformen verband.',
-      imagePath: '/personalities/portraits/augusto-pinochet.jpg',
-      compatibility: 98
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Repräsentation',
-        leftPole: 'Demokratie',
-        rightPole: 'Autokratie',
-        leftPercent: 4,
-        rightPercent: 96,
-        dominantPole: 'Autokratie',
-        intensity: 'Sehr stark'
-      },
-      {
-        axisId: 'economia',
-        label: 'Wirtschaft',
-        leftPole: 'Öffentlich',
-        rightPole: 'Privat',
-        leftPercent: 17,
-        rightPercent: 83,
-        dominantPole: 'Privat',
-        intensity: 'Stark'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progressiv',
-        rightPole: 'Traditionalistisch',
-        leftPercent: 10,
-        rightPercent: 90,
-        dominantPole: 'Traditionalistisch',
-        intensity: 'Sehr stark'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'fascismo',
-      name: 'Faschismus',
-      category: 'Dritte Position',
-      description: 'Ultranationalistische Doktrin der nationalen Wiedergeburt, die Liberalismus und Marxismus ablehnt, den totalitären Staat und die Führung eines einzigen Chefs verherrlicht, Aktion und Gewalt als Mittel der Erneuerung sieht und die...',
-      longDescription: 'Ultranationalistische Doktrin der nationalen Wiedergeburt, die Liberalismus und Marxismus ablehnt, den totalitären Staat und die Führung eines einzigen Chefs verherrlicht, Aktion und Gewalt als Mittel der Erneuerung sieht und die Nation als säkulare Religion behandelt. Die Übereinstimmung zeigt, wie nah deine Antworten an diesem Profil liegen.',
-      phrase: 'Ich will eine Nation, die unter einem starken Staat und einem einzigen Führer erhöht wird, mit Militarismus, Massenmobilisierung und Korporationen im Dienst des Vaterlands.',
-      compatibility: 98
-    },
-    country: {
-      countryId: 'russia',
-      name: 'Russland',
-      category: 'Etatistisch-rentierstaatlicher Autoritarismus',
-      description: 'Russland, eine eurasische präsidentielle Republik, bündelt die Macht in einem autoritären, nationalistischen Regime, mit einer von Rohstoffen abhängigen Wirtschaft, einem starken Militärapparat und einer Außenpolitik der Konfrontation mit dem Westen.',
-      flagPath: '/countries/flags/russia.gif',
-      historical: false,
-      period: '',
-      compatibility: 93
-    },
-    personality: {
-      personalityId: 'mussolini',
-      name: 'Benito Mussolini',
-      role: 'Begründer des Faschismus',
-      category: 'politico',
-      lifespan: '1883–1945',
-      description: 'Als Schöpfer des Faschismus regierte Mussolini Italien als totalitäre Diktatur aus Führerkult und korporatistischem Staat. In der Jugend Atheist und Antiklerikaler, machte er die Kirche 1929 mit den Lateranverträgen eher aus Kalkül als aus Glauben zum politischen Verbündeten.',
-      imagePath: '/personalities/portraits/mussolini.jpg',
-      compatibility: 96
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Repräsentation',
-        leftPole: 'Demokratie',
-        rightPole: 'Autokratie',
-        leftPercent: 2,
-        rightPercent: 98,
-        dominantPole: 'Autokratie',
-        intensity: 'Sehr stark'
-      },
-      {
-        axisId: 'economia',
-        label: 'Wirtschaft',
-        leftPole: 'Öffentlich',
-        rightPole: 'Privat',
-        leftPercent: 80,
-        rightPercent: 20,
-        dominantPole: 'Öffentlich',
-        intensity: 'Stark'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progressiv',
-        rightPole: 'Traditionalistisch',
-        leftPercent: 10,
-        rightPercent: 90,
-        dominantPole: 'Traditionalistisch',
-        intensity: 'Sehr stark'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'anarcocapitalismo',
-      name: 'Anarchokapitalismus',
-      category: 'Libertär',
-      description: 'Strömung, die vorschlägt, den Staat abzuschaffen und die gesamte Gesellschaft über Verträge und freie Märkte zu organisieren, mit Sicherheit, Justiz und Dienstleistungen konkurrierender Privatunternehmen unter absoluten...',
-      longDescription: 'Strömung, die vorschlägt, den Staat abzuschaffen und die gesamte Gesellschaft über Verträge und freie Märkte zu organisieren, mit Sicherheit, Justiz und Dienstleistungen konkurrierender Privatunternehmen unter absoluten Eigentumsrechten. Die Übereinstimmung zeigt, wie nah deine Antworten an diesem Profil liegen.',
-      phrase: 'Ich will den Staat abschaffen und alles über Verträge und freie Märkte organisieren, mit Sicherheit und Justiz, die private Unternehmen verkaufen.',
-      compatibility: 99
-    },
-    country: {
-      countryId: 'eua-new-hampshire',
-      name: 'New Hampshire (Vereinigte Staaten)',
-      category: 'Libertär-fiskalische Region',
-      description: 'New Hampshire, ein kleiner Bundesstaat im Nordosten der Vereinigten Staaten, ist bekannt für seine starke libertäre Kultur, niedrige Steuern, das Fehlen einer staatlichen Einkommensteuer und ein Motto, das die Freiheit über alles stellt.',
-      flagPath: '/countries/flags/eua-new-hampshire.png',
-      historical: false,
-      period: '',
-      compatibility: 87
-    },
-    personality: {
-      personalityId: 'rothbard',
-      name: 'Murray Rothbard',
-      role: 'Vater des Anarchokapitalismus',
-      category: 'economista',
-      lifespan: '1926–1995',
-      description: 'Der amerikanische Ökonom Rothbard war der wichtigste Formulierer des Anarchokapitalismus und verteidigte die Abschaffung des Staates, absolutes Privateigentum und die Bereitstellung von Sicherheit und Recht durch den freien Markt.',
-      imagePath: '/personalities/portraits/rothbard.jpg',
-      compatibility: 97
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Repräsentation',
-        leftPole: 'Demokratie',
-        rightPole: 'Autokratie',
-        leftPercent: 87,
-        rightPercent: 13,
-        dominantPole: 'Demokratie',
-        intensity: 'Stark'
-      },
-      {
-        axisId: 'economia',
-        label: 'Wirtschaft',
-        leftPole: 'Öffentlich',
-        rightPole: 'Privat',
-        leftPercent: 2,
-        rightPercent: 98,
-        dominantPole: 'Privat',
-        intensity: 'Sehr stark'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progressiv',
-        rightPole: 'Traditionalistisch',
-        leftPercent: 65,
-        rightPercent: 35,
-        dominantPole: 'Progressiv',
-        intensity: 'Tendenz'
-      }
-    ]
-  },
-  {
-    ideology: {
-      ideologyId: 'anarquismo',
-      name: 'Anarchismus',
-      category: 'Anarchistisch',
-      description: 'Philosophie, die den Staat und jede zwingende Autorität ablehnt und die freie Organisation der Gesellschaft durch freiwillige Zusammenschlüsse, Kooperation und Selbstverwaltung verteidigt, mit Freiheit und Gleichheit als...',
-      longDescription: 'Philosophie, die den Staat und jede zwingende Autorität ablehnt und die freie Organisation der Gesellschaft durch freiwillige Zusammenschlüsse, Kooperation und Selbstverwaltung verteidigt, mit Freiheit und Gleichheit als zentralen Werten. Die Übereinstimmung zeigt, wie nah deine Antworten an diesem Profil liegen.',
-      phrase: 'Ich will eine staatenlose Gesellschaft, organisiert durch freiwillige Zusammenschlüsse und gegenseitige Hilfe, in der Freiheit und Gleichheit jede Zwangsautorität ersetzen.',
-      compatibility: 95
-    },
-    country: {
-      countryId: 'eua-oregon',
-      name: 'Oregon (Vereinigte Staaten)',
-      category: 'Ökologisch-progressive Region',
-      description: 'Der Staat an der Westküste verbindet Briefwahl, Bürgerinitiativen, Umweltschutz und eine der am wenigsten religiösen Bevölkerungen des Landes mit liberalen Gesetzen zu Drogen und Sterbehilfe und einer Wirtschaft aus Forstwirtschaft, Technologie und Wein.',
-      flagPath: '/countries/flags/eua-oregon.png',
-      historical: false,
-      period: '',
-      compatibility: 95
-    },
-    personality: {
-      personalityId: 'bakunin',
-      name: 'Michail Bakunin',
-      role: 'Kollektivanarchismus-Gründer',
-      category: 'teorico',
-      lifespan: '1814–1876',
-      description: 'Der russische Revolutionär Bakunin war der große Theoretiker des kollektivistischen Anarchismus, wandte sich gegen Staat und autoritären Marxismus und verteidigte die spontane soziale Revolution und die freie Föderation von Gemeinschaften und Arbeitern.',
-      imagePath: '/personalities/portraits/bakunin.jpg',
-      compatibility: 96
-    },
-    axes: [
-      {
-        axisId: 'representacao',
-        label: 'Repräsentation',
-        leftPole: 'Demokratie',
-        rightPole: 'Autokratie',
-        leftPercent: 67,
-        rightPercent: 33,
-        dominantPole: 'Demokratie',
-        intensity: 'Tendenz'
-      },
-      {
-        axisId: 'economia',
-        label: 'Wirtschaft',
-        leftPole: 'Öffentlich',
-        rightPole: 'Privat',
-        leftPercent: 73,
-        rightPercent: 27,
-        dominantPole: 'Öffentlich',
-        intensity: 'Stark'
-      },
-      {
-        axisId: 'moral',
-        label: 'Moral',
-        leftPole: 'Progressiv',
-        rightPole: 'Traditionalistisch',
-        leftPercent: 93,
-        rightPercent: 7,
-        dominantPole: 'Progressiv',
-        intensity: 'Sehr stark'
       }
     ]
   }
