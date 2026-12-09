@@ -14659,5 +14659,74 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "augusto-cesar-sandino",
+    "name": "Augusto César Sandino",
+    "role": "Guerrilheiro antiimperialista",
+    "category": "politico",
+    "lifespan": "1895–1934",
+    "description": "Líder da guerrilha camponesa que enfrentou a ocupação militar dos EUA na Nicarágua entre 1927 e 1933. Nacionalista antiimperialista de ideias espiritualistas e populares, foi assassinado pela Guarda Nacional e inspirou a Frente Sandinista.",
+    "imagePath": "/personalities/portraits/augusto-cesar-sandino.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://pt.wikipedia.org/wiki/Augusto_C%C3%A9sar_Sandino",
+    "imageNote": "Retrato de Augusto César Sandino via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "other"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "daniel-ortega",
+    "name": "Daniel Ortega",
+    "role": "Líder sandinista da Nicarágua",
+    "category": "politico",
+    "lifespan": "1945–",
+    "description": "Comandante da Frente Sandinista, derrubou Somoza em 1979 e governa a Nicarágua desde 2007, depois de um primeiro mandato nos anos 1980. Com a vice Rosario Murillo, concentrou poder, fechou a oposição e a imprensa e reprimiu a Igreja.",
+    "imagePath": "/personalities/portraits/daniel-ortega.jpg",
+    "imageSourceName": "Google Imagens (imagem indicada pelo autor do projeto)",
+    "imageSourceUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMKGOv-sXd2FjTXTOjTz13h22aiYCv4_zw8JZsbJ6PQ&s=10",
+    "imageNote": "Retrato de Daniel Ortega indicado pelo autor do projeto; redimensionado e recomprimido.",
+    "religions": [
+      "catholic",
+      "protestant"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "joao-pedro-stedile",
+    "name": "João Pedro Stedile",
+    "role": "Líder do MST",
+    "category": "ativista",
+    "lifespan": "1953–",
+    "description": "Economista gaúcho e uma das principais lideranças do Movimento dos Trabalhadores Rurais Sem Terra (MST) e da Via Campesina. Defende reforma agrária popular, soberania alimentar, crítica ao agronegócio e um projeto de país socialista.",
+    "imagePath": "/personalities/portraits/joao-pedro-stedile.jpg",
+    "imageSourceName": "X / Twitter (imagem indicada pelo autor do projeto)",
+    "imageSourceUrl": "https://pbs.twimg.com/profile_images/1866518892836757506/0m0YXBy0_400x400.jpg",
+    "imageNote": "Retrato de João Pedro Stedile indicado pelo autor do projeto; redimensionado e recomprimido.",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "tomas-borge",
+    "name": "Tomás Borge",
+    "role": "Fundador da FSLN",
+    "category": "politico",
+    "lifespan": "1930–2012",
+    "description": "Cofundador da Frente Sandinista (FSLN) e último sobrevivente dos fundadores, foi ministro do Interior de 1979 a 1990, no comando da polícia e da segurança do regime. Poeta marxista próximo da teologia da libertação, ficou conhecido pela dureza com os adversários.",
+    "imagePath": "/personalities/portraits/tomas-borge.jpg",
+    "imageSourceName": "Wikimedia Commons / Bundesarchiv",
+    "imageSourceUrl": "https://pt.wikipedia.org/wiki/Tom%C3%A1s_Borge",
+    "imageNote": "Retrato de Tomás Borge (Bundesarchiv, CC BY-SA 3.0 DE) via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   }
 ]

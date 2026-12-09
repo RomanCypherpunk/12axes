@@ -14618,5 +14618,73 @@
       "moral": 5.2,
       "tecnologia": 16.8
     }
+  },
+  {
+    "personalityId": "augusto-cesar-sandino",
+    "vector": {
+      "estrutura": 30.9,
+      "representacao": 66.2,
+      "poder": 49.8,
+      "imigracao": 51.5,
+      "diplomacia": 47.9,
+      "intervencao": 71.0,
+      "economia": 78.6,
+      "controle": 76.0,
+      "comercio": 74.2,
+      "religiao": 28.1,
+      "moral": 30.9,
+      "tecnologia": 29.4
+    }
+  },
+  {
+    "personalityId": "tomas-borge",
+    "vector": {
+      "estrutura": 22.1,
+      "representacao": 41.4,
+      "poder": 86.3,
+      "imigracao": 33.2,
+      "diplomacia": 49.4,
+      "intervencao": 62.8,
+      "economia": 93.6,
+      "controle": 91.0,
+      "comercio": 81.0,
+      "religiao": 56.6,
+      "moral": 42.2,
+      "tecnologia": 69.0
+    }
+  },
+  {
+    "personalityId": "daniel-ortega",
+    "vector": {
+      "estrutura": 18.5,
+      "representacao": 17.6,
+      "poder": 88.7,
+      "imigracao": 72.6,
+      "diplomacia": 75.6,
+      "intervencao": 43.8,
+      "economia": 57.6,
+      "controle": 74.8,
+      "comercio": 41.2,
+      "religiao": 23.8,
+      "moral": 17.4,
+      "tecnologia": 63.0
+    }
+  },
+  {
+    "personalityId": "joao-pedro-stedile",
+    "vector": {
+      "estrutura": 25.7,
+      "representacao": 92.2,
+      "poder": 32.3,
+      "imigracao": 10.1,
+      "diplomacia": 28.8,
+      "intervencao": 60.3,
+      "economia": 96.0,
+      "controle": 91.0,
+      "comercio": 82.2,
+      "religiao": 60.4,
+      "moral": 81.6,
+      "tecnologia": 26.2
+    }
   }
 ]
