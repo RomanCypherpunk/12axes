@@ -5762,5 +5762,22 @@
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_China_%281912%E2%80%931928%29.svg",
     "flagNote": "Bandeira das cinco cores.",
     "religions": []
+  },
+  {
+    "id": "reino-da-iugoslavia",
+    "name": "Reino da Iugoslávia",
+    "category": "Monarquia autoritária multiétnica",
+    "description": "Monarquia dos Karađorđević que uniu sérvios, croatas e eslovenos: centralismo sérvio, parlamento instável, ditadura real de Alexandre desde 1929, reforma agrária, tensão croata e aproximação com o Eixo antes do golpe de 1941.",
+    "flagPath": "/countries/flags/reino-da-iugoslavia.png",
+    "historical": true,
+    "period": "1918–1941",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Yugoslavia_%281918%E2%80%931941%29.svg",
+    "flagNote": "Bandeira tricolor do reino.",
+    "religions": [
+      "orthodox"
+    ]
   }
 ]

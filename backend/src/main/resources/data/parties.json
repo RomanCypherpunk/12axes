@@ -3973,5 +3973,21 @@
     "historical": false,
     "period": "",
     "religions": []
+  },
+  {
+    "id": "zbor",
+    "name": "Movimento Nacional Iugoslavo (ZBOR)",
+    "category": "Movimento",
+    "description": "Movimento fascista-clerical sérvio de Dimitrije Ljotić: monarquismo, cristianismo ortodoxo, corporativismo, antissemitismo, antimaçonaria e anticomunismo. Pouco votado, colaborou com a ocupação alemã por meio do Corpo Voluntário Sérvio.",
+    "logoPath": "/parties/logos/zbor.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_Yugoslav_National_Movement.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "reino-da-iugoslavia",
+    "historical": true,
+    "period": "1935–1945",
+    "religions": [
+      "orthodox"
+    ]
   }
 ]
