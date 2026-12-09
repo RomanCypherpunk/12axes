@@ -107,9 +107,12 @@ export function flowProgress(
     const theme = step.theme === undefined ? -1 : themeIds.indexOf(step.theme);
     return theme >= 0 && !RELIGION_STEP_IDS.includes(step.id) ? themeSeg[theme] : SEGMENTS - 1;
   };
+  // Versão em que as perguntas comuns já somam o total anunciado (240): as de arquétipo não entram na conta, senão o
+  // contador não teria número para mostrar (ficava em "0 de 240").
+  const stepsUncounted = advertised !== undefined && questionCount >= advertised;
   const perSegment = new Array<number>(SEGMENTS).fill(0);
   const placed: ({ segment: number; rank: number } | null)[] = flow.map((entry) => {
-    if (!isCounted(entry, steps)) {
+    if (!isCounted(entry, steps) || (entry.kind === 'step' && stepsUncounted)) {
       return null;
     }
     const segment = segmentOf(entry);

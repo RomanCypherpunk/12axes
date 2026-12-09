@@ -12082,12 +12082,12 @@
 
 /* Pergunta de religião: alternativas como botões numa grade (3 colunas no desktop, 2 no mobile),
    com o ícone em cima do nome, em vez da lista de uma coluna das outras perguntas. */
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-grid {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -12097,26 +12097,26 @@
   padding: 16px 10px;
   text-align: center;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option > span:last-child {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option > span:last-child {
   display: none;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option .answer-icon {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option .answer-icon {
   width: 40px;
   height: 40px;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-letter .archetype-option-ico {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-letter .archetype-option-ico {
   width: 20px;
   height: 20px;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option,
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option:hover:not(:disabled),
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option.selected,
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option:focus-visible {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option,
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option:hover:not(:disabled),
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option.selected,
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option:focus-visible {
   transform: none;
 }
 /* Alternativa em faixa (ex.: "Sem religião"): linha inteira, ícone ao lado do nome, um pouco afastada
    da grade para ler como "nenhuma das opções acima". */
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option--wide {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option--wide {
   grid-column: 1 / -1;
   flex-direction: row;
   gap: 12px;
@@ -12124,23 +12124,23 @@
   padding: 12px 18px;
   margin-top: 6px;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option--wide .answer-icon {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option--wide .answer-icon {
   width: 34px;
   height: 34px;
 }
 @media (hover: hover) and (pointer: fine) {
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option:hover:not(:disabled) {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option:hover:not(:disabled) {
     transform: translateY(-2px);
   }
 }
 @media (max-width: 760px) {
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-grid {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
   }
   /* No celular as alternativas viram cards baixos, com o ícone ao lado do nome: a pergunta inteira
      (seis religiões, "sem religião" e os botões) cabe na primeira dobra, sem rolar. */
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option {
     flex-direction: row;
     justify-content: flex-start;
     gap: 10px;
@@ -12150,20 +12150,20 @@
     font-size: 14px;
     line-height: 1.2;
   }
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option .answer-icon {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option .answer-icon {
     flex: none;
     width: 32px;
     height: 32px;
   }
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-letter .archetype-option-ico {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-letter .archetype-option-ico {
     width: 17px;
     height: 17px;
   }
   /* Número ímpar de alternativas (ex.: 3 vertentes cristãs): a última ocupa a largura toda. */
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option:nth-child(odd):last-child {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option:nth-child(odd):last-child {
     grid-column: 1 / -1;
   }
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .archetype-option--wide {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option--wide {
     min-height: 54px;
     padding: 8px 12px;
     margin-top: 0;
@@ -12172,11 +12172,11 @@
 
 /* Pergunta de região: quatro cartões em 2 colunas (também no celular). Globo à esquerda, marcador de seleção à direita,
    nome e bandeiras embaixo, alinhados à esquerda. */
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-grid:has(.archetype-flags) {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-grid:has(.archetype-flags) {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) {
   position: relative;
   display: grid;
   grid-template-columns: 1fr;
@@ -12191,16 +12191,16 @@
   font-size: 1rem;
   line-height: 1.2;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) .answer-icon {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) .answer-icon {
   width: 42px;
   height: 42px;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) > span:first-child {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) > span:first-child {
   padding-right: 30px;
   align-self: start;
   font-weight: 700;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option > span.archetype-flags {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option > span.archetype-flags {
   display: flex;
   flex: none;
   width: auto;
@@ -12222,7 +12222,7 @@
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink, #111) 12%, transparent);
 }
 /* Marcador de seleção (círculo vazio; cheio com o visto quando escolhida). */
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags)::after {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags)::after {
   content: "";
   position: absolute;
   top: 16px;
@@ -12241,12 +12241,12 @@
   background-color: transparent;
   transition: none;  animation: none;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags) {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags) {
   background: color-mix(in srgb, var(--floresta, #102E24) 7%, var(--paper, #fbf9f3));
   color: var(--floresta, #102E24);
   border-color: var(--floresta, #102E24);
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags)::after {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags)::after {
   opacity: 1;
   transform: none;
   transition: none;
@@ -12254,17 +12254,17 @@
   border-color: var(--floresta, #102E24);
   background: var(--floresta, #102E24) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center / 14px no-repeat;
 }
-.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags) .answer-icon {
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags) .answer-icon {
   background: var(--floresta, #102E24);
   color: #fff;
 }
 @media (max-width: 760px) {
   /* Celular: as quatro alternativas em linhas, nome à esquerda e bandeiras à direita, sem o marcador, para usar a largura toda. */
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-grid:has(.archetype-flags) {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-grid:has(.archetype-flags) {
     grid-template-columns: 1fr;
     gap: 8px;
   }
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -12274,15 +12274,15 @@
     padding: 10px 14px;
     font-size: 15px;
   }
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) > span:first-child {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) > span:first-child {
     padding-right: 0;
     align-self: center;
   }
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option > span.archetype-flags {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option > span.archetype-flags {
     align-self: center;
     justify-self: auto;
   }
-  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags)::after {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags)::after {
     display: none;
   }
   .archetype-flags img {
@@ -12871,5 +12871,24 @@ html[data-quiz-theme="dark"] .e-nav-actions .e-pref > summary {
     width: auto;
     min-width: 0;
     margin-top: 6px;
+  }
+}
+
+/* Celular: o cabeçalho do quiz mostra só idioma e tema (região e religião ficam no desktop),
+   e o botão de tema segue o mesmo contorno, altura e espaçamento do botão de idioma. */
+@media (max-width: 760px) {
+  .e-nav-actions .e-pref:nth-of-type(n + 2) { display: none; }
+  .e-nav-actions { gap: 6px; }
+  .e-nav-actions .theme-toggle {
+    width: 38px;
+    height: 38px;
+    border: 1.5px solid #D2CEC2;
+    background: transparent;
+    color: #6F736E;
+  }
+  .e-nav-actions .theme-toggle svg { width: 20px; height: 20px; }
+  html[data-quiz-theme="dark"] .e-nav-actions .theme-toggle {
+    border-color: #3A3F3B;
+    color: #A7ABA5;
   }
 }

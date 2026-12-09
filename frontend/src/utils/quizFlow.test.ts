@@ -129,3 +129,15 @@ describe('region step', () => {
     expect(flowProgress(flow, withRegion, nineThemes, 24, flow.length - 1, ADVERTISED_QUESTIONS.short).current).toBe(36);
   });
 });
+
+describe('flowProgress in the 240 version', () => {
+  it('counts only the common questions, so the counter starts at 1 and ends at 240', () => {
+    const steps = [step('regiao'), ...nineRoots, step('religiao')];
+    const flow = buildFlow(240, steps, nineThemes);
+    const shown = flow.map((_, index) => flowProgress(flow, steps, nineThemes, 240, index, 240).current);
+    expect(shown[0]).toBe(1);
+    expect(Math.min(...shown)).toBeGreaterThanOrEqual(1);
+    expect(shown.at(-1)).toBe(240);
+    expect(shown.every((value, index) => index === 0 || value >= shown[index - 1])).toBe(true);
+  });
+});
