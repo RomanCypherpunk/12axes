@@ -151,7 +151,7 @@ Depois de gravar o arquivo, responda apenas com "OK {catalog}:{id}" e um resumo 
 ```
 
 Depois cole o conteúdo de `questions-template.txt` (que já começa com `=== PERGUNTAS POR EIXO ===`)
-e, no fim, o bloco das **perguntas de arquétipo**, gerado a partir de `archetype-questions.json`:
+e, no fim, o bloco das **perguntas de arquétipo**, gerado a partir de `archetype-questions-v2.json`:
 
 ```powershell
 python profile-audit/profile_vector.py --prompt-block
@@ -275,10 +275,15 @@ Depois de mesclar, atualizar o `STATE.json` e limpar os arquivos, informe ao usu
 concluído (quantos pending restam naquele catálogo) e **pergunte se deve continuar para o próximo
 lote**. Só dispare o próximo lote de 15 após confirmação explícita — não encadeie lotes sozinho.
 
+> **O quiz do usuário mudou:** desde 2026-12 o usuário responde **árvores de arquétipo** (`archetype-trees.json`, 9 temas de
+> até 3 níveis, resposta final com peso 2). Os perfis continuam respondendo o banco de 24 alternativas descrito abaixo, que
+> agora vive em `archetype-questions-v2.json` (cópia exata do banco anterior à troca), para o catálogo inteiro ser medido do
+> mesmo jeito e os vetores auditados serem recalculados iguais. Não há reauditoria por causa da troca.
+
 ## Perguntas de arquétipo
 
 Além das 240 perguntas, o quiz do usuário tem **perguntas de arquétipo** de múltipla escolha
-(`backend/src/main/resources/data/archetype-questions.json`: sociedade, poder, economia, mundo,
+(`backend/src/main/resources/data/archetype-questions-v2.json`: sociedade, poder, economia, mundo,
 tecnologia). Cada pergunta tem um banco de 24 alternativas, 3 por espectro (as 8 categorias de
 `ideologies.json`, no campo `spectrum`). Cada alternativa tem `effects` por eixo, na mesma escala do
 vetor (0–100, 100 = polo esquerdo de `axes.json`), e entra no resultado do usuário como uma resposta a

@@ -130,7 +130,7 @@ English is kept by hand. Other languages (`i18n/es/`, `i18n/de/`, `i18n/it/`, `i
 |------|----------|
 | `axes.json` | The 12 axes, their poles and labels |
 | `questions-pool.json` | 240 questions, with axis, polarity, and weight |
-| `archetype-questions.json` | The five multiple-choice questions |
+| `archetype-trees.json` | The nine archetype question trees (up to 3 levels; the final answer scores on the axes) |
 | `ideologies.json` / `ideology-profiles.json` | Ideologies and their 12-axis vectors |
 | `countries.json` / `countries-profiles.json` | Countries, regions, and historical regimes |
 | `personalities.json` / `personality-profiles.json` | Political figures and intellectuals |

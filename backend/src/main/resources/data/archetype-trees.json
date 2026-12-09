@@ -1,0 +1,4418 @@
+[
+  {
+    "id": "economia",
+    "label": {
+      "pt": "Economia",
+      "en": "Economy",
+      "es": "Economía",
+      "de": "Wirtschaft",
+      "it": "Economia",
+      "ru": "Экономика",
+      "fr": "Économie",
+      "zh": "经济",
+      "hi": "अर्थव्यवस्था"
+    },
+    "text": {
+      "pt": "Qual sistema econômico deve ser adotado?",
+      "en": "Which economic system should be adopted?",
+      "es": "¿Qué sistema económico debe adoptarse?",
+      "de": "Welches Wirtschaftssystem soll gelten?",
+      "it": "Quale sistema economico va adottato?",
+      "ru": "Какую экономическую систему выбрать?",
+      "fr": "Quel système économique adopter ?",
+      "zh": "应该采用哪种经济制度？",
+      "hi": "कौन-सी आर्थिक व्यवस्था अपनाई जाए?"
+    },
+    "options": [
+      {
+        "id": "economia-1",
+        "text": {
+          "pt": "Capitalismo de livre mercado",
+          "en": "Free-market capitalism",
+          "es": "Capitalismo de libre mercado",
+          "de": "Kapitalismus mit freiem Markt",
+          "it": "Capitalismo di libero mercato",
+          "ru": "Капитализм свободного рынка",
+          "fr": "Capitalisme de libre marché",
+          "zh": "自由市场资本主义",
+          "hi": "मुक्त बाज़ार पूंजीवाद"
+        },
+        "next": {
+          "text": {
+            "pt": "Quanto Estado deve existir?",
+            "en": "How much state should there be?",
+            "es": "¿Cuánto Estado debe haber?",
+            "de": "Wie viel Staat soll es geben?",
+            "it": "Quanto Stato deve esserci?",
+            "ru": "Сколько должно быть государства?",
+            "fr": "Combien d’État faut-il ?",
+            "zh": "应该有多少国家干预？",
+            "hi": "राज्य कितना होना चाहिए?"
+          },
+          "options": [
+            {
+              "text": {
+                "pt": "Sem Estado, tudo privado",
+                "en": "No state, everything private",
+                "es": "Sin Estado, todo privado",
+                "de": "Kein Staat, alles privat",
+                "it": "Senza Stato, tutto privato",
+                "ru": "Без государства, всё частное",
+                "fr": "Pas d’État, tout est privé",
+                "zh": "没有国家，一切私有",
+                "hi": "कोई राज्य नहीं, सब निजी"
+              },
+              "effects": {
+                "economia": 2,
+                "controle": 2,
+                "estrutura": 92,
+                "poder": 15
+              },
+              "id": "economia-1-1"
+            },
+            {
+              "text": {
+                "pt": "Leis mínimas, mercado livre",
+                "en": "Minimal laws, free market",
+                "es": "Leyes mínimas, libre mercado",
+                "de": "Minimale Gesetze, freier Markt",
+                "it": "Leggi minime, libero mercato",
+                "ru": "Минимум законов, свободный рынок",
+                "fr": "Lois minimales, libre marché",
+                "zh": "法律从简，自由市场",
+                "hi": "न्यूनतम क़ानून, मुक्त बाज़ार"
+              },
+              "effects": {
+                "economia": 10,
+                "controle": 8
+              },
+              "id": "economia-1-2"
+            },
+            {
+              "text": {
+                "pt": "Ajuda mínima aos mais pobres",
+                "en": "Minimal aid to the poorest",
+                "es": "Ayuda mínima a los más pobres",
+                "de": "Minimale Hilfe für die Ärmsten",
+                "it": "Aiuto minimo ai più poveri",
+                "ru": "Минимальная помощь самым бедным",
+                "fr": "Aide minimale aux plus pauvres",
+                "zh": "对最贫穷者的最低援助",
+                "hi": "सबसे ग़रीबों को न्यूनतम मदद"
+              },
+              "effects": {
+                "economia": 22,
+                "controle": 20
+              },
+              "id": "economia-1-3"
+            },
+            {
+              "text": {
+                "pt": "Imposto único sobre a terra",
+                "en": "Single tax on land",
+                "es": "Impuesto único sobre la tierra",
+                "de": "Einheitssteuer auf Grund und Boden",
+                "it": "Imposta unica sulla terra",
+                "ru": "Единый налог на землю",
+                "fr": "Impôt unique sur la terre",
+                "zh": "单一土地税",
+                "hi": "ज़मीन पर एकल कर"
+              },
+              "effects": {
+                "economia": 48,
+                "controle": 22
+              },
+              "id": "economia-1-4"
+            },
+            {
+              "text": {
+                "pt": "Concorrência regulada e ajuda modesta",
+                "en": "Regulated competition, modest aid",
+                "es": "Competencia regulada y ayuda modesta",
+                "de": "Regulierter Wettbewerb, bescheidene Hilfe",
+                "it": "Concorrenza regolata e aiuto modesto",
+                "ru": "Регулируемая конкуренция, скромная помощь",
+                "fr": "Concurrence régulée, aide modeste",
+                "zh": "受监管的竞争，适度援助",
+                "hi": "नियंत्रित प्रतिस्पर्धा, सीमित मदद"
+              },
+              "effects": {
+                "economia": 35,
+                "controle": 40
+              },
+              "id": "economia-1-5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "economia-2",
+        "text": {
+          "pt": "Capitalismo com mercado regulado",
+          "en": "Capitalism with a regulated market",
+          "es": "Capitalismo con mercado regulado",
+          "de": "Kapitalismus mit reguliertem Markt",
+          "it": "Capitalismo con mercato regolato",
+          "ru": "Капитализм с регулируемым рынком",
+          "fr": "Capitalisme à marché régulé",
+          "zh": "受监管的市场资本主义",
+          "hi": "विनियमित बाज़ार वाला पूंजीवाद"
+        },
+        "next": {
+          "text": {
+            "pt": "Qual deve ser o foco do Estado?",
+            "en": "What should the state focus on?",
+            "es": "¿En qué debe centrarse el Estado?",
+            "de": "Worauf soll sich der Staat konzentrieren?",
+            "it": "Su cosa deve concentrarsi lo Stato?",
+            "ru": "На чём должно сосредоточиться государство?",
+            "fr": "Sur quoi l’État doit-il se concentrer ?",
+            "zh": "国家应该关注什么？",
+            "hi": "राज्य का ध्यान किस पर हो?"
+          },
+          "options": [
+            {
+              "text": {
+                "pt": "Saúde e previdência públicas",
+                "en": "Public health and pensions",
+                "es": "Salud y pensiones públicas",
+                "de": "Öffentliche Gesundheit und Renten",
+                "it": "Sanità e pensioni pubbliche",
+                "ru": "Государственная медицина и пенсии",
+                "fr": "Santé et retraites publiques",
+                "zh": "公共医疗和养老金",
+                "hi": "सार्वजनिक स्वास्थ्य और पेंशन"
+              },
+              "effects": {
+                "economia": 58,
+                "controle": 47
+              },
+              "id": "economia-2-1"
+            },
+            {
+              "text": {
+                "pt": "Gasto público nas crises",
+                "en": "Public spending in crises",
+                "es": "Gasto público en las crisis",
+                "de": "Staatsausgaben in der Krise",
+                "it": "Spesa pubblica nelle crisi",
+                "ru": "Госрасходы во время кризисов",
+                "fr": "Dépenses publiques en temps de crise",
+                "zh": "危机时增加公共开支",
+                "hi": "संकट में सरकारी ख़र्च"
+              },
+              "effects": {
+                "economia": 58,
+                "controle": 62
+              },
+              "id": "economia-2-2"
+            },
+            {
+              "text": {
+                "pt": "Parcerias e trabalho flexível",
+                "en": "Partnerships and flexible work",
+                "es": "Alianzas y trabajo flexible",
+                "de": "Partnerschaften und flexible Arbeit",
+                "it": "Partnership e lavoro flessibile",
+                "ru": "Партнёрства и гибкий труд",
+                "fr": "Partenariats et travail flexible",
+                "zh": "合作伙伴关系与灵活用工",
+                "hi": "साझेदारी और लचीला काम"
+              },
+              "effects": {
+                "economia": 42,
+                "controle": 38
+              },
+              "id": "economia-2-3"
+            },
+            {
+              "text": {
+                "pt": "Renda básica para todos",
+                "en": "Basic income for all",
+                "es": "Renta básica para todos",
+                "de": "Grundeinkommen für alle",
+                "it": "Reddito di base per tutti",
+                "ru": "Базовый доход для всех",
+                "fr": "Revenu de base pour tous",
+                "zh": "人人享有基本收入",
+                "hi": "सबके लिए बुनियादी आय"
+              },
+              "effects": {
+                "economia": 42,
+                "controle": 30
+              },
+              "id": "economia-2-4"
+            },
+            {
+              "text": {
+                "pt": "Trabalhadores na gestão das empresas",
+                "en": "Workers in company management",
+                "es": "Trabajadores en la gestión de las empresas",
+                "de": "Beschäftigte in der Unternehmensleitung",
+                "it": "Lavoratori nella gestione delle imprese",
+                "ru": "Работники в управлении компаниями",
+                "fr": "Salariés dans la gestion des entreprises",
+                "zh": "工人参与企业管理",
+                "hi": "कंपनियों के प्रबंधन में कर्मचारी"
+              },
+              "effects": {
+                "economia": 55,
+                "controle": 58
+              },
+              "id": "economia-2-5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "economia-3",
+        "text": {
+          "pt": "Socialismo ou economia coletiva",
+          "en": "Socialism or a collective economy",
+          "es": "Socialismo o economía colectiva",
+          "de": "Sozialismus oder Gemeinwirtschaft",
+          "it": "Socialismo o economia collettiva",
+          "ru": "Социализм или коллективная экономика",
+          "fr": "Socialisme ou économie collective",
+          "zh": "社会主义或集体经济",
+          "hi": "समाजवाद या सामूहिक अर्थव्यवस्था"
+        },
+        "next": {
+          "text": {
+            "pt": "Quem deve controlar a produção?",
+            "en": "Who should control production?",
+            "es": "¿Quién debe controlar la producción?",
+            "de": "Wer soll die Produktion kontrollieren?",
+            "it": "Chi deve controllare la produzione?",
+            "ru": "Кто должен контролировать производство?",
+            "fr": "Qui doit contrôler la production ?",
+            "zh": "谁应该掌控生产？",
+            "hi": "उत्पादन पर नियंत्रण किसका हो?"
+          },
+          "options": [
+            {
+              "text": {
+                "pt": "Plano central, sem lucro",
+                "en": "Central plan, no profit",
+                "es": "Plan central, sin lucro",
+                "de": "Zentraler Plan, ohne Profit",
+                "it": "Piano centrale, senza profitto",
+                "ru": "Центральный план, без прибыли",
+                "fr": "Plan central, sans profit",
+                "zh": "中央计划，不追求利润",
+                "hi": "केंद्रीय योजना, बिना मुनाफ़े के"
+              },
+              "effects": {
+                "economia": 95,
+                "controle": 97
+              },
+              "id": "economia-3-1"
+            },
+            {
+              "text": {
+                "pt": "Estatais disputando o mercado",
+                "en": "State firms competing in the market",
+                "es": "Empresas estatales compitiendo en el mercado",
+                "de": "Staatsbetriebe im Marktwettbewerb",
+                "it": "Imprese statali in concorrenza sul mercato",
+                "ru": "Госкомпании конкурируют на рынке",
+                "fr": "Entreprises d’État en concurrence sur le marché",
+                "zh": "国企在市场中竞争",
+                "hi": "बाज़ार में प्रतिस्पर्धा करती सरकारी कंपनियाँ"
+              },
+              "effects": {
+                "economia": 50,
+                "controle": 75
+              },
+              "id": "economia-3-2"
+            },
+            {
+              "text": {
+                "pt": "Cooperativas no mercado",
+                "en": "Cooperatives in the market",
+                "es": "Cooperativas en el mercado",
+                "de": "Genossenschaften auf dem Markt",
+                "it": "Cooperative nel mercato",
+                "ru": "Кооперативы на рынке",
+                "fr": "Coopératives sur le marché",
+                "zh": "市场中的合作社",
+                "hi": "बाज़ार में सहकारी समितियाँ"
+              },
+              "effects": {
+                "economia": 72,
+                "controle": 35
+              },
+              "id": "economia-3-3"
+            },
+            {
+              "text": {
+                "pt": "Sindicatos gerindo cada setor",
+                "en": "Unions running each sector",
+                "es": "Sindicatos gestionando cada sector",
+                "de": "Gewerkschaften führen jeden Sektor",
+                "it": "Sindacati che gestiscono ogni settore",
+                "ru": "Профсоюзы управляют каждой отраслью",
+                "fr": "Des syndicats qui gèrent chaque secteur",
+                "zh": "工会管理各个行业",
+                "hi": "यूनियनें हर क्षेत्र चलाएँ"
+              },
+              "effects": {
+                "economia": 85,
+                "controle": 67
+              },
+              "id": "economia-3-4"
+            },
+            {
+              "text": {
+                "pt": "Comunas e conselhos, sem dinheiro",
+                "en": "Communes and councils, no money",
+                "es": "Comunas y consejos, sin dinero",
+                "de": "Kommunen und Räte, ohne Geld",
+                "it": "Comuni e consigli, senza denaro",
+                "ru": "Коммуны и советы, без денег",
+                "fr": "Communes et conseils, sans argent",
+                "zh": "公社和委员会，不用货币",
+                "hi": "कम्यून और परिषदें, बिना पैसे"
+              },
+              "effects": {
+                "economia": 92,
+                "controle": 72,
+                "representacao": 88
+              },
+              "id": "economia-3-5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "economia-4",
+        "text": {
+          "pt": "Corporativismo ou nacionalismo econômico",
+          "en": "Corporatism or economic nationalism",
+          "es": "Corporativismo o nacionalismo económico",
+          "de": "Korporatismus oder Wirtschaftsnationalismus",
+          "it": "Corporativismo o nazionalismo economico",
+          "ru": "Корпоративизм или экономический национализм",
+          "fr": "Corporatisme ou nationalisme économique",
+          "zh": "法团主义或经济民族主义",
+          "hi": "निगमवाद या आर्थिक राष्ट्रवाद"
+        },
+        "next": {
+          "text": {
+            "pt": "O que deve guiar a economia?",
+            "en": "What should guide the economy?",
+            "es": "¿Qué debe guiar la economía?",
+            "de": "Was soll die Wirtschaft lenken?",
+            "it": "Cosa deve guidare l’economia?",
+            "ru": "Что должно направлять экономику?",
+            "fr": "Qu’est-ce qui doit guider l’économie ?",
+            "zh": "什么应该引导经济？",
+            "hi": "अर्थव्यवस्था को क्या दिशा दे?"
+          },
+          "options": [
+            {
+              "text": {
+                "pt": "Patrões e trabalhadores pela nação",
+                "en": "Employers and workers for the nation",
+                "es": "Patronos y obreros por la nación",
+                "de": "Arbeitgeber und Arbeiter für die Nation",
+                "it": "Datori e lavoratori per la nazione",
+                "ru": "Работодатели и рабочие ради нации",
+                "fr": "Patrons et ouvriers pour la nation",
+                "zh": "雇主与工人为民族服务",
+                "hi": "राष्ट्र के लिए मालिक और मज़दूर"
+              },
+              "effects": {
+                "economia": 55,
+                "controle": 78
+              },
+              "id": "economia-4-1"
+            },
+            {
+              "text": {
+                "pt": "Sindicatos fortes no Estado",
+                "en": "Strong unions inside the state",
+                "es": "Sindicatos fuertes en el Estado",
+                "de": "Starke Gewerkschaften im Staat",
+                "it": "Sindacati forti nello Stato",
+                "ru": "Сильные профсоюзы в государстве",
+                "fr": "Des syndicats forts dans l’État",
+                "zh": "工会在国家中有力量",
+                "hi": "राज्य में मज़बूत यूनियनें"
+              },
+              "effects": {
+                "economia": 65,
+                "controle": 70
+              },
+              "id": "economia-4-2"
+            },
+            {
+              "text": {
+                "pt": "Empresas a serviço do Estado",
+                "en": "Companies serving the state",
+                "es": "Empresas al servicio del Estado",
+                "de": "Unternehmen im Dienst des Staates",
+                "it": "Imprese al servizio dello Stato",
+                "ru": "Компании на службе государства",
+                "fr": "Des entreprises au service de l’État",
+                "zh": "企业服务于国家",
+                "hi": "राज्य की सेवा में कंपनियाँ"
+              },
+              "effects": {
+                "economia": 30,
+                "controle": 75
+              },
+              "id": "economia-4-3"
+            },
+            {
+              "text": {
+                "pt": "Investir nas indústrias prioritárias",
+                "en": "Invest in priority industries",
+                "es": "Invertir en industrias prioritarias",
+                "de": "In Schlüsselindustrien investieren",
+                "it": "Investire nelle industrie prioritarie",
+                "ru": "Инвестировать в приоритетные отрасли",
+                "fr": "Investir dans les industries prioritaires",
+                "zh": "投资重点产业",
+                "hi": "प्राथमिक उद्योगों में निवेश"
+              },
+              "effects": {
+                "economia": 62,
+                "controle": 82,
+                "tecnologia": 70
+              },
+              "id": "economia-4-4"
+            },
+            {
+              "text": {
+                "pt": "Exportar mais e acumular reservas",
+                "en": "Export more and build reserves",
+                "es": "Exportar más y acumular reservas",
+                "de": "Mehr exportieren und Reserven aufbauen",
+                "it": "Esportare di più e accumulare riserve",
+                "ru": "Больше экспорта и накопление резервов",
+                "fr": "Exporter plus et accumuler des réserves",
+                "zh": "多出口，积累储备",
+                "hi": "ज़्यादा निर्यात और भंडार जमा करना"
+              },
+              "effects": {
+                "economia": 40,
+                "controle": 52
+              },
+              "id": "economia-4-5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "economia-5",
+        "text": {
+          "pt": "Outro arranjo econômico",
+          "en": "Another economic arrangement",
+          "es": "Otro arreglo económico",
+          "de": "Eine andere Wirtschaftsordnung",
+          "it": "Un altro assetto economico",
+          "ru": "Другое экономическое устройство",
+          "fr": "Un autre arrangement économique",
+          "zh": "其他经济安排",
+          "hi": "कोई और आर्थिक व्यवस्था"
+        },
+        "next": {
+          "text": {
+            "pt": "Qual arranjo?",
+            "en": "Which arrangement?",
+            "es": "¿Qué arreglo?",
+            "de": "Welche Ordnung?",
+            "it": "Quale assetto?",
+            "ru": "Какое устройство?",
+            "fr": "Quel arrangement ?",
+            "zh": "哪种安排？",
+            "hi": "कौन-सी व्यवस्था?"
+          },
+          "options": [
+            {
+              "text": {
+                "pt": "Terra para os camponeses",
+                "en": "Land for the peasants",
+                "es": "Tierra para los campesinos",
+                "de": "Land für die Bauern",
+                "it": "Terra ai contadini",
+                "ru": "Земля крестьянам",
+                "fr": "La terre aux paysans",
+                "zh": "土地归农民",
+                "hi": "किसानों को ज़मीन"
+              },
+              "effects": {
+                "economia": 75,
+                "controle": 60
+              },
+              "id": "economia-5-1"
+            },
+            {
+              "text": {
+                "pt": "Leis e cooperativas contra monopólios",
+                "en": "Laws and co-ops against monopolies",
+                "es": "Leyes y cooperativas contra monopolios",
+                "de": "Gesetze und Genossenschaften gegen Monopole",
+                "it": "Leggi e cooperative contro i monopoli",
+                "ru": "Законы и кооперативы против монополий",
+                "fr": "Lois et coopératives contre les monopoles",
+                "zh": "用法律和合作社反垄断",
+                "hi": "एकाधिकार के विरुद्ध क़ानून और सहकारी समितियाँ"
+              },
+              "effects": {
+                "economia": 57,
+                "controle": 48
+              },
+              "id": "economia-5-2"
+            },
+            {
+              "text": {
+                "pt": "Trocas e crédito sem juros",
+                "en": "Exchange and interest-free credit",
+                "es": "Trueque y crédito sin intereses",
+                "de": "Tausch und zinsloser Kredit",
+                "it": "Scambi e credito senza interessi",
+                "ru": "Обмен и беспроцентный кредит",
+                "fr": "Échanges et crédit sans intérêt",
+                "zh": "互换与无息信贷",
+                "hi": "आपसी लेन-देन और बिना ब्याज का ऋण"
+              },
+              "effects": {
+                "economia": 55,
+                "controle": 22
+              },
+              "id": "economia-5-3"
+            },
+            {
+              "text": {
+                "pt": "Economia guiada pela fé",
+                "en": "Economy guided by faith",
+                "es": "Economía guiada por la fe",
+                "de": "Vom Glauben geleitete Wirtschaft",
+                "it": "Economia guidata dalla fede",
+                "ru": "Экономика, ведомая верой",
+                "fr": "Économie guidée par la foi",
+                "zh": "以信仰为指引的经济",
+                "hi": "आस्था से निर्देशित अर्थव्यवस्था"
+              },
+              "effects": {
+                "economia": 52,
+                "controle": 62,
+                "religiao": 15
+              },
+              "id": "economia-5-4"
+            },
+            {
+              "text": {
+                "pt": "Hierarquia rural tradicional",
+                "en": "Traditional rural hierarchy",
+                "es": "Jerarquía rural tradicional",
+                "de": "Traditionelle ländliche Hierarchie",
+                "it": "Gerarchia rurale tradizionale",
+                "ru": "Традиционная сельская иерархия",
+                "fr": "Hiérarchie rurale traditionnelle",
+                "zh": "传统的乡村等级",
+                "hi": "पारंपरिक ग्रामीण श्रेणीक्रम"
+              },
+              "effects": {
+                "economia": 30,
+                "controle": 35,
+                "moral": 20
+              },
+              "id": "economia-5-5"
+            }
+          ]
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala de quem é dono das empresas, das fábricas e da terra, e de como a riqueza que a economia produz é organizada: mercado livre, Estado, trabalhadores ou uma mistura.",
+      "en": "It is about who owns the businesses, factories and land, and how the wealth the economy produces is organized: free market, the state, workers or a mix.",
+      "es": "Trata de quién es dueño de las empresas, las fábricas y la tierra, y de cómo se organiza la riqueza que produce la economía: mercado libre, Estado, trabajadores o una mezcla.",
+      "de": "Es geht darum, wem die Unternehmen, Fabriken und das Land gehören und wie der Reichtum der Wirtschaft organisiert wird: freier Markt, Staat, Arbeiter oder eine Mischung.",
+      "it": "Riguarda chi possiede le imprese, le fabbriche e la terra e come si organizza la ricchezza prodotta dall'economia: libero mercato, Stato, lavoratori o un mix.",
+      "ru": "Речь о том, кому принадлежат предприятия, заводы и земля и как устроено богатство, которое производит экономика: свободный рынок, государство, работники или смесь.",
+      "fr": "Il s’agit de savoir à qui appartiennent les entreprises, les usines et la terre, et comment s’organise la richesse produite par l’économie : libre marché, État, travailleurs ou un mélange.",
+      "zh": "这里谈的是企业、工厂和土地归谁所有，以及经济创造的财富如何分配：自由市场、国家、工人，还是几者混合。",
+      "hi": "यह इस बारे में है कि कंपनियों, कारख़ानों और ज़मीन का मालिक कौन हो, और अर्थव्यवस्था की पैदा की हुई दौलत कैसे संगठित हो: मुक्त बाज़ार, राज्य, श्रमिक या मिश्रण।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "sistema econômico",
+          "en": "economic system",
+          "es": "sistema económico",
+          "de": "Wirtschaftssystem",
+          "it": "sistema economico",
+          "ru": "экономическую систему",
+          "fr": "système économique",
+          "zh": "经济制度",
+          "hi": "आर्थिक व्यवस्था"
+        },
+        "term": {
+          "pt": "Sistema econômico",
+          "en": "Economic system",
+          "es": "Sistema económico",
+          "de": "Wirtschaftssystem",
+          "it": "Sistema economico",
+          "ru": "Экономическая система",
+          "fr": "Système économique",
+          "zh": "经济制度",
+          "hi": "आर्थिक व्यवस्था"
+        },
+        "definition": {
+          "pt": "O modo como uma sociedade organiza a produção, a propriedade e as trocas: mercado, Estado, coletivo ou outro arranjo.",
+          "en": "How a society organizes production, ownership and exchange: market, state, collective or another arrangement.",
+          "es": "La forma en que una sociedad organiza la producción, la propiedad y el intercambio: mercado, Estado, lo colectivo u otro arreglo.",
+          "de": "Wie eine Gesellschaft Produktion, Eigentum und Austausch organisiert: Markt, Staat, Gemeinschaft oder eine andere Ordnung.",
+          "it": "Il modo in cui una società organizza produzione, proprietà e scambi: mercato, Stato, collettivo o altro assetto.",
+          "ru": "То, как общество организует производство, собственность и обмен: рынок, государство, коллектив или иное устройство.",
+          "fr": "La façon dont une société organise la production, la propriété et les échanges : marché, État, collectif ou autre arrangement.",
+          "zh": "一个社会组织生产、所有权和交换的方式：市场、国家、集体或其他安排。",
+          "hi": "समाज उत्पादन, स्वामित्व और लेन-देन को कैसे संगठित करता है: बाज़ार, राज्य, सामूहिक या कोई और व्यवस्था।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "comercio",
+    "label": {
+      "pt": "Comércio",
+      "en": "Trade",
+      "es": "Comercio",
+      "de": "Handel",
+      "it": "Commercio",
+      "ru": "Торговля",
+      "fr": "Commerce",
+      "zh": "贸易",
+      "hi": "व्यापार"
+    },
+    "text": {
+      "pt": "Como deve ser o comércio com o mundo?",
+      "en": "What should trade with the world look like?",
+      "es": "¿Cómo debe ser el comercio con el mundo?",
+      "de": "Wie sollte der Handel mit der Welt aussehen?",
+      "it": "Come deve essere il commercio con il mondo?",
+      "ru": "Какой должна быть торговля с миром?",
+      "fr": "Comment doit être le commerce avec le monde ?",
+      "zh": "与世界的贸易应该怎样？",
+      "hi": "दुनिया के साथ व्यापार कैसा हो?"
+    },
+    "options": [
+      {
+        "id": "comercio-1",
+        "text": {
+          "pt": "Livre comércio, sem tarifas",
+          "en": "Free trade, no tariffs",
+          "es": "Libre comercio, sin aranceles",
+          "de": "Freihandel, keine Zölle",
+          "it": "Libero scambio, senza dazi",
+          "ru": "Свободная торговля, без пошлин",
+          "fr": "Libre-échange, sans droits de douane",
+          "zh": "自由贸易，没有关税",
+          "hi": "मुक्त व्यापार, बिना शुल्क"
+        },
+        "effects": {
+          "comercio": 5
+        }
+      },
+      {
+        "id": "comercio-2",
+        "text": {
+          "pt": "Aberto, com acordos e regras",
+          "en": "Open, with agreements and rules",
+          "es": "Abierto, con acuerdos y reglas",
+          "de": "Offen, mit Abkommen und Regeln",
+          "it": "Aperto, con accordi e regole",
+          "ru": "Открытость, с соглашениями и правилами",
+          "fr": "Ouvert, avec accords et règles",
+          "zh": "开放，有协议和规则",
+          "hi": "खुला, समझौतों और नियमों के साथ"
+        },
+        "effects": {
+          "comercio": 25
+        }
+      },
+      {
+        "id": "comercio-3",
+        "text": {
+          "pt": "Abrir aos poucos",
+          "en": "Open up gradually",
+          "es": "Abrirse poco a poco",
+          "de": "Sich schrittweise öffnen",
+          "it": "Aprirsi gradualmente",
+          "ru": "Открываться постепенно",
+          "fr": "S’ouvrir progressivement",
+          "zh": "逐步开放",
+          "hi": "धीरे-धीरे खोलना"
+        },
+        "effects": {
+          "comercio": 45
+        }
+      },
+      {
+        "id": "comercio-4",
+        "text": {
+          "pt": "Proteger setores estratégicos",
+          "en": "Protect strategic sectors",
+          "es": "Proteger sectores estratégicos",
+          "de": "Strategische Sektoren schützen",
+          "it": "Proteggere i settori strategici",
+          "ru": "Защищать стратегические отрасли",
+          "fr": "Protéger les secteurs stratégiques",
+          "zh": "保护战略行业",
+          "hi": "रणनीतिक क्षेत्रों की रक्षा"
+        },
+        "effects": {
+          "comercio": 65
+        }
+      },
+      {
+        "id": "comercio-5",
+        "text": {
+          "pt": "Proteger a produção nacional",
+          "en": "Protect domestic production",
+          "es": "Proteger la producción nacional",
+          "de": "Die heimische Produktion schützen",
+          "it": "Proteggere la produzione nazionale",
+          "ru": "Защищать национальное производство",
+          "fr": "Protéger la production nationale",
+          "zh": "保护本国生产",
+          "hi": "घरेलू उत्पादन की रक्षा"
+        },
+        "effects": {
+          "comercio": 85
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala de como o país compra e vende com o resto do mundo: tarifas, acordos e quanta proteção a produção nacional deve ter.",
+      "en": "It is about how a country buys and sells with the rest of the world: tariffs, agreements and how much protection domestic production should have.",
+      "es": "Trata de cómo compra y vende el país con el resto del mundo: aranceles, acuerdos y cuánta protección debe tener la producción nacional.",
+      "de": "Es geht darum, wie ein Land mit dem Rest der Welt Handel treibt: Zölle, Abkommen und wie viel Schutz die heimische Produktion haben soll.",
+      "it": "Riguarda come il paese compra e vende con il resto del mondo: dazi, accordi e quanta protezione deve avere la produzione nazionale.",
+      "ru": "Речь о том, как страна торгует с остальным миром: пошлины, соглашения и насколько защищать национальное производство.",
+      "fr": "Il s’agit de la façon dont un pays achète et vend avec le reste du monde : droits de douane, accords et degré de protection de la production nationale.",
+      "zh": "这里谈的是一个国家如何与世界其他地方买卖：关税、协议，以及本国生产应受到多大保护。",
+      "hi": "यह इस बारे में है कि देश बाक़ी दुनिया के साथ कैसे ख़रीद-बिक्री करे: शुल्क, समझौते और घरेलू उत्पादन को कितना संरक्षण मिले।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "comércio",
+          "en": "trade",
+          "es": "comercio",
+          "de": "Handel",
+          "it": "commercio",
+          "ru": "торговля",
+          "fr": "commerce",
+          "zh": "贸易",
+          "hi": "व्यापार"
+        },
+        "term": {
+          "pt": "Comércio",
+          "en": "Trade",
+          "es": "Comercio",
+          "de": "Handel",
+          "it": "Commercio",
+          "ru": "Торговля",
+          "fr": "Commerce",
+          "zh": "贸易",
+          "hi": "व्यापार"
+        },
+        "definition": {
+          "pt": "Compra e venda de produtos e serviços entre países, com tarifas, acordos e regras.",
+          "en": "Buying and selling goods and services between countries, with tariffs, agreements and rules.",
+          "es": "Compra y venta de bienes y servicios entre países, con aranceles, acuerdos y reglas.",
+          "de": "Kauf und Verkauf von Waren und Dienstleistungen zwischen Ländern, mit Zöllen, Abkommen und Regeln.",
+          "it": "Acquisto e vendita di beni e servizi tra paesi, con dazi, accordi e regole.",
+          "ru": "Купля и продажа товаров и услуг между странами, с пошлинами, соглашениями и правилами.",
+          "fr": "Achat et vente de biens et de services entre pays, avec droits de douane, accords et règles.",
+          "zh": "国家之间买卖商品和服务，涉及关税、协议和规则。",
+          "hi": "देशों के बीच वस्तुओं और सेवाओं की ख़रीद-बिक्री, शुल्क, समझौतों और नियमों के साथ।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "estrutura",
+    "label": {
+      "pt": "Estrutura",
+      "en": "Structure",
+      "es": "Estructura",
+      "de": "Struktur",
+      "it": "Struttura",
+      "ru": "Устройство",
+      "fr": "Structure",
+      "zh": "结构",
+      "hi": "संरचना"
+    },
+    "text": {
+      "pt": "Onde o poder deve ser administrado?",
+      "en": "Where should power be administered?",
+      "es": "¿Dónde debe administrarse el poder?",
+      "de": "Wo soll die Macht ausgeübt werden?",
+      "it": "Dove deve essere amministrato il potere?",
+      "ru": "Где должна осуществляться власть?",
+      "fr": "Où le pouvoir doit-il être administré ?",
+      "zh": "权力应在哪一级管理？",
+      "hi": "सत्ता का प्रशासन कहाँ हो?"
+    },
+    "options": [
+      {
+        "id": "estrutura-1",
+        "text": {
+          "pt": "Municípios ou comunidades",
+          "en": "Towns or communities",
+          "es": "Municipios o comunidades",
+          "de": "Gemeinden oder Gemeinschaften",
+          "it": "Comuni o comunità",
+          "ru": "Муниципалитеты или общины",
+          "fr": "Communes ou communautés",
+          "zh": "市镇或社区",
+          "hi": "नगर या समुदाय"
+        },
+        "next": {
+          "text": {
+            "pt": "De qual forma?",
+            "en": "In what form?",
+            "es": "¿De qué forma?",
+            "de": "In welcher Form?",
+            "it": "In che forma?",
+            "ru": "В какой форме?",
+            "fr": "Sous quelle forme ?",
+            "zh": "以什么形式？",
+            "hi": "किस रूप में?"
+          },
+          "options": [
+            {
+              "id": "estrutura-1-1",
+              "text": {
+                "pt": "Associações voluntárias",
+                "en": "Voluntary associations",
+                "es": "Asociaciones voluntarias",
+                "de": "Freiwillige Vereinigungen",
+                "it": "Associazioni volontarie",
+                "ru": "Добровольные объединения",
+                "fr": "Associations volontaires",
+                "zh": "自愿结社",
+                "hi": "स्वैच्छिक संगठन"
+              },
+              "effects": {
+                "estrutura": 98,
+                "representacao": 92,
+                "poder": 15
+              }
+            },
+            {
+              "id": "estrutura-1-2",
+              "text": {
+                "pt": "Cidades-Estado soberanas",
+                "en": "Sovereign city-states",
+                "es": "Ciudades-Estado soberanas",
+                "de": "Souveräne Stadtstaaten",
+                "it": "Città-Stato sovrane",
+                "ru": "Суверенные города-государства",
+                "fr": "Cités-États souveraines",
+                "zh": "主权城邦",
+                "hi": "संप्रभु नगर-राज्य"
+              },
+              "effects": {
+                "estrutura": 95
+              }
+            },
+            {
+              "id": "estrutura-1-3",
+              "text": {
+                "pt": "Comunas auto-organizadas",
+                "en": "Self-organized communes",
+                "es": "Comunas autoorganizadas",
+                "de": "Selbstorganisierte Kommunen",
+                "it": "Comuni auto-organizzati",
+                "ru": "Самоорганизованные коммуны",
+                "fr": "Communes auto-organisées",
+                "zh": "自我组织的公社",
+                "hi": "स्व-संगठित कम्यून"
+              },
+              "effects": {
+                "estrutura": 90
+              }
+            },
+            {
+              "id": "estrutura-1-4",
+              "text": {
+                "pt": "Mais poder para os municípios",
+                "en": "More power for towns and cities",
+                "es": "Más poder para los municipios",
+                "de": "Mehr Macht für die Gemeinden",
+                "it": "Più potere ai comuni",
+                "ru": "Больше власти муниципалитетам",
+                "fr": "Plus de pouvoir aux communes",
+                "zh": "给市镇更多权力",
+                "hi": "नगरों को ज़्यादा अधिकार"
+              },
+              "effects": {
+                "estrutura": 80
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "estrutura-2",
+        "text": {
+          "pt": "Dividido entre regiões e o país",
+          "en": "Shared by the regions and the country",
+          "es": "Repartido entre regiones y el país",
+          "de": "Geteilt zwischen Regionen und Land",
+          "it": "Diviso tra regioni e paese",
+          "ru": "Поделено между регионами и страной",
+          "fr": "Partagé entre régions et pays",
+          "zh": "由地区与国家分担",
+          "hi": "क्षेत्रों और देश में बँटा हुआ"
+        },
+        "next": {
+          "text": {
+            "pt": "Como deve ser dividido?",
+            "en": "How should it be shared?",
+            "es": "¿Cómo debe repartirse?",
+            "de": "Wie soll sie geteilt werden?",
+            "it": "Come va diviso?",
+            "ru": "Как его разделить?",
+            "fr": "Comment le partager ?",
+            "zh": "应该如何分担？",
+            "hi": "इसे कैसे बाँटा जाए?"
+          },
+          "options": [
+            {
+              "id": "estrutura-2-1",
+              "text": {
+                "pt": "União de estados que podem sair",
+                "en": "Union of states free to leave",
+                "es": "Unión de estados que pueden salir",
+                "de": "Bund von Staaten mit Austrittsrecht",
+                "it": "Unione di stati liberi di uscire",
+                "ru": "Союз штатов с правом выхода",
+                "fr": "Union d’États libres de partir",
+                "zh": "可自由退出的各邦联合",
+                "hi": "अलग होने को स्वतंत्र राज्यों का संघ"
+              },
+              "effects": {
+                "estrutura": 84
+              }
+            },
+            {
+              "id": "estrutura-2-2",
+              "text": {
+                "pt": "Povos com regras próprias",
+                "en": "Peoples with their own rules",
+                "es": "Pueblos con reglas propias",
+                "de": "Völker mit eigenen Regeln",
+                "it": "Popoli con regole proprie",
+                "ru": "Народы со своими правилами",
+                "fr": "Peuples avec leurs propres règles",
+                "zh": "民族有自己的规则",
+                "hi": "अपने नियमों वाले जन"
+              },
+              "effects": {
+                "estrutura": 76
+              }
+            },
+            {
+              "id": "estrutura-2-3",
+              "text": {
+                "pt": "Regiões e país dividindo tarefas",
+                "en": "Regions and country sharing tasks",
+                "es": "Regiones y país repartiendo tareas",
+                "de": "Regionen und Land teilen Aufgaben",
+                "it": "Regioni e paese che dividono i compiti",
+                "ru": "Регионы и страна делят задачи",
+                "fr": "Régions et pays se partageant les tâches",
+                "zh": "地区与国家分工合作",
+                "hi": "क्षेत्र और देश काम बाँटें"
+              },
+              "effects": {
+                "estrutura": 68
+              }
+            },
+            {
+              "id": "estrutura-2-4",
+              "text": {
+                "pt": "Cada nível cuida do que faz melhor",
+                "en": "Each level handles what it does best",
+                "es": "Cada nivel hace lo que mejor sabe",
+                "de": "Jede Ebene macht, was sie am besten kann",
+                "it": "Ogni livello fa ciò che sa fare meglio",
+                "ru": "Каждый уровень делает то, что умеет лучше",
+                "fr": "Chaque niveau fait ce qu’il fait le mieux",
+                "zh": "各级做自己最擅长的事",
+                "hi": "हर स्तर वही करे जो वह सबसे अच्छा करता है"
+              },
+              "effects": {
+                "estrutura": 60
+              }
+            },
+            {
+              "id": "estrutura-2-5",
+              "text": {
+                "pt": "Autonomia para regiões culturais",
+                "en": "Autonomy for cultural regions",
+                "es": "Autonomía para regiones culturales",
+                "de": "Autonomie für Kulturregionen",
+                "it": "Autonomia per le regioni culturali",
+                "ru": "Автономия для культурных регионов",
+                "fr": "Autonomie pour les régions culturelles",
+                "zh": "文化地区享有自治",
+                "hi": "सांस्कृतिक क्षेत्रों को स्वायत्तता"
+              },
+              "effects": {
+                "estrutura": 52
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "estrutura-3",
+        "text": {
+          "pt": "Governo nacional",
+          "en": "National government",
+          "es": "Gobierno nacional",
+          "de": "Nationalregierung",
+          "it": "Governo nazionale",
+          "ru": "Национальное правительство",
+          "fr": "Gouvernement national",
+          "zh": "中央政府",
+          "hi": "राष्ट्रीय सरकार"
+        },
+        "next": {
+          "text": {
+            "pt": "Quanto o governo federal deve controlar?",
+            "en": "How much should the national government control?",
+            "es": "¿Cuánto debe controlar el gobierno nacional?",
+            "de": "Wie viel soll die Nationalregierung kontrollieren?",
+            "it": "Quanto deve controllare il governo nazionale?",
+            "ru": "Насколько правительство должно контролировать?",
+            "fr": "Combien le gouvernement national doit-il contrôler ?",
+            "zh": "中央政府应管控多少？",
+            "hi": "राष्ट्रीय सरकार कितना नियंत्रण रखे?"
+          },
+          "options": [
+            {
+              "id": "estrutura-3-1",
+              "text": {
+                "pt": "Regras nacionais, gestão local",
+                "en": "National rules, local management",
+                "es": "Reglas nacionales, gestión local",
+                "de": "Nationale Regeln, lokale Verwaltung",
+                "it": "Regole nazionali, gestione locale",
+                "ru": "Общие правила, местное управление",
+                "fr": "Règles nationales, gestion locale",
+                "zh": "全国统一规则，地方管理",
+                "hi": "राष्ट्रीय नियम, स्थानीय प्रबंधन"
+              },
+              "effects": {
+                "estrutura": 44
+              }
+            },
+            {
+              "id": "estrutura-3-2",
+              "text": {
+                "pt": "Leis, escola e polícia nacionais",
+                "en": "National laws, schools and police",
+                "es": "Leyes, escuela y policía nacionales",
+                "de": "Nationale Gesetze, Schulen und Polizei",
+                "it": "Leggi, scuola e polizia nazionali",
+                "ru": "Общенациональные законы, школы и полиция",
+                "fr": "Lois, école et police nationales",
+                "zh": "全国统一的法律、学校和警察",
+                "hi": "राष्ट्रीय क़ानून, स्कूल और पुलिस"
+              },
+              "effects": {
+                "estrutura": 34
+              }
+            },
+            {
+              "id": "estrutura-3-3",
+              "text": {
+                "pt": "Presidente com a palavra final",
+                "en": "President has the final word",
+                "es": "El presidente tiene la última palabra",
+                "de": "Der Präsident hat das letzte Wort",
+                "it": "Il presidente ha l'ultima parola",
+                "ru": "Последнее слово за президентом",
+                "fr": "Le président a le dernier mot",
+                "zh": "总统拥有最终决定权",
+                "hi": "राष्ट्रपति का अंतिम निर्णय"
+              },
+              "effects": {
+                "estrutura": 25
+              }
+            },
+            {
+              "id": "estrutura-3-4",
+              "text": {
+                "pt": "Governadores seguem o governo federal",
+                "en": "Governors follow the national government",
+                "es": "Los gobernadores siguen al gobierno nacional",
+                "de": "Gouverneure folgen der Nationalregierung",
+                "it": "I governatori seguono il governo nazionale",
+                "ru": "Губернаторы подчиняются правительству",
+                "fr": "Les gouverneurs suivent le gouvernement national",
+                "zh": "省长服从中央政府",
+                "hi": "राज्यपाल राष्ट्रीय सरकार के अधीन"
+              },
+              "effects": {
+                "estrutura": 15
+              }
+            },
+            {
+              "id": "estrutura-3-5",
+              "text": {
+                "pt": "Tudo decidido pela capital",
+                "en": "Everything decided by the capital",
+                "es": "Todo lo decide la capital",
+                "de": "Alles entscheidet die Hauptstadt",
+                "it": "Tutto deciso dalla capitale",
+                "ru": "Всё решает столица",
+                "fr": "Tout est décidé par la capitale",
+                "zh": "一切由首都决定",
+                "hi": "सब कुछ राजधानी तय करे"
+              },
+              "effects": {
+                "estrutura": 5
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala de onde fica o poder de decidir: tudo no governo nacional, dividido com as regiões ou nas cidades e comunidades locais.",
+      "en": "It is about where the power to decide lies: all in the national government, shared with the regions, or in local cities and communities.",
+      "es": "Trata de dónde está el poder de decidir: todo en el gobierno nacional, repartido con las regiones o en las ciudades y comunidades locales.",
+      "de": "Es geht darum, wo die Entscheidungsmacht liegt: ganz bei der Nationalregierung, geteilt mit den Regionen oder in den Städten und Gemeinschaften vor Ort.",
+      "it": "Riguarda dove risiede il potere di decidere: tutto nel governo nazionale, diviso con le regioni o nelle città e comunità locali.",
+      "ru": "Речь о том, где находится власть принимать решения: вся в национальном правительстве, поделена с регионами или в городах и местных общинах.",
+      "fr": "Il s’agit de savoir où se trouve le pouvoir de décider : tout au gouvernement national, partagé avec les régions ou dans les villes et communautés locales.",
+      "zh": "这里谈的是决策权在哪里：全部在中央政府，与地区分担，还是在本地城市和社区。",
+      "hi": "यह इस बारे में है कि फ़ैसले की शक्ति कहाँ रहे: पूरी तरह राष्ट्रीय सरकार के पास, क्षेत्रों के साथ बँटी हुई, या स्थानीय शहरों और समुदायों में।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "administrado",
+          "en": "administered",
+          "es": "administrarse",
+          "de": "ausgeübt",
+          "it": "amministrato",
+          "ru": "осуществляться",
+          "fr": "administré",
+          "zh": "管理",
+          "hi": "प्रशासन"
+        },
+        "term": {
+          "pt": "Administrado",
+          "en": "Administered",
+          "es": "Administrarse",
+          "de": "Ausgeübt",
+          "it": "Amministrato",
+          "ru": "Осуществление власти",
+          "fr": "Administré",
+          "zh": "管理",
+          "hi": "प्रशासन"
+        },
+        "definition": {
+          "pt": "Quem decide e executa leis, impostos e serviços: os municípios, as regiões ou o governo nacional.",
+          "en": "Who decides and carries out laws, taxes and services: local towns, the regions or the national government.",
+          "es": "Quién decide y ejecuta leyes, impuestos y servicios: los municipios, las regiones o el gobierno nacional.",
+          "de": "Wer Gesetze, Steuern und Leistungen beschließt und umsetzt: die Gemeinden, die Regionen oder die Nationalregierung.",
+          "it": "Chi decide e applica leggi, imposte e servizi: i comuni, le regioni o il governo nazionale.",
+          "ru": "Кто принимает и исполняет законы, налоги и услуги: муниципалитеты, регионы или национальное правительство.",
+          "fr": "Qui décide et applique les lois, les impôts et les services : les communes, les régions ou le gouvernement national.",
+          "zh": "由谁决定并执行法律、税收和公共服务：市镇、地区还是中央政府。",
+          "hi": "क़ानून, कर और सेवाएँ कौन तय और लागू करे: नगर, क्षेत्र या राष्ट्रीय सरकार।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "representacao",
+    "label": {
+      "pt": "Representação",
+      "en": "Representation",
+      "es": "Representación",
+      "de": "Repräsentation",
+      "it": "Rappresentanza",
+      "ru": "Представительство",
+      "fr": "Représentation",
+      "zh": "代表制",
+      "hi": "प्रतिनिधित्व"
+    },
+    "text": {
+      "pt": "Quem deve tomar as decisões?",
+      "en": "Who should make the decisions?",
+      "es": "¿Quién debe tomar las decisiones?",
+      "de": "Wer soll die Entscheidungen treffen?",
+      "it": "Chi deve prendere le decisioni?",
+      "ru": "Кто должен принимать решения?",
+      "fr": "Qui doit prendre les décisions ?",
+      "zh": "谁应该做决定？",
+      "hi": "फ़ैसले कौन ले?"
+    },
+    "options": [
+      {
+        "id": "representacao-1",
+        "text": {
+          "pt": "Ninguém, sem governantes",
+          "en": "No one, no rulers",
+          "es": "Nadie, sin gobernantes",
+          "de": "Niemand, keine Herrscher",
+          "it": "Nessuno, senza governanti",
+          "ru": "Никто, без правителей",
+          "fr": "Personne, sans dirigeants",
+          "zh": "没有人，没有统治者",
+          "hi": "कोई नहीं, बिना शासकों के"
+        },
+        "next": {
+          "text": {
+            "pt": "Como se organizar?",
+            "en": "How to organize?",
+            "es": "¿Cómo organizarse?",
+            "de": "Wie sich organisieren?",
+            "it": "Come organizzarsi?",
+            "ru": "Как организоваться?",
+            "fr": "Comment s’organiser ?",
+            "zh": "如何组织？",
+            "hi": "कैसे संगठित हों?"
+          },
+          "options": [
+            {
+              "id": "representacao-1-1",
+              "text": {
+                "pt": "Assembleias abertas, sem líderes",
+                "en": "Open assemblies, no leaders",
+                "es": "Asambleas abiertas, sin líderes",
+                "de": "Offene Versammlungen, ohne Anführer",
+                "it": "Assemblee aperte, senza leader",
+                "ru": "Открытые собрания, без лидеров",
+                "fr": "Assemblées ouvertes, sans chefs",
+                "zh": "开放的大会，没有领袖",
+                "hi": "खुली सभाएँ, बिना नेताओं के"
+              },
+              "effects": {
+                "representacao": 97,
+                "estrutura": 92,
+                "poder": 15
+              }
+            },
+            {
+              "id": "representacao-1-2",
+              "text": {
+                "pt": "Contratos e tribunais privados",
+                "en": "Private contracts and courts",
+                "es": "Contratos y tribunales privados",
+                "de": "Private Verträge und Gerichte",
+                "it": "Contratti e tribunali privati",
+                "ru": "Частные договоры и суды",
+                "fr": "Contrats et tribunaux privés",
+                "zh": "私人契约和法庭",
+                "hi": "निजी अनुबंध और अदालतें"
+              },
+              "effects": {
+                "representacao": 90,
+                "economia": 5,
+                "estrutura": 92,
+                "poder": 15
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "representacao-2",
+        "text": {
+          "pt": "O povo, diretamente",
+          "en": "The people, directly",
+          "es": "El pueblo, directamente",
+          "de": "Das Volk direkt",
+          "it": "Il popolo, direttamente",
+          "ru": "Народ напрямую",
+          "fr": "Le peuple, directement",
+          "zh": "人民直接决定",
+          "hi": "जनता, सीधे"
+        },
+        "next": {
+          "text": {
+            "pt": "De que forma?",
+            "en": "In what way?",
+            "es": "¿De qué manera?",
+            "de": "Auf welche Weise?",
+            "it": "In che modo?",
+            "ru": "Каким образом?",
+            "fr": "De quelle manière ?",
+            "zh": "以什么方式？",
+            "hi": "किस तरह?"
+          },
+          "options": [
+            {
+              "id": "representacao-2-1",
+              "text": {
+                "pt": "Referendos e mandatos revogáveis",
+                "en": "Referendums and recallable mandates",
+                "es": "Referendos y mandatos revocables",
+                "de": "Volksentscheide und abwählbare Mandate",
+                "it": "Referendum e mandati revocabili",
+                "ru": "Референдумы и отзыв мандата",
+                "fr": "Référendums et mandats révocables",
+                "zh": "全民公投和可罢免的任期",
+                "hi": "जनमत संग्रह और वापस बुलाने योग्य कार्यकाल"
+              },
+              "effects": {
+                "representacao": 92
+              }
+            },
+            {
+              "id": "representacao-2-2",
+              "text": {
+                "pt": "Conselhos eleitos de trabalhadores",
+                "en": "Elected workers' councils",
+                "es": "Consejos obreros elegidos",
+                "de": "Gewählte Arbeiterräte",
+                "it": "Consigli operai eletti",
+                "ru": "Выборные рабочие советы",
+                "fr": "Conseils ouvriers élus",
+                "zh": "选举产生的工人委员会",
+                "hi": "निर्वाचित श्रमिक परिषदें"
+              },
+              "effects": {
+                "representacao": 84,
+                "economia": 88
+              }
+            },
+            {
+              "id": "representacao-2-3",
+              "text": {
+                "pt": "Cidadãos sorteados para governar",
+                "en": "Citizens chosen by lot to govern",
+                "es": "Ciudadanos sorteados para gobernar",
+                "de": "Per Los bestimmte Bürger regieren",
+                "it": "Cittadini sorteggiati per governare",
+                "ru": "Граждане, выбранные жребием",
+                "fr": "Citoyens tirés au sort pour gouverner",
+                "zh": "抽签产生的公民来治理",
+                "hi": "लॉटरी से चुने नागरिक शासन करें"
+              },
+              "effects": {
+                "representacao": 79
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "representacao-3",
+        "text": {
+          "pt": "Representantes eleitos",
+          "en": "Elected representatives",
+          "es": "Representantes elegidos",
+          "de": "Gewählte Vertreter",
+          "it": "Rappresentanti eletti",
+          "ru": "Выборные представители",
+          "fr": "Représentants élus",
+          "zh": "选举产生的代表",
+          "hi": "निर्वाचित प्रतिनिधि"
+        },
+        "next": {
+          "text": {
+            "pt": "Como deve funcionar?",
+            "en": "How should it work?",
+            "es": "¿Cómo debe funcionar?",
+            "de": "Wie soll es funktionieren?",
+            "it": "Come deve funzionare?",
+            "ru": "Как это должно работать?",
+            "fr": "Comment cela doit-il fonctionner ?",
+            "zh": "应该如何运作？",
+            "hi": "यह कैसे चले?"
+          },
+          "options": [
+            {
+              "id": "representacao-3-1",
+              "text": {
+                "pt": "Eleições livres e cortes fortes",
+                "en": "Free elections and strong courts",
+                "es": "Elecciones libres y tribunales fuertes",
+                "de": "Freie Wahlen und starke Gerichte",
+                "it": "Elezioni libere e corti forti",
+                "ru": "Свободные выборы и сильные суды",
+                "fr": "Élections libres et tribunaux forts",
+                "zh": "自由选举与强有力的法院",
+                "hi": "मुक्त चुनाव और मज़बूत अदालतें"
+              },
+              "effects": {
+                "representacao": 83,
+                "poder": 35
+              }
+            },
+            {
+              "id": "representacao-3-2",
+              "text": {
+                "pt": "Parlamento eleito e rei simbólico",
+                "en": "Elected parliament and symbolic king",
+                "es": "Parlamento elegido y rey simbólico",
+                "de": "Gewähltes Parlament und symbolischer König",
+                "it": "Parlamento eletto e re simbolico",
+                "ru": "Избранный парламент и символический король",
+                "fr": "Parlement élu et roi symbolique",
+                "zh": "民选议会和象征性国王",
+                "hi": "निर्वाचित संसद और प्रतीकात्मक राजा"
+              },
+              "effects": {
+                "representacao": 73
+              }
+            },
+            {
+              "id": "representacao-3-3",
+              "text": {
+                "pt": "Presidente eleito com muito poder",
+                "en": "Elected president with great power",
+                "es": "Presidente elegido con mucho poder",
+                "de": "Gewählter Präsident mit viel Macht",
+                "it": "Presidente eletto con molto potere",
+                "ru": "Избранный президент с большой властью",
+                "fr": "Président élu avec beaucoup de pouvoir",
+                "zh": "权力很大的民选总统",
+                "hi": "बहुत शक्तिशाली निर्वाचित राष्ट्रपति"
+              },
+              "effects": {
+                "representacao": 61
+              }
+            },
+            {
+              "id": "representacao-3-4",
+              "text": {
+                "pt": "Representação por profissões",
+                "en": "Representation by profession",
+                "es": "Representación por profesiones",
+                "de": "Vertretung nach Berufsständen",
+                "it": "Rappresentanza per professioni",
+                "ru": "Представительство по профессиям",
+                "fr": "Représentation par métiers",
+                "zh": "按职业代表",
+                "hi": "पेशों के आधार पर प्रतिनिधित्व"
+              },
+              "effects": {
+                "representacao": 49,
+                "controle": 70
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "representacao-4",
+        "text": {
+          "pt": "Uma elite preparada",
+          "en": "A prepared elite",
+          "es": "Una élite preparada",
+          "de": "Eine vorbereitete Elite",
+          "it": "Un'élite preparata",
+          "ru": "Подготовленная элита",
+          "fr": "Une élite préparée",
+          "zh": "有准备的精英",
+          "hi": "एक प्रशिक्षित अभिजात वर्ग"
+        },
+        "next": {
+          "text": {
+            "pt": "Quem deve governar?",
+            "en": "Who should govern?",
+            "es": "¿Quién debe gobernar?",
+            "de": "Wer soll regieren?",
+            "it": "Chi deve governare?",
+            "ru": "Кто должен править?",
+            "fr": "Qui doit gouverner ?",
+            "zh": "谁应该统治？",
+            "hi": "शासन कौन करे?"
+          },
+          "options": [
+            {
+              "id": "representacao-4-1",
+              "text": {
+                "pt": "Voto só para quem é preparado",
+                "en": "Vote only for the prepared",
+                "es": "Voto solo para los preparados",
+                "de": "Wahlrecht nur für Vorbereitete",
+                "it": "Voto solo per i preparati",
+                "ru": "Право голоса только для подготовленных",
+                "fr": "Vote réservé aux personnes préparées",
+                "zh": "只有有准备的人才能投票",
+                "hi": "मतदान सिर्फ़ प्रशिक्षितों के लिए"
+              },
+              "effects": {
+                "representacao": 42
+              }
+            },
+            {
+              "id": "representacao-4-2",
+              "text": {
+                "pt": "Especialistas escolhidos por mérito",
+                "en": "Experts chosen by merit",
+                "es": "Expertos elegidos por mérito",
+                "de": "Nach Leistung gewählte Experten",
+                "it": "Esperti scelti per merito",
+                "ru": "Эксперты, отобранные по заслугам",
+                "fr": "Experts choisis au mérite",
+                "zh": "凭才能选出的专家",
+                "hi": "योग्यता से चुने गए विशेषज्ञ"
+              },
+              "effects": {
+                "representacao": 35
+              }
+            },
+            {
+              "id": "representacao-4-3",
+              "text": {
+                "pt": "Conselho de sábios ou anciãos",
+                "en": "Council of sages or elders",
+                "es": "Consejo de sabios o ancianos",
+                "de": "Rat der Weisen oder Ältesten",
+                "it": "Consiglio di saggi o anziani",
+                "ru": "Совет мудрецов или старейшин",
+                "fr": "Conseil de sages ou d’anciens",
+                "zh": "贤者或长老会议",
+                "hi": "बुद्धिमानों या बुज़ुर्गों की परिषद"
+              },
+              "effects": {
+                "representacao": 28,
+                "moral": 30
+              }
+            },
+            {
+              "id": "representacao-4-4",
+              "text": {
+                "pt": "Nobreza e tradição",
+                "en": "Nobility and tradition",
+                "es": "Nobleza y tradición",
+                "de": "Adel und Tradition",
+                "it": "Nobiltà e tradizione",
+                "ru": "Знать и традиция",
+                "fr": "Noblesse et tradition",
+                "zh": "贵族与传统",
+                "hi": "कुलीनता और परंपरा"
+              },
+              "effects": {
+                "representacao": 21,
+                "moral": 20
+              }
+            },
+            {
+              "id": "representacao-4-5",
+              "text": {
+                "pt": "Comando militar",
+                "en": "Military command",
+                "es": "Mando militar",
+                "de": "Militärische Führung",
+                "it": "Comando militare",
+                "ru": "Военное командование",
+                "fr": "Commandement militaire",
+                "zh": "军事指挥",
+                "hi": "सैन्य कमान"
+              },
+              "effects": {
+                "representacao": 15,
+                "diplomacia": 88,
+                "poder": 80
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "representacao-5",
+        "text": {
+          "pt": "Um líder ou partido",
+          "en": "A leader or party",
+          "es": "Un líder o partido",
+          "de": "Ein Führer oder eine Partei",
+          "it": "Un leader o un partito",
+          "ru": "Лидер или партия",
+          "fr": "Un chef ou un parti",
+          "zh": "一位领袖或一个政党",
+          "hi": "एक नेता या पार्टी"
+        },
+        "next": {
+          "text": {
+            "pt": "Em que se baseia esse poder?",
+            "en": "What is this power based on?",
+            "es": "¿En qué se basa ese poder?",
+            "de": "Worauf gründet diese Macht?",
+            "it": "Su cosa si fonda questo potere?",
+            "ru": "На чём держится эта власть?",
+            "fr": "Sur quoi repose ce pouvoir ?",
+            "zh": "这种权力的基础是什么？",
+            "hi": "यह सत्ता किस पर टिकी हो?"
+          },
+          "options": [
+            {
+              "id": "representacao-5-1",
+              "text": {
+                "pt": "Partido único guiando o povo",
+                "en": "Single party guiding the people",
+                "es": "Partido único que guía al pueblo",
+                "de": "Einheitspartei führt das Volk",
+                "it": "Partito unico che guida il popolo",
+                "ru": "Единая партия ведёт народ",
+                "fr": "Parti unique qui guide le peuple",
+                "zh": "一党引领人民",
+                "hi": "जनता का मार्गदर्शन करती एक पार्टी"
+              },
+              "effects": {
+                "representacao": 12,
+                "poder": 80,
+                "estrutura": 15
+              }
+            },
+            {
+              "id": "representacao-5-2",
+              "text": {
+                "pt": "Líder forte, sem eleições",
+                "en": "Strong leader, no elections",
+                "es": "Líder fuerte, sin elecciones",
+                "de": "Starker Führer, keine Wahlen",
+                "it": "Leader forte, senza elezioni",
+                "ru": "Сильный лидер, без выборов",
+                "fr": "Chef fort, sans élections",
+                "zh": "强势领袖，没有选举",
+                "hi": "मज़बूत नेता, बिना चुनाव"
+              },
+              "effects": {
+                "representacao": 8,
+                "poder": 80
+              }
+            },
+            {
+              "id": "representacao-5-3",
+              "text": {
+                "pt": "Lei religiosa e seus líderes",
+                "en": "Religious law and its leaders",
+                "es": "Ley religiosa y sus líderes",
+                "de": "Religiöses Gesetz und seine Führer",
+                "it": "Legge religiosa e i suoi capi",
+                "ru": "Религиозный закон и его лидеры",
+                "fr": "Loi religieuse et ses chefs",
+                "zh": "宗教法律及其领袖",
+                "hi": "धार्मिक क़ानून और उसके नेता"
+              },
+              "effects": {
+                "representacao": 6,
+                "religiao": 5,
+                "moral": 15
+              }
+            },
+            {
+              "id": "representacao-5-4",
+              "text": {
+                "pt": "Rei com poder absoluto",
+                "en": "King with absolute power",
+                "es": "Rey con poder absoluto",
+                "de": "König mit absoluter Macht",
+                "it": "Re con potere assoluto",
+                "ru": "Король с абсолютной властью",
+                "fr": "Roi au pouvoir absolu",
+                "zh": "拥有绝对权力的国王",
+                "hi": "पूर्ण सत्ता वाला राजा"
+              },
+              "effects": {
+                "representacao": 3,
+                "estrutura": 15,
+                "moral": 25
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala de quem toma as decisões políticas e de como essas pessoas chegam lá: eleições, o povo diretamente, uma elite preparada ou um único líder.",
+      "en": "It is about who makes the political decisions and how they get there: elections, the people directly, a prepared elite or a single leader.",
+      "es": "Trata de quién toma las decisiones políticas y cómo llega a hacerlo: elecciones, el pueblo directamente, una élite preparada o un único líder.",
+      "de": "Es geht darum, wer die politischen Entscheidungen trifft und wie diese Menschen dorthin gelangen: Wahlen, das Volk direkt, eine vorbereitete Elite oder ein einziger Führer.",
+      "it": "Riguarda chi prende le decisioni politiche e come ci arriva: elezioni, il popolo direttamente, un'élite preparata o un unico leader.",
+      "ru": "Речь о том, кто принимает политические решения и как приходит к власти: выборы, народ напрямую, подготовленная элита или один лидер.",
+      "fr": "Il s’agit de savoir qui prend les décisions politiques et comment il y arrive : élections, le peuple directement, une élite préparée ou un chef unique.",
+      "zh": "这里谈的是谁来做政治决定、又如何上台：选举、人民直接决定、有准备的精英，还是一位领袖。",
+      "hi": "यह इस बारे में है कि राजनीतिक फ़ैसले कौन ले और वे लोग वहाँ कैसे पहुँचें: चुनाव, जनता सीधे, प्रशिक्षित अभिजात वर्ग या एक नेता।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "tomar as decisões",
+          "en": "make the decisions",
+          "es": "tomar las decisiones",
+          "de": "Entscheidungen treffen",
+          "it": "prendere le decisioni",
+          "ru": "принимать решения",
+          "fr": "prendre les décisions",
+          "zh": "做决定",
+          "hi": "फ़ैसले"
+        },
+        "term": {
+          "pt": "Tomar as decisões",
+          "en": "Make the decisions",
+          "es": "Tomar las decisiones",
+          "de": "Entscheidungen treffen",
+          "it": "Prendere le decisioni",
+          "ru": "Принимать решения",
+          "fr": "Prendre les décisions",
+          "zh": "做决定",
+          "hi": "फ़ैसले"
+        },
+        "definition": {
+          "pt": "Decidir as leis e as regras que valem para todos: pode ser o povo, representantes eleitos, especialistas ou um líder.",
+          "en": "Deciding the laws and rules that apply to everyone: it can be the people, elected representatives, experts or a leader.",
+          "es": "Decidir las leyes y reglas que valen para todos: puede ser el pueblo, representantes elegidos, expertos o un líder.",
+          "de": "Die Gesetze und Regeln bestimmen, die für alle gelten: das kann das Volk, gewählte Vertreter, Experten oder ein Führer sein.",
+          "it": "Decidere le leggi e le regole valide per tutti: può essere il popolo, rappresentanti eletti, esperti o un leader.",
+          "ru": "Определять законы и правила для всех: это может быть народ, избранные представители, эксперты или лидер.",
+          "fr": "Décider des lois et des règles qui valent pour tous : le peuple, des représentants élus, des experts ou un chef.",
+          "zh": "决定对所有人适用的法律和规则：可以是人民、选举产生的代表、专家或一位领袖。",
+          "hi": "सबके लिए लागू क़ानून और नियम तय करना: यह जनता, निर्वाचित प्रतिनिधि, विशेषज्ञ या कोई नेता हो सकता है।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "controle-social",
+    "label": {
+      "pt": "Liberdade",
+      "en": "Liberty",
+      "es": "Libertad",
+      "de": "Freiheit",
+      "it": "Libertà",
+      "fr": "Liberté",
+      "ru": "Свобода",
+      "zh": "自由",
+      "hi": "स्वतंत्रता"
+    },
+    "text": {
+      "pt": "Liberdade ou segurança: o que vem primeiro?",
+      "en": "Freedom or security: which comes first?",
+      "es": "Libertad o seguridad: ¿qué va primero?",
+      "de": "Freiheit oder Sicherheit: Was kommt zuerst?",
+      "it": "Libertà o sicurezza: cosa viene prima?",
+      "ru": "Свобода или безопасность: что важнее?",
+      "fr": "Liberté ou sécurité : qu’est-ce qui passe d’abord ?",
+      "zh": "自由还是安全：哪个优先？",
+      "hi": "स्वतंत्रता या सुरक्षा: पहले क्या?"
+    },
+    "options": [
+      {
+        "id": "controle-social-1",
+        "text": {
+          "pt": "A liberdade de cada um",
+          "en": "Each person’s freedom",
+          "es": "La libertad de cada uno",
+          "de": "Die Freiheit jedes Einzelnen",
+          "it": "La libertà di ciascuno",
+          "ru": "Свобода каждого",
+          "fr": "La liberté de chacun",
+          "zh": "每个人的自由",
+          "hi": "हर व्यक्ति की स्वतंत्रता"
+        },
+        "next": {
+          "text": {
+            "pt": "Que liberdade importa mais?",
+            "en": "Which freedom matters most?",
+            "es": "¿Qué libertad importa más?",
+            "de": "Welche Freiheit ist am wichtigsten?",
+            "it": "Quale libertà conta di più?",
+            "ru": "Какая свобода важнее всего?",
+            "fr": "Quelle liberté compte le plus ?",
+            "zh": "哪种自由最重要？",
+            "hi": "कौन-सी स्वतंत्रता सबसे ज़रूरी है?"
+          },
+          "options": [
+            {
+              "id": "controle-social-1-1",
+              "text": {
+                "pt": "Sem vigilância, só acordos voluntários",
+                "en": "No surveillance, only voluntary deals",
+                "es": "Sin vigilancia, solo acuerdos voluntarios",
+                "de": "Keine Überwachung, nur freiwillige Absprachen",
+                "it": "Niente sorveglianza, solo accordi volontari",
+                "ru": "Без слежки, только добровольные договорённости",
+                "fr": "Pas de surveillance, seulement des accords volontaires",
+                "zh": "不监视，只有自愿协议",
+                "hi": "कोई निगरानी नहीं, सिर्फ़ स्वैच्छिक समझौते"
+              },
+              "effects": {
+                "poder": 2,
+                "representacao": 90,
+                "estrutura": 90
+              }
+            },
+            {
+              "id": "controle-social-1-2",
+              "text": {
+                "pt": "Drogas, armas e escolhas livres",
+                "en": "Drugs, guns and free choices",
+                "es": "Drogas, armas y decisiones libres",
+                "de": "Drogen, Waffen und freie Entscheidungen",
+                "it": "Droghe, armi e scelte libere",
+                "ru": "Наркотики, оружие и свободный выбор",
+                "fr": "Drogues, armes et choix libres",
+                "zh": "毒品、枪支和自由选择",
+                "hi": "नशा, हथियार और स्वतंत्र चुनाव"
+              },
+              "effects": {
+                "poder": 8
+              }
+            },
+            {
+              "id": "controle-social-1-3",
+              "text": {
+                "pt": "Privacidade e expressão sem censura",
+                "en": "Privacy and speech without censorship",
+                "es": "Privacidad y expresión sin censura",
+                "de": "Privatsphäre und Meinungsfreiheit ohne Zensur",
+                "it": "Privacy ed espressione senza censura",
+                "ru": "Приватность и слово без цензуры",
+                "fr": "Vie privée et expression sans censure",
+                "zh": "不受审查的隐私和言论",
+                "hi": "बिना सेंसरशिप के निजता और अभिव्यक्ति"
+              },
+              "effects": {
+                "poder": 16,
+                "representacao": 75
+              }
+            },
+            {
+              "id": "controle-social-1-4",
+              "text": {
+                "pt": "Julgamento justo acima de tudo",
+                "en": "A fair trial above all",
+                "es": "Un juicio justo ante todo",
+                "de": "Ein fairer Prozess über alles",
+                "it": "Un giusto processo prima di tutto",
+                "ru": "Справедливый суд превыше всего",
+                "fr": "Un procès équitable avant tout",
+                "zh": "公正审判高于一切",
+                "hi": "सबसे ऊपर निष्पक्ष मुक़दमा"
+              },
+              "effects": {
+                "poder": 25,
+                "representacao": 75
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "controle-social-2",
+        "text": {
+          "pt": "Liberdade com regras de convivência",
+          "en": "Freedom with rules for living together",
+          "es": "Libertad con reglas de convivencia",
+          "de": "Freiheit mit Regeln des Zusammenlebens",
+          "it": "Libertà con regole di convivenza",
+          "ru": "Свобода с правилами общежития",
+          "fr": "Liberté avec des règles de vie commune",
+          "zh": "有共处规则的自由",
+          "hi": "साथ रहने के नियमों के साथ स्वतंत्रता"
+        },
+        "next": {
+          "text": {
+            "pt": "Que regra faz sentido?",
+            "en": "Which rule makes sense?",
+            "es": "¿Qué regla tiene sentido?",
+            "de": "Welche Regel ist sinnvoll?",
+            "it": "Quale regola ha senso?",
+            "ru": "Какое правило разумно?",
+            "fr": "Quelle règle a du sens ?",
+            "zh": "哪条规则合理？",
+            "hi": "कौन-सा नियम ठीक है?"
+          },
+          "options": [
+            {
+              "id": "controle-social-2-1",
+              "text": {
+                "pt": "Controle social sem punir escolhas",
+                "en": "Social control without punishing choices",
+                "es": "Control social sin castigar decisiones",
+                "de": "Soziale Kontrolle ohne Strafe für Entscheidungen",
+                "it": "Controllo sociale senza punire le scelte",
+                "ru": "Социальный контроль без наказания за выбор",
+                "fr": "Contrôle social sans punir les choix",
+                "zh": "社会控制，但不惩罚个人选择",
+                "hi": "चुनावों को दंडित किए बिना सामाजिक नियंत्रण"
+              },
+              "effects": {
+                "poder": 35
+              }
+            },
+            {
+              "id": "controle-social-2-2",
+              "text": {
+                "pt": "Segurança pública com direitos garantidos",
+                "en": "Public safety with rights guaranteed",
+                "es": "Seguridad pública con derechos garantizados",
+                "de": "Öffentliche Sicherheit mit garantierten Rechten",
+                "it": "Sicurezza pubblica con diritti garantiti",
+                "ru": "Общественная безопасность с гарантией прав",
+                "fr": "Sécurité publique avec des droits garantis",
+                "zh": "保障权利的公共安全",
+                "hi": "अधिकारों की गारंटी के साथ सार्वजनिक सुरक्षा"
+              },
+              "effects": {
+                "poder": 45,
+                "representacao": 70
+              }
+            },
+            {
+              "id": "controle-social-2-3",
+              "text": {
+                "pt": "Toque de recolher só em emergências",
+                "en": "Curfew only in emergencies",
+                "es": "Toque de queda solo en emergencias",
+                "de": "Ausgangssperre nur im Notfall",
+                "it": "Coprifuoco solo nelle emergenze",
+                "ru": "Комендантский час только в чрезвычайных случаях",
+                "fr": "Couvre-feu seulement en urgence",
+                "zh": "仅在紧急情况下宵禁",
+                "hi": "कर्फ़्यू सिर्फ़ आपात स्थिति में"
+              },
+              "effects": {
+                "poder": 52
+              }
+            },
+            {
+              "id": "controle-social-2-4",
+              "text": {
+                "pt": "Remover da internet só o que é crime",
+                "en": "Remove from the internet only what is a crime",
+                "es": "Retirar de internet solo lo que es delito",
+                "de": "Nur Strafbares aus dem Netz entfernen",
+                "it": "Rimuovere da internet solo ciò che è reato",
+                "ru": "Удалять из сети только преступное",
+                "fr": "Ne retirer d’internet que ce qui est un délit",
+                "zh": "只删除网上违法的内容",
+                "hi": "इंटरनेट से सिर्फ़ अपराध हटाएँ"
+              },
+              "effects": {
+                "poder": 58
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "controle-social-3",
+        "text": {
+          "pt": "Ordem e segurança em primeiro lugar",
+          "en": "Order and security first",
+          "es": "Orden y seguridad primero",
+          "de": "Ordnung und Sicherheit zuerst",
+          "it": "Ordine e sicurezza prima di tutto",
+          "ru": "Порядок и безопасность прежде всего",
+          "fr": "L’ordre et la sécurité d’abord",
+          "zh": "秩序与安全优先",
+          "hi": "व्यवस्था और सुरक्षा पहले"
+        },
+        "next": {
+          "text": {
+            "pt": "Como manter a ordem?",
+            "en": "How to keep order?",
+            "es": "¿Cómo mantener el orden?",
+            "de": "Wie hält man Ordnung?",
+            "it": "Come mantenere l'ordine?",
+            "ru": "Как поддерживать порядок?",
+            "fr": "Comment maintenir l’ordre ?",
+            "zh": "如何维持秩序？",
+            "hi": "व्यवस्था कैसे बनाए रखें?"
+          },
+          "options": [
+            {
+              "id": "controle-social-3-1",
+              "text": {
+                "pt": "Câmeras e vigilância contra o crime",
+                "en": "Cameras and surveillance against crime",
+                "es": "Cámaras y vigilancia contra el crimen",
+                "de": "Kameras und Überwachung gegen Kriminalität",
+                "it": "Telecamere e sorveglianza contro il crimine",
+                "ru": "Камеры и слежка против преступности",
+                "fr": "Caméras et surveillance contre la criminalité",
+                "zh": "用摄像头和监控打击犯罪",
+                "hi": "अपराध के विरुद्ध कैमरे और निगरानी"
+              },
+              "effects": {
+                "poder": 66
+              }
+            },
+            {
+              "id": "controle-social-3-2",
+              "text": {
+                "pt": "Proibir drogas e vícios",
+                "en": "Ban drugs and vices",
+                "es": "Prohibir drogas y vicios",
+                "de": "Drogen und Laster verbieten",
+                "it": "Vietare droghe e vizi",
+                "ru": "Запретить наркотики и пороки",
+                "fr": "Interdire drogues et vices",
+                "zh": "禁止毒品和恶习",
+                "hi": "नशे और बुराइयों पर रोक"
+              },
+              "effects": {
+                "poder": 70,
+                "moral": 25
+              }
+            },
+            {
+              "id": "controle-social-3-3",
+              "text": {
+                "pt": "Tirar do ar mentiras e extremistas",
+                "en": "Take down lies and extremists",
+                "es": "Quitar mentiras y extremistas",
+                "de": "Lügen und Extremisten abschalten",
+                "it": "Oscurare bugie ed estremisti",
+                "ru": "Блокировать ложь и экстремистов",
+                "fr": "Supprimer mensonges et extrémistes",
+                "zh": "删除谣言和极端分子",
+                "hi": "झूठ और चरमपंथियों को हटाएँ"
+              },
+              "effects": {
+                "poder": 73
+              }
+            },
+            {
+              "id": "controle-social-3-4",
+              "text": {
+                "pt": "Penas duras, até pena de morte",
+                "en": "Harsh penalties, even the death penalty",
+                "es": "Penas duras, hasta pena de muerte",
+                "de": "Harte Strafen, auch die Todesstrafe",
+                "it": "Pene dure, anche la pena di morte",
+                "ru": "Суровые наказания, вплоть до смертной казни",
+                "fr": "Peines lourdes, y compris la peine de mort",
+                "zh": "严刑，甚至死刑",
+                "hi": "कठोर सज़ा, मृत्युदंड तक"
+              },
+              "effects": {
+                "poder": 78
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "controle-social-4",
+        "text": {
+          "pt": "Disciplina e controle do Estado",
+          "en": "Discipline and state control",
+          "es": "Disciplina y control del Estado",
+          "de": "Disziplin und Staatskontrolle",
+          "it": "Disciplina e controllo dello Stato",
+          "ru": "Дисциплина и контроль государства",
+          "fr": "Discipline et contrôle de l’État",
+          "zh": "纪律与国家管控",
+          "hi": "अनुशासन और राज्य का नियंत्रण"
+        },
+        "next": {
+          "text": {
+            "pt": "Até onde vai o controle?",
+            "en": "How far should control go?",
+            "es": "¿Hasta dónde llega el control?",
+            "de": "Wie weit geht die Kontrolle?",
+            "it": "Fin dove arriva il controllo?",
+            "ru": "Как далеко заходит контроль?",
+            "fr": "Jusqu’où va le contrôle ?",
+            "zh": "控制应到什么程度？",
+            "hi": "नियंत्रण कहाँ तक जाए?"
+          },
+          "options": [
+            {
+              "id": "controle-social-4-1",
+              "text": {
+                "pt": "Suspender direitos diante de ameaças",
+                "en": "Suspend rights in the face of threats",
+                "es": "Suspender derechos ante amenazas",
+                "de": "Rechte bei Bedrohung aussetzen",
+                "it": "Sospendere i diritti di fronte alle minacce",
+                "ru": "Приостанавливать права при угрозах",
+                "fr": "Suspendre les droits face aux menaces",
+                "zh": "面临威胁时暂停权利",
+                "hi": "ख़तरे में अधिकार निलंबित करें"
+              },
+              "effects": {
+                "poder": 85
+              }
+            },
+            {
+              "id": "controle-social-4-2",
+              "text": {
+                "pt": "Serviço obrigatório e disciplina coletiva",
+                "en": "Mandatory service and collective discipline",
+                "es": "Servicio obligatorio y disciplina colectiva",
+                "de": "Pflichtdienst und kollektive Disziplin",
+                "it": "Servizio obbligatorio e disciplina collettiva",
+                "ru": "Обязательная служба и коллективная дисциплина",
+                "fr": "Service obligatoire et discipline collective",
+                "zh": "义务服务和集体纪律",
+                "hi": "अनिवार्य सेवा और सामूहिक अनुशासन"
+              },
+              "effects": {
+                "poder": 89
+              }
+            },
+            {
+              "id": "controle-social-4-3",
+              "text": {
+                "pt": "Controlar a vida de todos",
+                "en": "Control everyone's life",
+                "es": "Controlar la vida de todos",
+                "de": "Das Leben aller kontrollieren",
+                "it": "Controllare la vita di tutti",
+                "ru": "Контролировать жизнь всех",
+                "fr": "Contrôler la vie de tous",
+                "zh": "控制所有人的生活",
+                "hi": "सबके जीवन पर नियंत्रण"
+              },
+              "effects": {
+                "poder": 96,
+                "representacao": 5
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala do equilíbrio entre a liberdade das pessoas e a segurança e a ordem que o Estado garante: vigilância, polícia, penas e direitos.",
+      "en": "It is about the balance between personal freedom and the security and order the state provides: surveillance, police, penalties and rights.",
+      "es": "Trata del equilibrio entre la libertad de las personas y la seguridad y el orden que garantiza el Estado: vigilancia, policía, penas y derechos.",
+      "de": "Es geht um das Gleichgewicht zwischen der Freiheit des Einzelnen und der Sicherheit und Ordnung, die der Staat gewährleistet: Überwachung, Polizei, Strafen und Rechte.",
+      "it": "Riguarda l'equilibrio tra la libertà delle persone e la sicurezza e l'ordine garantiti dallo Stato: sorveglianza, polizia, pene e diritti.",
+      "ru": "Речь о балансе между свободой людей и безопасностью и порядком, которые обеспечивает государство: слежка, полиция, наказания и права.",
+      "fr": "Il s’agit de l’équilibre entre la liberté des personnes et la sécurité et l’ordre garantis par l’État : surveillance, police, peines et droits.",
+      "zh": "这里谈的是个人自由与国家保障的安全和秩序之间的平衡：监控、警察、刑罚和权利。",
+      "hi": "यह इस बारे में है कि लोगों की स्वतंत्रता और राज्य द्वारा दी जाने वाली सुरक्षा और व्यवस्था के बीच संतुलन कैसा हो: निगरानी, पुलिस, सज़ा और अधिकार।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "segurança",
+          "en": "security",
+          "es": "seguridad",
+          "de": "Sicherheit",
+          "it": "sicurezza",
+          "ru": "безопасность",
+          "fr": "sécurité",
+          "zh": "安全",
+          "hi": "सुरक्षा"
+        },
+        "term": {
+          "pt": "Segurança",
+          "en": "Security",
+          "es": "Seguridad",
+          "de": "Sicherheit",
+          "it": "Sicurezza",
+          "ru": "Безопасность",
+          "fr": "Sécurité",
+          "zh": "安全",
+          "hi": "सुरक्षा"
+        },
+        "definition": {
+          "pt": "Proteção contra crime e ameaças, que muitas vezes pede polícia, vigilância e limites às liberdades individuais.",
+          "en": "Protection against crime and threats, which often calls for police, surveillance and limits on individual freedoms.",
+          "es": "Protección frente al delito y las amenazas, que a menudo requiere policía, vigilancia y límites a las libertades individuales.",
+          "de": "Schutz vor Kriminalität und Bedrohungen, der oft Polizei, Überwachung und Grenzen der individuellen Freiheit erfordert.",
+          "it": "Protezione da crimine e minacce, che spesso richiede polizia, sorveglianza e limiti alle libertà individuali.",
+          "ru": "Защита от преступности и угроз, которая часто требует полиции, слежки и ограничений личных свобод.",
+          "fr": "Protection contre la criminalité et les menaces, qui demande souvent police, surveillance et limites aux libertés individuelles.",
+          "zh": "抵御犯罪和威胁的保护，常常需要警察、监控以及对个人自由的限制。",
+          "hi": "अपराध और ख़तरों से सुरक्षा, जिसके लिए अक्सर पुलिस, निगरानी और व्यक्तिगत स्वतंत्रता पर सीमाएँ चाहिए होती हैं।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sociedade",
+    "label": {
+      "pt": "Sociedade",
+      "en": "Society",
+      "es": "Sociedad",
+      "de": "Gesellschaft",
+      "it": "Società",
+      "ru": "Общество",
+      "fr": "Société",
+      "zh": "社会",
+      "hi": "समाज"
+    },
+    "text": {
+      "pt": "Como lidar com tradição e mudança?",
+      "en": "How to deal with tradition and change?",
+      "es": "¿Cómo tratar la tradición y el cambio?",
+      "de": "Wie umgehen mit Tradition und Wandel?",
+      "it": "Come trattare tradizione e cambiamento?",
+      "ru": "Как относиться к традиции и переменам?",
+      "fr": "Comment concilier tradition et changement ?",
+      "zh": "如何对待传统与变革？",
+      "hi": "परंपरा और बदलाव से कैसे निपटें?"
+    },
+    "options": [
+      {
+        "id": "sociedade-1",
+        "text": {
+          "pt": "Reformar por liberdade e igualdade",
+          "en": "Reform for freedom and equality",
+          "es": "Reformar por libertad e igualdad",
+          "de": "Reformen für Freiheit und Gleichheit",
+          "it": "Riformare per libertà e uguaglianza",
+          "ru": "Реформы ради свободы и равенства",
+          "fr": "Réformer pour la liberté et l’égalité",
+          "zh": "为自由与平等而改革",
+          "hi": "स्वतंत्रता और समानता के लिए सुधार"
+        },
+        "next": {
+          "text": {
+            "pt": "Qual o objetivo das reformas?",
+            "en": "What should reforms aim for?",
+            "es": "¿Cuál es el objetivo de las reformas?",
+            "de": "Was sollen die Reformen erreichen?",
+            "it": "Qual è l’obiettivo delle riforme?",
+            "ru": "Какова цель реформ?",
+            "fr": "Quel est le but des réformes ?",
+            "zh": "改革的目标是什么？",
+            "hi": "सुधारों का लक्ष्य क्या हो?"
+          },
+          "options": [
+            {
+              "id": "sociedade-1-1",
+              "text": {
+                "pt": "Viver como quiser, sem tabus",
+                "en": "Live as you wish, no taboos",
+                "es": "Vivir como uno quiera, sin tabúes",
+                "de": "Leben, wie man will, ohne Tabus",
+                "it": "Vivere come si vuole, senza tabù",
+                "ru": "Жить как хочешь, без табу",
+                "fr": "Vivre comme on veut, sans tabous",
+                "zh": "随心而活，没有禁忌",
+                "hi": "जैसे चाहें जिएँ, कोई वर्जना नहीं"
+              },
+              "effects": {
+                "moral": 92,
+                "religiao": 85,
+                "poder": 15
+              }
+            },
+            {
+              "id": "sociedade-1-2",
+              "text": {
+                "pt": "Cotas e educação sobre diversidade",
+                "en": "Quotas and diversity education",
+                "es": "Cuotas y educación en diversidad",
+                "de": "Quoten und Bildung zu Vielfalt",
+                "it": "Quote ed educazione alla diversità",
+                "ru": "Квоты и обучение разнообразию",
+                "fr": "Quotas et éducation à la diversité",
+                "zh": "配额与多元教育",
+                "hi": "कोटा और विविधता की शिक्षा"
+              },
+              "effects": {
+                "moral": 89,
+                "religiao": 77
+              }
+            },
+            {
+              "id": "sociedade-1-3",
+              "text": {
+                "pt": "Fé a serviço dos oprimidos",
+                "en": "Faith in service of the oppressed",
+                "es": "Fe al servicio de los oprimidos",
+                "de": "Glaube im Dienst der Unterdrückten",
+                "it": "Fede al servizio degli oppressi",
+                "ru": "Вера на службе угнетённых",
+                "fr": "Foi au service des opprimés",
+                "zh": "为被压迫者服务的信仰",
+                "hi": "उत्पीड़ितों की सेवा में आस्था"
+              },
+              "effects": {
+                "moral": 78,
+                "religiao": 28,
+                "economia": 72
+              }
+            },
+            {
+              "id": "sociedade-1-4",
+              "text": {
+                "pt": "Superar os limites do corpo",
+                "en": "Overcome the limits of the body",
+                "es": "Superar los límites del cuerpo",
+                "de": "Die Grenzen des Körpers überwinden",
+                "it": "Superare i limiti del corpo",
+                "ru": "Преодолеть пределы тела",
+                "fr": "Dépasser les limites du corps",
+                "zh": "超越身体的局限",
+                "hi": "शरीर की सीमाओं को पार करें"
+              },
+              "effects": {
+                "moral": 84,
+                "religiao": 90,
+                "tecnologia": 92
+              }
+            },
+            {
+              "id": "sociedade-1-5",
+              "text": {
+                "pt": "Toda verdade é uma construção",
+                "en": "All truth is a construction",
+                "es": "Toda verdad es una construcción",
+                "de": "Jede Wahrheit ist eine Konstruktion",
+                "it": "Ogni verità è una costruzione",
+                "ru": "Всякая истина — конструкция",
+                "fr": "Toute vérité est une construction",
+                "zh": "一切真理都是建构",
+                "hi": "हर सच एक रचना है"
+              },
+              "effects": {
+                "moral": 88,
+                "religiao": 92
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "sociedade-2",
+        "text": {
+          "pt": "Cada um livre para viver como quiser",
+          "en": "Everyone free to live as they wish",
+          "es": "Cada uno libre de vivir como quiera",
+          "de": "Jeder frei, zu leben, wie er will",
+          "it": "Ognuno libero di vivere come vuole",
+          "ru": "Каждый свободен жить как хочет",
+          "fr": "Chacun libre de vivre comme il veut",
+          "zh": "人人可以随心生活",
+          "hi": "हर कोई जैसे चाहे वैसे जीने को स्वतंत्र"
+        },
+        "next": {
+          "text": {
+            "pt": "Que liberdade vem primeiro?",
+            "en": "Which freedom comes first?",
+            "es": "¿Qué libertad va primero?",
+            "de": "Welche Freiheit kommt zuerst?",
+            "it": "Quale libertà viene prima?",
+            "ru": "Какая свобода важнее?",
+            "fr": "Quelle liberté passe d’abord ?",
+            "zh": "哪种自由优先？",
+            "hi": "कौन-सी स्वतंत्रता पहले?"
+          },
+          "options": [
+            {
+              "id": "sociedade-2-1",
+              "text": {
+                "pt": "Direitos iguais e liberdade de crença",
+                "en": "Equal rights and freedom of belief",
+                "es": "Derechos iguales y libertad de creencia",
+                "de": "Gleiche Rechte und Glaubensfreiheit",
+                "it": "Pari diritti e libertà di credo",
+                "ru": "Равные права и свобода вероисповедания",
+                "fr": "Droits égaux et liberté de croyance",
+                "zh": "平等权利和信仰自由",
+                "hi": "समान अधिकार और आस्था की स्वतंत्रता"
+              },
+              "effects": {
+                "moral": 70,
+                "religiao": 70,
+                "poder": 30
+              }
+            },
+            {
+              "id": "sociedade-2-2",
+              "text": {
+                "pt": "Ética humana, sem depender de Deus",
+                "en": "Human ethics, without needing God",
+                "es": "Ética humana, sin depender de Dios",
+                "de": "Menschliche Ethik, ohne Gott",
+                "it": "Etica umana, senza bisogno di Dio",
+                "ru": "Человеческая этика, без Бога",
+                "fr": "Éthique humaine, sans dépendre de Dieu",
+                "zh": "人类伦理，不依赖上帝",
+                "hi": "मानवीय नैतिकता, ईश्वर के बिना"
+              },
+              "effects": {
+                "moral": 74,
+                "religiao": 95
+              }
+            },
+            {
+              "id": "sociedade-2-3",
+              "text": {
+                "pt": "Liberdade, com pouca imposição moral",
+                "en": "Freedom, with little moral imposition",
+                "es": "Libertad, con poca imposición moral",
+                "de": "Freiheit, mit wenig Moralzwang",
+                "it": "Libertà, con poca imposizione morale",
+                "ru": "Свобода, с малым моральным принуждением",
+                "fr": "Liberté, avec peu de contrainte morale",
+                "zh": "自由，少些道德强制",
+                "hi": "स्वतंत्रता, कम नैतिक थोपाव के साथ"
+              },
+              "effects": {
+                "moral": 55,
+                "religiao": 72,
+                "poder": 25
+              }
+            },
+            {
+              "id": "sociedade-2-4",
+              "text": {
+                "pt": "Cada um segue o próprio desejo",
+                "en": "Everyone follows their own desire",
+                "es": "Cada uno sigue su propio deseo",
+                "de": "Jeder folgt seinem eigenen Begehren",
+                "it": "Ognuno segue il proprio desiderio",
+                "ru": "Каждый следует своему желанию",
+                "fr": "Chacun suit son propre désir",
+                "zh": "每个人跟随自己的欲望",
+                "hi": "हर कोई अपनी इच्छा का पालन करे"
+              },
+              "effects": {
+                "moral": 72,
+                "religiao": 95,
+                "poder": 15
+              }
+            },
+            {
+              "id": "sociedade-2-5",
+              "text": {
+                "pt": "Religião viva, aberta a mudanças",
+                "en": "Living religion, open to change",
+                "es": "Religión viva, abierta al cambio",
+                "de": "Lebendige Religion, offen für Wandel",
+                "it": "Religione viva, aperta al cambiamento",
+                "ru": "Живая религия, открытая переменам",
+                "fr": "Religion vivante, ouverte au changement",
+                "zh": "有活力的宗教，乐于变化",
+                "hi": "जीवंत धर्म, बदलाव के लिए खुला"
+              },
+              "effects": {
+                "moral": 48,
+                "religiao": 32
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "sociedade-3",
+        "text": {
+          "pt": "Preservar costumes e instituições",
+          "en": "Preserve customs and institutions",
+          "es": "Preservar costumbres e instituciones",
+          "de": "Sitten und Institutionen bewahren",
+          "it": "Preservare costumi e istituzioni",
+          "ru": "Сохранять обычаи и институты",
+          "fr": "Préserver mœurs et institutions",
+          "zh": "维护习俗和制度",
+          "hi": "रीतियों और संस्थाओं को बचाना"
+        },
+        "next": {
+          "text": {
+            "pt": "O que deve ser preservado?",
+            "en": "What should be preserved?",
+            "es": "¿Qué debe preservarse?",
+            "de": "Was soll bewahrt werden?",
+            "it": "Cosa va preservato?",
+            "ru": "Что нужно сохранить?",
+            "fr": "Que faut-il préserver ?",
+            "zh": "应该保留什么？",
+            "hi": "क्या बचाया जाए?"
+          },
+          "options": [
+            {
+              "id": "sociedade-3-1",
+              "text": {
+                "pt": "Família e fé, com liberdade",
+                "en": "Family and faith, with freedom",
+                "es": "Familia y fe, con libertad",
+                "de": "Familie und Glaube, mit Freiheit",
+                "it": "Famiglia e fede, con libertà",
+                "ru": "Семья и вера, со свободой",
+                "fr": "Famille et foi, avec liberté",
+                "zh": "家庭与信仰，同时有自由",
+                "hi": "परिवार और आस्था, स्वतंत्रता के साथ"
+              },
+              "effects": {
+                "moral": 30,
+                "religiao": 22,
+                "poder": 35
+              }
+            },
+            {
+              "id": "sociedade-3-2",
+              "text": {
+                "pt": "Mudar devagar, com prudência",
+                "en": "Change slowly, with prudence",
+                "es": "Cambiar despacio, con prudencia",
+                "de": "Langsam ändern, mit Vorsicht",
+                "it": "Cambiare piano, con prudenza",
+                "ru": "Менять медленно, с осторожностью",
+                "fr": "Changer lentement, avec prudence",
+                "zh": "慢慢改变，谨慎行事",
+                "hi": "धीरे बदलें, सावधानी से"
+              },
+              "effects": {
+                "moral": 52,
+                "religiao": 55
+              }
+            },
+            {
+              "id": "sociedade-3-3",
+              "text": {
+                "pt": "Instituições e costumes do povo",
+                "en": "The people's institutions and customs",
+                "es": "Instituciones y costumbres del pueblo",
+                "de": "Institutionen und Bräuche des Volkes",
+                "it": "Istituzioni e costumi del popolo",
+                "ru": "Институты и обычаи народа",
+                "fr": "Institutions et coutumes du peuple",
+                "zh": "人民的制度和习俗",
+                "hi": "जनता की संस्थाएँ और रीतियाँ"
+              },
+              "effects": {
+                "moral": 30,
+                "religiao": 45,
+                "imigracao": 70
+              }
+            },
+            {
+              "id": "sociedade-3-4",
+              "text": {
+                "pt": "Costumes sóbrios, sem religião",
+                "en": "Sober customs, no religion",
+                "es": "Costumbres sobrias, sin religión",
+                "de": "Nüchterne Sitten, ohne Religion",
+                "it": "Costumi sobri, senza religione",
+                "ru": "Сдержанные нравы, без религии",
+                "fr": "Mœurs sobres, sans religion",
+                "zh": "朴素的习俗，没有宗教",
+                "hi": "संयमित रीतियाँ, बिना धर्म के"
+              },
+              "effects": {
+                "moral": 35,
+                "religiao": 74
+              }
+            },
+            {
+              "id": "sociedade-3-5",
+              "text": {
+                "pt": "Ordem e costumes, sem fé obrigatória",
+                "en": "Order and customs, no mandatory faith",
+                "es": "Orden y costumbres, sin fe obligatoria",
+                "de": "Ordnung und Sitten, ohne Glaubenszwang",
+                "it": "Ordine e costumi, senza fede obbligatoria",
+                "ru": "Порядок и нравы, без обязательной веры",
+                "fr": "Ordre et mœurs, sans foi obligatoire",
+                "zh": "秩序和习俗，不强制信仰",
+                "hi": "व्यवस्था और रीतियाँ, अनिवार्य आस्था के बिना"
+              },
+              "effects": {
+                "moral": 20,
+                "religiao": 58
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "sociedade-4",
+        "text": {
+          "pt": "Restaurar fé, família e tradição",
+          "en": "Restore faith, family and tradition",
+          "es": "Restaurar fe, familia y tradición",
+          "de": "Glaube, Familie und Tradition erneuern",
+          "it": "Ripristinare fede, famiglia e tradizione",
+          "ru": "Вернуть веру, семью и традицию",
+          "fr": "Restaurer foi, famille et tradition",
+          "zh": "恢复信仰、家庭与传统",
+          "hi": "आस्था, परिवार और परंपरा बहाल करना"
+        },
+        "next": {
+          "text": {
+            "pt": "Em que a tradição deve se apoiar?",
+            "en": "What should tradition rest on?",
+            "es": "¿En qué debe apoyarse la tradición?",
+            "de": "Worauf soll die Tradition gründen?",
+            "it": "Su cosa deve poggiare la tradizione?",
+            "ru": "На чём должна держаться традиция?",
+            "fr": "Sur quoi la tradition doit-elle reposer ?",
+            "zh": "传统应以什么为根基？",
+            "hi": "परंपरा किस पर टिकी हो?"
+          },
+          "options": [
+            {
+              "id": "sociedade-4-1",
+              "text": {
+                "pt": "Religião e suas leis sagradas",
+                "en": "Religion and its sacred laws",
+                "es": "Religión y sus leyes sagradas",
+                "de": "Religion und ihre heiligen Gesetze",
+                "it": "La religione e le sue leggi sacre",
+                "ru": "Религия и её священные законы",
+                "fr": "La religion et ses lois sacrées",
+                "zh": "宗教及其神圣律法",
+                "hi": "धर्म और उसके पवित्र क़ानून"
+              },
+              "effects": {
+                "moral": 6,
+                "religiao": 4,
+                "poder": 75
+              }
+            },
+            {
+              "id": "sociedade-4-2",
+              "text": {
+                "pt": "Família, terra e comunidade local",
+                "en": "Family, land and local community",
+                "es": "Familia, tierra y comunidad local",
+                "de": "Familie, Land und lokale Gemeinschaft",
+                "it": "Famiglia, terra e comunità locale",
+                "ru": "Семья, земля и местная община",
+                "fr": "Famille, terre et communauté locale",
+                "zh": "家庭、土地和本地社区",
+                "hi": "परिवार, ज़मीन और स्थानीय समुदाय"
+              },
+              "effects": {
+                "moral": 14,
+                "religiao": 28,
+                "tecnologia": 30,
+                "estrutura": 70
+              }
+            },
+            {
+              "id": "sociedade-4-3",
+              "text": {
+                "pt": "Identidade nacional contra o globalismo",
+                "en": "National identity against globalism",
+                "es": "Identidad nacional contra el globalismo",
+                "de": "Nationale Identität gegen den Globalismus",
+                "it": "Identità nazionale contro il globalismo",
+                "ru": "Национальная идентичность против глобализма",
+                "fr": "Identité nationale contre le mondialisme",
+                "zh": "民族认同，反对全球主义",
+                "hi": "वैश्विकतावाद के विरुद्ध राष्ट्रीय पहचान"
+              },
+              "effects": {
+                "moral": 18,
+                "religiao": 35,
+                "imigracao": 88,
+                "comercio": 75
+              }
+            },
+            {
+              "id": "sociedade-4-4",
+              "text": {
+                "pt": "Sabedoria espiritual antiga",
+                "en": "Ancient spiritual wisdom",
+                "es": "Sabiduría espiritual antigua",
+                "de": "Alte spirituelle Weisheit",
+                "it": "Antica saggezza spirituale",
+                "ru": "Древняя духовная мудрость",
+                "fr": "Sagesse spirituelle ancienne",
+                "zh": "古老的灵性智慧",
+                "hi": "प्राचीन आध्यात्मिक ज्ञान"
+              },
+              "effects": {
+                "moral": 15,
+                "religiao": 38
+              }
+            },
+            {
+              "id": "sociedade-4-5",
+              "text": {
+                "pt": "Força e disciplina, sem religião",
+                "en": "Strength and discipline, no religion",
+                "es": "Fuerza y disciplina, sin religión",
+                "de": "Stärke und Disziplin, ohne Religion",
+                "it": "Forza e disciplina, senza religione",
+                "ru": "Сила и дисциплина, без религии",
+                "fr": "Force et discipline, sans religion",
+                "zh": "力量与纪律，没有宗教",
+                "hi": "शक्ति और अनुशासन, बिना धर्म के"
+              },
+              "effects": {
+                "moral": 22,
+                "religiao": 92,
+                "poder": 80
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "sociedade-5",
+        "text": {
+          "pt": "Romper e erguer uma nova ordem",
+          "en": "Break away and build a new order",
+          "es": "Romper y levantar un nuevo orden",
+          "de": "Brechen und eine neue Ordnung errichten",
+          "it": "Rompere ed erigere un nuovo ordine",
+          "ru": "Порвать и создать новый порядок",
+          "fr": "Rompre et bâtir un nouvel ordre",
+          "zh": "决裂并建立新秩序",
+          "hi": "नाता तोड़कर नई व्यवस्था बनाना"
+        },
+        "next": {
+          "text": {
+            "pt": "Que ordem deve substituir a atual?",
+            "en": "What order should replace this one?",
+            "es": "¿Qué orden debe sustituir al actual?",
+            "de": "Welche Ordnung soll die heutige ersetzen?",
+            "it": "Quale ordine deve sostituire l’attuale?",
+            "ru": "Какой порядок должен заменить нынешний?",
+            "fr": "Quel ordre doit remplacer l’actuel ?",
+            "zh": "什么秩序应取代现有秩序？",
+            "hi": "मौजूदा व्यवस्था की जगह कौन-सी हो?"
+          },
+          "options": [
+            {
+              "id": "sociedade-5-1",
+              "text": {
+                "pt": "Voltar à ordem antes do Iluminismo",
+                "en": "Return to the order before the Enlightenment",
+                "es": "Volver al orden anterior a la Ilustración",
+                "de": "Zurück zur Ordnung vor der Aufklärung",
+                "it": "Tornare all'ordine prima dell'Illuminismo",
+                "ru": "Вернуться к порядку до Просвещения",
+                "fr": "Revenir à l’ordre d’avant les Lumières",
+                "zh": "回到启蒙运动之前的秩序",
+                "hi": "प्रबोधन से पहले की व्यवस्था में लौटें"
+              },
+              "effects": {
+                "moral": 8,
+                "religiao": 30,
+                "representacao": 15
+              }
+            },
+            {
+              "id": "sociedade-5-2",
+              "text": {
+                "pt": "Hierarquia natural e tecnologia de ponta",
+                "en": "Natural hierarchy and cutting-edge tech",
+                "es": "Jerarquía natural y tecnología de punta",
+                "de": "Natürliche Hierarchie und Spitzentechnik",
+                "it": "Gerarchia naturale e tecnologia d'avanguardia",
+                "ru": "Природная иерархия и новейшие технологии",
+                "fr": "Hiérarchie naturelle et technologie de pointe",
+                "zh": "自然等级与尖端技术",
+                "hi": "प्राकृतिक श्रेणीक्रम और अत्याधुनिक तकनीक"
+              },
+              "effects": {
+                "moral": 12,
+                "religiao": 70,
+                "representacao": 10,
+                "tecnologia": 85
+              }
+            },
+            {
+              "id": "sociedade-5-3",
+              "text": {
+                "pt": "Tradição heroica e máquinas modernas",
+                "en": "Heroic tradition and modern machines",
+                "es": "Tradición heroica y máquinas modernas",
+                "de": "Heldenhafte Tradition und moderne Maschinen",
+                "it": "Tradizione eroica e macchine moderne",
+                "ru": "Героическая традиция и современные машины",
+                "fr": "Tradition héroïque et machines modernes",
+                "zh": "英雄传统与现代机器",
+                "hi": "वीर परंपरा और आधुनिक मशीनें"
+              },
+              "effects": {
+                "moral": 15,
+                "religiao": 75,
+                "tecnologia": 85
+              }
+            },
+            {
+              "id": "sociedade-5-4",
+              "text": {
+                "pt": "Uma nova cultura revolucionária",
+                "en": "A new revolutionary culture",
+                "es": "Una nueva cultura revolucionaria",
+                "de": "Eine neue revolutionäre Kultur",
+                "it": "Una nuova cultura rivoluzionaria",
+                "ru": "Новая революционная культура",
+                "fr": "Une nouvelle culture révolutionnaire",
+                "zh": "一种新的革命文化",
+                "hi": "एक नई क्रांतिकारी संस्कृति"
+              },
+              "effects": {
+                "moral": 70,
+                "religiao": 88
+              }
+            },
+            {
+              "id": "sociedade-5-5",
+              "text": {
+                "pt": "Uma moral coletiva, sem religião",
+                "en": "A collective morality, without religion",
+                "es": "Una moral colectiva, sin religión",
+                "de": "Eine kollektive Moral, ohne Religion",
+                "it": "Una morale collettiva, senza religione",
+                "ru": "Коллективная мораль, без религии",
+                "fr": "Une morale collective, sans religion",
+                "zh": "集体道德，没有宗教",
+                "hi": "सामूहिक नैतिकता, बिना धर्म के"
+              },
+              "effects": {
+                "moral": 50,
+                "religiao": 95
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala de costumes, família, religião e valores: o que mudar, o que conservar e o que restaurar na vida em sociedade.",
+      "en": "It is about customs, family, religion and values: what to change, what to conserve and what to restore in life in society.",
+      "es": "Trata de costumbres, familia, religión y valores: qué cambiar, qué conservar y qué restaurar en la vida en sociedad.",
+      "de": "Es geht um Sitten, Familie, Religion und Werte: was man im Leben der Gesellschaft ändern, bewahren oder wiederherstellen soll.",
+      "it": "Riguarda costumi, famiglia, religione e valori: cosa cambiare, cosa conservare e cosa ripristinare nella vita in società.",
+      "ru": "Речь об обычаях, семье, религии и ценностях: что менять, что сохранять и что восстанавливать в жизни общества.",
+      "fr": "Il s’agit des mœurs, de la famille, de la religion et des valeurs : ce qu’il faut changer, conserver ou restaurer dans la vie en société.",
+      "zh": "这里谈的是习俗、家庭、宗教和价值观：在社会生活中哪些要改变、哪些要保留、哪些要恢复。",
+      "hi": "यह रीति-रिवाज, परिवार, धर्म और मूल्यों के बारे में है: समाज के जीवन में क्या बदलें, क्या सँजोएँ और क्या बहाल करें।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "tradição",
+          "en": "tradition",
+          "es": "tradición",
+          "de": "Tradition",
+          "it": "tradizione",
+          "ru": "традиции",
+          "fr": "tradition",
+          "zh": "传统",
+          "hi": "परंपरा"
+        },
+        "term": {
+          "pt": "Tradição",
+          "en": "Tradition",
+          "es": "Tradición",
+          "de": "Tradition",
+          "it": "Tradizione",
+          "ru": "Традиция",
+          "fr": "Tradition",
+          "zh": "传统",
+          "hi": "परंपरा"
+        },
+        "definition": {
+          "pt": "Costumes, crenças e formas de viver herdados das gerações anteriores: família, religião, papéis sociais.",
+          "en": "Customs, beliefs and ways of life inherited from earlier generations: family, religion, social roles.",
+          "es": "Costumbres, creencias y modos de vida heredados de generaciones anteriores: familia, religión, roles sociales.",
+          "de": "Sitten, Glaubensinhalte und Lebensweisen, die von früheren Generationen übernommen wurden: Familie, Religion, soziale Rollen.",
+          "it": "Costumi, credenze e modi di vivere ereditati dalle generazioni precedenti: famiglia, religione, ruoli sociali.",
+          "ru": "Обычаи, верования и уклад жизни, унаследованные от прежних поколений: семья, религия, общественные роли.",
+          "fr": "Coutumes, croyances et façons de vivre héritées des générations précédentes : famille, religion, rôles sociaux.",
+          "zh": "从前几代人继承下来的习俗、信仰和生活方式：家庭、宗教、社会角色。",
+          "hi": "पिछली पीढ़ियों से मिले रीति-रिवाज, विश्वास और जीने के तरीक़े: परिवार, धर्म, सामाजिक भूमिकाएँ।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nacao",
+    "label": {
+      "pt": "Nação",
+      "en": "Nation",
+      "es": "Nación",
+      "de": "Nation",
+      "it": "Nazione",
+      "ru": "Нация",
+      "fr": "Nation",
+      "zh": "民族",
+      "hi": "राष्ट्र"
+    },
+    "text": {
+      "pt": "O que une um povo?",
+      "en": "What unites a people?",
+      "es": "¿Qué une a un pueblo?",
+      "de": "Was eint ein Volk?",
+      "it": "Cosa unisce un popolo?",
+      "ru": "Что объединяет народ?",
+      "fr": "Qu’est-ce qui unit un peuple ?",
+      "zh": "什么把一个民族联结在一起？",
+      "hi": "एक जन को क्या जोड़ता है?"
+    },
+    "options": [
+      {
+        "id": "nacao-1",
+        "text": {
+          "pt": "Nada: sem nações nem fronteiras",
+          "en": "Nothing: no nations, no borders",
+          "es": "Nada: sin naciones ni fronteras",
+          "de": "Nichts: keine Nationen, keine Grenzen",
+          "it": "Niente: senza nazioni né confini",
+          "ru": "Ничего: без наций и границ",
+          "fr": "Rien : ni nations ni frontières",
+          "zh": "没有：没有民族也没有国界",
+          "hi": "कुछ नहीं: न राष्ट्र, न सीमाएँ"
+        },
+        "next": {
+          "text": {
+            "pt": "Então, o que deve unir as pessoas?",
+            "en": "Then what should unite people?",
+            "es": "Entonces, ¿qué debe unir a las personas?",
+            "de": "Was soll die Menschen dann verbinden?",
+            "it": "Allora, cosa deve unire le persone?",
+            "ru": "Тогда что должно объединять людей?",
+            "fr": "Alors, qu’est-ce qui doit unir les gens ?",
+            "zh": "那么，什么应把人们联结起来？",
+            "hi": "तो लोगों को क्या जोड़े?"
+          },
+          "options": [
+            {
+              "id": "nacao-1-1",
+              "text": {
+                "pt": "Cada um por si, sem lealdade a grupos",
+                "en": "Everyone for themselves, no group loyalty",
+                "es": "Cada uno por sí mismo, sin lealtad a grupos",
+                "de": "Jeder für sich, ohne Gruppenloyalität",
+                "it": "Ognuno per sé, senza lealtà ai gruppi",
+                "ru": "Каждый за себя, без верности группам",
+                "fr": "Chacun pour soi, sans loyauté envers un groupe",
+                "zh": "各顾各的，不忠于任何群体",
+                "hi": "हर कोई अपने लिए, किसी समूह के प्रति निष्ठा नहीं"
+              },
+              "effects": {
+                "imigracao": 8,
+                "intervencao": 80
+              }
+            },
+            {
+              "id": "nacao-1-2",
+              "text": {
+                "pt": "Uma só comunidade humana",
+                "en": "One human community",
+                "es": "Una sola comunidad humana",
+                "de": "Eine einzige Menschheitsgemeinschaft",
+                "it": "Un'unica comunità umana",
+                "ru": "Единое человеческое сообщество",
+                "fr": "Une seule communauté humaine",
+                "zh": "唯一的人类共同体",
+                "hi": "एक ही मानव समुदाय"
+              },
+              "effects": {
+                "imigracao": 5,
+                "intervencao": 75
+              }
+            },
+            {
+              "id": "nacao-1-3",
+              "text": {
+                "pt": "Os trabalhadores de todo o mundo",
+                "en": "Workers of the whole world",
+                "es": "Los trabajadores de todo el mundo",
+                "de": "Die Arbeiter der ganzen Welt",
+                "it": "I lavoratori di tutto il mondo",
+                "ru": "Трудящиеся всего мира",
+                "fr": "Les travailleurs du monde entier",
+                "zh": "全世界的工人",
+                "hi": "पूरी दुनिया के मज़दूर"
+              },
+              "effects": {
+                "imigracao": 22,
+                "intervencao": 70
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "nacao-2",
+        "text": {
+          "pt": "Leis e direitos iguais para todos",
+          "en": "Equal laws and rights for all",
+          "es": "Leyes y derechos iguales para todos",
+          "de": "Gleiche Gesetze und Rechte für alle",
+          "it": "Leggi e diritti uguali per tutti",
+          "ru": "Равные законы и права для всех",
+          "fr": "Mêmes lois et droits pour tous",
+          "zh": "人人法律与权利平等",
+          "hi": "सबके लिए समान क़ानून और अधिकार"
+        },
+        "next": {
+          "text": {
+            "pt": "Como as pessoas devem conviver?",
+            "en": "How should people live together?",
+            "es": "¿Cómo deben convivir las personas?",
+            "de": "Wie sollen die Menschen zusammenleben?",
+            "it": "Come devono convivere le persone?",
+            "ru": "Как людям жить вместе?",
+            "fr": "Comment les gens doivent-ils vivre ensemble ?",
+            "zh": "人们应如何共处？",
+            "hi": "लोग साथ कैसे रहें?"
+          },
+          "options": [
+            {
+              "id": "nacao-2-1",
+              "text": {
+                "pt": "Muitas culturas, com o mesmo valor",
+                "en": "Many cultures, equally valued",
+                "es": "Muchas culturas, con el mismo valor",
+                "de": "Viele Kulturen, gleich viel wert",
+                "it": "Molte culture, con lo stesso valore",
+                "ru": "Много культур, равных по ценности",
+                "fr": "De nombreuses cultures, d’égale valeur",
+                "zh": "多元文化，价值平等",
+                "hi": "कई संस्कृतियाँ, बराबर मूल्य"
+              },
+              "effects": {
+                "imigracao": 15,
+                "estrutura": 70
+              }
+            },
+            {
+              "id": "nacao-2-2",
+              "text": {
+                "pt": "Acolher imigrantes e refugiados",
+                "en": "Welcome immigrants and refugees",
+                "es": "Acoger a inmigrantes y refugiados",
+                "de": "Einwanderer und Flüchtlinge willkommen heißen",
+                "it": "Accogliere immigrati e rifugiati",
+                "ru": "Принимать иммигрантов и беженцев",
+                "fr": "Accueillir immigrés et réfugiés",
+                "zh": "欢迎移民和难民",
+                "hi": "आप्रवासियों और शरणार्थियों का स्वागत"
+              },
+              "effects": {
+                "imigracao": 28
+              }
+            },
+            {
+              "id": "nacao-2-3",
+              "text": {
+                "pt": "Cidadania igual para todos",
+                "en": "Equal citizenship for all",
+                "es": "Ciudadanía igual para todos",
+                "de": "Gleiche Staatsbürgerschaft für alle",
+                "it": "Cittadinanza uguale per tutti",
+                "ru": "Равное гражданство для всех",
+                "fr": "Citoyenneté égale pour tous",
+                "zh": "所有人公民身份平等",
+                "hi": "सबके लिए समान नागरिकता"
+              },
+              "effects": {
+                "imigracao": 40
+              }
+            },
+            {
+              "id": "nacao-2-4",
+              "text": {
+                "pt": "A comunidade local e os vizinhos",
+                "en": "The local community and neighbors",
+                "es": "La comunidad local y los vecinos",
+                "de": "Die lokale Gemeinschaft und die Nachbarn",
+                "it": "La comunità locale e i vicini",
+                "ru": "Местное сообщество и соседи",
+                "fr": "La communauté locale et les voisins",
+                "zh": "本地社区和邻居",
+                "hi": "स्थानीय समुदाय और पड़ोसी"
+              },
+              "effects": {
+                "imigracao": 52,
+                "estrutura": 80
+              }
+            },
+            {
+              "id": "nacao-2-5",
+              "text": {
+                "pt": "Aprender a língua e os costumes locais",
+                "en": "Learn the local language and customs",
+                "es": "Aprender la lengua y las costumbres locales",
+                "de": "Sprache und Bräuche vor Ort lernen",
+                "it": "Imparare la lingua e i costumi locali",
+                "ru": "Выучить язык и обычаи страны",
+                "fr": "Apprendre la langue et les coutumes locales",
+                "zh": "学习当地的语言和习俗",
+                "hi": "स्थानीय भाषा और रीतियाँ सीखना"
+              },
+              "effects": {
+                "imigracao": 65
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "nacao-3",
+        "text": {
+          "pt": "Cultura, língua e fé em comum",
+          "en": "Shared culture, language and faith",
+          "es": "Cultura, lengua y fe en común",
+          "de": "Gemeinsame Kultur, Sprache und Glaube",
+          "it": "Cultura, lingua e fede comuni",
+          "ru": "Общие культура, язык и вера",
+          "fr": "Culture, langue et foi communes",
+          "zh": "共同的文化、语言和信仰",
+          "hi": "साझी संस्कृति, भाषा और आस्था"
+        },
+        "next": {
+          "text": {
+            "pt": "Que herança importa mais?",
+            "en": "Which heritage matters most?",
+            "es": "¿Qué herencia importa más?",
+            "de": "Welches Erbe ist am wichtigsten?",
+            "it": "Quale eredità conta di più?",
+            "ru": "Какое наследие важнее?",
+            "fr": "Quel héritage compte le plus ?",
+            "zh": "哪种遗产最重要？",
+            "hi": "कौन-सी विरासत सबसे ज़रूरी है?"
+          },
+          "options": [
+            {
+              "id": "nacao-3-1",
+              "text": {
+                "pt": "Uma civilização de povos irmãos",
+                "en": "A civilization of sister peoples",
+                "es": "Una civilización de pueblos hermanos",
+                "de": "Eine Zivilisation verwandter Völker",
+                "it": "Una civiltà di popoli fratelli",
+                "ru": "Цивилизация братских народов",
+                "fr": "Une civilisation de peuples frères",
+                "zh": "兄弟民族的文明",
+                "hi": "भाई जनों की एक सभ्यता"
+              },
+              "effects": {
+                "imigracao": 70
+              }
+            },
+            {
+              "id": "nacao-3-2",
+              "text": {
+                "pt": "Língua, costumes e história",
+                "en": "Language, customs and history",
+                "es": "Lengua, costumbres e historia",
+                "de": "Sprache, Bräuche und Geschichte",
+                "it": "Lingua, costumi e storia",
+                "ru": "Язык, обычаи и история",
+                "fr": "Langue, coutumes et histoire",
+                "zh": "语言、习俗和历史",
+                "hi": "भाषा, रीतियाँ और इतिहास"
+              },
+              "effects": {
+                "imigracao": 78
+              }
+            },
+            {
+              "id": "nacao-3-3",
+              "text": {
+                "pt": "A fé e as tradições sagradas",
+                "en": "Faith and sacred traditions",
+                "es": "La fe y las tradiciones sagradas",
+                "de": "Glaube und heilige Traditionen",
+                "it": "La fede e le tradizioni sacre",
+                "ru": "Вера и священные традиции",
+                "fr": "La foi et les traditions sacrées",
+                "zh": "信仰与神圣传统",
+                "hi": "आस्था और पवित्र परंपराएँ"
+              },
+              "effects": {
+                "imigracao": 80,
+                "religiao": 15
+              }
+            },
+            {
+              "id": "nacao-3-4",
+              "text": {
+                "pt": "Heróis, mitos e o destino de um povo",
+                "en": "Heroes, myths and a people's destiny",
+                "es": "Héroes, mitos y el destino de un pueblo",
+                "de": "Helden, Mythen und das Schicksal eines Volkes",
+                "it": "Eroi, miti e il destino di un popolo",
+                "ru": "Герои, мифы и судьба народа",
+                "fr": "Héros, mythes et destin d’un peuple",
+                "zh": "英雄、神话与一个民族的命运",
+                "hi": "नायक, मिथक और एक जन की नियति"
+              },
+              "effects": {
+                "imigracao": 85,
+                "intervencao": 25
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "nacao-4",
+        "text": {
+          "pt": "A mesma origem e ancestralidade",
+          "en": "The same origin and ancestry",
+          "es": "El mismo origen y ascendencia",
+          "de": "Gleiche Herkunft und Abstammung",
+          "it": "La stessa origine e ascendenza",
+          "ru": "Одно происхождение и предки",
+          "fr": "La même origine et ascendance",
+          "zh": "相同的出身与祖先",
+          "hi": "एक ही मूल और वंश"
+        },
+        "next": {
+          "text": {
+            "pt": "Em que escala?",
+            "en": "At what scale?",
+            "es": "¿A qué escala?",
+            "de": "In welchem Maßstab?",
+            "it": "A quale scala?",
+            "ru": "В каком масштабе?",
+            "fr": "À quelle échelle ?",
+            "zh": "在什么规模上？",
+            "hi": "किस पैमाने पर?"
+          },
+          "options": [
+            {
+              "id": "nacao-4-1",
+              "text": {
+                "pt": "Clãs e tribos locais",
+                "en": "Local clans and tribes",
+                "es": "Clanes y tribus locales",
+                "de": "Lokale Clans und Stämme",
+                "it": "Clan e tribù locali",
+                "ru": "Местные кланы и племена",
+                "fr": "Clans et tribus locaux",
+                "zh": "地方氏族和部落",
+                "hi": "स्थानीय कुल और क़बीले"
+              },
+              "effects": {
+                "imigracao": 86,
+                "estrutura": 85
+              }
+            },
+            {
+              "id": "nacao-4-2",
+              "text": {
+                "pt": "Um Estado para cada etnia",
+                "en": "One state for each ethnic group",
+                "es": "Un Estado para cada etnia",
+                "de": "Ein Staat für jede Ethnie",
+                "it": "Uno Stato per ogni etnia",
+                "ru": "Своё государство для каждой этнической группы",
+                "fr": "Un État pour chaque ethnie",
+                "zh": "每个族群一个国家",
+                "hi": "हर जातीय समूह के लिए एक राज्य"
+              },
+              "effects": {
+                "imigracao": 94
+              }
+            },
+            {
+              "id": "nacao-4-3",
+              "text": {
+                "pt": "União de povos aparentados",
+                "en": "Union of related peoples",
+                "es": "Unión de pueblos emparentados",
+                "de": "Bund verwandter Völker",
+                "it": "Unione di popoli affini",
+                "ru": "Союз родственных народов",
+                "fr": "Union de peuples apparentés",
+                "zh": "相近民族的联合",
+                "hi": "संबंधित जनों का संघ"
+              },
+              "effects": {
+                "imigracao": 92,
+                "intervencao": 20
+              }
+            },
+            {
+              "id": "nacao-4-4",
+              "text": {
+                "pt": "A raça acima de tudo",
+                "en": "Race above all",
+                "es": "La raza por encima de todo",
+                "de": "Die Rasse über alles",
+                "it": "La razza sopra ogni cosa",
+                "ru": "Раса превыше всего",
+                "fr": "La race avant tout",
+                "zh": "种族高于一切",
+                "hi": "नस्ल सबसे ऊपर"
+              },
+              "effects": {
+                "imigracao": 100,
+                "intervencao": 15
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala do que faz um grupo de pessoas ser um povo e de quem pertence a ele: cidadania, cultura, fé, ancestralidade ou nada disso.",
+      "en": "It is about what makes a group of people a people and who belongs to it: citizenship, culture, faith, ancestry or none of these.",
+      "es": "Trata de lo que hace que un grupo de personas sea un pueblo y de quién pertenece a él: ciudadanía, cultura, fe, ascendencia o nada de eso.",
+      "de": "Es geht darum, was eine Gruppe von Menschen zu einem Volk macht und wer dazugehört: Staatsbürgerschaft, Kultur, Glaube, Abstammung oder nichts davon.",
+      "it": "Riguarda ciò che rende un gruppo di persone un popolo e chi gli appartiene: cittadinanza, cultura, fede, ascendenza o niente di tutto questo.",
+      "ru": "Речь о том, что делает группу людей народом и кто к нему относится: гражданство, культура, вера, происхождение или ничего из этого.",
+      "fr": "Il s’agit de ce qui fait d’un groupe de personnes un peuple et de qui en fait partie : citoyenneté, culture, foi, ascendance ou rien de tout cela.",
+      "zh": "这里谈的是什么让一群人成为一个民族、谁属于这个民族：公民身份、文化、信仰、血统，或者都不是。",
+      "hi": "यह इस बारे में है कि लोगों का समूह जन कैसे बनता है और कौन उसका हिस्सा है: नागरिकता, संस्कृति, आस्था, वंश या इनमें से कुछ नहीं।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "povo",
+          "en": "people",
+          "es": "pueblo",
+          "de": "Volk",
+          "it": "popolo",
+          "ru": "народ",
+          "fr": "peuple",
+          "zh": "民族",
+          "hi": "जन"
+        },
+        "term": {
+          "pt": "Povo",
+          "en": "People",
+          "es": "Pueblo",
+          "de": "Volk",
+          "it": "Popolo",
+          "ru": "Народ",
+          "fr": "Peuple",
+          "zh": "民族",
+          "hi": "जन"
+        },
+        "definition": {
+          "pt": "Um grupo ligado por língua, cultura, história ou cidadania. Pode ou não coincidir com um país.",
+          "en": "A group bound by language, culture, history or citizenship. It may or may not coincide with a country.",
+          "es": "Un grupo unido por lengua, cultura, historia o ciudadanía. Puede coincidir o no con un país.",
+          "de": "Eine Gruppe, die durch Sprache, Kultur, Geschichte oder Staatsbürgerschaft verbunden ist. Sie kann mit einem Land übereinstimmen oder nicht.",
+          "it": "Un gruppo legato da lingua, cultura, storia o cittadinanza. Può coincidere o no con un paese.",
+          "ru": "Группа, объединённая языком, культурой, историей или гражданством. Может совпадать со страной, а может и нет.",
+          "fr": "Un groupe lié par la langue, la culture, l’histoire ou la citoyenneté. Il peut coïncider ou non avec un pays.",
+          "zh": "由语言、文化、历史或公民身份联结的群体，不一定与一个国家重合。",
+          "hi": "भाषा, संस्कृति, इतिहास या नागरिकता से जुड़ा समूह। यह किसी देश के बराबर हो भी सकता है और नहीं भी।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "geopolitica",
+    "label": {
+      "pt": "Geopolítica",
+      "en": "Geopolitics",
+      "es": "Geopolítica",
+      "de": "Geopolitik",
+      "it": "Geopolitica",
+      "ru": "Геополитика",
+      "fr": "Géopolitique",
+      "zh": "地缘政治",
+      "hi": "भू-राजनीति"
+    },
+    "text": {
+      "pt": "Como lidar com o resto do mundo?",
+      "en": "How to deal with the rest of the world?",
+      "es": "¿Cómo tratar con el resto del mundo?",
+      "de": "Wie geht man mit dem Rest der Welt um?",
+      "it": "Come trattare con il resto del mondo?",
+      "ru": "Как вести себя с остальным миром?",
+      "fr": "Comment traiter avec le reste du monde ?",
+      "zh": "如何对待世界其他地方？",
+      "hi": "बाक़ी दुनिया से कैसे निपटें?"
+    },
+    "options": [
+      {
+        "id": "geopolitica-1",
+        "text": {
+          "pt": "Ficar neutro e longe de guerras",
+          "en": "Stay neutral and out of wars",
+          "es": "Ser neutral y alejarse de las guerras",
+          "de": "Neutral bleiben, fern von Kriegen",
+          "it": "Restare neutrali, lontani dalle guerre",
+          "ru": "Оставаться нейтральным, вне войн",
+          "fr": "Rester neutre, loin des guerres",
+          "zh": "保持中立，远离战争",
+          "hi": "तटस्थ रहना, युद्धों से दूर"
+        },
+        "next": {
+          "text": {
+            "pt": "Como manter a paz?",
+            "en": "How to keep the peace?",
+            "es": "¿Cómo mantener la paz?",
+            "de": "Wie wahrt man den Frieden?",
+            "it": "Come mantenere la pace?",
+            "ru": "Как сохранить мир?",
+            "fr": "Comment maintenir la paix ?",
+            "zh": "如何维护和平？",
+            "hi": "शांति कैसे बनाए रखें?"
+          },
+          "options": [
+            {
+              "id": "geopolitica-1-1",
+              "text": {
+                "pt": "Sem exércitos, só não violência",
+                "en": "No armies, only nonviolence",
+                "es": "Sin ejércitos, solo no violencia",
+                "de": "Keine Armeen, nur Gewaltlosigkeit",
+                "it": "Senza eserciti, solo nonviolenza",
+                "ru": "Без армий, только ненасилие",
+                "fr": "Sans armées, seulement la non-violence",
+                "zh": "没有军队，只有非暴力",
+                "hi": "कोई सेना नहीं, सिर्फ़ अहिंसा"
+              },
+              "effects": {
+                "diplomacia": 3,
+                "intervencao": 92
+              }
+            },
+            {
+              "id": "geopolitica-1-2",
+              "text": {
+                "pt": "Neutro, sem alianças nem guerras",
+                "en": "Neutral, no alliances or wars",
+                "es": "Neutral, sin alianzas ni guerras",
+                "de": "Neutral, ohne Bündnisse und Kriege",
+                "it": "Neutrale, senza alleanze né guerre",
+                "ru": "Нейтралитет, без союзов и войн",
+                "fr": "Neutre, sans alliances ni guerres",
+                "zh": "中立，不结盟不参战",
+                "hi": "तटस्थ, न गठबंधन न युद्ध"
+              },
+              "effects": {
+                "diplomacia": 25,
+                "intervencao": 88
+              }
+            },
+            {
+              "id": "geopolitica-1-3",
+              "text": {
+                "pt": "Defender só o próprio território",
+                "en": "Defend only its own territory",
+                "es": "Defender solo el propio territorio",
+                "de": "Nur das eigene Gebiet verteidigen",
+                "it": "Difendere solo il proprio territorio",
+                "ru": "Защищать только свою территорию",
+                "fr": "Défendre seulement son propre territoire",
+                "zh": "只保卫自己的领土",
+                "hi": "सिर्फ़ अपने क्षेत्र की रक्षा"
+              },
+              "effects": {
+                "diplomacia": 38,
+                "intervencao": 72
+              }
+            },
+            {
+              "id": "geopolitica-1-4",
+              "text": {
+                "pt": "Fechado ao mundo, sem compromissos",
+                "en": "Closed to the world, no commitments",
+                "es": "Cerrado al mundo, sin compromisos",
+                "de": "Der Welt verschlossen, ohne Verpflichtungen",
+                "it": "Chiuso al mondo, senza impegni",
+                "ru": "Закрыться от мира, без обязательств",
+                "fr": "Fermé au monde, sans engagements",
+                "zh": "对世界封闭，不作承诺",
+                "hi": "दुनिया से कटा हुआ, कोई प्रतिबद्धता नहीं"
+              },
+              "effects": {
+                "diplomacia": 45,
+                "intervencao": 95,
+                "comercio": 85
+              }
+            },
+            {
+              "id": "geopolitica-1-5",
+              "text": {
+                "pt": "Neutro, mas bem armado",
+                "en": "Neutral, but well armed",
+                "es": "Neutral, pero bien armado",
+                "de": "Neutral, aber gut bewaffnet",
+                "it": "Neutrale, ma ben armato",
+                "ru": "Нейтралитет, но хорошо вооружённый",
+                "fr": "Neutre, mais bien armé",
+                "zh": "中立，但武装精良",
+                "hi": "तटस्थ, पर सुसज्जित"
+              },
+              "effects": {
+                "diplomacia": 62,
+                "intervencao": 80
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "geopolitica-2",
+        "text": {
+          "pt": "Cooperar com outros países",
+          "en": "Cooperate with other countries",
+          "es": "Cooperar con otros países",
+          "de": "Mit anderen Ländern zusammenarbeiten",
+          "it": "Cooperare con altri paesi",
+          "ru": "Сотрудничать с другими странами",
+          "fr": "Coopérer avec d’autres pays",
+          "zh": "与其他国家合作",
+          "hi": "दूसरे देशों से सहयोग"
+        },
+        "next": {
+          "text": {
+            "pt": "Que tipo de cooperação?",
+            "en": "What kind of cooperation?",
+            "es": "¿Qué tipo de cooperación?",
+            "de": "Welche Art der Zusammenarbeit?",
+            "it": "Che tipo di cooperazione?",
+            "ru": "Какое сотрудничество?",
+            "fr": "Quel type de coopération ?",
+            "zh": "什么样的合作？",
+            "hi": "किस तरह का सहयोग?"
+          },
+          "options": [
+            {
+              "id": "geopolitica-2-1",
+              "text": {
+                "pt": "Solidariedade entre movimentos populares",
+                "en": "Solidarity among grassroots movements",
+                "es": "Solidaridad entre movimientos populares",
+                "de": "Solidarität zwischen Basisbewegungen",
+                "it": "Solidarietà tra movimenti popolari",
+                "ru": "Солидарность народных движений",
+                "fr": "Solidarité entre mouvements populaires",
+                "zh": "民众运动之间的团结",
+                "hi": "जन आंदोलनों के बीच एकजुटता"
+              },
+              "effects": {
+                "diplomacia": 18,
+                "intervencao": 72
+              }
+            },
+            {
+              "id": "geopolitica-2-2",
+              "text": {
+                "pt": "Tratados entre nações iguais",
+                "en": "Treaties between equal nations",
+                "es": "Tratados entre naciones iguales",
+                "de": "Verträge zwischen gleichen Nationen",
+                "it": "Trattati tra nazioni uguali",
+                "ru": "Договоры между равными нациями",
+                "fr": "Traités entre nations égales",
+                "zh": "平等国家之间的条约",
+                "hi": "बराबर राष्ट्रों के बीच संधियाँ"
+              },
+              "effects": {
+                "diplomacia": 15,
+                "intervencao": 58
+              }
+            },
+            {
+              "id": "geopolitica-2-3",
+              "text": {
+                "pt": "Leis e instituições globais",
+                "en": "Global laws and institutions",
+                "es": "Leyes e instituciones globales",
+                "de": "Globale Gesetze und Institutionen",
+                "it": "Leggi e istituzioni globali",
+                "ru": "Мировые законы и институты",
+                "fr": "Lois et institutions mondiales",
+                "zh": "全球性的法律和机构",
+                "hi": "वैश्विक क़ानून और संस्थाएँ"
+              },
+              "effects": {
+                "diplomacia": 30,
+                "intervencao": 50
+              }
+            },
+            {
+              "id": "geopolitica-2-4",
+              "text": {
+                "pt": "Diplomacia primeiro, força se preciso",
+                "en": "Diplomacy first, force if needed",
+                "es": "Diplomacia primero, fuerza si hace falta",
+                "de": "Erst Diplomatie, notfalls Gewalt",
+                "it": "Prima la diplomazia, la forza se serve",
+                "ru": "Сначала дипломатия, при нужде сила",
+                "fr": "La diplomatie d’abord, la force si besoin",
+                "zh": "外交优先，必要时动武",
+                "hi": "पहले कूटनीति, ज़रूरत पड़े तो बल"
+              },
+              "effects": {
+                "diplomacia": 48,
+                "intervencao": 55
+              }
+            },
+            {
+              "id": "geopolitica-2-5",
+              "text": {
+                "pt": "Intervir para defender direitos humanos",
+                "en": "Intervene to defend human rights",
+                "es": "Intervenir para defender los derechos humanos",
+                "de": "Eingreifen, um Menschenrechte zu schützen",
+                "it": "Intervenire per difendere i diritti umani",
+                "ru": "Вмешиваться ради защиты прав человека",
+                "fr": "Intervenir pour défendre les droits humains",
+                "zh": "为保护人权而干预",
+                "hi": "मानवाधिकारों की रक्षा के लिए दख़ल"
+              },
+              "effects": {
+                "diplomacia": 60,
+                "intervencao": 30
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "geopolitica-3",
+        "text": {
+          "pt": "Defender os próprios interesses",
+          "en": "Defend one’s own interests",
+          "es": "Defender los propios intereses",
+          "de": "Die eigenen Interessen verteidigen",
+          "it": "Difendere i propri interessi",
+          "ru": "Защищать свои интересы",
+          "fr": "Défendre ses propres intérêts",
+          "zh": "维护自身利益",
+          "hi": "अपने हितों की रक्षा"
+        },
+        "next": {
+          "text": {
+            "pt": "Como defender os interesses do país?",
+            "en": "How to defend the country’s interests?",
+            "es": "¿Cómo defender los intereses del país?",
+            "de": "Wie die Interessen des Landes verteidigen?",
+            "it": "Come difendere gli interessi del paese?",
+            "ru": "Как защищать интересы страны?",
+            "fr": "Comment défendre les intérêts du pays ?",
+            "zh": "如何维护国家利益？",
+            "hi": "देश के हितों की रक्षा कैसे करें?"
+          },
+          "options": [
+            {
+              "id": "geopolitica-3-1",
+              "text": {
+                "pt": "Defesa forte, sem se meter nos outros",
+                "en": "Strong defense, no meddling in others",
+                "es": "Defensa fuerte, sin meterse con otros",
+                "de": "Starke Verteidigung, ohne Einmischung",
+                "it": "Difesa forte, senza immischiarsi",
+                "ru": "Сильная оборона, без вмешательства в чужие дела",
+                "fr": "Défense forte, sans s’ingérer chez les autres",
+                "zh": "强大的防御，不插手他国",
+                "hi": "मज़बूत रक्षा, दूसरों में दख़ल नहीं"
+              },
+              "effects": {
+                "diplomacia": 58,
+                "intervencao": 66
+              }
+            },
+            {
+              "id": "geopolitica-3-2",
+              "text": {
+                "pt": "Superávit e domínio de recursos",
+                "en": "Surplus and control of resources",
+                "es": "Superávit y control de recursos",
+                "de": "Überschüsse und Kontrolle von Ressourcen",
+                "it": "Surplus e controllo delle risorse",
+                "ru": "Профицит и контроль над ресурсами",
+                "fr": "Excédents et contrôle des ressources",
+                "zh": "顺差与掌控资源",
+                "hi": "अधिशेष और संसाधनों पर नियंत्रण"
+              },
+              "effects": {
+                "diplomacia": 55,
+                "intervencao": 38,
+                "comercio": 85
+              }
+            },
+            {
+              "id": "geopolitica-3-3",
+              "text": {
+                "pt": "Alianças pragmáticas e equilíbrio",
+                "en": "Pragmatic alliances and balance",
+                "es": "Alianzas pragmáticas y equilibrio",
+                "de": "Pragmatische Bündnisse und Gleichgewicht",
+                "it": "Alleanze pragmatiche ed equilibrio",
+                "ru": "Прагматичные союзы и баланс",
+                "fr": "Alliances pragmatiques et équilibre",
+                "zh": "务实的联盟与均势",
+                "hi": "व्यावहारिक गठबंधन और संतुलन"
+              },
+              "effects": {
+                "diplomacia": 65,
+                "intervencao": 45
+              }
+            },
+            {
+              "id": "geopolitica-3-4",
+              "text": {
+                "pt": "Liderar e influenciar os vizinhos",
+                "en": "Lead and influence the neighbors",
+                "es": "Liderar e influir en los vecinos",
+                "de": "Die Nachbarn führen und beeinflussen",
+                "it": "Guidare e influenzare i vicini",
+                "ru": "Вести за собой и влиять на соседей",
+                "fr": "Diriger et influencer les voisins",
+                "zh": "领导并影响邻国",
+                "hi": "पड़ोसियों का नेतृत्व और प्रभाव"
+              },
+              "effects": {
+                "diplomacia": 70,
+                "intervencao": 25
+              }
+            },
+            {
+              "id": "geopolitica-3-5",
+              "text": {
+                "pt": "Exército enorme para dissuadir ataques",
+                "en": "Huge army to deter attacks",
+                "es": "Ejército enorme para disuadir ataques",
+                "de": "Riesenarmee zur Abschreckung",
+                "it": "Esercito enorme per scoraggiare gli attacchi",
+                "ru": "Огромная армия для сдерживания нападений",
+                "fr": "Énorme armée pour dissuader les attaques",
+                "zh": "庞大的军队威慑进攻",
+                "hi": "हमलों को रोकने के लिए विशाल सेना"
+              },
+              "effects": {
+                "diplomacia": 86,
+                "intervencao": 57
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "geopolitica-4",
+        "text": {
+          "pt": "Expandir poder e território",
+          "en": "Expand power and territory",
+          "es": "Expandir poder y territorio",
+          "de": "Macht und Gebiet ausdehnen",
+          "it": "Espandere potere e territorio",
+          "ru": "Расширять власть и территорию",
+          "fr": "Étendre pouvoir et territoire",
+          "zh": "扩张权力与领土",
+          "hi": "शक्ति और क्षेत्र का विस्तार"
+        },
+        "next": {
+          "text": {
+            "pt": "Até onde ir?",
+            "en": "How far to go?",
+            "es": "¿Hasta dónde llegar?",
+            "de": "Wie weit gehen?",
+            "it": "Fin dove spingersi?",
+            "ru": "Как далеко идти?",
+            "fr": "Jusqu’où aller ?",
+            "zh": "要走多远？",
+            "hi": "कहाँ तक जाएँ?"
+          },
+          "options": [
+            {
+              "id": "geopolitica-4-1",
+              "text": {
+                "pt": "Um povo armado, pronto para lutar",
+                "en": "An armed people, ready to fight",
+                "es": "Un pueblo armado, listo para luchar",
+                "de": "Ein bewaffnetes Volk, kampfbereit",
+                "it": "Un popolo armato, pronto a combattere",
+                "ru": "Вооружённый народ, готовый сражаться",
+                "fr": "Un peuple armé, prêt à se battre",
+                "zh": "全民武装，随时作战",
+                "hi": "सशस्त्र जन, लड़ने को तैयार"
+              },
+              "effects": {
+                "diplomacia": 92,
+                "intervencao": 35
+              }
+            },
+            {
+              "id": "geopolitica-4-2",
+              "text": {
+                "pt": "Recuperar territórios perdidos",
+                "en": "Recover lost territories",
+                "es": "Recuperar territorios perdidos",
+                "de": "Verlorene Gebiete zurückholen",
+                "it": "Riprendere i territori perduti",
+                "ru": "Вернуть утраченные земли",
+                "fr": "Reprendre les territoires perdus",
+                "zh": "收复失地",
+                "hi": "खोए हुए क्षेत्र वापस लें"
+              },
+              "effects": {
+                "diplomacia": 85,
+                "intervencao": 15
+              }
+            },
+            {
+              "id": "geopolitica-4-3",
+              "text": {
+                "pt": "Guerra, se os interesses exigirem",
+                "en": "War, if interests demand it",
+                "es": "Guerra, si los intereses lo exigen",
+                "de": "Krieg, wenn die Interessen es verlangen",
+                "it": "Guerra, se gli interessi lo richiedono",
+                "ru": "Война, если того требуют интересы",
+                "fr": "La guerre, si les intérêts l’exigent",
+                "zh": "利益需要时就开战",
+                "hi": "हित माँगें तो युद्ध"
+              },
+              "effects": {
+                "diplomacia": 92,
+                "intervencao": 12
+              }
+            },
+            {
+              "id": "geopolitica-4-4",
+              "text": {
+                "pt": "Conquistar terras e recursos",
+                "en": "Conquer lands and resources",
+                "es": "Conquistar tierras y recursos",
+                "de": "Land und Ressourcen erobern",
+                "it": "Conquistare terre e risorse",
+                "ru": "Завоевать земли и ресурсы",
+                "fr": "Conquérir terres et ressources",
+                "zh": "征服土地和资源",
+                "hi": "भूमि और संसाधन जीतें"
+              },
+              "effects": {
+                "diplomacia": 97,
+                "intervencao": 5
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala de como o país se relaciona com os outros: neutralidade, cooperação, defesa dos próprios interesses ou expansão.",
+      "en": "It is about how a country relates to others: neutrality, cooperation, defending its own interests or expansion.",
+      "es": "Trata de cómo se relaciona el país con los demás: neutralidad, cooperación, defensa de los propios intereses o expansión.",
+      "de": "Es geht darum, wie ein Land zu anderen steht: Neutralität, Zusammenarbeit, Verteidigung der eigenen Interessen oder Expansion.",
+      "it": "Riguarda come il paese si rapporta agli altri: neutralità, cooperazione, difesa dei propri interessi o espansione.",
+      "ru": "Речь о том, как страна выстраивает отношения с другими: нейтралитет, сотрудничество, защита собственных интересов или экспансия.",
+      "fr": "Il s’agit de la façon dont un pays se situe par rapport aux autres : neutralité, coopération, défense de ses intérêts ou expansion.",
+      "zh": "这里谈的是一个国家如何与其他国家相处：中立、合作、维护自身利益，还是扩张。",
+      "hi": "यह इस बारे में है कि देश दूसरों से कैसे संबंध रखे: तटस्थता, सहयोग, अपने हितों की रक्षा या विस्तार।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "resto do mundo",
+          "en": "rest of the world",
+          "es": "resto del mundo",
+          "de": "Rest der Welt",
+          "it": "resto del mondo",
+          "ru": "остальным миром",
+          "fr": "reste du monde",
+          "zh": "世界其他地方",
+          "hi": "बाक़ी दुनिया"
+        },
+        "term": {
+          "pt": "Resto do mundo",
+          "en": "Rest of the world",
+          "es": "Resto del mundo",
+          "de": "Rest der Welt",
+          "it": "Resto del mondo",
+          "ru": "Остальным миром",
+          "fr": "Reste du monde",
+          "zh": "世界其他地方",
+          "hi": "बाक़ी दुनिया"
+        },
+        "definition": {
+          "pt": "Os outros países e as organizações internacionais, com quem se pode cooperar, negociar, competir ou entrar em conflito.",
+          "en": "The other countries and international organizations, with whom one can cooperate, negotiate, compete or clash.",
+          "es": "Los demás países y las organizaciones internacionales, con quienes se puede cooperar, negociar, competir o entrar en conflicto.",
+          "de": "Die anderen Länder und internationalen Organisationen, mit denen man zusammenarbeiten, verhandeln, konkurrieren oder in Konflikt geraten kann.",
+          "it": "Gli altri paesi e le organizzazioni internazionali, con cui si può cooperare, negoziare, competere o entrare in conflitto.",
+          "ru": "Другие страны и международные организации, с которыми можно сотрудничать, договариваться, соперничать или конфликтовать.",
+          "fr": "Les autres pays et les organisations internationales, avec lesquels on peut coopérer, négocier, rivaliser ou entrer en conflit.",
+          "zh": "其他国家和国际组织，可以与之合作、谈判、竞争，也可能发生冲突。",
+          "hi": "अन्य देश और अंतरराष्ट्रीय संगठन, जिनके साथ सहयोग, बातचीत, प्रतिस्पर्धा या टकराव हो सकता है।"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tecnologia",
+    "label": {
+      "pt": "Tecnologia",
+      "en": "Technology",
+      "es": "Tecnología",
+      "de": "Technologie",
+      "it": "Tecnologia",
+      "fr": "Technologie",
+      "ru": "Технологии",
+      "zh": "科技",
+      "hi": "तकनीक"
+    },
+    "text": {
+      "pt": "Qual deve ser o papel da tecnologia?",
+      "en": "What role should technology play?",
+      "es": "¿Qué papel debe tener la tecnología?",
+      "de": "Welche Rolle sollte Technologie spielen?",
+      "it": "Che ruolo deve avere la tecnologia?",
+      "ru": "Какую роль должны играть технологии?",
+      "fr": "Quel rôle la technologie doit-elle jouer ?",
+      "zh": "科技应该扮演什么角色？",
+      "hi": "तकनीक की क्या भूमिका होनी चाहिए?"
+    },
+    "options": [
+      {
+        "id": "tecnologia-1",
+        "text": {
+          "pt": "Natureza e vida simples primeiro",
+          "en": "Nature and simple living first",
+          "es": "Naturaleza y vida sencilla primero",
+          "de": "Natur und einfaches Leben zuerst",
+          "it": "Prima la natura e la vita semplice",
+          "ru": "Сначала природа и простая жизнь",
+          "fr": "La nature et la vie simple d’abord",
+          "zh": "自然与简朴生活优先",
+          "hi": "पहले प्रकृति और सादा जीवन"
+        },
+        "next": {
+          "text": {
+            "pt": "O que mais importa?",
+            "en": "What matters most?",
+            "es": "¿Qué importa más?",
+            "de": "Was zählt am meisten?",
+            "it": "Cosa conta di più?",
+            "ru": "Что важнее всего?",
+            "fr": "Qu’est-ce qui compte le plus ?",
+            "zh": "什么最重要？",
+            "hi": "सबसे ज़्यादा क्या मायने रखता है?"
+          },
+          "options": [
+            {
+              "id": "tecnologia-1-1",
+              "text": {
+                "pt": "Abandonar a civilização industrial",
+                "en": "Abandon industrial civilization",
+                "es": "Abandonar la civilización industrial",
+                "de": "Die industrielle Zivilisation aufgeben",
+                "it": "Abbandonare la civiltà industriale",
+                "ru": "Отказаться от индустриальной цивилизации",
+                "fr": "Abandonner la civilisation industrielle",
+                "zh": "放弃工业文明",
+                "hi": "औद्योगिक सभ्यता छोड़ दें"
+              },
+              "effects": {
+                "tecnologia": 5,
+                "estrutura": 80,
+                "comercio": 75
+              }
+            },
+            {
+              "id": "tecnologia-1-2",
+              "text": {
+                "pt": "Vida no campo, longe das metrópoles",
+                "en": "Life in the countryside, far from cities",
+                "es": "Vida en el campo, lejos de las metrópolis",
+                "de": "Leben auf dem Land, fern der Großstädte",
+                "it": "Vita in campagna, lontano dalle metropoli",
+                "ru": "Жизнь в деревне, вдали от мегаполисов",
+                "fr": "Vie à la campagne, loin des métropoles",
+                "zh": "乡村生活，远离大都市",
+                "hi": "महानगरों से दूर गाँव का जीवन"
+              },
+              "effects": {
+                "tecnologia": 16
+              }
+            },
+            {
+              "id": "tecnologia-1-3",
+              "text": {
+                "pt": "Comida natural, sem agrotóxicos",
+                "en": "Natural food, no pesticides",
+                "es": "Comida natural, sin pesticidas",
+                "de": "Natürliche Nahrung, ohne Pestizide",
+                "it": "Cibo naturale, senza pesticidi",
+                "ru": "Натуральная еда, без пестицидов",
+                "fr": "Nourriture naturelle, sans pesticides",
+                "zh": "天然食物，没有农药",
+                "hi": "प्राकृतिक भोजन, बिना कीटनाशक"
+              },
+              "effects": {
+                "tecnologia": 22
+              }
+            },
+            {
+              "id": "tecnologia-1-4",
+              "text": {
+                "pt": "Consumir menos para salvar o clima",
+                "en": "Consume less to save the climate",
+                "es": "Consumir menos para salvar el clima",
+                "de": "Weniger konsumieren, um das Klima zu retten",
+                "it": "Consumare meno per salvare il clima",
+                "ru": "Меньше потреблять ради климата",
+                "fr": "Consommer moins pour sauver le climat",
+                "zh": "少消费以拯救气候",
+                "hi": "जलवायु बचाने के लिए कम उपभोग"
+              },
+              "effects": {
+                "tecnologia": 26
+              }
+            },
+            {
+              "id": "tecnologia-1-5",
+              "text": {
+                "pt": "Amazônia intocada, sem mineração",
+                "en": "Native forests untouched, no mining",
+                "es": "Bosques nativos intactos, sin minería",
+                "de": "Ursprüngliche Wälder unberührt, kein Bergbau",
+                "it": "Foreste native intatte, senza miniere",
+                "ru": "Коренные леса нетронуты, без добычи",
+                "fr": "Forêts primaires intactes, sans mines",
+                "zh": "原始森林不动，禁止采矿",
+                "hi": "मूल जंगल अछूते, कोई खनन नहीं"
+              },
+              "effects": {
+                "tecnologia": 30
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "tecnologia-2",
+        "text": {
+          "pt": "Progresso, mas com limites",
+          "en": "Progress, but with limits",
+          "es": "Progreso, pero con límites",
+          "de": "Fortschritt, aber mit Grenzen",
+          "it": "Progresso, ma con dei limiti",
+          "ru": "Прогресс, но с ограничениями",
+          "fr": "Le progrès, mais avec des limites",
+          "zh": "进步，但有限度",
+          "hi": "प्रगति, पर सीमाओं के साथ"
+        },
+        "next": {
+          "text": {
+            "pt": "Onde a tecnologia deve parar?",
+            "en": "Where should technology stop?",
+            "es": "¿Dónde debe parar la tecnología?",
+            "de": "Wo sollte die Technik haltmachen?",
+            "it": "Dove deve fermarsi la tecnologia?",
+            "ru": "Где технологии должны остановиться?",
+            "fr": "Où la technologie doit-elle s’arrêter ?",
+            "zh": "科技应该在哪里止步？",
+            "hi": "तकनीक को कहाँ रुकना चाहिए?"
+          },
+          "options": [
+            {
+              "id": "tecnologia-2-1",
+              "text": {
+                "pt": "Sem mexer em genes e mente",
+                "en": "Hands off genes and the mind",
+                "es": "Sin tocar genes ni mente",
+                "de": "Finger weg von Genen und Geist",
+                "it": "Senza toccare geni e mente",
+                "ru": "Не трогать гены и разум",
+                "fr": "Ne pas toucher aux gènes ni à l’esprit",
+                "zh": "不碰基因和心智",
+                "hi": "जीन और दिमाग़ से छेड़छाड़ नहीं"
+              },
+              "effects": {
+                "tecnologia": 36
+              }
+            },
+            {
+              "id": "tecnologia-2-2",
+              "text": {
+                "pt": "Crescer sem destruir a natureza",
+                "en": "Grow without destroying nature",
+                "es": "Crecer sin destruir la naturaleza",
+                "de": "Wachsen, ohne die Natur zu zerstören",
+                "it": "Crescere senza distruggere la natura",
+                "ru": "Расти, не разрушая природу",
+                "fr": "Croître sans détruire la nature",
+                "zh": "增长，但不破坏自然",
+                "hi": "प्रकृति को नष्ट किए बिना बढ़ें"
+              },
+              "effects": {
+                "tecnologia": 43
+              }
+            },
+            {
+              "id": "tecnologia-2-3",
+              "text": {
+                "pt": "IA sem eliminar empregos",
+                "en": "AI without eliminating jobs",
+                "es": "IA sin eliminar empleos",
+                "de": "KI, ohne Arbeitsplätze zu vernichten",
+                "it": "IA senza eliminare posti di lavoro",
+                "ru": "ИИ без уничтожения рабочих мест",
+                "fr": "L’IA sans supprimer d’emplois",
+                "zh": "人工智能不取代就业",
+                "hi": "नौकरियाँ ख़त्म किए बिना एआई"
+              },
+              "effects": {
+                "tecnologia": 50
+              }
+            },
+            {
+              "id": "tecnologia-2-4",
+              "text": {
+                "pt": "Avançar em tudo, com regulação",
+                "en": "Advance in everything, with regulation",
+                "es": "Avanzar en todo, con regulación",
+                "de": "Überall voranschreiten, mit Regulierung",
+                "it": "Avanzare in tutto, con regole",
+                "ru": "Развивать всё, с регулированием",
+                "fr": "Avancer sur tout, avec régulation",
+                "zh": "各方面前进，有监管",
+                "hi": "सब कुछ में आगे बढ़ें, नियमन के साथ"
+              },
+              "effects": {
+                "tecnologia": 57,
+                "controle": 60
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "tecnologia-3",
+        "text": {
+          "pt": "Tecnologia como motor da sociedade",
+          "en": "Technology as the engine of society",
+          "es": "Tecnología como motor de la sociedad",
+          "de": "Technologie als Motor der Gesellschaft",
+          "it": "Tecnologia come motore della società",
+          "ru": "Технологии как двигатель общества",
+          "fr": "La technologie comme moteur de la société",
+          "zh": "科技是社会的引擎",
+          "hi": "समाज के इंजन के रूप में तकनीक"
+        },
+        "next": {
+          "text": {
+            "pt": "Onde apostar primeiro?",
+            "en": "Where to bet first?",
+            "es": "¿Dónde apostar primero?",
+            "de": "Worauf zuerst setzen?",
+            "it": "Su cosa puntare per primo?",
+            "ru": "На что ставить в первую очередь?",
+            "fr": "Sur quoi miser d’abord ?",
+            "zh": "先押注哪里？",
+            "hi": "पहले कहाँ दाँव लगाएँ?"
+          },
+          "options": [
+            {
+              "id": "tecnologia-3-1",
+              "text": {
+                "pt": "Clima resolvido com tecnologia",
+                "en": "Climate solved with technology",
+                "es": "Clima resuelto con tecnología",
+                "de": "Klima mit Technologie lösen",
+                "it": "Clima risolto con la tecnologia",
+                "ru": "Климат решается технологиями",
+                "fr": "Climat résolu par la technologie",
+                "zh": "用科技解决气候问题",
+                "hi": "तकनीक से जलवायु का समाधान"
+              },
+              "effects": {
+                "tecnologia": 63
+              }
+            },
+            {
+              "id": "tecnologia-3-2",
+              "text": {
+                "pt": "Indústria, mineração e agro modernos",
+                "en": "Modern industry, mining and farming",
+                "es": "Industria, minería y agro modernos",
+                "de": "Moderne Industrie, Bergbau und Landwirtschaft",
+                "it": "Industria, miniere e agricoltura moderne",
+                "ru": "Современные промышленность, добыча и агро",
+                "fr": "Industrie, mines et agriculture modernes",
+                "zh": "现代工业、采矿和农业",
+                "hi": "आधुनिक उद्योग, खनन और खेती"
+              },
+              "effects": {
+                "tecnologia": 67
+              }
+            },
+            {
+              "id": "tecnologia-3-3",
+              "text": {
+                "pt": "Cidades grandes, IA e automação",
+                "en": "Big cities, AI and automation",
+                "es": "Grandes ciudades, IA y automatización",
+                "de": "Große Städte, KI und Automatisierung",
+                "it": "Grandi città, IA e automazione",
+                "ru": "Большие города, ИИ и автоматизация",
+                "fr": "Grandes villes, IA et automatisation",
+                "zh": "大城市、人工智能和自动化",
+                "hi": "बड़े शहर, एआई और स्वचालन"
+              },
+              "effects": {
+                "tecnologia": 72
+              }
+            },
+            {
+              "id": "tecnologia-3-4",
+              "text": {
+                "pt": "Transgênicos e carne de laboratório",
+                "en": "GMOs and lab-grown meat",
+                "es": "Transgénicos y carne de laboratorio",
+                "de": "Gentechnik und Laborfleisch",
+                "it": "OGM e carne coltivata",
+                "ru": "ГМО и мясо из лаборатории",
+                "fr": "OGM et viande de laboratoire",
+                "zh": "转基因和实验室培育肉",
+                "hi": "जीएम फ़सलें और प्रयोगशाला का मांस"
+              },
+              "effects": {
+                "tecnologia": 76
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "tecnologia-4",
+        "text": {
+          "pt": "Sem limites para a tecnologia",
+          "en": "No limits for technology",
+          "es": "Sin límites para la tecnología",
+          "de": "Keine Grenzen für die Technologie",
+          "it": "Nessun limite per la tecnologia",
+          "ru": "Без ограничений для технологий",
+          "fr": "Aucune limite pour la technologie",
+          "zh": "科技不设限",
+          "hi": "तकनीक के लिए कोई सीमा नहीं"
+        },
+        "next": {
+          "text": {
+            "pt": "Até onde ir?",
+            "en": "How far to go?",
+            "es": "¿Hasta dónde llegar?",
+            "de": "Wie weit gehen?",
+            "it": "Fin dove spingersi?",
+            "ru": "Как далеко идти?",
+            "fr": "Jusqu’où aller ?",
+            "zh": "要走多远？",
+            "hi": "कहाँ तक जाएँ?"
+          },
+          "options": [
+            {
+              "id": "tecnologia-4-1",
+              "text": {
+                "pt": "Colonizar outros planetas",
+                "en": "Colonize other planets",
+                "es": "Colonizar otros planetas",
+                "de": "Andere Planeten besiedeln",
+                "it": "Colonizzare altri pianeti",
+                "ru": "Колонизировать другие планеты",
+                "fr": "Coloniser d’autres planètes",
+                "zh": "殖民其他星球",
+                "hi": "दूसरे ग्रहों का उपनिवेशीकरण"
+              },
+              "effects": {
+                "tecnologia": 84
+              }
+            },
+            {
+              "id": "tecnologia-4-2",
+              "text": {
+                "pt": "Editar genes contra doenças",
+                "en": "Edit genes against disease",
+                "es": "Editar genes contra enfermedades",
+                "de": "Gene gegen Krankheiten bearbeiten",
+                "it": "Modificare i geni contro le malattie",
+                "ru": "Редактировать гены против болезней",
+                "fr": "Modifier les gènes contre les maladies",
+                "zh": "编辑基因对抗疾病",
+                "hi": "बीमारियों के विरुद्ध जीन संपादन"
+              },
+              "effects": {
+                "tecnologia": 86
+              }
+            },
+            {
+              "id": "tecnologia-4-3",
+              "text": {
+                "pt": "Implantes para ampliar corpo e mente",
+                "en": "Implants to expand body and mind",
+                "es": "Implantes para ampliar cuerpo y mente",
+                "de": "Implantate für Körper und Geist",
+                "it": "Impianti per potenziare corpo e mente",
+                "ru": "Импланты для расширения тела и разума",
+                "fr": "Implants pour augmenter le corps et l’esprit",
+                "zh": "用植入物增强身体和心智",
+                "hi": "शरीर और मन बढ़ाने वाले इम्प्लांट"
+              },
+              "effects": {
+                "tecnologia": 91
+              }
+            },
+            {
+              "id": "tecnologia-4-4",
+              "text": {
+                "pt": "Acelerar tudo, sem freios",
+                "en": "Accelerate everything, no brakes",
+                "es": "Acelerar todo, sin frenos",
+                "de": "Alles beschleunigen, ohne Bremsen",
+                "it": "Accelerare tutto, senza freni",
+                "ru": "Ускорять всё, без тормозов",
+                "fr": "Tout accélérer, sans frein",
+                "zh": "全面加速，不踩刹车",
+                "hi": "सब कुछ तेज़ करें, बिना ब्रेक के"
+              },
+              "effects": {
+                "tecnologia": 96,
+                "controle": 15
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "help": {
+      "pt": "Fala do papel da tecnologia e da natureza: onde o progresso deve avançar sem limites e onde deve parar.",
+      "en": "It is about the role of technology and nature: where progress should advance without limits and where it should stop.",
+      "es": "Trata del papel de la tecnología y la naturaleza: dónde debe avanzar el progreso sin límites y dónde debe detenerse.",
+      "de": "Es geht um die Rolle von Technologie und Natur: wo der Fortschritt ohne Grenzen voranschreiten und wo er haltmachen soll.",
+      "it": "Riguarda il ruolo della tecnologia e della natura: dove il progresso deve avanzare senza limiti e dove deve fermarsi.",
+      "ru": "Речь о роли технологий и природы: где прогресс должен идти без ограничений, а где остановиться.",
+      "fr": "Il s’agit du rôle de la technologie et de la nature : où le progrès doit avancer sans limites et où il doit s’arrêter.",
+      "zh": "这里谈的是科技与自然的角色：进步应在哪里不设限地前进，又应在哪里止步。",
+      "hi": "यह तकनीक और प्रकृति की भूमिका के बारे में है: प्रगति कहाँ बिना सीमा के बढ़े और कहाँ रुके।"
+    },
+    "glossary": [
+      {
+        "match": {
+          "pt": "tecnologia",
+          "en": "technology",
+          "es": "tecnología",
+          "de": "Technologie",
+          "it": "tecnologia",
+          "ru": "технологии",
+          "fr": "technologie",
+          "zh": "科技",
+          "hi": "तकनीक"
+        },
+        "term": {
+          "pt": "Tecnologia",
+          "en": "Technology",
+          "es": "Tecnología",
+          "de": "Technologie",
+          "it": "Tecnologia",
+          "ru": "Технологии",
+          "fr": "Technologie",
+          "zh": "科技",
+          "hi": "तकनीक"
+        },
+        "definition": {
+          "pt": "Máquinas, indústria, IA, biotecnologia e outras ferramentas que mudam como se vive e se produz.",
+          "en": "Machines, industry, AI, biotechnology and other tools that change how we live and produce.",
+          "es": "Máquinas, industria, IA, biotecnología y otras herramientas que cambian cómo se vive y se produce.",
+          "de": "Maschinen, Industrie, KI, Biotechnologie und andere Werkzeuge, die verändern, wie wir leben und produzieren.",
+          "it": "Macchine, industria, IA, biotecnologie e altri strumenti che cambiano come si vive e si produce.",
+          "ru": "Машины, промышленность, ИИ, биотехнологии и другие инструменты, меняющие то, как мы живём и производим.",
+          "fr": "Machines, industrie, IA, biotechnologie et autres outils qui changent notre façon de vivre et de produire.",
+          "zh": "机器、工业、人工智能、生物技术等改变我们生活和生产方式的工具。",
+          "hi": "मशीनें, उद्योग, एआई, जैव-प्रौद्योगिकी और अन्य साधन जो हमारे जीने और उत्पादन करने का तरीक़ा बदलते हैं।"
+        }
+      }
+    ]
+  }
+]

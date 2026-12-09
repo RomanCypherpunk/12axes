@@ -67,16 +67,12 @@ function formatApiError(message: string, status: number): string {
   return message;
 }
 
-export function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
-  return request<QuizPayload>(`/api/quiz?variant=${variant}&lang=${LANG}`);
-}
+// O endpoint é cacheado pelo navegador por um dia; `rv` acompanha o formato do payload (2: traz as árvores de
+// arquétipo e o quiz curto com 2 perguntas por eixo) para quem já abriu o quiz não ficar com o antigo.
+const QUIZ_VERSION = 2;
 
-// Perguntas de arquétipo de quem respondeu: as alternativas vêm do campo político das ideologias mais compatíveis.
-export function fetchArchetypeOptions(variant: QuizVariant, answers: SubmittedAnswer[]): Promise<ArchetypeQuestion[]> {
-  return request<ArchetypeQuestion[]>(`/api/archetype-options?lang=${LANG}`, {
-    method: 'POST',
-    body: JSON.stringify({ variant, answers })
-  });
+export function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
+  return request<QuizPayload>(`/api/quiz?variant=${variant}&lang=${LANG}&rv=${QUIZ_VERSION}`);
 }
 
 export function submitResults(

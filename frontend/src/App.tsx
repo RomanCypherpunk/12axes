@@ -3,8 +3,9 @@ import { pickReplacement, replacementCandidates, selectAllQuestionsBalanced, sel
 import { HOME_AXES } from './data/homeAxes';
 import type { ExampleResult } from './data/exampleResult';
 import { LANG, t } from './i18n';
-import { fetchArchetypeOptions, fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
-import { keepShownChoices, scoredArchetypeChoices } from './utils/archetypeChoices';
+import { fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
+import { ADVERTISED_QUESTIONS, SEGMENTS, buildFlow, flowPosition, flowProgress, type FlowEntry } from './utils/quizFlow';
+import { keepShownChoices, scoredArchetypeChoices, themesSteps } from './utils/archetypeChoices';
 import type { ArchetypeQuestion, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
 import { preciseValue, toSubmittedAnswer, type StoredAnswer } from './utils/answers';
 import { useAnswerMode } from './utils/answerMode';
@@ -20,7 +21,7 @@ import { loadLastResult, saveLastResult, type LastResult } from './utils/lastRes
 import { parseShortResult, SHORT_RESULT_PATH } from './utils/shortLinks';
 import { track } from './utils/analytics';
 import type { AnswerSet } from './utils/editAnswers';
-import { CHRISTIAN_DENOMINATIONS, DENOMINATION_STEP_ID, ISLAM_BRANCH_STEP_ID, ISLAM_GENERIC, ISLAMIC_BRANCHES, parseReligion, RELIGION_STEP_ID, type Religion } from './utils/religion';
+import { CHRISTIAN_DENOMINATIONS, DENOMINATION_STEP_ID, ISLAM_BRANCH_STEP_ID, ISLAM_GENERIC, ISLAMIC_BRANCHES, parseReligion, RELIGION_STEP_ID, RELIGION_STEP_IDS, type Religion } from './utils/religion';
 import { PEOPLE_COMPARE_PATH, RESULT_URL_KEYS } from './utils/peopleCompare';
 import {
   answeredCount as savedAnsweredCount,
@@ -210,36 +211,21 @@ function withoutStaleBranches(choices: Record<string, string>): Record<string, s
   };
 }
 
-// Respostas no formato da API, na ordem do quiz.
-function submittedAnswers(quiz: QuizPayload, answerMap: Record<string, StoredAnswer>) {
-  return quiz.questions
-    .filter((question) => answerMap[question.id])
-    .map((question) => toSubmittedAnswer(question.id, answerMap[question.id]));
-}
-
-// O quiz com as perguntas de arquétipo de quem respondeu (as alternativas dependem das respostas). Se o pedido falhar,
-// o bloco fica só com as perguntas de religião: melhor seguir sem arquétipo do que travar no fim do quiz.
-async function withArchetypeOptions(quiz: QuizPayload, answerMap: Record<string, StoredAnswer>): Promise<QuizPayload> {
-  try {
-    const fetched = await fetchArchetypeOptions(quiz.variant ?? 'short', submittedAnswers(quiz, answerMap));
-    // Pergunta sem alternativa não tem o que mostrar: fica de fora em vez de aparecer vazia.
-    return { ...quiz, archetypeQuestions: fetched.filter((question) => question.options.length > 0) };
-  } catch (err) {
-    console.warn('Perguntas de arquétipo indisponíveis', err);
-    return { ...quiz, archetypeQuestions: [] };
-  }
-}
-
 function buildArchetypeSteps(
   archetypes: ArchetypeQuestion[] | undefined,
   choices: Record<string, string>
 ): ArchetypeQuestion[] {
   return [
-    ...(archetypes ?? []),
+    ...themesSteps(archetypes ?? [], choices),
     religionQuestion(),
     ...(chosenChristianity(choices) ? [denominationQuestion()] : []),
     ...(chosenIslam(choices) ? [islamBranchQuestion()] : [])
   ];
+}
+
+function withoutChoice(choices: Record<string, string>, id: string): Record<string, string> {
+  const { [id]: _removed, ...rest } = choices;
+  return rest;
 }
 
 // Religião usada no filtro do resultado: a vertente cristã ou islâmica escolhida ou a outra religião.
@@ -321,7 +307,6 @@ function MainApp() {
   const [archetypeIndex, setArchetypeIndex] = useState(0);
   const [archetypeChoices, setArchetypeChoices] = useState<Record<string, string>>({});
   const quizTheme = useQuizTheme(screen === 'quiz' || screen === 'archetype');
-  const [archetypeDone, setArchetypeDone] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   // Quiz deixado pela metade em outra visita (ou antes de um erro/recarga).
   const [savedProgress, setSavedProgress] = useState<SavedProgress | null>(() =>
@@ -346,6 +331,20 @@ function MainApp() {
   const archetypeSteps = useMemo(
     () => buildArchetypeSteps(quiz?.archetypeQuestions, archetypeChoices),
     [quiz, archetypeChoices]
+  );
+  // A sequência do quiz: as perguntas de arquétipo entram espalhadas entre as perguntas comuns, com a mesma contagem.
+  const archetypeThemeIds = useMemo(() => (quiz?.archetypeQuestions ?? []).map((theme) => theme.id), [quiz]);
+  const flow = useMemo(
+    () => buildFlow(quiz?.questions.length ?? 0, archetypeSteps, archetypeThemeIds),
+    [quiz, archetypeSteps, archetypeThemeIds]
+  );
+  const here: FlowEntry = screen === 'archetype' ? { kind: 'step', index: archetypeIndex } : { kind: 'question', index: currentIndex };
+  const flowIndex = flowPosition(flow, here);
+  // O contador mostra o número que a versão anuncia (36, 60 ou 240), e os 12 nós da barra fecham a cada 1/12 dele: cada
+  // tema começa um nó, junto das perguntas comuns dele. As perguntas seguintes de um tema não avançam o número.
+  const counter = useMemo(
+    () => flowProgress(flow, archetypeSteps, archetypeThemeIds, quiz?.questions.length ?? 0, flowIndex, ADVERTISED_QUESTIONS[quiz?.variant ?? selectedVariant]),
+    [flow, archetypeSteps, archetypeThemeIds, quiz, flowIndex, selectedVariant]
   );
 
   useEffect(() => {
@@ -444,7 +443,6 @@ function MainApp() {
 
   const currentQuestion = quiz?.questions[currentIndex];
   const answeredCount = Object.keys(answers).length;
-  const canFinish = Boolean(quiz && answeredCount === quiz.questions.length);
   // "Trocar" só existe nas versões curtas (36 e 60): a de 240 já usa todas as perguntas. Troca primeiro dentro
   // do eixo e polo e, quando acabam, dentro do eixo com o polo invertido; o botão apaga quando acaba tudo do eixo.
   const canSwapQuestions = Boolean(quiz && quiz.variant !== 'extreme' && poolRef.current);
@@ -519,7 +517,6 @@ function MainApp() {
     setCurrentIndex(0);
     setArchetypeIndex(0);
     setArchetypeChoices({});
-    setArchetypeDone(false);
     setScreen('variant');
   }
 
@@ -536,7 +533,6 @@ function MainApp() {
     setCurrentIndex(0);
     setArchetypeIndex(0);
     setArchetypeChoices({});
-    setArchetypeDone(false);
     setIsLoading(true);
 
     try {
@@ -556,13 +552,13 @@ function MainApp() {
   // Põe na tela um quiz guardado: mesmas perguntas, respostas e posição.
   function applyProgress(restored: QuizPayload, saved: SavedProgress) {
     const lastQuestion = Math.max(0, restored.questions.length - 1);
-    const archetypeCount = (restored.archetypeQuestions?.length ?? 0) + 1;
+    const restoredChoices = keepShownChoices(saved.archetypeChoices, restored.archetypeQuestions ?? []);
+    const archetypeCount = buildArchetypeSteps(restored.archetypeQuestions, restoredChoices).length;
     setSelectedVariant(saved.variant);
     setSwappedIds(new Set());
     setQuiz(restored);
     setAnswers(saved.answers);
-    setArchetypeChoices(keepShownChoices(saved.archetypeChoices, restored.archetypeQuestions ?? []));
-    setArchetypeDone(false);
+    setArchetypeChoices(restoredChoices);
     setResult(null);
     setError(null);
     if (saved.stage === 'archetype') {
@@ -595,8 +591,7 @@ function MainApp() {
       }
       poolRef.current = payload;
       resetSharedUrl();
-      const ready = savedProgress.stage === 'archetype' ? await withArchetypeOptions(restored, savedProgress.answers) : restored;
-      applyProgress(ready, savedProgress);
+      applyProgress(restored, savedProgress);
       setSavedProgress(null);
     } catch (err) {
       const msg = err instanceof Error ? err.message : '';
@@ -620,10 +615,24 @@ function MainApp() {
     setIsAdvancing(false);
   }
 
+  // Vai para uma entrada da sequência: uma pergunta comum ou uma pergunta de arquétipo.
+  function goToEntry(entry: FlowEntry) {
+    if (entry.kind === 'question') {
+      setScreen('quiz');
+      setCurrentIndex(entry.index);
+      return;
+    }
+    setScreen('archetype');
+    setArchetypeIndex(entry.index);
+  }
+
   function goToPreviousQuestion() {
     clearPendingAdvance();
     setNavDirection('back');
-    setCurrentIndex((index) => Math.max(0, index - 1));
+    const previous = flow[flowIndex - 1];
+    if (previous) {
+      goToEntry(previous);
+    }
   }
 
   function goToNextQuestion() {
@@ -632,7 +641,10 @@ function MainApp() {
     }
     clearPendingAdvance();
     setNavDirection('forward');
-    setCurrentIndex((index) => Math.min((quiz?.questions.length ?? 1) - 1, index + 1));
+    const next = flow[flowIndex + 1];
+    if (next) {
+      goToEntry(next);
+    }
   }
 
   // Troca a pergunta atual por outra do mesmo eixo e polo; a trocada sai do quiz e a resposta dela se perde.
@@ -670,8 +682,8 @@ function MainApp() {
       return;
     }
 
-    if (questionIndex === quiz.questions.length - 1) {
-      handleQuizEnd(nextAnswers);
+    const next = flow[flowIndex + 1];
+    if (!next) {
       return;
     }
 
@@ -685,48 +697,11 @@ function MainApp() {
       if (typeof document !== 'undefined' && document.activeElement instanceof HTMLElement) {
         document.activeElement.blur();
       }
-      setCurrentIndex((index) => (index === questionIndex ? questionIndex + 1 : index));
+      goToEntry(next);
       isAdvancingRef.current = false;
       setIsAdvancing(false);
       advanceTimerRef.current = null;
     }, 200);
-  }
-
-  // Fim do quiz: na versão curta (36) ainda não estendida, oferece as 24
-  // questões extras antes de calcular; nas demais, vai direto ao resultado.
-  // Fim das perguntas: primeiro as perguntas de arquétipo, depois o envio.
-  function handleQuizEnd(answerMap = answers) {
-    if (!quiz || isSubmitting) {
-      return;
-    }
-    const firstMissingIndex = quiz.questions.findIndex((question) => !answerMap[question.id]);
-    if (firstMissingIndex !== -1) {
-      setCurrentIndex(firstMissingIndex);
-      setError(t.errMissingAnswer);
-      return;
-    }
-    clearPendingAdvance();
-    setError(null);
-    if (!archetypeDone) {
-      void openArchetypeBlock(quiz, answerMap);
-      return;
-    }
-    void submitQuiz(answerMap);
-  }
-
-  async function openArchetypeBlock(current: QuizPayload, answerMap: Record<string, StoredAnswer>) {
-    if (isAdvancingRef.current) {
-      return;
-    }
-    isAdvancingRef.current = true;
-    setIsAdvancing(true);
-    const withOptions = await withArchetypeOptions(current, answerMap);
-    isAdvancingRef.current = false;
-    setIsAdvancing(false);
-    setQuiz(withOptions);
-    setArchetypeChoices((choices) => keepShownChoices(choices, withOptions.archetypeQuestions ?? []));
-    setArchetypeIndex(0);
-    setScreen('archetype');
   }
 
   // Escolher uma alternativa já avança; depois da última, calcula o resultado.
@@ -735,9 +710,24 @@ function MainApp() {
     if (!quiz || !question || isSubmitting || isAdvancingRef.current) {
       return;
     }
-    const nextChoices = { ...archetypeChoices, [question.id]: optionId };
+    // Mudar uma escolha de cima descarta as de baixo (que respondiam a outra pergunta).
+    const nextChoices = keepShownChoices({ ...archetypeChoices, [question.id]: optionId }, quiz.archetypeQuestions ?? []);
     setArchetypeChoices(nextChoices);
+    // Com o avanço automático desligado (só no desktop), a escolha fica guardada e a pessoa avança com o botão.
+    if (!autoAdvance && isDesktop) {
+      return;
+    }
     advanceArchetype(nextChoices, true);
+  }
+
+  // Botão "Avançar" das perguntas de arquétipo: só vale com a pergunta respondida.
+  function goToNextArchetype() {
+    const question = archetypeSteps[archetypeIndex];
+    if (!question || archetypeChoices[question.id] === undefined || isSubmitting || isAdvancingRef.current) {
+      return;
+    }
+    clearPendingAdvance();
+    advanceArchetype(archetypeChoices, false);
   }
 
   function skipArchetype() {
@@ -745,22 +735,26 @@ function MainApp() {
     if (!question || isSubmitting || isAdvancingRef.current) {
       return;
     }
-    const nextChoices = { ...archetypeChoices };
-    delete nextChoices[question.id];
+    const nextChoices = keepShownChoices(withoutChoice(archetypeChoices, question.id), quiz?.archetypeQuestions ?? []);
     setArchetypeChoices(nextChoices);
     advanceArchetype(nextChoices, false);
   }
 
   function advanceArchetype(choices: Record<string, string>, withPause: boolean) {
-    // A vertente cristã só entra na lista depois de escolher cristianismo, então conta com as novas escolhas.
-    if (archetypeIndex >= buildArchetypeSteps(quiz?.archetypeQuestions, choices).length - 1) {
-      setArchetypeDone(true);
+    if (!quiz) {
+      return;
+    }
+    // As perguntas seguintes dependem das escolhas (o nível seguinte de um tema, a vertente cristã), então a
+    // sequência é refeita com as novas escolhas. Depois da última entrada, calcula o resultado.
+    const nextFlow = buildFlow(quiz.questions.length, buildArchetypeSteps(quiz.archetypeQuestions, choices), archetypeThemeIds);
+    const next = nextFlow[flowPosition(nextFlow, { kind: 'step', index: archetypeIndex }) + 1];
+    if (!next) {
       void submitQuiz(answers, choices);
       return;
     }
     setNavDirection('forward');
     if (!withPause) {
-      setArchetypeIndex((index) => index + 1);
+      goToEntry(next);
       return;
     }
     isAdvancingRef.current = true;
@@ -769,7 +763,7 @@ function MainApp() {
       if (typeof document !== 'undefined' && document.activeElement instanceof HTMLElement) {
         document.activeElement.blur();
       }
-      setArchetypeIndex((index) => index + 1);
+      goToEntry(next);
       isAdvancingRef.current = false;
       setIsAdvancing(false);
       advanceTimerRef.current = null;
@@ -779,13 +773,9 @@ function MainApp() {
   function goBackFromArchetype() {
     clearPendingAdvance();
     setNavDirection('back');
-    if (archetypeIndex > 0) {
-      setArchetypeIndex((index) => index - 1);
-      return;
-    }
-    if (quiz) {
-      setScreen('quiz');
-      setCurrentIndex(quiz.questions.length - 1);
+    const previous = flow[flowIndex - 1];
+    if (previous) {
+      goToEntry(previous);
     }
   }
 
@@ -827,7 +817,7 @@ function MainApp() {
         setEditLoadError(true);
         return;
       }
-      setEditQuiz(await withArchetypeOptions(restored, editableAnswers.answers));
+      setEditQuiz(restored);
     } catch {
       setEditLoadError(true);
     }
@@ -848,9 +838,7 @@ function MainApp() {
     setEditError(null);
     try {
       const payload = editQuiz.questions.map((question) => toSubmittedAnswer(question.id, edited.answers[question.id]));
-      // Respostas editadas podem mudar o campo político: a escolha que sai das alternativas novas deixa de contar.
-      const shown = (await withArchetypeOptions(editQuiz, edited.answers)).archetypeQuestions ?? [];
-      const choices = keepShownChoices(edited.archetypeChoices, shown);
+      const choices = keepShownChoices(edited.archetypeChoices, editQuiz.archetypeQuestions ?? []);
       const chosenReligion = resolveReligion(choices);
       const nextResult = await submitResults(editableAnswers.variant, payload, scoredArchetypeChoices(choices), chosenReligion);
       showFinishedResult(nextResult, chosenReligion, {
@@ -874,6 +862,7 @@ function MainApp() {
     }
     const firstMissingIndex = quiz.questions.findIndex((question) => !answerMap[question.id]);
     if (firstMissingIndex !== -1) {
+      setScreen('quiz');
       setCurrentIndex(firstMissingIndex);
       setError(t.errMissingAnswer);
       return;
@@ -1086,12 +1075,11 @@ function MainApp() {
         >
         <section className="quiz-layout">
           <ProgressHeader
-            current={screen === 'archetype' ? quiz.questions.length : currentIndex + 1}
-            total={quiz.questions.length}
-            questionsPerAxis={quiz.questionsPerAxis}
-            axisCount={quiz.axes.length}
-            extraCount={archetypeSteps.length}
-            extraCurrent={screen === 'archetype' ? archetypeIndex + 1 : undefined}
+            current={counter.current}
+            total={counter.total}
+            before={counter.before}
+            segments={SEGMENTS}
+            inArchetype={screen === 'archetype'}
           />
 
           {screen === 'quiz' && currentQuestion ? (
@@ -1161,28 +1149,18 @@ function MainApp() {
                     {t.swapQuestion}
                   </button>
                 )}
-                {currentIndex < quiz.questions.length - 1 ? (
-                  <button
-                    className="primary-button"
-                    type="button"
-                    onClick={goToNextQuestion}
-                    disabled={!answers[currentQuestion.id] || isAdvancing}
-                  >
-                    {t.next}
-                    <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M5 12h14" />
-                      <path d="m13 6 6 6-6 6" />
-                    </svg>
-                  </button>
-                ) : (
-                  <button className="primary-button" type="button" onClick={() => handleQuizEnd()} disabled={!canFinish || isSubmitting}>
-                    {t.next}
-                    <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M5 12h14" />
-                      <path d="m13 6 6 6-6 6" />
-                    </svg>
-                  </button>
-                )}
+              <button
+                  className="primary-button"
+                  type="button"
+                  onClick={goToNextQuestion}
+                  disabled={!answers[currentQuestion.id] || isAdvancing}
+                >
+                  {t.next}
+                  <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m13 6 6 6-6 6" />
+                  </svg>
+                </button>
                 </div>
               </nav>
             </>
@@ -1194,6 +1172,7 @@ function MainApp() {
                 {isSubmitting ? <QuizSkeleton message={t.loadingAnalysis} /> : <ArchetypeCard
                   key={archetypeSteps[archetypeIndex].id}
                   question={archetypeSteps[archetypeIndex]}
+                  axes={quiz.axes}
                   index={archetypeIndex}
                   selected={archetypeChoices[archetypeSteps[archetypeIndex].id]}
                   disabled={isAdvancing || isSubmitting}
@@ -1201,20 +1180,50 @@ function MainApp() {
                 />}
               </div>
               <nav className="quiz-actions" aria-label={t.quizNavAria}>
-                <button className="secondary-button" type="button" onClick={goBackFromArchetype} disabled={isAdvancing || isSubmitting}>
-                  <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true" style={{ transform: 'rotate(180deg)' }}>
-                    <path d="M5 12h14" />
-                    <path d="m13 6 6 6-6 6" />
-                  </svg>
-                  {t.back}
-                </button>
-                <button className="secondary-button archetype-skip" type="button" onClick={skipArchetype} disabled={isAdvancing || isSubmitting}>
-                  {isSubmitting ? t.calculating : t.archetypeSkip}
-                  <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m13 6 6 6-6 6" />
-                  </svg>
-                </button>
+                <div className="quiz-actions-group">
+                  <button className="secondary-button" type="button" onClick={goBackFromArchetype} disabled={isAdvancing || isSubmitting}>
+                    <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true" style={{ transform: 'rotate(180deg)' }}>
+                      <path d="M5 12h14" />
+                      <path d="m13 6 6 6-6 6" />
+                    </svg>
+                    {t.back}
+                  </button>
+                  <button
+                    className="auto-advance-toggle"
+                    type="button"
+                    role="switch"
+                    aria-checked={autoAdvance}
+                    onClick={() => setAutoAdvance((value) => !value)}
+                  >
+                    <span className="auto-advance-switch" aria-hidden="true" />
+                    {t.autoAdvance}
+                  </button>
+                </div>
+                <div className="quiz-actions-group">
+                  {/* Só a religião pode ser pulada; nas demais perguntas o botão é o "Avançar" das perguntas comuns. */}
+                  {RELIGION_STEP_IDS.includes(archetypeSteps[archetypeIndex].id) && archetypeChoices[archetypeSteps[archetypeIndex].id] === undefined ? (
+                    <button className="secondary-button archetype-skip" type="button" onClick={skipArchetype} disabled={isAdvancing || isSubmitting}>
+                      {isSubmitting ? t.calculating : t.archetypeSkip}
+                      <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 12h14" />
+                        <path d="m13 6 6 6-6 6" />
+                      </svg>
+                    </button>
+                  ) : (
+                    <button
+                      className="primary-button"
+                      type="button"
+                      onClick={goToNextArchetype}
+                      disabled={archetypeChoices[archetypeSteps[archetypeIndex].id] === undefined || isAdvancing || isSubmitting}
+                    >
+                      {isSubmitting ? t.calculating : t.next}
+                      <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 12h14" />
+                        <path d="m13 6 6 6-6 6" />
+                      </svg>
+                    </button>
+                  )}
+                </div>
               </nav>
             </>
           ) : null}
@@ -1250,7 +1259,7 @@ function MainApp() {
               religion={religion}
               initial={{ answers: editableAnswers.answers, archetypeChoices: keepShownChoices(editableAnswers.archetypeChoices, editQuiz.archetypeQuestions ?? []) }}
               buildSteps={(choices) => buildArchetypeSteps(editQuiz.archetypeQuestions, choices)}
-              normalizeChoices={withoutStaleBranches}
+              normalizeChoices={(choices) => keepShownChoices(withoutStaleBranches(choices), editQuiz.archetypeQuestions ?? [])}
               isSaving={isSavingEdit}
               error={editError}
               onSave={(edited) => void saveEditedAnswers(edited)}

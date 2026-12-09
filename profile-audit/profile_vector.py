@@ -2,7 +2,7 @@
 README (merge), NEW_PROFILE.md e validate.py.
 
 O perfil responde como um usuario: as 240 perguntas (20 por eixo) MAIS as
-perguntas de arquetipo de multipla escolha (backend/.../archetype-questions.json).
+perguntas de arquetipo de multipla escolha (backend/.../archetype-questions-v2.json).
 O calculo espelha ScoringService.java:
   - cada resposta vira um valor 0..1 do lado do polo esquerdo
     (DT=0, D=0.25, N=0.5, C=0.75, CT=1; invertido quando agreePole == RIGHT);
@@ -40,8 +40,10 @@ def question_map():
 
 
 def archetype_questions():
-    """Banco atual: 3 alternativas por espectro em cada tema (ids como "poder-anarquismo-1")."""
-    return _load('archetype-questions.json')
+    """Banco dos perfis: 3 alternativas por espectro em cada tema (ids como "poder-anarquismo-1"). O quiz do usuario
+    passou a usar arvores (archetype-trees.json, peso 2), mas os perfis seguem respondendo este banco, copiado do
+    archetype-questions.json de antes da troca, para que os vetores ja auditados sejam recalculados iguais."""
+    return _load('archetype-questions-v2.json')
 
 
 def legacy_archetype_questions():

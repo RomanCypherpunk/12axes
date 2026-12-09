@@ -105,28 +105,28 @@ public class ScoringService {
                 .toList();
     }
 
-    // Cada alternativa escolhida entra como uma resposta a mais em cada eixo que
-    // ela toca, com o mesmo peso (1) de uma pergunta comum.
+    // A escolha final de cada árvore entra como respostas a mais em cada eixo que ela toca, com peso 2 (o de duas
+    // perguntas comuns): é o que estabiliza o resultado do quiz curto. O front manda também as escolhas dos níveis
+    // intermediários (ids que existem, mas não pontuam); id desconhecido ou fora do tema da chave é erro.
+    static final double ARCHETYPE_WEIGHT = 2.0;
+
     private void addArchetypeAnswers(Map<String, String> choices, Map<String, WeightedScore> scores) {
         if (choices == null || choices.isEmpty()) {
             return;
         }
-        Map<String, ArchetypeQuestion> byId = dataService.getArchetypeQuestions().stream()
-                .collect(Collectors.toMap(ArchetypeQuestion::id, Function.identity()));
-        choices.forEach((questionId, optionId) -> {
-            ArchetypeQuestion question = byId.get(questionId);
-            ArchetypeQuestion.Option option = question == null ? null : question.options().stream()
-                    .filter(candidate -> candidate.id().equals(optionId))
-                    .findFirst()
-                    .orElse(null);
-            if (option == null) {
+        Map<String, ArchetypeQuestion.Option> options = dataService.getArchetypeLeaves();
+        choices.forEach((key, optionId) -> {
+            ArchetypeQuestion.Option option = options.get(optionId);
+            if (option == null || !optionId.startsWith(key + "-")) {
                 throw new ResponseStatusException(
                         HttpStatus.BAD_REQUEST,
-                        "Resposta de arquétipo inválida: " + questionId + "=" + optionId
+                        "Resposta de arquétipo inválida: " + key + "=" + optionId
                 );
             }
-            option.effects().forEach((axisId, leftPercent) ->
-                    scores.computeIfAbsent(axisId, ignored -> new WeightedScore()).add(leftPercent / 100.0, 1.0));
+            if (option.isLeaf()) {
+                option.effects().forEach((axisId, leftPercent) ->
+                        scores.computeIfAbsent(axisId, ignored -> new WeightedScore()).add(leftPercent / 100.0, ARCHETYPE_WEIGHT));
+            }
         });
     }
 

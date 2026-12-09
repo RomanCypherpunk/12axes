@@ -1,8 +1,14 @@
-import type { CSSProperties } from 'react';
-import type { ArchetypeQuestion, QuestionIcon } from '../types/quiz';
+import { useState, type CSSProperties } from 'react';
+import { t } from '../i18n';
+import type { ArchetypeQuestion, Axis, QuestionIcon } from '../types/quiz';
+import { PoleIcon } from './AxisIcon';
+import { GlossaryText } from './GlossaryText';
+import { InfoSheet } from './results/InfoSheet';
 
 interface ArchetypeCardProps {
   question: ArchetypeQuestion;
+  /** Eixos do quiz: de onde vêm o ícone e a cor dos temas que usam os de um polo (representação, liberdade, tecnologia). */
+  axes?: Axis[];
   index: number;
   selected?: string;
   disabled?: boolean;
@@ -40,6 +46,23 @@ const THEME_ICONS: Record<string, { viewBox: string; d: string; evenOdd?: boolea
   }
 };
 
+// Temas que usam o ícone e a cor de um polo (os mesmos das perguntas comuns), em vez do selo verde.
+const THEME_POLE: Record<string, { axisId: string; side: 'left' | 'right' }> = {
+  representacao: { axisId: 'representacao', side: 'left' },
+  'controle-social': { axisId: 'poder', side: 'right' },
+  tecnologia: { axisId: 'tecnologia', side: 'left' }
+};
+
+// Temas novos reaproveitam o ícone do tema mais próximo.
+const THEME_ICON_ALIASES: Record<string, string> = {
+  comercio: 'economia',
+  estrutura: 'poder',
+  representacao: 'poder',
+  'controle-social': 'poder',
+  nacao: 'mundo',
+  geopolitica: 'mundo'
+};
+
 function FilledSvg({ icon, className }: { icon: QuestionIcon; className?: string }) {
   const rule = icon.fillRule ?? 'evenodd';
   return (
@@ -50,13 +73,19 @@ function FilledSvg({ icon, className }: { icon: QuestionIcon; className?: string
 }
 
 /** Pergunta de arquétipo do quiz: alternativas com letra (ou ícone), uma escolha. */
-export function ArchetypeCard({ question, index, selected, disabled = false, onSelect, titleId = 'archetype-title' }: ArchetypeCardProps) {
-  const theme = THEME_ICONS[question.id] ?? THEME_ICONS.sociedade;
+export function ArchetypeCard({ question, axes, index, selected, disabled = false, onSelect, titleId = 'archetype-title' }: ArchetypeCardProps) {
+  const [isHelpOpen, setIsHelpOpen] = useState(false);
+  const themeId = question.theme ?? question.id;
+  const theme = THEME_ICONS[THEME_ICON_ALIASES[themeId] ?? themeId] ?? THEME_ICONS.sociedade;
   const icon: QuestionIcon = question.icon ?? {
     viewBox: theme.viewBox,
     paths: [theme.d],
     fillRule: theme.evenOdd ? 'evenodd' : 'nonzero'
   };
+  // Representação, liberdade e tecnologia usam o ícone e a cor do polo do eixo, como o selo das perguntas comuns.
+  const pole = THEME_POLE[themeId];
+  const poleAxis = pole ? axes?.find((axis) => axis.id === pole.axisId) : undefined;
+  const color = poleAxis ? (pole.side === 'left' ? poleAxis.leftColor : poleAxis.rightColor) : THEME_COLOR;
   return (
     <article
       className={question.layout === 'tiles' ? 'question-card archetype-card archetype-card--tiles' : 'question-card archetype-card'}
@@ -64,13 +93,31 @@ export function ArchetypeCard({ question, index, selected, disabled = false, onS
     >
       <span className="question-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
       <header className="question-card-header">
-        <p className="question-axis-tag" style={{ '--pole': THEME_COLOR } as CSSProperties}>
-          <i aria-hidden="true">
-            <FilledSvg icon={icon} className="question-axis-tag-ico" />
-          </i>
-          <span>{question.label}</span>
-        </p>
-        <h2 id={titleId}>{question.text}</h2>
+        <div className="question-axis-help" style={{ '--pole': color } as CSSProperties}>
+          <div className="question-axis-left">
+            <p className="question-axis-tag" style={{ '--pole': color } as CSSProperties}>
+              <i aria-hidden="true">
+                {poleAxis ? <PoleIcon axisId={poleAxis.id} side={pole.side} className="question-axis-tag-ico" /> : <FilledSvg icon={icon} className="question-axis-tag-ico" />}
+              </i>
+              <span>{question.label}</span>
+            </p>
+            {question.help && (
+              <button className="question-help-btn" type="button" aria-label={t.axisInfoAria(question.label)} onClick={() => setIsHelpOpen(true)}>
+                <i aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      fill="currentColor"
+                      fillRule="evenodd"
+                      d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m0-2a8 8 0 1 0 0-16a8 8 0 0 0 0 16m-1-4h2v2h-2zm0-1.992s2-.008 2 0C13 13.006 16 12 16 10c0-2.21-1.773-4-3.991-4A4 4 0 0 0 8 10h2c0-1.1.9-2 2-2s2 .9 2 2c0 .9-3 2.367-3 4.008"
+                    />
+                  </svg>
+                </i>
+                <span>{t.questionHelpLabel}</span>
+              </button>
+            )}
+          </div>
+        </div>
+        <h2 id={titleId}><GlossaryText text={question.text} terms={question.terms} /></h2>
       </header>
       <div className="answer-grid" role="radiogroup" aria-label={question.text}>
         {question.options.map((option, optionIndex) => {
@@ -102,6 +149,13 @@ export function ArchetypeCard({ question, index, selected, disabled = false, onS
           );
         })}
       </div>
+      {question.help && isHelpOpen && (
+        <InfoSheet titleId={`${titleId}-help`} style={{ '--ac': color } as CSSProperties} onClose={() => setIsHelpOpen(false)}>
+          <p className="e-axis-sheet-label">{question.label}</p>
+          <h3 id={`${titleId}-help`}>{question.text}</h3>
+          <p className="e-axis-sheet-text">{question.help}</p>
+        </InfoSheet>
+      )}
     </article>
   );
 }

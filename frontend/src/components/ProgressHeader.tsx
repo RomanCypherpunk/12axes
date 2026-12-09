@@ -1,35 +1,22 @@
 import { t } from '../i18n';
 
 interface ProgressHeaderProps {
+  /** Posição mostrada ("x" de "x de 36"): perguntas comuns e de arquétipo juntas. */
   current: number;
   total: number;
-  /** Perguntas por eixo, vindo do payload. */
-  questionsPerAxis?: number;
-  /** Numero de eixos: define quantos segmentos a barra tem. */
-  axisCount?: number;
-  /** Perguntas de arquetipo do fim do quiz: ganham um segmento proprio no fim da barra. */
-  extraCount?: number;
-  /** Posicao (1..extraCount) na etapa de arquetipo; ausente durante as perguntas comuns. */
-  extraCurrent?: number;
+  /** Fração do quiz já concluída antes da tela atual (0 a 1): preenche os nós da barra. */
+  before: number;
+  /** Número de nós da barra (um por eixo). */
+  segments: number;
+  /** Na etapa de arquétipo o texto troca de "Pergunta X de N" para "Identificando seu arquétipo". */
+  inArchetype?: boolean;
 }
 
-export function ProgressHeader({ current, total, axisCount, extraCount = 0, extraCurrent }: ProgressHeaderProps) {
-  // Na etapa de arquetipo as perguntas comuns ja estao completas e o segmento
-  // extra avanca; o texto troca de "Pergunta X de 36" para o arquetipo.
-  const inExtra = extraCurrent !== undefined && extraCount > 0;
-  // Porcentagem pelas perguntas ja respondidas sobre o total com as extras:
-  // so chega a 100% quando o arquetipo tambem foi respondido.
-  const grandTotal = total + extraCount;
+export function ProgressHeader({ current, total, before, segments, inArchetype = false }: ProgressHeaderProps) {
+  const percent = Math.round(Math.min(1, Math.max(0, before)) * 100);
 
-  // Um segmento por pergunta quando cabe (ate axisCount); acima disso, um
-  // segmento por bloco de perguntas (240/12 = 20), com preenchimento parcial.
-  const segmentCount = Math.max(1, Math.min(total, axisCount && axisCount > 0 ? axisCount : 12));
-  const perSegment = total / segmentCount;
-  const answered = inExtra ? total + extraCurrent - 1 : Math.max(0, current - 1);
-  const percent = grandTotal === 0 ? 0 : Math.round((answered / grandTotal) * 100);
-
-  const label = inExtra ? t.archetypeHeader : t.progress(current, total);
-  const splitAt = inExtra ? -1 : label.indexOf(' ');
+  const label = inArchetype ? t.archetypeHeader : t.progress(current, total);
+  const splitAt = inArchetype ? -1 : label.indexOf(' ');
 
   return (
     <header className="quiz-progress">
@@ -44,7 +31,7 @@ export function ProgressHeader({ current, total, axisCount, extraCount = 0, extr
             label
           )}
         </span>
-        <span>{inExtra ? t.archetypeStep(extraCurrent, extraCount) : t.progressDone(percent)}</span>
+        <span>{inArchetype ? t.archetypeStep(current, total) : t.progressDone(percent)}</span>
       </div>
       <div
         className="quiz-progress-segs"
@@ -54,14 +41,11 @@ export function ProgressHeader({ current, total, axisCount, extraCount = 0, extr
         aria-valuemax={100}
         aria-valuenow={percent}
       >
-        {Array.from({ length: segmentCount + (extraCount > 0 ? 1 : 0) }, (_, index) => {
-          const isExtra = index === segmentCount;
-          const start = isExtra ? total : index * perSegment;
-          const size = isExtra ? extraCount : perSegment;
-          const end = start + size;
-          const isDone = answered >= end;
-          const isNow = !isDone && answered >= start && answered < end;
-          const fill = isDone ? 100 : isNow ? ((answered - start) / size) * 100 : 0;
+        {Array.from({ length: segments }, (_, index) => {
+          const done = Math.min(1, Math.max(0, before * segments - index));
+          const isDone = done >= 1;
+          const isNow = !isDone && done > 0;
+          const fill = done * 100;
           return (
             <span key={index} className={isDone ? 'done' : isNow ? 'now' : undefined} aria-hidden="true">
               <i style={{ width: `${fill}%` }} />

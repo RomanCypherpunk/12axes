@@ -61,6 +61,7 @@ public class QuizDataService {
     private Map<String, PersonalityProfile> personalityProfiles;
     private Map<String, Book> books;
     private List<ArchetypeQuestion> archetypeQuestions;
+    private java.util.Map<String, ArchetypeQuestion.Option> archetypeOptions;
     private List<Election> elections;
 
     // Textos por locale: profiles/vetores são independentes de idioma e ficam fora do bundle.
@@ -154,7 +155,7 @@ public class QuizDataService {
                         Collectors.toMap(PartyProfile::partyId, Function.identity(), (a, b) -> b, java.util.LinkedHashMap::new),
                         java.util.Collections::unmodifiableMap));
 
-        archetypeQuestions = readJson("data/archetype-questions.json", new TypeReference<>() {});
+        archetypeQuestions = readJson("data/archetype-trees.json", new TypeReference<>() {});
         validateArchetypeQuestions(axes);
 
         LocaleBundle pt = LocaleBundle.of(axes, questions, ideologies, countries, personalities, parties);
@@ -477,8 +478,9 @@ public class QuizDataService {
         LocaleBundle data = bundle(normalizedLang);
         int questionsPerAxis = switch (normalizedVariant) {
             case EXTREME_VARIANT -> 0;
-            case EXTENDED_VARIANT -> 5;
-            default -> 3;
+            case EXTENDED_VARIANT -> 4;
+            // 2 por eixo: as 9 árvores de arquétipo, espalhadas entre as perguntas, completam o quiz curto.
+            default -> 2;
         };
         int questionCount = normalizedVariant.equals(EXTREME_VARIANT)
                 ? data.questions().size()
@@ -503,8 +505,8 @@ public class QuizDataService {
                 data.axes(),
                 data.questions(),
                 answerOptions(normalizedLang),
-                // As perguntas de arquétipo dependem das respostas: vêm de POST /api/archetype-options.
-                List.of()
+                // As árvores de arquétipo (iguais para todos): o front as espalha entre as perguntas.
+                archetypeQuestions.stream().map(question -> question.view(normalizedLang)).toList()
         );
     }
 
@@ -512,26 +514,70 @@ public class QuizDataService {
         return archetypeQuestions;
     }
 
-    /** Espectros das alternativas de arquétipo: as categorias de ideologies.json. */
-    public static final List<String> ARCHETYPE_SPECTRA = List.of("Esquerda Radical", "Esquerda", "Centro",
-            "Direita", "Extrema Direita", "Terceira Posição", "Libertário", "Anarquismo");
+    /** Idiomas com texto em todas as alternativas das árvores de arquétipo. */
+    private static final List<String> ARCHETYPE_LANGS = List.of("pt", "en");
+    private static final int ARCHETYPE_MAX_DEPTH = 3;
 
-    // Cada efeito precisa apontar para um eixo real com valor 0–100: um erro de
-    // digitação no JSON distorceria resultados em silêncio.
+    /** Alternativas finais (as que pontuam), por id. */
+    public java.util.Map<String, ArchetypeQuestion.Option> getArchetypeLeaves() {
+        return archetypeOptions;
+    }
+
+    // Cada efeito precisa apontar para um eixo real com valor 0–100, e cada alternativa precisa ter ou próxima
+    // pergunta ou efeitos (nunca os dois): um erro de digitação no JSON distorceria resultados em silêncio.
     private void validateArchetypeQuestions(List<Axis> axes) {
         java.util.Set<String> axisIds = axes.stream().map(Axis::id).collect(Collectors.toSet());
+        java.util.Map<String, ArchetypeQuestion.Option> all = new java.util.LinkedHashMap<>();
         for (ArchetypeQuestion question : archetypeQuestions) {
-            for (ArchetypeQuestion.Option option : question.options()) {
-                if (!ARCHETYPE_SPECTRA.contains(option.spectrum())) {
-                    throw new IllegalStateException("archetype-questions.json: espectro inválido em "
-                            + question.id() + "/" + option.id() + " -> " + option.spectrum());
+            requireTexts(question.id(), question.label());
+            requireTexts(question.id(), question.text());
+            if (question.help() != null) {
+                requireTexts(question.id() + "/help", question.help());
+            }
+            if (question.glossary() != null) {
+                for (ArchetypeQuestion.GlossaryTerm entry : question.glossary()) {
+                    requireTexts(question.id() + "/glossary", entry.match());
+                    requireTexts(question.id() + "/glossary", entry.term());
+                    requireTexts(question.id() + "/glossary", entry.definition());
                 }
-                option.effects().forEach((axisId, value) -> {
-                    if (!axisIds.contains(axisId) || value == null || value < 0 || value > 100) {
-                        throw new IllegalStateException("archetype-questions.json: efeito inválido em "
-                                + question.id() + "/" + option.id() + " -> " + axisId + "=" + value);
-                    }
-                });
+            }
+            validateArchetypeOptions(question.id(), question.options(), 1, axisIds, all);
+        }
+        archetypeOptions = java.util.Collections.unmodifiableMap(all);
+    }
+
+    private void validateArchetypeOptions(String themeId, List<ArchetypeQuestion.Option> options, int depth,
+                                          java.util.Set<String> axisIds, java.util.Map<String, ArchetypeQuestion.Option> all) {
+        if (depth > ARCHETYPE_MAX_DEPTH || options == null || options.isEmpty()) {
+            throw new IllegalStateException("archetype-trees.json: níveis inválidos em " + themeId);
+        }
+        for (ArchetypeQuestion.Option option : options) {
+            if (all.put(option.id(), option) != null || !option.id().startsWith(themeId + "-")) {
+                throw new IllegalStateException("archetype-trees.json: id inválido ou repetido: " + option.id());
+            }
+            requireTexts(option.id(), option.text());
+            boolean hasEffects = option.effects() != null && !option.effects().isEmpty();
+            if (hasEffects == (option.next() != null)) {
+                throw new IllegalStateException("archetype-trees.json: " + option.id() + " precisa ter next ou effects");
+            }
+            if (option.next() != null) {
+                requireTexts(option.id(), option.next().text());
+                validateArchetypeOptions(themeId, option.next().options(), depth + 1, axisIds, all);
+                continue;
+            }
+            option.effects().forEach((axisId, value) -> {
+                if (!axisIds.contains(axisId) || value == null || value < 0 || value > 100) {
+                    throw new IllegalStateException("archetype-trees.json: efeito inválido em "
+                            + option.id() + " -> " + axisId + "=" + value);
+                }
+            });
+        }
+    }
+
+    private static void requireTexts(String where, java.util.Map<String, String> texts) {
+        for (String lang : ARCHETYPE_LANGS) {
+            if (texts == null || texts.get(lang) == null || texts.get(lang).isBlank()) {
+                throw new IllegalStateException("archetype-trees.json: texto " + lang + " faltando em " + where);
             }
         }
     }

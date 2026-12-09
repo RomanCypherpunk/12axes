@@ -44,7 +44,7 @@ class QuizFlowAutomationTest {
         mockMvc.perform(get("/api/quiz"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.variant").value(QuizDataService.SHORT_VARIANT))
-                .andExpect(jsonPath("$.questionCount").value(36));
+                .andExpect(jsonPath("$.questionCount").value(24));
     }
 
     @ParameterizedTest

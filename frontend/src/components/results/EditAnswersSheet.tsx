@@ -183,6 +183,7 @@ export function EditAnswersSheet({ quiz, axes, axisResults, religion, initial, b
                   ) : (
                     <ArchetypeCard
                       question={item.question}
+                      axes={quiz.axes}
                       index={steps.filter((step) => step.kind === 'archetype').indexOf(item)}
                       selected={choices[id]}
                       disabled={isSaving}

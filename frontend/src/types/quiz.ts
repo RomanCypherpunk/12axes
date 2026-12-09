@@ -71,15 +71,30 @@ export interface QuestionIcon {
   fillRule?: 'evenodd' | 'nonzero';
 }
 
+/** Alternativa de arquétipo. Nas árvores, `next` é a pergunta seguinte (sem ele, é a resposta final). */
+export interface ArchetypeOption {
+  id: string;
+  text: string;
+  icon?: QuestionIcon;
+  wide?: boolean;
+  next?: { text: string; options: ArchetypeOption[] };
+}
+
 export interface ArchetypeQuestion {
   id: string;
+  /** Tema da árvore a que a pergunta pertence (nas perguntas dos níveis seguintes, `id` é o da alternativa escolhida). */
+  theme?: string;
   label: string;
   text: string;
+  /** O que a pergunta está falando (o "Entenda" do cartão); vale para todas as perguntas do tema. */
+  help?: string;
+  /** Termos da pergunta principal com definição (sublinhados no texto, como nas perguntas comuns). */
+  terms?: QuestionTerm[];
   /** Selo do cabeçalho; sem ele, usa o ícone do tema pelo id. */
   icon?: QuestionIcon;
   /** Com icon, a alternativa mostra o ícone no lugar da letra. */
   /** wide: em layout tiles, a alternativa ocupa a linha inteira, em formato de faixa (ex.: "Sem religião"). */
-  options: { id: string; text: string; icon?: QuestionIcon; wide?: boolean }[];
+  options: ArchetypeOption[];
   /** "tiles": alternativas em botões numa grade (3 colunas no desktop, 2 no mobile). Padrão: lista. */
   layout?: 'list' | 'tiles';
 }
