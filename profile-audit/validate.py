@@ -88,6 +88,9 @@ RELIGIONS = {"catholic", "protestant", "orthodox", "sunni", "shia", "judaism", "
 SELECTABLE_RELIGIONS = {"catholic", "protestant", "orthodox", "sunni", "shia", "judaism", "buddhism", "hinduism"}
 RELIGIOUS_THRESHOLD = 35.0
 
+# Valores de "regions" (quiz por regiao). Espelha ReligionFilter.ALLOWED_REGIONS.
+REGIONS = {"latam", "europe", "asia", "global"}
+
 CATALOGS = {
     "personality": ("personality-profiles.json", "personalityId", "personalities.json"),
     "ideology": ("ideology-profiles.json", "ideologyId", "ideologies.json"),
@@ -301,6 +304,21 @@ def main():
 
     # ---------- [CONTEUDO] ----------
     vec = compute_vector(data, qmap)
+
+    # ---------- [REGIAO] ----------
+    # Espelha RegionFilterTest.java: personalidade e partido precisam de ao menos uma regiao;
+    # ideologia pode ser [] (aparece em todos os modos); pais nao tem regions.
+    if entrada is not None and catalog in ("personality", "party", "ideology"):
+        regions = entrada.get("regions")
+        if regions is None:
+            errors.append(f"[REGIAO] {pid} sem campo 'regions' (ideologia usa [] se servir a todas as regioes)")
+        else:
+            invalid = [r for r in regions if r not in REGIONS]
+            if invalid:
+                errors.append(f"[REGIAO] {pid} usa valores invalidos {invalid} — validos: {sorted(REGIONS)}")
+            if catalog != "ideology" and not regions:
+                errors.append(f"[REGIAO] {pid} precisa de ao menos uma regiao (latam, europe, asia ou global)")
+        print(f"[REGIAO] regions={regions}")
 
     # ---------- [RELIGIAO] ----------
     # Espelha ReligionFilterTest.java. O vetor so torna o campo obrigatorio; o

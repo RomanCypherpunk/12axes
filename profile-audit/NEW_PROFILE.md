@@ -29,7 +29,7 @@ reauditoria em `.claude/skills/audit-party/SKILL.md`. Diferenças em relação a
 | Tema | Regra |
 |---|---|
 | Arquivos | `parties.json` (PT), `i18n/en/parties.json` (EN: `id`, `name`, `category`, `description`), `parties-profiles.json` (chave `partyId`), logos em `frontend/public/parties/logos/{id}.png` |
-| Campos | `id`, `name`, `category`, `description`, `logoPath`, `logoSourceName`, `logoSourceUrl`, `logoNote`, `countryId`, `historical`, `period`, `religions` |
+| Campos | `id`, `name`, `category`, `description`, `logoPath`, `logoSourceName`, `logoSourceUrl`, `logoNote`, `countryId`, `historical`, `period`, `religions`, `regions` |
 | `category` | valor fechado em PT: `Partido`, `Movimento`, `Casa dinástica`, `Organização armada`, `Organização internacional` (o EN traduz o rótulo). Bloqueado pelo backend e pelo `validate.py` |
 | `countryId` | **obrigatório**, id de país existente do catálogo, atual ou histórico (o front mostra "Partido Republicano, Estados Unidos"). Organização sem Estado usa o país de maior associação |
 | `id` | kebab-case sem acento; se o nome colide entre países ou eras, o `id` leva o país e/ou a era (`partido-republicano-eua`, `partido-republicano-eua-new-deal`) |
@@ -98,8 +98,8 @@ ainda reflete a posição mais recente da pessoa; se não refletir, atualize `pe
 
 | Catálogo | Campos obrigatórios | Campos condicionais |
 |---|---|---|
-| `ideology` | `id`, `name`, `category`, `description`, `phrase`, `countryId`, `personalityId`, `religions` | `phrase` só existe neste catálogo, ver seção própria |
-| `personality` | `id`, `name`, `role`, `lifespan`, `description`, `imagePath`, `imageSourceName`, `imageSourceUrl`, `imageNote`, `religions` | — |
+| `ideology` | `id`, `name`, `category`, `description`, `phrase`, `countryId`, `personalityId`, `religions`, `regions` | `regions` pode ser `[]` (ver "O campo `regions`"); `phrase` só existe neste catálogo, ver seção própria |
+| `personality` | `id`, `name`, `role`, `lifespan`, `description`, `imagePath`, `imageSourceName`, `imageSourceUrl`, `imageNote`, `religions`, `regions` | `regions` ver "O campo `regions`" |
 | `country` | `id`, `name`, `category`, `description`, `flagPath`, `historical`, `period`, `vector` (sempre `null` no arquivo de metadados), `religions` | `period` só é preenchido (e `historical: true`) se o perfil representa um país num momento histórico específico (ex.: "Alemanha Nazista — Terceiro Reich"); `region: true` (logo depois de `historical`, só no PT) quando é uma região de outro país, no padrão "Texas (Estados Unidos)": ela fica de fora de "países mais próximos por área" |
 
 **Nota sobre `ideology.countryId` / `ideology.personalityId`**: toda ideologia do catálogo aponta
@@ -264,6 +264,26 @@ exercício do poder é o que define a figura, e `teorico` se a obra escrita é o
 
 O teste `PersonalityCategoryTest` falha se qualquer perfil ficar sem `category` ou usar um
 valor fora dos 8.
+
+### O campo `regions` (personalidade, partido e ideologia)
+
+`regions` alimenta o **quiz por região**: a primeira tela do quiz pergunta de onde a pessoa quer ver personalidades e
+partidos, e o resultado só mostra perfis marcados com a região escolhida. Vive **só no JSON PT**, como `category`.
+Valores fechados: `latam` (América Latina e Caribe), `europe` (Europa **com a Rússia**, EUA e Canadá), `asia` (Ásia,
+Oriente Médio e Oceania) e `global` (África, que só aparece no modo "Mundo todo"). A lista aceita mais de um valor.
+
+- **Personalidade**: a região onde nasceu **ou** onde é politicamente relevante. Quem pertence a duas (Rússia e Turquia
+  são `["europe", "asia"]`; Herzl `["europe", "asia"]`) leva as duas, na ordem `latam`, `europe`, `asia`, `global`.
+  Só `["global"]` fica restrito ao modo Mundo todo. **Obrigatório**, nunca `[]`.
+- **Partido**: a região do `countryId` (mesmas regras acima). **Obrigatório**, nunca `[]`.
+- **Ideologia**: `[]` por padrão (aparece em todos os modos). Só marque quando a ideologia é específica de um lugar e
+  não faz sentido fora dele (Nacionalismo Varguista = `["latam"]`, Socialismo Chinês = `["asia"]`, Franquismo =
+  `["europe"]`). Doutrinas universais (Nazismo, Fascismo, Maoísmo, Sionismo, Liberalismo) ficam `[]`.
+- **País**: nunca tem `regions`; os países aparecem sempre todos.
+
+Confira também `docs/arquetipos/regioes.md` (contagem por região e espectro): o objetivo é completar os espectros com
+poucas personalidades em cada região. Os testes
+`RegionFilterTest` (backend) e o `validate.py` ([REGIAO]) bloqueiam campo faltando ou valor inválido.
 
 ### O campo `religions` (os três catálogos)
 
