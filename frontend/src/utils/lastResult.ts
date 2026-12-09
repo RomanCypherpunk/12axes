@@ -6,7 +6,6 @@ import { parseSavedAnswers, type SavedAnswers } from './quizProgress';
 const STORAGE_KEY = '12axes-last-result';
 // v1 guardava só o link e o nome; continua valendo, apenas sem as respostas.
 const VERSION = 2;
-const MAX_AGE_MS = 30 * 24 * 60 * 60 * 1000;
 const MAX_NAME_LENGTH = 120;
 // Só caminhos do próprio site: o que veio do disco nunca vira um link para outro domínio.
 const RESULT_URL = /^\/results\?[A-Za-z0-9_.=&%-]+$/;
@@ -31,7 +30,7 @@ export function parseLastResult(raw: string | null, now = Date.now()): LastResul
     if (!data || typeof data !== 'object' || (data.v !== VERSION && data.v !== 1)) {
       return null;
     }
-    if (typeof data.savedAt !== 'number' || now - data.savedAt > MAX_AGE_MS || data.savedAt > now + 60_000) {
+    if (typeof data.savedAt !== 'number' || data.savedAt > now + 60_000) {
       return null;
     }
     if (typeof data.url !== 'string' || !RESULT_URL.test(data.url)) {

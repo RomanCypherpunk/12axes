@@ -23,9 +23,9 @@ describe('parseLastResult', () => {
     expect(parseLastResult('{oops', NOW)).toBeNull();
   });
 
-  it('drops other versions and results older than 30 days', () => {
+  it('drops other versions and dates in the future, but keeps old results', () => {
     expect(parseLastResult(stored({ v: 3 }), NOW)).toBeNull();
-    expect(parseLastResult(stored({ savedAt: NOW - 31 * 24 * 60 * 60 * 1000 }), NOW)).toBeNull();
+    expect(parseLastResult(stored({ savedAt: NOW - 400 * 24 * 60 * 60 * 1000 }), NOW)).not.toBeNull();
     expect(parseLastResult(stored({ savedAt: NOW + 10 * 60_000 }), NOW)).toBeNull();
   });
 
