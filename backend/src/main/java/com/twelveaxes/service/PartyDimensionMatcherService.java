@@ -78,7 +78,7 @@ public class PartyDimensionMatcherService {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         List<Party> parties = dataService.getParties(QuizDataService.normalizeLang(lang)).stream()
                 .filter(party -> !excludedIds.contains(party.id()))
-                .filter(party -> ReligionFilter.allows(party.religions(), religion))
+                .filter(party -> ReligionFilter.allows(party.religions(), party.regions(), religion))
                 .toList();
         if (parties.isEmpty()) {
             return null;

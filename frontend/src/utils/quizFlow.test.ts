@@ -114,3 +114,18 @@ describe('flowProgress', () => {
     expect(flowProgress(flow, nineSteps, nineThemes, 24, flow.length - 1).total).toBe(24 + 9 + 1);
   });
 });
+
+describe('region step', () => {
+  const withRegion = [step('regiao'), ...nineSteps];
+
+  it('opens the quiz before the first question and does not count toward the total', () => {
+    const flow = buildFlow(24, withRegion, nineThemes);
+    expect(flow[0]).toEqual({ kind: 'step', index: 0 });
+    expect(flow[1]).toEqual({ kind: 'question', index: 0 });
+    const atRegion = flowProgress(flow, withRegion, nineThemes, 24, 0, ADVERTISED_QUESTIONS.short);
+    const atFirst = flowProgress(flow, withRegion, nineThemes, 24, 1, ADVERTISED_QUESTIONS.short);
+    expect(atRegion.current).toBe(1);
+    expect(atFirst.current).toBe(1);
+    expect(flowProgress(flow, withRegion, nineThemes, 24, flow.length - 1, ADVERTISED_QUESTIONS.short).current).toBe(36);
+  });
+});

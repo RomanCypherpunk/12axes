@@ -77,6 +77,10 @@ export interface ArchetypeOption {
   text: string;
   icon?: QuestionIcon;
   wide?: boolean;
+  /** Bandeiras ao lado do texto (arquivos de public/countries/flags), como na pergunta de região. */
+  flags?: string[];
+  /** Selo vermelho acima do texto da alternativa (ex.: "Recomendado"). */
+  badge?: string;
   next?: { text: string; options: ArchetypeOption[] };
 }
 

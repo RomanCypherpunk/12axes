@@ -1,5 +1,6 @@
 import type { ArchetypeQuestion } from '../types/quiz';
 import { RELIGION_STEP_IDS } from './religion';
+import { REGION_STEP_ID } from './region';
 
 // Cada tema do arquétipo é uma árvore de até 3 níveis. As escolhas ficam por pergunta: a do 1º nível usa o id do tema
 // ("economia" → "economia-1"), a do 2º usa o id da alternativa escolhida antes ("economia-1" → "economia-1-2") e assim
@@ -16,7 +17,7 @@ function isCurrentChoice(questionId: string, optionId: string): boolean {
 /** O que vai para o servidor como arquétipo: sem as perguntas de religião e sem as escolhas dos bancos antigos. */
 export function scoredArchetypeChoices(choices: Record<string, string>): Record<string, string> {
   return Object.fromEntries(
-    Object.entries(choices).filter(([questionId, optionId]) => !RELIGION_STEP_IDS.includes(questionId) && isCurrentChoice(questionId, optionId))
+    Object.entries(choices).filter(([questionId, optionId]) => !RELIGION_STEP_IDS.includes(questionId) && questionId !== REGION_STEP_ID && isCurrentChoice(questionId, optionId))
   );
 }
 
@@ -47,7 +48,7 @@ export function themesSteps(themes: ArchetypeQuestion[], choices: Record<string,
 export function keepShownChoices(choices: Record<string, string>, themes: ArchetypeQuestion[]): Record<string, string> {
   const kept: Record<string, string> = {};
   for (const [id, value] of Object.entries(choices)) {
-    if (RELIGION_STEP_IDS.includes(id)) {
+    if (RELIGION_STEP_IDS.includes(id) || id === REGION_STEP_ID) {
       kept[id] = value;
     }
   }

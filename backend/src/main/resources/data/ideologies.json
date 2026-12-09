@@ -8,7 +8,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "lenin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-stalinista",
@@ -19,7 +20,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "stalin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "comunismo-maoista",
@@ -30,7 +32,8 @@
     "vector": null,
     "countryId": "china-maoista",
     "personalityId": "mao-zedong",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "comunismo-trotskista",
@@ -41,7 +44,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "trotsky",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-luxemburguista",
@@ -52,7 +56,8 @@
     "vector": null,
     "countryId": "alemanha",
     "personalityId": "anton-pannekoek",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "comunismo-nacional",
@@ -63,7 +68,8 @@
     "vector": null,
     "countryId": "coreia-do-norte",
     "personalityId": "kim-il-sung",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-juche",
@@ -74,7 +80,10 @@
     "vector": null,
     "countryId": "coreia-do-norte",
     "personalityId": "kim-il-sung",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "socialismo-pol-potista",
@@ -85,7 +94,10 @@
     "vector": null,
     "countryId": "camboja-do-khmer-vermelho-pol-pot",
     "personalityId": "pol-pot",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "socialismo-denguista",
@@ -96,7 +108,10 @@
     "vector": null,
     "countryId": "china",
     "personalityId": "deng-xiaoping",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "socialismo-de-estado",
@@ -107,7 +122,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "ferdinand-lassalle",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "progressismo-autoritario",
@@ -118,7 +134,8 @@
     "vector": null,
     "countryId": "turquia",
     "personalityId": "ataturk",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "ecoautoritarismo",
@@ -129,7 +146,8 @@
     "vector": null,
     "countryId": "china",
     "personalityId": "garrett-hardin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecnocracia-de-esquerda",
@@ -140,7 +158,8 @@
     "vector": null,
     "countryId": "china",
     "personalityId": "otto-neurath",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacional-bolchevismo",
@@ -151,7 +170,8 @@
     "vector": null,
     "countryId": "russia",
     "personalityId": "ernst-niekisch",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-strasserista",
@@ -166,6 +186,9 @@
       "catholic",
       "protestant",
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -177,7 +200,8 @@
     "vector": null,
     "countryId": "italia-fascista-mussolini",
     "personalityId": "mussolini",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacional-socialismo",
@@ -192,7 +216,8 @@
       "catholic",
       "protestant",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "falangismo",
@@ -205,6 +230,9 @@
     "personalityId": "jose-antonio-primo-de-rivera",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -219,7 +247,8 @@
     "religions": [
       "catholic",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "integralismo-brasileiro",
@@ -234,6 +263,9 @@
       "catholic",
       "protestant",
       "orthodox"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -245,7 +277,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "lee-kuan-yew",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "capitalismo-nacional",
@@ -266,7 +299,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "alt-right",
@@ -282,7 +316,8 @@
       "protestant",
       "orthodox",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "alt-lite",
@@ -303,7 +338,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "aceleracionismo-de-direita",
@@ -314,7 +350,8 @@
     "vector": null,
     "countryId": "eua-california",
     "personalityId": "nick-land",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "neoconservadorismo",
@@ -325,7 +362,8 @@
     "vector": null,
     "countryId": "eua-washington-dc",
     "personalityId": "irving-kristol",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "monarquismo-absoluto",
@@ -346,7 +384,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "conservadorismo-autoritario",
@@ -367,7 +406,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "conservadorismo-nacional",
@@ -388,7 +428,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "conservadorismo-paternalista",
@@ -409,7 +450,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "fundamentalismo-religioso",
@@ -431,7 +473,8 @@
       "hinduism",
       "other",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "nacionalismo-etnico",
@@ -452,7 +495,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "nacionalismo-cultural",
@@ -463,7 +507,8 @@
     "vector": null,
     "countryId": "israel",
     "personalityId": "ahad-haam",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "neorreacionarismo",
@@ -474,7 +519,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "curtis-yarvin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "cameralismo",
@@ -485,7 +531,8 @@
     "vector": null,
     "countryId": "prussia",
     "personalityId": "frederico-ii-da-prussia",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "corporativismo",
@@ -506,7 +553,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "reacionarismo",
@@ -527,7 +575,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "quarta-teoria-politica",
@@ -542,7 +591,8 @@
       "orthodox",
       "sunni",
       "shia"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "democracia-nacional",
@@ -553,7 +603,8 @@
     "vector": null,
     "countryId": "polonia",
     "personalityId": "roman-dmowski",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "bioconservadorismo",
@@ -564,7 +615,8 @@
     "vector": null,
     "countryId": "japao",
     "personalityId": "leon-kass",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecnocracia-de-direita",
@@ -575,7 +627,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "lee-kuan-yew",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "democracia-crista",
@@ -591,7 +644,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "conservadorismo-cristao",
@@ -607,7 +661,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "republicanismo",
@@ -618,7 +673,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "cicero",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "monarquismo-constitucional",
@@ -629,7 +685,8 @@
     "vector": null,
     "countryId": "reino-unido",
     "personalityId": "montesquieu",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "neoliberalismo",
@@ -640,7 +697,8 @@
     "vector": null,
     "countryId": "eua-nova-york",
     "personalityId": "milton-friedman",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "ordoliberalismo",
@@ -651,7 +709,8 @@
     "vector": null,
     "countryId": "alemanha",
     "personalityId": "ludwig-erhard",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "distributismo",
@@ -667,7 +726,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "tecnocracia",
@@ -678,7 +738,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "henri-de-saint-simon",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "comunitarismo",
@@ -689,7 +750,8 @@
     "vector": null,
     "countryId": "japao",
     "personalityId": "michael-sandel",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo",
@@ -700,7 +762,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "john-stuart-mill",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-classico",
@@ -711,7 +774,8 @@
     "vector": null,
     "countryId": "reino-unido",
     "personalityId": "john-locke",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "libertarianismo",
@@ -722,7 +786,8 @@
     "vector": null,
     "countryId": "eua-new-hampshire",
     "personalityId": "robert-nozick",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-verde",
@@ -733,7 +798,8 @@
     "vector": null,
     "countryId": "alemanha",
     "personalityId": "al-gore",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-social",
@@ -744,7 +810,8 @@
     "vector": null,
     "countryId": "reino-unido",
     "personalityId": "beveridge",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-conservador",
@@ -765,7 +832,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "geolibertarianismo",
@@ -776,7 +844,8 @@
     "vector": null,
     "countryId": "hong-kong",
     "personalityId": "henry-george",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-de-estado",
@@ -787,7 +856,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "john-rawls",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "ambientalismo",
@@ -798,7 +868,8 @@
     "vector": null,
     "countryId": "costa-rica",
     "personalityId": "aldo-leopold",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "conservadorismo",
@@ -819,7 +890,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "progressismo",
@@ -830,7 +902,8 @@
     "vector": null,
     "countryId": "suecia",
     "personalityId": "theodore-roosevelt",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacionalismo",
@@ -841,7 +914,8 @@
     "vector": null,
     "countryId": "brasil-era-vargas",
     "personalityId": "getulio-vargas",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacionalismo-civico",
@@ -852,7 +926,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "ernest-renan",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "indigenismo",
@@ -863,7 +938,8 @@
     "vector": null,
     "countryId": "bolivia",
     "personalityId": "evo-morales",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "conservadorismo-socialista",
@@ -884,7 +960,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "anarquismo",
@@ -895,7 +972,8 @@
     "vector": null,
     "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "bakunin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarcocomunismo",
@@ -906,7 +984,8 @@
     "vector": null,
     "countryId": "ucrania-territorio-livre",
     "personalityId": "kropotkin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarcossindicalismo",
@@ -917,7 +996,8 @@
     "vector": null,
     "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "durruti",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "sindicalismo",
@@ -928,7 +1008,8 @@
     "vector": null,
     "countryId": "italia-fascista-mussolini",
     "personalityId": "sorel",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-libertario",
@@ -939,7 +1020,8 @@
     "vector": null,
     "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "chomsky",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-de-mercado",
@@ -950,7 +1032,8 @@
     "vector": null,
     "countryId": "iugoslavia-socialista",
     "personalityId": "oskar-lange",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "mutualismo",
@@ -961,7 +1044,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "proudhon",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "minarco-mutualismo",
@@ -972,7 +1056,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "proudhon",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "comunalismo",
@@ -983,7 +1068,8 @@
     "vector": null,
     "countryId": "rojava",
     "personalityId": "bookchin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-cristao",
@@ -999,7 +1085,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "trabalhismo-cristao",
@@ -1015,7 +1102,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "social-democracia-crista",
@@ -1031,7 +1119,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "social-democracia",
@@ -1042,7 +1131,8 @@
     "vector": null,
     "countryId": "suecia",
     "personalityId": "olof-palme",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo",
@@ -1053,7 +1143,8 @@
     "vector": null,
     "countryId": "suecia",
     "personalityId": "karl-marx",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-liberal",
@@ -1064,7 +1155,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "rosselli",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "libertarianismo-social",
@@ -1075,7 +1167,8 @@
     "vector": null,
     "countryId": "suecia",
     "personalityId": "orwell",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "ecossocialismo",
@@ -1086,7 +1179,8 @@
     "vector": null,
     "countryId": "bolivia",
     "personalityId": "andre-gorz",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "ecologia-profunda",
@@ -1097,7 +1191,8 @@
     "vector": null,
     "countryId": "costa-rica",
     "personalityId": "arne-naess",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarquismo-agrario",
@@ -1108,7 +1203,8 @@
     "vector": null,
     "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "zapata",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarquismo-verde",
@@ -1119,7 +1215,8 @@
     "vector": null,
     "countryId": "rojava",
     "personalityId": "bookchin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarco-progressismo",
@@ -1130,7 +1227,8 @@
     "vector": null,
     "countryId": "rojava",
     "personalityId": "emile-armand",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarcopacifismo",
@@ -1141,7 +1239,8 @@
     "vector": null,
     "countryId": "costa-rica",
     "personalityId": "tolstoy",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarquismo-cristao",
@@ -1157,7 +1256,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "anarco-naturalismo",
@@ -1168,7 +1268,8 @@
     "vector": null,
     "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "thoreau",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "geoanarquismo",
@@ -1179,7 +1280,8 @@
     "vector": null,
     "countryId": "hong-kong",
     "personalityId": "benjamin-tucker",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarcocapitalismo",
@@ -1190,7 +1292,8 @@
     "vector": null,
     "countryId": "islandia-medieval",
     "personalityId": "rothbard",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "minarquismo",
@@ -1201,7 +1304,8 @@
     "vector": null,
     "countryId": "eua-new-hampshire",
     "personalityId": "bastiat",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "paleolibertarianismo",
@@ -1222,7 +1326,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "libertarianismo-hoppeano",
@@ -1233,7 +1338,8 @@
     "vector": null,
     "countryId": "liechtenstein",
     "personalityId": "hoppe",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "capitalismo",
@@ -1244,7 +1350,8 @@
     "vector": null,
     "countryId": "eua-texas",
     "personalityId": "adam-smith",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "objetivismo",
@@ -1255,7 +1362,8 @@
     "vector": null,
     "countryId": "eua-nova-york",
     "personalityId": "leonard-peikoff",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "ecocapitalismo",
@@ -1266,7 +1374,8 @@
     "vector": null,
     "countryId": "eua-california",
     "personalityId": "elon-musk",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "ecoconservadorismo",
@@ -1287,7 +1396,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "econacionalismo",
@@ -1298,7 +1408,8 @@
     "vector": null,
     "countryId": "eua-texas",
     "personalityId": "friedrich-list",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "criptoanarquismo",
@@ -1309,7 +1420,8 @@
     "vector": null,
     "countryId": "suica",
     "personalityId": "phil-zimmermann",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "libertarianismo-bleeding-heart",
@@ -1320,7 +1432,8 @@
     "vector": null,
     "countryId": "eua-new-hampshire",
     "personalityId": "hayek",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "libertarianismo-nacional",
@@ -1341,7 +1454,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "monarquismo-libertario",
@@ -1352,7 +1466,8 @@
     "vector": null,
     "countryId": "liechtenstein",
     "personalityId": "hoppe",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "monarquismo-federalista",
@@ -1373,7 +1488,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "conservadorismo-libertario",
@@ -1394,7 +1510,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "feminismo-libertario",
@@ -1405,7 +1522,8 @@
     "vector": null,
     "countryId": "eua-california",
     "personalityId": "ezra-heywood",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarcoconservadorismo",
@@ -1426,7 +1544,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "anarcodistributismo",
@@ -1442,7 +1561,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "centrismo",
@@ -1453,7 +1573,8 @@
     "vector": null,
     "countryId": "suica",
     "personalityId": "macron",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "trabalhismo",
@@ -1464,7 +1585,8 @@
     "vector": null,
     "countryId": "brasil",
     "personalityId": "leonel-brizola",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "positivismo",
@@ -1475,7 +1597,8 @@
     "vector": null,
     "countryId": "brasil-era-vargas",
     "personalityId": "comte",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "conservadorismo-secular",
@@ -1486,7 +1609,8 @@
     "vector": null,
     "countryId": "tchequia",
     "personalityId": "masaryk",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "progressismo-cristao",
@@ -1502,7 +1626,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "autoritarismo-modernizador",
@@ -1513,7 +1638,8 @@
     "vector": null,
     "countryId": "coreia-do-sul",
     "personalityId": "park-chung-hee",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "desenvolvimentismo-de-estado",
@@ -1524,7 +1650,8 @@
     "vector": null,
     "countryId": "coreia-do-sul",
     "personalityId": "park-chung-hee",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "atlantismo",
@@ -1535,7 +1662,8 @@
     "vector": null,
     "countryId": "eua-washington-dc",
     "personalityId": "winston-churchill",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecno-monarquismo",
@@ -1546,7 +1674,8 @@
     "vector": null,
     "countryId": "emirados-arabes-unidos",
     "personalityId": "peter-thiel",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "progressismo-de-direita",
@@ -1557,7 +1686,8 @@
     "vector": null,
     "countryId": "eua-california",
     "personalityId": "elon-musk",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecno-socialismo",
@@ -1568,7 +1698,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "lenin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecno-fascismo",
@@ -1579,7 +1710,8 @@
     "vector": null,
     "countryId": "china",
     "personalityId": "marinetti",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-autoritario",
@@ -1590,7 +1722,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "lee-kuan-yew",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacionalismo-progressista",
@@ -1601,7 +1734,8 @@
     "vector": null,
     "countryId": "brasil",
     "personalityId": "bresser-pereira",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "ecofascismo",
@@ -1612,7 +1746,8 @@
     "vector": null,
     "countryId": "imperio-alemao",
     "personalityId": "martin-heidegger",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "comunismo-agrario",
@@ -1623,7 +1758,8 @@
     "vector": null,
     "countryId": "camboja-do-khmer-vermelho-pol-pot",
     "personalityId": "pol-pot",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-bolivariano",
@@ -1634,7 +1770,10 @@
     "vector": null,
     "countryId": "venezuela",
     "personalityId": "hugo-chavez",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "nacional-desenvolvimentismo",
@@ -1645,7 +1784,8 @@
     "vector": null,
     "countryId": "brasil-era-vargas",
     "personalityId": "eneas-carneiro",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "populismo-libertario",
@@ -1656,7 +1796,8 @@
     "vector": null,
     "countryId": "argentina",
     "personalityId": "javier-milei",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "teocratismo-cristao",
@@ -1672,7 +1813,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "socialismo-titoista",
@@ -1683,7 +1825,10 @@
     "vector": null,
     "countryId": "iugoslavia-socialista",
     "personalityId": "tito",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "socialismo-anticolonial",
@@ -1694,7 +1839,8 @@
     "vector": null,
     "countryId": "egito-de-nasser",
     "personalityId": "frantz-fanon",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecno-comunismo",
@@ -1705,7 +1851,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "karl-marx",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecno-anarquismo",
@@ -1716,7 +1863,8 @@
     "vector": null,
     "countryId": "rojava",
     "personalityId": "bookchin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "aceleracionismo-cristao",
@@ -1732,7 +1880,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "populismo-de-direita",
@@ -1753,7 +1902,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "populismo-de-esquerda",
@@ -1764,7 +1914,8 @@
     "vector": null,
     "countryId": "bolivia",
     "personalityId": "evo-morales",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "centrismo-social",
@@ -1775,7 +1926,8 @@
     "vector": null,
     "countryId": "costa-rica",
     "personalityId": "barack-obama",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "centrismo-liberal",
@@ -1786,7 +1938,8 @@
     "vector": null,
     "countryId": "chile",
     "personalityId": "fernando-henrique-cardoso",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "centrismo-ambientalista",
@@ -1797,7 +1950,8 @@
     "vector": null,
     "countryId": "nova-zelandia",
     "personalityId": "al-gore",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "centrismo-conservador",
@@ -1808,7 +1962,8 @@
     "vector": null,
     "countryId": "austria",
     "personalityId": "benjamin-disraeli",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacional-liberalismo",
@@ -1828,7 +1983,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "arqueofuturismo",
@@ -1840,7 +1996,8 @@
     "personalityId": "guillaume-faye",
     "religions": [
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "pragmatismo",
@@ -1851,7 +2008,8 @@
     "vector": null,
     "countryId": "brasil",
     "personalityId": "fernando-henrique-cardoso",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "pragmatismo-de-direita",
@@ -1862,7 +2020,8 @@
     "vector": null,
     "countryId": "eua-washington-dc",
     "personalityId": "michel-temer",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "pragmatismo-de-esquerda",
@@ -1873,7 +2032,8 @@
     "vector": null,
     "countryId": "uruguai",
     "personalityId": "jose-mujica",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "imperialismo",
@@ -1894,7 +2054,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "liberalismo-progressista",
@@ -1905,7 +2066,8 @@
     "vector": null,
     "countryId": "suecia",
     "personalityId": "justin-trudeau",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "militarismo",
@@ -1926,7 +2088,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "federalismo",
@@ -1937,7 +2100,8 @@
     "vector": null,
     "countryId": "suica",
     "personalityId": "james-madison",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "aceleracionismo-de-esquerda",
@@ -1948,7 +2112,8 @@
     "vector": null,
     "countryId": "eua-california",
     "personalityId": "srnicek",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "conservadorismo-americano",
@@ -1964,6 +2129,9 @@
       "protestant",
       "orthodox",
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -1975,7 +2143,8 @@
     "vector": null,
     "countryId": "coreia-do-sul",
     "personalityId": "konrad-adenauer",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "pacifismo-militar",
@@ -1986,7 +2155,8 @@
     "vector": null,
     "countryId": "finlandia",
     "personalityId": "tito",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "teocracia-progressista",
@@ -2007,7 +2177,8 @@
       "buddhism",
       "hinduism",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "ateismo-tradicionalista",
@@ -2018,7 +2189,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "nietzsche",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "mercantilismo",
@@ -2029,7 +2201,8 @@
     "vector": null,
     "countryId": "estados-unidos",
     "personalityId": "alexander-hamilton",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "imperialismo-pluralista",
@@ -2050,7 +2223,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "imperialismo-federalista",
@@ -2071,7 +2245,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "aristotelismo",
@@ -2084,7 +2259,8 @@
     "personalityId": "aristoteles",
     "religions": [
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "monarquismo-financeiro",
@@ -2095,7 +2271,8 @@
     "vector": null,
     "countryId": "monaco",
     "personalityId": "curtis-yarvin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-aristocratico",
@@ -2106,7 +2283,8 @@
     "vector": null,
     "countryId": "reino-unido",
     "personalityId": "benjamin-constant",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "autoritarismo-libertario",
@@ -2117,7 +2295,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "h-l-mencken",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-jacobino",
@@ -2128,7 +2307,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "nicolas-de-condorcet",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "militarismo-libertario",
@@ -2139,7 +2319,8 @@
     "vector": null,
     "countryId": "estados-unidos",
     "personalityId": "goldwater",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "zapatismo",
@@ -2150,7 +2331,10 @@
     "vector": null,
     "countryId": "chiapas",
     "personalityId": "zapata",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "sindicalismo-revolucionario",
@@ -2161,7 +2345,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "sorel",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "confucionismo",
@@ -2174,7 +2359,8 @@
     "personalityId": "confucio",
     "religions": [
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "socialismo-lassalliano",
@@ -2185,7 +2371,8 @@
     "vector": null,
     "countryId": "alemanha",
     "personalityId": "ferdinand-lassalle",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberal-desenvolvimentismo",
@@ -2196,7 +2383,8 @@
     "vector": null,
     "countryId": "taiwan",
     "personalityId": "lee-teng-hui",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "aristocratismo",
@@ -2207,7 +2395,8 @@
     "vector": null,
     "countryId": "republica-de-veneza",
     "personalityId": "platao",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "aristocratismo-nietzschiano",
@@ -2218,7 +2407,8 @@
     "vector": null,
     "countryId": "alemanha",
     "personalityId": "nietzsche",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "catolicismo",
@@ -2232,7 +2422,8 @@
     "religions": [
       "catholic",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "monarquismo-moderador",
@@ -2246,6 +2437,9 @@
     "religions": [
       "catholic",
       "other"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -2257,7 +2451,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "proudhon",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "republicanismo-kantiano",
@@ -2268,7 +2463,8 @@
     "vector": null,
     "countryId": "alemanha",
     "personalityId": "immanuel-kant",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socratismo",
@@ -2279,7 +2475,8 @@
     "vector": null,
     "countryId": "republica-de-veneza",
     "personalityId": "socrates",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-marxista",
@@ -2290,7 +2487,8 @@
     "vector": null,
     "countryId": "alemanha",
     "personalityId": "karl-marx",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "platonismo",
@@ -2303,7 +2501,8 @@
     "personalityId": "platao",
     "religions": [
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "democracia-ateniense",
@@ -2316,7 +2515,8 @@
     "personalityId": "socrates",
     "religions": [
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "social-democracia-nordica",
@@ -2327,7 +2527,10 @@
     "vector": null,
     "countryId": "suecia",
     "personalityId": "olof-palme",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "comunismo",
@@ -2338,7 +2541,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "karl-marx",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecnocracia-liberal",
@@ -2349,7 +2553,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "lee-kuan-yew",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "trabalhismo-de-direita",
@@ -2363,6 +2568,9 @@
     "religions": [
       "catholic",
       "other"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -2374,7 +2582,8 @@
     "vector": null,
     "countryId": "coreia-do-norte",
     "personalityId": "kim-il-sung",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "estoicismo",
@@ -2387,7 +2596,8 @@
     "personalityId": "marco-aurelio",
     "religions": [
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "agrarianismo",
@@ -2398,7 +2608,8 @@
     "vector": null,
     "countryId": "estados-unidos",
     "personalityId": "thomas-jefferson",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-utopico",
@@ -2409,7 +2620,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "henri-de-saint-simon",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecno-comercialismo",
@@ -2420,7 +2632,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "peter-thiel",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "neotomismo",
@@ -2434,7 +2647,8 @@
     "religions": [
       "catholic",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "eurasianismo",
@@ -2450,6 +2664,10 @@
       "sunni",
       "shia",
       "buddhism"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -2461,7 +2679,8 @@
     "vector": null,
     "countryId": "chile-de-allende",
     "personalityId": "bernie-sanders",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "terceira-via",
@@ -2472,7 +2691,8 @@
     "vector": null,
     "countryId": "reino-unido",
     "personalityId": "bill-clinton",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "paleoconservadorismo",
@@ -2487,7 +2707,8 @@
       "catholic",
       "protestant",
       "orthodox"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "bonapartismo",
@@ -2497,7 +2718,8 @@
     "phrase": "Quero uma nação mobilizada por um líder plebiscitário acima dos partidos, modernizando o Estado e dirigindo setores estratégicos com autoridade.",
     "countryId": "imperio-napoleonico",
     "personalityId": "napoleao-bonaparte",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "quilombismo",
@@ -2510,6 +2732,9 @@
     "personalityId": "zumbi-dos-palmares",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -2531,7 +2756,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "ambientalismo-malthusiano",
@@ -2542,7 +2768,8 @@
     "vector": null,
     "countryId": "estados-unidos",
     "personalityId": "garrett-hardin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "conservadorismo-reaganista",
@@ -2558,6 +2785,9 @@
       "protestant",
       "judaism",
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2569,7 +2799,8 @@
     "vector": null,
     "countryId": "suica",
     "personalityId": "macron",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "budismo-politico",
@@ -2583,7 +2814,8 @@
     "religions": [
       "buddhism",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "anarquismo-egoista",
@@ -2594,7 +2826,8 @@
     "vector": null,
     "countryId": "eua-massachusetts",
     "personalityId": "max-stirner",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "social-desenvolvimentismo",
@@ -2605,7 +2838,10 @@
     "vector": null,
     "countryId": "brasil",
     "personalityId": "lula-da-silva",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "liberalismo-new-deal",
@@ -2626,6 +2862,9 @@
       "buddhism",
       "hinduism",
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2637,7 +2876,8 @@
     "vector": null,
     "countryId": "reino-unido",
     "personalityId": "keynes",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "social-democracia-brasileira",
@@ -2648,7 +2888,10 @@
     "vector": null,
     "countryId": "brasil",
     "personalityId": "mario-covas",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "nacionalismo-varguista",
@@ -2663,6 +2906,9 @@
       "catholic",
       "protestant",
       "other"
+    ],
+    "regions": [
+      "latam"
     ]
   },
   {
@@ -2674,7 +2920,10 @@
     "vector": null,
     "countryId": "cuba",
     "personalityId": "fidel-castro",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "socialismo-africano",
@@ -2685,7 +2934,10 @@
     "vector": null,
     "countryId": "burkina-faso-de-sankara",
     "personalityId": "thomas-sankara",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   },
   {
     "id": "anarquismo-kropotkiniano",
@@ -2696,7 +2948,8 @@
     "vector": null,
     "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "kropotkin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "conservadorismo-confederado",
@@ -2709,6 +2962,9 @@
     "personalityId": "john-c-calhoun",
     "religions": [
       "protestant"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -2720,7 +2976,8 @@
     "vector": null,
     "countryId": "burkina-faso-de-sankara",
     "personalityId": "julius-nyerere",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "futurismo",
@@ -2731,7 +2988,8 @@
     "vector": null,
     "countryId": "italia-fascista-mussolini",
     "personalityId": "marinetti",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "cesarismo",
@@ -2744,7 +3002,8 @@
     "personalityId": "julio-cesar",
     "religions": [
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "capitalismo-industrial",
@@ -2755,7 +3014,8 @@
     "vector": null,
     "countryId": "estados-unidos",
     "personalityId": "henry-ford",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "neoliberalismo-autoritario",
@@ -2776,7 +3036,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "catolicismo-universalista",
@@ -2790,7 +3051,8 @@
     "religions": [
       "catholic",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "republicanismo-confederal",
@@ -2805,7 +3067,8 @@
       "catholic",
       "protestant",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "anarcoprimitivismo",
@@ -2816,7 +3079,8 @@
     "vector": null,
     "countryId": "chiapas",
     "personalityId": "ted-kaczynski",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-federalista",
@@ -2827,7 +3091,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "lenin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-patriotico",
@@ -2838,7 +3103,8 @@
     "vector": null,
     "countryId": "bielorrussia",
     "personalityId": "stalin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-vietnamita",
@@ -2849,7 +3115,10 @@
     "vector": null,
     "countryId": "vietna",
     "personalityId": "ho-chi-minh",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "socialismo-baathista",
@@ -2864,6 +3133,9 @@
       "sunni",
       "shia",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -2879,7 +3151,8 @@
       "sunni",
       "shia",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "democracia-islamica",
@@ -2894,7 +3167,8 @@
       "sunni",
       "shia",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "socialismo-islamico",
@@ -2909,7 +3183,8 @@
       "sunni",
       "shia",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "pan-islamismo",
@@ -2924,7 +3199,8 @@
       "sunni",
       "shia",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "nacionalismo-kemalista",
@@ -2935,7 +3211,11 @@
     "vector": null,
     "countryId": "turquia-de-ataturk",
     "personalityId": "ataturk",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   },
   {
     "id": "liberalismo-islamico",
@@ -2950,7 +3230,8 @@
       "sunni",
       "shia",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "nacionalismo-budista",
@@ -2964,7 +3245,8 @@
     "religions": [
       "buddhism",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "sionismo",
@@ -2978,7 +3260,8 @@
     "religions": [
       "judaism",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "sionismo-trabalhista",
@@ -2992,6 +3275,9 @@
     "religions": [
       "judaism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3008,7 +3294,8 @@
       "protestant",
       "orthodox",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "tradicionalismo-carlista",
@@ -3021,6 +3308,9 @@
     "personalityId": "carlos-v",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3036,7 +3326,8 @@
       "catholic",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "teocratismo-islamico",
@@ -3051,7 +3342,8 @@
       "sunni",
       "shia",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "socialismo-blanquista",
@@ -3062,7 +3354,8 @@
     "vector": null,
     "countryId": "comuna-de-paris",
     "personalityId": "auguste-blanqui",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-budista",
@@ -3076,7 +3369,8 @@
     "religions": [
       "buddhism",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "teocracia-budista",
@@ -3090,7 +3384,8 @@
     "religions": [
       "buddhism",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "monarquismo-iluminista",
@@ -3101,7 +3396,8 @@
     "vector": null,
     "countryId": "prussia",
     "personalityId": "frederico-ii-da-prussia",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "teocracia-judaica",
@@ -3115,7 +3411,8 @@
     "religions": [
       "judaism",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "municipalismo",
@@ -3126,7 +3423,8 @@
     "vector": null,
     "countryId": "suica-zug",
     "personalityId": "hoppe",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "comunismo-de-conselhos",
@@ -3137,7 +3435,8 @@
     "vector": null,
     "countryId": "comuna-de-paris",
     "personalityId": "anton-pannekoek",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "confederalismo-democratico",
@@ -3148,7 +3447,8 @@
     "vector": null,
     "countryId": "rojava",
     "personalityId": "ocalan",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tradicionalismo",
@@ -3161,7 +3461,8 @@
     "personalityId": "julius-evola",
     "religions": [
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "aceleracionismo-efetivo",
@@ -3172,7 +3473,8 @@
     "vector": null,
     "countryId": "eua-california",
     "personalityId": "ray-kurzweil",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "democracia-direta",
@@ -3183,7 +3485,8 @@
     "vector": null,
     "countryId": "suica",
     "personalityId": "thomas-jefferson",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "iluminismo-sombrio",
@@ -3194,7 +3497,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "nick-land",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "neocameralismo",
@@ -3205,7 +3509,8 @@
     "vector": null,
     "countryId": "singapura",
     "personalityId": "lee-kuan-yew",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tridemismo",
@@ -3216,7 +3521,10 @@
     "vector": null,
     "countryId": "taiwan",
     "personalityId": "sun-yat-sen",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "posmodernismo",
@@ -3227,7 +3535,8 @@
     "vector": null,
     "countryId": "franca",
     "personalityId": "foucault",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-chines",
@@ -3238,7 +3547,10 @@
     "vector": null,
     "countryId": "china",
     "personalityId": "xi-jinping",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "nacionalismo-de-esquerda",
@@ -3249,7 +3561,8 @@
     "vector": null,
     "countryId": "brasil-era-vargas",
     "personalityId": "bresser-pereira",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacionalismo-de-direita",
@@ -3270,7 +3583,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "republicanismo-maquiavelico",
@@ -3281,7 +3595,8 @@
     "vector": null,
     "countryId": "florenca-renascentista",
     "personalityId": "maquiavel",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "eurocomunismo",
@@ -3292,7 +3607,10 @@
     "vector": null,
     "countryId": "italia",
     "personalityId": "enrico-berlinguer",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "internacionalismo",
@@ -3303,7 +3621,8 @@
     "vector": null,
     "countryId": "suica",
     "personalityId": "george-soros",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "socialismo-internacionalista",
@@ -3314,7 +3633,8 @@
     "vector": null,
     "countryId": "uniao-sovietica-urss",
     "personalityId": "trotsky",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "democracia-internacionalista",
@@ -3325,7 +3645,8 @@
     "vector": null,
     "countryId": "uniao-europeia",
     "personalityId": "albert-camus",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "georgismo",
@@ -3336,7 +3657,8 @@
     "vector": null,
     "countryId": "hong-kong",
     "personalityId": "henry-george",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "geossocialismo",
@@ -3347,7 +3669,8 @@
     "vector": null,
     "countryId": "dinamarca",
     "personalityId": "thomas-paine",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "distributismo-georgista",
@@ -3362,7 +3685,8 @@
       "catholic",
       "protestant",
       "orthodox"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "malthusianismo",
@@ -3375,7 +3699,8 @@
     "personalityId": "thomas-malthus",
     "religions": [
       "protestant"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "neomalthusianismo",
@@ -3389,7 +3714,8 @@
     "religions": [
       "protestant",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "anarco-monarquismo",
@@ -3400,7 +3726,8 @@
     "vector": null,
     "countryId": "liechtenstein",
     "personalityId": "hoppe",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "tecnoprogressismo",
@@ -3411,7 +3738,8 @@
     "vector": null,
     "countryId": "suecia",
     "personalityId": "nicolas-de-condorcet",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "federalismo-rioplatense",
@@ -3422,7 +3750,10 @@
     "vector": null,
     "countryId": "uruguai",
     "personalityId": "jose-gervasio-artigas",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "vitalismo",
@@ -3433,7 +3764,8 @@
     "vector": null,
     "countryId": "esparta",
     "personalityId": "nietzsche",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "fascismo-britanico",
@@ -3447,6 +3779,9 @@
       "catholic",
       "protestant",
       "other"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3458,7 +3793,8 @@
     "vector": null,
     "countryId": "liga-hanseatica",
     "personalityId": "nick-land",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "liberalismo-pragmatico",
@@ -3469,7 +3805,8 @@
     "vector": null,
     "countryId": "estados-unidos",
     "personalityId": "bill-clinton",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "conservadorismo-pragmatico",
@@ -3490,7 +3827,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "colonialismo",
@@ -3505,7 +3843,8 @@
       "catholic",
       "protestant",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "desenvolvimentismo",
@@ -3515,7 +3854,8 @@
     "phrase": "Quero industrializar a nação por planos e obras públicas, aliando Estado, capital nacional e estrangeiro, com a indústria nascente protegida.",
     "countryId": "brasil-de-juscelino-kubitschek",
     "personalityId": "juscelino-kubitschek",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "social-democracia-conservadora",
@@ -3525,7 +3865,8 @@
     "phrase": "Quero uma nação coesa, de família, trabalho e fronteiras firmes, com democracia parlamentar, sindicatos fortes e bem-estar universal numa economia mista.",
     "countryId": "franca",
     "personalityId": "jacques-chirac",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "austrofascismo",
@@ -3537,6 +3878,9 @@
     "personalityId": "engelbert-dollfuss",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3547,7 +3891,8 @@
     "phrase": "Quero uma sociedade guiada pela razão, ciência e tolerância, com direitos naturais, poderes separados e a lei acima do trono e do altar.",
     "countryId": "franca",
     "personalityId": "voltaire",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "neoliberalismo-conservador",
@@ -3567,7 +3912,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "nacionalismo-gaullista",
@@ -3577,7 +3923,10 @@
     "phrase": "Quero uma nação grande e independente dos blocos, com presidente forte consultando o povo por plebiscito, força nuclear própria e economia dirigida pelo Estado.",
     "countryId": "franca-de-gaulle",
     "personalityId": "charles-de-gaulle",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "legionarismo",
@@ -3590,6 +3939,9 @@
     "religions": [
       "orthodox",
       "only"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3600,7 +3952,10 @@
     "phrase": "Quero uma nação mestiça e soberana, unida contra regionalismos, dona de seus recursos naturais, com indústria nacional protegida e sem alinhamento automático.",
     "countryId": "brasil",
     "personalityId": "aldo-rebelo",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "socialismo-brasileiro",
@@ -3610,7 +3965,10 @@
     "phrase": "Quero uma economia planejada a serviço do povo trabalhador, com setores estratégicos em mãos públicas, reforma agrária, bem-estar universal e tributação dos mais ricos.",
     "countryId": "brasil",
     "personalityId": "carlos-marighella",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "nacionalismo-messianico",
@@ -3630,7 +3988,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "capitalismo-dinastico",
@@ -3650,7 +4009,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "liberalismo-civico",
@@ -3660,7 +4020,8 @@
     "phrase": "Quero democracia liberal, mercado livre e Estado laico, com valores cívicos comuns assimilados por todos e cidadania acima de etnia e religião.",
     "countryId": "estonia",
     "personalityId": "pim-fortuyn",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "conservadorismo-tecnocratico",
@@ -3680,7 +4041,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "dirigismo",
@@ -3690,7 +4052,8 @@
     "phrase": "Quero um Estado que oriente o mercado com planos, grandes projetos e campeões nacionais, protegendo a indústria com uma elite técnica.",
     "countryId": "franca",
     "personalityId": "friedrich-list",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "neofascismo",
@@ -3705,7 +4068,8 @@
       "protestant",
       "orthodox",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "neonazismo",
@@ -3720,7 +4084,8 @@
       "protestant",
       "orthodox",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "tecno-neoliberalismo",
@@ -3730,7 +4095,8 @@
     "phrase": "Quero um governo de especialistas, com mercado livre, fronteiras abertas e comércio global, numa economia movida por software e plataformas.",
     "countryId": "eua-california",
     "personalityId": "ray-kurzweil",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacional-distributismo",
@@ -3744,7 +4110,8 @@
       "catholic",
       "protestant",
       "orthodox"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "social-distributismo",
@@ -3758,7 +4125,8 @@
       "catholic",
       "protestant",
       "orthodox"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "monarco-distributismo",
@@ -3773,7 +4141,8 @@
       "protestant",
       "orthodox",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "comunismo-tan-malakista",
@@ -3783,7 +4152,10 @@
     "phrase": "Quero uma república de operários e camponeses 100% independente do imperialismo e de Moscou, com materialismo contra a superstição e aliança com o islã anticolonial.",
     "countryId": "indonesia",
     "personalityId": "tan-malaka",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   },
   {
     "id": "pancasila",
@@ -3801,6 +4173,9 @@
       "buddhism",
       "hinduism",
       "other"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3814,6 +4189,9 @@
     "religions": [
       "sunni",
       "shia"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3826,6 +4204,10 @@
     "personalityId": "putin",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -3846,7 +4228,8 @@
       "buddhism",
       "hinduism",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "socialismo-fabiano",
@@ -3856,7 +4239,10 @@
     "phrase": "Quero uma sociedade instruída que chegue ao socialismo sem revolução, pelo voto, com reformas graduais, especialistas e propriedade pública.",
     "countryId": "reino-unido",
     "personalityId": "sidney-webb",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   },
   {
     "id": "pan-eslavismo",
@@ -3868,6 +4254,10 @@
     "personalityId": "dostoievski",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe",
+      "asia"
     ]
   },
   {
@@ -3879,7 +4269,10 @@
     "vector": null,
     "countryId": "brasil-republica-velha",
     "personalityId": "julio-de-castilhos",
-    "religions": []
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   },
   {
     "id": "nacionalismo-metaxista",
@@ -3892,6 +4285,9 @@
     "personalityId": "ioannis-metaxas",
     "religions": [
       "orthodox"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3902,7 +4298,8 @@
     "phrase": "Quero esvaziar o Estado por mercados negros e cinzentos, sem impostos, partidos nem eleições, vivendo a contraeconomia que o torna irrelevante.",
     "countryId": "eua-new-hampshire",
     "personalityId": "konkin",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "voluntarismo",
@@ -3912,7 +4309,8 @@
     "phrase": "Quero uma sociedade onde tudo seja cooperação voluntária, sem tributo, escola ou assistência compulsórios, e a força só proteja a liberdade e a propriedade.",
     "countryId": "reino-unido-vitoriano-imperio-britanico",
     "personalityId": "auberon-herbert",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "anarquismo-individualista",
@@ -3922,7 +4320,8 @@
     "phrase": "Quero indivíduos soberanos e sem Estado, com mercado livre sem monopólios, crédito e moeda mútuos e terra pertencendo a quem a ocupa e trabalha.",
     "countryId": "eua-massachusetts",
     "personalityId": "benjamin-tucker",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nazismo-esoterico",
@@ -3935,7 +4334,8 @@
     "religions": [
       "other",
       "only"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "nacionalismo-franquista",
@@ -3947,6 +4347,9 @@
     "personalityId": "francisco-franco",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3959,6 +4362,9 @@
     "personalityId": "salazar",
     "religions": [
       "catholic"
+    ],
+    "regions": [
+      "europe"
     ]
   },
   {
@@ -3973,6 +4379,9 @@
     "religions": [
       "buddhism",
       "other"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -3984,7 +4393,8 @@
     "vector": null,
     "countryId": "reino-unido",
     "personalityId": "bertrand-russell",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "capitalismo-de-estado",
@@ -3995,7 +4405,8 @@
     "vector": null,
     "countryId": "china",
     "personalityId": "deng-xiaoping",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "modernismo-reacionario",
@@ -4010,7 +4421,8 @@
       "catholic",
       "protestant",
       "other"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "extropianismo",
@@ -4021,7 +4433,8 @@
     "vector": null,
     "countryId": "eua-california",
     "personalityId": "max-more",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "distributismo-de-livre-mercado",
@@ -4036,7 +4449,8 @@
       "catholic",
       "protestant",
       "orthodox"
-    ]
+    ],
+    "regions": []
   },
   {
     "id": "tecnolibertarianismo",
@@ -4046,7 +4460,8 @@
     "phrase": "Quero fundadores construindo o futuro: mercado livre, Estado enxuto, menos burocracia e tecnologia forte o bastante para nos defender.",
     "countryId": "eua-california",
     "personalityId": "palmer-luckey",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacionalismo-hindu",
@@ -4059,6 +4474,9 @@
     "religions": [
       "hinduism",
       "only"
+    ],
+    "regions": [
+      "asia"
     ]
   },
   {
@@ -4069,7 +4487,8 @@
     "phrase": "Quero modernizar o país: mercado para crescer, indústria e tecnologia para ter força, e um Estado que faça a lei valer.",
     "countryId": "coreia-do-sul",
     "personalityId": "renan-santos",
-    "religions": []
+    "religions": [],
+    "regions": []
   },
   {
     "id": "nacionalismo-xintoista",
@@ -4081,6 +4500,9 @@
     "personalityId": "sohei-kamiya",
     "religions": [
       "other"
+    ],
+    "regions": [
+      "asia"
     ]
   }
 ]

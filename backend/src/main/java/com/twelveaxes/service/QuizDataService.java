@@ -246,7 +246,8 @@ public class QuizDataService {
                     ideology.countryId(),
                     ideology.personalityId(),
                     ideology.vector(),
-                    ideology.religions()
+                    ideology.religions(),
+                    ideology.regions()
             );
         }).toList();
 
@@ -285,7 +286,8 @@ public class QuizDataService {
                     personality.imageSourceName(),
                     personality.imageSourceUrl(),
                     personality.imageNote(),
-                    personality.religions()
+                    personality.religions(),
+                    personality.regions()
             );
         }).toList();
 

@@ -81,6 +81,7 @@ public class PremiumController {
             @Valid @RequestBody PremiumRequest request,
             @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
             @RequestParam(required = false) String religion,
+            @RequestParam(required = false) String region,
             @RequestHeader(value = "X-Entitlement", required = false) String token,
             HttpServletRequest http
     ) {
@@ -96,7 +97,7 @@ public class PremiumController {
             authorize(values, token);
         }
 
-        String normalizedReligion = ReligionFilter.normalize(religion);
+        String normalizedReligion = ReligionFilter.normalize(religion, region);
         if (request.answers() == null || request.answers().isEmpty()) {
             return premiumReportService.report(axes, lang, normalizedReligion);
         }
@@ -119,13 +120,14 @@ public class PremiumController {
     public ReportPreview preview(
             @Valid @RequestBody PremiumRequest request,
             @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
-            @RequestParam(required = false) String religion
+            @RequestParam(required = false) String religion,
+            @RequestParam(required = false) String region
     ) {
         if (!paymentsEnabled) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND);
         }
         List<AxisResult> axes = scoringService.scoreFromLeftPercents(AxisValuesParser.parse(request.v()), lang);
-        return premiumReportService.preview(axes, lang, ReligionFilter.normalize(religion));
+        return premiumReportService.preview(axes, lang, ReligionFilter.normalize(religion, region));
     }
 
     private void authorize(List<Double> values, String token) {

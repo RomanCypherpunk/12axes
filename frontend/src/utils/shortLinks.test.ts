@@ -97,3 +97,15 @@ describe('QR code do cartão', () => {
     expect(decode(qrModules(url, 'L'))).toBe(url);
   });
 });
+
+describe('region in the short link', () => {
+  it('adds one letter for the region and reads it back', async () => {
+    const { regionFromSearch } = await import('./region');
+    const query = shortResultQuery(VALUES, 'catholic', 'pt', 'latam');
+    expect(query).toBe('v=88.8-13.8-50-87.5-68.8-41.3-20-30.3-40-66-27.6-88.9&r=c&g=l');
+    expect(regionFromSearch(`?${query}`)).toBe('latam');
+    expect(shortResultQuery(VALUES, null, 'pt', 'global')).not.toContain('g=');
+    expect(regionFromSearch('?region=asia')).toBe('asia');
+    expect(regionFromSearch('?g=z')).toBeNull();
+  });
+});

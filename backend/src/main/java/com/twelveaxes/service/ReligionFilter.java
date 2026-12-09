@@ -94,7 +94,77 @@ public final class ReligionFilter {
         return String.join(",", kept);
     }
 
+    /**
+     * Regioes do quiz regional. O usuario escolhe uma; "global" (ou nenhuma) nao filtra. Perfis (personalidades e
+     * partidos) marcados so com "global" (Africa) aparecem apenas no modo Global; ideologias sem marcacao aparecem
+     * em todos os modos. Paises nunca sao filtrados por regiao.
+     */
+    public static final List<String> REGIONS = List.of("latam", "europe", "asia");
+
+    /** Valores aceitos no campo regions dos catalogos. */
+    public static final Set<String> ALLOWED_REGIONS = Set.of("latam", "europe", "asia", "global");
+
+    /** Separa a religiao da regiao na preferencia combinada que percorre os servicos ("catholic@latam"). */
+    private static final char REGION_SEPARATOR = '@';
+
+    /**
+     * Preferencia combinada de religiao e regiao: o texto que os servicos recebem como "religion". Sem regiao (ou
+     * "global") fica igual a {@link #normalize(String)}.
+     */
+    public static String normalize(String rawReligion, String rawRegion) {
+        String religion = normalize(rawReligion);
+        String region = normalizeRegion(rawRegion);
+        if (region == null) {
+            return religion;
+        }
+        return (religion == null ? "" : religion) + REGION_SEPARATOR + region;
+    }
+
+    /** Regiao valida da URL, ou null (modo Global, sem filtro). */
+    public static String normalizeRegion(String raw) {
+        if (raw == null) {
+            return null;
+        }
+        String value = raw.trim().toLowerCase(Locale.ROOT);
+        return REGIONS.contains(value) ? value : null;
+    }
+
+    /** A regiao contida na preferencia combinada, ou null. */
+    public static String regionOf(String preference) {
+        if (preference == null) {
+            return null;
+        }
+        int at = preference.indexOf(REGION_SEPARATOR);
+        return at < 0 ? null : preference.substring(at + 1);
+    }
+
+    private static String religionOf(String preference) {
+        if (preference == null) {
+            return null;
+        }
+        int at = preference.indexOf(REGION_SEPARATOR);
+        if (at < 0) {
+            return preference;
+        }
+        return at == 0 ? null : preference.substring(0, at);
+    }
+
+    /** O perfil pertence a regiao escolhida (sem regiao escolhida, ou perfil sem marcacao, sempre pertence). */
+    public static boolean regionAllows(List<String> regions, String preference) {
+        String region = regionOf(preference);
+        if (region == null || regions == null || regions.isEmpty()) {
+            return true;
+        }
+        return regions.contains(region);
+    }
+
+    /** Filtro de religiao e de regiao juntos, para personalidades, partidos e ideologias. */
+    public static boolean allows(List<String> religions, List<String> regions, String preference) {
+        return regionAllows(regions, preference) && allows(religions, preference);
+    }
+
     public static boolean allows(List<String> religions, String preference) {
+        preference = religionOf(preference);
         if (religions == null || religions.isEmpty()) {
             return true;
         }
@@ -127,6 +197,7 @@ public final class ReligionFilter {
      * preferencia, ou com o perfil sem religiao, nunca "tem a mesma religiao".
      */
     public static boolean sharesReligion(List<String> religions, String preference) {
+        preference = religionOf(preference);
         if (religions == null || religions.isEmpty() || preference == null) {
             return false;
         }

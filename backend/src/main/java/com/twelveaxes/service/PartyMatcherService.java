@@ -93,7 +93,7 @@ public class PartyMatcherService {
                 match -> ReligionFilter.sharesReligion(partyById.get(match.partyId()).religions(), religion),
                 PartyMatch::name);
         return IntStream.range(0, parties.size())
-                .filter(i -> ReligionFilter.allows(parties.get(i).religions(), religion))
+                .filter(i -> ReligionFilter.allows(parties.get(i).religions(), parties.get(i).regions(), religion))
                 .mapToObj(i -> toMatch(parties.get(i), scores.get(i), percentiles[i]))
                 .sorted(order)
                 .toList();

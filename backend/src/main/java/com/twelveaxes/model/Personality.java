@@ -15,6 +15,7 @@ public record Personality(
         String imageSourceName,
         String imageSourceUrl,
         String imageNote,
-        List<String> religions
+        List<String> religions,
+        List<String> regions
 ) {
 }

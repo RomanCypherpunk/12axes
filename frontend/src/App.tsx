@@ -6,7 +6,7 @@ import { LANG, t } from './i18n';
 import { fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
 import { ADVERTISED_QUESTIONS, SEGMENTS, buildFlow, flowPosition, flowProgress, type FlowEntry } from './utils/quizFlow';
 import { keepShownChoices, scoredArchetypeChoices, themesSteps } from './utils/archetypeChoices';
-import type { ArchetypeQuestion, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
+import type { ArchetypeQuestion, QuestionIcon, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
 import { preciseValue, toSubmittedAnswer, type StoredAnswer } from './utils/answers';
 import { useAnswerMode } from './utils/answerMode';
 import { AnswerModeToggle } from './components/AnswerModeToggle';
@@ -34,6 +34,7 @@ import {
 } from './utils/quizProgress';
 import { InfoSheet } from './components/results/InfoSheet';
 import { RELIGION_ICONS, RELIGION_QUESTION_ICON } from './data/religionIcons';
+import { REGION_FLAGS, REGION_OPTION_IDS, REGION_STEP_ID, REGIONS, regionFromChoices, regionParam, setRegion } from './utils/region';
 
 type Screen = 'home' | 'variant' | 'quiz' | 'archetype' | 'results';
 
@@ -123,7 +124,7 @@ function sharedResultUrl(result: QuizResult, religion: Religion | null = null): 
     .map((axis, index) => `${AXIS_URL_KEYS[index] ?? `x${index}`}=${axis.leftPercent}`)
     .join('&');
   // O idioma vai na URL: um reload ou a volta do pagamento não dependem do que está salvo no navegador.
-  return `/results?${query}${religion ? `&religion=${religion}` : ''}${LANG === 'pt' ? '' : `&lang=${LANG}`}`;
+  return `/results?${query}${religion ? `&religion=${religion}` : ''}${regionParam()}${LANG === 'pt' ? '' : `&lang=${LANG}`}`;
 }
 
 // Últimas perguntas do bloco de arquétipos: religião e, só para quem escolhe cristianismo, a vertente
@@ -157,6 +158,33 @@ function religionQuestion(): ArchetypeQuestion {
       icon: RELIGION_ICONS[choice],
       // "Sem religião" fica numa faixa própria, separada das religiões da grade.
       wide: choice === 'none'
+    }))
+  };
+}
+
+// Globo (Material Icons "public", Apache 2.0): selo da pergunta de região.
+const REGION_QUESTION_ICON: QuestionIcon = {
+  viewBox: '0 0 24 24',
+  fillRule: 'nonzero',
+  paths: [
+    'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2m-1 17.93c-3.95-.49-7-3.85-7-7.93c0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41c0 2.08-.8 3.97-2.1 5.39'
+  ]
+};
+
+// Primeira tela do quiz: de qual região são as personalidades e os partidos do resultado. Não vai como arquétipo.
+function regionQuestion(): ArchetypeQuestion {
+  return {
+    id: REGION_STEP_ID,
+    label: t.regionLabel,
+    text: t.regionQuestion,
+    help: t.regionHelp,
+    icon: REGION_QUESTION_ICON,
+    layout: 'tiles',
+    options: REGIONS.map((region) => ({
+      id: REGION_OPTION_IDS[region],
+      text: t.regionNames[region],
+      flags: REGION_FLAGS[region],
+      badge: region === 'global' ? t.regionRecommended : undefined
     }))
   };
 }
@@ -216,6 +244,7 @@ function buildArchetypeSteps(
   choices: Record<string, string>
 ): ArchetypeQuestion[] {
   return [
+    regionQuestion(),
     ...themesSteps(archetypes ?? [], choices),
     religionQuestion(),
     ...(chosenChristianity(choices) ? [denominationQuestion()] : []),
@@ -379,7 +408,7 @@ function MainApp() {
           setSavedProgress(null);
         }
         setQuiz(buildQuizForVariant(payload, INITIAL_VARIANT));
-        setScreen('quiz');
+        setScreen('archetype');
       })
       .catch((err: Error) => setError(err.message && err.message !== 'Failed to fetch' ? err.message : t.errLoadQuiz))
       .finally(() => setIsLoading(false));
@@ -539,7 +568,8 @@ function MainApp() {
       const nextQuiz = await fetchQuiz(variant);
       poolRef.current = nextQuiz;
       setQuiz(buildQuizForVariant(nextQuiz, variant));
-      setScreen('quiz');
+      // O quiz abre na pergunta de região (o primeiro passo da sequência).
+      setScreen('archetype');
       track('quiz_start', { variant });
     } catch (err) {
       const msg = err instanceof Error ? err.message : '';
@@ -840,6 +870,7 @@ function MainApp() {
       const payload = editQuiz.questions.map((question) => toSubmittedAnswer(question.id, edited.answers[question.id]));
       const choices = keepShownChoices(edited.archetypeChoices, editQuiz.archetypeQuestions ?? []);
       const chosenReligion = resolveReligion(choices);
+      setRegion(regionFromChoices(edited.archetypeChoices));
       const nextResult = await submitResults(editableAnswers.variant, payload, scoredArchetypeChoices(choices), chosenReligion);
       showFinishedResult(nextResult, chosenReligion, {
         variant: editableAnswers.variant,
@@ -873,6 +904,7 @@ function MainApp() {
     try {
       const payload = quiz.questions.map((question) => toSubmittedAnswer(question.id, answerMap[question.id]));
       const chosenReligion = resolveReligion(archetype);
+      setRegion(regionFromChoices(archetype));
       const nextResult = await submitResults(
         quiz.variant ?? selectedVariant,
         payload,
@@ -1095,7 +1127,7 @@ function MainApp() {
                 question={currentQuestion}
                 axisLabel={quiz.axes.find((axis) => axis.id === currentQuestion.axisId)?.label}
                 axis={quiz.axes.find((axis) => axis.id === currentQuestion.axisId)}
-                number={currentIndex + 1}
+                number={counter.current}
                 options={quiz.answerOptions}
                 selected={answers[currentQuestion.id]}
                 disabled={isAdvancing || isSubmitting}
@@ -1110,7 +1142,7 @@ function MainApp() {
                   className="secondary-button"
                   type="button"
                   onClick={goToPreviousQuestion}
-                  disabled={currentIndex === 0 || isAdvancing}
+                  disabled={flowIndex <= 0 || isAdvancing}
                 >
                   <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true" style={{ transform: 'rotate(180deg)' }}>
                     <path d="M5 12h14" />
@@ -1174,6 +1206,7 @@ function MainApp() {
                   question={archetypeSteps[archetypeIndex]}
                   axes={quiz.axes}
                   index={archetypeIndex}
+                  number={counter.current}
                   selected={archetypeChoices[archetypeSteps[archetypeIndex].id]}
                   disabled={isAdvancing || isSubmitting}
                   onSelect={chooseArchetype}

@@ -1,9 +1,10 @@
 import type { ArchetypeQuestion } from '../types/quiz';
 import { RELIGION_STEP_ID, RELIGION_STEP_IDS } from './religion';
+import { REGION_STEP_ID } from './region';
 
 // A barra de progresso tem 12 nós (um por eixo). As perguntas de arquétipo não vêm todas no fim: cada tema entra no
 // começo de um nó, e os temas ficam espalhados pelos nós com o mesmo espaçamento, para quebrar o ritmo do quiz em vez de
-// cansar no fim. A religião continua por último.
+// cansar no fim. A religião continua por último, e a região (quem aparece no resultado) abre o quiz, sem contar no número.
 export const SEGMENTS = 12;
 
 export type FlowEntry = { kind: 'question'; index: number } | { kind: 'step'; index: number };
@@ -34,6 +35,9 @@ function questionSegment(questionCount: number, index: number): number {
 export function buildFlow(questionCount: number, steps: ArchetypeQuestion[], themeIds: string[]): FlowEntry[] {
   const segments = themeSegments(themeIds.length);
   const slotOf = (step: ArchetypeQuestion) => {
+    if (step.id === REGION_STEP_ID) {
+      return 0;
+    }
     const theme = step.theme === undefined ? -1 : themeIds.indexOf(step.theme);
     // Religião (e qualquer pergunta fora dos temas) fica depois da última pergunta comum.
     return theme >= 0 && !RELIGION_STEP_IDS.includes(step.id) ? segmentStart(questionCount, segments[theme]) : questionCount;
@@ -97,6 +101,9 @@ export function flowProgress(
       return questionSegment(questionCount, entry.index);
     }
     const step = steps[entry.index];
+    if (step.id === REGION_STEP_ID) {
+      return 0;
+    }
     const theme = step.theme === undefined ? -1 : themeIds.indexOf(step.theme);
     return theme >= 0 && !RELIGION_STEP_IDS.includes(step.id) ? themeSeg[theme] : SEGMENTS - 1;
   };

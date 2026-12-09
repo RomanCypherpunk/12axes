@@ -138,7 +138,7 @@ public class DimensionMatcherService {
         List<Personality> personalities = dataService.getPersonalities(QuizDataService.normalizeLang(lang)).stream()
                 .filter(personality -> !excludedIds.contains(personality.id()))
                 .filter(personality -> categories.contains(personality.category()))
-                .filter(personality -> ReligionFilter.allows(personality.religions(), religion))
+                .filter(personality -> ReligionFilter.allows(personality.religions(), personality.regions(), religion))
                 .toList();
         if (personalities.isEmpty()) {
             return null;

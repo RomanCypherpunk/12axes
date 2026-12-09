@@ -168,6 +168,8 @@ export function canonicalResultLink(resultUrl: string, lang: string): string {
   }
   const religion = source.searchParams.get('religion');
   if (religion) query.set('religion', religion);
+  const region = source.searchParams.get('region');
+  if (region) query.set('region', region);
   if (lang !== 'pt') query.set('lang', lang);
   return `${source.origin}${source.pathname}?${query.toString()}`;
 }

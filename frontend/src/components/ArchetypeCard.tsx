@@ -10,6 +10,8 @@ interface ArchetypeCardProps {
   /** Eixos do quiz: de onde vêm o ícone e a cor dos temas que usam os de um polo (representação, liberdade, tecnologia). */
   axes?: Axis[];
   index: number;
+  /** Número mostrado no canto do cartão: o mesmo do contador do quiz ("17 de 36"). */
+  number?: number;
   selected?: string;
   disabled?: boolean;
   onSelect: (optionId: string) => void;
@@ -73,7 +75,7 @@ function FilledSvg({ icon, className }: { icon: QuestionIcon; className?: string
 }
 
 /** Pergunta de arquétipo do quiz: alternativas com letra (ou ícone), uma escolha. */
-export function ArchetypeCard({ question, axes, index, selected, disabled = false, onSelect, titleId = 'archetype-title' }: ArchetypeCardProps) {
+export function ArchetypeCard({ question, axes, index, number, selected, disabled = false, onSelect, titleId = 'archetype-title' }: ArchetypeCardProps) {
   const [isHelpOpen, setIsHelpOpen] = useState(false);
   const themeId = question.theme ?? question.id;
   const theme = THEME_ICONS[THEME_ICON_ALIASES[themeId] ?? themeId] ?? THEME_ICONS.sociedade;
@@ -91,7 +93,7 @@ export function ArchetypeCard({ question, axes, index, selected, disabled = fals
       className={question.layout === 'tiles' ? 'question-card archetype-card archetype-card--tiles' : 'question-card archetype-card'}
       aria-labelledby={titleId}
     >
-      <span className="question-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+      <span className="question-number" aria-hidden="true">{String(number ?? index + 1).padStart(2, '0')}</span>
       <header className="question-card-header">
         <div className="question-axis-help" style={{ '--pole': color } as CSSProperties}>
           <div className="question-axis-left">
@@ -139,12 +141,25 @@ export function ArchetypeCard({ question, axes, index, selected, disabled = fals
                 onSelect(option.id);
               }}
             >
-              <span className="answer-icon archetype-letter" aria-hidden="true">
-                {/* A letra é a posição: o id da alternativa ("poder-anarquismo-1") diria o espectro. */}
-                {option.icon ? <FilledSvg icon={option.icon} className="archetype-option-ico" /> : String.fromCharCode(65 + optionIndex)}
+              {!(option.flags && !option.icon) && (
+                <span className="answer-icon archetype-letter" aria-hidden="true">
+                  {/* A letra é a posição: o id da alternativa ("poder-anarquismo-1") diria o espectro. */}
+                  {option.icon ? <FilledSvg icon={option.icon} className="archetype-option-ico" /> : String.fromCharCode(65 + optionIndex)}
+                </span>
+              )}
+              <span>
+                {option.badge && <em className="archetype-badge">{option.badge}</em>}
+                {option.text}
               </span>
-              <span>{option.text}</span>
-              <span aria-hidden="true" />
+              {option.flags ? (
+                <span className="archetype-flags" aria-hidden="true">
+                  {option.flags.map((flag) => (
+                    <img key={flag} src={`/region-flags/${flag}.svg`} alt="" loading="lazy" />
+                  ))}
+                </span>
+              ) : (
+                <span aria-hidden="true" />
+              )}
             </button>
           );
         })}

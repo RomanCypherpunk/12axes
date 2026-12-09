@@ -24,6 +24,7 @@ import java.util.List;
  * @param historical true para organizacoes de um periodo especifico, ja extintas ou muito diferentes
  * @param period periodo de referencia quando historical for true
  * @param religions tradicoes religiosas que o perfil representa (ver ReligionFilter)
+ * @param regions regioes do quiz regional (latam, europe, asia, global; ver ReligionFilter)
  */
 @JsonIgnoreProperties(ignoreUnknown = true)
 public record Party(
@@ -40,7 +41,8 @@ public record Party(
         String countryFlagPath,
         boolean historical,
         String period,
-        List<String> religions
+        List<String> religions,
+        List<String> regions
 ) {
     /** Categorias validas em portugues (o catalogo EN traduz o rotulo). */
     public static final List<String> CATEGORIES = List.of(
@@ -53,16 +55,16 @@ public record Party(
 
     public Party withCountry(String newCountryName, String newCountryFlagPath) {
         return new Party(id, name, category, description, logoPath, logoSourceName, logoSourceUrl, logoNote,
-                countryId, newCountryName, newCountryFlagPath, historical, period, religions);
+                countryId, newCountryName, newCountryFlagPath, historical, period, religions, regions);
     }
 
     public Party withPeriod(String newPeriod) {
         return new Party(id, name, category, description, logoPath, logoSourceName, logoSourceUrl, logoNote,
-                countryId, countryName, countryFlagPath, historical, newPeriod, religions);
+                countryId, countryName, countryFlagPath, historical, newPeriod, religions, regions);
     }
 
     public Party withText(String newName, String newCategory, String newDescription) {
         return new Party(id, newName, newCategory, newDescription, logoPath, logoSourceName, logoSourceUrl,
-                logoNote, countryId, countryName, countryFlagPath, historical, period, religions);
+                logoNote, countryId, countryName, countryFlagPath, historical, period, religions, regions);
     }
 }

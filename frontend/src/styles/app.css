@@ -11793,8 +11793,9 @@
   pointer-events: none;
   user-select: none;
 }
+/* No celular o número grande do canto sai: o contador "x de N" já aparece acima do cartão. */
 @media (max-width: 760px) {
-  .question-number { font-size: 56px; }
+  .question-number { display: none; }
 }
 
 /* ── Quiz: selo do eixo (icone e cor do polo de concordancia) ───────────  */
@@ -12167,6 +12168,144 @@
     padding: 8px 12px;
     margin-top: 0;
   }
+}
+
+/* Pergunta de região: quatro cartões em 2 colunas (também no celular). Globo à esquerda, marcador de seleção à direita,
+   nome e bandeiras embaixo, alinhados à esquerda. */
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-grid:has(.archetype-flags) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto;
+  align-content: space-between;
+  align-items: start;
+  justify-items: start;
+  gap: 10px;
+  min-height: 92px;
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) .answer-icon {
+  width: 42px;
+  height: 42px;
+}
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) > span:first-child {
+  padding-right: 30px;
+  align-self: start;
+  font-weight: 700;
+}
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option > span.archetype-flags {
+  display: flex;
+  flex: none;
+  width: auto;
+  height: auto;
+  min-width: 0;
+  gap: 4px;
+  justify-content: flex-start;
+  justify-self: start;
+  align-self: end;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.archetype-flags img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink, #111) 12%, transparent);
+}
+/* Marcador de seleção (círculo vazio; cheio com o visto quando escolhida). */
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags)::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  left: auto;
+  bottom: auto;
+  margin: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid #cfc8b8;
+  box-sizing: border-box;
+  z-index: 2;
+  opacity: 1;
+  transform: none;
+  background-color: transparent;
+  transition: none;  animation: none;
+}
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags) {
+  background: color-mix(in srgb, var(--floresta, #102E24) 7%, var(--paper, #fbf9f3));
+  color: var(--floresta, #102E24);
+  border-color: var(--floresta, #102E24);
+}
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags)::after {
+  opacity: 1;
+  transform: none;
+  transition: none;
+  animation: none;
+  border-color: var(--floresta, #102E24);
+  background: var(--floresta, #102E24) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+.app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option.selected:has(.archetype-flags) .answer-icon {
+  background: var(--floresta, #102E24);
+  color: #fff;
+}
+@media (max-width: 760px) {
+  /* Celular: as quatro alternativas em linhas, nome à esquerda e bandeiras à direita, sem o marcador, para usar a largura toda. */
+  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-grid:has(.archetype-flags) {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-height: 54px;
+    padding: 10px 14px;
+    font-size: 15px;
+  }
+  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags) > span:first-child {
+    padding-right: 0;
+    align-self: center;
+  }
+  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option > span.archetype-flags {
+    align-self: center;
+    justify-self: auto;
+  }
+  .app-shell[data-screen="quiz"] .archetype-card--tiles .answer-button.archetype-option:has(.archetype-flags)::after {
+    display: none;
+  }
+  .archetype-flags img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Selo "Recomendado" acima do nome da alternativa (pergunta de região), no vermelho do selo do quiz de 60. */
+.archetype-badge {
+  display: block;
+  width: fit-content;
+  margin: 0 0 5px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--carmim, #8a0f1a);
+  color: #fff;
+  font-style: normal;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.5;
 }
 
 /* ── Glossário nas perguntas ──────────────────────────────────────────────

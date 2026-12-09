@@ -1,5 +1,6 @@
 import type { Lang } from '../i18n';
 import { parseReligion, type Religion } from './religion';
+import { getRegion, REGION_CODES, type Region } from './region';
 
 /** Origem pública do site: o QR do cartão aponta para ela, não para o endereço de onde a pessoa gerou a imagem. */
 export const PUBLIC_ORIGIN = 'https://12axes.vercel.app';
@@ -36,9 +37,10 @@ function compact(value: number): string {
   return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1);
 }
 
-export function shortResultQuery(values: number[], religion: Religion | null, lang: Lang): string {
+export function shortResultQuery(values: number[], religion: Religion | null, lang: Lang, region: Region | null = getRegion()): string {
   const parts = [`v=${values.map(compact).join('-')}`];
   if (religion) parts.push(`r=${RELIGION_CODES[religion]}`);
+  if (region && region !== 'global') parts.push(`g=${REGION_CODES[region]}`);
   if (lang !== 'pt') parts.push(`l=${lang}`);
   return parts.join('&');
 }
