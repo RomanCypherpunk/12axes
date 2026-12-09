@@ -87,11 +87,15 @@ public class PartyMatcherService {
                 .toList();
         double[] percentiles = profileMatchScorer.percentiles(scores);
 
-        Comparator<PartyMatch> byCompatibility = Comparator.comparingDouble(PartyMatch::compatibility).reversed();
+        Map<String, Party> partyById = parties.stream().collect(java.util.stream.Collectors.toMap(Party::id, p -> p));
+        Comparator<PartyMatch> order = MatchOrder.by(
+                PartyMatch::compatibility,
+                match -> ReligionFilter.sharesReligion(partyById.get(match.partyId()).religions(), religion),
+                PartyMatch::name);
         return IntStream.range(0, parties.size())
                 .filter(i -> ReligionFilter.allows(parties.get(i).religions(), religion))
                 .mapToObj(i -> toMatch(parties.get(i), scores.get(i), percentiles[i]))
-                .sorted(byCompatibility.thenComparing(PartyMatch::name))
+                .sorted(order)
                 .toList();
     }
 

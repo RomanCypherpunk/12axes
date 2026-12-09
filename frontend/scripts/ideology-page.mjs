@@ -166,11 +166,11 @@ export function ideologyPage(L, ideology, ctx) {
   const personVector = (p) => profiles.personality.get(p.id);
   const visible = religionVisibility(ideology);
   const visiblePeople = L.personalities.filter(visible);
-  const rankedPeople = rank(vector, visiblePeople, personVector);
+  const rankedPeople = rank(vector, visiblePeople, personVector, visible.religion);
   const lead = refPerson
     ? { item: refPerson, score: compatibility(vector, personVector(refPerson)), kicker: t.refPerson }
     : { ...rankedPeople[0], kicker: t.mostCompatible };
-  const personDims = dimensionMatches(vector, visiblePeople, personVector, [lead.item.id]);
+  const personDims = dimensionMatches(vector, visiblePeople, personVector, [lead.item.id], visible.religion);
   const shownPeople = new Set([lead.item.id, ...personDims.map((d) => d.item.id)]);
   const nearPeople = rankedPeople.filter((r) => !shownPeople.has(r.item.id)).slice(0, 8);
   const farPeople = rankedPeople.slice(-3).reverse();
@@ -179,11 +179,11 @@ export function ideologyPage(L, ideology, ctx) {
   const countryVector = (c) => profiles.country.get(c.id);
   const countryGroups = [false, true].map((historical) => {
     const pool = L.countries.filter((c) => Boolean(c.historical) === historical && visible(c));
-    const ranked = rank(vector, pool, countryVector);
+    const ranked = rank(vector, pool, countryVector, visible.religion);
     return {
       historical,
       top: ranked[0],
-      dims: dimensionMatches(vector, pool, countryVector, [ranked[0].item.id]),
+      dims: dimensionMatches(vector, pool, countryVector, [ranked[0].item.id], visible.religion),
       far: ranked.slice(-3).reverse()
     };
   });
@@ -192,7 +192,8 @@ export function ideologyPage(L, ideology, ctx) {
   const rankedIdeologies = rank(
     vector,
     L.ideologies.filter((i) => i.id !== ideology.id && visible(i)),
-    (i) => profiles.ideology.get(i.id)
+    (i) => profiles.ideology.get(i.id),
+    visible.religion
   );
   const sameSpec = (i) => spectrumOf(i.category).key === spec.key;
   const closeSame = rankedIdeologies.filter((r) => sameSpec(r.item)).slice(0, 3);

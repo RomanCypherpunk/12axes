@@ -84,15 +84,17 @@ public class PartyDimensionMatcherService {
             return null;
         }
 
-        Comparator<Scored> byScore = Comparator.comparingDouble(Scored::score).reversed();
-        Comparator<Scored> byName = Comparator.comparing(scored -> scored.party().name());
+        Comparator<Scored> order = MatchOrder.by(
+                Scored::score,
+                scored -> ReligionFilter.sharesReligion(scored.party().religions(), religion),
+                scored -> scored.party().name());
         List<Scored> scored = parties.stream()
                 .map(party -> new Scored(
                         party,
                         axisWeights != null
                                 ? profileMatchScorer.compatibility(userVector, targetVectorFor(party), axisWeights)
                                 : profileMatchScorer.compatibility(userVector, targetVectorFor(party), axisIds)))
-                .sorted(byScore.thenComparing(byName))
+                .sorted(order)
                 .toList();
 
         List<Double> allScores = scored.stream().map(Scored::score).toList();

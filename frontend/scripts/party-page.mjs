@@ -146,7 +146,7 @@ export function partyPage(L, party, ctx) {
   // ── ideologias ──
   const ideologyVector = (i) => profiles.ideology.get(i.id);
   const visible = religionVisibility(party);
-  const rankedIdeologies = rank(vector, L.ideologies.filter(visible), ideologyVector);
+  const rankedIdeologies = rank(vector, L.ideologies.filter(visible), ideologyVector, visible.religion);
   const compatible = rankedIdeologies.slice(0, 3);
   const distantIdeology = rankedIdeologies[rankedIdeologies.length - 1];
   const specItem = rankedIdeologies[0].item;
@@ -155,9 +155,9 @@ export function partyPage(L, party, ctx) {
   // ── personalidades ──
   const personVector = (p) => profiles.personality.get(p.id);
   const visiblePeople = L.personalities.filter(visible);
-  const rankedPeople = rank(vector, visiblePeople, personVector);
+  const rankedPeople = rank(vector, visiblePeople, personVector, visible.religion);
   const topPerson = rankedPeople[0];
-  const personDims = dimensionMatches(vector, visiblePeople, personVector, [topPerson.item.id]);
+  const personDims = dimensionMatches(vector, visiblePeople, personVector, [topPerson.item.id], visible.religion);
   const shownPeople = new Set([topPerson.item.id, ...personDims.map((d) => d.item.id)]);
   const nearPeople = rankedPeople.filter((r) => !shownPeople.has(r.item.id)).slice(0, 8);
   const farPeople = rankedPeople.slice(-3).reverse();
@@ -165,7 +165,7 @@ export function partyPage(L, party, ctx) {
   // ── outros partidos e organizações ──
   const partyVector = (p) => profiles.party.get(p.id);
   const pool = L.parties.filter((p) => p.id !== party.id && visible(p));
-  const rankedParties = rank(vector, pool, partyVector);
+  const rankedParties = rank(vector, pool, partyVector, visible.religion);
   const topParty = rankedParties[0];
   const nearParties = rankedParties.slice(1, 9);
   const farParties = rankedParties.slice(-3).reverse();

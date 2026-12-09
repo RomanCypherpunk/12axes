@@ -146,7 +146,7 @@ export function countryPage(L, country, ctx) {
   // ── ideologias ──
   const ideologyVector = (i) => profiles.ideology.get(i.id);
   const visible = religionVisibility(country);
-  const rankedIdeologies = rank(vector, L.ideologies.filter(visible), ideologyVector);
+  const rankedIdeologies = rank(vector, L.ideologies.filter(visible), ideologyVector, visible.religion);
   const linkedIds = new Set((L.ideologiesByCountry.get(country.id) ?? []).map((i) => i.id));
   const linked = rankedIdeologies.filter((r) => linkedIds.has(r.item.id));
   const compatible = rankedIdeologies.slice(0, 3);
@@ -167,9 +167,9 @@ export function countryPage(L, country, ctx) {
   // ── personalidades ──
   const personVector = (p) => profiles.personality.get(p.id);
   const visiblePeople = L.personalities.filter(visible);
-  const rankedPeople = rank(vector, visiblePeople, personVector);
+  const rankedPeople = rank(vector, visiblePeople, personVector, visible.religion);
   const topPerson = rankedPeople[0];
-  const personDims = dimensionMatches(vector, visiblePeople, personVector, [topPerson.item.id]);
+  const personDims = dimensionMatches(vector, visiblePeople, personVector, [topPerson.item.id], visible.religion);
   const shownPeople = new Set([topPerson.item.id, ...personDims.map((d) => d.item.id)]);
   const nearPeople = rankedPeople.filter((r) => !shownPeople.has(r.item.id)).slice(0, 8);
   const farPeople = rankedPeople.slice(-3).reverse();
@@ -178,11 +178,11 @@ export function countryPage(L, country, ctx) {
   const countryVector = (c) => profiles.country.get(c.id);
   const countryGroups = [false, true].map((historical) => {
     const pool = L.countries.filter((c) => Boolean(c.historical) === historical && c.id !== country.id && visible(c));
-    const ranked = rank(vector, pool, countryVector);
+    const ranked = rank(vector, pool, countryVector, visible.religion);
     return {
       historical,
       top: ranked[0],
-      dims: dimensionMatches(vector, pool, countryVector, [ranked[0].item.id]),
+      dims: dimensionMatches(vector, pool, countryVector, [ranked[0].item.id], visible.religion),
       far: ranked.slice(-3).reverse()
     };
   });

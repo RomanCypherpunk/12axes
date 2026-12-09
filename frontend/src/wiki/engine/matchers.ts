@@ -3,7 +3,7 @@
 // Java), mesmo percentil (calculado sobre o catálogo inteiro, antes do filtro de religião) e mesmos cortes.
 
 import { AXIS_IDS, compatibility, javaCompare, neutralVector, percentile, percentiles, round1, weightedCompatibility, type Vector } from './score.ts';
-import { religionAllows } from './religion.ts';
+import { religionAllows, sharesReligion } from './religion.ts';
 
 export interface CatalogItem {
   id: string;
@@ -46,22 +46,37 @@ const vectorOf = (vectors: Map<string, Vector>, id: string): Vector => {
 const byScoreThenName = <T extends CatalogItem>(a: Ranked<T>, b: Ranked<T>): number =>
   b.compatibility - a.compatibility || javaCompare(a.item.name, b.item.name);
 
-/** PersonalityOrder do backend: mesma porcentagem inteira empata e a categoria desempata. */
+/**
+ * MatchOrder do backend: a mesma porcentagem inteira empata. O desempate é, nesta ordem: perfil que tem a religião
+ * escolhida, área de atuação (só personalidades), nota exata e nome.
+ */
 const CATEGORY_PRIORITY = ['politico', 'teorico', 'filosofo', 'economista', 'religioso', 'intelectual', 'empresario', 'ativista'];
 const priorityOf = (category: string): number => {
   const index = CATEGORY_PRIORITY.indexOf(category);
   return index < 0 ? CATEGORY_PRIORITY.length : index;
 };
 
-export const byPersonalityOrder = <T extends CatalogItem & { category?: string }>(a: Ranked<T>, b: Ranked<T>): number =>
-  Math.round(round1(b.compatibility)) - Math.round(round1(a.compatibility)) ||
-  priorityOf(a.item.category ?? '') - priorityOf(b.item.category ?? '') ||
-  byScoreThenName(a, b);
+const shownPercent = (score: number): number => Math.round(round1(score));
+
+export const rankingOrder =
+  <T extends CatalogItem>(religion: string | null) =>
+  (a: Ranked<T>, b: Ranked<T>): number =>
+    shownPercent(b.compatibility) - shownPercent(a.compatibility) ||
+    Number(!sharesReligion(a.item.religions, religion)) - Number(!sharesReligion(b.item.religions, religion)) ||
+    byScoreThenName(a, b);
+
+export const personalityOrder =
+  <T extends CatalogItem & { category?: string }>(religion: string | null) =>
+  (a: Ranked<T>, b: Ranked<T>): number =>
+    shownPercent(b.compatibility) - shownPercent(a.compatibility) ||
+    Number(!sharesReligion(a.item.religions, religion)) - Number(!sharesReligion(b.item.religions, religion)) ||
+    priorityOf(a.item.category ?? '') - priorityOf(b.item.category ?? '') ||
+    byScoreThenName(a, b);
 
 /** Ranking completo de um catálogo, como computeRanking de cada *MatcherService. */
 export function rankCatalog<T extends CatalogItem>(
   user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null,
-  order: (a: Ranked<T>, b: Ranked<T>) => number = byScoreThenName
+  order: (a: Ranked<T>, b: Ranked<T>) => number = rankingOrder<T>(religion)
 ): Ranked<T>[] {
   const scores = items.map((item) => compatibility(user, vectorOf(vectors, item.id)));
   const ranks = percentiles(scores);
@@ -114,7 +129,7 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
     const scored = pool
       .map((item) => ({ item, compatibility: spec.weights ? weightedCompatibility(user, vectorOf(vectors, item.id), spec.weights) : compatibility(user, vectorOf(vectors, item.id), spec.axes), percentile: 0 }))
       // Só as dimensões de personalidade filtram por área de atuação.
-      .sort(spec.categories ? byPersonalityOrder : byScoreThenName);
+      .sort(spec.categories ? personalityOrder(religion) : rankingOrder(religion));
     const all = scored.map((entry) => entry.compatibility);
     const best = scored[0];
     out.push({ dimension: spec.dimension, ranked: { item: best.item, compatibility: round1(best.compatibility), percentile: percentile(best.compatibility, all) } });

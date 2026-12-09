@@ -122,6 +122,18 @@ public final class ReligionFilter {
         return matches || !hasSelectable;
     }
 
+    /**
+     * O perfil tem uma das religioes escolhidas pelo usuario (usada so para desempatar a ordem; nao filtra nada). Sem
+     * preferencia, ou com o perfil sem religiao, nunca "tem a mesma religiao".
+     */
+    public static boolean sharesReligion(List<String> religions, String preference) {
+        if (religions == null || religions.isEmpty() || preference == null) {
+            return false;
+        }
+        List<String> preferred = preferredReligions(preference);
+        return religions.stream().anyMatch(preferred::contains);
+    }
+
     /** As religioes da preferencia (uma ou varias, separadas por virgula), com "christianity" e "islam" expandidos nas denominacoes e vertentes. */
     private static List<String> preferredReligions(String preference) {
         if (preference == null) {

@@ -232,7 +232,7 @@ export function personalityPage(L, personality, ctx) {
 
   // ── ideologias ──
   const visible = religionVisibility(personality);
-  const rankedIdeologies = rank(vector, L.ideologies.filter(visible), (i) => profiles.ideology.get(i.id));
+  const rankedIdeologies = rank(vector, L.ideologies.filter(visible), (i) => profiles.ideology.get(i.id), visible.religion);
   const topIdeology = rankedIdeologies[0];
   const otherIdeologies = rankedIdeologies.slice(0, 3);
   const distantIdeology = rankedIdeologies[rankedIdeologies.length - 1];
@@ -241,9 +241,9 @@ export function personalityPage(L, personality, ctx) {
   // ── personalidades ──
   const others = L.personalities.filter((p) => p.id !== personality.id && visible(p));
   const personVector = (p) => profiles.personality.get(p.id);
-  const rankedPeople = rank(vector, others, personVector);
+  const rankedPeople = rank(vector, others, personVector, visible.religion);
   const topPerson = rankedPeople[0];
-  const personDims = dimensionMatches(vector, others, personVector, [topPerson.item.id]);
+  const personDims = dimensionMatches(vector, others, personVector, [topPerson.item.id], visible.religion);
   const shownPeople = new Set([topPerson.item.id, ...personDims.map((d) => d.item.id)]);
   const nearPeople = rankedPeople.filter((r) => !shownPeople.has(r.item.id)).slice(0, 8);
   const farPeople = rankedPeople.slice(-3).reverse();
@@ -252,12 +252,12 @@ export function personalityPage(L, personality, ctx) {
   const countryVector = (c) => profiles.country.get(c.id);
   const countryGroups = [false, true].map((historical) => {
     const pool = L.countries.filter((c) => Boolean(c.historical) === historical && visible(c));
-    const ranked = rank(vector, pool, countryVector);
+    const ranked = rank(vector, pool, countryVector, visible.religion);
     const top = ranked[0];
     return {
       historical,
       top,
-      dims: dimensionMatches(vector, pool, countryVector, [top.item.id]),
+      dims: dimensionMatches(vector, pool, countryVector, [top.item.id], visible.religion),
       far: ranked.slice(-3).reverse()
     };
   });

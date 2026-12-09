@@ -87,15 +87,17 @@ public class CountryDimensionMatcherService {
             return null;
         }
 
-        Comparator<Scored> byScore = Comparator.comparingDouble(Scored::score).reversed();
-        Comparator<Scored> byName = Comparator.comparing(scored -> scored.country().name());
+        Comparator<Scored> order = MatchOrder.by(
+                Scored::score,
+                scored -> ReligionFilter.sharesReligion(scored.country().religions(), religion),
+                scored -> scored.country().name());
         List<Scored> scored = countries.stream()
                 .map(country -> new Scored(
                         country,
                         axisWeights != null
                                 ? profileMatchScorer.compatibility(userVector, targetVectorFor(country), axisWeights)
                                 : profileMatchScorer.compatibility(userVector, targetVectorFor(country), axisIds)))
-                .sorted(byScore.thenComparing(byName))
+                .sorted(order)
                 .toList();
 
         List<Double> allScores = scored.stream().map(Scored::score).toList();

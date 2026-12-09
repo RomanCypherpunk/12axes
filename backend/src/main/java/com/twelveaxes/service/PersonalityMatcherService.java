@@ -122,8 +122,9 @@ public class PersonalityMatcherService {
     private List<PersonalityMatch> computeRanking(List<AxisResult> axisResults, String lang, String religion) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
 
-        Comparator<PersonalityCandidate> order = PersonalityOrder.by(
+        Comparator<PersonalityCandidate> order = MatchOrder.by(
                 PersonalityCandidate::compatibility,
+                candidate -> ReligionFilter.sharesReligion(candidate.personality().religions(), religion),
                 candidate -> candidate.personality().category(),
                 candidate -> candidate.personality().name());
 

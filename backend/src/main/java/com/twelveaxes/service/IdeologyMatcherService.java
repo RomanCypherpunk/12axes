@@ -166,14 +166,15 @@ public class IdeologyMatcherService {
                 .mapToObj(i -> new IdeologyCandidate(candidates.get(i).ideology(), candidates.get(i).targetVector(),
                         candidates.get(i).compatibility(), percentiles[i]))
                 .filter(candidate -> ReligionFilter.allows(candidate.ideology().religions(), religion))
-                .sorted(byScoreThenName())
+                .sorted(byScoreThenName(religion))
                 .toList();
     }
 
-    private Comparator<IdeologyCandidate> byScoreThenName() {
-        return Comparator.comparingDouble(IdeologyCandidate::compatibility)
-                .reversed()
-                .thenComparing(candidate -> candidate.ideology().name());
+    private Comparator<IdeologyCandidate> byScoreThenName(String religion) {
+        return MatchOrder.by(
+                IdeologyCandidate::compatibility,
+                candidate -> ReligionFilter.sharesReligion(candidate.ideology().religions(), religion),
+                candidate -> candidate.ideology().name());
     }
 
     private IdeologyCandidate toCandidate(Ideology ideology, Map<String, Double> userVector) {

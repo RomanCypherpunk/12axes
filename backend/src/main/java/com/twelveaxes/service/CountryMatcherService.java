@@ -126,9 +126,10 @@ public class CountryMatcherService {
     private List<CountryMatch> computeRanking(List<AxisResult> axisResults, String lang, String religion) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
 
-        Comparator<CountryCandidate> byCompatibility =
-                Comparator.comparingDouble(CountryCandidate::compatibility).reversed();
-        Comparator<CountryCandidate> byName = Comparator.comparing(candidate -> candidate.country().name());
+        Comparator<CountryCandidate> order = MatchOrder.by(
+                CountryCandidate::compatibility,
+                candidate -> ReligionFilter.sharesReligion(candidate.country().religions(), religion),
+                candidate -> candidate.country().name());
 
         List<CountryCandidate> candidates = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
                 .map(country -> toCandidate(country, userVector))
@@ -141,7 +142,7 @@ public class CountryMatcherService {
         return java.util.stream.IntStream.range(0, candidates.size())
                 .mapToObj(i -> new CountryCandidate(candidates.get(i).country(), candidates.get(i).compatibility(), percentiles[i]))
                 .filter(candidate -> ReligionFilter.allows(candidate.country().religions(), religion))
-                .sorted(byCompatibility.thenComparing(byName))
+                .sorted(order)
                 .map(this::toMatch)
                 .toList();
     }

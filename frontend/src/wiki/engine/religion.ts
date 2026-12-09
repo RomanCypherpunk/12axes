@@ -52,6 +52,13 @@ export function religionAllows(religions: string[] | null | undefined, preferenc
   return matches || !hasSelectable;
 }
 
+/** O perfil tem uma das religiões escolhidas (só desempata a ordem, não filtra): MatchOrder.sharesReligion do backend. */
+export function sharesReligion(religions: string[] | null | undefined, preference: string | null): boolean {
+  if (!religions || religions.length === 0 || preference == null) return false;
+  const preferred = preferredReligions(preference);
+  return religions.some((religion) => preferred.includes(religion));
+}
+
 /**
  * Religião com que a wiki calcula o resultado de um perfil (a mesma do gabarito WikiParityFixtureTest.religionOf): as
  * religiões selecionáveis dele, mais "other" se ele tiver essa marca; sem nenhuma das duas, nenhuma.

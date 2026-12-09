@@ -68,15 +68,18 @@ public class AreaCountryMatcherService {
             return List.of();
         }
         return AREAS.keySet().stream()
-                .map(area -> new AreaCountryMatch(area, best(area, userVector, countries)))
+                .map(area -> new AreaCountryMatch(area, best(area, userVector, countries, religion)))
                 .toList();
     }
 
-    private CountryMatch best(String area, Map<String, Double> userVector, List<Country> countries) {
+    private CountryMatch best(String area, Map<String, Double> userVector, List<Country> countries, String religion) {
         Map<String, Double> weights = weights(area);
         List<Scored> scored = countries.stream()
                 .map(country -> new Scored(country, profileMatchScorer.compatibility(userVector, targetVectorFor(country), weights)))
-                .sorted(Comparator.comparingDouble(Scored::score).reversed().thenComparing(item -> item.country().name()))
+                .sorted(MatchOrder.by(
+                        Scored::score,
+                        item -> ReligionFilter.sharesReligion(item.country().religions(), religion),
+                        item -> item.country().name()))
                 .toList();
         List<Double> allScores = scored.stream().map(Scored::score).toList();
         Scored top = scored.getFirst();
