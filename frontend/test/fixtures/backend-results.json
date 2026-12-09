@@ -319,7 +319,7 @@
   "personality:deng-xiaoping" : {
     "v" : "40.00,16.20,85.00,68.80,56.20,42.50,53.80,61.30,42.50,75.00,42.50,71.20",
     "religion" : null,
-    "ideologies" : [ "socialismo-denguista:100.00:99.70", "capitalismo-de-estado:93.00:99.40", "socialismo-vietnamita:92.70:99.10", "tecnocracia-de-direita:92.50:98.70" ],
+    "ideologies" : [ "socialismo-denguista:100.00:99.70", "socialismo-vietnamita:92.70:99.40", "capitalismo-de-estado:92.60:99.10", "tecnocracia-de-direita:92.50:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:33.40:0.00" ],
     "personalities" : [ "deng-xiaoping:100.00:99.90", "victor-gao:95.00:99.80", "rong-yiren:94.60:99.70", "zhu-rongji:94.10:99.50", "to-lam:93.80:99.40", "hu-jintao:93.30:99.30", "jiang-zemin:92.50:99.00", "hobbes:93.00:99.20" ],
     "personalityDims" : [ "political:zhu-rongji:94.10", "social:victor-gao:95.00", "economic:rong-yiren:94.60" ],
@@ -413,7 +413,7 @@
   "personality:ataturk" : {
     "v" : "11.30,28.70,72.50,85.00,56.30,46.30,61.30,72.50,72.50,85.00,74.00,63.70",
     "religion" : null,
-    "ideologies" : [ "nacionalismo-kemalista:94.20:99.70", "desenvolvimentismo-de-estado:93.50:99.40", "positivismo:92.10:99.10", "capitalismo-de-estado:91.20:98.70" ],
+    "ideologies" : [ "nacionalismo-kemalista:94.20:99.70", "desenvolvimentismo-de-estado:93.50:99.40", "positivismo:92.10:99.10", "capitalismo-de-estado:90.60:98.70" ],
     "bottomIdeology" : [ "paleolibertarianismo:32.70:0.00" ],
     "personalities" : [ "ataturk:100.00:99.90", "ho-chi-minh:94.70:99.70", "janos-kadar:94.70:99.70", "hobbes:93.30:99.50", "hu-jintao:91.50:99.30", "comte:92.30:99.40", "wojciech-jaruzelski:91.00:99.20", "jiang-zemin:90.70:99.10" ],
     "personalityDims" : [ "political:ho-chi-minh:94.70", "social:hobbes:93.30", "economic:janos-kadar:94.70" ],
@@ -764,7 +764,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "64.90"
+      "abovePercent" : "64.60"
     },
     "tension" : null
   },
@@ -982,7 +982,7 @@
   "personality:richard-spencer" : {
     "v" : "70.00,21.20,56.20,96.20,56.20,47.50,66.20,68.80,73.80,66.20,33.80,72.50",
     "religion" : "catholic,protestant,orthodox,other",
-    "ideologies" : [ "castilhismo:89.40:99.70", "arqueofuturismo:87.60:99.40", "imperialismo-federalista:86.80:98.40", "socialismo-denguista:87.10:99.10" ],
+    "ideologies" : [ "castilhismo:89.40:99.70", "arqueofuturismo:87.60:99.40", "imperialismo-federalista:86.80:98.70", "socialismo-denguista:87.10:99.10" ],
     "bottomIdeology" : [ "feminismo-libertario:35.40:0.00" ],
     "personalities" : [ "richard-spencer:100.00:99.90", "julio-de-castilhos:87.90:99.80", "deng-xiaoping:87.10:99.50", "hu-jintao:86.50:99.40", "euclides-da-cunha:87.40:99.70", "aristoteles:86.10:99.30", "friedrich-list:85.60:99.20", "oswald-mosley:85.00:98.80" ],
     "personalityDims" : [ "political:julio-de-castilhos:87.90", "social:euclides-da-cunha:87.40", "economic:deng-xiaoping:87.10" ],
@@ -1557,7 +1557,7 @@
   "personality:frederico-ii-da-prussia" : {
     "v" : "7.50,10.00,66.30,66.30,86.30,21.30,52.50,75.00,77.50,63.70,41.30,58.80",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:95.20:99.70", "bonapartismo:94.90:99.40", "modernismo-reacionario:94.30:98.70", "militarismo:93.70:98.40" ],
+    "ideologies" : [ "capitalismo-de-estado:95.10:99.70", "bonapartismo:94.90:99.40", "modernismo-reacionario:94.30:98.70", "militarismo:93.70:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:27.60:0.00" ],
     "personalities" : [ "frederico-ii-da-prussia:100.00:99.90", "jose-ii-da-austria:98.10:99.80", "bashar-al-assad:95.60:99.50", "oswald-spengler:95.80:99.70", "hobbes:94.50:99.30", "yevgeny-prigozhin:95.20:99.40", "getulio-vargas:94.40:99.20", "chiang-ching-kuo:93.90:98.80" ],
     "personalityDims" : [ "political:jose-ii-da-austria:98.10", "social:oswald-spengler:95.80", "economic:bashar-al-assad:95.60" ],
@@ -2953,7 +2953,7 @@
   "personality:getulio-vargas" : {
     "v" : "10.40,24.50,79.00,75.70,61.00,39.90,67.40,87.30,79.20,52.70,26.20,66.50",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:96.30:99.70", "nacionalismo-varguista:95.90:99.40", "nasakomismo:95.40:99.10", "corporativismo:95.00:98.40" ],
+    "ideologies" : [ "nacionalismo-varguista:95.90:99.70", "nasakomismo:95.40:99.40", "capitalismo-de-estado:95.10:98.70", "corporativismo:95.00:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:25.40:0.00" ],
     "personalities" : [ "getulio-vargas:100.00:99.90", "lukashenko:97.40:99.80", "jose-ii-da-austria:97.30:99.70", "chiang-ching-kuo:97.20:99.50", "oswald-mosley:96.90:99.40", "ernesto-geisel:96.60:99.20", "peron:96.60:99.20", "ziya-gokalp:96.50:99.10" ],
     "personalityDims" : [ "political:lukashenko:97.40", "social:hegel:93.00", "economic:jose-ii-da-austria:97.30" ],
@@ -4802,7 +4802,7 @@
   "personality:friedrich-list" : {
     "v" : "20.00,47.50,65.00,72.50,66.30,30.00,62.50,72.50,80.00,53.80,38.80,70.00",
     "religion" : null,
-    "ideologies" : [ "nacionalismo:97.20:99.70", "nacionalismo-gaullista:95.40:99.40", "mercantilismo:95.20:99.10", "capitalismo-de-estado:94.80:98.40" ],
+    "ideologies" : [ "nacionalismo:97.20:99.70", "nacionalismo-gaullista:95.40:99.40", "mercantilismo:95.20:99.10", "dirigismo:94.80:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:27.70:0.00" ],
     "personalities" : [ "friedrich-list:100.00:99.90", "jozef-pilsudski:96.90:99.70", "ziya-gokalp:97.20:99.80", "hegel:96.70:99.50", "alexander-hamilton:96.20:99.40", "sukarno:95.80:99.30", "charles-de-gaulle:95.70:99.20", "theodore-roosevelt:94.80:99.10" ],
     "personalityDims" : [ "political:jozef-pilsudski:96.90", "social:hegel:96.70", "economic:alexander-hamilton:96.20" ],
@@ -6527,7 +6527,7 @@
   "personality:simon-bolivar" : {
     "v" : "17.50,26.20,65.00,48.80,73.00,30.00,61.30,63.70,62.50,50.00,40.00,52.50",
     "religion" : null,
-    "ideologies" : [ "nacionalismo:92.70:99.70", "bonapartismo:92.50:99.40", "mercantilismo:92.10:99.10", "capitalismo-de-estado:91.40:98.70" ],
+    "ideologies" : [ "nacionalismo:92.70:99.70", "bonapartismo:92.50:99.40", "mercantilismo:92.10:99.10", "corporativismo:90.60:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:24.60:0.00" ],
     "personalities" : [ "simon-bolivar:100.00:99.90", "jozef-pilsudski:95.80:99.70", "jose-bonifacio:96.00:99.80", "hobbes:94.70:99.50", "sukarno:94.30:99.40", "san-martin:93.90:99.20", "jose-ii-da-austria:93.70:99.10", "frederico-ii-da-prussia:93.60:99.00" ],
     "personalityDims" : [ "political:jozef-pilsudski:95.80", "social:jose-bonifacio:96.00", "economic:sukarno:94.30" ],
@@ -6866,7 +6866,7 @@
       "dominantPole" : "Planejamento",
       "balanced" : false,
       "abovePole" : "Planejamento",
-      "abovePercent" : "80.10"
+      "abovePercent" : "80.40"
     },
     "tension" : {
       "first" : "Poder:Liberdade",
@@ -7636,7 +7636,7 @@
   "personality:bashar-al-assad" : {
     "v" : "12.80,17.40,93.30,73.30,88.60,29.30,63.70,77.90,65.70,53.90,29.80,64.10",
     "religion" : null,
-    "ideologies" : [ "bonapartismo:95.60:99.40", "capitalismo-de-estado:95.60:99.40", "militarismo:95.40:98.70", "modernismo-reacionario:94.80:98.40" ],
+    "ideologies" : [ "bonapartismo:95.60:99.70", "militarismo:95.40:99.10", "capitalismo-de-estado:94.80:98.40", "modernismo-reacionario:94.80:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:24.30:0.00" ],
     "personalities" : [ "bashar-al-assad:100.00:99.90", "chiang-ching-kuo:97.40:99.80", "park-chung-hee:96.80:99.70", "kim-il-sung:96.70:99.50", "sergei-melikov:96.30:99.30", "jose-ii-da-austria:96.20:99.20", "getulio-vargas:95.70:99.10", "frederico-ii-da-prussia:95.60:99.00" ],
     "personalityDims" : [ "political:chiang-ching-kuo:97.40", "social:oswald-spengler:93.80", "economic:park-chung-hee:96.80" ],
@@ -8874,7 +8874,7 @@
   "personality:hobbes" : {
     "v" : "11.20,18.80,76.20,58.80,58.80,30.00,53.80,66.20,67.50,67.50,52.50,67.50",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:95.50:99.70", "desenvolvimentismo-de-estado:93.30:99.40", "socialismo-denguista:93.00:99.10", "nacionalismo-kemalista:92.60:98.70" ],
+    "ideologies" : [ "capitalismo-de-estado:95.00:99.70", "desenvolvimentismo-de-estado:93.30:99.40", "socialismo-denguista:93.00:99.10", "nacionalismo-kemalista:92.60:98.70" ],
     "bottomIdeology" : [ "anarcoconservadorismo:30.80:0.00" ],
     "personalities" : [ "hobbes:100.00:99.90", "ito-hirobumi:95.40:99.80", "janos-kadar:94.80:99.70", "simon-bolivar:94.70:99.50", "jose-ii-da-austria:94.60:99.40", "frederico-ii-da-prussia:94.50:99.20", "jose-bonifacio:94.50:99.20", "ernesto-geisel:94.30:99.00" ],
     "personalityDims" : [ "political:ito-hirobumi:95.40", "social:jose-bonifacio:94.50", "economic:janos-kadar:94.80" ],
@@ -9455,7 +9455,7 @@
   "personality:janos-kadar" : {
     "v" : "6.20,11.20,71.20,76.20,56.20,38.80,72.50,75.00,66.20,85.00,41.20,66.20",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:97.50:99.70", "capitalismo-de-estado:94.90:99.10", "nacionalismo-kemalista:94.20:98.70", "socialismo-blanquista:92.90:98.40" ],
+    "ideologies" : [ "socialismo-chines:97.50:99.70", "nacionalismo-kemalista:94.20:99.10", "capitalismo-de-estado:93.50:98.70", "socialismo-blanquista:92.90:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:30.10:0.00" ],
     "personalities" : [ "janos-kadar:100.00:99.90", "hu-jintao:96.50:99.80", "jiang-zemin:96.20:99.70", "wang-huning:96.10:99.50", "getulio-vargas:94.90:99.30", "ho-chi-minh:94.90:99.30", "ataturk:94.70:99.10", "hobbes:94.80:99.20" ],
     "personalityDims" : [ "political:hu-jintao:96.50", "social:hobbes:94.80", "economic:jiang-zemin:96.20" ],
@@ -9760,7 +9760,7 @@
   "personality:pedro-o-grande" : {
     "v" : "5.00,3.80,90.00,31.20,81.20,21.20,55.00,72.50,56.20,60.00,47.50,70.00",
     "religion" : null,
-    "ideologies" : [ "monarquismo-iluminista:97.00:99.70", "bonapartismo:92.70:99.40", "imperialismo-pluralista:92.40:99.10", "capitalismo-de-estado:90.40:98.70" ],
+    "ideologies" : [ "monarquismo-iluminista:97.00:99.70", "bonapartismo:92.70:99.40", "imperialismo-pluralista:92.40:99.10", "capitalismo-de-estado:90.20:98.70" ],
     "bottomIdeology" : [ "anarcoconservadorismo:27.80:0.00" ],
     "personalities" : [ "pedro-o-grande:100.00:99.90", "oda-nobunaga:95.20:99.80", "mohammad-reza-pahlavi:95.00:99.70", "frederico-ii-da-prussia:93.20:99.30", "genghis-khan:93.20:99.30", "hobbes:92.90:99.20", "bashar-al-assad:92.40:99.10", "jose-ii-da-austria:92.30:98.70" ],
     "personalityDims" : [ "political:oda-nobunaga:95.20", "social:hobbes:92.90", "economic:mohammad-reza-pahlavi:95.00" ],
@@ -10071,7 +10071,7 @@
   "personality:jose-bonifacio" : {
     "v" : "16.20,31.20,72.50,48.80,55.00,40.00,53.80,58.80,55.00,48.80,40.00,67.50",
     "religion" : null,
-    "ideologies" : [ "monarquismo-moderador:91.80:99.70", "capitalismo-de-estado:91.00:99.40", "socialismo-denguista:90.80:99.10", "bonapartismo:90.60:98.40" ],
+    "ideologies" : [ "monarquismo-moderador:91.80:99.70", "socialismo-denguista:90.80:99.40", "bonapartismo:90.60:98.40", "capitalismo-de-estado:90.60:98.40" ],
     "bottomIdeology" : [ "anarco-naturalismo:29.80:0.00" ],
     "personalities" : [ "jose-bonifacio:100.00:99.90", "simon-bolivar:96.00:99.80", "delfim-netto:95.50:99.70", "hobbes:94.50:99.50", "ernesto-geisel:93.80:99.40", "ito-hirobumi:93.70:99.20", "san-martin:93.70:99.20", "lachlan-macquarie:93.60:99.10" ],
     "personalityDims" : [ "political:simon-bolivar:96.00", "social:hobbes:94.50", "economic:delfim-netto:95.50" ],
@@ -10200,7 +10200,7 @@
   "personality:ernesto-geisel" : {
     "v" : "13.80,20.00,77.50,68.80,62.50,40.00,50.00,71.20,70.00,42.50,25.00,68.80",
     "religion" : null,
-    "ideologies" : [ "bonapartismo:96.30:99.70", "corporativismo:96.10:99.40", "capitalismo-de-estado:95.90:99.10", "autoritarismo-modernizador:94.60:98.70" ],
+    "ideologies" : [ "bonapartismo:96.30:99.70", "corporativismo:96.10:99.40", "capitalismo-de-estado:95.60:99.10", "autoritarismo-modernizador:94.60:98.70" ],
     "bottomIdeology" : [ "anarcopacifismo:25.70:0.00" ],
     "personalities" : [ "ernesto-geisel:100.00:99.90", "bismarck:97.90:99.80", "deodoro-da-fonseca:97.70:99.70", "vitor-emanuel-iii:96.70:99.40", "getulio-vargas:96.60:99.30", "hegel:96.50:99.20", "hjalmar-schacht:97.20:99.50", "chiang-ching-kuo:96.30:99.10" ],
     "personalityDims" : [ "political:bismarck:97.90", "social:hegel:96.50", "economic:deodoro-da-fonseca:97.70" ],
@@ -13921,7 +13921,7 @@
   "personality:jiang-zemin" : {
     "v" : "11.20,12.50,93.80,78.80,56.20,53.80,67.50,80.00,48.80,87.50,35.00,78.80",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:97.60:99.70", "socialismo-vietnamita:95.20:99.40", "capitalismo-de-estado:93.90:99.10", "nacionalismo-kemalista:92.90:98.70" ],
+    "ideologies" : [ "socialismo-chines:97.60:99.70", "socialismo-vietnamita:95.20:99.40", "capitalismo-de-estado:92.90:98.70", "nacionalismo-kemalista:92.90:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:34.30:0.00" ],
     "personalities" : [ "jiang-zemin:100.00:99.90", "wang-huning:98.80:99.80", "janos-kadar:96.20:99.50", "hu-jintao:95.70:99.40", "victor-gao:96.30:99.70", "zhu-rongji:95.00:99.30", "to-lam:94.80:99.20", "chiang-ching-kuo:93.20:99.00" ],
     "personalityDims" : [ "political:wang-huning:98.80", "social:victor-gao:96.30", "economic:janos-kadar:96.20" ],
@@ -13968,7 +13968,7 @@
   "personality:hu-jintao" : {
     "v" : "15.00,13.80,65.00,70.00,53.80,57.50,62.50,73.80,55.00,83.80,33.80,73.80",
     "religion" : null,
-    "ideologies" : [ "nacionalismo-kemalista:95.10:99.70", "capitalismo-de-estado:94.80:99.40", "socialismo-chines:94.40:99.10", "socialismo-vietnamita:94.30:98.70" ],
+    "ideologies" : [ "nacionalismo-kemalista:95.10:99.70", "socialismo-chines:94.40:99.40", "socialismo-vietnamita:94.30:99.10", "autoritarismo-modernizador:93.90:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:35.80:0.00" ],
     "personalities" : [ "hu-jintao:100.00:99.90", "janos-kadar:96.50:99.80", "jiang-zemin:95.70:99.70", "zhu-rongji:95.30:99.50", "to-lam:95.00:99.20", "victor-gao:95.20:99.30", "rong-yiren:95.20:99.30", "wojciech-jaruzelski:93.70:99.00" ],
     "personalityDims" : [ "political:janos-kadar:96.50", "social:victor-gao:95.20", "economic:jiang-zemin:95.70" ],
@@ -14778,7 +14778,7 @@
   "personality:nero" : {
     "v" : "15.00,13.80,86.20,66.20,77.50,22.50,58.80,71.20,65.00,36.20,72.50,75.00",
     "religion" : "other",
-    "ideologies" : [ "bonapartismo:91.40:99.40", "militarismo:90.30:99.10", "imperialismo:89.70:98.40", "capitalismo-de-estado:90.00:98.70" ],
+    "ideologies" : [ "bonapartismo:91.40:99.40", "militarismo:90.30:99.10", "imperialismo:89.70:98.70", "capitalismo-de-estado:89.50:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:28.80:0.00" ],
     "personalities" : [ "nero:100.00:99.90", "julio-cesar:93.00:99.50", "jose-ii-da-austria:93.10:99.70", "bashar-al-assad:92.60:99.40", "pedro-o-grande:92.30:99.30", "frederico-ii-da-prussia:92.00:99.10", "hobbes:92.00:99.10", "alexandre-o-grande:91.00:98.70" ],
     "personalityDims" : [ "political:julio-cesar:93.00", "social:hobbes:92.00", "economic:jose-ii-da-austria:93.10" ],
@@ -16833,7 +16833,7 @@
   "personality:mohammad-reza-pahlavi" : {
     "v" : "8.00,9.00,95.70,56.70,69.50,24.50,37.50,82.60,61.00,38.40,39.30,71.30",
     "religion" : "shia",
-    "ideologies" : [ "bonapartismo:96.60:99.70", "militarismo:94.80:99.40", "capitalismo-autoritario:94.00:99.10", "imperialismo:93.30:98.70" ],
+    "ideologies" : [ "bonapartismo:96.60:99.70", "militarismo:94.80:99.40", "capitalismo-autoritario:94.00:99.10", "capitalismo-de-estado:93.50:98.70" ],
     "bottomIdeology" : [ "anarcopacifismo:24.60:0.00" ],
     "personalities" : [ "mohammad-reza-pahlavi:100.00:99.90", "julio-cesar:95.30:99.70", "pedro-o-grande:95.00:99.50", "ernesto-geisel:94.90:99.40", "bashar-al-assad:94.80:99.20", "nero:94.20:99.10", "jose-ii-da-austria:94.00:98.70", "napoleao-bonaparte:93.60:98.60" ],
     "personalityDims" : [ "political:julio-cesar:95.30", "social:hobbes:92.00", "economic:pedro-o-grande:95.00" ],
@@ -17396,7 +17396,7 @@
   "personality:oda-nobunaga" : {
     "v" : "17.50,4.30,88.60,47.10,93.30,12.60,54.20,74.30,40.70,83.70,46.40,84.40",
     "religion" : null,
-    "ideologies" : [ "monarquismo-iluminista:96.50:99.70", "liberalismo-autoritario:91.10:99.40", "capitalismo-de-estado:90.60:99.10", "modernismo-reacionario:89.60:98.70" ],
+    "ideologies" : [ "monarquismo-iluminista:96.50:99.70", "liberalismo-autoritario:91.10:99.40", "capitalismo-de-estado:90.40:99.10", "modernismo-reacionario:89.60:98.70" ],
     "bottomIdeology" : [ "anarcoconservadorismo:32.50:0.00" ],
     "personalities" : [ "oda-nobunaga:100.00:99.90", "pedro-o-grande:95.20:99.80", "genghis-khan:91.40:99.70", "bashar-al-assad:91.20:99.50", "xi-jinping:91.10:99.40", "wang-huning:90.60:99.20", "victor-gao:91.00:99.30", "frederico-ii-da-prussia:90.10:99.10" ],
     "personalityDims" : [ "political:pedro-o-grande:95.20", "social:victor-gao:91.00", "economic:genghis-khan:91.40" ],
@@ -17695,7 +17695,7 @@
   "personality:victor-gao" : {
     "v" : "19.90,28.10,82.60,68.60,64.50,43.40,64.90,77.90,32.40,78.90,41.70,76.00",
     "religion" : null,
-    "ideologies" : [ "socialismo-vietnamita:97.00:99.70", "capitalismo-de-estado:95.10:99.40", "socialismo-denguista:95.00:99.10", "socialismo-chines:94.60:98.70" ],
+    "ideologies" : [ "socialismo-vietnamita:97.00:99.70", "socialismo-denguista:95.00:99.40", "socialismo-chines:94.60:99.10", "capitalismo-de-estado:94.20:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:33.10:0.00" ],
     "personalities" : [ "victor-gao:100.00:99.90", "zhu-rongji:97.00:99.80", "jiang-zemin:96.30:99.70", "hu-jintao:95.20:99.50", "deng-xiaoping:95.00:99.40", "to-lam:94.80:99.30", "wang-huning:94.70:99.20", "chiang-ching-kuo:93.70:99.10" ],
     "personalityDims" : [ "political:zhu-rongji:97.00", "social:hobbes:91.70", "economic:jiang-zemin:96.30" ],
@@ -17924,7 +17924,7 @@
   "personality:jose-ii-da-austria" : {
     "v" : "6.80,16.20,69.50,66.90,73.10,21.00,63.70,73.10,81.20,50.00,34.40,70.10",
     "religion" : null,
-    "ideologies" : [ "bonapartismo:97.00:99.70", "capitalismo-de-estado:95.40:98.70", "nasakomismo:95.40:98.70", "corporativismo:94.70:98.40" ],
+    "ideologies" : [ "bonapartismo:97.00:99.70", "nasakomismo:95.40:99.10", "corporativismo:94.70:98.70", "capitalismo-de-estado:94.60:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:24.80:0.00" ],
     "personalities" : [ "jose-ii-da-austria:100.00:99.90", "frederico-ii-da-prussia:98.10:99.80", "getulio-vargas:97.30:99.70", "bashar-al-assad:96.20:99.40", "ernesto-geisel:96.10:99.20", "ziya-gokalp:96.20:99.40", "ramiro-ledesma-ramos:96.10:99.20", "chiang-ching-kuo:95.40:99.10" ],
     "personalityDims" : [ "political:frederico-ii-da-prussia:98.10", "social:hobbes:94.60", "economic:getulio-vargas:97.30" ],
@@ -20106,7 +20106,7 @@
   "personality:oswald-mosley" : {
     "v" : "8.00,16.20,77.90,94.80,53.30,40.70,60.20,88.50,88.70,56.30,19.00,77.20",
     "religion" : "catholic,protestant,other",
-    "ideologies" : [ "fascismo-britanico:96.50:99.70", "nacionalismo-varguista:96.00:99.40", "neonazismo:93.30:98.70", "nacional-sindicalismo:92.50:97.80" ],
+    "ideologies" : [ "fascismo-britanico:96.50:99.70", "nacionalismo-varguista:96.00:99.40", "neonazismo:93.30:98.70", "nacional-sindicalismo:92.50:98.10" ],
     "bottomIdeology" : [ "feminismo-libertario:29.20:0.00" ],
     "personalities" : [ "oswald-mosley:100.00:99.90", "getulio-vargas:96.90:99.80", "floriano-peixoto:94.90:99.70", "park-chung-hee:94.80:99.50", "guillaume-faye:94.10:99.40", "jose-ii-da-austria:93.50:99.20", "joao-figueiredo:92.80:98.60", "ernesto-geisel:93.40:99.10" ],
     "personalityDims" : [ "political:getulio-vargas:96.90", "social:hegel:88.60", "economic:floriano-peixoto:94.90" ],
@@ -21409,7 +21409,7 @@
   "personality:to-lam" : {
     "v" : "17.50,32.90,91.00,72.10,46.20,68.10,53.00,69.50,43.10,74.10,39.30,71.30",
     "religion" : null,
-    "ideologies" : [ "socialismo-vietnamita:96.40:99.70", "nacionalismo-kemalista:94.00:99.40", "socialismo-denguista:93.80:99.10", "capitalismo-de-estado:91.20:98.70" ],
+    "ideologies" : [ "socialismo-vietnamita:96.40:99.70", "nacionalismo-kemalista:94.00:99.40", "socialismo-denguista:93.80:99.10", "capitalismo-de-estado:90.80:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:37.10:0.00" ],
     "personalities" : [ "to-lam:100.00:99.90", "zhu-rongji:97.10:99.80", "hu-jintao:95.00:99.70", "jiang-zemin:94.80:99.40", "victor-gao:94.80:99.40", "rong-yiren:94.70:99.30", "deng-xiaoping:93.80:99.20", "wojciech-jaruzelski:92.90:99.10" ],
     "personalityDims" : [ "political:zhu-rongji:97.10", "social:victor-gao:94.80", "economic:hu-jintao:95.00" ],
@@ -23305,7 +23305,7 @@
   "personality:jozef-pilsudski" : {
     "v" : "22.30,41.20,73.10,56.70,85.00,26.90,59.00,70.70,66.90,53.90,31.00,67.70",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:95.60:99.70", "nacionalismo:95.50:99.40", "bonapartismo:95.30:98.70", "mercantilismo:95.30:98.70" ],
+    "ideologies" : [ "nacionalismo:95.50:99.70", "bonapartismo:95.30:99.10", "mercantilismo:95.30:99.10", "capitalismo-de-estado:94.70:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:27.60:0.00" ],
     "personalities" : [ "jozef-pilsudski:100.00:99.90", "yevgeny-prigozhin:97.50:99.80", "hegel:96.80:99.50", "friedrich-list:96.90:99.70", "simon-bolivar:95.80:99.30", "sukarno:95.80:99.30", "chiang-ching-kuo:95.70:99.20", "theodore-roosevelt:95.30:99.10" ],
     "personalityDims" : [ "political:simon-bolivar:95.80", "social:hegel:96.80", "economic:yevgeny-prigozhin:97.50" ],
@@ -25254,7 +25254,7 @@
   "personality:floriano-peixoto" : {
     "v" : "15.10,32.90,77.90,76.90,76.70,40.00,66.10,81.40,80.00,81.30,16.70,66.50",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:96.10:99.40", "capitalismo-de-estado:95.40:99.10", "nacionalismo-kemalista:94.50:98.70", "modernismo-reacionario:94.10:98.40" ],
+    "ideologies" : [ "socialismo-chines:96.10:99.40", "nacionalismo-kemalista:94.50:99.10", "capitalismo-de-estado:94.40:98.70", "modernismo-reacionario:94.10:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:30.00:0.00" ],
     "personalities" : [ "floriano-peixoto:100.00:99.90", "chiang-ching-kuo:96.20:99.80", "slobodan-milosevic:95.80:99.70", "getulio-vargas:95.70:99.50", "bashar-al-assad:95.00:99.40", "oswald-mosley:94.90:99.30", "park-chung-hee:94.50:99.10", "ziya-gokalp:94.50:99.10" ],
     "personalityDims" : [ "political:chiang-ching-kuo:96.20", "social:sergei-korolev:93.40", "economic:slobodan-milosevic:95.80" ],
@@ -27380,7 +27380,7 @@
   "personality:euclides-da-cunha" : {
     "v" : "23.20,49.50,49.50,76.90,52.90,42.40,67.30,75.50,68.10,88.40,17.90,74.90",
     "religion" : null,
-    "ideologies" : [ "nacionalismo-kemalista:94.90:99.70", "tridemismo:92.70:99.40", "capitalismo-de-estado:91.50:99.10", "dirigismo:91.20:98.70" ],
+    "ideologies" : [ "nacionalismo-kemalista:94.90:99.70", "tridemismo:92.70:99.40", "dirigismo:91.20:99.10", "nacionalismo-gaullista:90.40:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:36.30:0.00" ],
     "personalities" : [ "euclides-da-cunha:100.00:99.90", "giovanni-giolitti:94.60:99.80", "hu-jintao:92.90:99.70", "floriano-peixoto:92.50:99.50", "wojciech-jaruzelski:92.40:99.40", "hayato-ikeda:92.10:99.10", "nicola-bombacci:92.10:99.10", "friedrich-list:92.30:99.30" ],
     "personalityDims" : [ "political:giovanni-giolitti:94.60", "social:confucio:89.30", "economic:hu-jintao:92.90" ],
@@ -27703,7 +27703,7 @@
   "personality:chiang-ching-kuo" : {
     "v" : "16.30,30.50,89.80,71.00,73.10,35.20,59.00,75.50,62.10,61.00,17.90,67.70",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:97.70:99.70", "socialismo-chines:95.20:99.40", "bonapartismo:95.10:99.10", "nacionalismo-kemalista:93.70:98.40" ],
+    "ideologies" : [ "capitalismo-de-estado:97.20:99.70", "socialismo-chines:95.20:99.40", "bonapartismo:95.10:99.10", "nacionalismo-kemalista:93.70:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:25.70:0.00" ],
     "personalities" : [ "chiang-ching-kuo:100.00:99.90", "bashar-al-assad:97.40:99.80", "getulio-vargas:97.20:99.70", "ernesto-geisel:96.30:99.50", "floriano-peixoto:96.20:99.40", "park-chung-hee:96.00:99.30", "jozef-pilsudski:95.70:99.20", "lukashenko:95.60:99.00" ],
     "personalityDims" : [ "political:bashar-al-assad:97.40", "social:victor-gao:93.70", "economic:getulio-vargas:97.20" ],
@@ -31430,7 +31430,7 @@
   "personality:delfim-netto" : {
     "v" : "23.50,21.00,73.10,48.10,49.30,41.20,49.40,74.30,64.50,55.60,25.30,79.60",
     "religion" : null,
-    "ideologies" : [ "autoritarismo-modernizador:94.10:99.40", "capitalismo-de-estado:94.10:99.40", "socialismo-denguista:92.50:99.10", "cameralismo:91.80:98.70" ],
+    "ideologies" : [ "autoritarismo-modernizador:94.10:99.70", "capitalismo-de-estado:93.90:99.40", "socialismo-denguista:92.50:99.10", "cameralismo:91.80:98.70" ],
     "bottomIdeology" : [ "anarcopacifismo:31.80:0.00" ],
     "personalities" : [ "delfim-netto:100.00:99.90", "ernesto-geisel:95.60:99.80", "jose-bonifacio:95.50:99.70", "ito-hirobumi:94.50:99.40", "rong-yiren:94.50:99.40", "hobbes:94.30:99.30", "sukarno:93.20:99.20", "chiang-ching-kuo:92.70:99.10" ],
     "personalityDims" : [ "political:ernesto-geisel:95.60", "social:jose-bonifacio:95.50", "economic:ito-hirobumi:94.50" ],
@@ -31553,7 +31553,7 @@
   "personality:zhu-rongji" : {
     "v" : "16.30,26.90,82.60,69.80,52.10,56.20,44.90,71.10,29.40,90.80,38.10,74.90",
     "religion" : null,
-    "ideologies" : [ "socialismo-vietnamita:94.70:99.70", "socialismo-denguista:94.10:99.40", "autoritarismo-modernizador:92.10:99.10", "capitalismo-de-estado:91.70:98.70" ],
+    "ideologies" : [ "socialismo-vietnamita:94.70:99.70", "socialismo-denguista:94.10:99.40", "autoritarismo-modernizador:92.10:99.10", "capitalismo-de-estado:91.80:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:34.30:0.00" ],
     "personalities" : [ "zhu-rongji:100.00:99.90", "to-lam:97.10:99.80", "victor-gao:97.00:99.70", "hu-jintao:95.30:99.50", "jiang-zemin:95.00:99.40", "goh-keng-swee:94.60:99.30", "deng-xiaoping:94.10:99.20", "rong-yiren:93.50:99.10" ],
     "personalityDims" : [ "political:to-lam:97.10", "social:victor-gao:97.00", "economic:hu-jintao:95.30" ],
@@ -32868,7 +32868,7 @@
   "personality:wang-huning" : {
     "v" : "8.00,6.70,95.70,75.70,62.40,48.30,70.90,81.40,52.60,93.20,31.00,73.70",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:97.90:99.70", "capitalismo-de-estado:93.00:98.70", "socialismo-vietnamita:93.00:98.70", "comunismo-nacional:92.10:98.40" ],
+    "ideologies" : [ "socialismo-chines:97.90:99.70", "socialismo-vietnamita:93.00:99.10", "comunismo-nacional:92.10:98.70", "socialismo-blanquista:92.00:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:32.30:0.00" ],
     "personalities" : [ "wang-huning:100.00:99.90", "jiang-zemin:98.80:99.80", "janos-kadar:96.10:99.70", "xi-jinping:95.20:99.50", "victor-gao:94.70:99.40", "hu-jintao:94.40:99.30", "floriano-peixoto:94.00:99.20", "zhou-enlai:93.80:99.10" ],
     "personalityDims" : [ "political:jiang-zemin:98.80", "social:victor-gao:94.70", "economic:janos-kadar:96.10" ],
@@ -34752,7 +34752,7 @@
   "personality:yevgeny-prigozhin" : {
     "v" : "23.80,38.00,71.50,67.80,90.40,15.70,46.20,72.10,71.70,55.30,27.10,71.40",
     "religion" : null,
-    "ideologies" : [ "bonapartismo:96.70:99.70", "capitalismo-de-estado:96.10:99.40", "mercantilismo:95.60:99.10", "militarismo:94.40:98.10" ],
+    "ideologies" : [ "bonapartismo:96.70:99.70", "capitalismo-de-estado:96.30:99.40", "mercantilismo:95.60:99.10", "militarismo:94.40:98.10" ],
     "bottomIdeology" : [ "anarcopacifismo:26.00:0.00" ],
     "personalities" : [ "yevgeny-prigozhin:100.00:99.90", "jozef-pilsudski:97.50:99.80", "chiang-ching-kuo:95.60:99.50", "ziya-gokalp:96.00:99.70", "jose-ii-da-austria:95.30:99.20", "julio-cesar:95.30:99.20", "frederico-ii-da-prussia:95.20:99.00", "vitor-emanuel-iii:95.10:98.80" ],
     "personalityDims" : [ "political:jozef-pilsudski:97.50", "social:hegel:95.30", "economic:chiang-ching-kuo:95.60" ],
@@ -35749,7 +35749,7 @@
       "dominantPole" : "Protecionismo",
       "balanced" : false,
       "abovePole" : "Protecionismo",
-      "abovePercent" : "51.60"
+      "abovePercent" : "51.90"
     },
     "tension" : null
   },
@@ -36513,7 +36513,7 @@
   "personality:ziya-gokalp" : {
     "v" : "16.80,45.10,73.10,83.50,79.70,26.40,68.30,75.00,86.00,50.60,31.90,66.60",
     "religion" : null,
-    "ideologies" : [ "nacionalismo-gaullista:96.40:99.70", "nasakomismo:96.10:99.40", "nacionalismo:95.40:99.10", "capitalismo-de-estado:94.50:98.70" ],
+    "ideologies" : [ "nacionalismo-gaullista:96.40:99.70", "nasakomismo:96.10:99.40", "nacionalismo:95.40:99.10", "socialismo-patriotico:94.40:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:26.30:0.00" ],
     "personalities" : [ "ziya-gokalp:100.00:99.90", "getulio-vargas:96.50:99.70", "friedrich-list:97.20:99.80", "jose-ii-da-austria:96.20:99.50", "vladimir-zhirinovsky:95.90:99.30", "ramiro-ledesma-ramos:95.60:99.10", "yevgeny-prigozhin:96.00:99.40", "chiang-ching-kuo:95.40:98.80" ],
     "personalityDims" : [ "political:getulio-vargas:96.50", "social:hegel:94.90", "economic:friedrich-list:97.20" ],
@@ -38033,7 +38033,7 @@
   "personality:ito-hirobumi" : {
     "v" : "13.00,31.20,76.10,63.20,62.10,26.50,37.70,55.70,61.50,64.60,25.20,67.80",
     "religion" : null,
-    "ideologies" : [ "mercantilismo:96.10:99.70", "ateismo-tradicionalista:95.30:99.40", "capitalismo-de-estado:95.00:99.10", "tecnocracia-de-direita:94.90:98.70" ],
+    "ideologies" : [ "mercantilismo:96.10:99.70", "capitalismo-de-estado:95.50:99.40", "ateismo-tradicionalista:95.30:99.10", "tecnocracia-de-direita:94.90:98.70" ],
     "bottomIdeology" : [ "anarcopacifismo:26.80:0.00" ],
     "personalities" : [ "ito-hirobumi:100.00:99.90", "deodoro-da-fonseca:96.80:99.80", "hjalmar-schacht:96.50:99.70", "ernesto-geisel:95.70:99.50", "chiang-ching-kuo:94.90:99.30", "jozef-pilsudski:94.70:99.20", "hobbes:95.40:99.40", "delfim-netto:94.50:99.10" ],
     "personalityDims" : [ "political:deodoro-da-fonseca:96.80", "social:hobbes:95.40", "economic:hjalmar-schacht:96.50" ],
@@ -38831,7 +38831,7 @@
   "ideology:socialismo-denguista" : {
     "v" : "40.00,16.20,85.00,68.80,56.20,42.50,53.80,61.30,42.50,75.00,42.50,71.20",
     "religion" : null,
-    "ideologies" : [ "socialismo-denguista:100.00:99.70", "capitalismo-de-estado:93.00:99.40", "socialismo-vietnamita:92.70:99.10", "tecnocracia-de-direita:92.50:98.70" ],
+    "ideologies" : [ "socialismo-denguista:100.00:99.70", "socialismo-vietnamita:92.70:99.40", "capitalismo-de-estado:92.60:99.10", "tecnocracia-de-direita:92.50:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:33.40:0.00" ],
     "personalities" : [ "deng-xiaoping:100.00:99.90", "victor-gao:95.00:99.80", "rong-yiren:94.60:99.70", "zhu-rongji:94.10:99.50", "to-lam:93.80:99.40", "hu-jintao:93.30:99.30", "jiang-zemin:92.50:99.00", "hobbes:93.00:99.20" ],
     "personalityDims" : [ "political:zhu-rongji:94.10", "social:victor-gao:95.00", "economic:rong-yiren:94.60" ],
@@ -39217,7 +39217,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "64.90"
+      "abovePercent" : "64.60"
     },
     "tension" : null
   },
@@ -39422,7 +39422,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "58.50"
+      "abovePercent" : "58.20"
     },
     "tension" : null
   },
@@ -40073,7 +40073,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "58.50"
+      "abovePercent" : "58.20"
     },
     "tension" : null
   },
@@ -42109,7 +42109,7 @@
       "dominantPole" : "Planejamento",
       "balanced" : false,
       "abovePole" : "Planejamento",
-      "abovePercent" : "80.10"
+      "abovePercent" : "80.40"
     },
     "tension" : {
       "first" : "Poder:Liberdade",
@@ -43454,7 +43454,7 @@
   "ideology:autoritarismo-modernizador" : {
     "v" : "7.50,6.20,71.20,63.70,51.20,40.00,37.50,86.20,52.50,66.20,16.20,61.30",
     "religion" : null,
-    "ideologies" : [ "autoritarismo-modernizador:100.00:99.70", "capitalismo-de-estado:94.60:99.40", "socialismo-chines:91.40:99.10", "bonapartismo:90.00:98.70" ],
+    "ideologies" : [ "autoritarismo-modernizador:100.00:99.70", "capitalismo-de-estado:94.90:99.40", "socialismo-chines:91.40:99.10", "bonapartismo:90.00:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:27.90:0.00" ],
     "personalities" : [ "ernesto-geisel:94.60:99.90", "hu-jintao:93.90:99.70", "deodoro-da-fonseca:93.70:99.50", "ito-hirobumi:93.60:99.40", "chiang-ching-kuo:93.50:99.30", "delfim-netto:94.10:99.80", "getulio-vargas:92.50:99.20", "mohammad-reza-pahlavi:92.10:99.00" ],
     "personalityDims" : [ "political:hu-jintao:93.90", "social:hobbes:91.60", "economic:deodoro-da-fonseca:93.70" ],
@@ -47874,7 +47874,7 @@
   "ideology:futurismo" : {
     "v" : "21.20,30.00,63.70,75.00,97.50,10.00,58.80,73.80,78.80,90.00,67.50,92.50",
     "religion" : null,
-    "ideologies" : [ "futurismo:100.00:99.70", "modernismo-reacionario:91.80:99.40", "socialismo-blanquista:91.50:99.10", "capitalismo-de-estado:88.70:98.40" ],
+    "ideologies" : [ "futurismo:100.00:99.70", "modernismo-reacionario:91.80:99.40", "socialismo-blanquista:91.50:99.10", "capitalismo-de-estado:88.20:98.40" ],
     "bottomIdeology" : [ "paleolibertarianismo:31.20:0.00" ],
     "personalities" : [ "marinetti:92.80:99.90", "ramiro-ledesma-ramos:91.70:99.80", "frederico-ii-da-prussia:89.70:99.70", "georges-clemenceau:89.60:99.50", "oda-nobunaga:89.50:99.40", "subhas-chandra-bose:88.70:99.10", "mao-zedong:88.50:98.80", "vladimir-zhirinovsky:88.50:98.80" ],
     "personalityDims" : [ "political:ramiro-ledesma-ramos:91.70", "social:sergei-korolev:89.00", "economic:frederico-ii-da-prussia:89.70" ],
@@ -48537,7 +48537,7 @@
   "ideology:nacionalismo-kemalista" : {
     "v" : "10.40,44.80,76.70,81.70,55.70,53.80,61.30,75.50,74.00,78.90,38.10,68.90",
     "religion" : null,
-    "ideologies" : [ "nacionalismo-kemalista:100.00:99.70", "capitalismo-de-estado:95.20:99.40", "dirigismo:93.20:98.70", "socialismo-chines:93.20:98.70" ],
+    "ideologies" : [ "nacionalismo-kemalista:100.00:99.70", "capitalismo-de-estado:94.20:99.40", "dirigismo:93.20:98.70", "socialismo-chines:93.20:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:33.30:0.00" ],
     "personalities" : [ "wojciech-jaruzelski:96.40:99.90", "hu-jintao:95.10:99.80", "floriano-peixoto:94.50:99.50", "euclides-da-cunha:94.90:99.70", "getulio-vargas:94.40:99.40", "janos-kadar:94.20:99.10", "ataturk:94.20:99.10", "sun-yat-sen:94.10:99.00" ],
     "personalityDims" : [ "political:hu-jintao:95.10", "social:euclides-da-cunha:94.90", "economic:floriano-peixoto:94.50" ],
@@ -49605,7 +49605,7 @@
   "ideology:socialismo-chines" : {
     "v" : "14.00,18.60,87.40,72.10,56.40,36.40,77.40,86.50,58.60,84.90,27.40,64.10",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:100.00:99.70", "capitalismo-de-estado:94.50:99.10", "nacionalismo-kemalista:93.20:98.70", "socialismo-vietnamita:93.00:98.40" ],
+    "ideologies" : [ "socialismo-chines:100.00:99.70", "nacionalismo-kemalista:93.20:99.10", "socialismo-vietnamita:93.00:98.70", "capitalismo-de-estado:92.90:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:29.90:0.00" ],
     "personalities" : [ "jiang-zemin:97.60:99.80", "janos-kadar:97.50:99.70", "wang-huning:97.90:99.90", "floriano-peixoto:96.10:99.50", "zhou-enlai:95.70:99.40", "xi-jinping:95.50:99.30", "wojciech-jaruzelski:95.30:99.20", "chiang-ching-kuo:95.20:99.10" ],
     "personalityDims" : [ "political:janos-kadar:97.50", "social:victor-gao:94.60", "economic:floriano-peixoto:96.10" ],
@@ -52220,24 +52220,24 @@
     }
   },
   "ideology:capitalismo-de-estado" : {
-    "v" : "22.60,25.70,78.30,71.50,71.60,36.00,51.40,81.30,64.90,68.10,34.70,77.30",
+    "v" : "22.60,25.70,78.30,71.50,71.60,36.00,42.70,80.50,64.50,68.10,34.70,77.30",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:100.00:99.70", "nacionalismo-kemalista:95.20:99.40", "autoritarismo-modernizador:94.60:99.10", "socialismo-chines:94.50:98.70" ],
-    "bottomIdeology" : [ "feminismo-libertario:30.50:0.00" ],
-    "personalities" : [ "chiang-ching-kuo:97.70:99.90", "getulio-vargas:96.30:99.80", "ernesto-geisel:95.90:99.50", "bashar-al-assad:95.60:99.30", "jozef-pilsudski:95.60:99.30", "hobbes:95.50:99.20", "yevgeny-prigozhin:96.10:99.70", "floriano-peixoto:95.40:99.00" ],
-    "personalityDims" : [ "political:getulio-vargas:96.30", "social:hobbes:95.50", "economic:ernesto-geisel:95.90" ],
-    "bottomPersonalities" : [ "ezra-heywood:31.40:0.00", "konkin:31.50:0.10", "lysander-spooner:33.00:0.30" ],
-    "countryTop" : [ "china:95.80:99.50" ],
-    "countryHistorical" : [ "prussia:95.20:99.20" ],
-    "countries" : [ "china:95.80:99.50", "prussia:95.20:99.20", "polonia-socialista:94.30:98.90" ],
-    "countryDims" : [ "political:polonia-socialista:94.30", "social:cazaquistao:95.60", "economic:siria-de-assad:95.00" ],
-    "bottomCountries" : [ "islandia-medieval:38.80:0.00", "eua-oregon:43.30:0.30", "ucrania-territorio-livre:43.40:0.50" ],
-    "partyTop" : [ "partido-comunista-da-china:95.10:98.90" ],
-    "partyHistorical" : [ "partido-democratico-republicano-coreia:95.70:99.60" ],
-    "parties" : [ "partido-democratico-republicano-coreia:95.70:99.60", "casa-pahlavi:95.20:99.20", "partido-comunista-da-china:95.10:98.90" ],
-    "partyDims" : [ "political:casa-pahlavi:95.20", "social:partido-rastakhiz:94.90", "economic:casa-de-bonaparte:92.10" ],
-    "bottomParties" : [ "partido-libertario-eua:33.60:0.00", "ezln:37.80:0.40", "partido-verde-eua:41.90:0.80" ],
-    "values" : [ "politicos:partocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:nacionalismo", "nacao:nacionalismo-modernizador", "economicos:desenvolvimentismo", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo" ],
+    "ideologies" : [ "capitalismo-de-estado:100.00:99.70", "autoritarismo-modernizador:94.90:99.40", "nacionalismo-kemalista:94.20:99.10", "bonapartismo:93.90:98.70" ],
+    "bottomIdeology" : [ "anarcopacifismo:29.90:0.00" ],
+    "personalities" : [ "chiang-ching-kuo:97.20:99.90", "ernesto-geisel:95.60:99.70", "ito-hirobumi:95.50:99.50", "yevgeny-prigozhin:96.30:99.80", "frederico-ii-da-prussia:95.10:99.30", "getulio-vargas:95.10:99.30", "bashar-al-assad:94.80:99.10", "jozef-pilsudski:94.70:99.00" ],
+    "personalityDims" : [ "political:ernesto-geisel:95.60", "social:hobbes:95.00", "economic:ito-hirobumi:95.50" ],
+    "bottomPersonalities" : [ "ezra-heywood:32.40:0.00", "elisee-reclus:32.50:0.10", "subcomandante-marcos:33.00:0.20" ],
+    "countryTop" : [ "china:95.10:99.20" ],
+    "countryHistorical" : [ "prussia:95.10:99.20" ],
+    "countries" : [ "china:95.10:99.20", "prussia:95.10:99.20", "ruanda:94.90:98.90" ],
+    "countryDims" : [ "political:ruanda:94.90", "social:cazaquistao:95.40", "economic:republica-de-veneza:94.50" ],
+    "bottomCountries" : [ "islandia-medieval:40.20:0.00", "chiapas:41.80:0.30", "ucrania-territorio-livre:42.10:0.50" ],
+    "partyTop" : [ "partido-comunista-da-china:94.60:98.90" ],
+    "partyHistorical" : [ "partido-democratico-republicano-coreia:96.10:99.60" ],
+    "parties" : [ "partido-democratico-republicano-coreia:96.10:99.60", "casa-pahlavi:95.00:99.20", "partido-comunista-da-china:94.60:98.90" ],
+    "partyDims" : [ "political:casa-pahlavi:95.00", "social:casa-de-bonaparte:95.10", "economic:batalhao-azov:91.30" ],
+    "bottomParties" : [ "partido-libertario-eua:35.70:0.00", "ezln:36.40:0.40", "partido-verde-eua:40.50:0.80" ],
+    "values" : [ "politicos:partocracia", "territorial:centralismo", "controle-social:regimentalismo", "externa:nacionalismo", "nacao:nacionalismo-modernizador", "economicos:corporativismo", "sociedade:conservadorismo-secular", "tecnologicos:industrialismo" ],
     "unusual" : {
       "axisId" : "representacao",
       "userPercent" : "25.70",
@@ -52250,13 +52250,13 @@
     },
     "common" : {
       "axisId" : "comercio",
-      "userPercent" : "64.90",
+      "userPercent" : "64.50",
       "catalogMedian" : "62.50",
-      "distanceFromMedian" : "2.40",
+      "distanceFromMedian" : "2.00",
       "dominantPole" : "Protecionismo",
       "balanced" : false,
       "abovePole" : "Protecionismo",
-      "abovePercent" : "51.60"
+      "abovePercent" : "51.30"
     },
     "tension" : {
       "first" : "Religião:Irreligioso",
@@ -53425,7 +53425,7 @@
   "country:china" : {
     "v" : "12.00,12.00,93.80,77.50,72.00,32.00,62.00,78.80,62.00,83.80,30.00,73.80",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:97.40:99.70", "capitalismo-de-estado:95.80:99.10", "modernismo-reacionario:94.60:98.70", "tecno-fascismo:93.20:98.40" ],
+    "ideologies" : [ "socialismo-chines:97.40:99.70", "capitalismo-de-estado:95.10:99.10", "modernismo-reacionario:94.60:98.70", "tecno-fascismo:93.20:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:29.50:0.00" ],
     "personalities" : [ "xi-jinping:97.80:99.80", "wang-huning:98.30:99.90", "jiang-zemin:96.60:99.70", "floriano-peixoto:96.30:99.50", "bashar-al-assad:95.90:99.40", "janos-kadar:95.80:99.30", "chiang-ching-kuo:95.60:99.20", "park-chung-hee:95.40:99.10" ],
     "personalityDims" : [ "political:wang-huning:98.30", "social:victor-gao:93.50", "economic:jiang-zemin:96.60" ],
@@ -53566,7 +53566,7 @@
   "country:vietna" : {
     "v" : "13.80,20.00,86.20,70.00,56.20,48.80,58.80,70.00,38.80,71.20,37.50,60.00",
     "religion" : null,
-    "ideologies" : [ "socialismo-vietnamita:96.40:99.70", "socialismo-denguista:96.10:99.40", "socialismo-chines:94.00:99.10", "autoritarismo-modernizador:93.80:98.40" ],
+    "ideologies" : [ "socialismo-vietnamita:96.40:99.70", "socialismo-denguista:96.10:99.40", "socialismo-chines:94.00:99.10", "autoritarismo-modernizador:93.80:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:32.10:0.00" ],
     "personalities" : [ "to-lam:97.20:99.90", "victor-gao:97.10:99.80", "zhu-rongji:96.30:99.70", "deng-xiaoping:96.10:99.50", "hu-jintao:95.90:99.30", "rong-yiren:95.90:99.30", "jiang-zemin:95.40:99.20", "chiang-ching-kuo:93.80:98.80" ],
     "personalityDims" : [ "political:zhu-rongji:96.30", "social:victor-gao:97.10", "economic:deng-xiaoping:96.10" ],
@@ -54094,7 +54094,7 @@
   "country:republica-de-veneza" : {
     "v" : "21.20,30.00,68.80,66.20,62.50,28.70,31.20,68.80,57.50,36.20,33.80,71.20",
     "religion" : null,
-    "ideologies" : [ "bonapartismo:95.30:99.70", "mercantilismo:94.20:99.40", "nacionalismo:94.00:99.10", "capitalismo-autoritario:93.70:98.70" ],
+    "ideologies" : [ "bonapartismo:95.30:99.70", "mercantilismo:94.20:99.40", "nacionalismo:94.00:99.10", "capitalismo-autoritario:93.70:98.40" ],
     "bottomIdeology" : [ "anarco-naturalismo:24.20:0.00" ],
     "personalities" : [ "vitor-emanuel-iii:96.90:99.80", "deodoro-da-fonseca:96.80:99.70", "ernesto-geisel:96.70:99.40", "richard-nixon:96.70:99.40", "hegel:96.50:99.30", "hjalmar-schacht:96.90:99.80", "adnan-menderes:96.20:99.20", "hirohito:95.90:99.10" ],
     "personalityDims" : [ "political:deodoro-da-fonseca:96.80", "social:hegel:96.50", "economic:ernesto-geisel:96.70" ],
@@ -54316,7 +54316,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "64.90"
+      "abovePercent" : "64.60"
     },
     "tension" : null
   },
@@ -54357,7 +54357,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "58.50"
+      "abovePercent" : "58.20"
     },
     "tension" : null
   },
@@ -55120,14 +55120,14 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "61.10"
+      "abovePercent" : "60.80"
     },
     "tension" : null
   },
   "country:prussia" : {
     "v" : "7.50,10.00,66.30,66.30,86.30,21.30,52.50,75.00,77.50,63.70,41.30,58.80",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:95.20:99.70", "bonapartismo:94.90:99.40", "modernismo-reacionario:94.30:98.70", "militarismo:93.70:98.40" ],
+    "ideologies" : [ "capitalismo-de-estado:95.10:99.70", "bonapartismo:94.90:99.40", "modernismo-reacionario:94.30:98.70", "militarismo:93.70:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:27.60:0.00" ],
     "personalities" : [ "frederico-ii-da-prussia:100.00:99.90", "jose-ii-da-austria:98.10:99.80", "bashar-al-assad:95.60:99.50", "oswald-spengler:95.80:99.70", "hobbes:94.50:99.30", "yevgeny-prigozhin:95.20:99.40", "getulio-vargas:94.40:99.20", "chiang-ching-kuo:93.90:98.80" ],
     "personalityDims" : [ "political:jose-ii-da-austria:98.10", "social:oswald-spengler:95.80", "economic:bashar-al-assad:95.60" ],
@@ -56000,7 +56000,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "58.50"
+      "abovePercent" : "58.20"
     },
     "tension" : null
   },
@@ -58124,7 +58124,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "62.70"
+      "abovePercent" : "62.30"
     },
     "tension" : null
   },
@@ -59352,7 +59352,7 @@
   "country:siria-de-assad" : {
     "v" : "10.40,11.40,93.30,78.10,83.80,15.00,57.80,73.10,58.60,69.40,28.60,48.70",
     "religion" : null,
-    "ideologies" : [ "militarismo:94.50:99.70", "socialismo-chines:94.10:99.10", "capitalismo-de-estado:93.10:98.70", "modernismo-reacionario:93.00:98.40" ],
+    "ideologies" : [ "militarismo:94.50:99.70", "socialismo-chines:94.10:99.10", "modernismo-reacionario:93.00:98.70", "capitalismo-de-estado:92.70:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:25.00:0.00" ],
     "personalities" : [ "bashar-al-assad:97.70:99.90", "kim-il-sung:95.90:99.70", "hafez-al-assad:95.70:99.50", "xi-jinping:95.60:99.40", "oswald-spengler:96.20:99.80", "chiang-ching-kuo:95.20:99.30", "frederico-ii-da-prussia:95.10:99.10", "park-chung-hee:94.90:99.00" ],
     "personalityDims" : [ "political:kim-il-sung:95.90", "social:oswald-spengler:96.20", "economic:hafez-al-assad:95.70" ],
@@ -60173,7 +60173,7 @@
   "country:turquia-de-ataturk" : {
     "v" : "3.20,22.10,88.60,86.40,54.50,61.00,61.30,76.70,87.10,92.00,40.50,72.50",
     "religion" : null,
-    "ideologies" : [ "nacionalismo-kemalista:95.20:99.70", "socialismo-chines:93.50:99.40", "capitalismo-de-estado:91.30:98.70", "comunismo-nacional:90.70:98.40" ],
+    "ideologies" : [ "nacionalismo-kemalista:95.20:99.70", "socialismo-chines:93.50:99.40", "capitalismo-de-estado:90.70:98.40", "comunismo-nacional:90.70:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:34.80:0.00" ],
     "personalities" : [ "janos-kadar:94.70:99.80", "nicolae-ceausescu:94.60:99.70", "jiang-zemin:94.50:99.50", "wang-huning:95.00:99.90", "floriano-peixoto:94.40:99.40", "oswald-mosley:93.80:99.30", "walter-ulbricht:93.60:99.20", "ataturk:93.10:99.10" ],
     "personalityDims" : [ "political:nicolae-ceausescu:94.60", "social:hobbes:89.10", "economic:jiang-zemin:94.50" ],
@@ -61570,7 +61570,7 @@
   "country:chongqing" : {
     "v" : "16.30,19.80,95.70,73.30,61.70,50.20,73.20,85.00,52.60,92.00,28.60,79.60",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:98.30:99.70", "socialismo-vietnamita:94.10:99.40", "capitalismo-de-estado:94.00:99.10", "nacionalismo-kemalista:93.00:98.40" ],
+    "ideologies" : [ "socialismo-chines:98.30:99.70", "socialismo-vietnamita:94.10:99.40", "nacionalismo-kemalista:93.00:98.70", "capitalismo-de-estado:92.70:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:32.60:0.00" ],
     "personalities" : [ "jiang-zemin:99.10:99.90", "wang-huning:98.90:99.80", "victor-gao:95.80:99.70", "janos-kadar:95.40:99.50", "floriano-peixoto:95.00:99.40", "zhou-enlai:94.60:99.30", "hu-jintao:94.50:99.20", "xi-jinping:94.20:99.10" ],
     "personalityDims" : [ "political:wang-huning:98.90", "social:victor-gao:95.80", "economic:janos-kadar:95.40" ],
@@ -62121,7 +62121,7 @@
   "country:uzbequistao" : {
     "v" : "8.00,31.70,93.30,85.20,48.60,69.30,56.60,76.70,61.00,74.10,11.90,68.90",
     "religion" : "sunni",
-    "ideologies" : [ "nacionalismo-kemalista:94.40:99.70", "socialismo-chines:93.50:99.40", "capitalismo-de-estado:91.00:99.10", "autoritarismo-modernizador:90.80:98.70" ],
+    "ideologies" : [ "nacionalismo-kemalista:94.40:99.70", "socialismo-chines:93.50:99.40", "autoritarismo-modernizador:90.80:99.10", "capitalismo-de-estado:90.70:98.70" ],
     "bottomIdeology" : [ "criptoanarquismo:35.40:0.00" ],
     "personalities" : [ "jiang-zemin:95.60:99.90", "to-lam:94.50:99.80", "wang-huning:93.70:99.70", "chiang-ching-kuo:93.20:99.50", "floriano-peixoto:93.00:99.40", "getulio-vargas:92.90:99.20", "hu-jintao:92.90:99.20", "janos-kadar:91.50:98.70" ],
     "personalityDims" : [ "political:to-lam:94.50", "social:victor-gao:90.30", "economic:chiang-ching-kuo:93.20" ],
@@ -62168,7 +62168,7 @@
   "country:cazaquistao" : {
     "v" : "12.80,29.30,77.90,56.70,47.40,61.00,49.40,69.50,55.00,58.70,19.00,77.20",
     "religion" : null,
-    "ideologies" : [ "autoritarismo-modernizador:93.70:99.70", "nacionalismo-kemalista:92.30:99.40", "capitalismo-de-estado:92.20:99.10", "socialismo-denguista:91.40:98.70" ],
+    "ideologies" : [ "autoritarismo-modernizador:93.70:99.70", "nacionalismo-kemalista:92.30:99.40", "capitalismo-de-estado:92.10:99.10", "socialismo-denguista:91.40:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:33.50:0.00" ],
     "personalities" : [ "delfim-netto:97.00:99.90", "to-lam:95.40:99.80", "rong-yiren:95.00:99.70", "ernesto-geisel:94.40:99.40", "hu-jintao:94.10:99.30", "confucio:94.40:99.40", "jose-bonifacio:93.80:99.20", "ito-hirobumi:92.90:99.10" ],
     "personalityDims" : [ "political:to-lam:95.40", "social:confucio:94.40", "economic:rong-yiren:95.00" ],
@@ -62385,7 +62385,7 @@
   "country:azerbaijao" : {
     "v" : "16.30,26.90,77.90,68.60,80.20,32.90,54.20,71.90,53.80,70.60,20.20,70.10",
     "religion" : "shia",
-    "ideologies" : [ "capitalismo-de-estado:98.20:99.70", "socialismo-baathista:94.70:99.40", "autoritarismo-modernizador:94.30:98.70", "socialismo-chines:94.30:98.70" ],
+    "ideologies" : [ "capitalismo-de-estado:98.00:99.70", "socialismo-baathista:94.70:99.40", "autoritarismo-modernizador:94.30:98.70", "socialismo-chines:94.30:98.70" ],
     "bottomIdeology" : [ "criptoanarquismo:30.60:0.00" ],
     "personalities" : [ "chiang-ching-kuo:98.60:99.90", "yevgeny-prigozhin:96.50:99.80", "bashar-al-assad:96.20:99.70", "jozef-pilsudski:96.00:99.50", "ito-hirobumi:95.90:99.40", "victor-gao:95.60:99.30", "floriano-peixoto:95.40:99.10", "park-chung-hee:95.40:99.10" ],
     "personalityDims" : [ "political:bashar-al-assad:96.20", "social:victor-gao:95.60", "economic:yevgeny-prigozhin:96.50" ],
@@ -62714,7 +62714,7 @@
   "country:tadjiquistao" : {
     "v" : "14.00,21.00,87.40,78.10,54.00,49.50,54.20,68.30,50.20,59.90,13.10,61.80",
     "religion" : null,
-    "ideologies" : [ "autoritarismo-modernizador:95.30:99.70", "capitalismo-de-estado:94.10:99.40", "socialismo-denguista:93.10:99.10", "nacionalismo-kemalista:93.00:98.70" ],
+    "ideologies" : [ "autoritarismo-modernizador:95.30:99.70", "capitalismo-de-estado:93.60:99.40", "socialismo-denguista:93.10:99.10", "nacionalismo-kemalista:93.00:98.70" ],
     "bottomIdeology" : [ "criptoanarquismo:30.70:0.00" ],
     "personalities" : [ "chiang-ching-kuo:96.10:99.70", "deodoro-da-fonseca:96.10:99.70", "ernesto-geisel:96.10:99.70", "to-lam:95.30:99.40", "ito-hirobumi:94.90:99.30", "confucio:95.40:99.50", "hu-jintao:94.20:99.20", "getulio-vargas:93.50:99.00" ],
     "personalityDims" : [ "political:deodoro-da-fonseca:96.10", "social:confucio:95.40", "economic:ernesto-geisel:96.10" ],
@@ -63060,7 +63060,7 @@
   "country:ruanda" : {
     "v" : "2.00,21.00,88.60,57.90,71.90,18.60,38.70,68.30,44.30,62.20,27.40,80.80",
     "religion" : null,
-    "ideologies" : [ "capitalismo-autoritario:96.10:99.70", "bonapartismo:94.50:99.40", "capitalismo-de-estado:94.20:99.10", "liberalismo-autoritario:93.50:98.70" ],
+    "ideologies" : [ "capitalismo-autoritario:96.10:99.70", "capitalismo-de-estado:94.90:99.40", "bonapartismo:94.50:99.10", "liberalismo-autoritario:93.50:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:26.00:0.00" ],
     "personalities" : [ "mohammad-reza-pahlavi:95.80:99.90", "ito-hirobumi:95.40:99.80", "chiang-ching-kuo:94.80:99.70", "pedro-o-grande:94.60:99.50", "lee-kuan-yew:94.20:99.40", "oda-nobunaga:93.90:99.30", "ferdinand-marcos:93.80:99.20", "bashar-al-assad:93.70:99.10" ],
     "personalityDims" : [ "political:ito-hirobumi:95.40", "social:hobbes:92.30", "economic:chiang-ching-kuo:94.80" ],
@@ -63782,7 +63782,7 @@
   "country:primeira-republica-francesa" : {
     "v" : "12.80,55.50,71.90,80.70,85.00,13.80,66.10,83.80,84.80,88.10,36.00,74.90",
     "religion" : null,
-    "ideologies" : [ "futurismo:93.60:99.40", "modernismo-reacionario:92.20:99.10", "capitalismo-de-estado:90.90:98.70", "socialismo-blanquista:90.30:98.40" ],
+    "ideologies" : [ "futurismo:93.60:99.40", "modernismo-reacionario:92.20:99.10", "socialismo-blanquista:90.30:98.70", "comunismo-maoista:90.20:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:33.40:0.00" ],
     "personalities" : [ "georges-clemenceau:95.40:99.90", "floriano-peixoto:94.80:99.80", "ramiro-ledesma-ramos:94.50:99.70", "slobodan-milosevic:94.10:99.40", "ziya-gokalp:93.30:99.20", "marinetti:92.80:99.10", "subhas-chandra-bose:91.70:98.80", "vladimir-zhirinovsky:91.50:98.50" ],
     "personalityDims" : [ "political:floriano-peixoto:94.80", "social:eduard-limonov:91.10", "economic:slobodan-milosevic:94.10" ],
@@ -64092,7 +64092,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "60.80"
+      "abovePercent" : "60.40"
     },
     "tension" : {
       "first" : "Estrutura:Federal",
@@ -66318,7 +66318,7 @@
   "country:franca-de-gaulle" : {
     "v" : "16.40,58.50,78.20,77.90,74.30,26.90,64.90,83.80,76.40,58.00,19.40,67.70",
     "religion" : null,
-    "ideologies" : [ "nacionalismo-gaullista:98.00:99.70", "socialismo-patriotico:95.40:99.40", "nacionalismo:93.60:99.10", "capitalismo-de-estado:93.40:98.40" ],
+    "ideologies" : [ "nacionalismo-gaullista:98.00:99.70", "socialismo-patriotico:95.40:99.40", "nacionalismo:93.60:99.10", "nasakomismo:93.30:98.40" ],
     "bottomIdeology" : [ "criptoanarquismo:29.40:0.00" ],
     "personalities" : [ "ziya-gokalp:97.80:99.90", "john-curtin:95.90:99.50", "gennady-zyuganov:95.70:99.40", "chiang-ching-kuo:95.60:99.20", "floriano-peixoto:95.50:99.10", "friedrich-list:95.60:99.20", "getulio-vargas:95.10:99.00", "sergei-melikov:94.70:98.70" ],
     "personalityDims" : [ "political:john-curtin:95.90", "social:hegel:92.30", "economic:gennady-zyuganov:95.70" ],
@@ -66799,7 +66799,7 @@
   "country:polonia-socialista" : {
     "v" : "14.00,31.70,85.00,74.50,57.60,30.50,84.10,91.30,68.10,71.80,33.30,73.70",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:98.20:99.70", "capitalismo-de-estado:94.30:99.10", "comunismo-nacional:93.80:98.40", "socialismo-patriotico:93.80:98.40" ],
+    "ideologies" : [ "socialismo-chines:98.20:99.70", "comunismo-nacional:93.80:98.70", "socialismo-patriotico:93.80:98.70", "nacionalismo-kemalista:93.70:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:28.60:0.00" ],
     "personalities" : [ "getulio-vargas:96.50:99.90", "zhou-enlai:96.40:99.80", "floriano-peixoto:96.30:99.50", "gamal-abdel-nasser:96.30:99.50", "wojciech-jaruzelski:95.80:99.40", "janos-kadar:95.70:99.30", "hafez-al-assad:95.00:99.10", "chiang-ching-kuo:94.90:99.00" ],
     "personalityDims" : [ "political:zhou-enlai:96.40", "social:sergei-korolev:95.40", "economic:floriano-peixoto:96.30" ],
@@ -68640,7 +68640,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "67.40"
+      "abovePercent" : "67.10"
     },
     "tension" : null
   },
@@ -69081,7 +69081,7 @@
   "party:partido-comunista-da-china" : {
     "v" : "9.20,21.00,94.50,85.20,73.10,29.30,57.80,80.20,68.10,84.90,25.00,80.80",
     "religion" : null,
-    "ideologies" : [ "modernismo-reacionario:95.70:99.40", "socialismo-chines:95.50:99.10", "tecno-fascismo:95.20:98.70", "capitalismo-de-estado:95.10:98.40" ],
+    "ideologies" : [ "modernismo-reacionario:95.70:99.40", "socialismo-chines:95.50:99.10", "tecno-fascismo:95.20:98.70", "capitalismo-de-estado:94.60:98.40" ],
     "bottomIdeology" : [ "feminismo-libertario:30.50:0.00" ],
     "personalities" : [ "xi-jinping:98.10:99.90", "floriano-peixoto:96.40:99.80", "wang-huning:96.20:99.70", "slobodan-milosevic:95.20:99.50", "park-chung-hee:95.10:99.40", "kim-jong-un:95.00:99.30", "chiang-ching-kuo:94.90:99.20", "jiang-zemin:94.70:99.10" ],
     "personalityDims" : [ "political:floriano-peixoto:96.40", "social:victor-gao:91.10", "economic:slobodan-milosevic:95.20" ],
@@ -74075,7 +74075,7 @@
   "party:casa-pahlavi" : {
     "v" : "6.80,21.00,82.60,69.80,81.40,10.20,55.40,77.90,50.20,57.50,40.50,86.80",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:95.20:99.70", "bonapartismo:94.80:99.40", "capitalismo-autoritario:93.60:98.70", "modernismo-reacionario:93.10:98.10" ],
+    "ideologies" : [ "capitalismo-de-estado:95.00:99.70", "bonapartismo:94.80:99.40", "capitalismo-autoritario:93.60:98.70", "modernismo-reacionario:93.10:98.10" ],
     "bottomIdeology" : [ "anarco-naturalismo:27.90:0.00" ],
     "personalities" : [ "bashar-al-assad:96.10:99.90", "mohammad-reza-pahlavi:95.20:99.80", "jose-ii-da-austria:95.10:99.70", "oda-nobunaga:94.70:99.40", "chiang-ching-kuo:94.60:99.30", "yevgeny-prigozhin:94.70:99.40", "frederico-ii-da-prussia:94.30:99.10", "xi-jinping:94.30:99.10" ],
     "personalityDims" : [ "political:mohammad-reza-pahlavi:95.20", "social:hobbes:92.80", "economic:jose-ii-da-austria:95.10" ],
@@ -75078,7 +75078,7 @@
   "party:partido-comunista-do-vietna" : {
     "v" : "8.00,18.60,95.70,73.30,49.80,57.40,70.90,82.60,40.70,89.60,33.30,63.00",
     "religion" : null,
-    "ideologies" : [ "socialismo-chines:96.90:99.70", "socialismo-vietnamita:96.20:99.40", "nacionalismo-kemalista:91.90:99.10", "capitalismo-de-estado:91.00:98.40" ],
+    "ideologies" : [ "socialismo-chines:96.90:99.70", "socialismo-vietnamita:96.20:99.40", "nacionalismo-kemalista:91.90:99.10", "socialismo-denguista:91.00:98.70" ],
     "bottomIdeology" : [ "feminismo-libertario:36.00:0.00" ],
     "personalities" : [ "jiang-zemin:98.70:99.90", "wang-huning:97.60:99.80", "victor-gao:95.90:99.70", "to-lam:95.30:99.50", "zhu-rongji:95.20:99.40", "janos-kadar:94.80:99.30", "hu-jintao:94.60:99.20", "wojciech-jaruzelski:93.70:99.10" ],
     "personalityDims" : [ "political:wang-huning:97.60", "social:victor-gao:95.90", "economic:to-lam:95.30" ],
@@ -75847,7 +75847,7 @@
   "party:partido-democratico-republicano-coreia" : {
     "v" : "13.70,26.90,93.60,78.10,76.70,26.90,41.10,76.70,57.40,62.20,13.10,77.20",
     "religion" : null,
-    "ideologies" : [ "capitalismo-de-estado:95.70:99.70", "capitalismo-autoritario:95.50:99.40", "militarismo:94.60:99.10", "bonapartismo:94.40:98.70" ],
+    "ideologies" : [ "capitalismo-de-estado:96.10:99.70", "capitalismo-autoritario:95.50:99.40", "militarismo:94.60:99.10", "bonapartismo:94.40:98.70" ],
     "bottomIdeology" : [ "anarco-naturalismo:28.20:0.00" ],
     "personalities" : [ "park-chung-hee:98.00:99.90", "chiang-ching-kuo:97.20:99.80", "bashar-al-assad:96.30:99.50", "suharto:96.30:99.50", "ferdinand-marcos:95.80:99.40", "sergei-melikov:94.80:99.30", "floriano-peixoto:94.70:99.20", "xi-jinping:94.50:98.80" ],
     "personalityDims" : [ "political:chiang-ching-kuo:97.20", "social:oswald-spengler:91.30", "economic:bashar-al-assad:96.30" ],
