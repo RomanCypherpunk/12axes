@@ -39,11 +39,10 @@ import { PreviewSwitch } from '../results/PreviewSwitch';
 import { usePremiumAccess } from '../results/usePremiumAccess';
 import { LockIcon } from '../results/LockIcon';
 import { SectionShareButton, type ShareKind } from '../results/SectionShareButton';
-import { CsvIcon, DownloadIcon, Ring, ShareImageIcon } from './primitives';
+import { DownloadIcon, Ring, ShareImageIcon } from './primitives';
 import { track } from '../../utils/analytics';
 import { pdfButtonAction } from '../../utils/pdfAccess';
 import { paywallEnabled, paywallMode, salesOpen } from '../../utils/paywallFlag';
-import { downloadRankingXlsx } from '../../utils/rankingXlsx';
 
 // Modo de desenvolvimento local do Relatório Completo: abre sem pagamento (o backend também precisa de PREMIUM_DEV_OPEN).
 // Fica fora do build de produção porque a variável só existe em frontend/.env.local.
@@ -305,11 +304,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         {printingPdf ? t.generatingPdf : SALES_OPEN || hasPremium ? t.downloadPdfFull : t.downloadPdf}{' '}
         {SALES_OPEN && !hasPremium ? <LockIcon className="e-btn-lock" /> : <DownloadIcon />}
       </button>
-      {shownReport && (
-        <button className="e-btn e-btn-ghost" type="button" onClick={() => void downloadRankingXlsx(shownReport.ranking, LANG, top.category)}>
-          {t.exportCsv} <CsvIcon />
-        </button>
-      )}
     </div>
   );
 
@@ -335,13 +329,13 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             <PhraseSection match={top} />
           </article>
 
-          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
+          {/* Cartão do resultado e as ações (compartilhar e PDF completo): logo depois da ideologia. */}
+          <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
 
-          <div className="e-actions">
-            <button className="e-btn e-btn-ghost" type="button" onClick={onShare} disabled={isSharing}>
-              {isSharing ? t.generatingPng : t.saveOrShare} <ShareImageIcon />
-            </button>
-          </div>
+          {actions}
+          {error && <p className="inline-error" role="alert">{error}</p>}
+
+          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
 
           <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
 
@@ -382,12 +376,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             results={axisResults}
             footer={shareButton('countries')}
           />
-
-          {/* Cartão do resultado e as ações (compartilhar, PDF, planilha): logo depois dos países. */}
-          <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
-
-          {actions}
-          {error && <p className="inline-error" role="alert">{error}</p>}
 
           <CountryMapSection
             results={result.axes}
@@ -455,7 +443,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             SALES_OPEN && <PaywallSection access={access} onOpen={openPaywall} result={result} axes={axes} results={axisResults} religion={religion ?? null} />
           )}
 
-          {hasPremium && actions}
 
           {celebrating && <UnlockCelebration name={top.name} category={top.category} token={premiumToken ?? (devCelebrate ? 'token-de-teste' : null)} onClose={() => setCelebrationClosed(true)} />}
 

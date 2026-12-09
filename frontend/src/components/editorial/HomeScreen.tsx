@@ -81,14 +81,41 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
               </span>
             </h1>
             <p className="e-lead">{t.introLead}</p>
-            <div className="e-hero-actions">
-              <button className="e-btn e-btn-primary" type="button" onClick={onOpenChooser}>
-                {t.startQuiz} <ArrowIcon />
-              </button>
-              <a className="e-btn e-btn-ghost" href="#guia-eixos">
-                {t.seeAxes}
-              </a>
-            </div>
+            {/* Escolher a versão aqui já começa o quiz: nenhuma vem marcada, a pessoa escolhe ao clicar. */}
+            <ul className="e-hero-fmts" aria-label={t.variantTitlePre + t.variantTitleEm}>
+              {QUIZ_FORMATS.map((format) => (
+                <li key={format.variant}>
+                  <button className="e-hero-fmt" type="button" onClick={() => onStart(format.variant)} aria-label={format.action}>
+                    <span className="e-hero-fmt-main">
+                      <span className="e-hero-fmt-top">
+                        <span className="e-fmt-tag">{format.label}</span>
+                        {format.featured && <span className="e-hero-fmt-rec">{t.recommended}</span>}
+                      </span>
+                      <span className="e-hero-fmt-num">
+                        <strong>{format.count}</strong> {format.countWord}
+                      </span>
+                    </span>
+                    <span className="e-hero-fmt-meta">
+                      <span>
+                        <ClockIcon />
+                        {format.duration}
+                      </span>
+                      <span className="e-hero-fmt-depth" role="img" aria-label={t.depthAria(format.depth)}>
+                        {t.depthLabel}
+                        <span className="e-depth" aria-hidden="true">
+                          {[1, 2, 3].map((level) => (
+                            <i key={level} className={level <= format.depth ? 'e-on' : undefined} />
+                          ))}
+                        </span>
+                      </span>
+                    </span>
+                    <span className="e-hero-fmt-go" aria-hidden="true">
+                      <ArrowIcon />
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
             <ul className="e-hero-labels">
               {t.heroLabels.map((label) => (
                 <li key={label}>{label}</li>
