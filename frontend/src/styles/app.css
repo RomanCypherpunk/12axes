@@ -12877,17 +12877,17 @@ html[data-quiz-theme="dark"] .e-nav-actions .e-pref > summary {
 /* Celular: o cabeçalho do quiz mostra só idioma e tema (região e religião ficam no desktop),
    e o botão de tema segue o mesmo contorno, altura e espaçamento do botão de idioma. */
 @media (max-width: 760px) {
-  .e-nav-actions .e-pref:nth-of-type(n + 2) { display: none; }
-  .e-nav-actions { gap: 6px; }
-  .e-nav-actions .theme-toggle {
+  .app-shell[data-screen="quiz"] .e-nav-actions .e-pref:nth-of-type(n + 2) { display: none; }
+  .app-shell[data-screen="quiz"] .e-nav-actions { gap: 6px; }
+  .app-shell[data-screen="quiz"] .e-nav-actions .theme-toggle {
     width: 38px;
     height: 38px;
     border: 1.5px solid #D2CEC2;
     background: transparent;
     color: #6F736E;
   }
-  .e-nav-actions .theme-toggle svg { width: 20px; height: 20px; }
-  html[data-quiz-theme="dark"] .e-nav-actions .theme-toggle {
+  .app-shell[data-screen="quiz"] .e-nav-actions .theme-toggle svg { width: 20px; height: 20px; }
+  html[data-quiz-theme="dark"] .app-shell[data-screen="quiz"] .e-nav-actions .theme-toggle {
     border-color: #3A3F3B;
     color: #A7ABA5;
   }
