@@ -150,6 +150,8 @@ export interface Strings {
   redoQuiz: string;
   regionLabel: string;
   regionRecommended: string;
+  regionShortNames: Record<'latam' | 'europe' | 'asia' | 'global', string>;
+  religionNoneShort: string;
   regionQuestion: string;
   regionHelp: string;
   regionNames: Record<'latam' | 'europe' | 'asia' | 'global', string>;

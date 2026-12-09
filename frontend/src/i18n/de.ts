@@ -54,6 +54,8 @@ export const de: DeepPartial<Strings> = {
   redoQuiz: 'Test wiederholen',
   regionLabel: "Region",
   regionRecommended: "Empfohlen",
+  regionShortNames: { latam: "Lateinamerika", europe: "Nordamerika und Europa", asia: "Asien und Australien", global: "Die ganze Welt" },
+  religionNoneShort: "Keine Religion",
   regionQuestion: "Wähle die Region deines Quiz",
   regionHelp: "Wähle die Region, damit das Ergebnis nur Persönlichkeiten und Parteien von dort zeigt, etwa Politiker aus deinem Land. Europa umfasst Russland und Nordamerika; Asien umfasst den Nahen Osten und Ozeanien. Ideologien anderer Orte (wie der Peronismus oder der chinesische Sozialismus) fallen ebenfalls weg; Länder werden immer alle gezeigt. Mit Die ganze Welt siehst du den ganzen Katalog, auch Afrika.",
   regionNames: { latam: "Nur Lateinamerika", europe: "Nur Nordamerika und Europa", asia: "Nur Asien und Ozeanien", global: "Die ganze Welt" },

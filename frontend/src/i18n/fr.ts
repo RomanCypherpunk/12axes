@@ -54,6 +54,8 @@ export const fr: DeepPartial<Strings> = {
   redoQuiz: 'Repasser le test',
   regionLabel: "Région",
   regionRecommended: "Recommandé",
+  regionShortNames: { latam: "Amérique latine", europe: "Amérique du Nord et Europe", asia: "Asie et Australie", global: "Le monde entier" },
+  religionNoneShort: "Sans religion",
   regionQuestion: "Choisissez la région de votre quiz",
   regionHelp: "Choisissez la région pour que le résultat ne montre que des personnalités et des partis de là-bas, comme les politiciens de votre pays. L’Europe inclut la Russie et l’Amérique du Nord ; l’Asie inclut le Moyen-Orient et l’Océanie. Les idéologies d’autres lieux (comme le péronisme ou le socialisme chinois) sont aussi exclues, et tous les pays restent affichés. Avec Le monde entier, vous voyez tout le catalogue, Afrique comprise.",
   regionNames: { latam: "Amérique latine uniquement", europe: "Amérique du Nord et Europe uniquement", asia: "Asie et Océanie uniquement", global: "Le monde entier" },

@@ -53,6 +53,8 @@ export const zh: Strings = {
   redoQuiz: '重新测试',
   regionLabel: "地区",
   regionRecommended: "推荐",
+  regionShortNames: { latam: "拉丁美洲", europe: "北美和欧洲", asia: "亚洲和澳大利亚", global: "全世界" },
+  religionNoneShort: "无宗教",
   regionQuestion: "选择你的测试地区",
   regionHelp: "选择地区，结果只会显示该地区的人物和政党，例如你所在国家的政治人物。欧洲包括俄罗斯和北美；亚洲包括中东和大洋洲。其他地方特有的意识形态（如庇隆主义或中国特色社会主义）也不会出现，国家则始终全部显示。选择“全世界”可查看完整目录，包括非洲。",
   regionNames: { latam: "仅拉丁美洲", europe: "仅北美和欧洲", asia: "仅亚洲和大洋洲", global: "全世界" },

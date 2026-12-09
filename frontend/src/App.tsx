@@ -34,7 +34,8 @@ import {
 } from './utils/quizProgress';
 import { InfoSheet } from './components/results/InfoSheet';
 import { RELIGION_ICONS, RELIGION_QUESTION_ICON } from './data/religionIcons';
-import { REGION_FLAGS, REGION_OPTION_IDS, REGION_STEP_ID, REGIONS, regionFromChoices, regionParam, setRegion } from './utils/region';
+import { getRegion, REGION_FLAGS, REGION_OPTION_IDS, REGION_STEP_ID, REGIONS, regionFromChoices, regionParam, setRegion, type Region } from './utils/region';
+import { PrefsBar, type RegionPref, type ReligionPref } from './components/editorial/PrefsBar';
 
 type Screen = 'home' | 'variant' | 'quiz' | 'archetype' | 'results';
 
@@ -268,6 +269,33 @@ function resolveReligion(choices: Record<string, string>): Religion | null {
   }
   const choice = RELIGION_OPTIONS.find((option) => option.id === choices[RELIGION_STEP_ID])?.choice;
   return choice && choice !== 'christianity' && choice !== 'none' ? choice : null;
+}
+
+// Respostas de religião (e vertente) que correspondem a uma religião escolhida no cabeçalho.
+function religionChoices(value: Religion | 'none'): Record<string, string> {
+  const idOf = (choice: (typeof RELIGION_OPTIONS)[number]['choice']) => RELIGION_OPTIONS.find((option) => option.choice === choice)!.id;
+  const christian = CHRISTIAN_DENOMINATIONS.indexOf(value as (typeof CHRISTIAN_DENOMINATIONS)[number]);
+  if (christian >= 0) {
+    return { [RELIGION_STEP_ID]: idOf('christianity'), [DENOMINATION_STEP_ID]: DENOMINATION_OPTION_IDS[christian] };
+  }
+  const branch = (ISLAM_BRANCH_CHOICES as readonly string[]).indexOf(value);
+  if (branch >= 0) {
+    return { [RELIGION_STEP_ID]: idOf('islam'), [ISLAM_BRANCH_STEP_ID]: DENOMINATION_OPTION_IDS[branch] };
+  }
+  return { [RELIGION_STEP_ID]: idOf(value as 'judaism' | 'buddhism' | 'hinduism' | 'other' | 'none') };
+}
+
+// As respostas com a religião e/ou a região trocadas pelo cabeçalho; o resto fica como estava.
+function withPrefChoices(choices: Record<string, string>, change: { region?: Region; religion?: Religion | 'none' }): Record<string, string> {
+  let next = { ...choices };
+  if (change.region) {
+    next[REGION_STEP_ID] = REGION_OPTION_IDS[change.region];
+  }
+  if (change.religion) {
+    for (const id of RELIGION_STEP_IDS) delete next[id];
+    next = { ...next, ...religionChoices(change.religion) };
+  }
+  return next;
 }
 
 function LoadingPanel({ message }: { message: string }) {
@@ -828,6 +856,51 @@ function MainApp() {
   const editableAnswers =
     result && lastResult?.answers && sharedResultUrl(result, religion).replace(/&lang=\w+$/, '') === lastResult.url.replace(/&lang=\w+$/, '') ? lastResult.answers : null;
 
+  // Região e religião mostradas no cabeçalho do quiz (null = ainda não respondida) e do resultado.
+  const answeredRegion = archetypeChoices[REGION_STEP_ID];
+  const headerRegion: RegionPref =
+    screen === 'results' ? (getRegion() ?? 'global') : answeredRegion === undefined ? null : (REGIONS.find((value) => REGION_OPTION_IDS[value] === answeredRegion) ?? null);
+  const headerReligion: ReligionPref =
+    screen === 'results'
+      ? (religion ?? 'none')
+      : archetypeChoices[RELIGION_STEP_ID] === undefined
+        ? null
+        : (resolveReligion(archetypeChoices) ?? 'none');
+
+  // No quiz, trocar a região ou a religião no cabeçalho muda a resposta daquela pergunta.
+  function changeQuizPrefs(change: { region?: Region; religion?: Religion | 'none' }) {
+    setArchetypeChoices((choices) => withPrefChoices(choices, change));
+  }
+
+  // No resultado, recalcula com a nova região e/ou religião (os mesmos 12 valores), atualiza o link e guarda a mudança
+  // nas respostas salvas para a edição não desfazê-la.
+  async function changeResultPrefs(change: { region?: Region; religion?: Religion | 'none' }) {
+    if (!result) {
+      return;
+    }
+    const nextRegion = change.region !== undefined ? (change.region === 'global' ? null : change.region) : getRegion();
+    const nextReligion = change.religion !== undefined ? (change.religion === 'none' ? null : change.religion) : religion;
+    const saved = editableAnswers;
+    setRegion(nextRegion);
+    try {
+      const next = await fetchSharedResult(result.axes.map((axis) => axis.leftPercent), nextReligion);
+      setResult(next);
+      setReligion(nextReligion);
+      const url = sharedResultUrl(next, nextReligion);
+      window.history.replaceState(null, '', url);
+      if (saved) {
+        saveLastResult({
+          url,
+          name: next.topMatch.name,
+          answers: { ...saved, archetypeChoices: withPrefChoices(saved.archetypeChoices, { region: change.region, religion: change.religion }) }
+        });
+        setLastResult(loadLastResult());
+      }
+    } catch (err) {
+      setError(err instanceof Error ? err.message : t.errCalc);
+    }
+  }
+
   async function openEditAnswers() {
     if (!editableAnswers) {
       return;
@@ -1012,6 +1085,7 @@ function MainApp() {
           )}
           {(screen === 'quiz' || screen === 'archetype') && (
             <div className="e-nav-actions">
+              <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => changeQuizPrefs({ region })} onReligion={(value) => changeQuizPrefs({ religion: value })} />
               <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
                 {t.restartQuiz} <ArrowIcon />
@@ -1019,9 +1093,12 @@ function MainApp() {
             </div>
           )}
           {screen === 'results' && (
-            <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
-              {t.redoQuiz} <ArrowIcon />
-            </button>
+            <div className="e-nav-actions">
+              <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => void changeResultPrefs({ region })} onReligion={(value) => void changeResultPrefs({ religion: value })} />
+              <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
+                {t.redoQuiz} <ArrowIcon />
+              </button>
+            </div>
           )}
         </div>
       </header>
@@ -1268,6 +1345,7 @@ function MainApp() {
       {screen === 'results' && result && (quiz || isSharedView) && (
         <Suspense fallback={<QuizSkeleton message={t.loadingAnalysis} />}>
           <ResultsScreen
+            key={`${religion ?? 'none'}|${getRegion() ?? 'global'}`}
             result={result}
             quiz={quiz}
             axes={homeAxes}

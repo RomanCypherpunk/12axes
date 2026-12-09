@@ -12789,3 +12789,87 @@ html[data-quiz-theme="dark"] .answer-slider-input {
 @media (max-width: 352px) {
   .quiz-actions .btn-arrow { display: none; }
 }
+
+/* ── Preferências no cabeçalho (idioma, região, religião) ─────────────────
+   Ícone e o valor atual ao lado, no mesmo contorno do botão "Reiniciar quiz". */
+.e-nav-actions .e-pref {
+  border: 0;
+  border-bottom: 0;
+  box-shadow: none;
+  background: none;
+}
+.e-nav-actions .e-pref > summary {
+  height: 42px;
+  padding: 0 12px 0 10px;
+  border: 1.5px solid #D2CEC2;
+  background: transparent;
+  color: #6F736E;
+  font-size: 13.5px;
+  gap: 8px;
+  justify-content: flex-start;
+}
+.e-nav-actions .e-pref > summary:hover {
+  background: #ECE8DC;
+  color: var(--floresta, #102E24);
+}
+/* Na barra, o ícone herda o cinza do botão (nas listas ele segue verde-escuro). */
+.e-nav-actions .e-pref > summary .e-pref-glyph {
+  color: inherit;
+}
+.e-pref-text {
+  max-width: 230px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.e-pref-glyph {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  color: var(--floresta, #102E24);
+  opacity: 1;
+}
+html[data-quiz-theme="dark"] .e-pref-glyph {
+  color: #F4F1E8;
+}
+.e-pref-flag {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  border-radius: 50%;
+}
+.e-pref .e-lang-menu button {
+  white-space: nowrap;
+}
+.e-pref .e-lang-menu {
+  width: max-content;
+  z-index: 80;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+.e-pref .e-lang-menu .e-pref-glyph {
+  width: 20px;
+  height: 20px;
+}
+html[data-quiz-theme="dark"] .e-nav-actions .e-pref > summary {
+  background: transparent;
+  color: #A7ABA5;
+  border-color: #3A3F3B;
+}
+@media (max-width: 1100px) {
+  .e-pref-text { display: none; }
+  .e-nav-actions .e-pref > summary { padding: 0 8px; gap: 4px; height: 38px; }
+  .e-nav-actions .e-pref .e-lang-caret { display: none; }
+  /* Celular: a lista abre embaixo do cabeçalho, na largura da tela, e não presa ao botão (que fica perto da borda). */
+  .e-nav-actions .e-pref { position: static; }
+  .e-nav-actions .e-pref .e-lang-menu {
+    position: absolute;
+    top: 100%;
+    left: 12px;
+    right: 12px;
+    width: auto;
+    min-width: 0;
+    margin-top: 6px;
+  }
+}
