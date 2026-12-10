@@ -1,0 +1,111 @@
+{
+  "estrutura": {
+    "personaBrief": "Defensor do New Deal e do Obamacare, Krugman critica estados que rejeitam programas federais (como a expansão do Medicaid) e prefere padrões nacionais em saúde, trabalho e tributação, aceitando o federalismo americano mas com primazia da União.",
+    "answers": {
+      "estrutura_06": "N", "estrutura_01": "D", "estrutura_05": "D", "estrutura_16": "C", "estrutura_04": "C",
+      "estrutura_13": "D", "estrutura_20": "C", "estrutura_15": "D", "estrutura_18": "C", "estrutura_17": "D",
+      "estrutura_19": "D", "estrutura_12": "C", "estrutura_09": "DT", "estrutura_02": "C", "estrutura_08": "CT",
+      "estrutura_07": "D", "estrutura_11": "C", "estrutura_14": "C", "estrutura_03": "C", "estrutura_10": "C"
+    }
+  },
+  "representacao": {
+    "personaBrief": "Liberal democrata americano, Krugman alerta há anos contra a deriva autoritária e antidemocrática, defendendo eleições livres, alternância, direitos da oposição e sufrágio universal.",
+    "answers": {
+      "representacao_01": "CT", "representacao_05": "C", "representacao_20": "DT", "representacao_11": "D", "representacao_04": "DT",
+      "representacao_03": "CT", "representacao_08": "DT", "representacao_12": "DT", "representacao_17": "D", "representacao_14": "D",
+      "representacao_13": "CT", "representacao_09": "D", "representacao_02": "DT", "representacao_15": "C", "representacao_19": "CT",
+      "representacao_06": "D", "representacao_16": "DT", "representacao_18": "DT", "representacao_10": "DT", "representacao_07": "CT"
+    }
+  },
+  "poder": {
+    "personaBrief": "Liberal progressista, defende saúde pública forte (inclusive medidas sanitárias obrigatórias) e controle de armas, mas se opõe à pena de morte, a prisões sem julgamento e ao Estado de vigilância.",
+    "answers": {
+      "poder_03": "D", "poder_15": "D", "poder_13": "C", "poder_02": "C", "poder_12": "C",
+      "poder_17": "N", "poder_20": "C", "poder_18": "N", "poder_14": "C", "poder_16": "C",
+      "poder_11": "C", "poder_06": "D", "poder_01": "D", "poder_19": "DT", "poder_04": "C",
+      "poder_10": "D", "poder_05": "D", "poder_07": "D", "poder_09": "C", "poder_08": "D"
+    }
+  },
+  "imigracao": {
+    "personaBrief": "Social-democrata favorável à imigração e crítico do nativismo, Krugman valoriza a diversidade, embora reconheça que fronteiras totalmente abertas são incompatíveis com o Estado de bem-estar.",
+    "answers": {
+      "imigracao_09": "DT", "imigracao_10": "C", "imigracao_06": "C", "imigracao_19": "D", "imigracao_04": "C",
+      "imigracao_15": "D", "imigracao_07": "D", "imigracao_20": "N", "imigracao_17": "D", "imigracao_13": "N",
+      "imigracao_11": "D", "imigracao_08": "C", "imigracao_02": "C", "imigracao_18": "D", "imigracao_05": "D",
+      "imigracao_03": "DT", "imigracao_01": "N", "imigracao_14": "C", "imigracao_16": "C", "imigracao_12": "C"
+    }
+  },
+  "diplomacia": {
+    "personaBrief": "Crítico feroz da Guerra do Iraque e de guerras preventivas, Krugman privilegia diplomacia e instituições internacionais, mas apoia a OTAN e a defesa da Ucrânia.",
+    "answers": {
+      "diplomacia_02": "CT", "diplomacia_08": "N", "diplomacia_15": "D", "diplomacia_19": "N", "diplomacia_11": "N",
+      "diplomacia_05": "D", "diplomacia_12": "C", "diplomacia_10": "C", "diplomacia_17": "D", "diplomacia_03": "DT",
+      "diplomacia_07": "DT", "diplomacia_06": "C", "diplomacia_14": "C", "diplomacia_20": "C", "diplomacia_16": "C",
+      "diplomacia_01": "C", "diplomacia_04": "C", "diplomacia_13": "C", "diplomacia_09": "D", "diplomacia_18": "DT"
+    }
+  },
+  "intervencao": {
+    "personaBrief": "Internacionalista liberal, Krugman rejeita mudanças de regime à força como no Iraque, mas apoia sanções à Rússia, alianças como a OTAN e o multilateralismo.",
+    "answers": {
+      "intervencao_01": "C", "intervencao_14": "DT", "intervencao_20": "C", "intervencao_19": "D", "intervencao_08": "C",
+      "intervencao_13": "D", "intervencao_12": "N", "intervencao_04": "D", "intervencao_18": "C", "intervencao_11": "N",
+      "intervencao_05": "D", "intervencao_02": "C", "intervencao_10": "D", "intervencao_09": "C", "intervencao_16": "D",
+      "intervencao_06": "C", "intervencao_03": "D", "intervencao_07": "D", "intervencao_17": "D", "intervencao_15": "D"
+    }
+  },
+  "economia": {
+    "personaBrief": "Social-democrata de economia mista, Krugman defende saúde pública universal, sindicatos, imposto sobre herança e antitruste, sem aderir à propriedade coletiva dos meios de produção.",
+    "answers": {
+      "economia_05": "D", "economia_06": "D", "economia_07": "C", "economia_13": "C", "economia_03": "N",
+      "economia_14": "D", "economia_19": "N", "economia_16": "DT", "economia_17": "C", "economia_12": "D",
+      "economia_04": "D", "economia_11": "C", "economia_18": "C", "economia_15": "N", "economia_20": "D",
+      "economia_01": "DT", "economia_10": "DT", "economia_09": "C", "economia_02": "D", "economia_08": "D"
+    }
+  },
+  "controle": {
+    "personaBrief": "Neokeynesiano, Krugman defende gasto público anticíclico, impostos progressivos, salário mínimo e política industrial verde, mas apoia a independência do Fed, critica o controle de aluguéis e o Bitcoin.",
+    "answers": {
+      "controle_05": "CT", "controle_20": "D", "controle_19": "C", "controle_14": "D", "controle_07": "C",
+      "controle_04": "D", "controle_02": "D", "controle_17": "N", "controle_16": "C", "controle_10": "C",
+      "controle_06": "D", "controle_08": "D", "controle_13": "D", "controle_01": "C", "controle_11": "N",
+      "controle_03": "D", "controle_15": "CT", "controle_12": "D", "controle_18": "DT", "controle_09": "D"
+    }
+  },
+  "comercio": {
+    "personaBrief": "Nobel por trabalhos sobre comércio internacional, Krugman é favorável ao livre comércio com proteção social e crítico das tarifas de Trump, embora aceite alguma política industrial em setores estratégicos.",
+    "answers": {
+      "comercio_13": "N", "comercio_06": "C", "comercio_12": "C", "comercio_20": "C", "comercio_15": "N",
+      "comercio_19": "D", "comercio_04": "C", "comercio_17": "N", "comercio_07": "D", "comercio_02": "C",
+      "comercio_03": "D", "comercio_10": "C", "comercio_16": "C", "comercio_09": "D", "comercio_05": "DT",
+      "comercio_11": "D", "comercio_01": "D", "comercio_18": "C", "comercio_08": "D", "comercio_14": "C"
+    }
+  },
+  "religiao": {
+    "personaBrief": "Sem religião declarada e liberal secular, Krugman defende um Estado laico e políticas baseadas em evidências, não em crenças religiosas.",
+    "answers": {
+      "religiao_02": "DT", "religiao_11": "N", "religiao_19": "C", "religiao_03": "CT", "religiao_10": "N",
+      "religiao_13": "D", "religiao_12": "D", "religiao_15": "C", "religiao_18": "D", "religiao_05": "N",
+      "religiao_01": "CT", "religiao_14": "DT", "religiao_06": "D", "religiao_16": "D", "religiao_08": "DT",
+      "religiao_07": "C", "religiao_09": "CT", "religiao_17": "D", "religiao_20": "D", "religiao_04": "DT"
+    }
+  },
+  "moral": {
+    "personaBrief": "Progressista social da ala liberal democrata, Krugman apoia direitos LGBT, direito ao aborto e ação afirmativa, opondo-se ao tradicionalismo da direita religiosa.",
+    "answers": {
+      "moral_07": "CT", "moral_04": "N", "moral_15": "N", "moral_12": "D", "moral_03": "C",
+      "moral_01": "CT", "moral_09": "C", "moral_06": "DT", "moral_19": "C", "moral_02": "D",
+      "moral_05": "C", "moral_17": "N", "moral_13": "D", "moral_11": "C", "moral_10": "D",
+      "moral_18": "DT", "moral_16": "D", "moral_14": "D", "moral_08": "D", "moral_20": "D"
+    }
+  },
+  "tecnologia": {
+    "personaBrief": "Economista pró-crescimento e pró-ciência, Krugman aposta em tecnologia verde e inovação para enfrentar a mudança climática em vez do decrescimento, valorizando a vida urbana e a economia das cidades.",
+    "answers": {
+      "tecnologia_01": "C", "tecnologia_13": "C", "tecnologia_19": "C", "tecnologia_12": "N", "tecnologia_18": "D",
+      "tecnologia_10": "D", "tecnologia_05": "C", "tecnologia_04": "D", "tecnologia_16": "C", "tecnologia_07": "D",
+      "tecnologia_08": "D", "tecnologia_03": "C", "tecnologia_15": "C", "tecnologia_20": "D", "tecnologia_06": "N",
+      "tecnologia_09": "C", "tecnologia_17": "C", "tecnologia_02": "D", "tecnologia_14": "C", "tecnologia_11": "D"
+    }
+  },
+  "archetype": { "sociedade": "7", "poder": "6", "economia": "7", "mundo": "19", "tecnologia": "6" }
+}

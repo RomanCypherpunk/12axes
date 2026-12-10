@@ -14745,5 +14745,39 @@
       "europe",
       "asia"
     ]
+  },
+  {
+    "id": "bongbong-marcos",
+    "name": "Bongbong Marcos",
+    "role": "17º Presidente das Filipinas",
+    "category": "politico",
+    "lifespan": "1957–",
+    "description": "Filho do ditador Ferdinand Marcos, foi governador, deputado e senador antes de vencer a eleição de 2022. Governa com populismo conservador, nacionalismo econômico moderado e aproximação militar com os Estados Unidos contra a China.",
+    "imagePath": "/personalities/portraits/bongbong-marcos.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_President_Ferdinand_R._Marcos%2C_Jr_%28cropped2%29.jpg",
+    "imageNote": "Retrato de Bongbong Marcos via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "rodrigo-duterte",
+    "name": "Rodrigo Duterte",
+    "role": "16º Presidente das Filipinas",
+    "category": "politico",
+    "lifespan": "1945–",
+    "description": "Prefeito de Davao por 22 anos e presidente das Filipinas de 2016 a 2022. Populista autoritário, comandou uma guerra às drogas com milhares de mortes, aproximou o país da China e insultou a Igreja, os Estados Unidos e a imprensa.",
+    "imagePath": "/personalities/portraits/rodrigo-duterte.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:President_Rodrigo_Duterte_portrait_%28cropped%29.jpg",
+    "imageNote": "Retrato de Rodrigo Duterte via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   }
 ]
