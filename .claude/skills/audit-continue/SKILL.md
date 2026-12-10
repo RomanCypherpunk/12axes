@@ -45,3 +45,5 @@ Leia **profile-audit/README.md inteiro** (raiz do projeto) — contém o protoco
 ## Regras que não podem ser quebradas
 
 Mesmas regras da seção final de `profile-audit/README.md`: nunca lote sequencial, nunca modelo fraco, nunca misturar catálogos no mesmo lote, nunca copiar respostas entre perfis parecidos, nunca apagar `answers/`.
+
+Depois de mesclar vetores (reauditoria muda o vetor, logo os resultados), regenere o gabarito de paridade da wiki no mesmo commit: `cd backend && ..\.tools\apache-maven-3.9.15\bin\mvn.cmd test -Dtest=WikiParityFixtureTest -Dwiki.fixture=true` (grava `frontend/test/fixtures/backend-results.json`) e confirme com `WikiParityFixtureTest` e `cd frontend && npx vitest run src/wiki/engine/parity.test.ts`. Sem isso o CI falha com "backend-results.json desatualizado".

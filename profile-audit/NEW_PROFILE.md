@@ -736,10 +736,22 @@ para um único perfil novo (não um lote de 15):
    - `QuizFlowAutomationTest`, `SharedResultsTest`: contrato geral da API, garantem que nada mais
      quebrou.
 
-3. Se algum teste falhar, **não ignore nem pule** — volte ao passo correspondente (metadados,
+3. **Regenere o gabarito de paridade da wiki** (`frontend/test/fixtures/backend-results.json`). Criar ou reauditar
+   um perfil muda os resultados de outros perfis, e esse arquivo é uma cópia dos resultados do backend; se ficar
+   desatualizado, o CI falha em `WikiParityFixtureTest` ("backend-results.json desatualizado") e em
+   `frontend/src/wiki/engine/parity.test.ts` ("N divergências"). Regenere no mesmo commit do perfil:
+
+   ```powershell
+   cd backend
+   ..\.tools\apache-maven-3.9.15\bin\mvn.cmd test -Dtest=WikiParityFixtureTest -Dwiki.fixture=true
+   ```
+
+   Depois confirme: `WikiParityFixtureTest` sem a flag e `cd frontend && npx vitest run src/wiki/engine/parity.test.ts`.
+
+4. Se algum teste falhar, **não ignore nem pule** — volte ao passo correspondente (metadados,
    imagem, ou vetor) e corrija a causa raiz antes de prosseguir.
 
-4. Depois que os testes passarem, rode a aplicação localmente e verifique visualmente o novo
+5. Depois que os testes passarem, rode a aplicação localmente e verifique visualmente o novo
    perfil aparecendo corretamente no fluxo de resultado, se você tiver acesso a rodar o
    frontend/backend juntos neste ambiente. Se não tiver, diga isso explicitamente ao usuário em vez
    de alegar que testou visualmente.
