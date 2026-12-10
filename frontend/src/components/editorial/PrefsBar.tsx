@@ -126,10 +126,12 @@ interface PrefsBarProps {
   religion: ReligionPref;
   onRegion: (region: Region) => void;
   onReligion: (religion: Religion | 'none') => void;
+  /** Só o idioma, sem região nem religião (etapa de escolha de região do quiz). */
+  languageOnly?: boolean;
 }
 
 /** Idioma, região e religião no cabeçalho do quiz e do resultado, cada um com ícone e o valor atual ao lado. */
-export function PrefsBar({ region, religion, onRegion, onReligion }: PrefsBarProps) {
+export function PrefsBar({ region, religion, onRegion, onReligion, languageOnly = false }: PrefsBarProps) {
   const lang = LANG_OPTIONS.find((option) => option.code === LANG) ?? LANG_OPTIONS[0];
   return (
     <>
@@ -145,6 +147,8 @@ export function PrefsBar({ region, religion, onRegion, onReligion }: PrefsBarPro
         }))}
         onSelect={(code) => setLang(code as Lang)}
       />
+      {!languageOnly && (
+        <>
       <PrefMenu
         ariaLabel={t.regionLabel}
         icon={<RegionGlyph region={region} />}
@@ -161,6 +165,8 @@ export function PrefsBar({ region, religion, onRegion, onReligion }: PrefsBarPro
         items={RELIGION_OPTIONS.map((value) => ({ key: value, label: religionName(value), icon: <Glyph icon={RELIGION_ICONS[value]} /> }))}
         onSelect={(value) => onReligion(value as Religion | 'none')}
       />
+        </>
+      )}
     </>
   );
 }

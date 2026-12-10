@@ -1085,7 +1085,7 @@ function MainApp() {
           )}
           {(screen === 'quiz' || screen === 'archetype') && (
             <div className="e-nav-actions">
-              <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => changeQuizPrefs({ region })} onReligion={(value) => changeQuizPrefs({ religion: value })} />
+              <PrefsBar languageOnly region={headerRegion} religion={headerReligion} onRegion={(region) => changeQuizPrefs({ region })} onReligion={(value) => changeQuizPrefs({ religion: value })} />
               <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
                 {t.restartQuiz} <ArrowIcon />
