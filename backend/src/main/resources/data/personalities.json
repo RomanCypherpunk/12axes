@@ -15025,5 +15025,39 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "henry-clay",
+    "name": "Henry Clay",
+    "role": "Pai do Sistema Americano",
+    "category": "politico",
+    "lifespan": "1777–1852",
+    "description": "Presidente da Câmara e senador pelo Kentucky, três vezes derrotado na corrida presidencial, formulou o Sistema Americano: tarifa protetora, Banco dos EUA e obras federais. Articulou os compromissos de 1820, 1833 e 1850 para conter a crise da escravidão.",
+    "imagePath": "/personalities/portraits/henry-clay.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Henry_Clay",
+    "imageNote": "Retrato de Henry Clay via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "daniel-webster",
+    "name": "Daniel Webster",
+    "role": "Defensor da União",
+    "category": "politico",
+    "lifespan": "1782–1852",
+    "description": "Senador por Massachusetts, secretário de Estado e grande orador whig, defendeu a União e a Constituição contra a nulificação, além de tarifas protetoras, bancos e empresas. Apoiou o Compromisso de 1850 e a Lei do Escravo Fugitivo para evitar a secessão.",
+    "imagePath": "/personalities/portraits/daniel-webster.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Daniel_Webster",
+    "imageNote": "Retrato de Daniel Webster via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "protestant"
+    ],
+    "regions": [
+      "europe"
+    ]
   }
 ]

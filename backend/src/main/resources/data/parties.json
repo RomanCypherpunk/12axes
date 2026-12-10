@@ -4945,5 +4945,24 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "partido-whig-eua",
+    "name": "Partido Whig",
+    "category": "Partido",
+    "description": "Partido formado em 1833 por Henry Clay, Daniel Webster e opositores de Jackson, defendia o Sistema Americano (tarifa protetora, banco nacional e obras federais), um Congresso forte contra o Executivo e reformas morais protestantes. Dissolveu-se em 1854 pela escravidão.",
+    "logoPath": "/parties/logos/partido-whig-eua.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/Whig_Party_(United_States)",
+    "logoNote": "O Partido Whig não teve logo oficial; usada a faixa política whig mostrada no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "estados-unidos",
+    "historical": true,
+    "period": "1833–1854",
+    "religions": [
+      "protestant"
+    ],
+    "regions": [
+      "europe"
+    ]
   }
 ]
