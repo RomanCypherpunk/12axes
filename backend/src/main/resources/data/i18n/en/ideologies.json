@@ -21,13 +21,6 @@
     "phrase": "I want a society mobilized in protracted people's war led by the peasantry, with permanent cultural revolution against bureaucracy."
   },
   {
-    "id": "comunismo-trotskista",
-    "name": "Trotskyist Communism",
-    "category": "Radical Left",
-    "description": "Current of Trotsky, co-founder of the Soviet state and the Red Army, which defends permanent revolution, a vanguard party and the dictatorship of the proletariat, criticizing Stalinist bureaucracy without renouncing one-party rule.",
-    "phrase": "I want permanent, worldwide revolution led by a vanguard party, with the dictatorship of the proletariat, a planned economy and no Stalinist bureaucracy."
-  },
-  {
     "id": "socialismo-luxemburguista",
     "name": "Luxemburgist Socialism",
     "category": "Left",
@@ -61,13 +54,6 @@
     "category": "Radical Left",
     "description": "Pragmatic reform initiated by Deng Xiaoping that introduced markets, private property, and economic opening under the absolute control of the Communist Party, forming the model of socialism with Chinese characteristics.",
     "phrase": "I want pragmatic socialism, opening markets and private property to enrich the country, under the absolute control of the Communist Party."
-  },
-  {
-    "id": "socialismo-de-estado",
-    "name": "State Socialism",
-    "category": "Radical Left",
-    "description": "System in which the state controls the means of production and directs the economy through central planning, promoting industrialization and welfare under strong political authority and limited popular democratic participation.",
-    "phrase": "I want a society where the state controls the means of production and plans the economy, with strong political authority and little electoral debate."
   },
   {
     "id": "progressismo-autoritario",
@@ -126,13 +112,6 @@
     "phrase": "I want a Catholic corporatist state, united under an authoritarian chief, with vertical unions organizing labor and protected trade."
   },
   {
-    "id": "nacional-sindicalismo",
-    "name": "National Syndicalism",
-    "category": "Third Position",
-    "description": "Nationalist and syndicalist current that rejects liberalism and Marxism, advocating national unity, corporatist organization of labor, authoritarian social justice, and popular mobilization around the state.",
-    "phrase": "I want a nation mobilized around the state, with corporatist unions organizing labor and rejecting liberalism and Marxism."
-  },
-  {
     "id": "integralismo-brasileiro",
     "name": "Brazilian Integralism",
     "category": "Third Position",
@@ -147,25 +126,11 @@
     "phrase": "I want a market economy with private property, under a closed state that guarantees order and growth by restricting political competition."
   },
   {
-    "id": "capitalismo-nacional",
-    "name": "National Capitalism",
-    "category": "Far-Right",
-    "description": "System that unites free enterprise with strong protectionism and state direction, prioritizing industry, jobs, and national sovereignty over global free trade and unchecked foreign capital.",
-    "phrase": "I want national industry protected by tariffs and state planning, with free enterprise serving the sovereignty and jobs of the country."
-  },
-  {
     "id": "alt-right",
     "name": "Radical Right",
     "category": "Far-Right",
     "description": "Radical right movement born on the internet, combining identitarian nationalism, opposition to immigration and multiculturalism, criticism of globalism and provocative rhetoric. Part of its voices defend a nationalism based on race.",
     "phrase": "I want a nation with its own identity and controlled borders, one that questions multiculturalism and globalism, with freedom to speak without censorship."
-  },
-  {
-    "id": "alt-lite",
-    "name": "Alt-Lite",
-    "category": "Right",
-    "description": "Branch of the radical right that is nationalist and anti-globalist, emphasizing cultural identity, criticism of immigration and opposition to political correctness, without adopting race-based positions.",
-    "phrase": "I want to preserve my people's cultural identity, with immigration controls and free speech against political correctness."
   },
   {
     "id": "aceleracionismo-de-direita",
@@ -210,20 +175,6 @@
     "phrase": "I want a nation united by responsible elites, who reform and protect the poorest to keep harmony among the classes."
   },
   {
-    "id": "fundamentalismo-religioso",
-    "name": "Religious Fundamentalism",
-    "category": "Far-Right",
-    "description": "Project that seeks to organize state and society according to the strict interpretation of a religious doctrine, subordinating laws, customs, and politics to sacred precepts and rejecting modern secularism.",
-    "phrase": "I want a state subordinated to sacred law, where customs and politics obey religious doctrine and reject secularism."
-  },
-  {
-    "id": "nacionalismo-etnico",
-    "name": "Ethnic Nationalism",
-    "category": "Far-Right",
-    "description": "Conception that defines the nation by shared origin, language and descent, defending a state for the majority ethnic group and the preservation of its identity, which usually implies membership criteria tied to ancestry.",
-    "phrase": "I want a state of my ethnic group, united by shared language, origin and descent, that preserves my people's identity and continuity."
-  },
-  {
     "id": "nacionalismo-cultural",
     "name": "Cultural Nationalism",
     "category": "Right",
@@ -266,13 +217,6 @@
     "phrase": "I want a multipolar world of civilizations rooted in tradition and collective identity, raised against globalism and Western hegemony."
   },
   {
-    "id": "democracia-nacional",
-    "name": "National Democracy",
-    "category": "Right",
-    "description": "Current that combines popular sovereignty and democratic institutions with strong cultural nationalism, prioritizing the nation's interests and identity over supranational commitments and multiculturalism.",
-    "phrase": "I want a sovereign nation that freely votes its own laws, but places the people's identity and interests above any supranational commitment."
-  },
-  {
     "id": "bioconservadorismo",
     "name": "Bioconservatism",
     "category": "Center",
@@ -299,13 +243,6 @@
     "category": "Right",
     "description": "Current that grounds politics in Christian morality and tradition, defending family, life, and religious values within democracy, with emphasis on preserving the people's customs and cultural heritage.",
     "phrase": "I want a society faithful to Christian morals and faith, protecting family, life and inherited customs against the erosion of the times."
-  },
-  {
-    "id": "republicanismo",
-    "name": "Republicanism",
-    "category": "Center",
-    "description": "Political tradition that values popular sovereignty, civic virtue, and the rule of law, defending citizens' self-government, the separation of powers, and protection against tyranny and the corruption of power.",
-    "phrase": "I want a republic of virtuous citizens, with separation of powers and rule of law, vigilant against tyranny and the corruption of power."
   },
   {
     "id": "monarquismo-constitucional",
@@ -371,13 +308,6 @@
     "phrase": "I want a society of maximum personal autonomy, with the state reduced to essential functions and private property above any coercion."
   },
   {
-    "id": "liberalismo-verde",
-    "name": "Green Liberalism",
-    "category": "Center",
-    "description": "Current that unites individual freedom, markets, and democracy with the ecological agenda, defending sustainability, rights, and innovation to reconcile economic prosperity with effective environmental protection.",
-    "phrase": "I want a society that unites market and democracy with the ecological cause, innovating to reconcile prosperity with environmental sustainability."
-  },
-  {
     "id": "liberalismo-social",
     "name": "Social Liberalism",
     "category": "Left",
@@ -399,13 +329,6 @@
     "phrase": "I want full civil liberties and free markets, taxing only land tenure to fund the minimal state."
   },
   {
-    "id": "liberalismo-de-estado",
-    "name": "State Liberalism",
-    "category": "Left",
-    "description": "Liberal current that accepts an active role for the state in the economy and in guaranteeing rights, combining individual freedoms and markets with regulation and public policies aimed at the collective good and equality.",
-    "phrase": "I want a market society with an active state, regulating the economy and expanding rights to guarantee collective well-being."
-  },
-  {
     "id": "ambientalismo",
     "name": "Environmentalism",
     "category": "Left",
@@ -420,32 +343,11 @@
     "phrase": "I want a society that preserves customs, family and institutions, changing slowly and with skepticism toward utopias and ruptures."
   },
   {
-    "id": "progressismo",
-    "name": "Progressivism",
-    "category": "Left",
-    "description": "Current that advocates social reforms and the expansion of rights to promote equality and justice, trusting progress, science, and collective action to transform institutions and overcome inequalities.",
-    "phrase": "I want a multicultural society in constant reform, expanding rights and using the state to overcome inequality through science."
-  },
-  {
     "id": "nacionalismo",
     "name": "Nationalism",
     "category": "Right",
     "description": "Ideology that places the nation as the central value, defending its sovereignty, unity, and identity, and prioritizing the interests of the people and the nation-state over external influences and globalism.",
     "phrase": "I want a society assimilated into national identity, with strong order and an economy protected from abroad in the name of the people's sovereignty."
-  },
-  {
-    "id": "nacionalismo-civico",
-    "name": "Civic Nationalism",
-    "category": "Center",
-    "description": "Nationalism based on citizenship and shared values rather than ethnicity, defining the nation by adherence to common laws and institutions, open to all who accept its democratic and civic principles.",
-    "phrase": "I want a nation defined by citizenship and common laws, not ethnicity, open to whoever accepts our democratic principles."
-  },
-  {
-    "id": "indigenismo",
-    "name": "Indigenism",
-    "category": "Left",
-    "description": "Current that values indigenous peoples and their rights, defending autonomy, territory, culture, and political participation, along with development models and a plurinational state that respect their traditions.",
-    "phrase": "I want a plurinational society that respects the territory, autonomy and traditions of indigenous peoples, with their full political participation."
   },
   {
     "id": "conservadorismo-socialista",
@@ -483,13 +385,6 @@
     "phrase": "I want unions and collective bargaining at the center of politics, with worker control over production as the path to the working class's emancipation."
   },
   {
-    "id": "socialismo-libertario",
-    "name": "Libertarian Socialism",
-    "category": "Anarchist",
-    "description": "Current that pursues socialism without an authoritarian state, uniting collective ownership and self-management with broad individual freedom, organized from the bottom up by free communities and workers.",
-    "phrase": "I want socialism without an authoritarian state, with collective property and self-management organized from the bottom up by free communities and workers."
-  },
-  {
     "id": "socialismo-de-mercado",
     "name": "Market Socialism",
     "category": "Left",
@@ -511,25 +406,11 @@
     "phrase": "I want mutualism's cooperatives and free credit added to a minimal state, restricted to protecting essential rights, contracts and freedoms."
   },
   {
-    "id": "comunalismo",
-    "name": "Communalism",
-    "category": "Anarchist",
-    "description": "Model created by Murray Bookchin based on autonomous municipalities and federated popular assemblies, with a community economy and direct democracy, seeking to replace the state with a free confederation.",
-    "phrase": "I want autonomous municipalities with federated popular assemblies, a community economy and direct democracy, replacing the state with a free confederation."
-  },
-  {
     "id": "socialismo-cristao",
     "name": "Christian Socialism",
     "category": "Radical Left",
     "description": "Current of Thomas Müntzer, the peasants of 1525 and priests such as Camilo Torres, which seeks the Kingdom of God on Earth through revolution, with common property and power in the hands of the poor.",
     "phrase": "I want the Kingdom of God on Earth through the revolution of the poor, with all goods in common and power in the hands of those who work."
-  },
-  {
-    "id": "trabalhismo-cristao",
-    "name": "Christian Labourism",
-    "category": "Left",
-    "description": "Branch that combines the defense of workers and social justice with Christian values, promoting labor rights, solidarity, and social protection within democracy, inspired by the social doctrine of the Church.",
-    "phrase": "I want labor rights and social protection within democracy, inspired by the Church's social doctrine and Christian solidarity."
   },
   {
     "id": "social-democracia-crista",
@@ -560,13 +441,6 @@
     "phrase": "I want a society that unites socialist equality with full individual freedoms, with democratic pluralism and a mixed economy."
   },
   {
-    "id": "libertarianismo-social",
-    "name": "Social Libertarianism",
-    "category": "Anarchist",
-    "description": "Left-libertarian branch that unites broad individual freedom with collective or shared ownership of resources, defending autonomy, cooperation, and the rejection of both the authoritarian state and capital.",
-    "phrase": "I want autonomous communities of shared property, without state or capital, uniting individual freedom and collective cooperation."
-  },
-  {
     "id": "ecossocialismo",
     "name": "Eco-Socialism",
     "category": "Left",
@@ -588,25 +462,11 @@
     "phrase": "I want autonomous rural communities with collective land, without state or large estates, organized by peasant cooperation and self-management."
   },
   {
-    "id": "anarquismo-verde",
-    "name": "Green Anarchism",
-    "category": "Anarchist",
-    "description": "Current that unites anarchism and radical ecology, defending decentralized, sustainable communities without a state or exploitation of nature, in harmony with ecological cycles and non-human life.",
-    "phrase": "I want decentralized communities without a state, living in harmony with ecological cycles, without exploiting nature."
-  },
-  {
     "id": "anarco-progressismo",
     "name": "Anarcho-Progressivism",
     "category": "Anarchist",
     "description": "Synthesis of anarchist currents centered on the liberation of body and identity, uniting the critique of patriarchy and of gender and sexuality norms with an openness to technology as a tool of emancipation, all under the rejection of the state, capitalism, and every imposed hierarchy.",
     "phrase": "I want a society without state, capital or hierarchy, freeing body and identity from patriarchy through emancipatory technology."
-  },
-  {
-    "id": "anarcopacifismo",
-    "name": "Anarcho-Pacifism",
-    "category": "Anarchist",
-    "description": "Anarchist branch that rejects the state and all violence, defending social transformation through nonviolent means, civil disobedience, and voluntary cooperation as the path to a free and just society.",
-    "phrase": "I want a society without state or violence, built through civil disobedience and voluntary cooperation among free people."
   },
   {
     "id": "anarquismo-cristao",
@@ -621,13 +481,6 @@
     "category": "Anarchist",
     "description": "Anarchist branch linked to naturism that defends simple living in contact with nature, without a state or oppressive conventions, valuing individual autonomy, health, and harmony with the natural world.",
     "phrase": "I want to live without state or oppressive conventions, in simple contact with nature, valuing individual autonomy and health."
-  },
-  {
-    "id": "geoanarquismo",
-    "name": "Geoanarchism",
-    "category": "Anarchist",
-    "description": "Synthesis of anarchism and Georgism that rejects the state but treats land and natural resources as commons, defending that their rent be shared by the whole community in a free and egalitarian way.",
-    "phrase": "I want to abolish the state and treat land as a common heritage, sharing its revenues directly among free communes."
   },
   {
     "id": "anarcocapitalismo",
@@ -691,13 +544,6 @@
     "category": "Center",
     "description": "Current that links environmental protection to national sovereignty, prioritizing the protection of the country's own natural resources and land and sustainable development within national borders.",
     "phrase": "I want to protect my nation's natural resources and land, with state planning and economic borders that guarantee sovereignty and sustainability."
-  },
-  {
-    "id": "criptoanarquismo",
-    "name": "Crypto-Anarchism",
-    "category": "Libertarian",
-    "description": "Current that uses cryptography and digital technologies to guarantee privacy, freedom, and transactions beyond state control, seeking to weaken surveillance and authority through technological means.",
-    "phrase": "I want a life protected by cryptography, free of surveillance and borders that block transactions, dissolving the state's authority through technology."
   },
   {
     "id": "libertarianismo-bleeding-heart",
@@ -889,13 +735,6 @@
     "phrase": "I want a society free of bureaucracy and taxes, where the ordinary citizen builds a business without party elites ruling their life."
   },
   {
-    "id": "teocratismo-cristao",
-    "name": "Christian Theocratism",
-    "category": "Far-Right",
-    "description": "Christian theocratist doctrine that subordinates political power to religious authority, holding that divine law and the Church should govern the state and customs, from medieval and papal ultramontanism to modern reconstructionist projects.",
-    "phrase": "I want a society ruled by divine law, with the Church above the state and customs subordinated to religious authority."
-  },
-  {
     "id": "socialismo-titoista",
     "name": "Titoist Socialism",
     "category": "Radical Left",
@@ -945,25 +784,11 @@
     "phrase": "I want the people mobilized against economic elites, with popular plebiscites and the state redistributing wealth to those below."
   },
   {
-    "id": "centrismo-social",
-    "name": "Social Centrism",
-    "category": "Center",
-    "description": "Centrist branch that accepts the market economy but prioritizes social protection, public services, gradual reforms, and institutional consensus to reduce inequality without political rupture or permanent polarization.",
-    "phrase": "I want a market balanced by strong social protection, with gradual reforms and institutional consensus reducing inequality."
-  },
-  {
     "id": "centrismo-liberal",
     "name": "Liberal Centrism",
     "category": "Center",
     "description": "Pro-market centrist branch that combines fiscal responsibility, liberal democracy, moderate international openness, and institutional reform, rejecting both broad statism and libertarian radicalism as a political program.",
     "phrase": "I want a fiscally responsible liberal democracy, open to the world, far from heavy statism and libertarian radicalism."
-  },
-  {
-    "id": "centrismo-ambientalista",
-    "name": "Green Centrism",
-    "category": "Center",
-    "description": "Centrist branch that prioritizes sustainability, gradual energy transition, environmental regulation, and technological prudence, seeking to reconcile climate protection, markets, and democratic institutions without anti-capitalist rupture.",
-    "phrase": "I want a gradual energy transition within the market and democracy, without anti-capitalist rupture or climate denial."
   },
   {
     "id": "centrismo-conservador",
@@ -987,13 +812,6 @@
     "phrase": "I want a tribal, hierarchical order reborn from collapse, fusing archaic traditions with hyper-modern science and unrestricted technology."
   },
   {
-    "id": "pragmatismo",
-    "name": "Pragmatism",
-    "category": "Center",
-    "description": "Political stance that judges proposals by the practical results they produce rather than fidelity to an ideological dogma, combining market measures, regulation, and social policy according to evidence and each problem's context.",
-    "phrase": "I want solutions judged by results, not dogma, mixing market, regulation and social policy as each problem demands."
-  },
-  {
     "id": "pragmatismo-de-direita",
     "name": "Right-Wing Pragmatism",
     "category": "Right",
@@ -1001,32 +819,11 @@
     "phrase": "I want governability through a broad coalition, with fiscal adjustment and market reforms accepted in exchange for stability and quick results."
   },
   {
-    "id": "pragmatismo-de-esquerda",
-    "name": "Left-Wing Pragmatism",
-    "category": "Left",
-    "description": "Branch that seeks concrete social results by negotiating with the market and existing institutions, prioritizing responsible fiscal austerity, targeted social policy, and governability over revolutionary ideological purity.",
-    "phrase": "I want to negotiate with the market and existing institutions to deliver targeted social policy, without clinging to revolutionary purity."
-  },
-  {
     "id": "imperialismo",
     "name": "Imperialism",
     "category": "Far-Right",
     "description": "Doctrine that defends the territorial, military and economic expansion of a nation over other peoples and territories, keeping colonies and spheres of influence tied to the interests of the metropole through military and political power.",
     "phrase": "I want a powerful nation that expands its territory and its influence in the world, backed by strong military and economic capacity."
-  },
-  {
-    "id": "liberalismo-progressista",
-    "name": "Progressive Liberalism",
-    "category": "Left",
-    "description": "Current that unites market capitalism and globalized trade with a robust welfare state, advocating progressive morality, secularism, and democratic institutions, in the Nordic social model.",
-    "phrase": "I want the Nordic model: a market open to global trade sustaining a robust welfare state, secular and progressive in customs."
-  },
-  {
-    "id": "militarismo",
-    "name": "Militarism",
-    "category": "Far-Right",
-    "description": "Regime centered on the armed forces as the core of political power, governing by junta or military hierarchy, with centralization, discipline, a high value on order and expansionism, and civilian politics subordinate to military command.",
-    "phrase": "I want a state commanded by the armed forces, with discipline and order as central values and civilian politics subordinate to military command."
   },
   {
     "id": "federalismo",
@@ -1272,13 +1069,6 @@
     "category": "Third Position",
     "description": "Justicialist doctrine of Juan and Eva Perón uniting political sovereignty, economic independence and social justice, with CGT unions, nationalizations, protected industrialization, social Catholicism and a charismatic leader above parties.",
     "phrase": "I want organized workers in strong unions, with decent wages and protected national industry, under firm leadership, faith and family."
-  },
-  {
-    "id": "fascismo-vermelho",
-    "name": "Red Fascism",
-    "category": "Third Position",
-    "description": "Regime that fuses fascism's authoritarian aesthetics and hierarchy, with a strong leader, order and national discipline, to a socialist economy of collectivization, nationalized enterprise and central planning of the means of production.",
-    "phrase": "I want a hierarchical, disciplined nation under a strong leader, with factories and land collectivized under total state planning."
   },
   {
     "id": "estoicismo",
@@ -1791,32 +1581,11 @@
     "phrase": "I want an open, solidary global order with multilateral cooperation, negotiated peace, and universal human rights."
   },
   {
-    "id": "socialismo-internacionalista",
-    "name": "Internationalist Socialism",
-    "category": "Left",
-    "description": "Branch of socialism advocating the global unity of working people against capitalism, rejecting bourgeois nationalism, and defending international working-class solidarity.",
-    "phrase": "I want the global unity of working people against capitalism, overcoming national borders through collective ownership and cooperative planning."
-  },
-  {
-    "id": "democracia-internacionalista",
-    "name": "Internationalist Democracy",
-    "category": "Left",
-    "description": "Doctrine proposing a democratic and federated global political order where citizens and nations deliberate jointly through multilateral representative institutions and lawful cooperation.",
-    "phrase": "I want a democratic world federation, with multilateral representative assemblies, transnational popular sovereignty, and international rule of law."
-  },
-  {
     "id": "georgismo",
     "name": "Georgism",
     "category": "Libertarian",
     "description": "Economic philosophy founded by Henry George holding that natural resources and land belong to the whole community, advocating a single land value tax (LVT) and the abolition of taxes on labor and capital.",
     "phrase": "I want to fund society through a single tax on land value, abolishing taxes on production and labor."
-  },
-  {
-    "id": "geossocialismo",
-    "name": "Geosocialism",
-    "category": "Left",
-    "description": "Synthesis of Georgism and socialism advocating the socialization of economic rent from land and natural monopolies to fund universal public services and a citizen dividend.",
-    "phrase": "I want to socialize land rent and natural monopolies to fund universal public services and a citizen dividend."
   },
   {
     "id": "distributismo-georgista",
@@ -1831,13 +1600,6 @@
     "category": "Right",
     "description": "Doctrine inspired by Malthus that proposes curbing population growth through late marriage, education and family responsibility, replacing poor relief with work incentives and protecting property and national agriculture.",
     "phrase": "I want responsible families, late marriage and moral education, replacing poor relief with work incentives, with property and agriculture protected."
-  },
-  {
-    "id": "neomalthusianismo",
-    "name": "Neo-Malthusianism",
-    "category": "Center",
-    "description": "Current that proposes tackling population pressure on resources through contraception, voluntary family planning, sex education and women's reproductive autonomy, backed by public health and development.",
-    "phrase": "I want voluntary family planning, contraception and education within everyone's reach, with reproductive autonomy and development to sustain resources."
   },
   {
     "id": "anarco-monarquismo",
@@ -1950,13 +1712,6 @@
     "category": "Third Position",
     "description": "Doctrine of Codreanu's Romanian Iron Guard: ultranationalism, antisemitism, Orthodox Christian mysticism and a cult of martyrdom, seeking a new man and a peasant community under a Captain.",
     "phrase": "I want a peasant community renewed by Orthodox faith and sacrifice, without parties, led by a Captain, with a national cooperative economy."
-  },
-  {
-    "id": "nacionalismo-brasileiro",
-    "name": "Brazilian Nationalism",
-    "category": "Center",
-    "description": "Current that affirms a mixed, syncretic nation, territorial unity against regionalism, sovereignty over the Amazon and natural resources, national industry and a foreign policy of no automatic alignment.",
-    "phrase": "I want a mixed, sovereign nation, united against regionalism, master of its natural resources, with protected national industry and no automatic alignment."
   },
   {
     "id": "socialismo-brasileiro",

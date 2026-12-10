@@ -1151,12 +1151,12 @@ const es: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'centrismo-social',
-      name: 'Centrismo social',
+      ideologyId: 'centrismo',
+      name: 'Centrismo',
       category: 'Centro',
-      description: 'Rama centrista que acepta la economía de mercado pero prioriza la protección social, los servicios públicos, las reformas graduales y el consenso institucional para reducir la desigualdad sin ruptura política ni polarización permanente.',
-      longDescription: 'Rama centrista que acepta la economía de mercado pero prioriza la protección social, los servicios públicos, las reformas graduales y el consenso institucional para reducir la desigualdad sin ruptura política ni polarización permanente.',
-      phrase: 'Quiero un mercado equilibrado por una fuerte protección social, con reformas graduales y consenso institucional que reduzcan la desigualdad.',
+      description: 'Posición política que busca el equilibrio entre izquierda y derecha, valora la moderación, el pragmatismo y el consenso, y combina elementos de distintas corrientes para evitar los extremos y favorecer reformas graduales.',
+      longDescription: 'Posición política que busca el equilibrio entre izquierda y derecha, valora la moderación, el pragmatismo y el consenso, y combina elementos de distintas corrientes para evitar los extremos y favorecer reformas graduales.',
+      phrase: 'Quiero moderación y pragmatismo entre izquierda y derecha, combinando lo mejor de cada corriente en reformas graduales que eviten los extremos.',
       compatibility: 98
     },
     country: {
@@ -2798,12 +2798,12 @@ const ru: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'teocratismo-cristao',
-      name: 'Христианский теократизм',
-      category: 'Крайне правые',
-      description: 'Христианская теократическая доктрина, подчиняющая политическую власть религиозной, считающая, что божественный закон и Церковь должны управлять государством и нравами, от средневекового и папского ультрамонтанства до современных проектов реконструкционизма.',
-      longDescription: 'Христианская теократическая доктрина, подчиняющая политическую власть религиозной, считающая, что божественный закон и Церковь должны управлять государством и нравами, от средневекового и папского ультрамонтанства до современных проектов реконструкционизма.',
-      phrase: 'Я хочу общество, которым правит божественный закон, с Церковью выше государства и нравами, подчиненными религиозной власти.',
+      ideologyId: 'integralismo-brasileiro',
+      name: 'Бразильский интегрализм',
+      category: 'Третья позиция',
+      description: 'Авторитарное националистическое движение, возникшее в Бразилии 1930-х годов, христианское и корпоративное, с девизом «Бог, Отечество и Семья», массовой эстетикой и противостоянием либерализму и коммунизму.',
+      longDescription: 'Авторитарное националистическое движение, возникшее в Бразилии 1930-х годов, христианское и корпоративное, с девизом «Бог, Отечество и Семья», массовой эстетикой и противостоянием либерализму и коммунизму.',
+      phrase: 'Я хочу родину под девизом «Бог, Отечество и Семья», с сильным государством и национальным руководством, против либерализма и коммунизма.',
       compatibility: 98
     },
     country: {
@@ -3812,12 +3812,12 @@ const zh: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'militarismo',
-      name: '军国主义',
+      ideologyId: 'imperialismo',
+      name: '帝国主义',
       category: '极右翼',
-      description: '以军队为政治权力核心的政体，由军政府或军队等级体系治理，强调集权、纪律、秩序和扩张，文官政治服从军事指挥。',
-      longDescription: '以军队为政治权力核心的政体，由军政府或军队等级体系治理，强调集权、纪律、秩序和扩张，文官政治服从军事指挥。',
-      phrase: '我希望国家由军队指挥，以纪律和秩序为核心价值，文官政治服从军令。',
+      description: '主张本国在领土、军事和经济上向其他民族和地区扩张、以军事和政治实力维持服务于宗主国利益的殖民地和势力范围的学说。',
+      longDescription: '主张本国在领土、军事和经济上向其他民族和地区扩张、以军事和政治实力维持服务于宗主国利益的殖民地和势力范围的学说。',
+      phrase: '我希望强大的国家扩张领土和世界影响力，以强大军事和经济实力为后盾。',
       compatibility: 98
     },
     country: {
@@ -4319,12 +4319,12 @@ const hi: ExampleResult[] = [
   },
   {
     ideology: {
-      ideologyId: 'anarcopacifismo',
-      name: 'अराजक शांतिवाद',
+      ideologyId: 'anarcossindicalismo',
+      name: 'अराजक श्रमिक संघवाद',
       category: 'अराजकतावादी',
-      description: 'राज्य और हर हिंसा को नकारने वाली अराजकतावादी शाखा, जो अहिंसक साधनों, सविनय अवज्ञा और स्वैच्छिक सहयोग को स्वतंत्र, न्यायपूर्ण समाज का रास्ता मानती है।',
-      longDescription: 'राज्य और हर हिंसा को नकारने वाली अराजकतावादी शाखा, जो अहिंसक साधनों, सविनय अवज्ञा और स्वैच्छिक सहयोग को स्वतंत्र, न्यायपूर्ण समाज का रास्ता मानती है।',
-      phrase: 'मुझे राज्य और हिंसा से मुक्त समाज चाहिए, स्वतंत्र लोगों के बीच सविनय अवज्ञा और स्वैच्छिक सहयोग से बना।',
+      description: 'क्रांतिकारी यूनियनों को प्रत्यक्ष कार्रवाई और आम हड़ताल से पूँजीवाद उखाड़ने का आधार मानने वाली धारा, जो मुक्त, राज्य-विहीन समाज में उत्पादन को ख़ुद मज़दूरों से संगठित करती है।',
+      longDescription: 'क्रांतिकारी यूनियनों को प्रत्यक्ष कार्रवाई और आम हड़ताल से पूँजीवाद उखाड़ने का आधार मानने वाली धारा, जो मुक्त, राज्य-विहीन समाज में उत्पादन को ख़ुद मज़दूरों से संगठित करती है।',
+      phrase: 'मुझे क्रांतिकारी यूनियनें चाहिए जो प्रत्यक्ष कार्रवाई और आम हड़ताल से पूँजीवाद उखाड़ें और राज्य के बिना उत्पादन मज़दूरों के हाथ में दें।',
       compatibility: 100
     },
     country: {

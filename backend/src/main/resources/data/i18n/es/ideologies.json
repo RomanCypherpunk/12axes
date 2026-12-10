@@ -21,13 +21,6 @@
     "category": "Izquierda radical"
   },
   {
-    "id": "comunismo-trotskista",
-    "name": "Comunismo trotskista",
-    "description": "Corriente de Trotski, cofundador del Estado soviético y del Ejército Rojo, que defiende la revolución permanente, el partido de vanguardia y la dictadura del proletariado, y critica la burocracia estalinista sin renunciar al partido único.",
-    "phrase": "Quiero una revolución permanente y mundial liderada por un partido de vanguardia, con dictadura del proletariado, economía planificada y sin burocracia estalinista.",
-    "category": "Izquierda radical"
-  },
-  {
     "id": "socialismo-luxemburguista",
     "name": "Socialismo luxemburguista",
     "description": "Marxismo democrático inspirado en Rosa Luxemburgo, que une revolución y libertad, valora la espontaneidad de las masas y la huelga general, y critica tanto el reformismo como el centralismo autoritario de los partidos de vanguardia.",
@@ -60,13 +53,6 @@
     "name": "Socialismo dengista",
     "description": "Reforma pragmática iniciada por Deng Xiaoping que introdujo mercados, propiedad privada y apertura económica bajo el control absoluto del Partido Comunista, y formó el modelo de socialismo con características chinas.",
     "phrase": "Quiero un socialismo pragmático, que abra los mercados y la propiedad privada para enriquecer al país, bajo el control absoluto del Partido Comunista.",
-    "category": "Izquierda radical"
-  },
-  {
-    "id": "socialismo-de-estado",
-    "name": "Socialismo de Estado",
-    "description": "Sistema en el que el Estado controla los medios de producción y dirige la economía mediante planificación central, promoviendo la industrialización y el bienestar bajo una fuerte autoridad política y con poca participación democrática popular.",
-    "phrase": "Quiero una sociedad donde el Estado controle los medios de producción y planifique la economía, con fuerte autoridad política y poco debate electoral.",
     "category": "Izquierda radical"
   },
   {
@@ -126,13 +112,6 @@
     "category": "Tercera posición"
   },
   {
-    "id": "nacional-sindicalismo",
-    "name": "Nacionalsindicalismo",
-    "description": "Corriente nacionalista y sindicalista que rechaza el liberalismo y el marxismo y defiende la unidad nacional, la organización corporativa del trabajo, la justicia social autoritaria y la movilización popular en torno al Estado.",
-    "phrase": "Quiero una nación movilizada en torno al Estado, con sindicatos corporativos que organicen el trabajo y rechacen el liberalismo y el marxismo.",
-    "category": "Tercera posición"
-  },
-  {
     "id": "integralismo-brasileiro",
     "name": "Integralismo brasileño",
     "description": "Movimiento nacionalista autoritario surgido en el Brasil de los años 1930, cristiano y corporativista, con el lema Dios, Patria y Familia, una estética de masas y oposición al liberalismo y al comunismo.",
@@ -147,25 +126,11 @@
     "category": "Extrema derecha"
   },
   {
-    "id": "capitalismo-nacional",
-    "name": "Capitalismo nacional",
-    "description": "Sistema que une la libre empresa con un fuerte proteccionismo y la dirección estatal, y prioriza la industria, el empleo y la soberanía nacional sobre el libre comercio global y el capital extranjero sin control.",
-    "phrase": "Quiero una industria nacional protegida por aranceles y planificación estatal, con una libre empresa al servicio de la soberanía y el empleo del país.",
-    "category": "Extrema derecha"
-  },
-  {
     "id": "alt-right",
     "name": "Derecha radical",
     "description": "Movimiento de derecha radical nacido en internet, que combina nacionalismo identitario, oposición a la inmigración y al multiculturalismo, crítica del globalismo y retórica provocadora. Parte de sus voces defiende un nacionalismo basado en la raza.",
     "phrase": "Quiero una nación con identidad propia y fronteras controladas, que cuestione el multiculturalismo y el globalismo, con libertad para hablar sin censura.",
     "category": "Extrema derecha"
-  },
-  {
-    "id": "alt-lite",
-    "name": "Alt-Lite",
-    "description": "Rama de la derecha radical nacionalista y antiglobalista, que enfatiza la identidad cultural, critica la inmigración y se opone a lo políticamente correcto, sin adoptar posiciones basadas en la raza.",
-    "phrase": "Quiero preservar la identidad cultural de mi pueblo, con control de la inmigración y libertad de expresión frente a lo políticamente correcto.",
-    "category": "Derecha"
   },
   {
     "id": "aceleracionismo-de-direita",
@@ -210,20 +175,6 @@
     "category": "Derecha"
   },
   {
-    "id": "fundamentalismo-religioso",
-    "name": "Fundamentalismo religioso",
-    "description": "Proyecto que busca organizar el Estado y la sociedad según la interpretación estricta de una doctrina religiosa, subordinando leyes, costumbres y política a los preceptos sagrados y rechazando el laicismo moderno.",
-    "phrase": "Quiero un Estado subordinado a la ley sagrada, donde las costumbres y la política obedezcan a la doctrina religiosa y rechacen el laicismo.",
-    "category": "Extrema derecha"
-  },
-  {
-    "id": "nacionalismo-etnico",
-    "name": "Nacionalismo étnico",
-    "description": "Concepción que define la nación por el origen, la lengua y la descendencia compartidos, y defiende un Estado para el grupo étnico mayoritario y la preservación de su identidad, lo que suele implicar criterios de pertenencia ligados a la ascendencia.",
-    "phrase": "Quiero un Estado de mi grupo étnico, unido por lengua, origen y descendencia comunes, que preserve la identidad y la continuidad de mi pueblo.",
-    "category": "Extrema derecha"
-  },
-  {
     "id": "nacionalismo-cultural",
     "name": "Nacionalismo cultural",
     "description": "Nacionalismo basado en la lengua, las tradiciones y el patrimonio compartidos, y no en la raza, que valora la identidad cultural del pueblo y la integración de quienes adoptan esos valores, y defiende la cohesión de la nación.",
@@ -266,13 +217,6 @@
     "category": "Tercera posición"
   },
   {
-    "id": "democracia-nacional",
-    "name": "Democracia nacional",
-    "description": "Corriente que combina la soberanía popular y las instituciones democráticas con un fuerte nacionalismo cultural, y prioriza los intereses y la identidad de la nación sobre los compromisos supranacionales y el multiculturalismo.",
-    "phrase": "Quiero una nación soberana que vote libremente sus propias leyes, pero que ponga la identidad y los intereses del pueblo por encima de cualquier compromiso supranacional.",
-    "category": "Derecha"
-  },
-  {
     "id": "bioconservadorismo",
     "name": "Bioconservadurismo",
     "description": "Posición que se opone a la manipulación genética y a la mejora tecnológica del cuerpo humano, y defiende límites éticos a la ciencia en nombre de la dignidad, la naturaleza humana y la prudencia ante el futuro.",
@@ -299,13 +243,6 @@
     "description": "Corriente que fundamenta la política en la moral y la tradición cristianas, y defiende la familia, la vida y los valores religiosos dentro de la democracia, con énfasis en preservar las costumbres y el patrimonio cultural del pueblo.",
     "phrase": "Quiero una sociedad fiel a la moral y la fe cristianas, que proteja la familia, la vida y las costumbres heredadas frente a la erosión de los tiempos.",
     "category": "Derecha"
-  },
-  {
-    "id": "republicanismo",
-    "name": "Republicanismo",
-    "description": "Tradición política que valora la soberanía popular, la virtud cívica y el Estado de derecho, y defiende el autogobierno de los ciudadanos, la separación de poderes y la protección contra la tiranía y la corrupción del poder.",
-    "phrase": "Quiero una república de ciudadanos virtuosos, con separación de poderes y Estado de derecho, vigilante frente a la tiranía y la corrupción del poder.",
-    "category": "Centro"
   },
   {
     "id": "monarquismo-constitucional",
@@ -371,13 +308,6 @@
     "category": "Libertario"
   },
   {
-    "id": "liberalismo-verde",
-    "name": "Liberalismo verde",
-    "description": "Corriente que une la libertad individual, los mercados y la democracia con la agenda ecológica, y defiende la sostenibilidad, los derechos y la innovación para conciliar la prosperidad económica con una protección ambiental eficaz.",
-    "phrase": "Quiero una sociedad que una mercado y democracia con la causa ecológica, innovando para conciliar prosperidad y sostenibilidad ambiental.",
-    "category": "Centro"
-  },
-  {
     "id": "liberalismo-social",
     "name": "Liberalismo social",
     "description": "Rama que combina las libertades individuales con una fuerte acción del Estado para garantizar bienestar, educación y salud, y defiende la igualdad de oportunidades y la seguridad social dentro de la economía de mercado.",
@@ -399,13 +329,6 @@
     "category": "Libertario"
   },
   {
-    "id": "liberalismo-de-estado",
-    "name": "Liberalismo de Estado",
-    "description": "Corriente liberal que acepta un papel activo del Estado en la economía y en la garantía de los derechos, y combina libertades individuales y mercados con regulación y políticas públicas orientadas al bien colectivo y la igualdad.",
-    "phrase": "Quiero una sociedad de mercado con un Estado activo, que regule la economía y amplíe los derechos para garantizar el bienestar colectivo.",
-    "category": "Izquierda"
-  },
-  {
     "id": "ambientalismo",
     "name": "Ambientalismo",
     "description": "Movimiento dedicado a proteger el medio ambiente y al uso sostenible de los recursos, que defiende políticas contra la contaminación y el cambio climático y la armonía entre el desarrollo humano y el equilibrio ecológico.",
@@ -420,32 +343,11 @@
     "category": "Derecha"
   },
   {
-    "id": "progressismo",
-    "name": "Progresismo",
-    "description": "Corriente que defiende reformas sociales y la ampliación de derechos para promover la igualdad y la justicia, y confía en el progreso, la ciencia y la acción colectiva para transformar las instituciones y superar las desigualdades.",
-    "phrase": "Quiero una sociedad multicultural en reforma constante, que amplíe los derechos y use el Estado para superar la desigualdad mediante la ciencia.",
-    "category": "Izquierda"
-  },
-  {
     "id": "nacionalismo",
     "name": "Nacionalismo",
     "description": "Ideología que sitúa la nación como valor central y defiende su soberanía, unidad e identidad, priorizando los intereses del pueblo y del Estado-nación frente a las influencias externas y el globalismo.",
     "phrase": "Quiero una sociedad asimilada a la identidad nacional, con orden firme y una economía protegida del exterior en nombre de la soberanía del pueblo.",
     "category": "Derecha"
-  },
-  {
-    "id": "nacionalismo-civico",
-    "name": "Nacionalismo cívico",
-    "description": "Nacionalismo basado en la ciudadanía y los valores compartidos, no en la etnia, que define la nación por la adhesión a leyes e instituciones comunes y está abierto a quien acepte sus principios democráticos y cívicos.",
-    "phrase": "Quiero una nación definida por la ciudadanía y las leyes comunes, no por la etnia, abierta a quien acepte nuestros principios democráticos.",
-    "category": "Centro"
-  },
-  {
-    "id": "indigenismo",
-    "name": "Indigenismo",
-    "description": "Corriente que valora a los pueblos indígenas y sus derechos, y defiende la autonomía, el territorio, la cultura y la participación política, junto con modelos de desarrollo y un Estado plurinacional que respeten sus tradiciones.",
-    "phrase": "Quiero una sociedad plurinacional que respete el territorio, la autonomía y las tradiciones de los pueblos indígenas, con su plena participación política.",
-    "category": "Izquierda"
   },
   {
     "id": "conservadorismo-socialista",
@@ -483,13 +385,6 @@
     "category": "Izquierda"
   },
   {
-    "id": "socialismo-libertario",
-    "name": "Socialismo libertario",
-    "description": "Corriente que busca el socialismo sin un Estado autoritario, uniendo la propiedad colectiva y la autogestión con una amplia libertad individual, organizada de abajo hacia arriba por comunidades y trabajadores libres.",
-    "phrase": "Quiero socialismo sin Estado autoritario, con propiedad colectiva y autogestión organizadas de abajo hacia arriba por comunidades y trabajadores libres.",
-    "category": "Anarquista"
-  },
-  {
     "id": "socialismo-de-mercado",
     "name": "Socialismo de mercado",
     "description": "Sistema en el que empresas de propiedad colectiva o pública compiten en los mercados, uniendo la eficiencia de la competencia con el reparto socialista de los beneficios, sin la rígida planificación central de las economías estatales.",
@@ -511,25 +406,11 @@
     "category": "Libertario"
   },
   {
-    "id": "comunalismo",
-    "name": "Comunalismo",
-    "description": "Modelo creado por Murray Bookchin basado en municipios autónomos y asambleas populares federadas, con economía comunitaria y democracia directa, que busca sustituir el Estado por una confederación libre.",
-    "phrase": "Quiero municipios autónomos con asambleas populares federadas, economía comunitaria y democracia directa, que sustituyan el Estado por una confederación libre.",
-    "category": "Anarquista"
-  },
-  {
     "id": "socialismo-cristao",
     "name": "Socialismo cristiano",
     "description": "Corriente de Thomas Müntzer, los campesinos de 1525 y sacerdotes como Camilo Torres, que busca el Reino de Dios en la Tierra mediante la revolución, con propiedad común y el poder en manos de los pobres.",
     "phrase": "Quiero el Reino de Dios en la Tierra mediante la revolución de los pobres, con todos los bienes en común y el poder en manos de quienes trabajan.",
     "category": "Izquierda radical"
-  },
-  {
-    "id": "trabalhismo-cristao",
-    "name": "Laborismo cristiano",
-    "description": "Rama que combina la defensa de los trabajadores y la justicia social con los valores cristianos, y promueve los derechos laborales, la solidaridad y la protección social dentro de la democracia, inspirada en la doctrina social de la Iglesia.",
-    "phrase": "Quiero derechos laborales y protección social dentro de la democracia, inspirados en la doctrina social de la Iglesia y la solidaridad cristiana.",
-    "category": "Izquierda"
   },
   {
     "id": "social-democracia-crista",
@@ -560,13 +441,6 @@
     "category": "Izquierda"
   },
   {
-    "id": "libertarianismo-social",
-    "name": "Libertarismo social",
-    "description": "Rama del libertarismo de izquierda que une amplia libertad individual con propiedad colectiva o compartida de los recursos, y defiende la autonomía, la cooperación y el rechazo tanto al Estado autoritario como al capital.",
-    "phrase": "Quiero comunidades autónomas de propiedad compartida, sin Estado ni capital, que unan la libertad individual y la cooperación colectiva.",
-    "category": "Anarquista"
-  },
-  {
     "id": "ecossocialismo",
     "name": "Ecosocialismo",
     "description": "Corriente que fusiona socialismo y ecología, atribuye la crisis ambiental al capitalismo y defiende una producción colectiva, sostenible y democrática que respete los límites de la naturaleza y las necesidades sociales.",
@@ -588,24 +462,10 @@
     "category": "Anarquista"
   },
   {
-    "id": "anarquismo-verde",
-    "name": "Anarquismo verde",
-    "description": "Corriente que une anarquismo y ecología radical, y defiende comunidades descentralizadas y sostenibles, sin Estado ni explotación de la naturaleza, en armonía con los ciclos ecológicos y la vida no humana.",
-    "phrase": "Quiero comunidades descentralizadas y sin Estado, que vivan en armonía con los ciclos ecológicos, sin explotar la naturaleza.",
-    "category": "Anarquista"
-  },
-  {
     "id": "anarco-progressismo",
     "name": "Anarcoprogresismo",
     "description": "Síntesis de corrientes anarquistas centrada en la liberación del cuerpo y la identidad, que une la crítica del patriarcado y de las normas de género y sexualidad con la apertura a la tecnología como herramienta de emancipación, rechazando el Estado, el capitalismo y toda jerarquía impuesta.",
     "phrase": "Quiero una sociedad sin Estado, capital ni jerarquía, que libere el cuerpo y la identidad del patriarcado mediante tecnología emancipadora.",
-    "category": "Anarquista"
-  },
-  {
-    "id": "anarcopacifismo",
-    "name": "Anarcopacifismo",
-    "description": "Rama anarquista que rechaza el Estado y toda violencia, y defiende la transformación social por medios no violentos, la desobediencia civil y la cooperación voluntaria como camino hacia una sociedad libre y justa.",
-    "phrase": "Quiero una sociedad sin Estado ni violencia, construida mediante la desobediencia civil y la cooperación voluntaria entre personas libres.",
     "category": "Anarquista"
   },
   {
@@ -620,13 +480,6 @@
     "name": "Anarconaturismo",
     "description": "Rama anarquista vinculada al naturismo que defiende una vida sencilla en contacto con la naturaleza, sin Estado ni convenciones opresivas, y valora la autonomía individual, la salud y la armonía con el mundo natural.",
     "phrase": "Quiero vivir sin Estado ni convenciones opresivas, en sencillo contacto con la naturaleza, valorando la autonomía individual y la salud.",
-    "category": "Anarquista"
-  },
-  {
-    "id": "geoanarquismo",
-    "name": "Geoanarquismo",
-    "description": "Síntesis de anarquismo y georgismo que rechaza el Estado pero trata la tierra y los recursos naturales como bienes comunes, y defiende que su renta se reparta entre toda la comunidad de forma libre e igualitaria.",
-    "phrase": "Quiero abolir el Estado y tratar la tierra como patrimonio común, repartiendo sus ingresos directamente entre comunas libres.",
     "category": "Anarquista"
   },
   {
@@ -691,13 +544,6 @@
     "description": "Corriente que vincula la protección ambiental con la soberanía nacional, priorizando la protección de los recursos naturales y del territorio del propio país y un desarrollo sostenible dentro de las fronteras nacionales.",
     "phrase": "Quiero proteger los recursos naturales y el territorio de mi nación, con planificación estatal y fronteras económicas que garanticen soberanía y sostenibilidad.",
     "category": "Centro"
-  },
-  {
-    "id": "criptoanarquismo",
-    "name": "Criptoanarquismo",
-    "description": "Corriente que usa la criptografía y las tecnologías digitales para garantizar la privacidad, la libertad y las transacciones fuera del control estatal, buscando debilitar la vigilancia y la autoridad por medios tecnológicos.",
-    "phrase": "Quiero una vida protegida por la criptografía, libre de vigilancia y de fronteras que bloqueen las transacciones, disolviendo la autoridad del Estado mediante la tecnología.",
-    "category": "Libertario"
   },
   {
     "id": "libertarianismo-bleeding-heart",
@@ -889,13 +735,6 @@
     "category": "Libertario"
   },
   {
-    "id": "teocratismo-cristao",
-    "name": "Teocratismo cristiano",
-    "description": "Doctrina teocratista cristiana que subordina el poder político a la autoridad religiosa y sostiene que la ley divina y la Iglesia deben gobernar el Estado y las costumbres, desde el ultramontanismo medieval y papal hasta los proyectos reconstruccionistas modernos.",
-    "phrase": "Quiero una sociedad regida por la ley divina, con la Iglesia por encima del Estado y las costumbres subordinadas a la autoridad religiosa.",
-    "category": "Extrema derecha"
-  },
-  {
     "id": "socialismo-titoista",
     "name": "Socialismo titoísta",
     "description": "Variante del socialismo desarrollada en la Yugoslavia de Tito, que combina partido único y culto al líder con autogestión obrera de las empresas, descentralización federal, apertura al mercado y no alineamiento entre los bloques de la Guerra Fría.",
@@ -945,24 +784,10 @@
     "category": "Izquierda"
   },
   {
-    "id": "centrismo-social",
-    "name": "Centrismo social",
-    "description": "Rama centrista que acepta la economía de mercado pero prioriza la protección social, los servicios públicos, las reformas graduales y el consenso institucional para reducir la desigualdad sin ruptura política ni polarización permanente.",
-    "phrase": "Quiero un mercado equilibrado por una fuerte protección social, con reformas graduales y consenso institucional que reduzcan la desigualdad.",
-    "category": "Centro"
-  },
-  {
     "id": "centrismo-liberal",
     "name": "Centrismo liberal",
     "description": "Rama centrista favorable al mercado que combina responsabilidad fiscal, democracia liberal, apertura internacional moderada y reforma institucional, y rechaza como programa político tanto el estatismo amplio como el radicalismo libertario.",
     "phrase": "Quiero una democracia liberal fiscalmente responsable, abierta al mundo, lejos del estatismo pesado y del radicalismo libertario.",
-    "category": "Centro"
-  },
-  {
-    "id": "centrismo-ambientalista",
-    "name": "Centrismo verde",
-    "description": "Rama centrista que prioriza la sostenibilidad, la transición energética gradual, la regulación ambiental y la prudencia tecnológica, y busca conciliar la protección del clima, los mercados y las instituciones democráticas sin ruptura anticapitalista.",
-    "phrase": "Quiero una transición energética gradual dentro del mercado y la democracia, sin ruptura anticapitalista ni negacionismo climático.",
     "category": "Centro"
   },
   {
@@ -987,13 +812,6 @@
     "category": "Extrema derecha"
   },
   {
-    "id": "pragmatismo",
-    "name": "Pragmatismo",
-    "description": "Postura política que juzga las propuestas por los resultados prácticos que producen y no por su fidelidad a un dogma ideológico, y combina medidas de mercado, regulación y política social según la evidencia y el contexto de cada problema.",
-    "phrase": "Quiero soluciones juzgadas por sus resultados y no por el dogma, que mezclen mercado, regulación y política social según lo exija cada problema.",
-    "category": "Centro"
-  },
-  {
     "id": "pragmatismo-de-direita",
     "name": "Pragmatismo de derecha",
     "description": "Rama pragmática que prioriza el ajuste fiscal, la estabilidad económica y la gobernabilidad mediante amplias coaliciones, y acepta reformas de mercado y concesiones políticas en nombre de resultados a corto y mediano plazo.",
@@ -1001,31 +819,10 @@
     "category": "Derecha"
   },
   {
-    "id": "pragmatismo-de-esquerda",
-    "name": "Pragmatismo de izquierda",
-    "description": "Rama que busca resultados sociales concretos negociando con el mercado y las instituciones existentes, y prioriza la austeridad fiscal responsable, la política social focalizada y la gobernabilidad por encima de la pureza ideológica revolucionaria.",
-    "phrase": "Quiero negociar con el mercado y las instituciones existentes para lograr una política social focalizada, sin aferrarme a la pureza revolucionaria.",
-    "category": "Izquierda"
-  },
-  {
     "id": "imperialismo",
     "name": "Imperialismo",
     "description": "Doctrina que defiende la expansión territorial, militar y económica de una nación sobre otros pueblos y territorios, y mantiene colonias y esferas de influencia ligadas a los intereses de la metrópoli mediante el poder militar y político.",
     "phrase": "Quiero una nación poderosa que expanda su territorio y su influencia en el mundo, respaldada por una fuerte capacidad militar y económica.",
-    "category": "Extrema derecha"
-  },
-  {
-    "id": "liberalismo-progressista",
-    "name": "Liberalismo progresista",
-    "description": "Corriente que une el capitalismo de mercado y el comercio globalizado con un Estado de bienestar robusto, y defiende una moral progresista, el laicismo y las instituciones democráticas, según el modelo social nórdico.",
-    "phrase": "Quiero el modelo nórdico: un mercado abierto al comercio global que sostenga un Estado de bienestar robusto, laico y progresista en las costumbres.",
-    "category": "Izquierda"
-  },
-  {
-    "id": "militarismo",
-    "name": "Militarismo",
-    "description": "Régimen centrado en las fuerzas armadas como núcleo del poder político, que gobierna mediante junta o jerarquía militar, con centralización, disciplina, alto valor del orden y expansionismo, y con la política civil subordinada al mando militar.",
-    "phrase": "Quiero un Estado comandado por las fuerzas armadas, con disciplina y orden como valores centrales y la política civil subordinada al mando militar.",
     "category": "Extrema derecha"
   },
   {
@@ -1271,13 +1068,6 @@
     "name": "Nacionalismo peronista",
     "description": "Doctrina justicialista de Juan y Eva Perón que une soberanía política, independencia económica y justicia social, con sindicatos de la CGT, nacionalizaciones, industrialización protegida, catolicismo social y un líder carismático por encima de los partidos.",
     "phrase": "Quiero trabajadores organizados en sindicatos fuertes, con salarios dignos e industria nacional protegida, bajo un liderazgo firme, la fe y la familia.",
-    "category": "Tercera posición"
-  },
-  {
-    "id": "fascismo-vermelho",
-    "name": "Fascismo rojo",
-    "description": "Régimen que fusiona la estética autoritaria y la jerarquía del fascismo, con un líder fuerte, orden y disciplina nacional, con una economía socialista de colectivización, empresas nacionalizadas y planificación central de los medios de producción.",
-    "phrase": "Quiero una nación jerárquica y disciplinada bajo un líder fuerte, con fábricas y tierras colectivizadas bajo una planificación estatal total.",
     "category": "Tercera posición"
   },
   {
@@ -1785,32 +1575,11 @@
     "category": "Izquierda"
   },
   {
-    "id": "socialismo-internacionalista",
-    "name": "Socialismo internacionalista",
-    "description": "Rama del socialismo que defiende la unidad global de los trabajadores contra el capitalismo, rechaza el nacionalismo burgués y defiende la solidaridad internacional de la clase obrera.",
-    "phrase": "Quiero la unidad global de los trabajadores contra el capitalismo, superando las fronteras nacionales mediante la propiedad colectiva y la planificación cooperativa.",
-    "category": "Izquierda"
-  },
-  {
-    "id": "democracia-internacionalista",
-    "name": "Democracia internacionalista",
-    "description": "Doctrina que propone un orden político global democrático y federado, donde ciudadanos y naciones deliberan conjuntamente mediante instituciones representativas multilaterales y cooperación regida por la ley.",
-    "phrase": "Quiero una federación mundial democrática, con asambleas representativas multilaterales, soberanía popular transnacional y Estado de derecho internacional.",
-    "category": "Izquierda"
-  },
-  {
     "id": "georgismo",
     "name": "Georgismo",
     "description": "Filosofía económica fundada por Henry George según la cual los recursos naturales y la tierra pertenecen a toda la comunidad; defiende un impuesto único sobre el valor del suelo (LVT) y la abolición de los impuestos al trabajo y al capital.",
     "phrase": "Quiero financiar la sociedad con un impuesto único sobre el valor del suelo, abolir los impuestos a la producción y al trabajo.",
     "category": "Libertario"
-  },
-  {
-    "id": "geossocialismo",
-    "name": "Geosocialismo",
-    "description": "Síntesis de georgismo y socialismo que defiende socializar la renta económica del suelo y de los monopolios naturales para financiar servicios públicos universales y un dividendo ciudadano.",
-    "phrase": "Quiero socializar la renta del suelo y de los monopolios naturales para financiar servicios públicos universales y un dividendo ciudadano.",
-    "category": "Izquierda"
   },
   {
     "id": "distributismo-georgista",
@@ -1825,13 +1594,6 @@
     "description": "Doctrina inspirada en Malthus que propone frenar el crecimiento de la población mediante el matrimonio tardío, la educación y la responsabilidad familiar, sustituir la asistencia a los pobres por incentivos al trabajo y proteger la propiedad y la agricultura nacional.",
     "phrase": "Quiero familias responsables, matrimonio tardío y educación moral, con incentivos al trabajo en lugar de asistencia a los pobres, y con propiedad y agricultura protegidas.",
     "category": "Derecha"
-  },
-  {
-    "id": "neomalthusianismo",
-    "name": "Neomaltusianismo",
-    "description": "Corriente que propone afrontar la presión de la población sobre los recursos mediante anticoncepción, planificación familiar voluntaria, educación sexual y autonomía reproductiva de las mujeres, respaldadas por salud pública y desarrollo.",
-    "phrase": "Quiero planificación familiar voluntaria, anticoncepción y educación al alcance de todos, con autonomía reproductiva y desarrollo para sostener los recursos.",
-    "category": "Centro"
   },
   {
     "id": "anarco-monarquismo",
@@ -1944,13 +1706,6 @@
     "description": "Doctrina de la Guardia de Hierro rumana de Codreanu: ultranacionalismo, antisemitismo, misticismo cristiano ortodoxo y culto al martirio, en busca de un hombre nuevo y de una comunidad campesina bajo un Capitán.",
     "phrase": "Quiero una comunidad campesina renovada por la fe ortodoxa y el sacrificio, sin partidos, guiada por un Capitán, con una economía cooperativa nacional.",
     "category": "Tercera posición"
-  },
-  {
-    "id": "nacionalismo-brasileiro",
-    "name": "Nacionalismo brasileño",
-    "description": "Corriente que afirma la nación mestiza y sincrética, la unidad territorial contra los regionalismos, la soberanía sobre la Amazonía y los recursos naturales, la industria nacional y una política exterior sin alineamiento automático.",
-    "phrase": "Quiero una nación mestiza y soberana, unida frente a los regionalismos, dueña de sus recursos naturales, con industria nacional protegida y sin alineamiento automático.",
-    "category": "Centro"
   },
   {
     "id": "socialismo-brasileiro",

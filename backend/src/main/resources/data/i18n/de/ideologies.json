@@ -21,13 +21,6 @@
     "category": "Radikale Linke"
   },
   {
-    "id": "comunismo-trotskista",
-    "name": "Trotzkistischer Kommunismus",
-    "description": "Strömung Trotzkis, Mitbegründer des Sowjetstaates und der Roten Armee, die die permanente Revolution, eine Avantgardepartei und die Diktatur des Proletariats vertritt und die stalinistische Bürokratie kritisiert, ohne auf die Einparteienherrschaft zu verzichten.",
-    "phrase": "Ich will die permanente, weltweite Revolution unter Führung einer Avantgardepartei, mit der Diktatur des Proletariats, einer Planwirtschaft und ohne stalinistische Bürokratie.",
-    "category": "Radikale Linke"
-  },
-  {
     "id": "socialismo-luxemburguista",
     "name": "Luxemburgistischer Sozialismus",
     "description": "Demokratischer Marxismus im Geiste Rosa Luxemburgs, der Revolution und Freiheit verbindet, die Spontaneität der Massen und den Generalstreik schätzt und sowohl den Reformismus als auch den autoritären Zentralismus von Avantgardeparteien kritisiert.",
@@ -60,13 +53,6 @@
     "name": "Dengistischer Sozialismus",
     "description": "Pragmatische Reform unter Deng Xiaoping, die Märkte, Privateigentum und wirtschaftliche Öffnung unter der absoluten Kontrolle der Kommunistischen Partei einführte und das Modell des Sozialismus chinesischer Prägung begründete.",
     "phrase": "Ich will einen pragmatischen Sozialismus, der Märkte und Privateigentum öffnet, um das Land zu bereichern, unter der absoluten Kontrolle der Kommunistischen Partei.",
-    "category": "Radikale Linke"
-  },
-  {
-    "id": "socialismo-de-estado",
-    "name": "Staatssozialismus",
-    "description": "System, in dem der Staat die Produktionsmittel kontrolliert und die Wirtschaft zentral plant. Er fördert Industrialisierung und Wohlfahrt unter starker politischer Autorität und mit begrenzter demokratischer Beteiligung des Volkes.",
-    "phrase": "Ich will eine Gesellschaft, in der der Staat die Produktionsmittel kontrolliert und die Wirtschaft plant, mit starker politischer Autorität und wenig Wahlstreit.",
     "category": "Radikale Linke"
   },
   {
@@ -126,13 +112,6 @@
     "category": "Dritte Position"
   },
   {
-    "id": "nacional-sindicalismo",
-    "name": "Nationalsyndikalismus",
-    "description": "Nationalistisch-syndikalistische Strömung, die Liberalismus und Marxismus ablehnt und nationale Einheit, korporatistische Arbeitsorganisation, autoritäre soziale Gerechtigkeit und Volksmobilisierung um den Staat fordert.",
-    "phrase": "Ich will eine Nation, die sich um den Staat mobilisiert, mit korporatistischen Gewerkschaften, die die Arbeit organisieren, und ohne Liberalismus und Marxismus.",
-    "category": "Dritte Position"
-  },
-  {
     "id": "integralismo-brasileiro",
     "name": "Brasilianischer Integralismus",
     "description": "Autoritär-nationalistische Bewegung, die in den 1930er Jahren in Brasilien entstand: christlich und korporatistisch, mit dem Leitspruch Gott, Vaterland und Familie, einer Massenästhetik und der Gegnerschaft zu Liberalismus und Kommunismus.",
@@ -147,25 +126,11 @@
     "category": "Extreme Rechte"
   },
   {
-    "id": "capitalismo-nacional",
-    "name": "Nationalkapitalismus",
-    "description": "System, das freies Unternehmertum mit starkem Protektionismus und staatlicher Lenkung verbindet und Industrie, Arbeitsplätze und nationale Souveränität über globalen Freihandel und ungebremstes ausländisches Kapital stellt.",
-    "phrase": "Ich will eine nationale Industrie, geschützt durch Zölle und staatliche Planung, mit freiem Unternehmertum im Dienst der Souveränität und der Arbeitsplätze des Landes.",
-    "category": "Extreme Rechte"
-  },
-  {
     "id": "alt-right",
     "name": "Radikale Rechte",
     "description": "Im Internet entstandene radikal rechte Bewegung, die identitären Nationalismus, Ablehnung von Einwanderung und Multikulturalismus, Kritik am Globalismus und provokante Rhetorik verbindet. Ein Teil ihrer Stimmen vertritt einen rassisch begründeten Nationalismus.",
     "phrase": "Ich will eine Nation mit eigener Identität und kontrollierten Grenzen, die Multikulturalismus und Globalismus hinterfragt, mit Redefreiheit ohne Zensur.",
     "category": "Extreme Rechte"
-  },
-  {
-    "id": "alt-lite",
-    "name": "Alt-Lite",
-    "description": "Zweig der radikalen Rechten, nationalistisch und antiglobalistisch, der kulturelle Identität, Kritik an Einwanderung und Ablehnung politischer Korrektheit betont, ohne rassisch begründete Positionen zu übernehmen.",
-    "phrase": "Ich will die kulturelle Identität meines Volkes bewahren, mit Einwanderungskontrolle und Redefreiheit gegen politische Korrektheit.",
-    "category": "Rechte"
   },
   {
     "id": "aceleracionismo-de-direita",
@@ -210,20 +175,6 @@
     "category": "Rechte"
   },
   {
-    "id": "fundamentalismo-religioso",
-    "name": "Religiöser Fundamentalismus",
-    "description": "Projekt, das Staat und Gesellschaft nach der strengen Auslegung einer religiösen Lehre ordnen will, Gesetze, Sitten und Politik heiligen Vorschriften unterordnet und den modernen Säkularismus ablehnt.",
-    "phrase": "Ich will einen Staat, der dem heiligen Gesetz untergeordnet ist, in dem Sitten und Politik der religiösen Lehre folgen und den Säkularismus ablehnen.",
-    "category": "Extreme Rechte"
-  },
-  {
-    "id": "nacionalismo-etnico",
-    "name": "Ethnischer Nationalismus",
-    "description": "Auffassung, die die Nation über gemeinsame Herkunft, Sprache und Abstammung definiert und einen Staat für die ethnische Mehrheit sowie die Bewahrung ihrer Identität vertritt, was meist Zugehörigkeitskriterien nach Abstammung bedeutet.",
-    "phrase": "Ich will einen Staat meiner ethnischen Gruppe, vereint durch gemeinsame Sprache, Herkunft und Abstammung, der die Identität und Kontinuität meines Volkes bewahrt.",
-    "category": "Extreme Rechte"
-  },
-  {
     "id": "nacionalismo-cultural",
     "name": "Kulturnationalismus",
     "description": "Nationalismus auf Grundlage gemeinsamer Sprache, Traditionen und Kulturerbes statt Rasse, der die kulturelle Identität des Volkes und die Integration derer schätzt, die diese Werte übernehmen, und den Zusammenhalt der Nation verteidigt.",
@@ -266,13 +217,6 @@
     "category": "Dritte Position"
   },
   {
-    "id": "democracia-nacional",
-    "name": "Nationale Demokratie",
-    "description": "Strömung, die Volkssouveränität und demokratische Institutionen mit starkem Kulturnationalismus verbindet und die Interessen und Identität der Nation über supranationale Verpflichtungen und Multikulturalismus stellt.",
-    "phrase": "Ich will eine souveräne Nation, die ihre Gesetze frei beschließt, aber die Identität und Interessen des Volkes über jede supranationale Verpflichtung stellt.",
-    "category": "Rechte"
-  },
-  {
     "id": "bioconservadorismo",
     "name": "Bio-Konservatismus",
     "description": "Position, die genetische Manipulation und technische Verbesserung des menschlichen Körpers ablehnt und im Namen von Würde, menschlicher Natur und Vorsicht gegenüber der Zukunft ethische Grenzen der Wissenschaft verteidigt.",
@@ -299,13 +243,6 @@
     "description": "Strömung, die Politik auf christliche Moral und Tradition gründet und Familie, Leben und religiöse Werte innerhalb der Demokratie verteidigt, mit Schwerpunkt auf der Bewahrung der Bräuche und des kulturellen Erbes des Volkes.",
     "phrase": "Ich will eine Gesellschaft, die christlicher Moral und Glaube treu bleibt und Familie, Leben und überlieferte Sitten gegen die Erosion der Zeit schützt.",
     "category": "Rechte"
-  },
-  {
-    "id": "republicanismo",
-    "name": "Republikanismus",
-    "description": "Politische Tradition, die Volkssouveränität, Bürgertugend und Rechtsstaatlichkeit schätzt und die Selbstregierung der Bürger, die Gewaltenteilung und den Schutz vor Tyrannei und der Korruption der Macht verteidigt.",
-    "phrase": "Ich will eine Republik tugendhafter Bürger mit Gewaltenteilung und Rechtsstaat, wachsam gegen Tyrannei und die Korruption der Macht.",
-    "category": "Mitte"
   },
   {
     "id": "monarquismo-constitucional",
@@ -371,13 +308,6 @@
     "category": "Libertär"
   },
   {
-    "id": "liberalismo-verde",
-    "name": "Grüner Liberalismus",
-    "description": "Strömung, die individuelle Freiheit, Märkte und Demokratie mit der ökologischen Agenda verbindet und Nachhaltigkeit, Rechte und Innovation verteidigt, um wirtschaftlichen Wohlstand mit wirksamem Umweltschutz zu versöhnen.",
-    "phrase": "Ich will eine Gesellschaft, die Markt und Demokratie mit dem Umweltanliegen verbindet und durch Innovation Wohlstand und ökologische Nachhaltigkeit versöhnt.",
-    "category": "Mitte"
-  },
-  {
     "id": "liberalismo-social",
     "name": "Sozialliberalismus",
     "description": "Zweig, der individuelle Freiheiten mit starkem staatlichem Handeln für Wohlfahrt, Bildung und Gesundheit verbindet und Chancengleichheit und soziale Sicherheit innerhalb der Marktwirtschaft verteidigt.",
@@ -399,13 +329,6 @@
     "category": "Libertär"
   },
   {
-    "id": "liberalismo-de-estado",
-    "name": "Staatsliberalismus",
-    "description": "Liberale Strömung, die dem Staat eine aktive Rolle in der Wirtschaft und bei der Sicherung von Rechten zugesteht und individuelle Freiheiten und Märkte mit Regulierung und einer Politik für das Gemeinwohl und die Gleichheit verbindet.",
-    "phrase": "Ich will eine Marktgesellschaft mit aktivem Staat, der die Wirtschaft reguliert und Rechte ausweitet, um das Wohl aller zu sichern.",
-    "category": "Linke"
-  },
-  {
     "id": "ambientalismo",
     "name": "Umweltschutzbewegung",
     "description": "Bewegung für den Schutz der Umwelt und die nachhaltige Nutzung von Ressourcen, die Maßnahmen gegen Verschmutzung und Klimawandel sowie Einklang zwischen menschlicher Entwicklung und ökologischem Gleichgewicht fordert.",
@@ -420,32 +343,11 @@
     "category": "Rechte"
   },
   {
-    "id": "progressismo",
-    "name": "Progressivismus",
-    "description": "Strömung, die soziale Reformen und die Ausweitung von Rechten fordert, um Gleichheit und Gerechtigkeit zu fördern, und auf Fortschritt, Wissenschaft und kollektives Handeln vertraut, um Institutionen zu verändern und Ungleichheiten zu überwinden.",
-    "phrase": "Ich will eine multikulturelle Gesellschaft in ständiger Reform, die Rechte ausweitet und mit dem Staat und der Wissenschaft Ungleichheit überwindet.",
-    "category": "Linke"
-  },
-  {
     "id": "nacionalismo",
     "name": "Nationalismus",
     "description": "Ideologie, die die Nation zum zentralen Wert macht, ihre Souveränität, Einheit und Identität verteidigt und die Interessen des Volkes und des Nationalstaats über äußere Einflüsse und Globalismus stellt.",
     "phrase": "Ich will eine in die nationale Identität assimilierte Gesellschaft, mit strenger Ordnung und einer nach außen geschützten Wirtschaft im Namen der Souveränität des Volkes.",
     "category": "Rechte"
-  },
-  {
-    "id": "nacionalismo-civico",
-    "name": "Staatsbürgerlicher Nationalismus",
-    "description": "Nationalismus auf Grundlage von Staatsbürgerschaft und gemeinsamen Werten statt Ethnie, der die Nation über die Bindung an gemeinsame Gesetze und Institutionen definiert und allen offensteht, die ihre demokratischen und bürgerlichen Prinzipien annehmen.",
-    "phrase": "Ich will eine Nation, die durch Staatsbürgerschaft und gemeinsame Gesetze definiert ist, nicht durch Ethnie, offen für alle, die unsere demokratischen Prinzipien annehmen.",
-    "category": "Mitte"
-  },
-  {
-    "id": "indigenismo",
-    "name": "Indigenismus",
-    "description": "Strömung, die indigene Völker und ihre Rechte schätzt und Autonomie, Territorium, Kultur und politische Teilhabe verteidigt, ebenso Entwicklungsmodelle und einen plurinationalen Staat, die ihre Traditionen achten.",
-    "phrase": "Ich will eine plurinationale Gesellschaft, die Territorium, Autonomie und Traditionen der indigenen Völker achtet, mit ihrer vollen politischen Teilhabe.",
-    "category": "Linke"
   },
   {
     "id": "conservadorismo-socialista",
@@ -483,13 +385,6 @@
     "category": "Linke"
   },
   {
-    "id": "socialismo-libertario",
-    "name": "Libertärer Sozialismus",
-    "description": "Strömung, die einen Sozialismus ohne autoritären Staat anstrebt und kollektives Eigentum und Selbstverwaltung mit weitreichender individueller Freiheit verbindet, von unten organisiert durch freie Gemeinschaften und Arbeiter.",
-    "phrase": "Ich will Sozialismus ohne autoritären Staat, mit kollektivem Eigentum und Selbstverwaltung, von unten organisiert durch freie Gemeinschaften und Arbeiter.",
-    "category": "Anarchistisch"
-  },
-  {
     "id": "socialismo-de-mercado",
     "name": "Marktsozialismus",
     "description": "System, in dem kollektiv oder öffentlich besessene Unternehmen auf Märkten konkurrieren und die Effizienz des Wettbewerbs mit der sozialistischen Verteilung der Gewinne verbinden, ohne die starre Zentralplanung staatlicher Wirtschaften.",
@@ -511,25 +406,11 @@
     "category": "Libertär"
   },
   {
-    "id": "comunalismo",
-    "name": "Kommunalismus",
-    "description": "Von Murray Bookchin entwickeltes Modell auf Grundlage autonomer Gemeinden und föderierter Volksversammlungen, mit Gemeinschaftswirtschaft und direkter Demokratie, das den Staat durch eine freie Konföderation ersetzen will.",
-    "phrase": "Ich will autonome Gemeinden mit föderierten Volksversammlungen, Gemeinschaftswirtschaft und direkter Demokratie, die den Staat durch eine freie Konföderation ersetzen.",
-    "category": "Anarchistisch"
-  },
-  {
     "id": "socialismo-cristao",
     "name": "Christlicher Sozialismus",
     "description": "Strömung von Thomas Müntzer, den Bauern von 1525 und Priestern wie Camilo Torres, die das Reich Gottes auf Erden durch Revolution anstrebt, mit Gütergemeinschaft und der Macht in den Händen der Armen.",
     "phrase": "Ich will das Reich Gottes auf Erden durch die Revolution der Armen, mit allen Gütern gemeinsam und der Macht in den Händen derer, die arbeiten.",
     "category": "Radikale Linke"
-  },
-  {
-    "id": "trabalhismo-cristao",
-    "name": "Christlicher Laborismus",
-    "description": "Zweig, der den Schutz der Arbeiter und soziale Gerechtigkeit mit christlichen Werten verbindet und Arbeitsrechte, Solidarität und sozialen Schutz innerhalb der Demokratie fördert, inspiriert von der Soziallehre der Kirche.",
-    "phrase": "Ich will Arbeitsrechte und sozialen Schutz innerhalb der Demokratie, inspiriert von der Soziallehre der Kirche und christlicher Solidarität.",
-    "category": "Linke"
   },
   {
     "id": "social-democracia-crista",
@@ -560,13 +441,6 @@
     "category": "Linke"
   },
   {
-    "id": "libertarianismo-social",
-    "name": "Sozialer Libertarismus",
-    "description": "Linkslibertärer Zweig, der weitreichende individuelle Freiheit mit kollektivem oder gemeinsamem Eigentum an Ressourcen verbindet, Autonomie und Kooperation verteidigt und sowohl den autoritären Staat als auch das Kapital ablehnt.",
-    "phrase": "Ich will autonome Gemeinschaften mit gemeinsamem Eigentum, ohne Staat und Kapital, die individuelle Freiheit und kollektive Kooperation verbinden.",
-    "category": "Anarchistisch"
-  },
-  {
     "id": "ecossocialismo",
     "name": "Ökosozialismus",
     "description": "Strömung, die Sozialismus und Ökologie verschmilzt, die Umweltkrise dem Kapitalismus zuschreibt und eine kollektive, nachhaltige und demokratische Produktion verteidigt, die die Grenzen der Natur und die sozialen Bedürfnisse achtet.",
@@ -588,24 +462,10 @@
     "category": "Anarchistisch"
   },
   {
-    "id": "anarquismo-verde",
-    "name": "Grüner Anarchismus",
-    "description": "Strömung, die Anarchismus und radikale Ökologie verbindet und dezentrale, nachhaltige Gemeinschaften ohne Staat und ohne Ausbeutung der Natur verteidigt, im Einklang mit den ökologischen Kreisläufen und dem nichtmenschlichen Leben.",
-    "phrase": "Ich will dezentrale Gemeinschaften ohne Staat, die im Einklang mit den ökologischen Kreisläufen leben, ohne die Natur auszubeuten.",
-    "category": "Anarchistisch"
-  },
-  {
     "id": "anarco-progressismo",
     "name": "Anarchoprogressivismus",
     "description": "Synthese anarchistischer Strömungen um die Befreiung von Körper und Identität: Kritik am Patriarchat und an Geschlechter- und Sexualitätsnormen, Offenheit für Technologie als Werkzeug der Emanzipation und Ablehnung von Staat, Kapitalismus und jeder aufgezwungenen Hierarchie.",
     "phrase": "Ich will eine Gesellschaft ohne Staat, Kapital und Hierarchie, die Körper und Identität durch emanzipatorische Technologie vom Patriarchat befreit.",
-    "category": "Anarchistisch"
-  },
-  {
-    "id": "anarcopacifismo",
-    "name": "Anarchopazifismus",
-    "description": "Anarchistischer Zweig, der den Staat und jede Gewalt ablehnt und gesellschaftlichen Wandel durch gewaltfreie Mittel, zivilen Ungehorsam und freiwillige Kooperation als Weg zu einer freien und gerechten Gesellschaft verteidigt.",
-    "phrase": "Ich will eine Gesellschaft ohne Staat und Gewalt, aufgebaut durch zivilen Ungehorsam und freiwillige Kooperation freier Menschen.",
     "category": "Anarchistisch"
   },
   {
@@ -620,13 +480,6 @@
     "name": "Anarchonaturismus",
     "description": "Mit dem Naturismus verbundener anarchistischer Zweig, der ein einfaches Leben in Kontakt mit der Natur ohne Staat und beengende Konventionen verteidigt und individuelle Autonomie, Gesundheit und Einklang mit der natürlichen Welt schätzt.",
     "phrase": "Ich will ohne Staat und beengende Konventionen leben, in einfachem Kontakt mit der Natur, und individuelle Autonomie und Gesundheit schätzen.",
-    "category": "Anarchistisch"
-  },
-  {
-    "id": "geoanarquismo",
-    "name": "Geoanarchismus",
-    "description": "Synthese aus Anarchismus und Georgismus, die den Staat ablehnt, Land und natürliche Ressourcen aber als Gemeingut behandelt und verteidigt, dass deren Rente frei und gleich von der ganzen Gemeinschaft geteilt wird.",
-    "phrase": "Ich will den Staat abschaffen und Land als gemeinsames Erbe behandeln, dessen Erträge direkt unter freien Kommunen geteilt werden.",
     "category": "Anarchistisch"
   },
   {
@@ -691,13 +544,6 @@
     "description": "Strömung, die Umweltschutz mit nationaler Souveränität verknüpft und den Schutz der eigenen natürlichen Ressourcen und des Landes sowie nachhaltige Entwicklung innerhalb der nationalen Grenzen in den Vordergrund stellt.",
     "phrase": "Ich will die natürlichen Ressourcen und das Land meiner Nation schützen, mit staatlicher Planung und wirtschaftlichen Grenzen, die Souveränität und Nachhaltigkeit sichern.",
     "category": "Mitte"
-  },
-  {
-    "id": "criptoanarquismo",
-    "name": "Kryptoanarchismus",
-    "description": "Strömung, die Kryptografie und digitale Technologien nutzt, um Privatsphäre, Freiheit und Transaktionen jenseits staatlicher Kontrolle zu sichern, und Überwachung und Autorität mit technischen Mitteln schwächen will.",
-    "phrase": "Ich will ein durch Kryptografie geschütztes Leben, frei von Überwachung und von Grenzen, die Transaktionen blockieren, und die Autorität des Staates durch Technologie auflösen.",
-    "category": "Libertär"
   },
   {
     "id": "libertarianismo-bleeding-heart",
@@ -889,13 +735,6 @@
     "category": "Libertär"
   },
   {
-    "id": "teocratismo-cristao",
-    "name": "Christlicher Theokratismus",
-    "description": "Christliche theokratische Doktrin, die politische Macht der religiösen Autorität unterordnet und meint, göttliches Recht und Kirche sollten Staat und Sitten regieren, vom mittelalterlichen und päpstlichen Ultramontanismus bis zu modernen rekonstruktionistischen Projekten.",
-    "phrase": "Ich will eine Gesellschaft unter göttlichem Recht, mit der Kirche über dem Staat und Sitten, die der religiösen Autorität untergeordnet sind.",
-    "category": "Extreme Rechte"
-  },
-  {
     "id": "socialismo-titoista",
     "name": "Titoistischer Sozialismus",
     "description": "Im Jugoslawien Titos entwickelte Spielart des Sozialismus: Einparteienherrschaft und Führerkult, verbunden mit Arbeiterselbstverwaltung der Betriebe, föderaler Dezentralisierung, Marktöffnung und Blockfreiheit zwischen den Blöcken des Kalten Krieges.",
@@ -945,24 +784,10 @@
     "category": "Linke"
   },
   {
-    "id": "centrismo-social",
-    "name": "Sozialer Zentrismus",
-    "description": "Zentristischer Zweig, der die Marktwirtschaft akzeptiert, aber sozialen Schutz, öffentliche Dienste, schrittweise Reformen und institutionellen Konsens priorisiert, um Ungleichheit ohne politischen Bruch oder dauerhafte Polarisierung zu verringern.",
-    "phrase": "Ich will einen Markt, ausgeglichen durch starken sozialen Schutz, mit schrittweisen Reformen und institutionellem Konsens, die Ungleichheit verringern.",
-    "category": "Mitte"
-  },
-  {
     "id": "centrismo-liberal",
     "name": "Liberaler Zentrismus",
     "description": "Marktfreundlicher zentristischer Zweig, der Haushaltsverantwortung, liberale Demokratie, maßvolle internationale Offenheit und institutionelle Reformen verbindet und als politisches Programm weit ausgreifenden Etatismus ebenso wie libertäre Radikalität ablehnt.",
     "phrase": "Ich will eine finanzpolitisch verantwortliche liberale Demokratie, offen für die Welt, fern von schwerem Etatismus und libertärer Radikalität.",
-    "category": "Mitte"
-  },
-  {
-    "id": "centrismo-ambientalista",
-    "name": "Grüner Zentrismus",
-    "description": "Zentristischer Zweig, der Nachhaltigkeit, schrittweise Energiewende, Umweltregulierung und technologische Vorsicht priorisiert und Klimaschutz, Märkte und demokratische Institutionen ohne antikapitalistischen Bruch versöhnen will.",
-    "phrase": "Ich will eine schrittweise Energiewende innerhalb von Markt und Demokratie, ohne antikapitalistischen Bruch und ohne Klimaleugnung.",
     "category": "Mitte"
   },
   {
@@ -987,13 +812,6 @@
     "category": "Extreme Rechte"
   },
   {
-    "id": "pragmatismo",
-    "name": "Pragmatismus",
-    "description": "Politische Haltung, die Vorschläge an ihren praktischen Ergebnissen misst statt an der Treue zu einem ideologischen Dogma und Marktmaßnahmen, Regulierung und Sozialpolitik je nach Evidenz und Kontext des einzelnen Problems kombiniert.",
-    "phrase": "Ich will Lösungen, die nach Ergebnissen beurteilt werden, nicht nach Dogma, mit einer Mischung aus Markt, Regulierung und Sozialpolitik, wie es das jeweilige Problem verlangt.",
-    "category": "Mitte"
-  },
-  {
     "id": "pragmatismo-de-direita",
     "name": "Rechter Pragmatismus",
     "description": "Pragmatischer Zweig, der Haushaltskonsolidierung, wirtschaftliche Stabilität und Regierbarkeit durch breite Koalitionen priorisiert und im Namen kurz- und mittelfristiger Ergebnisse Marktreformen und politische Zugeständnisse akzeptiert.",
@@ -1001,31 +819,10 @@
     "category": "Rechte"
   },
   {
-    "id": "pragmatismo-de-esquerda",
-    "name": "Linker Pragmatismus",
-    "description": "Zweig, der konkrete soziale Ergebnisse sucht, indem er mit Markt und bestehenden Institutionen verhandelt, und verantwortungsvolle Haushaltsdisziplin, gezielte Sozialpolitik und Regierbarkeit über revolutionäre ideologische Reinheit stellt.",
-    "phrase": "Ich will mit Markt und bestehenden Institutionen verhandeln, um gezielte Sozialpolitik umzusetzen, ohne an revolutionärer Reinheit festzuhalten.",
-    "category": "Linke"
-  },
-  {
     "id": "imperialismo",
     "name": "Imperialismus",
     "description": "Doktrin, die die territoriale, militärische und wirtschaftliche Expansion einer Nation über andere Völker und Gebiete verteidigt und Kolonien und Einflusssphären durch militärische und politische Macht an die Interessen des Mutterlandes bindet.",
     "phrase": "Ich will eine mächtige Nation, die ihr Territorium und ihren Einfluss in der Welt ausdehnt, gestützt auf starke militärische und wirtschaftliche Kraft.",
-    "category": "Extreme Rechte"
-  },
-  {
-    "id": "liberalismo-progressista",
-    "name": "Progressiver Liberalismus",
-    "description": "Strömung, die Marktkapitalismus und globalisierten Handel mit einem robusten Sozialstaat verbindet und progressive Moral, Säkularismus und demokratische Institutionen im Sinne des nordischen Gesellschaftsmodells vertritt.",
-    "phrase": "Ich will das nordische Modell: einen für den Welthandel offenen Markt, der einen robusten Sozialstaat trägt, säkular und progressiv in den Sitten.",
-    "category": "Linke"
-  },
-  {
-    "id": "militarismo",
-    "name": "Militarismus",
-    "description": "Regime mit den Streitkräften als Kern der politischen Macht, das per Junta oder militärischer Hierarchie regiert, mit Zentralisierung, Disziplin, hohem Wert auf Ordnung und Expansionismus und mit ziviler Politik unter militärischem Kommando.",
-    "phrase": "Ich will einen Staat unter dem Kommando der Streitkräfte, mit Disziplin und Ordnung als zentralen Werten und ziviler Politik unter militärischem Kommando.",
     "category": "Extreme Rechte"
   },
   {
@@ -1271,13 +1068,6 @@
     "name": "Peronistischer Nationalismus",
     "description": "Justizialistische Doktrin von Juan und Eva Perón, die politische Souveränität, wirtschaftliche Unabhängigkeit und soziale Gerechtigkeit vereint, mit CGT-Gewerkschaften, Verstaatlichungen, geschützter Industrialisierung, sozialem Katholizismus und einem charismatischen Führer über den Parteien.",
     "phrase": "Ich will organisierte Arbeiter in starken Gewerkschaften, mit anständigen Löhnen und geschützter nationaler Industrie, unter fester Führung, Glauben und Familie.",
-    "category": "Dritte Position"
-  },
-  {
-    "id": "fascismo-vermelho",
-    "name": "Roter Faschismus",
-    "description": "Regime, das die autoritäre Ästhetik und Hierarchie des Faschismus mit starkem Führer, Ordnung und nationaler Disziplin mit einer sozialistischen Wirtschaft aus Kollektivierung, verstaatlichten Unternehmen und zentraler Planung der Produktionsmittel verschmilzt.",
-    "phrase": "Ich will eine hierarchische, disziplinierte Nation unter einem starken Führer, mit Fabriken und Land, kollektiviert unter totaler staatlicher Planung.",
     "category": "Dritte Position"
   },
   {
@@ -1785,32 +1575,11 @@
     "category": "Linke"
   },
   {
-    "id": "socialismo-internacionalista",
-    "name": "Internationalistischer Sozialismus",
-    "description": "Zweig des Sozialismus, der die weltweite Einheit der Arbeitenden gegen den Kapitalismus fordert, den bürgerlichen Nationalismus ablehnt und die internationale Solidarität der Arbeiterklasse verteidigt.",
-    "phrase": "Ich will die weltweite Einheit der Arbeitenden gegen den Kapitalismus und nationale Grenzen durch Gemeineigentum und gemeinsame Planung überwinden.",
-    "category": "Linke"
-  },
-  {
-    "id": "democracia-internacionalista",
-    "name": "Internationalistische Demokratie",
-    "description": "Doktrin, die eine demokratische, föderierte globale politische Ordnung vorschlägt, in der Bürger und Nationen über multilaterale repräsentative Institutionen und rechtmäßige Zusammenarbeit gemeinsam beraten.",
-    "phrase": "Ich will eine demokratische Weltföderation mit multilateralen repräsentativen Versammlungen, transnationaler Volkssouveränität und internationaler Rechtsstaatlichkeit.",
-    "category": "Linke"
-  },
-  {
     "id": "georgismo",
     "name": "Georgismus",
     "description": "Von Henry George begründete Wirtschaftsphilosophie, nach der natürliche Ressourcen und Boden der ganzen Gemeinschaft gehören. Sie fordert eine einzige Bodenwertsteuer und die Abschaffung der Steuern auf Arbeit und Kapital.",
     "phrase": "Ich will die Gesellschaft durch eine einzige Steuer auf den Bodenwert finanzieren und Steuern auf Produktion und Arbeit abschaffen.",
     "category": "Libertär"
-  },
-  {
-    "id": "geossocialismo",
-    "name": "Geosozialismus",
-    "description": "Synthese aus Georgismus und Sozialismus, die die Vergesellschaftung der Bodenrente und der Renten natürlicher Monopole fordert, um allgemeine öffentliche Dienste und eine Bürgerdividende zu finanzieren.",
-    "phrase": "Ich will Bodenrente und natürliche Monopole vergesellschaften, um allgemeine öffentliche Dienste und eine Bürgerdividende zu finanzieren.",
-    "category": "Linke"
   },
   {
     "id": "distributismo-georgista",
@@ -1825,13 +1594,6 @@
     "description": "Von Malthus inspirierte Doktrin, die das Bevölkerungswachstum durch späte Heirat, Bildung und familiäre Verantwortung begrenzen will, Armenfürsorge durch Arbeitsanreize ersetzt und Eigentum sowie die nationale Landwirtschaft schützt.",
     "phrase": "Ich will verantwortliche Familien, späte Heirat und moralische Bildung, Armenfürsorge durch Arbeitsanreize ersetzt, bei geschütztem Eigentum und geschützter Landwirtschaft.",
     "category": "Rechte"
-  },
-  {
-    "id": "neomalthusianismo",
-    "name": "Neomalthusianismus",
-    "description": "Strömung, die den Bevölkerungsdruck auf die Ressourcen durch Verhütung, freiwillige Familienplanung, Sexualaufklärung und reproduktive Selbstbestimmung der Frauen angehen will, gestützt auf öffentliche Gesundheit und Entwicklung.",
-    "phrase": "Ich will freiwillige Familienplanung, Verhütung und Bildung für alle erreichbar, mit reproduktiver Selbstbestimmung und Entwicklung, um die Ressourcen zu erhalten.",
-    "category": "Mitte"
   },
   {
     "id": "anarco-monarquismo",
@@ -1944,13 +1706,6 @@
     "description": "Doktrin der rumänischen Eisernen Garde Codreanus: Ultranationalismus, Antisemitismus, orthodox-christliche Mystik und Märtyrerkult, auf der Suche nach einem neuen Menschen und einer bäuerlichen Gemeinschaft unter einem Hauptmann.",
     "phrase": "Ich will eine bäuerliche Gemeinschaft, erneuert durch orthodoxen Glauben und Opfer, ohne Parteien, von einem Hauptmann geführt, mit nationaler Genossenschaftswirtschaft.",
     "category": "Dritte Position"
-  },
-  {
-    "id": "nacionalismo-brasileiro",
-    "name": "Brasilianischer Nationalismus",
-    "description": "Strömung, die die gemischte, synkretische Nation, die territoriale Einheit gegen den Regionalismus, die Souveränität über Amazonien und die natürlichen Ressourcen, die nationale Industrie und eine Außenpolitik ohne automatische Bündnisbindung betont.",
-    "phrase": "Ich will eine gemischte, souveräne Nation, geeint gegen den Regionalismus, Herrin ihrer natürlichen Ressourcen, mit geschützter nationaler Industrie und ohne automatische Bündnisbindung.",
-    "category": "Mitte"
   },
   {
     "id": "socialismo-brasileiro",

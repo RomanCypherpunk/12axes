@@ -36,18 +36,6 @@
     "regions": []
   },
   {
-    "id": "comunismo-trotskista",
-    "name": "Comunismo Trotskista",
-    "category": "Esquerda Radical",
-    "description": "Corrente de Trótski, cofundador do Estado soviético e do Exército Vermelho, que defende revolução permanente, partido de vanguarda e ditadura do proletariado, criticando a burocracia stalinista sem renunciar ao partido único.",
-    "phrase": "Quero a revolução permanente e mundial dirigida por um partido de vanguarda, com ditadura do proletariado, economia planificada e nenhuma burocracia stalinista.",
-    "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "trotsky",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "socialismo-luxemburguista",
     "name": "Socialismo Luxemburguista",
     "category": "Esquerda",
@@ -112,18 +100,6 @@
     "regions": [
       "asia"
     ]
-  },
-  {
-    "id": "socialismo-de-estado",
-    "name": "Socialismo de Estado",
-    "category": "Esquerda Radical",
-    "description": "Sistema em que o Estado controla os meios de produção e dirige a economia por planejamento central, promovendo industrialização e bem-estar sob autoridade política forte e limitada participação democrática popular.",
-    "phrase": "Quero uma sociedade em que o Estado controle os meios de produção e planeje a economia, com autoridade política forte e pouco debate eleitoral.",
-    "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "ferdinand-lassalle",
-    "religions": [],
-    "regions": []
   },
   {
     "id": "progressismo-autoritario",
@@ -236,21 +212,6 @@
     ]
   },
   {
-    "id": "nacional-sindicalismo",
-    "name": "Nacional-Sindicalismo",
-    "category": "Terceira Posição",
-    "description": "Corrente nacionalista e sindicalista que rejeita liberalismo e marxismo, defendendo unidade nacional, organização corporativa do trabalho, justiça social autoritária e mobilização popular em torno do Estado.",
-    "phrase": "Quero uma nação mobilizada em torno do Estado, com sindicatos corporativos organizando o trabalho e rejeitando liberalismo e marxismo.",
-    "vector": null,
-    "countryId": "espanha-franquista",
-    "personalityId": "jose-antonio-primo-de-rivera",
-    "religions": [
-      "catholic",
-      "other"
-    ],
-    "regions": []
-  },
-  {
     "id": "integralismo-brasileiro",
     "name": "Integralismo Brasileiro",
     "category": "Terceira Posição",
@@ -281,28 +242,6 @@
     "regions": []
   },
   {
-    "id": "capitalismo-nacional",
-    "name": "Capitalismo Nacional",
-    "category": "Extrema Direita",
-    "description": "Sistema que une livre iniciativa a forte protecionismo e direcionamento estatal, priorizando indústria, empregos e soberania nacional sobre o livre comércio global e o capital estrangeiro sem controle.",
-    "phrase": "Quero uma indústria nacional protegida por tarifas e planejamento estatal, com livre iniciativa a serviço da soberania e dos empregos do país.",
-    "vector": null,
-    "countryId": "russia",
-    "personalityId": "putin",
-    "religions": [
-      "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
-      "other"
-    ],
-    "regions": []
-  },
-  {
     "id": "alt-right",
     "name": "Direita radical",
     "category": "Extrema Direita",
@@ -315,28 +254,6 @@
       "catholic",
       "protestant",
       "orthodox",
-      "other"
-    ],
-    "regions": []
-  },
-  {
-    "id": "alt-lite",
-    "name": "Direita alternativa",
-    "category": "Direita",
-    "description": "Vertente da direita radical, nacionalista e antiglobalista, que enfatiza a identidade cultural, a crítica à imigração e o combate ao politicamente correto, sem adotar posições de base racial.",
-    "phrase": "Quero preservar a identidade cultural do meu povo, com controle da imigração e liberdade de expressão contra o politicamente correto.",
-    "vector": null,
-    "countryId": "estados-unidos",
-    "personalityId": "steve-bannon",
-    "religions": [
-      "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
       "other"
     ],
     "regions": []
@@ -454,51 +371,6 @@
     "regions": []
   },
   {
-    "id": "fundamentalismo-religioso",
-    "name": "Fundamentalismo Religioso",
-    "category": "Extrema Direita",
-    "description": "Projeto que busca organizar o Estado e a sociedade segundo a interpretação estrita de uma doutrina religiosa, subordinando leis, costumes e política aos preceitos sagrados e rejeitando o secularismo moderno.",
-    "phrase": "Quero um Estado subordinado à lei sagrada, onde os costumes e a política obedeçam à doutrina religiosa e rejeitem o secularismo.",
-    "vector": null,
-    "countryId": "ira",
-    "personalityId": "khomeini",
-    "religions": [
-      "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
-      "other",
-      "only"
-    ],
-    "regions": []
-  },
-  {
-    "id": "nacionalismo-etnico",
-    "name": "Nacionalismo Étnico",
-    "category": "Extrema Direita",
-    "description": "Concepção que define a nação por origem, língua e ascendência comuns, defendendo um Estado da etnia majoritária e a preservação de sua identidade, o que costuma implicar critérios de pertencimento ligados à ascendência.",
-    "phrase": "Quero um Estado da minha etnia, unido por língua, origem e ascendência comuns, que preserve a identidade e a continuidade do meu povo.",
-    "vector": null,
-    "countryId": "israel",
-    "personalityId": "jabotinsky",
-    "religions": [
-      "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
-      "other"
-    ],
-    "regions": []
-  },
-  {
     "id": "nacionalismo-cultural",
     "name": "Nacionalismo Cultural",
     "category": "Direita",
@@ -595,18 +467,6 @@
     "regions": []
   },
   {
-    "id": "democracia-nacional",
-    "name": "Democracia Nacional",
-    "category": "Direita",
-    "description": "Corrente que combina soberania popular e instituições democráticas com nacionalismo cultural forte, priorizando os interesses e a identidade da nação sobre compromissos supranacionais e o multiculturalismo.",
-    "phrase": "Quero uma nação soberana que vote livremente suas leis, mas coloque a identidade e os interesses do povo acima de qualquer compromisso supranacional.",
-    "vector": null,
-    "countryId": "polonia",
-    "personalityId": "roman-dmowski",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "bioconservadorismo",
     "name": "Bioconservadorismo",
     "category": "Centro",
@@ -662,18 +522,6 @@
       "orthodox",
       "only"
     ],
-    "regions": []
-  },
-  {
-    "id": "republicanismo",
-    "name": "Republicanismo",
-    "category": "Centro",
-    "description": "Tradição política que valoriza a soberania popular, a virtude cívica e o império da lei, defendendo o autogoverno dos cidadãos, a separação de poderes e a proteção contra a tirania e a corrupção do poder.",
-    "phrase": "Quero uma república de cidadãos virtuosos, com separação de poderes e império da lei, vigilante contra a tirania e a corrupção do poder.",
-    "vector": null,
-    "countryId": "franca",
-    "personalityId": "cicero",
-    "religions": [],
     "regions": []
   },
   {
@@ -790,20 +638,8 @@
     "regions": []
   },
   {
-    "id": "liberalismo-verde",
-    "name": "Liberalismo Verde",
-    "category": "Centro",
-    "description": "Corrente que une liberdade individual, mercado e democracia à agenda ecológica, defendendo sustentabilidade, direitos e inovação para conciliar a prosperidade econômica com a proteção efetiva do meio ambiente.",
-    "phrase": "Quero uma sociedade que una mercado e democracia à causa ecológica, inovando para conciliar prosperidade com sustentabilidade ambiental.",
-    "vector": null,
-    "countryId": "alemanha",
-    "personalityId": "al-gore",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "liberalismo-social",
-    "name": "Liberalismo Social",
+    "name": "Social-Liberalismo",
     "category": "Esquerda",
     "description": "Vertente que combina liberdades individuais com forte ação do Estado para garantir bem-estar, educação e saúde, defendendo igualdade de oportunidades e seguridade social dentro da economia de mercado.",
     "phrase": "Quero uma sociedade de liberdades individuais sustentada por seguridade social forte, com Estado garantindo saúde e educação a todos.",
@@ -848,18 +684,6 @@
     "regions": []
   },
   {
-    "id": "liberalismo-de-estado",
-    "name": "Liberalismo de Estado",
-    "category": "Esquerda",
-    "description": "Corrente liberal que aceita um papel ativo do Estado na economia e na garantia de direitos, combinando liberdades individuais e mercado com regulação e políticas públicas voltadas ao bem coletivo e à igualdade.",
-    "phrase": "Quero uma sociedade de mercado com Estado atuante, regulando a economia e ampliando direitos para garantir bem-estar coletivo.",
-    "vector": null,
-    "countryId": "franca",
-    "personalityId": "john-rawls",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "ambientalismo",
     "name": "Ambientalismo",
     "category": "Esquerda",
@@ -894,18 +718,6 @@
     "regions": []
   },
   {
-    "id": "progressismo",
-    "name": "Progressismo",
-    "category": "Esquerda",
-    "description": "Corrente que defende reformas sociais e ampliação de direitos para promover igualdade e justiça, confiando no progresso, na ciência e na ação coletiva para transformar instituições e superar desigualdades.",
-    "phrase": "Quero uma sociedade multicultural em constante reforma, ampliando direitos e usando o Estado para superar desigualdades pela ciência.",
-    "vector": null,
-    "countryId": "suecia",
-    "personalityId": "theodore-roosevelt",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "nacionalismo",
     "name": "Nacionalismo",
     "category": "Direita",
@@ -914,30 +726,6 @@
     "vector": null,
     "countryId": "brasil-era-vargas",
     "personalityId": "getulio-vargas",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "nacionalismo-civico",
-    "name": "Nacionalismo Cívico",
-    "category": "Centro",
-    "description": "Nacionalismo baseado na cidadania e em valores compartilhados, e não na etnia, que define a nação pela adesão às leis e instituições comuns, aberto a todos que aceitem seus princípios democráticos e cívicos.",
-    "phrase": "Quero uma nação definida pela cidadania e pelas leis comuns, não pela etnia, aberta a quem aceite nossos princípios democráticos.",
-    "vector": null,
-    "countryId": "franca",
-    "personalityId": "ernest-renan",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "indigenismo",
-    "name": "Indigenismo",
-    "category": "Esquerda",
-    "description": "Corrente que valoriza os povos originários e seus direitos, defendendo autonomia, território, cultura e participação política, além de modelos de desenvolvimento e Estado plurinacional que respeitem suas tradições.",
-    "phrase": "Quero uma sociedade plurinacional que respeite território, autonomia e tradições dos povos originários, com participação política plena deles.",
-    "vector": null,
-    "countryId": "bolivia",
-    "personalityId": "evo-morales",
     "religions": [],
     "regions": []
   },
@@ -1012,18 +800,6 @@
     "regions": []
   },
   {
-    "id": "socialismo-libertario",
-    "name": "Socialismo Libertário",
-    "category": "Anarquismo",
-    "description": "Corrente que busca o socialismo sem Estado autoritário, unindo propriedade coletiva e autogestão a ampla liberdade individual, com organização de baixo para cima por comunidades e trabalhadores livres.",
-    "phrase": "Quero socialismo sem Estado autoritário, com propriedade coletiva e autogestão organizadas de baixo para cima por comunidades e trabalhadores livres.",
-    "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
-    "personalityId": "chomsky",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "socialismo-de-mercado",
     "name": "Socialismo de Mercado",
     "category": "Esquerda",
@@ -1060,18 +836,6 @@
     "regions": []
   },
   {
-    "id": "comunalismo",
-    "name": "Comunalismo",
-    "category": "Anarquismo",
-    "description": "Modelo criado por Murray Bookchin baseado em municípios autônomos e assembleias populares federadas, com economia comunitária e democracia direta, buscando substituir o Estado por uma confederação livre.",
-    "phrase": "Quero municípios autônomos com assembleias populares federadas, economia comunitária e democracia direta, substituindo o Estado por uma confederação livre.",
-    "vector": null,
-    "countryId": "rojava",
-    "personalityId": "bookchin",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "socialismo-cristao",
     "name": "Socialismo Cristão",
     "category": "Esquerda Radical",
@@ -1080,23 +844,6 @@
     "vector": null,
     "countryId": "sacro-imperio-romano-germanico",
     "personalityId": "thomas-muntzer",
-    "religions": [
-      "catholic",
-      "protestant",
-      "orthodox",
-      "only"
-    ],
-    "regions": []
-  },
-  {
-    "id": "trabalhismo-cristao",
-    "name": "Trabalhismo Cristão",
-    "category": "Esquerda",
-    "description": "Vertente que combina defesa dos trabalhadores e justiça social com valores cristãos, promovendo direitos laborais, solidariedade e proteção social dentro da democracia, inspirada na doutrina social da Igreja.",
-    "phrase": "Quero direitos trabalhistas e proteção social dentro da democracia, inspirados na doutrina social da Igreja e na solidariedade cristã.",
-    "vector": null,
-    "countryId": "brasil",
-    "personalityId": "maritain",
     "religions": [
       "catholic",
       "protestant",
@@ -1159,18 +906,6 @@
     "regions": []
   },
   {
-    "id": "libertarianismo-social",
-    "name": "Libertarianismo Social",
-    "category": "Anarquismo",
-    "description": "Vertente libertária de esquerda que une ampla liberdade individual à propriedade coletiva ou compartilhada dos recursos, defendendo autonomia, cooperação e recusa tanto do Estado autoritário quanto do capital.",
-    "phrase": "Quero comunidades autônomas de propriedade compartilhada, sem Estado nem capital, unindo liberdade individual e cooperação coletiva.",
-    "vector": null,
-    "countryId": "suecia",
-    "personalityId": "orwell",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "ecossocialismo",
     "name": "Ecossocialismo",
     "category": "Esquerda",
@@ -1207,18 +942,6 @@
     "regions": []
   },
   {
-    "id": "anarquismo-verde",
-    "name": "Anarquismo Verde",
-    "category": "Anarquismo",
-    "description": "Corrente que une anarquismo e ecologia radical, defendendo comunidades descentralizadas e sustentáveis, sem Estado nem exploração da natureza, em harmonia com os ciclos ecológicos e a vida não humana.",
-    "phrase": "Quero comunidades descentralizadas sem Estado, vivendo em harmonia com os ciclos ecológicos, sem exploração da natureza.",
-    "vector": null,
-    "countryId": "rojava",
-    "personalityId": "bookchin",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "anarco-progressismo",
     "name": "Anarco-Progressismo",
     "category": "Anarquismo",
@@ -1227,18 +950,6 @@
     "vector": null,
     "countryId": "rojava",
     "personalityId": "emile-armand",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "anarcopacifismo",
-    "name": "Anarcopacifismo",
-    "category": "Anarquismo",
-    "description": "Vertente anarquista que rejeita o Estado e toda violência, defendendo a transformação social por meios não violentos, desobediência civil e cooperação voluntária como caminho para uma sociedade livre e justa.",
-    "phrase": "Quero uma sociedade sem Estado nem violência, construída por desobediência civil e cooperação voluntária entre pessoas livres.",
-    "vector": null,
-    "countryId": "costa-rica",
-    "personalityId": "tolstoy",
     "religions": [],
     "regions": []
   },
@@ -1268,18 +979,6 @@
     "vector": null,
     "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "thoreau",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "geoanarquismo",
-    "name": "Geoanarquismo",
-    "category": "Anarquismo",
-    "description": "Síntese entre anarquismo e georgismo que rejeita o Estado mas trata a terra e os recursos naturais como bens comuns, defendendo que sua renda seja partilhada por toda a comunidade de forma livre e igualitária.",
-    "phrase": "Quero abolir o Estado e tratar o solo como patrimônio comum, partilhando seus rendimentos diretamente entre livres comunas.",
-    "vector": null,
-    "countryId": "hong-kong",
-    "personalityId": "benjamin-tucker",
     "religions": [],
     "regions": []
   },
@@ -1408,18 +1107,6 @@
     "vector": null,
     "countryId": "eua-texas",
     "personalityId": "friedrich-list",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "criptoanarquismo",
-    "name": "Criptoanarquismo",
-    "category": "Libertário",
-    "description": "Corrente que usa criptografia e tecnologias digitais para garantir privacidade, liberdade e transações fora do controle do Estado, buscando enfraquecer a vigilância e a autoridade por meios tecnológicos.",
-    "phrase": "Quero uma vida protegida por criptografia, sem vigilância nem fronteiras que travem transações, dissolvendo a autoridade do Estado pela tecnologia.",
-    "vector": null,
-    "countryId": "suica",
-    "personalityId": "phil-zimmermann",
     "religions": [],
     "regions": []
   },
@@ -1800,23 +1487,6 @@
     "regions": []
   },
   {
-    "id": "teocratismo-cristao",
-    "name": "Teocratismo Cristão",
-    "category": "Extrema Direita",
-    "description": "Doutrina teocratista cristã que subordina o poder político à autoridade religiosa, defendendo que a lei divina e a Igreja devem reger o Estado e os costumes, do ultramontanismo medieval e papal aos projetos reconstrucionistas modernos.",
-    "phrase": "Quero uma sociedade regida pela lei divina, com a Igreja acima do Estado e os costumes submetidos à autoridade religiosa.",
-    "vector": null,
-    "countryId": "vaticano",
-    "personalityId": "joseph-de-maistre",
-    "religions": [
-      "catholic",
-      "protestant",
-      "orthodox",
-      "only"
-    ],
-    "regions": []
-  },
-  {
     "id": "socialismo-titoista",
     "name": "Socialismo Titoísta",
     "category": "Esquerda Radical",
@@ -1918,18 +1588,6 @@
     "regions": []
   },
   {
-    "id": "centrismo-social",
-    "name": "Centrismo Social",
-    "category": "Centro",
-    "description": "Vertente centrista que aceita a economia de mercado, mas prioriza proteção social, serviços públicos, reformas graduais e consenso institucional para reduzir desigualdades sem ruptura política ou polarização permanente.",
-    "phrase": "Quero um mercado equilibrado por forte proteção social, com reformas graduais e consenso institucional reduzindo desigualdades.",
-    "vector": null,
-    "countryId": "costa-rica",
-    "personalityId": "barack-obama",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "centrismo-liberal",
     "name": "Centrismo Liberal",
     "category": "Centro",
@@ -1938,18 +1596,6 @@
     "vector": null,
     "countryId": "chile",
     "personalityId": "fernando-henrique-cardoso",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "centrismo-ambientalista",
-    "name": "Centrismo Ambientalista",
-    "category": "Centro",
-    "description": "Vertente centrista que prioriza sustentabilidade, transição energética gradual, regulação ambiental e prudência tecnológica, buscando conciliar proteção climática, mercado e instituições democráticas sem ruptura anticapitalista.",
-    "phrase": "Quero uma transição energética gradual dentro do mercado e da democracia, sem ruptura anticapitalista nem negacionismo climático.",
-    "vector": null,
-    "countryId": "nova-zelandia",
-    "personalityId": "al-gore",
     "religions": [],
     "regions": []
   },
@@ -2000,18 +1646,6 @@
     "regions": []
   },
   {
-    "id": "pragmatismo",
-    "name": "Pragmatismo",
-    "category": "Centro",
-    "description": "Postura política que avalia propostas pelos resultados práticos que produzem, e não pela fidelidade a um dogma ideológico, combinando medidas de mercado, regulação e políticas sociais conforme a evidência e o contexto de cada problema.",
-    "phrase": "Quero soluções julgadas pelo resultado, não pelo dogma, misturando mercado, regulação e política social conforme o problema exigir.",
-    "vector": null,
-    "countryId": "brasil",
-    "personalityId": "fernando-henrique-cardoso",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "pragmatismo-de-direita",
     "name": "Pragmatismo de Direita",
     "category": "Direita",
@@ -2024,18 +1658,6 @@
     "regions": []
   },
   {
-    "id": "pragmatismo-de-esquerda",
-    "name": "Pragmatismo de Esquerda",
-    "category": "Esquerda",
-    "description": "Vertente que busca resultados sociais concretos negociando com o mercado e as instituições existentes, priorizando austeridade fiscal responsável, políticas sociais focadas e governabilidade acima da pureza ideológica revolucionária.",
-    "phrase": "Quero negociar com o mercado e as instituições existentes para entregar políticas sociais focadas, sem me prender à pureza revolucionária.",
-    "vector": null,
-    "countryId": "uruguai",
-    "personalityId": "jose-mujica",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "imperialismo",
     "name": "Imperialismo",
     "category": "Extrema Direita",
@@ -2044,40 +1666,6 @@
     "vector": null,
     "countryId": "reino-unido-vitoriano-imperio-britanico",
     "personalityId": "napoleao-bonaparte",
-    "religions": [
-      "catholic",
-      "protestant",
-      "orthodox",
-      "judaism",
-      "sunni",
-      "shia",
-      "buddhism",
-      "hinduism",
-      "other"
-    ],
-    "regions": []
-  },
-  {
-    "id": "liberalismo-progressista",
-    "name": "Liberalismo Progressista",
-    "category": "Esquerda",
-    "description": "Corrente que une capitalismo de mercado e comércio globalizado a um robusto Estado de bem-estar, defendendo moral progressista, secularismo e instituições democráticas, no modelo social nórdico.",
-    "phrase": "Quero o modelo nórdico: mercado aberto ao comércio global sustentando um Estado de bem-estar robusto, secular e progressista nos costumes.",
-    "vector": null,
-    "countryId": "suecia",
-    "personalityId": "justin-trudeau",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "militarismo",
-    "name": "Militarismo",
-    "category": "Extrema Direita",
-    "description": "Regime centrado nas Forças Armadas como núcleo do poder político, governando por junta ou hierarquia militar, com centralização, disciplina, valorização da ordem e expansionismo, e a política civil subordinada ao comando militar.",
-    "phrase": "Quero um Estado comandado pelas Forças Armadas, com disciplina e ordem como valores centrais e a política civil subordinada ao comando militar.",
-    "vector": null,
-    "countryId": "chile-de-pinochet",
-    "personalityId": "augusto-pinochet",
     "religions": [
       "catholic",
       "protestant",
@@ -2572,18 +2160,6 @@
     "regions": [
       "latam"
     ]
-  },
-  {
-    "id": "fascismo-vermelho",
-    "name": "Fascismo Vermelho",
-    "category": "Terceira Posição",
-    "description": "Regime que funde a estética e a hierarquia autoritária do fascismo, com líder forte, ordem e disciplina nacional, à economia socialista de coletivização, estatização de empresas e planejamento central dos meios de produção.",
-    "phrase": "Quero uma nação hierárquica e disciplinada sob líder forte, com fábricas e terras coletivizadas sob planejamento estatal total.",
-    "vector": null,
-    "countryId": "coreia-do-norte",
-    "personalityId": "kim-il-sung",
-    "religions": [],
-    "regions": []
   },
   {
     "id": "estoicismo",
@@ -3625,30 +3201,6 @@
     "regions": []
   },
   {
-    "id": "socialismo-internacionalista",
-    "name": "Socialismo Internacionalista",
-    "category": "Esquerda",
-    "description": "Vertente do socialismo que prega a união global dos trabalhadores contra o capitalismo, rejeitando o nacionalismo burguês e defendendo a solidariedade internacional proletária.",
-    "phrase": "Quero a união global dos trabalhadores contra o capitalismo, superando as fronteiras nacionais por meio da propriedade coletiva e do planejamento solidário.",
-    "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "trotsky",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "democracia-internacionalista",
-    "name": "Democracia Internacionalista",
-    "category": "Esquerda",
-    "description": "Doutrina que propõe uma ordem política global democrática e federada, onde cidadãos e nações deliberam conjuntamente por meio de instituições representativas multilaterais e cooperação jurídica.",
-    "phrase": "Quero uma federação mundial democrática, com assembleias representativas multilaterais, soberania popular transnacional e império da lei internacional.",
-    "vector": null,
-    "countryId": "uniao-europeia",
-    "personalityId": "albert-camus",
-    "religions": [],
-    "regions": []
-  },
-  {
     "id": "georgismo",
     "name": "Georgismo",
     "category": "Libertário",
@@ -3657,18 +3209,6 @@
     "vector": null,
     "countryId": "hong-kong",
     "personalityId": "henry-george",
-    "religions": [],
-    "regions": []
-  },
-  {
-    "id": "geossocialismo",
-    "name": "Geossocialismo",
-    "category": "Esquerda",
-    "description": "Síntese entre georgismo e socialismo que propõe socializar a renda fundiária e os monopólios naturais por meio do imposto sobre o valor da terra e da regulação pública, financiando serviços coletivos universais e um dividendo cidadão.",
-    "phrase": "Quero socializar a renda da terra e dos monopólios naturais para financiar serviços públicos universais e um dividendo cidadão.",
-    "vector": null,
-    "countryId": "dinamarca",
-    "personalityId": "thomas-paine",
     "religions": [],
     "regions": []
   },
@@ -3699,21 +3239,6 @@
     "personalityId": "thomas-malthus",
     "religions": [
       "protestant"
-    ],
-    "regions": []
-  },
-  {
-    "id": "neomalthusianismo",
-    "name": "Neomalthusianismo",
-    "category": "Centro",
-    "description": "Corrente que propõe enfrentar a pressão populacional sobre os recursos com contracepção, planejamento familiar voluntário, educação sexual e autonomia reprodutiva das mulheres, aliados a saúde pública e desenvolvimento.",
-    "phrase": "Quero planejamento familiar voluntário, contracepção e educação ao alcance de todos, com autonomia reprodutiva e desenvolvimento para sustentar os recursos.",
-    "vector": null,
-    "countryId": "reino-unido-vitoriano-imperio-britanico",
-    "personalityId": "john-stuart-mill",
-    "religions": [
-      "protestant",
-      "only"
     ],
     "regions": []
   },
@@ -3942,19 +3467,6 @@
     ],
     "regions": [
       "europe"
-    ]
-  },
-  {
-    "id": "nacionalismo-brasileiro",
-    "name": "Nacionalismo Brasileiro",
-    "category": "Centro",
-    "description": "Corrente que afirma a nação mestiça e sincrética, a unidade territorial contra os regionalismos, a soberania sobre a Amazônia e os recursos naturais, a indústria nacional e a política externa sem alinhamento automático.",
-    "phrase": "Quero uma nação mestiça e soberana, unida contra regionalismos, dona de seus recursos naturais, com indústria nacional protegida e sem alinhamento automático.",
-    "countryId": "brasil",
-    "personalityId": "aldo-rebelo",
-    "religions": [],
-    "regions": [
-      "latam"
     ]
   },
   {

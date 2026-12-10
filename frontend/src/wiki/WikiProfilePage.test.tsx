@@ -75,8 +75,8 @@ describe('WikiProfilePage', () => {
   });
 
   it('ideologia: a bússola usa a categoria da própria ideologia e o país mais próximo inclui os históricos', () => {
-    // O Nacional-Sindicalismo (Terceira Posição) tem como ideologia mais próxima uma de outra categoria (Extrema Direita).
-    const ideology = catalogs.ideologies.find((i) => i.id === 'nacional-sindicalismo')!;
+    // O Castilhismo (Terceira Posição) tem como ideologia mais próxima uma de outra categoria (Esquerda Radical).
+    const ideology = catalogs.ideologies.find((i) => i.id === 'castilhismo')!;
     const result = buildProfileResult({ catalog: 'ideology', id: ideology.id }, catalogs);
     expect(result.topMatch.category).not.toBe(ideology.category);
     // E o país mais próximo de todos é um histórico, na frente do melhor país atual.
