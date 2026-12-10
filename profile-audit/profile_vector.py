@@ -115,7 +115,9 @@ def compute_vector(data, qmap=None):
     totals = {ax: [0.0, 0.0] for ax in AXIS_ORDER}  # soma, peso
     for ax in AXIS_ORDER:
         for qid, ans in data[ax]['answers'].items():
-            q = qmap[qid]
+            q = qmap.get(qid)
+            if q is None:  # pergunta trocada no pool: a resposta antiga nao conta
+                continue
             s = SCORE[ans]
             totals[ax][0] += (s if q['agreePole'] == 'LEFT' else 1 - s) * q.get('weight', 1)
             totals[ax][1] += q.get('weight', 1)

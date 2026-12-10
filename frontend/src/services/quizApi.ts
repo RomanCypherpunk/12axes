@@ -70,7 +70,7 @@ function formatApiError(message: string, status: number): string {
 
 // O endpoint é cacheado pelo navegador por um dia; `rv` acompanha o formato do payload (2: traz as árvores de
 // arquétipo e o quiz curto com 2 perguntas por eixo) para quem já abriu o quiz não ficar com o antigo.
-const QUIZ_VERSION = 2;
+const QUIZ_VERSION = 3;
 
 export function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
   return request<QuizPayload>(`/api/quiz?variant=${variant}&lang=${LANG}&rv=${QUIZ_VERSION}`);

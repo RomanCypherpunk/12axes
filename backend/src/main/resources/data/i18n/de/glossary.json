@@ -665,5 +665,93 @@
     "match": [
       "Viehzucht"
     ]
+  },
+  {
+    "id": "penas_alternativas",
+    "term": "Alternativen zur Haft",
+    "definition": "Strafen außer dem Gefängnis, etwa Sozialdienst, Geldstrafen oder die elektronische Fußfessel.",
+    "match": [
+      "Alternativen zur Haft"
+    ]
+  },
+  {
+    "id": "cidadania",
+    "term": "Staatsbürgerschaft",
+    "definition": "Rechtliche Bindung an ein Land, die Rechte wie das Wahlrecht und einen Reisepass gibt.",
+    "match": [
+      "Staatsbürgerschaft"
+    ]
+  },
+  {
+    "id": "regularizar",
+    "term": "Legalisieren",
+    "definition": "Menschen ohne Papiere eine rechtliche Erlaubnis geben, im Land zu leben und zu arbeiten.",
+    "match": [
+      "legalisiert"
+    ]
+  },
+  {
+    "id": "programas_sociais",
+    "term": "Sozialprogramme",
+    "definition": "Staatliche Hilfe für Bedürftige in Geld oder Dienstleistungen, etwa Einkommensstützen und Sozialwohnungen.",
+    "match": [
+      "Sozialprogramme"
+    ]
+  },
+  {
+    "id": "luta_armada",
+    "term": "Bewaffneter Kampf",
+    "definition": "Der Einsatz von Waffen, um eine Regierung zu stürzen oder die Macht zu erobern, wie es Guerillas tun.",
+    "match": [
+      "bewaffneten Kampf"
+    ]
+  },
+  {
+    "id": "gastos_publicos",
+    "term": "Staatsausgaben",
+    "definition": "Das ganze Geld, das die Regierung ausgibt, etwa für Gehälter, Bauten, Gesundheit und Renten.",
+    "match": [
+      "Staatsausgaben"
+    ]
+  },
+  {
+    "id": "jornada_trabalho",
+    "term": "Arbeitszeit",
+    "definition": "Die Zahl der Stunden, die eine Person pro Tag oder pro Woche arbeitet.",
+    "match": [
+      "Arbeitszeit"
+    ]
+  },
+  {
+    "id": "minerais_raros",
+    "term": "Seltene Mineralien",
+    "definition": "Schwer zu gewinnende Mineralien, die in Handys, Batterien, Elektroautos und Waffen verwendet werden, etwa Seltene Erden.",
+    "match": [
+      "Seltene Mineralien"
+    ]
+  },
+  {
+    "id": "energia_nuclear",
+    "term": "Kernenergie",
+    "definition": "Strom, der durch das Spalten von Atomen, meist Uran, erzeugt wird. Sie belastet die Luft wenig, erzeugt aber radioaktiven Abfall.",
+    "match": [
+      "Kernenergie"
+    ]
+  },
+  {
+    "id": "ultraprocessados",
+    "term": "Ultrahochverarbeitete Lebensmittel",
+    "definition": "In Fabriken hergestellte Lebensmittel mit vielen Zusatzstoffen wie Farbstoffen und Konservierungsmitteln. Beispiele: Limonaden und Chips.",
+    "match": [
+      "Ultrahochverarbeitete Lebensmittel"
+    ]
+  },
+  {
+    "id": "tratamentos_naturais",
+    "term": "Natürliche Behandlungen",
+    "definition": "Gesundheitsversorgung ohne Industriemedikamente, etwa Tees, Heilpflanzen und Akupunktur.",
+    "match": [
+      "natürliche Behandlungen"
+    ]
   }
 ]

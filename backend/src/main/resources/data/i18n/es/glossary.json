@@ -660,5 +660,93 @@
     "match": [
       "ganadería"
     ]
+  },
+  {
+    "id": "penas_alternativas",
+    "term": "Penas alternativas",
+    "definition": "Castigos distintos de la prisión, como prestar servicio comunitario, pagar una multa o llevar una tobillera electrónica.",
+    "match": [
+      "penas alternativas"
+    ]
+  },
+  {
+    "id": "cidadania",
+    "term": "Ciudadanía",
+    "definition": "Vínculo legal con un país, que da derechos como votar y tener pasaporte.",
+    "match": [
+      "ciudadanía"
+    ]
+  },
+  {
+    "id": "regularizar",
+    "term": "Regularizar",
+    "definition": "Dar autorización legal para vivir y trabajar a quien vive en el país sin papeles.",
+    "match": [
+      "regularizados"
+    ]
+  },
+  {
+    "id": "programas_sociais",
+    "term": "Programas sociales",
+    "definition": "Ayuda del gobierno a quien la necesita, en dinero o en servicios, como el apoyo a los ingresos y la vivienda popular.",
+    "match": [
+      "programas sociales"
+    ]
+  },
+  {
+    "id": "luta_armada",
+    "term": "Lucha armada",
+    "definition": "Usar armas para derrocar a un gobierno o conquistar el poder, como hacen las guerrillas.",
+    "match": [
+      "lucha armada"
+    ]
+  },
+  {
+    "id": "gastos_publicos",
+    "term": "Gasto público",
+    "definition": "Todo el dinero que usa el gobierno, por ejemplo en sueldos, obras, salud y jubilaciones.",
+    "match": [
+      "gasto público"
+    ]
+  },
+  {
+    "id": "jornada_trabalho",
+    "term": "Jornada laboral",
+    "definition": "Cantidad de horas que una persona trabaja por día o por semana.",
+    "match": [
+      "jornada laboral"
+    ]
+  },
+  {
+    "id": "minerais_raros",
+    "term": "Minerales raros",
+    "definition": "Minerales difíciles de obtener y usados en móviles, baterías, coches eléctricos y armas, como las tierras raras.",
+    "match": [
+      "minerales raros"
+    ]
+  },
+  {
+    "id": "energia_nuclear",
+    "term": "Energía nuclear",
+    "definition": "Electricidad generada al dividir átomos, normalmente de uranio. Contamina poco el aire, pero produce residuos radiactivos.",
+    "match": [
+      "energía nuclear"
+    ]
+  },
+  {
+    "id": "ultraprocessados",
+    "term": "Ultraprocesados",
+    "definition": "Alimentos fabricados en la industria con muchos aditivos, como colorantes y conservantes. Ejemplos: refrescos y patatas fritas de bolsa.",
+    "match": [
+      "ultraprocesados"
+    ]
+  },
+  {
+    "id": "tratamentos_naturais",
+    "term": "Tratamientos naturales",
+    "definition": "Cuidados de salud sin medicamentos industriales, como infusiones, plantas medicinales y acupuntura.",
+    "match": [
+      "tratamientos naturales"
+    ]
   }
 ]

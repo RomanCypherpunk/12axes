@@ -132,12 +132,12 @@
     "note": "Cette question mesure si l’autonomie devrait varier d’une région à l’autre, pas la valeur d’une culture précise. Ceux qui veulent une autonomie égale et large pour tous sont en désaccord, puisque l’énoncé parle d’en donner davantage à certaines."
   },
   {
-    "id": "estrutura_18",
-    "agree": "Aucune région ne peut faire sécession, même si la majorité de sa population locale le souhaite.",
-    "disagree": "Une région peut faire sécession si la population locale le soutient.",
-    "agreeExample": "Les États-Unis, dont la Cour suprême a jugé dans l’affaire Texas v. White (1869) que les États ne peuvent pas quitter l’Union.",
-    "disagreeExample": "Le Canada, dont la Cour suprême a jugé en 1998 qu’un vote clair en faveur de la sécession obligerait à négocier.",
-    "note": "Ici, être d’accord correspond au côté unitaire, à l’opposé de la question sur le droit à la sécession. Ceux qui défendent la sécession devraient être en désaccord."
+    "id": "estrutura_21",
+    "agree": "Mon identité est avant tout celle du pays tout entier ; mon État ou ma région vient ensuite.",
+    "disagree": "Mon identité est avant tout celle de mon État ou de ma région ; le pays vient ensuite.",
+    "agreeExample": "France, où l’école publique enseigne depuis plus d’un siècle une seule langue et une seule identité nationale.",
+    "disagreeExample": "Catalogne, où beaucoup d’habitants se sentent plus catalans qu’espagnols.",
+    "note": "C’est une question personnelle. Si vous ne vous identifiez à aucun gouvernement, pensez seulement au lieu qui vous semble le plus vôtre."
   },
   {
     "id": "estrutura_19",
@@ -271,12 +271,12 @@
     "note": "Ceux qui rejettent tout gouvernement (comme les anarchistes) devraient penser seulement à la suite : si quelqu’un décide, l’approbation des personnes touchées est-elle nécessaire ?"
   },
   {
-    "id": "representacao_16",
-    "agree": "Tous les adultes ne devraient pas voter ; le vote pourrait exiger, par exemple, un niveau d’instruction, un revenu ou un âge.",
-    "disagree": "Tout adulte a le droit de voter, sans condition.",
-    "agreeExample": "Le Royaume-Uni, où les diplômés de l’université ont disposé d’une seconde voix jusqu’en 1950.",
-    "disagreeExample": "Le Brésil, où les citoyens qui ne savent pas lire peuvent voter depuis 1985.",
-    "note": "Cette question mesure si le suffrage est universel. Ceux qui préfèrent des décisions prises en assemblée ou de façon volontaire, sans vote de l’État, devraient penser seulement à qui doit pouvoir participer aux décisions."
+    "id": "representacao_21",
+    "agree": "Le gouvernement peut décider ce que publient les journaux, les chaînes de télévision et les sites d’information.",
+    "disagree": "La presse publie ce qu’elle veut, y compris des critiques du gouvernement.",
+    "agreeExample": "Chine, où la presse suit les consignes du Parti communiste.",
+    "disagreeExample": "Norvège, qui a dirigé le classement de la liberté de la presse de Reporters sans frontières de 2017 à 2025.",
+    "note": "La question mesure qui décide de ce qui est publié. Punir la diffamation devant la justice, après la publication, ne compte pas comme un contrôle du gouvernement."
   },
   {
     "id": "representacao_17",
@@ -381,12 +381,12 @@
     "note": "La question mesure dans quelle mesure l’État limite l’accès, pas si les armes sont bonnes ou mauvaises. Les progressistes qui s’opposent au contrôle de la possession d’armes par l’État, comme une partie de la gauche libertarienne, sont en désaccord."
   },
   {
-    "id": "poder_10",
-    "agree": "Un adulte peut garder une arme à feu chez lui pour se défendre, sans avoir besoin d’une autorisation de l’État difficile à obtenir.",
-    "disagree": "Garder une arme à feu chez soi est interdit ou fortement restreint.",
-    "agreeExample": "La République tchèque, qui a ajouté en 2021 le droit de se défendre avec une arme à sa Charte des droits et libertés fondamentaux.",
-    "disagreeExample": "L’Australie, où la légitime défense n’est pas admise comme motif pour obtenir un permis d’arme.",
-    "note": "La question mesure dans quelle mesure l’État limite l’accès, pas si les armes sont bonnes ou mauvaises."
+    "id": "poder_21",
+    "agree": "Les auteurs de délits non violents, comme un petit vol, effectuent un travail d’intérêt général ou paient une amende au lieu d’aller en prison.",
+    "disagree": "Les auteurs de délits non violents doivent aussi aller en prison.",
+    "agreeExample": "Pays-Bas, qui recourent beaucoup au travail d’intérêt général et ont fermé des prisons faute de détenus.",
+    "disagreeExample": "Singapour, où le vandalisme peut valoir jusqu’à trois ans de prison et des coups de canne.",
+    "note": "La question ne porte que sur les délits non violents. Si vous préférez que le coupable indemnise la victime plutôt que d’aller en prison, vous êtes d’accord."
   },
   {
     "id": "poder_11",
@@ -480,12 +480,12 @@
     "note": "Cette question mesure le pluralisme linguistique, pas l’immigration elle-même. Ceux qui soutiennent des frontières ouvertes mais une langue commune sont en désaccord."
   },
   {
-    "id": "imigracao_03",
-    "agree": "Fermer les frontières à l’immigration est justifié pour préserver l’identité culturelle du pays.",
-    "disagree": "Les frontières restent ouvertes à l’immigration, et l’identité culturelle n’est pas une raison de les fermer.",
-    "agreeExample": "Le Japon des Tokugawa, fermé à presque tous les étrangers de 1639 à 1853.",
-    "disagreeExample": "L’Allemagne en 2015, qui a gardé ses frontières ouvertes pendant la crise des réfugiés.",
-    "note": "Ceux qui veulent limiter l’immigration pour des raisons économiques ou de sécurité, et non culturelles, devraient penser seulement à l’argument culturel dans cette question."
+    "id": "imigracao_21",
+    "agree": "Naître dans le pays ne suffit pas : les enfants d’immigrés en situation irrégulière ne deviennent citoyens que s’ils remplissent d’autres conditions.",
+    "disagree": "Toute personne née dans le pays est citoyenne, même si ses parents sont des immigrés en situation irrégulière.",
+    "agreeExample": "Japon, où la nationalité découle des parents et non du lieu de naissance.",
+    "disagreeExample": "Brésil, où presque toute personne née sur le territoire est citoyenne.",
+    "note": "La question ne porte que sur les enfants de personnes en situation irrégulière, pas sur ceux d’immigrés en règle."
   },
   {
     "id": "imigracao_04",
@@ -503,12 +503,11 @@
     "disagreeExample": "Le Brésil, dont la loi sur les migrations de 2017 ne pose aucune condition culturelle à l’entrée."
   },
   {
-    "id": "imigracao_06",
-    "agree": "Les immigrants peuvent bien vivre dans le pays sans renoncer à leurs coutumes.",
-    "disagree": "Pour bien vivre dans le pays, les immigrants doivent renoncer à une partie de leurs coutumes.",
-    "agreeExample": "Le Royaume-Uni, où les sikhs portant le turban sont dispensés du casque à moto depuis 1976.",
-    "disagreeExample": "Le Danemark, où les enfants de certains quartiers désignés doivent fréquenter la crèche dès l’âge d’un an pour apprendre le danois et les valeurs danoises.",
-    "note": "La question mesure ce que l’on attend des personnes qui vivent déjà dans le pays, pas le nombre de personnes qui devraient y entrer."
+    "id": "imigracao_22",
+    "agree": "Les immigrés sans papiers qui travaillent déjà dans le pays obtiennent l’autorisation d’y rester.",
+    "disagree": "Les immigrés sans papiers n’obtiennent pas d’autorisation simplement parce qu’ils travaillent déjà dans le pays.",
+    "agreeExample": "Espagne, qui a régularisé plus de 500 000 immigrés en 2005.",
+    "disagreeExample": "États-Unis, qui ont accru les expulsions en 2025, y compris de personnes qui avaient déjà un emploi."
   },
   {
     "id": "imigracao_07",
@@ -540,12 +539,12 @@
     "disagreeExample": "Le Danemark, qui a publié en 2006 un canon culturel officiel."
   },
   {
-    "id": "imigracao_11",
-    "agree": "Ceux qui immigrent sont tenus de s’adapter aux coutumes locales.",
-    "disagree": "Ceux qui immigrent ne sont pas tenus de s’adapter aux coutumes locales.",
-    "agreeExample": "Le Danemark, qui exige une poignée de main lors de la cérémonie de naturalisation.",
-    "disagreeExample": "L’Union européenne, où les citoyens d’un État membre peuvent s’installer dans un autre sans test d’intégration.",
-    "note": "La question mesure ce que l’on attend des personnes qui vivent déjà dans le pays, pas le nombre de personnes qui devraient y entrer. Ceux qui attendent une adaptation mais pensent que l’État ne devrait forcer personne devraient penser à l’attente, pas à l’obligation légale."
+    "id": "imigracao_23",
+    "agree": "Les aides et les places des programmes sociaux vont d’abord aux citoyens et seulement ensuite aux immigrés.",
+    "disagree": "Les immigrés qui vivent dans le pays ont le même accès aux programmes sociaux que les citoyens.",
+    "agreeExample": "Danemark, où celui qui est arrivé récemment dans le pays reçoit une allocation plus faible.",
+    "disagreeExample": "Brésil, où les immigrés en situation régulière peuvent percevoir l’aide Bolsa Família.",
+    "note": "Si vous êtes contre les programmes sociaux en général, pensez seulement à savoir si, là où ils existent, le citoyen doit passer en premier."
   },
   {
     "id": "imigracao_12",
@@ -670,12 +669,11 @@
     "note": "Ceux qui y sont opposés par méfiance envers le pouvoir de l’État, et non par pacifisme, comme beaucoup de libertariens, sont aussi en désaccord."
   },
   {
-    "id": "diplomacia_08",
-    "agree": "Le pays réduit les dépenses militaires et utilise l’argent dans d’autres domaines ou le restitue sous forme d’impôts plus bas.",
-    "disagree": "Le pays maintient ou augmente les dépenses militaires.",
-    "agreeExample": "L’Allemagne, dont les dépenses de défense sont tombées à environ 1,2 % du PIB au milieu des années 2010.",
-    "disagreeExample": "L’Allemagne, qui a créé en 2022 un fonds spécial de 100 milliards d’euros pour ses forces armées.",
-    "note": "Ceux qui veulent réduire les dépenses militaires pour réduire la taille de l’État, et non par pacifisme, sont aussi d’accord."
+    "id": "diplomacia_21",
+    "agree": "Le pays ne vend d’armes à aucune nation en guerre, pas même à un allié.",
+    "disagree": "Le pays peut vendre des armes aux nations en guerre.",
+    "agreeExample": "Japon, qui a interdit pendant des décennies presque toute exportation d’armes.",
+    "disagreeExample": "États-Unis, premier exportateur d’armes au monde, qui ont fourni des armes à l’Ukraine et à Israël."
   },
   {
     "id": "diplomacia_09",
@@ -701,12 +699,11 @@
     "note": "La question mesure la priorité donnée à la production nationale d’armes. Ceux qui préfèrent acheter à qui vend le moins cher, par conviction en faveur du marché libre et non par pacifisme, devraient penser seulement à cette priorité."
   },
   {
-    "id": "diplomacia_12",
-    "agree": "Aucune cause, qu’elle soit religieuse, politique ou idéologique, ne justifie de déclencher une guerre.",
-    "disagree": "Certaines causes politiques ou idéologiques justifient de déclencher une guerre.",
-    "agreeExample": "Le Japon, dont la Constitution renonce à la guerre comme droit souverain.",
-    "disagreeExample": "Les Nations unies, dont les membres ont convenu en 2005 que la force peut être employée, en dernier recours, pour protéger les populations du génocide.",
-    "note": "La question porte sur le fait de déclencher une guerre, pas de se défendre contre une attaque. Ceux qui soutiennent une guerre révolutionnaire pour libérer un peuple opprimé devraient être en désaccord."
+    "id": "diplomacia_22",
+    "agree": "Manifestations, grèves et boycotts sont la meilleure voie, même contre un dictateur.",
+    "disagree": "Contre une dictature, prendre les armes peut être la meilleure voie.",
+    "agreeExample": "Inde, qui a obtenu son indépendance par la désobéissance civile menée par Gandhi.",
+    "disagreeExample": "Cuba, dont les guérilleros ont renversé le dictateur Fulgencio Batista en 1959."
   },
   {
     "id": "diplomacia_13",
@@ -874,12 +871,11 @@
     "disagreeExample": "Le Brésil, qui n’a pas fait la guerre à ses voisins depuis 1870."
   },
   {
-    "id": "intervencao_15",
-    "agree": "Le pays n’impose pas de sanctions à d’autres pays simplement parce qu’il désapprouve leurs gouvernements.",
-    "disagree": "Le pays peut imposer des sanctions aux pays dont il désapprouve les gouvernements, par exemple pour des violations des droits de l’homme.",
-    "agreeExample": "Le Brésil, qui n’applique des sanctions que lorsque le Conseil de sécurité de l’ONU les décide.",
-    "disagreeExample": "L’Union européenne, qui sanctionne des responsables pour des atteintes aux droits de l’homme dans le cadre d’un régime mondial créé en 2020.",
-    "note": "Ceux qui soutiennent des sanctions contre les dictatures pour des raisons humanitaires sont en désaccord. Ceux qui rejettent les sanctions par défense du libre-échange sont d’accord."
+    "id": "intervencao_21",
+    "agree": "Mon pays ne soutient pas de candidats, ne finance pas de campagnes et ne cherche pas à changer le résultat d’élections étrangères.",
+    "disagree": "Mon pays peut chercher à influencer les élections d’autres pays quand cela l’arrange.",
+    "agreeExample": "Suisse, dont la politique de neutralité évite de prendre parti dans les différends d’autres pays.",
+    "disagreeExample": "Russie, accusée par les États-Unis de s’être ingérée dans l’élection présidentielle américaine de 2016."
   },
   {
     "id": "intervencao_16",
@@ -1089,12 +1085,11 @@
     "note": "La question compare le marché et la décision gouvernementale. Ceux qui rejettent les deux, par exemple en favorisant une coordination volontaire sans État ni marché, peuvent répondre Neutre."
   },
   {
-    "id": "controle_03",
-    "agree": "Le gouvernement élu commande la banque centrale et peut orienter la politique de taux d’intérêt et de change.",
-    "disagree": "La banque centrale agit en toute indépendance, sans recevoir d’ordres du gouvernement.",
-    "agreeExample": "Le Royaume-Uni avant 1997, quand le Trésor fixait les taux d’intérêt.",
-    "disagreeExample": "Le Royaume-Uni depuis 1997, où la Banque d’Angleterre fixe seule les taux.",
-    "note": "La question mesure si le gouvernement élu commande la banque centrale. Ceux qui veulent l’abolir pour laisser la monnaie au marché (anarcho-capitalistes) devraient penser seulement à qui la commande tant qu’elle existe, et sont en désaccord. Ceux qui veulent l’abolir parce qu’ils rejettent à la fois l’État et le marché, comme les anarchistes, peuvent répondre Neutre."
+    "id": "controle_22",
+    "agree": "La loi réduit les heures de travail de la semaine et maintient le même salaire.",
+    "disagree": "La loi ne réduit pas les heures de travail ; entreprises et salariés en décident entre eux.",
+    "agreeExample": "France, qui a ramené la durée légale à 35 heures par semaine en 2000.",
+    "disagreeExample": "États-Unis, où la loi ne limite pas les heures hebdomadaires des adultes et impose seulement de payer les heures supplémentaires."
   },
   {
     "id": "controle_04",
@@ -1142,11 +1137,11 @@
     "disagreeExample": "L’Allemagne, dont la Cour constitutionnelle a annulé en 2021 le gel des loyers à Berlin."
   },
   {
-    "id": "controle_10",
-    "agree": "Le gouvernement ne gèle pas les prix, même lorsque l’inflation est très élevée.",
-    "disagree": "Le gouvernement peut geler les prix pour contenir une forte inflation.",
-    "agreeExample": "L’Allemagne de l’Ouest, dont la réforme monétaire de 1948 a levé la plupart des contrôles de prix.",
-    "disagreeExample": "Les États-Unis, dont le président a gelé les salaires et les prix pendant 90 jours en 1971."
+    "id": "controle_21",
+    "agree": "Le gouvernement doit limiter ses dépenses pour garder les prix sous contrôle.",
+    "disagree": "Le gouvernement peut dépenser davantage, au risque de voir les prix monter.",
+    "agreeExample": "Argentine, qui a réduit ses dépenses à partir de fin 2023 pour faire baisser l’inflation.",
+    "disagreeExample": "États-Unis, qui ont dépensé des milliers de milliards de dollars en relance pendant la pandémie."
   },
   {
     "id": "controle_11",
@@ -1225,12 +1220,12 @@
     "disagreeExample": "L’Islande, qui a maintenu des contrôles des capitaux de 2008 à 2017."
   },
   {
-    "id": "comercio_01",
-    "agree": "Le gouvernement prélève des droits de douane sur les produits importés pour protéger l’industrie nationale chaque fois que c’est nécessaire.",
-    "disagree": "L’industrie nationale n’est pas protégée par des droits de douane, et le commerce reste ouvert.",
-    "agreeExample": "Les États-Unis, qui ont imposé en 2018 des droits de douane de 25 % sur les importations d’acier.",
-    "disagreeExample": "Singapour, qui ne prélève presque aucun droit de douane à l’importation.",
-    "note": "Cette question mesure le recours aux droits de douane pour protéger l’industrie. Ceux qui défendent le libre-échange unilatéral, sans accords ni droits de douane, sont en désaccord."
+    "id": "comercio_21",
+    "agree": "Le pays doit transformer ses minerais sur place au lieu de les vendre bruts à l’étranger.",
+    "disagree": "Les entreprises peuvent exporter des minerais bruts à qui paie le mieux.",
+    "agreeExample": "Indonésie, qui a interdit l’exportation de nickel brut en 2020.",
+    "disagreeExample": "Australie, qui exporte l’essentiel de son minerai de fer sans le transformer en acier.",
+    "note": "La question porte sur le commerce extérieur. Si vous êtes contre l’exploitation minière, pensez seulement à ce qu’il faut faire de ce qui a déjà été extrait."
   },
   {
     "id": "comercio_02",
@@ -1262,11 +1257,11 @@
     "disagreeExample": "Le Japon d’aujourd’hui, qui importe plus de 60 % de ses calories alimentaires."
   },
   {
-    "id": "comercio_06",
-    "agree": "Les produits étrangers entrent dans le pays avec peu d’obstacles, comme les droits de douane et les quotas.",
-    "disagree": "Les produits étrangers se heurtent à des obstacles économiques pour entrer dans le pays.",
-    "agreeExample": "Hong Kong, port franc sans droits de douane à l’importation.",
-    "disagreeExample": "L’Inde, dont le droit de douane moyen appliqué dépasse 15 %."
+    "id": "comercio_22",
+    "agree": "Une entreprise peut fermer une usine dans le pays et en ouvrir une autre là où les salaires sont plus bas.",
+    "disagree": "Le gouvernement doit rendre plus difficile aux entreprises de délocaliser leurs usines à la recherche de salaires plus bas.",
+    "agreeExample": "États-Unis, d’où de nombreuses usines sont parties au Mexique après l’entrée en vigueur de l’ALENA en 1994.",
+    "disagreeExample": "France, qui oblige depuis 2014 les grandes entreprises à chercher un repreneur avant de fermer une usine."
   },
   {
     "id": "comercio_07",
@@ -1305,12 +1300,12 @@
     "disagreeExample": "Singapour, qui importe plus de 90 % de son alimentation."
   },
   {
-    "id": "comercio_12",
-    "agree": "Le pays facilite l’entrée des investissements étrangers, avec peu de règles et de restrictions.",
-    "disagree": "Le pays restreint ou ne facilite pas l’entrée des investissements étrangers.",
-    "agreeExample": "L’Irlande, dont l’agence IDA courtise les entreprises étrangères depuis 1949.",
-    "disagreeExample": "Le Canada, qui examine les grandes acquisitions étrangères au regard de l’« avantage net » pour le pays.",
-    "note": "La question mesure l’ouverture aux capitaux extérieurs. Ceux qui soutiennent la coopération internationale mais se méfient du capital étranger devraient penser seulement à cette ouverture."
+    "id": "comercio_23",
+    "agree": "Les achats en ligne dans des boutiques d’autres pays arrivent sans taxes.",
+    "disagree": "Les achats dans des boutiques d’autres pays sont taxés, pour ne pas pénaliser le commerce local.",
+    "agreeExample": "États-Unis, qui ont exonéré jusqu’en 2025 les achats jusqu’à 800 dollars.",
+    "disagreeExample": "Brésil, qui a commencé en 2024 à prélever 20 % de droits d’importation sur les achats jusqu’à 50 dollars.",
+    "note": "Ceux qui sont contre les impôts en général sont aussi d’accord."
   },
   {
     "id": "comercio_13",
@@ -1388,12 +1383,11 @@
     "disagreeExample": "La France, où 15 % le disent."
   },
   {
-    "id": "religiao_03",
-    "agree": "Les lois sont neutres et ne suivent les valeurs d’aucune religion.",
-    "disagree": "Les lois peuvent suivre des valeurs religieuses.",
-    "agreeExample": "Les États-Unis, dont le Premier Amendement interdit toute loi établissant une religion.",
-    "disagreeExample": "Le Costa Rica, dont la Constitution fait du catholicisme la religion de l’État.",
-    "note": "La question porte sur le rôle de l’État, pas sur votre foi personnelle : une personne religieuse qui défend un État neutre peut être d’accord."
+    "id": "religiao_21",
+    "agree": "Quand les deux disent des choses différentes, je m’en tiens à l’explication de la science.",
+    "disagree": "Quand les deux disent des choses différentes, je m’en tiens à l’enseignement de la religion.",
+    "agreeExample": "France, où l’école publique enseigne l’évolution et traite les religions seulement comme une part de l’histoire et de la culture.",
+    "disagreeExample": "Turquie, qui a retiré l’évolution du programme du lycée en 2017."
   },
   {
     "id": "religiao_04",
@@ -1460,12 +1454,11 @@
     "note": "La question mesure le type de société que vous préférez, pas votre croyance personnelle. Ceux qui sont religieux mais pensent que chacun doit choisir peuvent répondre Neutre."
   },
   {
-    "id": "religiao_12",
-    "agree": "La société devrait laisser plus de place à la foi en Dieu, dans la vie publique et privée.",
-    "disagree": "La société n’a pas besoin de laisser plus de place à la foi en Dieu.",
-    "agreeExample": "La Hongrie, dont la Constitution de 2011 reconnaît le rôle du christianisme dans la préservation de la nation.",
-    "disagreeExample": "Le Mexique, dont la Constitution interdit au clergé d’exercer des fonctions publiques.",
-    "note": "Même ceux qui n’ont pas la foi peuvent être d’accord, s’ils voient dans la religion une part de la tradition et de l’identité du pays."
+    "id": "religiao_22",
+    "agree": "Les prêtres, pasteurs et autres chefs religieux doivent avoir leur mot à dire dans les décisions du gouvernement.",
+    "disagree": "Le gouvernement décide sans la participation de chefs religieux.",
+    "agreeExample": "Royaume-Uni, où 26 évêques anglicans siègent à la Chambre des lords.",
+    "disagreeExample": "France, dont la loi de 1905 a séparé les Églises de l’État."
   },
   {
     "id": "religiao_13",
@@ -1587,12 +1580,12 @@
     "disagreeExample": "La Pologne, où 47 % le disent."
   },
   {
-    "id": "moral_08",
-    "agree": "Je suis contre la réservation d’emplois du secteur public selon la race.",
-    "disagree": "Je suis pour la réservation d’emplois du secteur public selon la race.",
-    "agreeExample": "La France, dont la Constitution exige l’égalité devant la loi sans distinction d’origine, de race ou de religion.",
-    "disagreeExample": "Le Brésil, dont la loi de 2025 réserve 30 % des places aux concours de la fonction publique aux candidats noirs, métis, autochtones et quilombolas.",
-    "note": "La question porte sur les quotas raciaux. Ceux qui soutiennent des quotas fondés uniquement sur le revenu devraient penser seulement au critère racial."
+    "id": "moral_22",
+    "agree": "Avoir plus d’enfants doit être valorisé et encouragé par la société.",
+    "disagree": "Avoir des enfants ou non est le choix de chaque couple, et la société ne doit pas l’encourager.",
+    "agreeExample": "Hongrie, qui exonère d’impôt sur le revenu les mères de quatre enfants ou plus.",
+    "disagreeExample": "Chine, qui a limité la plupart des familles à un seul enfant jusqu’en 2015.",
+    "note": "La question mesure la valeur accordée aux familles nombreuses. Si vous soutenez l’idée mais refusez d’y consacrer de l’argent public, vous êtes d’accord."
   },
   {
     "id": "moral_09",
@@ -1603,12 +1596,12 @@
     "note": "La question mesure ce que vous jugez moralement juste, pas ce que la loi devrait autoriser. Ceux qui y sont moralement opposés mais pensent que l’État ne devrait pas l’interdire répondent selon la morale."
   },
   {
-    "id": "moral_10",
-    "agree": "Pour moi, l’avortement est moralement mauvais.",
-    "disagree": "Pour moi, l’avortement n’est pas moralement mauvais.",
-    "agreeExample": "Malte, qui n’autorise l’avortement que lorsque la vie de la femme est en danger.",
-    "disagreeExample": "Le Canada, qui n’a plus de loi pénale sur l’avortement depuis 1988.",
-    "note": "La question mesure ce que vous jugez moralement juste, pas ce que la loi devrait autoriser. Ceux qui y sont moralement opposés mais pensent que l’État ne devrait pas l’interdire répondent selon la morale."
+    "id": "moral_21",
+    "agree": "Le pays doit célébrer avec fierté les personnes qui ont marqué son histoire.",
+    "disagree": "Il n’y a pas de raison d’en être fier simplement parce qu’elles sont de notre pays ; mieux vaut les regarder avec esprit critique.",
+    "agreeExample": "Turquie, qui s’arrête chaque 10 novembre, à 9 h 05, en hommage à Atatürk.",
+    "disagreeExample": "Belgique, qui a retiré en 2020 des statues du roi Léopold II à cause de son rôle au Congo.",
+    "note": "La question porte sur les figures historiques en général, et pas seulement sur celles que vous admirez."
   },
   {
     "id": "moral_11",
@@ -1737,12 +1730,11 @@
     "note": "La question mesure si l’usage de pesticides devrait diminuer. Ceux qui veulent que le marché décide, sans règle de l’État, peuvent répondre Neutre."
   },
   {
-    "id": "tecnologia_07",
-    "agree": "L’exploitation minière peut être autorisée dans les zones protégées de l’Amazonie, même avec un certain impact environnemental.",
-    "disagree": "L’exploitation minière ne peut pas être autorisée dans les zones protégées de l’Amazonie, à cause de l’impact environnemental.",
-    "agreeExample": "Le Brésil, qui a ouvert en 2017 la réserve minérale de Renca, en Amazonie, à l’exploitation privée.",
-    "disagreeExample": "Le Brésil, qui a révoqué ce décret le mois suivant après des protestations.",
-    "note": "La question mesure si le développement économique peut avoir un impact sur la nature. Ceux qui ne soutiennent l’exploitation minière qu’avec propriété privée et responsabilité pour les dommages peuvent être d’accord."
+    "id": "tecnologia_21",
+    "agree": "Le pays construit davantage de centrales nucléaires, même s’il existe un risque d’accident.",
+    "disagree": "Le pays ne développe pas l’énergie nucléaire, à cause des risques.",
+    "agreeExample": "France, où environ les deux tiers de l’électricité proviennent de centrales nucléaires.",
+    "disagreeExample": "Allemagne, qui a arrêté ses dernières centrales nucléaires en 2023."
   },
   {
     "id": "tecnologia_08",
@@ -1760,12 +1752,12 @@
     "note": "Cette question ne mesure que la prévention de maladies, pas l’amélioration des capacités. Ceux qui acceptent la thérapie génique mais rejettent l’amélioration sont d’accord."
   },
   {
-    "id": "tecnologia_10",
-    "agree": "Dans la lutte contre le réchauffement climatique, la priorité est de consommer moins de ressources naturelles, plutôt que de compter sur de nouvelles technologies.",
-    "disagree": "Dans la lutte contre le réchauffement climatique, réduire la consommation de ressources n’est pas la priorité ; la technologie et les énergies propres passent d’abord.",
-    "agreeExample": "Amsterdam, qui a adopté en 2020 le modèle de l’économie du beignet (« doughnut »).",
-    "disagreeExample": "Les États-Unis, dont l’Inflation Reduction Act de 2022 finance les énergies propres par des crédits d’impôt.",
-    "note": "La question porte sur la manière de lutter contre le réchauffement climatique, pas sur son existence. Ceux qui rejettent cette prémisse peuvent répondre Neutre."
+    "id": "tecnologia_22",
+    "agree": "Des produits comme les sodas, les chips et les nouilles instantanées doivent céder la place aux aliments frais.",
+    "disagree": "Les aliments ultratransformés peuvent continuer à faire partie de l’alimentation.",
+    "agreeExample": "Brésil, dont le guide alimentaire recommande d’éviter les ultratransformés depuis 2014.",
+    "disagreeExample": "Royaume-Uni, où plus de la moitié des calories consommées viennent d’aliments ultratransformés.",
+    "note": "Si vous êtes contre les interdictions, pensez seulement à l’alimentation que vous préférez pour la société."
   },
   {
     "id": "tecnologia_11",
@@ -1823,12 +1815,11 @@
     "note": "Cette question mesure si la technologie devrait remplacer l’élevage. Ceux qui y sont opposés parce qu’ils trouvent la viande de laboratoire artificielle, même en favorisant le libre marché, sont en désaccord."
   },
   {
-    "id": "tecnologia_18",
-    "agree": "Je préfère une vie simple à la campagne à la vie dans les grandes villes.",
-    "disagree": "Je préfère la vie dans les grandes villes à une vie simple à la campagne.",
-    "agreeExample": "L’Italie, où des villages vendent des maisons pour un euro afin d’attirer des habitants.",
-    "disagreeExample": "La Chine, où la part urbaine de la population est passée de moins de 20 % en 1978 à plus de 60 % en 2020.",
-    "note": "C’est une question personnelle sur l’endroit où vous préférez vivre, pas sur une politique publique."
+    "id": "tecnologia_23",
+    "agree": "Quand je peux choisir, j’utilise des plantes médicinales et d’autres traitements naturels.",
+    "disagree": "Quand je peux choisir, j’utilise des médicaments de l’industrie pharmaceutique.",
+    "agreeExample": "Inde, qui a un ministère consacré à l’ayurvéda et aux autres médecines traditionnelles.",
+    "disagreeExample": "Suisse, siège de géants pharmaceutiques comme Novartis et Roche."
   },
   {
     "id": "tecnologia_19",

@@ -210,8 +210,7 @@
     "term": "War crimes",
     "definition": "Serious violations of the rules of war, such as attacking civilians or mistreating prisoners.",
     "match": [
-      "war-crimes",
-      "war crimes"
+      "war-crimes"
     ]
   },
   {
@@ -283,8 +282,7 @@
     "term": "Redistribute",
     "definition": "To take from those who have more and give to those who have less, through taxes, laws or public programs.",
     "match": [
-      "redistribute",
-      "redistribution"
+      "redistribute"
     ]
   },
   {
@@ -363,8 +361,7 @@
     "term": "Interest rate",
     "definition": "The price of borrowed money. High rates make credit more expensive and tend to slow prices; low rates do the opposite.",
     "match": [
-      "interest rates",
-      "interest rate"
+      "interest rates"
     ]
   },
   {
@@ -661,6 +658,94 @@
     "definition": "Raising animals such as cattle for meat, milk and other products.",
     "match": [
       "livestock farming"
+    ]
+  },
+  {
+    "id": "penas_alternativas",
+    "term": "Alternatives to prison",
+    "definition": "Punishments other than prison, such as community service, fines or electronic ankle monitors.",
+    "match": [
+      "alternatives to prison"
+    ]
+  },
+  {
+    "id": "cidadania",
+    "term": "Citizenship",
+    "definition": "Legal bond with a country, which gives rights such as voting and holding a passport.",
+    "match": [
+      "citizenship"
+    ]
+  },
+  {
+    "id": "regularizar",
+    "term": "Legal status",
+    "definition": "Official permission to live and work in a country.",
+    "match": [
+      "legal status"
+    ]
+  },
+  {
+    "id": "programas_sociais",
+    "term": "Social programs",
+    "definition": "Government help for people in need, in money or services, such as income support and public housing.",
+    "match": [
+      "social programs"
+    ]
+  },
+  {
+    "id": "luta_armada",
+    "term": "Armed struggle",
+    "definition": "Using weapons to overthrow a government or take power, as guerrillas do.",
+    "match": [
+      "armed struggle"
+    ]
+  },
+  {
+    "id": "gastos_publicos",
+    "term": "Public spending",
+    "definition": "All the money the government uses, for example on salaries, public works, health care and pensions.",
+    "match": [
+      "public spending"
+    ]
+  },
+  {
+    "id": "jornada_trabalho",
+    "term": "Working hours",
+    "definition": "The number of hours a person works per day or per week.",
+    "match": [
+      "working hours"
+    ]
+  },
+  {
+    "id": "minerais_raros",
+    "term": "Rare minerals",
+    "definition": "Minerals that are hard to obtain and used in phones, batteries, electric cars and weapons, such as rare earths.",
+    "match": [
+      "rare minerals"
+    ]
+  },
+  {
+    "id": "energia_nuclear",
+    "term": "Nuclear energy",
+    "definition": "Electricity made by splitting atoms, usually uranium. It pollutes the air little but produces radioactive waste.",
+    "match": [
+      "nuclear energy"
+    ]
+  },
+  {
+    "id": "ultraprocessados",
+    "term": "Ultra-processed foods",
+    "definition": "Factory-made foods with many additives, such as colorings and preservatives. Examples: soft drinks and packaged snacks.",
+    "match": [
+      "ultra-processed foods"
+    ]
+  },
+  {
+    "id": "tratamentos_naturais",
+    "term": "Natural treatments",
+    "definition": "Health care without factory-made medicines, such as teas, medicinal plants and acupuncture.",
+    "match": [
+      "natural treatments"
     ]
   }
 ]

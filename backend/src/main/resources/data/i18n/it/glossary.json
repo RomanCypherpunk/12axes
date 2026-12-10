@@ -664,5 +664,93 @@
     "match": [
       "allevamento"
     ]
+  },
+  {
+    "id": "penas_alternativas",
+    "term": "Pene alternative",
+    "definition": "Punizioni diverse dal carcere, come il servizio alla comunità, le multe o il braccialetto elettronico.",
+    "match": [
+      "pene alternative"
+    ]
+  },
+  {
+    "id": "cidadania",
+    "term": "Cittadinanza",
+    "definition": "Legame legale con un paese, che dà diritti come votare e avere il passaporto.",
+    "match": [
+      "cittadinanza"
+    ]
+  },
+  {
+    "id": "regularizar",
+    "term": "Regolarizzare",
+    "definition": "Dare l’autorizzazione legale a vivere e lavorare a chi vive nel paese senza documenti.",
+    "match": [
+      "regolarizzati"
+    ]
+  },
+  {
+    "id": "programas_sociais",
+    "term": "Programmi sociali",
+    "definition": "Aiuto del governo a chi ne ha bisogno, in denaro o in servizi, come il sostegno al reddito e le case popolari.",
+    "match": [
+      "programmi sociali"
+    ]
+  },
+  {
+    "id": "luta_armada",
+    "term": "Lotta armata",
+    "definition": "Usare le armi per rovesciare un governo o conquistare il potere, come fanno le guerriglie.",
+    "match": [
+      "lotta armata"
+    ]
+  },
+  {
+    "id": "gastos_publicos",
+    "term": "Spesa pubblica",
+    "definition": "Tutto il denaro che il governo usa, per esempio in stipendi, opere, sanità e pensioni.",
+    "match": [
+      "spesa pubblica"
+    ]
+  },
+  {
+    "id": "jornada_trabalho",
+    "term": "Orario di lavoro",
+    "definition": "Il numero di ore che una persona lavora al giorno o alla settimana.",
+    "match": [
+      "orario di lavoro"
+    ]
+  },
+  {
+    "id": "minerais_raros",
+    "term": "Minerali rari",
+    "definition": "Minerali difficili da ottenere e usati in cellulari, batterie, auto elettriche e armi, come le terre rare.",
+    "match": [
+      "minerali rari"
+    ]
+  },
+  {
+    "id": "energia_nuclear",
+    "term": "Energia nucleare",
+    "definition": "Elettricità prodotta dividendo atomi, di solito di uranio. Inquina poco l’aria, ma produce scorie radioattive.",
+    "match": [
+      "energia nucleare"
+    ]
+  },
+  {
+    "id": "ultraprocessados",
+    "term": "Ultraprocessati",
+    "definition": "Alimenti fabbricati in industria con molti additivi, come coloranti e conservanti. Esempi: bibite gassate e patatine in busta.",
+    "match": [
+      "ultraprocessati"
+    ]
+  },
+  {
+    "id": "tratamentos_naturais",
+    "term": "Cure naturali",
+    "definition": "Assistenza sanitaria senza farmaci industriali, come tisane, piante medicinali e agopuntura.",
+    "match": [
+      "cure naturali"
+    ]
   }
 ]

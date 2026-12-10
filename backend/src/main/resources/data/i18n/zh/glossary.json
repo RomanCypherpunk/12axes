@@ -668,5 +668,93 @@
     "match": [
       "畜牧业"
     ]
+  },
+  {
+    "id": "penas_alternativas",
+    "term": "替代监禁的刑罚",
+    "definition": "除监禁以外的惩罚，例如社区服务、罚款或电子脚镣。",
+    "match": [
+      "替代监禁的刑罚"
+    ]
+  },
+  {
+    "id": "cidadania",
+    "term": "公民身份",
+    "definition": "与一个国家的法律联系，带来投票、持有护照等权利。",
+    "match": [
+      "公民身份"
+    ]
+  },
+  {
+    "id": "regularizar",
+    "term": "合法化",
+    "definition": "让没有证件而生活在本国的人获得合法居住和工作的许可。",
+    "match": [
+      "合法化"
+    ]
+  },
+  {
+    "id": "programas_sociais",
+    "term": "社会福利项目",
+    "definition": "政府以金钱或服务形式向有需要的人提供的帮助，例如收入补助和保障性住房。",
+    "match": [
+      "社会福利项目"
+    ]
+  },
+  {
+    "id": "luta_armada",
+    "term": "武装斗争",
+    "definition": "用武器推翻政府或夺取权力，游击队即是如此。",
+    "match": [
+      "武装斗争"
+    ]
+  },
+  {
+    "id": "gastos_publicos",
+    "term": "公共支出",
+    "definition": "政府使用的所有资金，例如用于工资、工程、医疗和养老金。",
+    "match": [
+      "公共支出"
+    ]
+  },
+  {
+    "id": "jornada_trabalho",
+    "term": "工作时间",
+    "definition": "一个人每天或每周工作的小时数。",
+    "match": [
+      "工作时间"
+    ]
+  },
+  {
+    "id": "minerais_raros",
+    "term": "稀有矿物",
+    "definition": "难以获得、用于手机、电池、电动汽车和武器的矿物，例如稀土。",
+    "match": [
+      "稀有矿物"
+    ]
+  },
+  {
+    "id": "energia_nuclear",
+    "term": "核能",
+    "definition": "通过原子（通常是铀）裂变产生的电力。对空气污染小，但会产生放射性废料。",
+    "match": [
+      "核能"
+    ]
+  },
+  {
+    "id": "ultraprocessados",
+    "term": "超加工食品",
+    "definition": "工厂生产、含有大量添加剂（如色素和防腐剂）的食品，例如汽水和袋装零食。",
+    "match": [
+      "超加工食品"
+    ]
+  },
+  {
+    "id": "tratamentos_naturais",
+    "term": "天然疗法",
+    "definition": "不使用工业药物的保健方式，例如茶饮、药用植物和针灸。",
+    "match": [
+      "天然疗法"
+    ]
   }
 ]

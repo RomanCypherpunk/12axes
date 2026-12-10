@@ -676,5 +676,93 @@
     "match": [
       "élevage"
     ]
+  },
+  {
+    "id": "penas_alternativas",
+    "term": "Peines alternatives",
+    "definition": "Sanctions autres que la prison, comme le travail d’intérêt général, l’amende ou le bracelet électronique.",
+    "match": [
+      "peines alternatives"
+    ]
+  },
+  {
+    "id": "cidadania",
+    "term": "Nationalité",
+    "definition": "Lien juridique avec un pays, qui donne des droits comme voter et avoir un passeport.",
+    "match": [
+      "nationalité"
+    ]
+  },
+  {
+    "id": "regularizar",
+    "term": "Régulariser",
+    "definition": "Donner l’autorisation légale de vivre et de travailler à ceux qui vivent dans le pays sans papiers.",
+    "match": [
+      "régularisés"
+    ]
+  },
+  {
+    "id": "programas_sociais",
+    "term": "Programmes sociaux",
+    "definition": "Aide du gouvernement à ceux qui en ont besoin, en argent ou en services, comme le soutien au revenu et le logement social.",
+    "match": [
+      "programmes sociaux"
+    ]
+  },
+  {
+    "id": "luta_armada",
+    "term": "Lutte armée",
+    "definition": "Usage d’armes pour renverser un gouvernement ou conquérir le pouvoir, comme le font les guérillas.",
+    "match": [
+      "lutte armée"
+    ]
+  },
+  {
+    "id": "gastos_publicos",
+    "term": "Dépenses publiques",
+    "definition": "Tout l’argent que le gouvernement utilise, par exemple pour les salaires, les travaux, la santé et les retraites.",
+    "match": [
+      "dépenses publiques"
+    ]
+  },
+  {
+    "id": "jornada_trabalho",
+    "term": "Temps de travail",
+    "definition": "Nombre d’heures qu’une personne travaille par jour ou par semaine.",
+    "match": [
+      "temps de travail"
+    ]
+  },
+  {
+    "id": "minerais_raros",
+    "term": "Minerais rares",
+    "definition": "Minerais difficiles à obtenir et utilisés dans les téléphones, les batteries, les voitures électriques et les armes, comme les terres rares.",
+    "match": [
+      "minerais rares"
+    ]
+  },
+  {
+    "id": "energia_nuclear",
+    "term": "Énergie nucléaire",
+    "definition": "Électricité produite en divisant des atomes, en général d’uranium. Elle pollue peu l’air, mais produit des déchets radioactifs.",
+    "match": [
+      "énergie nucléaire"
+    ]
+  },
+  {
+    "id": "ultraprocessados",
+    "term": "Aliments ultratransformés",
+    "definition": "Aliments fabriqués en usine avec de nombreux additifs, comme des colorants et des conservateurs. Exemples : sodas et chips.",
+    "match": [
+      "aliments ultratransformés"
+    ]
+  },
+  {
+    "id": "tratamentos_naturais",
+    "term": "Traitements naturels",
+    "definition": "Soins de santé sans médicaments industriels, comme les tisanes, les plantes médicinales et l’acupuncture.",
+    "match": [
+      "traitements naturels"
+    ]
   }
 ]

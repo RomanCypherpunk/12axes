@@ -21,8 +21,7 @@
     "term": "Secessão",
     "definition": "Quando uma região se separa de um país para se tornar independente.",
     "match": [
-      "se separar do país",
-      "separação de um estado"
+      "se separar do país"
     ]
   },
   {
@@ -636,8 +635,7 @@
     "term": "Criminalizar",
     "definition": "Transformar uma conduta em crime, com punição prevista em lei.",
     "match": [
-      "criminalizadas",
-      "criminalizada"
+      "criminalizadas"
     ]
   },
   {
@@ -671,6 +669,94 @@
     "definition": "Criação de animais, como gado, para produzir carne, leite e outros produtos.",
     "match": [
       "pecuária"
+    ]
+  },
+  {
+    "id": "penas_alternativas",
+    "term": "Penas alternativas",
+    "definition": "Punições que não são a prisão, como prestar serviço comunitário, pagar multa ou usar tornozeleira eletrônica.",
+    "match": [
+      "penas alternativas"
+    ]
+  },
+  {
+    "id": "cidadania",
+    "term": "Cidadania",
+    "definition": "Vínculo legal com um país, que dá direitos como votar e ter passaporte.",
+    "match": [
+      "cidadania"
+    ]
+  },
+  {
+    "id": "regularizar",
+    "term": "Regularizar",
+    "definition": "Dar autorização legal para morar e trabalhar a quem vive no país sem documentos.",
+    "match": [
+      "regularizados"
+    ]
+  },
+  {
+    "id": "programas_sociais",
+    "term": "Programas sociais",
+    "definition": "Ajuda do governo a quem precisa, em dinheiro ou em serviços, como auxílio de renda e moradia popular.",
+    "match": [
+      "programas sociais"
+    ]
+  },
+  {
+    "id": "luta_armada",
+    "term": "Luta armada",
+    "definition": "Usar armas para derrubar um governo ou conquistar o poder, como fazem as guerrilhas.",
+    "match": [
+      "luta armada"
+    ]
+  },
+  {
+    "id": "gastos_publicos",
+    "term": "Gastos públicos",
+    "definition": "Todo o dinheiro que o governo usa, como em salários, obras, saúde e aposentadorias.",
+    "match": [
+      "gastos públicos"
+    ]
+  },
+  {
+    "id": "jornada_trabalho",
+    "term": "Jornada de trabalho",
+    "definition": "Quantidade de horas que uma pessoa trabalha por dia ou por semana.",
+    "match": [
+      "jornada de trabalho"
+    ]
+  },
+  {
+    "id": "minerais_raros",
+    "term": "Minerais raros",
+    "definition": "Minerais difíceis de obter e usados em celulares, baterias, carros elétricos e armas, como as terras-raras.",
+    "match": [
+      "minerais raros"
+    ]
+  },
+  {
+    "id": "energia_nuclear",
+    "term": "Energia nuclear",
+    "definition": "Eletricidade gerada a partir da divisão de átomos, em geral de urânio. Polui pouco o ar, mas produz lixo radioativo.",
+    "match": [
+      "energia nuclear"
+    ]
+  },
+  {
+    "id": "ultraprocessados",
+    "term": "Ultraprocessados",
+    "definition": "Alimentos feitos em fábricas com muitos aditivos, como corantes e conservantes. Exemplos: refrigerantes e salgadinhos.",
+    "match": [
+      "ultraprocessados"
+    ]
+  },
+  {
+    "id": "tratamentos_naturais",
+    "term": "Tratamentos naturais",
+    "definition": "Cuidados de saúde sem remédios de fábrica, como chás, plantas medicinais e acupuntura.",
+    "match": [
+      "tratamentos naturais"
     ]
   }
 ]

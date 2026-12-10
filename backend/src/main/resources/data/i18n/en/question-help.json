@@ -132,12 +132,12 @@
     "note": "This measures whether autonomy should vary from region to region, not the worth of any specific culture. Those who want equal, broad autonomy for everyone disagree, since the statement is about giving more to some."
   },
   {
-    "id": "estrutura_18",
-    "agree": "No region can secede, even if most of its local population wants to.",
-    "disagree": "A region can secede if the local population supports it.",
-    "agreeExample": "United States, whose Supreme Court ruled in Texas v. White (1869) that states cannot leave the Union.",
-    "disagreeExample": "Canada, whose Supreme Court ruled in 1998 that a clear vote for secession would oblige negotiations.",
-    "note": "Here, agreeing is the unitary side, the opposite of the question on the right to secede. Those who defend secession should disagree."
+    "id": "estrutura_21",
+    "agree": "My identity is, above all, that of the whole country; my state or region comes second.",
+    "disagree": "My identity is, above all, that of my state or region; the country comes second.",
+    "agreeExample": "France, where public schools have taught a single language and national identity for more than a century.",
+    "disagreeExample": "Catalonia, where many residents feel more Catalan than Spanish.",
+    "note": "This is a personal question. If you identify with no government, think only about which of the two places feels more like yours."
   },
   {
     "id": "estrutura_19",
@@ -271,12 +271,12 @@
     "note": "Those who reject any government (like anarchists) should think only about what comes next: if someone decides, is the approval of those affected necessary?"
   },
   {
-    "id": "representacao_16",
-    "agree": "Not every adult should vote; voting could require, for example, education, income or age.",
-    "disagree": "Every adult has the right to vote, with no requirements.",
-    "agreeExample": "United Kingdom, where university graduates had a second vote until 1950.",
-    "disagreeExample": "Brazil, where citizens who cannot read have been able to vote since 1985.",
-    "note": "This measures whether suffrage is universal. Those who prefer decisions made in assemblies or voluntarily, without a state vote, should think only about who should be able to take part in decisions."
+    "id": "representacao_21",
+    "agree": "The government can decide what newspapers, TV channels and news sites publish.",
+    "disagree": "The press publishes whatever it wants, including criticism of the government.",
+    "agreeExample": "China, where the press follows the Communist Party's guidelines.",
+    "disagreeExample": "Norway, which topped the Reporters Without Borders press freedom ranking from 2017 to 2025.",
+    "note": "The question measures who decides what gets published. Punishing libel in court, after publication, does not count as government control."
   },
   {
     "id": "representacao_17",
@@ -381,12 +381,12 @@
     "note": "The question measures how much the state limits access, not whether guns are good or bad. Progressives who oppose state control of gun ownership, like part of the libertarian left, disagree."
   },
   {
-    "id": "poder_10",
-    "agree": "An adult can keep a firearm at home for self-defense, without needing hard-to-get state permission.",
-    "disagree": "Keeping a firearm at home is banned or heavily restricted.",
-    "agreeExample": "Czech Republic, which added the right to defend oneself with a weapon to its Charter of Fundamental Rights in 2021.",
-    "disagreeExample": "Australia, where self-defence is not accepted as a reason for a gun licence.",
-    "note": "The question measures how much the state limits access, not whether guns are good or bad."
+    "id": "poder_21",
+    "agree": "People who commit nonviolent crimes, such as petty theft, do community service or pay a fine instead of going to prison.",
+    "disagree": "People who commit nonviolent crimes should go to prison too.",
+    "agreeExample": "The Netherlands, which relies heavily on community service and has closed prisons for lack of inmates.",
+    "disagreeExample": "Singapore, where vandalism can bring up to three years in prison and caning.",
+    "note": "The question is only about nonviolent crimes. If you would rather have offenders compensate their victims than go to prison, agree."
   },
   {
     "id": "poder_11",
@@ -480,12 +480,12 @@
     "note": "This measures linguistic pluralism, not immigration itself. Those who support open borders but a common language disagree."
   },
   {
-    "id": "imigracao_03",
-    "agree": "Closing the borders to immigration is justified in order to preserve the country's cultural identity.",
-    "disagree": "The borders stay open to immigration, and cultural identity is no reason to close them.",
-    "agreeExample": "Tokugawa Japan, closed to almost all foreigners from 1639 to 1853.",
-    "disagreeExample": "Germany in 2015, which kept its borders open during the refugee crisis.",
-    "note": "Those who want to limit immigration for economic or security reasons, not cultural ones, should think only about the cultural argument in this question."
+    "id": "imigracao_21",
+    "agree": "Being born in the country is not enough: children of illegal immigrants become citizens only if they meet other conditions.",
+    "disagree": "Anyone born in the country is a citizen, even if their parents are illegal immigrants.",
+    "agreeExample": "Japan, where citizenship comes from the parents, not the place of birth.",
+    "disagreeExample": "Brazil, where almost anyone born on its soil is a citizen.",
+    "note": "The question is only about children of people who are in the country illegally, not children of authorized immigrants."
   },
   {
     "id": "imigracao_04",
@@ -503,12 +503,11 @@
     "disagreeExample": "Brazil, whose 2017 Migration Law sets no cultural condition for entry."
   },
   {
-    "id": "imigracao_06",
-    "agree": "Immigrants can live well in the country without giving up their customs.",
-    "disagree": "To live well in the country, immigrants need to give up part of their customs.",
-    "agreeExample": "United Kingdom, where turbaned Sikhs have been exempt from motorcycle helmets since 1976.",
-    "disagreeExample": "Denmark, where children in designated neighborhoods must attend daycare from age one to learn Danish and Danish values.",
-    "note": "The question measures what is expected of people already living in the country, not how many should enter."
+    "id": "imigracao_22",
+    "agree": "Undocumented immigrants who already work in the country receive permission to stay.",
+    "disagree": "Undocumented immigrants do not get permission to stay just because they already work in the country.",
+    "agreeExample": "Spain, which gave legal status to more than 500,000 immigrants in 2005.",
+    "disagreeExample": "United States, which expanded deportations in 2025, including of people who already had jobs."
   },
   {
     "id": "imigracao_07",
@@ -540,12 +539,12 @@
     "disagreeExample": "Denmark, which published an official culture canon in 2006."
   },
   {
-    "id": "imigracao_11",
-    "agree": "Those who immigrate are required to adapt to local customs.",
-    "disagree": "Those who immigrate are not required to adapt to local customs.",
-    "agreeExample": "Denmark, which requires a handshake at the citizenship ceremony.",
-    "disagreeExample": "European Union, where citizens of one member state can settle in another with no integration test.",
-    "note": "The question measures what is expected of people already living in the country, not how many should enter. Those who expect adaptation but think the state should not force anyone should think about the expectation, not the legal obligation."
+    "id": "imigracao_23",
+    "agree": "Benefits and places in social programs go to citizens first, and only then to immigrants.",
+    "disagree": "Immigrants living in the country have the same access to social programs as citizens.",
+    "agreeExample": "Denmark, where people who arrived recently receive a lower benefit.",
+    "disagreeExample": "Brazil, where legal immigrants can receive the Bolsa Família cash benefit.",
+    "note": "If you oppose social programs in general, think only about whether, where they exist, citizens should come first."
   },
   {
     "id": "imigracao_12",
@@ -670,12 +669,11 @@
     "note": "Those who are against it out of distrust of state power, not pacifism, like many libertarians, also disagree."
   },
   {
-    "id": "diplomacia_08",
-    "agree": "The country cuts military spending and uses the money in other areas or returns it as lower taxes.",
-    "disagree": "The country keeps or increases military spending.",
-    "agreeExample": "Germany, whose defence spending fell to about 1.2% of GDP in the mid-2010s.",
-    "disagreeExample": "Germany, which set up a 100 billion euro special fund for its armed forces in 2022.",
-    "note": "Those who want to cut military spending to shrink the state, not out of pacifism, also agree."
+    "id": "diplomacia_21",
+    "agree": "The country sells no weapons to any nation at war, not even an ally.",
+    "disagree": "The country may sell weapons to nations at war.",
+    "agreeExample": "Japan, which banned almost all arms exports for decades.",
+    "disagreeExample": "United States, the world's largest arms exporter, which supplied weapons to Ukraine and Israel."
   },
   {
     "id": "diplomacia_09",
@@ -701,12 +699,11 @@
     "note": "The question measures the priority given to domestic weapons production. Those who prefer buying from whoever sells cheapest, out of free-market beliefs and not pacifism, should think only about that priority."
   },
   {
-    "id": "diplomacia_12",
-    "agree": "No cause, whether religious, political or ideological, justifies starting a war.",
-    "disagree": "Some political or ideological causes justify starting a war.",
-    "agreeExample": "Japan, whose Constitution renounces war as a sovereign right.",
-    "disagreeExample": "United Nations, whose members agreed in 2005 that force can be used, as a last resort, to protect people from genocide.",
-    "note": "The question is about starting a war, not defending against an attack. Those who back a revolutionary war to free an oppressed people should disagree."
+    "id": "diplomacia_22",
+    "agree": "Protests, strikes and boycotts are the best path, even against a dictator.",
+    "disagree": "Against a dictatorship, taking up arms may be the best path.",
+    "agreeExample": "India, which reached independence through civil disobedience led by Gandhi.",
+    "disagreeExample": "Cuba, whose guerrillas overthrew the dictator Fulgencio Batista in 1959."
   },
   {
     "id": "diplomacia_13",
@@ -874,12 +871,11 @@
     "disagreeExample": "Brazil, which has not fought a war with its neighbors since 1870."
   },
   {
-    "id": "intervencao_15",
-    "agree": "The country does not impose sanctions on countries just because it disapproves of their governments.",
-    "disagree": "The country can impose sanctions on countries whose governments it disapproves of, for example over human rights violations.",
-    "agreeExample": "Brazil, which applies sanctions only when the UN Security Council decides them.",
-    "disagreeExample": "European Union, which sanctions officials for human rights abuses under a global regime created in 2020.",
-    "note": "Those who support sanctions on dictatorships on humanitarian grounds disagree. Those who reject sanctions in defense of free trade agree."
+    "id": "intervencao_21",
+    "agree": "My country does not back candidates, fund campaigns or try to change the outcome of foreign elections.",
+    "disagree": "My country may try to influence other countries' elections when it is in its interest.",
+    "agreeExample": "Switzerland, whose neutrality policy avoids taking sides in other countries' disputes.",
+    "disagreeExample": "Russia, accused by the United States of interfering in the 2016 US presidential election."
   },
   {
     "id": "intervencao_16",
@@ -1089,12 +1085,11 @@
     "note": "The question compares the market with government decision. Those who reject both, for example by favoring voluntary coordination with neither state nor market, can answer Neutral."
   },
   {
-    "id": "controle_03",
-    "agree": "The elected government commands the central bank and can direct interest rate and currency policy.",
-    "disagree": "The central bank acts with total independence, taking no orders from the government.",
-    "agreeExample": "United Kingdom before 1997, when the Treasury set interest rates.",
-    "disagreeExample": "United Kingdom since 1997, where the Bank of England sets rates on its own.",
-    "note": "The question measures whether the elected government commands the central bank. Those who want to abolish it to leave money to the market (anarcho-capitalists) should think only about who commands it while it exists, and disagree. Those who want to abolish it because they reject both the state and the market, like anarchists, can answer Neutral."
+    "id": "controle_22",
+    "agree": "The law reduces weekly working hours and keeps pay the same.",
+    "disagree": "The law does not reduce working hours; companies and workers decide between themselves.",
+    "agreeExample": "France, which cut the legal working week to 35 hours in 2000.",
+    "disagreeExample": "United States, where the law sets no limit on adults' weekly hours and only requires overtime pay."
   },
   {
     "id": "controle_04",
@@ -1142,11 +1137,11 @@
     "disagreeExample": "Germany, whose Constitutional Court struck down Berlin's rent freeze in 2021."
   },
   {
-    "id": "controle_10",
-    "agree": "The government does not freeze prices, even when inflation is very high.",
-    "disagree": "The government can freeze prices to contain high inflation.",
-    "agreeExample": "West Germany, whose 1948 currency reform lifted most price controls.",
-    "disagreeExample": "United States, whose president froze wages and prices for 90 days in 1971."
+    "id": "controle_21",
+    "agree": "The government should hold back its spending to keep prices under control.",
+    "disagree": "The government may spend more, even at the risk of rising prices.",
+    "agreeExample": "Argentina, which cut spending from late 2023 to bring down inflation.",
+    "disagreeExample": "United States, which spent trillions of dollars on stimulus during the pandemic."
   },
   {
     "id": "controle_11",
@@ -1225,12 +1220,12 @@
     "disagreeExample": "Iceland, which kept capital controls from 2008 to 2017."
   },
   {
-    "id": "comercio_01",
-    "agree": "The government charges tariffs on imported goods to protect domestic industry whenever needed.",
-    "disagree": "Domestic industry is not protected by tariffs, and trade stays open.",
-    "agreeExample": "United States, which put 25% tariffs on steel imports in 2018.",
-    "disagreeExample": "Singapore, which charges import tariffs on almost nothing.",
-    "note": "This measures the use of tariffs to protect industry. Those who defend unilateral free trade, with no agreements or tariffs, disagree."
+    "id": "comercio_21",
+    "agree": "The country should process its minerals at home instead of selling them raw abroad.",
+    "disagree": "Companies may export raw minerals to whoever pays best.",
+    "agreeExample": "Indonesia, which banned exports of raw nickel in 2020.",
+    "disagreeExample": "Australia, which exports most of its iron ore without turning it into steel.",
+    "note": "The question is about foreign trade. If you oppose mining, think only about what to do with what has already been extracted."
   },
   {
     "id": "comercio_02",
@@ -1262,11 +1257,11 @@
     "disagreeExample": "Japan today, which imports more than 60% of its food calories."
   },
   {
-    "id": "comercio_06",
-    "agree": "Foreign products enter the country with few barriers, such as tariffs and quotas.",
-    "disagree": "Foreign products face economic barriers to enter the country.",
-    "agreeExample": "Hong Kong, a free port with no tariffs on imports.",
-    "disagreeExample": "India, whose average applied tariff is above 15%."
+    "id": "comercio_22",
+    "agree": "A company can close a factory in the country and open another where wages are lower.",
+    "disagree": "The government should make it harder for companies to move factories abroad in search of lower wages.",
+    "agreeExample": "United States, from where many factories moved to Mexico after NAFTA took effect in 1994.",
+    "disagreeExample": "France, which since 2014 has required large companies to look for a buyer before closing a factory."
   },
   {
     "id": "comercio_07",
@@ -1305,12 +1300,12 @@
     "disagreeExample": "Singapore, which imports over 90% of its food."
   },
   {
-    "id": "comercio_12",
-    "agree": "The country makes foreign investment easy to enter, with few rules and restrictions.",
-    "disagree": "The country restricts or does not facilitate the entry of foreign investment.",
-    "agreeExample": "Ireland, whose agency IDA has courted foreign companies since 1949.",
-    "disagreeExample": "Canada, which reviews large foreign takeovers for \"net benefit\" to the country.",
-    "note": "The question measures openness to outside capital. Those who support international cooperation but distrust foreign capital should think only about that openness."
+    "id": "comercio_23",
+    "agree": "Online purchases from stores in other countries arrive without any tax.",
+    "disagree": "Purchases from stores in other countries are taxed, so as not to hurt local stores.",
+    "agreeExample": "United States, which exempted purchases of up to 800 dollars until 2025.",
+    "disagreeExample": "Brazil, which in 2024 began charging a 20% import tax on purchases of up to 50 dollars.",
+    "note": "Those who oppose taxes in general also agree."
   },
   {
     "id": "comercio_13",
@@ -1388,12 +1383,11 @@
     "disagreeExample": "France, where 15% say so."
   },
   {
-    "id": "religiao_03",
-    "agree": "Laws are neutral and do not follow the values of any religion.",
-    "disagree": "Laws can follow religious values.",
-    "agreeExample": "United States, whose First Amendment bars any law establishing a religion.",
-    "disagreeExample": "Costa Rica, whose Constitution makes Catholicism the state religion.",
-    "note": "The question is about the role of the state, not your personal faith: a religious person who defends a neutral state can agree."
+    "id": "religiao_21",
+    "agree": "When the two say different things, I go with the scientific explanation.",
+    "disagree": "When the two say different things, I go with religious teaching.",
+    "agreeExample": "France, where public schools teach evolution and treat religions only as part of history and culture.",
+    "disagreeExample": "Turkey, which removed evolution from the high school curriculum in 2017."
   },
   {
     "id": "religiao_04",
@@ -1460,12 +1454,11 @@
     "note": "The question measures what kind of society you prefer, not your personal belief. Those who are religious but think everyone should choose can answer Neutral."
   },
   {
-    "id": "religiao_12",
-    "agree": "Society should give more room to faith in God, in public and private life.",
-    "disagree": "Society does not need to give more room to faith in God.",
-    "agreeExample": "Hungary, whose 2011 Constitution recognizes the role of Christianity in preserving the nation.",
-    "disagreeExample": "Mexico, whose Constitution bars clergy from holding public office.",
-    "note": "Even those without faith can agree, if they see religion as part of the country's tradition and identity."
+    "id": "religiao_22",
+    "agree": "Priests, pastors and other religious leaders should have a say in government decisions.",
+    "disagree": "The government decides without the participation of religious leaders.",
+    "agreeExample": "United Kingdom, where 26 Anglican bishops have seats in the House of Lords.",
+    "disagreeExample": "France, whose 1905 law separated churches from the state."
   },
   {
     "id": "religiao_13",
@@ -1587,12 +1580,12 @@
     "disagreeExample": "Poland, where 47% say so."
   },
   {
-    "id": "moral_08",
-    "agree": "I am against reserving public-sector jobs by race.",
-    "disagree": "I am in favor of reserving public-sector jobs by race.",
-    "agreeExample": "France, whose Constitution requires equality before the law without distinction of origin, race or religion.",
-    "disagreeExample": "Brazil, whose 2025 law reserves 30% of public-service exam places for Black, brown, Indigenous and quilombola candidates.",
-    "note": "The question concerns race-based quotas. Those who support income-only quotas should think only about the racial criterion."
+    "id": "moral_22",
+    "agree": "Having more children should be valued and encouraged by society.",
+    "disagree": "Having children or not is each couple's choice, and society should not encourage it.",
+    "agreeExample": "Hungary, which exempts mothers of four or more children from income tax.",
+    "disagreeExample": "China, which limited most families to one child until 2015.",
+    "note": "The question measures the value given to larger families. If you support the idea but oppose spending public money on it, agree."
   },
   {
     "id": "moral_09",
@@ -1603,12 +1596,12 @@
     "note": "The question measures what you consider morally right, not what the law should allow. Those who are morally against it but think the state should not ban it answer by morality."
   },
   {
-    "id": "moral_10",
-    "agree": "To me, abortion is morally wrong.",
-    "disagree": "To me, abortion is not morally wrong.",
-    "agreeExample": "Malta, which allows abortion only when the woman's life is at risk.",
-    "disagreeExample": "Canada, which has had no criminal law on abortion since 1988.",
-    "note": "The question measures what you consider morally right, not what the law should allow. Those who are morally against it but think the state should not ban it answer by morality."
+    "id": "moral_21",
+    "agree": "The country should proudly celebrate the people who shaped its history.",
+    "disagree": "There is no reason to be proud of them just for being from our country; it is better to look at them critically.",
+    "agreeExample": "Turkey, which comes to a halt every November 10, at 9:05 a.m., in honor of Atatürk.",
+    "disagreeExample": "Belgium, which in 2020 removed statues of King Leopold II because of his role in the Congo.",
+    "note": "The question is about historical figures in general, not only the ones you admire."
   },
   {
     "id": "moral_11",
@@ -1737,12 +1730,11 @@
     "note": "The question measures whether pesticide use should fall. Those who want the market to decide, with no state rule, can answer Neutral."
   },
   {
-    "id": "tecnologia_07",
-    "agree": "Mining can be allowed in protected areas of the Amazon, even with some environmental impact.",
-    "disagree": "Mining cannot be allowed in protected areas of the Amazon, because of the environmental impact.",
-    "agreeExample": "Brazil, which opened the Renca mineral reserve in the Amazon to private mining in 2017.",
-    "disagreeExample": "Brazil, which revoked that decree the next month after protests.",
-    "note": "The question measures whether economic development may impact nature. Those who support mining only with private property and liability for damage can agree."
+    "id": "tecnologia_21",
+    "agree": "The country builds more nuclear plants, even though accidents are possible.",
+    "disagree": "The country does not expand nuclear energy, because of the risks.",
+    "agreeExample": "France, where about two thirds of electricity comes from nuclear plants.",
+    "disagreeExample": "Germany, which shut down its last nuclear plants in 2023."
   },
   {
     "id": "tecnologia_08",
@@ -1760,12 +1752,12 @@
     "note": "This measures only disease prevention, not enhancement of abilities. Those who accept gene therapy but reject enhancement agree."
   },
   {
-    "id": "tecnologia_10",
-    "agree": "In fighting global warming, the priority is to consume fewer natural resources, rather than relying on new technology.",
-    "disagree": "In fighting global warming, reducing resource consumption is not the priority; technology and clean energy come first.",
-    "agreeExample": "Amsterdam, which adopted the doughnut economics model in 2020.",
-    "disagreeExample": "United States, whose 2022 Inflation Reduction Act funds clean energy with tax credits.",
-    "note": "The question is about how to fight global warming, not whether it exists. Those who reject that premise can answer Neutral."
+    "id": "tecnologia_22",
+    "agree": "Products such as soft drinks, packaged snacks and instant noodles should give way to fresh food.",
+    "disagree": "Ultra-processed foods can remain part of people's diet.",
+    "agreeExample": "Brazil, whose dietary guidelines have recommended avoiding ultra-processed foods since 2014.",
+    "disagreeExample": "United Kingdom, where more than half of the calories consumed come from ultra-processed foods.",
+    "note": "If you oppose bans, think only about which diet you prefer for society."
   },
   {
     "id": "tecnologia_11",
@@ -1823,12 +1815,11 @@
     "note": "This measures whether technology should replace animal farming. Those who are against it because they find lab meat artificial, even while favoring the free market, disagree."
   },
   {
-    "id": "tecnologia_18",
-    "agree": "I prefer a simple life in the countryside to life in big cities.",
-    "disagree": "I prefer life in big cities to a simple life in the countryside.",
-    "agreeExample": "Italy, where towns sell houses for one euro to attract residents.",
-    "disagreeExample": "China, where the urban share of the population rose from under 20% in 1978 to over 60% by 2020.",
-    "note": "This is a personal question about where you prefer to live, not about public policy."
+    "id": "tecnologia_23",
+    "agree": "When I can choose, I use medicinal plants and other natural treatments.",
+    "disagree": "When I can choose, I use medicines from the pharmaceutical industry.",
+    "agreeExample": "India, which has a ministry devoted to Ayurveda and other traditional medicines.",
+    "disagreeExample": "Switzerland, home to pharmaceutical giants such as Novartis and Roche."
   },
   {
     "id": "tecnologia_19",
