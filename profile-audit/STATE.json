@@ -2,7 +2,7 @@
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
   "lastUpdated": "2026-12-10",
   "personality": {
-    "totalProfiles": 880,
+    "totalProfiles": 882,
     "pending": [],
     "done": [
       "lenin",
@@ -884,7 +884,9 @@
       "raphael-glucksmann",
       "gabriel-attal",
       "gerald-darmanin",
-      "francois-ruffin"
+      "francois-ruffin",
+      "jack-layton",
+      "avi-lewis"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1587,7 +1589,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 272,
+    "totalProfiles": 273,
     "pending": [],
     "done": [
       "nsdap",
@@ -1861,7 +1863,8 @@
       "plataforma-civica-russia",
       "uniao-das-forcas-de-direita",
       "samoobrona",
-      "ruch-narodowy"
+      "ruch-narodowy",
+      "ccf"
     ]
   }
 }

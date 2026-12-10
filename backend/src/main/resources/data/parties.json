@@ -4928,5 +4928,22 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "ccf",
+    "name": "Federação da Commonwealth Cooperativa (CCF)",
+    "category": "Partido",
+    "description": "Partido socialista democrático canadense fundado em 1932, com o Manifesto de Regina (1933) pedindo planejamento e propriedade pública. Governou Saskatchewan com Tommy Douglas e criou o seguro de saúde público, antes de virar o NDP em 1961.",
+    "logoPath": "/parties/logos/ccf.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/Co-operative_Commonwealth_Federation",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "canada",
+    "historical": true,
+    "period": "1932–1961",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   }
 ]
