@@ -310,7 +310,7 @@
   {
     "id": "liberalismo-social",
     "name": "Social Liberalism",
-    "category": "Left",
+    "category": "Center",
     "description": "Branch that combines individual freedoms with strong state action to guarantee welfare, education, and healthcare, defending equal opportunity and social security within the market economy.",
     "phrase": "I want a society of individual freedoms sustained by strong social security, with the state guaranteeing health and education for all."
   },
@@ -408,7 +408,7 @@
   {
     "id": "socialismo-cristao",
     "name": "Christian Socialism",
-    "category": "Radical Left",
+    "category": "Left",
     "description": "Current of Thomas Müntzer, the peasants of 1525 and priests such as Camilo Torres, which seeks the Kingdom of God on Earth through revolution, with common property and power in the hands of the poor.",
     "phrase": "I want the Kingdom of God on Earth through the revolution of the poor, with all goods in common and power in the hands of those who work."
   },
@@ -446,13 +446,6 @@
     "category": "Left",
     "description": "Current that fuses socialism and ecology, attributing the environmental crisis to capitalism and defending collective, sustainable, and democratic production that respects the limits of nature and social needs.",
     "phrase": "I want a society that overcomes capitalism with collective, sustainable production, planned democratically within the limits of nature."
-  },
-  {
-    "id": "ecologia-profunda",
-    "name": "Deep Ecology",
-    "category": "Left",
-    "description": "Current that attributes intrinsic value to all life and not only to human beings, defending a profound change of values, the reduction of human impact, and respect for the balance of the planet's ecosystems.",
-    "phrase": "I want a society that recognizes intrinsic value in all life, reducing human impact out of respect for the balance of ecosystems."
   },
   {
     "id": "anarquismo-agrario",
@@ -639,14 +632,14 @@
   {
     "id": "autoritarismo-modernizador",
     "name": "Modernizing Authoritarianism",
-    "category": "Right",
+    "category": "Third Position",
     "description": "Model inspired by Park Chung-hee's regime, combining state-led industrialization, credit for private firms, and planning with anti-communist political repression.",
     "phrase": "I want a developmental state directing credit and private industry, imposing political order in the name of national progress."
   },
   {
     "id": "desenvolvimentismo-de-estado",
     "name": "State Developmentalism",
-    "category": "Third Position",
+    "category": "Radical Left",
     "description": "Model in which the state directs industrialization and economic growth through planning, public investment, and industrial protection, seeking to overcome the nation's backwardness and external dependence.",
     "phrase": "I want a state that drives industrialization through plans and public investment, protecting industry against external dependence."
   },
@@ -666,8 +659,8 @@
   },
   {
     "id": "progressismo-de-direita",
-    "name": "Right-Wing Progressivism",
-    "category": "Right",
+    "name": "Technocratic Progressivism",
+    "category": "Center",
     "description": "Right-wing progressive branch that unites capitalism and the cult of technological progress with a socially progressive, pragmatic, and secular culture, entrusting society's direction to a technical elite rather than mass democracy.",
     "phrase": "I want a secular, progressive society driven by the cult of technological progress, guided by a technical elite above mass democracy."
   },
@@ -716,7 +709,7 @@
   {
     "id": "socialismo-bolivariano",
     "name": "Bolivarian Socialism",
-    "category": "Left",
+    "category": "Radical Left",
     "description": "Latin American project that combines popular nationalism, anti-imperialism, social redistribution, and strong presidential leadership, using the state and strategic resources to promote sovereignty and popular inclusion.",
     "phrase": "I want a sovereign homeland under strong presidential leadership, using nationalized strategic resources for redistribution and popular inclusion."
   },
@@ -744,7 +737,7 @@
   {
     "id": "socialismo-anticolonial",
     "name": "Anti-Colonial Socialism",
-    "category": "Left",
+    "category": "Radical Left",
     "description": "Socialist current born of national liberation struggles in Africa, Asia, and Latin America, defending economic sovereignty, resource nationalization, non-alignment, and solidarity among peoples of the Global South against imperialism.",
     "phrase": "I want a people freed from imperialism, with nationalized resources and solidarity among the nations of the Global South."
   },
@@ -828,7 +821,7 @@
   {
     "id": "federalismo",
     "name": "Federalism",
-    "category": "Center",
+    "category": "Right",
     "description": "Doctrine that organizes the state through a constitutional division of power between a central government and autonomous regional units, such as cantons or states, with their own competencies, independent courts, and mutual checks against excessive concentration of power.",
     "phrase": "I want power divided by constitution between a central government and autonomous states, with independent courts checking any excessive concentration."
   },
@@ -884,7 +877,7 @@
   {
     "id": "imperialismo-pluralista",
     "name": "Pluralist Imperialism",
-    "category": "Right",
+    "category": "Third Position",
     "description": "Autocratic, militarized imperial order that expands territory by conquest yet governs conquered peoples through communal autonomy, administered religious tolerance and tribute, without demanding cultural assimilation from its subjects.",
     "phrase": "I want an empire that conquers by military autocracy, but governs subject peoples with communal autonomy and administered religious tolerance."
   },
@@ -926,7 +919,7 @@
   {
     "id": "liberalismo-jacobino",
     "name": "Jacobin Liberalism",
-    "category": "Left",
+    "category": "Center",
     "description": "A current that sees the unitary, centralized state as the guarantor of individual liberty: uniform law, secularism and single citizenship dismantle the local, clerical and corporate privileges that would oppress the individual without a strong national power.",
     "phrase": "I want a unitary republic of uniform, secular laws, that dismantles local and clerical privileges in the name of the citizen."
   },
@@ -1017,7 +1010,7 @@
   {
     "id": "socratismo",
     "name": "Socratism",
-    "category": "Center",
+    "category": "Right",
     "description": "Socrates' dialectical method, examining beliefs through rational questioning and the pursuit of virtue, distrustful of mass politics and the rhetoric of demagogues, yet respectful of the city's rule of law.",
     "phrase": "I want a city that examines its beliefs through rational dialogue and seeks virtue, wary of demagogues but obedient to the polis's laws."
   },
@@ -1045,7 +1038,7 @@
   {
     "id": "social-democracia-nordica",
     "name": "Nordic Social Democracy",
-    "category": "Left",
+    "category": "Center",
     "description": "Scandinavian model combining tripartite collective bargaining among unions, employers and the state, a universalist welfare state funded by high taxes, and an open, export-driven market economy, with strong social consensus and low inequality.",
     "phrase": "I want a tripartite pact between unions, employers and the state, with universal welfare funded by high taxes and an open, exporting market."
   },
@@ -1080,7 +1073,7 @@
   {
     "id": "agrarianismo",
     "name": "Agrarianism",
-    "category": "Right",
+    "category": "Libertarian",
     "description": "Republican tradition that idealizes the small landowning farmer as the basis of civic virtue and liberty, advocating wide distribution of land, limited and decentralized government, and distrust of banks, public debt, industry and large cities.",
     "phrase": "I want a republic of small farmers who own their land, decentralized and free of banks and public debt, far from factories and cities."
   },
@@ -1178,7 +1171,7 @@
   {
     "id": "budismo-politico",
     "name": "Political Buddhism",
-    "category": "Center",
+    "category": "Left",
     "description": "Applies the Dharma to politics: Ashoka's righteous king, Schumacher's Buddhist economics, Buddhadasa's Dhammic socialism and Bhutan's Gross National Happiness. It prioritizes nonviolence, moderate consumption, community and harmony with nature.",
     "phrase": "I want a society guided by the Dharma and nonviolence, with righteous rulers, moderate consumption and a community economy in harmony with nature."
   },
@@ -1206,7 +1199,7 @@
   {
     "id": "liberalismo-keynesiano",
     "name": "Keynesian Liberalism",
-    "category": "Left",
+    "category": "Center",
     "description": "Current inspired by John Maynard Keynes that accepts markets and liberal democracy but gives the state the task of managing demand, with countercyclical public spending, full employment as a goal and a mixed economy.",
     "phrase": "I want a liberal democracy with a mixed economy, where the state spends against downturns and pursues full employment without owning industry."
   },
@@ -1234,7 +1227,7 @@
   {
     "id": "socialismo-africano",
     "name": "African Socialism",
-    "category": "Left",
+    "category": "Radical Left",
     "description": "Current of Sankara, Samora Machel, Nkrumah and Nyerere joining pan-Africanism, Black consciousness, anticolonial struggle, agrarian collectivization and self-reliance against neocolonialism and racism.",
     "phrase": "I want African peoples and the diaspora united and sovereign, with collective villages, self-reliant production and a revolutionary party against neocolonialism."
   },
@@ -1248,7 +1241,7 @@
   {
     "id": "conservadorismo-confederado",
     "name": "Confederate Conservatism",
-    "category": "Far-Right",
+    "category": "Right",
     "description": "Political tradition of the nineteenth-century American South tied to the Confederacy, defending states' rights and secession, an agrarian, patriarchal and Christian society, free trade and a military tradition. Historically, this tradition also defended slavery and racial hierarchy.",
     "phrase": "I want sovereign states free from central power, an agrarian, Christian and patriarchal society, free trade, and the tradition and honor of the South."
   },
@@ -1408,7 +1401,7 @@
   {
     "id": "feudalismo",
     "name": "Feudalism",
-    "category": "Far-Right",
+    "category": "Right",
     "description": "A medieval order based on personal bonds of vassalage between lord and vassals, with land granted as fiefs, a hereditary warrior nobility, serfs bound to the land, the Church as moral authority, and power fragmented among local lords.",
     "phrase": "I want lords and vassals bound by fealty, the Church at the center, and each in their estate: those who pray, fight, or till."
   },
@@ -1492,14 +1485,14 @@
   {
     "id": "tradicionalismo",
     "name": "Traditionalism",
-    "category": "Far-Right",
+    "category": "Right",
     "description": "A current of René Guénon and Julius Evola that sees modernity as the decay of a universal spiritual tradition, defending sacred hierarchy, castes, initiatory order and the primacy of spirit over economics and mass politics.",
     "phrase": "I want a sacred hierarchical order of castes and initiates that puts spirit above money and mass politics, against modernity."
   },
   {
     "id": "aceleracionismo-efetivo",
     "name": "Effective Accelerationism",
-    "category": "Libertarian",
+    "category": "Right",
     "description": "A movement born online in 2022 that argues for accelerating AI, energy and innovation through the market and without regulation, treating technological progress as a moral imperative and rejecting advocates of slowing down.",
     "phrase": "I want to accelerate AI, energy and innovation through the free market, with no regulation or degrowth, treating technological progress as a moral duty."
   },
@@ -1527,16 +1520,9 @@
   {
     "id": "tridemismo",
     "name": "Tridemism",
-    "category": "Center",
+    "category": "Left",
     "description": "Sun Yat-sen's republican doctrine, articulated in the Three Principles of the People: nationalism, democracy, and the people's livelihood. Its program envisioned transitional political tutelage, popular sovereignty, and social and economic reforms.",
     "phrase": "I want to free the nation, entrust political power to the people after revolutionary tutelage, and secure their livelihood through national development."
-  },
-  {
-    "id": "posmodernismo",
-    "name": "Postmodernism",
-    "category": "Left",
-    "description": "A plural critique of universalism, linear progress, and grand narratives. In a Foucauldian reading, genealogy and power/knowledge analysis show how institutions, norms, and discourses produce subjects and open possibilities for local resistance.",
-    "phrase": "I want to show how power and knowledge produce truths and subjects, challenge norms that discipline life, and make room for local resistance."
   },
   {
     "id": "socialismo-chines",
@@ -1576,14 +1562,14 @@
   {
     "id": "internacionalismo",
     "name": "Internationalism",
-    "category": "Left",
+    "category": "Center",
     "description": "Political doctrine advocating solidarity and cooperation among nations, overcoming nationalism, and strengthening global institutions for shared peace and development.",
     "phrase": "I want an open, solidary global order with multilateral cooperation, negotiated peace, and universal human rights."
   },
   {
     "id": "georgismo",
     "name": "Georgism",
-    "category": "Libertarian",
+    "category": "Center",
     "description": "Economic philosophy founded by Henry George holding that natural resources and land belong to the whole community, advocating a single land value tax (LVT) and the abolition of taxes on labor and capital.",
     "phrase": "I want to fund society through a single tax on land value, abolishing taxes on production and labor."
   },
@@ -1667,7 +1653,7 @@
   {
     "id": "desenvolvimentismo",
     "name": "Developmentalism",
-    "category": "Center",
+    "category": "Left",
     "description": "Current that seeks to overcome underdevelopment through accelerated industrialization, state planning, public infrastructure, protection of infant industry and a partnership between the state, national capital and foreign capital, as in Kubitschek's Targets Plan.",
     "phrase": "I want to industrialize the nation through plans and public works, uniting state, national and foreign capital, with infant industry protected."
   },
@@ -1702,7 +1688,7 @@
   {
     "id": "nacionalismo-gaullista",
     "name": "Gaullist Nationalism",
-    "category": "Right",
+    "category": "Center",
     "description": "Doctrine of Charles de Gaulle combining national grandeur, independence from the blocs, an independent nuclear deterrent, a strong presidency with plebiscites and state-directed planning with worker participation.",
     "phrase": "I want a great nation independent of the blocs, with a strong president, plebiscites, its own nuclear force and a state-directed economy."
   },
@@ -1751,7 +1737,7 @@
   {
     "id": "dirigismo",
     "name": "Dirigisme",
-    "category": "Center",
+    "category": "Left",
     "description": "Doctrine in which the state steers the market economy through planning, major projects, national champions and protection of industry, led by a senior technical civil service serving the national interest.",
     "phrase": "I want a state that steers the market with plans, major projects and national champions, protecting industry with a technical elite."
   },
@@ -1849,7 +1835,7 @@
   {
     "id": "castilhismo",
     "name": "Castilhism",
-    "category": "Third Position",
+    "category": "Left",
     "description": "Political current from southern Brazil, inspired by Comtean positivism, defending a very strong republican executive with a re-electable president and an assembly limited to the budget, for order and progress. Secular and developmentalist, it began with Júlio de Castilhos.",
     "phrase": "I want a secular republic under a strong, re-electable executive, with a budget-only assembly, scientific order and progress and a developmentalist state."
   },
@@ -1877,7 +1863,7 @@
   {
     "id": "anarquismo-individualista",
     "name": "Individualist Anarchism",
-    "category": "Anarchist",
+    "category": "Libertarian",
     "description": "American anarchism of Josiah Warren, Lysander Spooner and Benjamin Tucker, defending individual sovereignty, free markets without monopolies, mutual credit and currency, and property by occupancy and labor, with no state.",
     "phrase": "I want sovereign individuals with no state, a free market without monopolies, mutual credit and currency, and land belonging to whoever occupies and works it."
   },

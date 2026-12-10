@@ -312,7 +312,7 @@
     "name": "Sozialliberalismus",
     "description": "Zweig, der individuelle Freiheiten mit starkem staatlichem Handeln für Wohlfahrt, Bildung und Gesundheit verbindet und Chancengleichheit und soziale Sicherheit innerhalb der Marktwirtschaft verteidigt.",
     "phrase": "Ich will eine Gesellschaft individueller Freiheiten, gestützt auf starke soziale Sicherung, in der der Staat Gesundheit und Bildung für alle garantiert.",
-    "category": "Linke"
+    "category": "Mitte"
   },
   {
     "id": "liberalismo-conservador",
@@ -410,7 +410,7 @@
     "name": "Christlicher Sozialismus",
     "description": "Strömung von Thomas Müntzer, den Bauern von 1525 und Priestern wie Camilo Torres, die das Reich Gottes auf Erden durch Revolution anstrebt, mit Gütergemeinschaft und der Macht in den Händen der Armen.",
     "phrase": "Ich will das Reich Gottes auf Erden durch die Revolution der Armen, mit allen Gütern gemeinsam und der Macht in den Händen derer, die arbeiten.",
-    "category": "Radikale Linke"
+    "category": "Linke"
   },
   {
     "id": "social-democracia-crista",
@@ -445,13 +445,6 @@
     "name": "Ökosozialismus",
     "description": "Strömung, die Sozialismus und Ökologie verschmilzt, die Umweltkrise dem Kapitalismus zuschreibt und eine kollektive, nachhaltige und demokratische Produktion verteidigt, die die Grenzen der Natur und die sozialen Bedürfnisse achtet.",
     "phrase": "Ich will eine Gesellschaft, die den Kapitalismus mit kollektiver, nachhaltiger Produktion überwindet, demokratisch geplant innerhalb der Grenzen der Natur.",
-    "category": "Linke"
-  },
-  {
-    "id": "ecologia-profunda",
-    "name": "Tiefenökologie",
-    "description": "Strömung, die allem Leben einen Eigenwert zuschreibt, nicht nur dem Menschen, und einen tiefgreifenden Wertewandel, die Verringerung der menschlichen Auswirkungen und die Achtung des Gleichgewichts der Ökosysteme des Planeten fordert.",
-    "phrase": "Ich will eine Gesellschaft, die den Eigenwert allen Lebens anerkennt und die menschlichen Auswirkungen aus Achtung vor dem Gleichgewicht der Ökosysteme verringert.",
     "category": "Linke"
   },
   {
@@ -641,14 +634,14 @@
     "name": "Modernisierender Autoritarismus",
     "description": "Modell nach dem Regime von Park Chung-hee: staatlich geführte Industrialisierung, Kredite für Privatunternehmen und Planung, verbunden mit antikommunistischer politischer Repression.",
     "phrase": "Ich will einen Entwicklungsstaat, der Kredite und Privatindustrie lenkt und im Namen des nationalen Fortschritts politische Ordnung durchsetzt.",
-    "category": "Rechte"
+    "category": "Dritte Position"
   },
   {
     "id": "desenvolvimentismo-de-estado",
     "name": "Staatlicher Entwicklungsansatz",
     "description": "Modell, in dem der Staat Industrialisierung und Wirtschaftswachstum durch Planung, öffentliche Investitionen und Industrieschutz lenkt, um die Rückständigkeit und äußere Abhängigkeit der Nation zu überwinden.",
     "phrase": "Ich will einen Staat, der die Industrialisierung durch Pläne und öffentliche Investitionen vorantreibt und die Industrie vor äußerer Abhängigkeit schützt.",
-    "category": "Dritte Position"
+    "category": "Radikale Linke"
   },
   {
     "id": "atlantismo",
@@ -666,10 +659,10 @@
   },
   {
     "id": "progressismo-de-direita",
-    "name": "Rechter Progressivismus",
+    "name": "Technokratischer Progressivismus",
     "description": "Rechter progressiver Zweig, der Kapitalismus und den Kult des technischen Fortschritts mit einer gesellschaftlich progressiven, pragmatischen und säkularen Kultur verbindet und die Führung der Gesellschaft einer technischen Elite statt der Massendemokratie anvertraut.",
     "phrase": "Ich will eine säkulare, progressive Gesellschaft, getrieben vom Kult des technischen Fortschritts und geführt von einer technischen Elite über der Massendemokratie.",
-    "category": "Rechte"
+    "category": "Mitte"
   },
   {
     "id": "tecno-socialismo",
@@ -718,7 +711,7 @@
     "name": "Bolivarischer Sozialismus",
     "description": "Lateinamerikanisches Projekt, das Volksnationalismus, Antiimperialismus, soziale Umverteilung und starke präsidiale Führung verbindet und Staat und strategische Ressourcen nutzt, um Souveränität und Einbindung des Volkes zu fördern.",
     "phrase": "Ich will ein souveränes Vaterland unter starker präsidialer Führung, das verstaatlichte strategische Ressourcen für Umverteilung und Einbindung des Volkes nutzt.",
-    "category": "Linke"
+    "category": "Radikale Linke"
   },
   {
     "id": "nacional-desenvolvimentismo",
@@ -746,7 +739,7 @@
     "name": "Antikolonialer Sozialismus",
     "description": "Sozialistische Strömung aus den nationalen Befreiungskämpfen in Afrika, Asien und Lateinamerika, die wirtschaftliche Souveränität, Verstaatlichung von Ressourcen, Blockfreiheit und Solidarität der Völker des Globalen Südens gegen den Imperialismus verteidigt.",
     "phrase": "Ich will ein vom Imperialismus befreites Volk, mit verstaatlichten Ressourcen und Solidarität unter den Nationen des Globalen Südens.",
-    "category": "Linke"
+    "category": "Radikale Linke"
   },
   {
     "id": "tecno-comunismo",
@@ -830,7 +823,7 @@
     "name": "Föderalismus",
     "description": "Doktrin, die den Staat durch eine verfassungsmäßige Teilung der Macht zwischen einer Zentralregierung und autonomen regionalen Einheiten wie Kantonen oder Bundesstaaten organisiert, mit eigenen Zuständigkeiten, unabhängigen Gerichten und gegenseitiger Kontrolle gegen übermäßige Machtkonzentration.",
     "phrase": "Ich will eine verfassungsmäßig zwischen Zentralregierung und autonomen Staaten geteilte Macht, mit unabhängigen Gerichten gegen jede übermäßige Konzentration.",
-    "category": "Mitte"
+    "category": "Rechte"
   },
   {
     "id": "aceleracionismo-de-esquerda",
@@ -886,7 +879,7 @@
     "name": "Pluralistischer Imperialismus",
     "description": "Autokratische, militarisierte imperiale Ordnung, die ihr Gebiet durch Eroberung ausdehnt, die eroberten Völker aber über Gemeindeautonomie, verwaltete religiöse Toleranz und Tribut regiert, ohne von ihren Untertanen kulturelle Assimilation zu verlangen.",
     "phrase": "Ich will ein Reich, das durch militärische Autokratie erobert, die unterworfenen Völker aber mit Gemeindeautonomie und verwalteter religiöser Toleranz regiert.",
-    "category": "Rechte"
+    "category": "Dritte Position"
   },
   {
     "id": "imperialismo-federalista",
@@ -928,7 +921,7 @@
     "name": "Jakobinischer Liberalismus",
     "description": "Strömung, die im zentralistischen Einheitsstaat den Garanten individueller Freiheit sieht: einheitliches Recht, Säkularismus und eine einzige Staatsbürgerschaft beseitigen lokale, klerikale und korporative Privilegien, die das Individuum ohne starke nationale Macht unterdrücken würden.",
     "phrase": "Ich will eine zentralistische Republik einheitlicher, säkularer Gesetze, die im Namen des Bürgers lokale und klerikale Privilegien beseitigt.",
-    "category": "Linke"
+    "category": "Mitte"
   },
   {
     "id": "militarismo-libertario",
@@ -1019,7 +1012,7 @@
     "name": "Sokratismus",
     "description": "Dialektische Methode des Sokrates: Überzeugungen durch vernünftiges Fragen prüfen und nach Tugend streben, misstrauisch gegenüber Massenpolitik und der Rhetorik von Demagogen, aber respektvoll gegenüber dem Rechtsstaat der Stadt.",
     "phrase": "Ich will eine Stadt, die ihre Überzeugungen im vernünftigen Dialog prüft und Tugend sucht, wachsam gegenüber Demagogen, aber gehorsam den Gesetzen der Polis.",
-    "category": "Mitte"
+    "category": "Rechte"
   },
   {
     "id": "socialismo-marxista",
@@ -1047,7 +1040,7 @@
     "name": "Nordische Sozialdemokratie",
     "description": "Skandinavisches Modell mit dreiseitigen Tarifverhandlungen zwischen Gewerkschaften, Arbeitgebern und Staat, einem universalistischen, durch hohe Steuern finanzierten Sozialstaat und einer offenen, exportorientierten Marktwirtschaft, mit starkem gesellschaftlichem Konsens und geringer Ungleichheit.",
     "phrase": "Ich will einen dreiseitigen Pakt zwischen Gewerkschaften, Arbeitgebern und Staat, mit universellem Sozialstaat, durch hohe Steuern finanziert, und einem offenen, exportierenden Markt.",
-    "category": "Linke"
+    "category": "Mitte"
   },
   {
     "id": "comunismo",
@@ -1082,7 +1075,7 @@
     "name": "Agrarismus",
     "description": "Republikanische Tradition, die den kleinen grundbesitzenden Bauern als Grundlage von Bürgertugend und Freiheit idealisiert und eine breite Landverteilung, eine begrenzte, dezentrale Regierung und Misstrauen gegenüber Banken, Staatsschulden, Industrie und Großstädten fordert.",
     "phrase": "Ich will eine Republik kleiner Bauern mit eigenem Land, dezentral und frei von Banken und Staatsschulden, fern von Fabriken und Städten.",
-    "category": "Rechte"
+    "category": "Libertär"
   },
   {
     "id": "socialismo-utopico",
@@ -1180,7 +1173,7 @@
     "name": "Politischer Buddhismus",
     "description": "Wendet das Dharma auf die Politik an: Ashokas gerechten König, Schumachers buddhistische Ökonomie, Buddhadasas dhammischen Sozialismus und Bhutans Bruttonationalglück. Vorrang haben Gewaltlosigkeit, maßvoller Konsum, Gemeinschaft und Harmonie mit der Natur.",
     "phrase": "Ich will eine Gesellschaft, die vom Dharma und von Gewaltlosigkeit geleitet wird, mit gerechten Herrschern, maßvollem Konsum und einer Gemeinschaftswirtschaft im Einklang mit der Natur.",
-    "category": "Mitte"
+    "category": "Linke"
   },
   {
     "id": "anarquismo-egoista",
@@ -1208,7 +1201,7 @@
     "name": "Keynesianischer Liberalismus",
     "description": "Von John Maynard Keynes inspirierte Strömung, die Märkte und liberale Demokratie akzeptiert, dem Staat aber die Steuerung der Nachfrage überträgt: antizyklische Staatsausgaben, Vollbeschäftigung als Ziel und eine gemischte Wirtschaft.",
     "phrase": "Ich will eine liberale Demokratie mit gemischter Wirtschaft, in der der Staat gegen Abschwünge Geld ausgibt und Vollbeschäftigung anstrebt, ohne Industrie zu besitzen.",
-    "category": "Linke"
+    "category": "Mitte"
   },
   {
     "id": "social-democracia-brasileira",
@@ -1236,7 +1229,7 @@
     "name": "Afrikanischer Sozialismus",
     "description": "Strömung von Sankara, Samora Machel, Nkrumah und Nyerere, die Panafrikanismus, Black Consciousness, antikolonialen Kampf, agrarische Kollektivierung und Selbstversorgung gegen Neokolonialismus und Rassismus verbindet.",
     "phrase": "Ich will vereinte, souveräne afrikanische Völker und Diaspora, mit kollektiven Dörfern, selbstversorgender Produktion und einer revolutionären Partei gegen den Neokolonialismus.",
-    "category": "Linke"
+    "category": "Radikale Linke"
   },
   {
     "id": "anarquismo-kropotkiniano",
@@ -1250,7 +1243,7 @@
     "name": "Konföderierten-Konservatismus",
     "description": "Tradition der US-Südstaaten des 19. Jahrhunderts, verbunden mit der Konföderation: Rechte der Einzelstaaten und Sezession, agrarische, patriarchale, christliche Gesellschaft, Freihandel, Militärtradition. Historisch verteidigte sie auch Sklaverei und Rassenhierarchie.",
     "phrase": "Ich will souveräne Staaten, frei von zentraler Macht, eine agrarische, christliche und patriarchale Gesellschaft, Freihandel sowie Tradition und Ehre des Südens.",
-    "category": "Extreme Rechte"
+    "category": "Rechte"
   },
   {
     "id": "socialismo-agrario",
@@ -1404,7 +1397,7 @@
     "name": "Feudalismus",
     "description": "Mittelalterliche Ordnung auf der Grundlage persönlicher Lehnsbindungen zwischen Herrn und Vasallen, mit Land als Lehen, erblichem Kriegeradel, an die Scholle gebundenen Leibeigenen, der Kirche als moralischer Autorität und in lokale Herrschaften zersplitterter Macht.",
     "phrase": "Ich will Herren und Vasallen, durch Treue verbunden, die Kirche im Zentrum und jeden in seinem Stand: wer betet, wer kämpft oder wer pflügt.",
-    "category": "Extreme Rechte"
+    "category": "Rechte"
   },
   {
     "id": "tradicionalismo-carlista",
@@ -1488,14 +1481,14 @@
     "name": "Traditionalismus",
     "description": "Strömung von René Guénon und Julius Evola, die in der Moderne den Verfall einer universalen geistigen Tradition sieht und heilige Hierarchie, Kasten, initiatische Ordnung und den Vorrang des Geistes vor Wirtschaft und Massenpolitik verteidigt.",
     "phrase": "Ich will eine heilige hierarchische Ordnung aus Kasten und Eingeweihten, die den Geist über Geld und Massenpolitik stellt, gegen die Moderne.",
-    "category": "Extreme Rechte"
+    "category": "Rechte"
   },
   {
     "id": "aceleracionismo-efetivo",
     "name": "Effektiver Akzelerationismus",
     "description": "Online 2022 entstandene Bewegung, die KI, Energie und Innovation über den Markt und ohne Regulierung beschleunigen will, technischen Fortschritt als moralische Pflicht versteht und Befürworter des Bremsens ablehnt.",
     "phrase": "Ich will KI, Energie und Innovation durch den freien Markt beschleunigen, ohne Regulierung und ohne Postwachstum, und technischen Fortschritt als moralische Pflicht verstehen.",
-    "category": "Libertär"
+    "category": "Rechte"
   },
   {
     "id": "democracia-direta",
@@ -1523,13 +1516,6 @@
     "name": "Tridemismus",
     "description": "Republikanische Doktrin von Sun Yat-sen, formuliert in den Drei Volksprinzipien: Nationalismus, Demokratie und Volkswohlfahrt. Ihr Programm sah eine politische Übergangsvormundschaft, Volkssouveränität sowie soziale und wirtschaftliche Reformen vor.",
     "phrase": "Ich will die Nation befreien, die politische Macht nach revolutionärer Vormundschaft dem Volk anvertrauen und seine Wohlfahrt durch nationale Entwicklung sichern.",
-    "category": "Mitte"
-  },
-  {
-    "id": "posmodernismo",
-    "name": "Postmodernismus",
-    "description": "Vielstimmige Kritik an Universalismus, linearem Fortschritt und großen Erzählungen. In foucaultscher Lesart zeigen Genealogie und Macht-Wissen-Analyse, wie Institutionen, Normen und Diskurse Subjekte hervorbringen und Raum für lokalen Widerstand öffnen.",
-    "phrase": "Ich will zeigen, wie Macht und Wissen Wahrheiten und Subjekte hervorbringen, Normen hinterfragen, die das Leben disziplinieren, und Raum für lokalen Widerstand schaffen.",
     "category": "Linke"
   },
   {
@@ -1572,14 +1558,14 @@
     "name": "Internationalismus",
     "description": "Politische Doktrin für Solidarität und Zusammenarbeit zwischen den Nationen, die Überwindung des Nationalismus und die Stärkung globaler Institutionen für gemeinsamen Frieden und Entwicklung.",
     "phrase": "Ich will eine offene, solidarische Weltordnung mit multilateraler Zusammenarbeit, ausgehandeltem Frieden und universellen Menschenrechten.",
-    "category": "Linke"
+    "category": "Mitte"
   },
   {
     "id": "georgismo",
     "name": "Georgismus",
     "description": "Von Henry George begründete Wirtschaftsphilosophie, nach der natürliche Ressourcen und Boden der ganzen Gemeinschaft gehören. Sie fordert eine einzige Bodenwertsteuer und die Abschaffung der Steuern auf Arbeit und Kapital.",
     "phrase": "Ich will die Gesellschaft durch eine einzige Steuer auf den Bodenwert finanzieren und Steuern auf Produktion und Arbeit abschaffen.",
-    "category": "Libertär"
+    "category": "Mitte"
   },
   {
     "id": "distributismo-georgista",
@@ -1663,7 +1649,7 @@
     "name": "Developmentalismus",
     "description": "Strömung, die Unterentwicklung durch beschleunigte Industrialisierung, staatliche Planung, öffentliche Infrastruktur, Schutz junger Industrien und eine Partnerschaft von Staat, nationalem und ausländischem Kapital überwinden will, wie in Kubitscheks Zielplan.",
     "phrase": "Ich will die Nation durch Pläne und öffentliche Bauten industrialisieren, Staat, nationales und ausländisches Kapital vereinen und junge Industrien schützen.",
-    "category": "Mitte"
+    "category": "Linke"
   },
   {
     "id": "social-democracia-conservadora",
@@ -1698,7 +1684,7 @@
     "name": "Gaullistischer Nationalismus",
     "description": "Doktrin Charles de Gaulles, die nationale Größe, Unabhängigkeit von den Blöcken, eine eigene nukleare Abschreckung, eine starke Präsidentschaft mit Plebisziten und staatliche Lenkung der Wirtschaft mit Arbeiterbeteiligung verbindet.",
     "phrase": "Ich will eine große, von den Blöcken unabhängige Nation mit starkem Präsidenten, Plebisziten, eigener Atomstreitmacht und einer vom Staat gelenkten Wirtschaft.",
-    "category": "Rechte"
+    "category": "Mitte"
   },
   {
     "id": "legionarismo",
@@ -1747,7 +1733,7 @@
     "name": "Dirigismus",
     "description": "Doktrin, in der der Staat die Marktwirtschaft durch Planung, Großprojekte, nationale Champions und Industrieschutz lenkt, geführt von einer hohen technischen Verwaltung im Dienst des nationalen Interesses.",
     "phrase": "Ich will einen Staat, der den Markt mit Plänen, Großprojekten und nationalen Champions lenkt und die Industrie mit einer technischen Elite schützt.",
-    "category": "Mitte"
+    "category": "Linke"
   },
   {
     "id": "neofascismo",
@@ -1845,7 +1831,7 @@
     "name": "Castilhismus",
     "description": "Politische Strömung aus Südbrasilien, vom Positivismus Comtes inspiriert, die eine sehr starke republikanische Exekutive mit wiederwählbarem Präsidenten und einer auf den Haushalt beschränkten Versammlung fordert, für Ordnung und Fortschritt. Säkular und entwicklungsorientiert, entstand sie mit Júlio de Castilhos.",
     "phrase": "Ich will eine säkulare Republik unter einer starken, wiederwählbaren Exekutive, mit einer reinen Haushaltsversammlung, wissenschaftlicher Ordnung und Fortschritt und einem Entwicklungsstaat.",
-    "category": "Dritte Position"
+    "category": "Linke"
   },
   {
     "id": "nacionalismo-metaxista",
@@ -1873,7 +1859,7 @@
     "name": "Individualistischer Anarchismus",
     "description": "Amerikanischer Anarchismus von Josiah Warren, Lysander Spooner und Benjamin Tucker, der individuelle Souveränität, freie Märkte ohne Monopole, gegenseitigen Kredit und Geld sowie Eigentum durch Besitz und Arbeit ohne Staat verteidigt.",
     "phrase": "Ich will souveräne Individuen ohne Staat, einen freien Markt ohne Monopole, gegenseitigen Kredit und Geld und Land für den, der es besitzt und bearbeitet.",
-    "category": "Anarchistisch"
+    "category": "Libertär"
   },
   {
     "id": "nazismo-esoterico",

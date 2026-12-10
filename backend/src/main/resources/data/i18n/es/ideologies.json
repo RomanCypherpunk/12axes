@@ -312,7 +312,7 @@
     "name": "Liberalismo social",
     "description": "Rama que combina las libertades individuales con una fuerte acción del Estado para garantizar bienestar, educación y salud, y defiende la igualdad de oportunidades y la seguridad social dentro de la economía de mercado.",
     "phrase": "Quiero una sociedad de libertades individuales sostenidas por una fuerte seguridad social, con un Estado que garantice salud y educación para todos.",
-    "category": "Izquierda"
+    "category": "Centro"
   },
   {
     "id": "liberalismo-conservador",
@@ -410,7 +410,7 @@
     "name": "Socialismo cristiano",
     "description": "Corriente de Thomas Müntzer, los campesinos de 1525 y sacerdotes como Camilo Torres, que busca el Reino de Dios en la Tierra mediante la revolución, con propiedad común y el poder en manos de los pobres.",
     "phrase": "Quiero el Reino de Dios en la Tierra mediante la revolución de los pobres, con todos los bienes en común y el poder en manos de quienes trabajan.",
-    "category": "Izquierda radical"
+    "category": "Izquierda"
   },
   {
     "id": "social-democracia-crista",
@@ -445,13 +445,6 @@
     "name": "Ecosocialismo",
     "description": "Corriente que fusiona socialismo y ecología, atribuye la crisis ambiental al capitalismo y defiende una producción colectiva, sostenible y democrática que respete los límites de la naturaleza y las necesidades sociales.",
     "phrase": "Quiero una sociedad que supere el capitalismo con una producción colectiva y sostenible, planificada democráticamente dentro de los límites de la naturaleza.",
-    "category": "Izquierda"
-  },
-  {
-    "id": "ecologia-profunda",
-    "name": "Ecología profunda",
-    "description": "Corriente que atribuye valor intrínseco a toda la vida y no solo a los seres humanos, y defiende un cambio profundo de valores, la reducción del impacto humano y el respeto al equilibrio de los ecosistemas del planeta.",
-    "phrase": "Quiero una sociedad que reconozca valor intrínseco en toda la vida y reduzca el impacto humano por respeto al equilibrio de los ecosistemas.",
     "category": "Izquierda"
   },
   {
@@ -641,14 +634,14 @@
     "name": "Autoritarismo modernizador",
     "description": "Modelo inspirado en el régimen de Park Chung-hee, que combina industrialización dirigida por el Estado, crédito a empresas privadas y planificación con represión política anticomunista.",
     "phrase": "Quiero un Estado desarrollista que dirija el crédito y la industria privada, e imponga el orden político en nombre del progreso nacional.",
-    "category": "Derecha"
+    "category": "Tercera posición"
   },
   {
     "id": "desenvolvimentismo-de-estado",
     "name": "Desarrollismo estatal",
     "description": "Modelo en el que el Estado dirige la industrialización y el crecimiento económico mediante planes, inversión pública y protección industrial, para superar el atraso de la nación y la dependencia externa.",
     "phrase": "Quiero un Estado que impulse la industrialización con planes e inversión pública, protegiendo la industria frente a la dependencia externa.",
-    "category": "Tercera posición"
+    "category": "Izquierda radical"
   },
   {
     "id": "atlantismo",
@@ -666,10 +659,10 @@
   },
   {
     "id": "progressismo-de-direita",
-    "name": "Progresismo de derecha",
+    "name": "Progresismo tecnocrático",
     "description": "Rama progresista de derecha que une el capitalismo y el culto al progreso tecnológico con una cultura socialmente progresista, pragmática y laica, y confía la dirección de la sociedad a una élite técnica antes que a la democracia de masas.",
     "phrase": "Quiero una sociedad laica y progresista, impulsada por el culto al progreso tecnológico y guiada por una élite técnica por encima de la democracia de masas.",
-    "category": "Derecha"
+    "category": "Centro"
   },
   {
     "id": "tecno-socialismo",
@@ -718,7 +711,7 @@
     "name": "Socialismo bolivariano",
     "description": "Proyecto latinoamericano que combina nacionalismo popular, antiimperialismo, redistribución social y un fuerte liderazgo presidencial, y usa el Estado y los recursos estratégicos para promover la soberanía y la inclusión popular.",
     "phrase": "Quiero una patria soberana bajo un fuerte liderazgo presidencial, que use recursos estratégicos nacionalizados para la redistribución y la inclusión popular.",
-    "category": "Izquierda"
+    "category": "Izquierda radical"
   },
   {
     "id": "nacional-desenvolvimentismo",
@@ -746,7 +739,7 @@
     "name": "Socialismo anticolonial",
     "description": "Corriente socialista nacida de las luchas de liberación nacional en África, Asia y América Latina, que defiende la soberanía económica, la nacionalización de recursos, el no alineamiento y la solidaridad entre los pueblos del Sur Global contra el imperialismo.",
     "phrase": "Quiero un pueblo libre del imperialismo, con recursos nacionalizados y solidaridad entre las naciones del Sur Global.",
-    "category": "Izquierda"
+    "category": "Izquierda radical"
   },
   {
     "id": "tecno-comunismo",
@@ -830,7 +823,7 @@
     "name": "Federalismo",
     "description": "Doctrina que organiza el Estado con una división constitucional del poder entre un gobierno central y unidades regionales autónomas (cantones, estados) con competencias propias, tribunales independientes y controles mutuos contra la concentración excesiva del poder.",
     "phrase": "Quiero el poder dividido por la constitución entre un gobierno central y estados autónomos, con tribunales independientes que frenen cualquier concentración excesiva.",
-    "category": "Centro"
+    "category": "Derecha"
   },
   {
     "id": "aceleracionismo-de-esquerda",
@@ -886,7 +879,7 @@
     "name": "Imperialismo pluralista",
     "description": "Orden imperial autocrático y militarizado que expande su territorio por conquista, pero gobierna a los pueblos conquistados mediante autonomía comunal, tolerancia religiosa administrada y tributo, sin exigir asimilación cultural a sus súbditos.",
     "phrase": "Quiero un imperio que conquiste mediante una autocracia militar, pero que gobierne a los pueblos sometidos con autonomía comunal y tolerancia religiosa administrada.",
-    "category": "Derecha"
+    "category": "Tercera posición"
   },
   {
     "id": "imperialismo-federalista",
@@ -928,7 +921,7 @@
     "name": "Liberalismo jacobino",
     "description": "Corriente que ve el Estado unitario y centralizado como garante de la libertad individual: la ley uniforme, el laicismo y la ciudadanía única desmantelan los privilegios locales, clericales y corporativos que oprimirían al individuo sin un poder nacional fuerte.",
     "phrase": "Quiero una república unitaria de leyes uniformes y laicas, que desmantele los privilegios locales y clericales en nombre del ciudadano.",
-    "category": "Izquierda"
+    "category": "Centro"
   },
   {
     "id": "militarismo-libertario",
@@ -1019,7 +1012,7 @@
     "name": "Socratismo",
     "description": "Método dialéctico de Sócrates, que examina las creencias mediante el cuestionamiento racional y la búsqueda de la virtud, desconfía de la política de masas y de la retórica de los demagogos, pero respeta el Estado de derecho de la ciudad.",
     "phrase": "Quiero una ciudad que examine sus creencias mediante el diálogo racional y busque la virtud, recelosa de los demagogos pero obediente a las leyes de la polis.",
-    "category": "Centro"
+    "category": "Derecha"
   },
   {
     "id": "socialismo-marxista",
@@ -1047,7 +1040,7 @@
     "name": "Socialdemocracia nórdica",
     "description": "Modelo escandinavo que combina la negociación colectiva tripartita entre sindicatos, empleadores y Estado, un Estado de bienestar universalista financiado con impuestos altos y una economía de mercado abierta y exportadora, con fuerte consenso social y baja desigualdad.",
     "phrase": "Quiero un pacto tripartito entre sindicatos, empleadores y Estado, con bienestar universal financiado con impuestos altos y un mercado abierto y exportador.",
-    "category": "Izquierda"
+    "category": "Centro"
   },
   {
     "id": "comunismo",
@@ -1082,7 +1075,7 @@
     "name": "Agrarismo",
     "description": "Tradición republicana que idealiza al pequeño propietario rural como base de la virtud cívica y la libertad, y defiende la amplia distribución de la tierra, un gobierno limitado y descentralizado y la desconfianza hacia bancos, deuda pública, industria y grandes ciudades.",
     "phrase": "Quiero una república de pequeños agricultores dueños de su tierra, descentralizada y libre de bancos y deuda pública, lejos de fábricas y ciudades.",
-    "category": "Derecha"
+    "category": "Libertario"
   },
   {
     "id": "socialismo-utopico",
@@ -1180,7 +1173,7 @@
     "name": "Budismo político",
     "description": "Aplica el Dharma a la política: el rey justo de Ashoka, la economía budista de Schumacher, el socialismo dhámmico de Buddhadasa y la Felicidad Nacional Bruta de Bután. Prioriza la no violencia, el consumo moderado, la comunidad y la armonía con la naturaleza.",
     "phrase": "Quiero una sociedad guiada por el Dharma y la no violencia, con gobernantes justos, consumo moderado y una economía comunitaria en armonía con la naturaleza.",
-    "category": "Centro"
+    "category": "Izquierda"
   },
   {
     "id": "anarquismo-egoista",
@@ -1208,7 +1201,7 @@
     "name": "Liberalismo keynesiano",
     "description": "Corriente inspirada en John Maynard Keynes que acepta los mercados y la democracia liberal, pero encarga al Estado gestionar la demanda, con gasto público anticíclico, pleno empleo como meta y economía mixta.",
     "phrase": "Quiero una democracia liberal con economía mixta, donde el Estado gaste contra las recesiones y busque el pleno empleo sin ser dueño de la industria.",
-    "category": "Izquierda"
+    "category": "Centro"
   },
   {
     "id": "social-democracia-brasileira",
@@ -1236,7 +1229,7 @@
     "name": "Socialismo africano",
     "description": "Corriente de Sankara, Samora Machel, Nkrumah y Nyerere que une panafricanismo, conciencia negra, lucha anticolonial, colectivización agraria y autosuficiencia contra el neocolonialismo y el racismo.",
     "phrase": "Quiero pueblos africanos y diáspora unidos y soberanos, con aldeas colectivas, producción autosuficiente y un partido revolucionario contra el neocolonialismo.",
-    "category": "Izquierda"
+    "category": "Izquierda radical"
   },
   {
     "id": "anarquismo-kropotkiniano",
@@ -1250,7 +1243,7 @@
     "name": "Conservadurismo confederado",
     "description": "Tradición política del Sur de Estados Unidos del siglo XIX ligada a la Confederación: defiende los derechos de los estados y la secesión, una sociedad agraria, patriarcal y cristiana, el libre comercio y una tradición militar. Históricamente, también defendió la esclavitud y la jerarquía racial.",
     "phrase": "Quiero estados soberanos libres del poder central, una sociedad agraria, cristiana y patriarcal, libre comercio, y la tradición y el honor del Sur.",
-    "category": "Extrema derecha"
+    "category": "Derecha"
   },
   {
     "id": "socialismo-agrario",
@@ -1404,7 +1397,7 @@
     "name": "Feudalismo",
     "description": "Orden medieval basado en vínculos personales de vasallaje entre señor y vasallos, con tierras concedidas como feudos, una nobleza guerrera hereditaria, siervos atados a la tierra, la Iglesia como autoridad moral y el poder fragmentado entre señores locales.",
     "phrase": "Quiero señores y vasallos unidos por la fidelidad, la Iglesia en el centro y cada cual en su estamento: quienes rezan, luchan o labran.",
-    "category": "Extrema derecha"
+    "category": "Derecha"
   },
   {
     "id": "tradicionalismo-carlista",
@@ -1488,14 +1481,14 @@
     "name": "Tradicionalismo",
     "description": "Corriente de René Guénon y Julius Evola que ve la modernidad como la decadencia de una tradición espiritual universal, y defiende la jerarquía sagrada, las castas, el orden iniciático y la primacía del espíritu sobre la economía y la política de masas.",
     "phrase": "Quiero un orden sagrado y jerárquico de castas e iniciados que ponga el espíritu por encima del dinero y la política de masas, contra la modernidad.",
-    "category": "Extrema derecha"
+    "category": "Derecha"
   },
   {
     "id": "aceleracionismo-efetivo",
     "name": "Aceleracionismo efectivo",
     "description": "Movimiento nacido en internet en 2022 que defiende acelerar la IA, la energía y la innovación mediante el mercado y sin regulación, trata el progreso tecnológico como un imperativo moral y rechaza a quienes abogan por frenar.",
     "phrase": "Quiero acelerar la IA, la energía y la innovación mediante el libre mercado, sin regulación ni decrecimiento, y tratar el progreso tecnológico como un deber moral.",
-    "category": "Libertario"
+    "category": "Derecha"
   },
   {
     "id": "democracia-direta",
@@ -1523,13 +1516,6 @@
     "name": "Tridemismo",
     "description": "Doctrina republicana de Sun Yat-sen, articulada en los Tres Principios del Pueblo: nacionalismo, democracia y bienestar del pueblo. Su programa preveía una tutela política transitoria, soberanía popular y reformas sociales y económicas.",
     "phrase": "Quiero liberar a la nación, confiar el poder político al pueblo tras una tutela revolucionaria y asegurar su sustento mediante el desarrollo nacional.",
-    "category": "Centro"
-  },
-  {
-    "id": "posmodernismo",
-    "name": "Posmodernismo",
-    "description": "Crítica plural del universalismo, del progreso lineal y de los grandes relatos. En una lectura foucaultiana, la genealogía y el análisis de poder/saber muestran cómo instituciones, normas y discursos producen sujetos y abren posibilidades de resistencia local.",
-    "phrase": "Quiero mostrar cómo el poder y el saber producen verdades y sujetos, cuestionar las normas que disciplinan la vida y abrir espacio a la resistencia local.",
     "category": "Izquierda"
   },
   {
@@ -1572,14 +1558,14 @@
     "name": "Internacionalismo",
     "description": "Doctrina política que defiende la solidaridad y la cooperación entre naciones, la superación del nacionalismo y el fortalecimiento de instituciones globales para una paz y un desarrollo compartidos.",
     "phrase": "Quiero un orden global abierto y solidario, con cooperación multilateral, paz negociada y derechos humanos universales.",
-    "category": "Izquierda"
+    "category": "Centro"
   },
   {
     "id": "georgismo",
     "name": "Georgismo",
     "description": "Filosofía económica fundada por Henry George según la cual los recursos naturales y la tierra pertenecen a toda la comunidad; defiende un impuesto único sobre el valor del suelo (LVT) y la abolición de los impuestos al trabajo y al capital.",
     "phrase": "Quiero financiar la sociedad con un impuesto único sobre el valor del suelo, abolir los impuestos a la producción y al trabajo.",
-    "category": "Libertario"
+    "category": "Centro"
   },
   {
     "id": "distributismo-georgista",
@@ -1663,7 +1649,7 @@
     "name": "Desarrollismo",
     "description": "Corriente que busca superar el subdesarrollo mediante industrialización acelerada, planificación estatal, infraestructura pública, protección de la industria naciente y una alianza entre Estado, capital nacional y capital extranjero, como en el Plan de Metas de Kubitschek.",
     "phrase": "Quiero industrializar la nación con planes y obras públicas, uniendo Estado y capital nacional y extranjero, con la industria naciente protegida.",
-    "category": "Centro"
+    "category": "Izquierda"
   },
   {
     "id": "social-democracia-conservadora",
@@ -1698,7 +1684,7 @@
     "name": "Nacionalismo gaullista",
     "description": "Doctrina de Charles de Gaulle que une grandeza nacional, independencia frente a los bloques, disuasión nuclear propia, presidencialismo fuerte con plebiscitos y dirigismo económico con participación de los trabajadores.",
     "phrase": "Quiero una nación grande e independiente de los bloques, con presidente fuerte, plebiscitos, fuerza nuclear propia y una economía dirigida por el Estado.",
-    "category": "Derecha"
+    "category": "Centro"
   },
   {
     "id": "legionarismo",
@@ -1747,7 +1733,7 @@
     "name": "Dirigismo",
     "description": "Doctrina en la que el Estado dirige la economía de mercado mediante planificación, grandes proyectos, campeones nacionales y protección de la industria, bajo una alta burocracia técnica al servicio del interés nacional.",
     "phrase": "Quiero un Estado que oriente el mercado con planes, grandes proyectos y campeones nacionales, protegiendo la industria con una élite técnica.",
-    "category": "Centro"
+    "category": "Izquierda"
   },
   {
     "id": "neofascismo",
@@ -1845,7 +1831,7 @@
     "name": "Castilhismo",
     "description": "Corriente política del sur de Brasil, inspirada en el positivismo comtiano, que defiende un Ejecutivo republicano muy fuerte, con presidente reelegible y una asamblea limitada al presupuesto, por el orden y el progreso. Laica y desarrollista, nació con Júlio de Castilhos.",
     "phrase": "Quiero una república laica bajo un Ejecutivo fuerte y reelegible, con una asamblea solo presupuestaria, orden y progreso científicos y un Estado desarrollista.",
-    "category": "Tercera posición"
+    "category": "Izquierda"
   },
   {
     "id": "nacionalismo-metaxista",
@@ -1873,7 +1859,7 @@
     "name": "Anarquismo individualista",
     "description": "Anarquismo estadounidense de Josiah Warren, Lysander Spooner y Benjamin Tucker, que defiende la soberanía individual, el mercado libre sin monopolios, el crédito y la moneda mutuos, y la propiedad por ocupación y trabajo, sin Estado.",
     "phrase": "Quiero individuos soberanos sin Estado, con mercado libre sin monopolios, crédito y moneda mutuos y la tierra para quien la ocupa y la trabaja.",
-    "category": "Anarquista"
+    "category": "Libertario"
   },
   {
     "id": "nazismo-esoterico",
