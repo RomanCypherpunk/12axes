@@ -8,6 +8,7 @@
     "predev": "npm run compass",
     "dev": "vite",
     "build": "npm run compass && tsc --noEmit && vite build && node --experimental-strip-types scripts/generate-pages.mjs",
+    "build:vercel": "npm run compass && vite build && node --experimental-strip-types scripts/generate-pages.mjs",
     "generate:pages": "node --experimental-strip-types scripts/generate-pages.mjs",
     "optimize:images": "node scripts/optimize-images.mjs",
     "square:logo": "node scripts/square-logo.mjs",

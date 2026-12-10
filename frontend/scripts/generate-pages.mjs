@@ -601,6 +601,8 @@ async function renderLocale(locale, WIKI_ASSETS) {
 }
 
 /** Um idioma numa thread própria (este mesmo arquivo, que lá só renderiza o idioma pedido). */
+const MAX_WORKERS = 4;
+
 function renderInWorker(locale, assets) {
   return new Promise((done, fail) => {
     const worker = new Worker(new URL(import.meta.url), { argv: process.argv.slice(2), workerData: { locale, assets } });
@@ -621,7 +623,9 @@ async function renderAll(assets) {
       results[i] = await renderInWorker(LOCALES[i], assets);
     }
   };
-  await Promise.all(Array.from({ length: Math.min(availableParallelism(), LOCALES.length) }, drain));
+  // No máximo 4 idiomas ao mesmo tempo: cada thread carrega os catálogos inteiros, e na Vercel (8 GB) mais que isso arrisca falta de memória.
+  const threads = Math.min(availableParallelism(), MAX_WORKERS, LOCALES.length);
+  await Promise.all(Array.from({ length: threads }, drain));
   return results.flat();
 }
 
