@@ -7861,6 +7861,22 @@
     "zbor": {
       "name": "5ce8e3595d26",
       "description": "683d44fcfd43"
+    },
+    "outra-russia-limonov": {
+      "name": "3e64f6795761",
+      "description": "14b60d961880"
+    },
+    "partido-libertario-russia": {
+      "name": "3347dd6aadb8",
+      "description": "9f0dd315492d"
+    },
+    "plataforma-civica-russia": {
+      "name": "7bbe74b7e36c",
+      "description": "5a8b1c78f959"
+    },
+    "uniao-das-forcas-de-direita": {
+      "name": "9a7a1b897a87",
+      "description": "cc1d7fc26665"
     }
   },
   "personalities": {
@@ -12573,6 +12589,90 @@
       "role": "2e972e4608bc",
       "lifespan": "343489b963dc",
       "description": "2721da813722"
+    },
+    "pavel-durov": {
+      "name": "7da3a7bbdbbb",
+      "role": "2aac19db2bff",
+      "description": "7e113942eea2"
+    },
+    "bongbong-marcos": {
+      "name": "653f1ba532ab",
+      "role": "169f60e07626",
+      "description": "6b22661c8bfd"
+    },
+    "rodrigo-duterte": {
+      "name": "686f87cc73e5",
+      "role": "dc5d36bb8175",
+      "description": "a75c14fc260a"
+    },
+    "david-lisnard": {
+      "name": "55ea71621161",
+      "role": "c44952cee47d",
+      "description": "062d13732b50"
+    },
+    "francois-hollande": {
+      "name": "14e4e4199e0a",
+      "role": "7e699827152b",
+      "description": "a9fe86557f5e"
+    },
+    "francois-fillon": {
+      "name": "972c9e471f64",
+      "role": "68fdcd65ed23",
+      "description": "677d200a7a3a"
+    },
+    "bruno-retailleau": {
+      "name": "564a5bc4979d",
+      "role": "f63c238a7f14",
+      "description": "5f0f006bb607"
+    },
+    "jean-jaures": {
+      "name": "30ce8669b7a9",
+      "role": "12efdbd6f021",
+      "description": "464c8a626ee6"
+    },
+    "leon-blum": {
+      "name": "6b2991677064",
+      "role": "b2a3f994831e",
+      "description": "2c29be9e4f75"
+    },
+    "charles-maurras": {
+      "name": "cf06696b2bd5",
+      "role": "195592252949",
+      "description": "1a3f016a2156"
+    },
+    "georges-pompidou": {
+      "name": "2674f60613bb",
+      "role": "94db19f7770c",
+      "description": "9469eed7f2ab"
+    },
+    "giscard-d-estaing": {
+      "name": "3d7cf4319760",
+      "role": "97ea095c2bcc",
+      "description": "47141a438d87"
+    },
+    "raphael-glucksmann": {
+      "name": "537f47ac9656",
+      "role": "80d7e2afc1e7",
+      "lifespan": "e70ff1848359",
+      "description": "611daec41dd6"
+    },
+    "gabriel-attal": {
+      "name": "f959f08afc3e",
+      "role": "69b0083b1a92",
+      "lifespan": "117f92405fc6",
+      "description": "ae6bfe71aea4"
+    },
+    "gerald-darmanin": {
+      "name": "65211a3810a1",
+      "role": "97cef4967771",
+      "lifespan": "c15e1370e7e7",
+      "description": "c309b617fe03"
+    },
+    "francois-ruffin": {
+      "name": "0d4e2acd9f0a",
+      "role": "a2d9831b7223",
+      "lifespan": "a83e089bbbd8",
+      "description": "b5b3288965f6"
     }
   }
 }
