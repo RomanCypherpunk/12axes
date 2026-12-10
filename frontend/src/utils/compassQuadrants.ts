@@ -5,10 +5,10 @@
 export type QuadrantKey = 'authLeft' | 'authRight' | 'libLeft' | 'libRight';
 
 export const COMPASS_QUADRANTS: Record<QuadrantKey, { bg: string; ink: string }> = {
-  authLeft: { bg: '#F9BABA', ink: '#C96A6C' },
-  authRight: { bg: '#92D9F8', ink: '#0088AA' },
-  libLeft: { bg: '#C8E4BC', ink: '#3B9339' },
-  libRight: { bg: '#F5F5A7', ink: '#9A9900' }
+  authLeft: { bg: '#F58A8F', ink: '#C0393F' },
+  authRight: { bg: '#6FC3F7', ink: '#0070A0' },
+  libLeft: { bg: '#9CDC8A', ink: '#2F8A2D' },
+  libRight: { bg: '#F6E463', ink: '#8C7A00' }
 };
 
 /** Ordem de desenho: cima-esquerda, cima-direita, baixo-esquerda, baixo-direita. */
@@ -26,7 +26,7 @@ export const COMPASS_CELLS = 20;
 const QUADRANT_BLEND = 12.5;
 // Roxo da Terceira Posição, no mesmo tom claro do vermelho e do azul. Ocupa a região dela em `compassRegion`:
 // o terço do meio na horizontal e o terço de cima na vertical.
-const THIRD_BG = '#CCA5F8';
+const THIRD_BG = '#B98BF3';
 const THIRD_HALF_WIDTH = 100 / 6;
 const THIRD_BOTTOM = 100 / 3;
 
