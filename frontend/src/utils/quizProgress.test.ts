@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { answeredCount, parseProgress, restoreQuiz, type SavedProgress } from './quizProgress';
+import { answeredCount, parseProgress, restoreQuiz, restoreQuizForEdit, type SavedProgress } from './quizProgress';
 import type { QuizPayload } from '../types/quiz';
 
 const NOW = 1_800_000_000_000;
@@ -111,6 +111,22 @@ describe('restoreQuiz', () => {
 
   it('não retoma se alguma pergunta deixou de existir', () => {
     expect(restoreQuiz(payload(), progress({ questionIds: ['estrutura_01', 'removida_99'] }))).toBeNull();
+  });
+});
+
+describe('restoreQuizForEdit', () => {
+  it('troca a pergunta removida por outra do mesmo eixo, na mesma posição', () => {
+    const restored = restoreQuizForEdit(payload(), progress({ questionIds: ['estrutura_01', 'tecnologia_09', 'moral_03'] }));
+    expect(restored?.quiz.questions.map((q) => q.id)).toEqual(['estrutura_01', 'tecnologia_04', 'moral_03']);
+    expect(restored?.replacements).toEqual({ tecnologia_09: 'tecnologia_04' });
+  });
+
+  it('não muda nada quando todas as perguntas ainda existem', () => {
+    expect(restoreQuizForEdit(payload(), progress())?.replacements).toEqual({});
+  });
+
+  it('desiste se o eixo não tem pergunta de reserva', () => {
+    expect(restoreQuizForEdit(payload(), progress({ questionIds: ['estrutura_01', 'diplomacia_08'] }))).toBeNull();
   });
 });
 

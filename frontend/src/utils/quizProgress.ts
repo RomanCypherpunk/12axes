@@ -157,3 +157,38 @@ export function restoreQuiz(payload: QuizPayload, progress: Pick<SavedProgress, 
     questionCount: questions.length
   };
 }
+
+/** Quiz reconstruído para editar as respostas, e qual pergunta nova ocupou o lugar de cada removida. */
+export interface RestoredForEdit {
+  quiz: QuizPayload;
+  /** id da pergunta removida -> id da que entrou no lugar dela. */
+  replacements: Record<string, string>;
+}
+
+/**
+ * Como `restoreQuiz`, mas, quando uma pergunta guardada não existe mais (o conteúdo mudou depois de um deploy), coloca no
+ * lugar dela, na mesma posição, outra pergunta do mesmo eixo que a pessoa ainda não viu. Devolve null se algum eixo não
+ * tiver pergunta de reserva (o id da pergunta começa com o id do eixo).
+ */
+export function restoreQuizForEdit(payload: QuizPayload, progress: Pick<SavedProgress, 'variant' | 'questionIds'>): RestoredForEdit | null {
+  const byId = new Map(payload.questions.map((question) => [question.id, question]));
+  const used = new Set(progress.questionIds);
+  const replacements: Record<string, string> = {};
+  const questions: QuizPayload['questions'] = [];
+  for (const id of progress.questionIds) {
+    const kept = byId.get(id);
+    if (kept) {
+      questions.push(kept);
+      continue;
+    }
+    const axisId = id.split('_')[0];
+    const spare = payload.questions.find((question) => question.axisId === axisId && !used.has(question.id));
+    if (!spare) {
+      return null;
+    }
+    used.add(spare.id);
+    replacements[id] = spare.id;
+    questions.push(spare);
+  }
+  return { quiz: { ...payload, variant: progress.variant, questions, questionCount: questions.length }, replacements };
+}

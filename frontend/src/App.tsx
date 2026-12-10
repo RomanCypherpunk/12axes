@@ -28,6 +28,7 @@ import {
   clearProgress,
   loadProgress,
   restoreQuiz,
+  restoreQuizForEdit,
   saveProgress,
   type SavedAnswers,
   type SavedProgress
@@ -327,6 +328,18 @@ function QuizSkeleton({ message }: { message: string }) {
   );
 }
 
+/** A pergunta nova herda a resposta da removida que ela substituiu, sem a pessoa ver diferença. */
+function remapAnswers(answers: Record<string, StoredAnswer>, replacements: Record<string, string>): Record<string, StoredAnswer> {
+  const next = { ...answers };
+  for (const [oldId, newId] of Object.entries(replacements)) {
+    if (answers[oldId]) {
+      next[newId] = answers[oldId];
+    }
+    delete next[oldId];
+  }
+  return next;
+}
+
 function buildQuizForVariant(payload: QuizPayload, variant: QuizVariant): QuizPayload {
   return variant === 'extreme' ? selectAllQuestionsBalanced(payload) : selectAndBalanceQuestions(payload);
 }
@@ -376,6 +389,7 @@ function MainApp() {
   const [editOpen, setEditOpen] = useState(false);
   const [editQuiz, setEditQuiz] = useState<QuizPayload | null>(null);
   const [editLoadError, setEditLoadError] = useState(false);
+  const [editReplacements, setEditReplacements] = useState<Record<string, string>>({});
   const [isSavingEdit, setIsSavingEdit] = useState(false);
   const [editError, setEditError] = useState<string | null>(null);
   const advanceTimerRef = useRef<number | null>(null);
@@ -914,13 +928,14 @@ function MainApp() {
     try {
       const payload = poolRef.current ?? (await fetchQuiz(editableAnswers.variant));
       poolRef.current = payload;
-      const restored = restoreQuiz(payload, editableAnswers);
+      // Se o conteúdo mudou depois de um deploy, as perguntas removidas dão lugar a outras do mesmo eixo, sem resposta.
+      const restored = restoreQuizForEdit(payload, editableAnswers);
       if (!restored) {
-        // As perguntas mudaram depois de um deploy: as respostas guardadas não servem mais.
         setEditLoadError(true);
         return;
       }
-      setEditQuiz(restored);
+      setEditReplacements(restored.replacements);
+      setEditQuiz(restored.quiz);
     } catch {
       setEditLoadError(true);
     }
@@ -929,6 +944,7 @@ function MainApp() {
   function closeEditAnswers() {
     setEditOpen(false);
     setEditQuiz(null);
+    setEditReplacements({});
     setEditLoadError(false);
     setEditError(null);
   }
@@ -947,7 +963,7 @@ function MainApp() {
       const nextResult = await submitResults(editableAnswers.variant, payload, scoredArchetypeChoices(choices), chosenReligion);
       showFinishedResult(nextResult, chosenReligion, {
         variant: editableAnswers.variant,
-        questionIds: editableAnswers.questionIds,
+        questionIds: editQuiz.questions.map((question) => question.id),
         answers: edited.answers,
         archetypeChoices: choices
       });
@@ -1368,7 +1384,7 @@ function MainApp() {
               axes={homeAxes}
               axisResults={resultByAxis}
               religion={religion}
-              initial={{ answers: editableAnswers.answers, archetypeChoices: keepShownChoices(editableAnswers.archetypeChoices, editQuiz.archetypeQuestions ?? []) }}
+              initial={{ answers: remapAnswers(editableAnswers.answers, editReplacements), archetypeChoices: keepShownChoices(editableAnswers.archetypeChoices, editQuiz.archetypeQuestions ?? []) }}
               buildSteps={(choices) => buildArchetypeSteps(editQuiz.archetypeQuestions, choices)}
               normalizeChoices={(choices) => keepShownChoices(withoutStaleBranches(choices), editQuiz.archetypeQuestions ?? [])}
               isSaving={isSavingEdit}
