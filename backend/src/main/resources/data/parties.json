@@ -4818,5 +4818,77 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "outra-russia-limonov",
+    "name": "A Outra Rússia",
+    "category": "Partido",
+    "description": "Partido nacional-bolchevique russo fundado em 2010 por Eduard Limonov, herdeiro do Partido Nacional-Bolchevique. Mistura nacionalismo russo, neossovietismo e anti-ocidentalismo, defende a retomada de territórios e não tem registro oficial.",
+    "logoPath": "/parties/logos/outra-russia-limonov.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Other_Russia.png",
+    "logoNote": "Símbolo mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "russia",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
+  },
+  {
+    "id": "partido-libertario-russia",
+    "name": "Partido Libertário da Rússia",
+    "category": "Partido",
+    "description": "Partido libertário russo fundado em 2008 sobre a propriedade de si mesmo e a não agressão. Defende Estado mínimo, livre mercado e liberdades civis, com facções minarquistas e anarcocapitalistas, e elegeu vereadores locais.",
+    "logoPath": "/parties/logos/partido-libertario-russia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B8%D0%B1%D0%B5%D1%80%D1%82%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D0%BB%D0%B0%D0%B3_%28%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BE%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%8D%D1%81%D0%BA%D0%B8%D0%B7%D0%B0%29.svg",
+    "logoNote": "Símbolo mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "russia",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
+  },
+  {
+    "id": "plataforma-civica-russia",
+    "name": "Plataforma Cívica",
+    "category": "Partido",
+    "description": "Partido conservador russo criado em 2012 pelo oligarca Mikhail Prokhorov, depois de sua candidatura presidencial, com foco em eleições municipais e economia de mercado. Após a saída dele, em 2015, passou a apoiar Putin; foi suspenso em 2026.",
+    "logoPath": "/parties/logos/plataforma-civica-russia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%BC%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0_%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D0%B8_%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B0.svg",
+    "logoNote": "Símbolo mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "russia",
+    "historical": true,
+    "period": "2012–2026",
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
+  },
+  {
+    "id": "uniao-das-forcas-de-direita",
+    "name": "União das Forças de Direita (SPS)",
+    "category": "Partido",
+    "description": "Partido liberal-conservador russo criado em 1999 por Chubais, Nemtsov, Kiriyenko e Gaidar, ligado às reformas de mercado e às privatizações dos anos 1990. Apoiou a liberalização econômica e se dissolveu em 2008.",
+    "logoPath": "/parties/logos/uniao-das-forcas-de-direita.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D1%8E%D0%B7_%D0%BF%D1%80%D0%B0%D0%B2%D1%8B%D1%85_%D1%81%D0%B8%D0%BB.svg",
+    "logoNote": "Símbolo mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "russia",
+    "historical": true,
+    "period": "1999–2008",
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   }
 ]

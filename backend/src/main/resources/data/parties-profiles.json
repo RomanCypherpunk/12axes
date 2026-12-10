@@ -4520,5 +4520,73 @@
       "moral": 5.2,
       "tecnologia": 16.8
     }
+  },
+  {
+    "partyId": "outra-russia-limonov",
+    "vector": {
+      "estrutura": 18.4,
+      "representacao": 56.6,
+      "poder": 43.5,
+      "imigracao": 80.8,
+      "diplomacia": 92.4,
+      "intervencao": 11.3,
+      "economia": 90.9,
+      "controle": 88.8,
+      "comercio": 87.5,
+      "religiao": 72.1,
+      "moral": 44.6,
+      "tecnologia": 77.3
+    }
+  },
+  {
+    "partyId": "partido-libertario-russia",
+    "vector": {
+      "estrutura": 85.7,
+      "representacao": 87.0,
+      "poder": 5.9,
+      "imigracao": 25.1,
+      "diplomacia": 20.5,
+      "intervencao": 77.0,
+      "economia": 5.8,
+      "controle": 4.8,
+      "comercio": 7.0,
+      "religiao": 72.9,
+      "moral": 60.2,
+      "tecnologia": 81.9
+    }
+  },
+  {
+    "partyId": "plataforma-civica-russia",
+    "vector": {
+      "estrutura": 43.3,
+      "representacao": 71.6,
+      "poder": 48.7,
+      "imigracao": 53.5,
+      "diplomacia": 50.2,
+      "intervencao": 47.9,
+      "economia": 27.5,
+      "controle": 26.3,
+      "comercio": 33.4,
+      "religiao": 51.2,
+      "moral": 35.3,
+      "tecnologia": 65.2
+    }
+  },
+  {
+    "partyId": "uniao-das-forcas-de-direita",
+    "vector": {
+      "estrutura": 39.8,
+      "representacao": 71.6,
+      "poder": 40.4,
+      "imigracao": 41.8,
+      "diplomacia": 35.9,
+      "intervencao": 32.7,
+      "economia": 18.0,
+      "controle": 27.5,
+      "comercio": 17.9,
+      "religiao": 66.0,
+      "moral": 44.8,
+      "tecnologia": 74.8
+    }
   }
 ]
