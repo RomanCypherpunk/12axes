@@ -4890,5 +4890,43 @@
       "europe",
       "asia"
     ]
+  },
+  {
+    "id": "samoobrona",
+    "name": "Autodefesa (Samoobrona)",
+    "category": "Partido",
+    "description": "Partido populista agrário e nacionalista de Andrzej Lepper, nascido de protestos de agricultores contra o Plano Balcerowicz. Com bloqueios de estradas e discurso antiliberal e eurocético, chegou ao governo com o PiS e a LPR em 2006.",
+    "logoPath": "/parties/logos/samoobrona.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Samoobrona_Rzeczpospolitej_Polskiej_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia",
+    "historical": true,
+    "period": "2001–2007",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "ruch-narodowy",
+    "name": "Movimento Nacional (Ruch Narodowy)",
+    "category": "Partido",
+    "description": "Partido nacionalista de direita radical surgido em 2012 da Marcha da Independência, herdeiro da Democracia Nacional de Dmowski. Opõe-se à imigração, à UE e aos direitos LGBT e atua com Krzysztof Bosak dentro da Confederação.",
+    "logoPath": "/parties/logos/ruch-narodowy.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:National_Movement_(Poland)_logo.svg",
+    "logoNote": "Símbolo oficial mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
   }
 ]
