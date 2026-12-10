@@ -46,6 +46,18 @@ class IdealGovernmentServiceTest {
     }
 
     @Test
+    void everySeatStillFillsWhenRegionAndReligionEmptyACategory() {
+        // Na America Latina so ha 2 figuras religiosas, ambas catolicas: com outra religiao a cadeira da cultura ficava sem
+        // ninguem e o relatorio inteiro caia com erro 500.
+        for (String religion : List.of("protestant@latam", "other@latam", "buddhism@latam", "sunni@latam", "judaism@latam")) {
+            List<GovernmentSeat> seats = idealGovernmentService.build(axes(), "pt", religion);
+
+            assertThat(seats).as(religion).hasSize(9);
+            assertThat(seats).as(religion).allSatisfy(seat -> assertThat(seat.holder()).isNotNull());
+        }
+    }
+
+    @Test
     void everySeatOffersTheMostCompatibleOfItsCategoryToSwapWith() {
         List<AxisResult> axes = axes();
         List<PersonalityMatch> ranking = personalityMatcherService.findAll(axes, "pt", null);

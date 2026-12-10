@@ -50,12 +50,15 @@ public class IdealGovernmentService {
         Set<String> used = new HashSet<>();
         List<GovernmentSeat> seats = new ArrayList<>();
         for (Seat seat : SEATS) {
-            PersonalityMatch holder = ranking.stream()
+            // Com religiao e regiao juntas o filtro pode esvaziar uma categoria (na America Latina, so 2 figuras religiosas, ambas
+            // catolicas): a cadeira usa o ranking da regiao sem a religiao e, na falta, o ranking geral, em vez de derrubar o relatorio.
+            List<PersonalityMatch> pool = poolFor(seat, ranking, used, axes, lang, religion);
+            PersonalityMatch holder = pool.stream()
                     .filter(match -> seat.category().equals(match.category()) && !used.contains(match.personalityId()))
                     .findFirst()
                     .orElseThrow(() -> new IllegalStateException("Nenhuma personalidade da categoria " + seat.category()));
             used.add(holder.personalityId());
-            List<PersonalityMatch> candidates = ranking.stream()
+            List<PersonalityMatch> candidates = pool.stream()
                     .filter(match -> seat.category().equals(match.category()))
                     .limit(CANDIDATES_PER_SEAT)
                     .map(match -> withSpectrum(match, lang))
@@ -63,6 +66,24 @@ public class IdealGovernmentService {
             seats.add(new GovernmentSeat(seat.key(), seat.category(), withSpectrum(holder, lang), candidates));
         }
         return List.copyOf(seats);
+    }
+
+    private List<PersonalityMatch> poolFor(Seat seat, List<PersonalityMatch> ranking, Set<String> used, List<AxisResult> axes, String lang, String religion) {
+        if (hasFree(seat, ranking, used)) {
+            return ranking;
+        }
+        String region = ReligionFilter.regionOf(religion);
+        if (region != null) {
+            List<PersonalityMatch> regional = personalityMatcherService.findAll(axes, lang, "@" + region);
+            if (hasFree(seat, regional, used)) {
+                return regional;
+            }
+        }
+        return personalityMatcherService.findAll(axes, lang, null);
+    }
+
+    private static boolean hasFree(Seat seat, List<PersonalityMatch> ranking, Set<String> used) {
+        return ranking.stream().anyMatch(match -> seat.category().equals(match.category()) && !used.contains(match.personalityId()));
     }
 
     private PersonalityMatch withSpectrum(PersonalityMatch match, String lang) {
