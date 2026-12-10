@@ -1,13 +1,13 @@
 [
   {
     "id": "estrutura",
-    "label": "国家结构",
+    "label": "结构",
     "leftPole": "联邦制",
     "rightPole": "单一制"
   },
   {
     "id": "representacao",
-    "label": "代议方式",
+    "label": "代表制",
     "leftPole": "民主",
     "rightPole": "专制"
   },
@@ -26,13 +26,13 @@
   {
     "id": "diplomacia",
     "label": "外交",
-    "leftPole": "军事主义",
+    "leftPole": "军国主义",
     "rightPole": "和平主义"
   },
   {
     "id": "intervencao",
     "label": "干预",
-    "leftPole": "不干预",
+    "leftPole": "不干涉主义",
     "rightPole": "民族主义"
   },
   {
@@ -43,8 +43,8 @@
   },
   {
     "id": "controle",
-    "label": "管制",
-    "leftPole": "计划经济",
+    "label": "管控",
+    "leftPole": "计划",
     "rightPole": "自由市场"
   },
   {
@@ -62,13 +62,13 @@
   {
     "id": "moral",
     "label": "道德",
-    "leftPole": "进步主义",
-    "rightPole": "传统主义"
+    "leftPole": "进步",
+    "rightPole": "传统"
   },
   {
     "id": "tecnologia",
     "label": "科技",
-    "leftPole": "科技",
+    "leftPole": "技术",
     "rightPole": "生物"
   }
 ]
