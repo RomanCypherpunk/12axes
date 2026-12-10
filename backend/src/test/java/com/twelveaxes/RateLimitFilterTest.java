@@ -20,7 +20,8 @@ import org.springframework.test.web.servlet.MockMvc;
         "app.origin-enforcement=false",
         "app.rate-limit.enabled=true",
         "app.rate-limit.heavy-per-minute=3",
-        "app.rate-limit.general-per-minute=5"
+        "app.rate-limit.general-per-minute=5",
+        "app.rate-limit.list-per-minute=2"
 })
 class RateLimitFilterTest {
     private static final String AXES_VECTOR = "50,50,50,50,50,50,50,50,50,50,50,50";
@@ -75,5 +76,42 @@ class RateLimitFilterTest {
                             .header(HttpHeaders.ACCESS_CONTROL_REQUEST_METHOD, "POST"))
                     .andExpect(status().isOk());
         }
+    }
+
+    @Test
+    void forgedForwardedForDoesNotDodgeTheLimitWhenCloudflareIpIsSet() throws Exception {
+        for (int i = 0; i < 3; i++) {
+            mockMvc.perform(get("/api/results/by-axes").param("v", AXES_VECTOR)
+                            .header("CF-Connecting-IP", "198.51.100.7")
+                            .header("X-Forwarded-For", "10.0.0." + i))
+                    .andExpect(status().isOk());
+        }
+        mockMvc.perform(get("/api/results/by-axes").param("v", AXES_VECTOR)
+                        .header("CF-Connecting-IP", "198.51.100.7")
+                        .header("X-Forwarded-For", "10.0.0.99"))
+                .andExpect(status().isTooManyRequests());
+    }
+
+    @Test
+    void ipv6AddressesOfTheSame64ShareOneLimit() throws Exception {
+        for (int i = 0; i < 3; i++) {
+            mockMvc.perform(get("/api/results/by-axes").param("v", AXES_VECTOR)
+                            .header("CF-Connecting-IP", "2001:db8:1:2:aaaa::" + i))
+                    .andExpect(status().isOk());
+        }
+        mockMvc.perform(get("/api/results/by-axes").param("v", AXES_VECTOR)
+                        .header("CF-Connecting-IP", "2001:db8:1:2:bbbb::9"))
+                .andExpect(status().isTooManyRequests());
+    }
+
+    @Test
+    void fullCatalogListsHaveTheirOwnStricterLimit() throws Exception {
+        String ip = "203.0.113.50";
+        for (int i = 0; i < 2; i++) {
+            mockMvc.perform(get("/api/personalities").header("CF-Connecting-IP", ip)).andExpect(status().isOk());
+        }
+        mockMvc.perform(get("/api/personalities").header("CF-Connecting-IP", ip)).andExpect(status().isTooManyRequests());
+        mockMvc.perform(get(java.net.URI.create("/api/%70arties")).header("CF-Connecting-IP", ip)).andExpect(status().isTooManyRequests());
+        mockMvc.perform(get("/api/quiz").header("CF-Connecting-IP", ip)).andExpect(status().isOk());
     }
 }

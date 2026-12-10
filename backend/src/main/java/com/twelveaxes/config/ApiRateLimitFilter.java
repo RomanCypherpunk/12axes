@@ -49,6 +49,7 @@ public class ApiRateLimitFilter extends OncePerRequestFilter {
     private final boolean enabled;
     private final int heavyPerMinute;
     private final int generalPerMinute;
+    private final int listPerMinute;
     private final java.util.Set<String> allowedOrigins;
     private final ConcurrentHashMap<String, Window> windows = new ConcurrentHashMap<>();
 
@@ -56,11 +57,13 @@ public class ApiRateLimitFilter extends OncePerRequestFilter {
             @Value("${app.rate-limit.enabled:true}") boolean enabled,
             @Value("${app.rate-limit.heavy-per-minute:60}") int heavyPerMinute,
             @Value("${app.rate-limit.general-per-minute:240}") int generalPerMinute,
+            @Value("${app.rate-limit.list-per-minute:10}") int listPerMinute,
             @Value("${app.frontend-origins:http://localhost:5173,http://127.0.0.1:5173,https://12axes.vercel.app,https://12axes.com.br,https://12axes.enzoxavier.com.br}") String origins
     ) {
         this.enabled = enabled;
         this.heavyPerMinute = heavyPerMinute;
         this.generalPerMinute = generalPerMinute;
+        this.listPerMinute = listPerMinute;
         this.allowedOrigins = java.util.Arrays.stream(origins.split(","))
                 .map(String::trim)
                 .filter(origin -> !origin.isBlank())
@@ -76,9 +79,10 @@ public class ApiRateLimitFilter extends OncePerRequestFilter {
             return;
         }
 
-        boolean heavy = isHeavy(request.getRequestURI());
-        int limit = heavy ? heavyPerMinute : generalPerMinute;
-        String key = (heavy ? "heavy|" : "general|") + ClientIps.of(request);
+        String path = decodedPath(request);
+        String bucket = isList(path) ? "list|" : isHeavy(path) ? "heavy|" : "general|";
+        int limit = bucket.equals("list|") ? listPerMinute : bucket.equals("heavy|") ? heavyPerMinute : generalPerMinute;
+        String key = bucket + ClientIps.of(request);
         long now = System.currentTimeMillis();
         long retryAfterMillis = tryAcquire(key, limit, now);
         if (retryAfterMillis == 0) {
@@ -87,7 +91,7 @@ public class ApiRateLimitFilter extends OncePerRequestFilter {
         }
 
         LOG.warn("API_RATE_LIMITED path={} ip={} limit={}/min origin={}",
-                request.getRequestURI(), ClientIps.of(request), limit, request.getHeader("Origin"));
+                path, ClientIps.of(request), limit, request.getHeader("Origin"));
         String origin = request.getHeader(org.springframework.http.HttpHeaders.ORIGIN);
         if (origin != null && allowedOrigins.contains(normalize(origin))) {
             response.setHeader(org.springframework.http.HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, origin);
@@ -131,12 +135,30 @@ public class ApiRateLimitFilter extends OncePerRequestFilter {
         if (!enabled) {
             return false;
         }
-        String path = request.getRequestURI();
+        String path = decodedPath(request);
         if (!path.startsWith(API_PREFIX) || HEALTH_PATH.equals(path)) {
             return false;
         }
         // Preflight CORS e barato e vem junto de cada POST legitimo.
         return !HttpMethod.OPTIONS.matches(request.getMethod());
+    }
+
+    /** Caminho decodificado e sem barras duplas: /%61pi/... nao pode escapar da classificacao. */
+    private static String decodedPath(HttpServletRequest request) {
+        String raw = request.getRequestURI();
+        try {
+            raw = java.net.URLDecoder.decode(raw.replace("+", "%2B"), java.nio.charset.StandardCharsets.UTF_8);
+        } catch (IllegalArgumentException ignored) {
+            // mantem o caminho cru
+        }
+        String path = raw.replaceAll("/{2,}", "/");
+        return path.length() > 1 && path.endsWith("/") ? path.substring(0, path.length() - 1) : path;
+    }
+
+    /** Catalogos inteiros (centenas de KB): o site nao os usa, so quem baixa tudo. */
+    private static boolean isList(String path) {
+        return path.equals("/api/personalities") || path.equals("/api/countries")
+                || path.equals("/api/ideologies") || path.equals("/api/parties");
     }
 
     private static boolean isHeavy(String path) {
