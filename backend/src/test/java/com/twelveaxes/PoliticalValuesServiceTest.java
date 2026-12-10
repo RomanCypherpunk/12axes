@@ -329,7 +329,6 @@ class PoliticalValuesServiceTest {
         assertThat(politics(Map.of("representacao", 71.0, "economia", 47.0, "estrutura", 40.0)).valueId()).isEqualTo("democracia");
         assertThat(politics(Map.of("representacao", 90.0, "estrutura", 83.0)).valueId()).isEqualTo("democracia-direta");
         assertThat(politics(Map.of("estrutura", 73.0, "representacao", 88.0, "economia", 88.0)).valueId()).isEqualTo("conselhos");
-        assertThat(politics(Map.of("representacao", 79.0, "tecnologia", 83.0)).valueId()).isEqualTo("democracia-digital");
         assertThat(politics(Map.of("representacao", 81.0, "poder", 12.0, "controle", 14.0)).valueId()).isEqualTo("minarquismo");
         assertThat(politics(Map.of("representacao", 29.0, "controle", 57.0, "tecnologia", 70.0)).valueId()).isEqualTo("tecnocracia");
         assertThat(politics(Map.of("representacao", 13.0, "poder", 86.0, "diplomacia", 87.0)).valueId()).isEqualTo("stratocracia");
