@@ -52,6 +52,17 @@
         }
       },
       {
+        "id": "anarcocapitalismo",
+        "name": "Anarcocapitalismo",
+        "description": "Sociedade sem Estado, em que segurança, justiça e todos os serviços são oferecidos por contratos e pela propriedade privada.",
+        "profile": {
+          "representacao": 77,
+          "estrutura": 96,
+          "poder": 2,
+          "controle": 5
+        }
+      },
+      {
         "id": "partocracia",
         "name": "Partocracia",
         "description": "Governo de um partido único ou dominante, que controla o Estado e a sociedade.",

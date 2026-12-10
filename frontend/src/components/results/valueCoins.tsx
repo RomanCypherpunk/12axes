@@ -453,6 +453,7 @@ export const VALUE_COINS: Record<string, CoinStyle> = {
   // Política. Comunismo, Ditadura do Proletariado e Neutralidade política reaproveitam ícones já usados (foice e martelo, engrenagem, balança).
   autocracia: { viewBox: '0 0 24 24', glyph: SWORD_AXE },
   anarquismo: { viewBox: '0 0 512 512', glyph: path(CIRCLE_A) },
+  anarcocapitalismo: { viewBox: '0 0 16 16', glyph: path(CIRCLE_A) },
   minarquismo: { viewBox: '0 0 16 16', glyph: path(KEY_HAND) },
   democracia: { viewBox: '0 0 48 48', glyph: path(BALLOT_HAND, true) },
   conselhos: { viewBox: '0 0 1920 1792', glyph: path(PEOPLE_COUNCIL) },
