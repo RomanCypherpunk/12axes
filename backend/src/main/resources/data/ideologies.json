@@ -3992,5 +3992,29 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "nacionalismo-social-liberal",
+    "name": "Nacionalismo Social-Liberal",
+    "category": "Centro",
+    "description": "Nacionalismo cívico e assertivo que alia Estado de bem-estar, democracia e liberdades civis a comércio aberto e imigração plural. Defende forças armadas fortes e soberania firme na política externa, sem etnocentrismo nem moralismo religioso.",
+    "phrase": "Quero uma nação de cidadãos livres, com Estado de bem-estar forte, comércio aberto e defesa firme da soberania, sustentada por forças armadas capazes.",
+    "vector": null,
+    "countryId": "taiwan",
+    "personalityId": "bob-hawke",
+    "religions": [],
+    "regions": []
+  },
+  {
+    "id": "nacional-anarquismo",
+    "name": "Nacional-Anarquismo",
+    "category": "Anarquismo",
+    "description": "Anarquismo de esquerda que une liberdades individuais, autogoverno federativo e defesa armada de um povo e de sua cultura por milícias populares. Nacionalismo de libertação e autonomia, sem Estado, hierarquia nem etnocentrismo racial; distinto do nacional-anarquismo de direita.",
+    "phrase": "Quero um povo livre e armado, governado em assembleias e federações, sem Estado nem patrões, que defende sua terra e sua cultura contra as máquinas.",
+    "vector": null,
+    "countryId": "rojava",
+    "personalityId": "nestor-makhno",
+    "religions": [],
+    "regions": []
   }
 ]

@@ -1951,5 +1951,19 @@
     "description": "Courant qui fonde la nation japonaise sur le shinto et la lignée impériale : l’empereur comme axe sacré de l’unité, respect des ancêtres et des sanctuaires, tradition et famille, harmonie avec la nature, défense souveraine et réserve envers l’influence étrangère.",
     "phrase": "Je veux un Japon fidèle à l’empereur, aux ancêtres et aux sanctuaires, uni par la tradition et souverain pour se défendre.",
     "category": "Droite"
+  },
+  {
+    "id": "nacionalismo-social-liberal",
+    "name": "Nationalisme social-libéral",
+    "description": "Nationalisme civique et affirmé qui allie État-providence, démocratie et libertés civiles à un commerce ouvert et une immigration plurielle. Il défend des forces armées solides et une souveraineté ferme en politique étrangère, sans ethnocentrisme ni moralisme religieux.",
+    "phrase": "Je veux une nation de citoyens libres, dotée d'un État-providence fort, d'un commerce ouvert et d'une défense ferme de sa souveraineté, appuyée par des armées capables.",
+    "category": "Centre"
+  },
+  {
+    "id": "nacional-anarquismo",
+    "name": "Nationalisme anarchiste",
+    "description": "Anarchisme de gauche qui unit libertés individuelles, autogouvernement fédératif et défense armée d'un peuple et de sa culture par des milices populaires. Un nationalisme de libération, sans État, hiérarchie ni ethnocentrisme racial, à la différence du national-anarchisme de droite.",
+    "phrase": "Je veux un peuple libre et armé, qui se gouverne en assemblées et en fédérations, sans État ni patrons, et défend sa terre et sa culture face à la machine.",
+    "category": "Anarchiste"
   }
 ]
