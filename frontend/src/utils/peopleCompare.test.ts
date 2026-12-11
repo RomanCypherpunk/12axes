@@ -151,3 +151,25 @@ describe('religiões na comparação entre pessoas', () => {
     expect(religionPreference(people[0])).toBeNull();
   });
 });
+
+describe('comparação com mais de duas pessoas', () => {
+  const people = [0, 1, 2, 3].map((i) => ({ values: VALUES.map((v) => Math.min(100, v + i)), religion: null }));
+
+  it('o link leva até cinco pessoas e a leitura devolve todas, na ordem', () => {
+    const url = peopleCompareUrl({ names: ['A', 'B', 'C', 'D'], people });
+    const back = parsePeopleCompareUrl(url.slice(url.indexOf('?')), ['Você', 'Outra']);
+    expect(back?.names).toEqual(['A', 'B', 'C', 'D']);
+    expect(back?.people.map((person) => person.values)).toEqual(people.map((person) => person.values.map((v) => Math.round(v * 10) / 10)));
+  });
+
+  it('a lista para no primeiro vetor inválido e nomes ausentes ganham um padrão numerado', () => {
+    const vector = VALUES.join(',');
+    const back = parsePeopleCompareUrl(`?a=${vector}&b=${vector}&c=${vector}&d=1,2&e=${vector}`, ['Você', 'Outra']);
+    expect(back?.people).toHaveLength(3);
+    expect(back?.names[2]).toBe('Outra 3');
+  });
+
+  it('o vetor médio vale para qualquer quantidade de pessoas', () => {
+    expect(midpoint([0, 90], [30, 0], [60, 0])).toEqual([30, 30]);
+  });
+});

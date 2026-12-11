@@ -67,9 +67,12 @@ export function parseResultLink(raw: string): ResultLinkParse {
   return { ok: true, values, religion: parseReligion(byKey.get('religion')) };
 }
 
+/** Quantas pessoas a comparação aceita (a página usa duas, e até cinco com "Adicionar pessoa"). */
+export const MAX_PEOPLE = 5;
+
 export interface PeopleCompareLink {
-  names: [string, string];
-  people: [PersonResult, PersonResult];
+  names: string[];
+  people: PersonResult[];
 }
 
 const round1 = (value: number): number => Math.round(value * 10) / 10;
@@ -95,30 +98,37 @@ export function firstName(name: string): string {
   return name.trim().split(/\s+/)[0] || name;
 }
 
+// A pessoa i vai na URL como a letra i do alfabeto: a/an/ra (primeira), b/bn/rb (segunda), c/cn/rc... até e.
+const PERSON_LETTERS = ['a', 'b', 'c', 'd', 'e'] as const;
+
 export function peopleCompareUrl({ names, people }: PeopleCompareLink): string {
   const params = new URLSearchParams();
-  params.set('an', names[0]);
-  params.set('a', people[0].values.map(round1).join(','));
-  if (religionPreference(people[0])) params.set('ra', religionPreference(people[0]) as string);
-  params.set('bn', names[1]);
-  params.set('b', people[1].values.map(round1).join(','));
-  if (religionPreference(people[1])) params.set('rb', religionPreference(people[1]) as string);
+  people.slice(0, MAX_PEOPLE).forEach((person, index) => {
+    const letter = PERSON_LETTERS[index];
+    params.set(`${letter}n`, names[index]);
+    params.set(letter, person.values.map(round1).join(','));
+    const religion = religionPreference(person);
+    if (religion) params.set(`r${letter}`, religion);
+  });
   return `${PEOPLE_COMPARE_PATH}?${params.toString()}`;
 }
 
-/** Null quando o link não traz os dois vetores completos. */
-export function parsePeopleCompareUrl(search: string, fallbackNames: [string, string]): PeopleCompareLink | null {
+/**
+ * Null quando o link não traz ao menos os dois primeiros vetores completos. As pessoas seguintes (c, d, e) entram
+ * enquanto vierem em sequência: um vetor inválido ou ausente encerra a lista.
+ */
+export function parsePeopleCompareUrl(search: string, fallbackNames: string[]): PeopleCompareLink | null {
   const params = new URLSearchParams(search);
-  const first = parseVector(params.get('a'));
-  const second = parseVector(params.get('b'));
-  if (!first || !second) return null;
-  return {
-    names: [cleanName(params.get('an'), fallbackNames[0]), cleanName(params.get('bn'), fallbackNames[1])],
-    people: [
-      { values: first, ...personReligion(params.get('ra')) },
-      { values: second, ...personReligion(params.get('rb')) }
-    ]
-  };
+  const names: string[] = [];
+  const people: PersonResult[] = [];
+  for (let index = 0; index < PERSON_LETTERS.length; index += 1) {
+    const letter = PERSON_LETTERS[index];
+    const values = parseVector(params.get(letter));
+    if (!values) break;
+    names.push(cleanName(params.get(`${letter}n`), fallbackNames[index] ?? `${fallbackNames[fallbackNames.length - 1]} ${index + 1}`));
+    people.push({ values, ...personReligion(params.get(`r${letter}`)) });
+  }
+  return people.length >= 2 ? { names, people } : null;
 }
 
 // Compatibilidade entre dois vetores: mesma fórmula do backend (ProfileMatchScorer.compatibility), para
@@ -178,7 +188,7 @@ export function pairCompatibility(first: number[], second: number[]): number {
   return round1(Math.max(0, Math.min(100, score)));
 }
 
-/** Vetor médio das duas pessoas, para achar a ideologia que têm em comum. */
-export function midpoint(first: number[], second: number[]): number[] {
-  return first.map((value, index) => round1((value + second[index]) / 2));
+/** Vetor médio das pessoas, para achar a ideologia que têm em comum. */
+export function midpoint(...vectors: number[][]): number[] {
+  return vectors[0].map((_, index) => round1(vectors.reduce((total, vector) => total + vector[index], 0) / vectors.length));
 }

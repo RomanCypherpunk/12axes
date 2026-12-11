@@ -2067,3 +2067,28 @@ html[data-quiz-theme="dark"] .e-share-stage{background:linear-gradient(165deg,#1
 html[data-quiz-theme="dark"] .e-share-stage::before{background:radial-gradient(60% 70% at 50% 30%,rgba(255,255,255,.07),rgba(255,255,255,0) 70%)}
 html[data-quiz-theme="dark"] .e-share-stage::after{background:radial-gradient(closest-side,rgba(0,0,0,.6),rgba(0,0,0,0))}
 html[data-quiz-theme="dark"] .e-share-stage>h2{color:#F4F1E8}
+
+/* Comparação entre pessoas: "Adicionar pessoa" e o botão de remover (com três ou mais) */
+.e-cmpp-add{margin:4px 0 18px;padding:16px;border:1px dashed var(--borda);border-radius:20px}
+.e-cmpp-add h3{margin:0 0 10px;font-size:16px}
+.e-cmpp-add-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:10px}
+.e-cmpp-add-row input{min-width:0;padding:10px 14px;border:1.5px solid var(--borda);border-radius:12px;background:var(--superficie);color:var(--tinta);font:inherit;font-size:15px}
+.e-cmpp-add-row input:focus{outline:none;border-color:var(--floresta)}
+@media (max-width:640px){.e-cmpp-add-row{grid-template-columns:1fr}}
+.e-cmpp-remove{position:absolute;top:14px;right:10px;width:28px;height:28px;border:0;border-radius:50%;background:var(--neutro);color:var(--texto-suave);font-size:18px;line-height:1;cursor:pointer}
+.e-cmpp-remove:hover{background:var(--borda);color:var(--tinta)}
+.e-cp-ideo-tiles{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin-top:18px}
+.e-cp-ideo-tiles .e-pv-row .e-cmpp-ring{flex:none;width:40px;height:40px}
+.e-cp-ideo-tiles .e-pv-row b{text-transform:none}
+/* Cartão "Onde mais divergem" no escuro: fundo escuro em vez do pastel da página sem espectro. */
+html[data-quiz-theme="dark"] .e-dcard.e-strong{background:#232A26}
+html[data-quiz-theme="dark"] .e-dcard.e-strong .e-big{color:#7CC4A5}
+html[data-quiz-theme="dark"] .e-dcard.e-strong .e-tag-white{background:#F4F1E8;color:#102E24}
+
+/* Países e partidos mais próximos com três ou mais perfis: um quadradinho por pessoa */
+.e-cp-near-tiles .e-pv-row{cursor:default;background:var(--neutro)}
+.e-cp-near-tiles .e-pv-row strong{color:var(--tinta)}
+.e-cp-near-tiles .e-pv-row em{margin-left:auto;flex:none;font:600 13px var(--font-body);font-style:normal;color:var(--texto-suave)}
+.e-near-tile-flag{flex:none;width:48px;height:32px;object-fit:cover;border-radius:5px}
+.e-near-tile-logo{flex:none;width:44px;height:44px;object-fit:contain;padding:3px;box-sizing:border-box;background:#fff;border-radius:10px;border:1px solid var(--borda)}
+html[data-quiz-theme="dark"] .e-near-tile-logo{background:#E4E1D6}

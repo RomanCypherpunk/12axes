@@ -6,7 +6,9 @@ import type { CompareProfile, CompareProfiles, QuizResult } from '../../types/qu
 import {
   cleanName,
   MAX_NAME_LENGTH,
+  MAX_PEOPLE,
   parsePeopleCompareUrl,
+  parseResultLink,
   peopleCompareUrl,
   personInitials,
   type PersonResult
@@ -19,7 +21,8 @@ import { CompareNav, CompareResults } from './ComparePage';
 import { buildDetail, pairProfiles, usePairResults, usePairShare, type Names } from './PairDetail';
 import { colorOf, PROFILE_COLORS } from './profileColors';
 
-const FALLBACK_NAMES: [string, string] = [t.peopleYou, t.peopleOther];
+const FALLBACK_NAMES: string[] = [t.peopleYou, t.peopleOther];
+const fallbackName = (index: number): string => FALLBACK_NAMES[index] ?? `${t.peopleOther} ${index + 1}`;
 const LINK = typeof window === 'undefined' ? null : parsePeopleCompareUrl(window.location.search, FALLBACK_NAMES);
 
 // Cada pessoa vira um "perfil" da comparação: o vetor é o dela e o rosto são as iniciais do nome, na cor da sua
@@ -44,6 +47,64 @@ function toProfile(id: string, name: string, person: PersonResult, result: QuizR
   };
 }
 
+/** "Adicionar pessoa": nome e link do resultado de mais uma pessoa (até MAX_PEOPLE no total). */
+function AddPerson({ onAdd }: { onAdd: (name: string, person: PersonResult) => void }) {
+  const [name, setName] = useState('');
+  const [link, setLink] = useState('');
+  const [error, setError] = useState<string | null>(null);
+
+  const submit = (event: FormEvent) => {
+    event.preventDefault();
+    const parsed = parseResultLink(link);
+    if (!parsed.ok) {
+      const { problem } = parsed;
+      setError(problem.kind === 'empty' ? t.peopleUrlPlaceholder : problem.kind === 'missing' ? t.peopleLinkMissing(problem.keys.join(', ')) : t.peopleLinkInvalid(problem.keys.join(', ')));
+      return;
+    }
+    if (!name.trim()) {
+      setError(t.peopleNameRequired);
+      return;
+    }
+    setError(null);
+    onAdd(cleanName(name, t.peopleOther), { values: parsed.values, religion: parsed.religion });
+    setName('');
+    setLink('');
+  };
+
+  return (
+    <form className="e-cmpp-add" onSubmit={submit} noValidate>
+      <h3>{t.peopleAddTitle}</h3>
+      <div className="e-cmpp-add-row">
+        <input
+          type="text"
+          aria-label={t.peopleNameLabel}
+          placeholder={t.peopleNamePlaceholder}
+          maxLength={MAX_NAME_LENGTH}
+          autoComplete="off"
+          value={name}
+          onChange={(event) => setName(event.target.value)}
+        />
+        <input
+          type="text"
+          aria-label={t.peopleUrlLabel}
+          placeholder={t.peopleUrlPlaceholder}
+          autoComplete="off"
+          value={link}
+          onChange={(event) => setLink(event.target.value)}
+        />
+        <button className="e-btn e-btn-primary e-btn-sm" type="submit">
+          {t.peopleAdd}
+        </button>
+      </div>
+      {error && (
+        <p className="inline-error" role="alert">
+          {error}
+        </p>
+      )}
+    </form>
+  );
+}
+
 function PencilIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -66,10 +127,11 @@ function PencilIcon() {
 export function ComparePeoplePage() {
   const axes = useMemo(() => HOME_AXES.map((axis) => ({ ...axis, ...(t.homeAxes[axis.id] ?? {}) })), []);
   const [names, setNames] = useState<Names>(LINK?.names ?? FALLBACK_NAMES);
-  const [editing, setEditing] = useState<0 | 1 | null>(null);
+  const [people, setPeople] = useState<PersonResult[] | null>(LINK?.people ?? null);
+  const [editing, setEditing] = useState<number | null>(null);
   const [draft, setDraft] = useState('');
   const nameInput = useRef<HTMLInputElement>(null);
-  const { loaded, failed } = usePairResults(LINK?.people ?? null);
+  const { loaded, failed } = usePairResults(people);
   const status = loaded ? 'ready' : failed || !LINK ? 'error' : 'loading';
   useScrollReveal(true, [loaded]);
 
@@ -84,34 +146,55 @@ export function ComparePeoplePage() {
 
   // O nome é só rótulo: trocar não busca nada de novo, os perfis são remontados com o nome novo.
   const profiles = useMemo<CompareProfiles | null>(() => {
-    if (!LINK || !loaded) return null;
-    const [first, second] = LINK.people;
+    if (!people || !loaded) return null;
     return pairProfiles(
-      [toProfile('a', names[0], first, loaded.results[0]), toProfile('b', names[1], second, loaded.results[1])],
-      LINK.people,
+      people.map((person, index) => toProfile(String.fromCharCode(97 + index), names[index], person, loaded.results[index])),
+      people,
       loaded.common
     );
-  }, [loaded, names]);
+  }, [loaded, names, people]);
 
-  const { actions: shareActions, stage } = usePairShare(loaded, profiles, names, LINK?.people ?? null, axes);
+  const { actions: shareActions, stage } = usePairShare(loaded, profiles, names, people, axes);
 
-  const startEdit = (index: 0 | 1) => {
+  const startEdit = (index: number) => {
     setDraft(names[index]);
     setEditing(index);
   };
   // Nome vazio volta ao padrão ("Você" / "Outra pessoa"). O link da barra de endereço acompanha o nome.
   const commitEdit = (event?: FormEvent) => {
     event?.preventDefault();
-    if (editing === null || !LINK) return;
+    if (editing === null || !people) return;
     const next: Names = [...names];
-    next[editing] = cleanName(draft, FALLBACK_NAMES[editing]);
+    next[editing] = cleanName(draft, fallbackName(editing));
     setNames(next);
     setEditing(null);
-    window.history.replaceState(null, '', peopleCompareUrl({ names: next, people: LINK.people }));
+    window.history.replaceState(null, '', peopleCompareUrl({ names: next, people }));
+  };
+
+  // Mais uma pessoa entra no fim (ou sai, da terceira em diante); o link da barra de endereço acompanha.
+  const addPerson = (name: string, person: PersonResult) => {
+    if (!people || people.length >= MAX_PEOPLE) return;
+    const nextNames = [...names, name];
+    const nextPeople = [...people, person];
+    setNames(nextNames);
+    setPeople(nextPeople);
+    window.history.replaceState(null, '', peopleCompareUrl({ names: nextNames, people: nextPeople }));
+  };
+  const removePerson = (index: number) => {
+    if (!people || people.length <= 2) return;
+    const nextNames = names.filter((_, i) => i !== index);
+    const nextPeople = people.filter((_, i) => i !== index);
+    setEditing(null);
+    setNames(nextNames);
+    setPeople(nextPeople);
+    window.history.replaceState(null, '', peopleCompareUrl({ names: nextNames, people: nextPeople }));
   };
 
   const home = langPrefix(LANG) || '/';
-  const detail = loaded && profiles && LINK ? buildDetail(loaded, profiles, names, LINK.people) : null;
+  // A comparação lado a lado de países, personalidades, partidos e valores é da dupla; com três ou mais pessoas
+  // valem as seções do catálogo, como em /compare.
+  const isPair = people?.length === 2;
+  const detail = loaded && profiles && people && isPair ? buildDetail(loaded, profiles, names, people) : null;
 
   return (
     <div className="app-shell" data-screen="compare">
@@ -131,7 +214,7 @@ export function ComparePeoplePage() {
         <div className="e-wrap e-res-grid">
           <div className="e-res-main">
             <header className="e-res-head">
-              <h1>{t.peoplePageTitle}</h1>
+              <h1>{isPair ? t.peoplePageTitle : t.peoplePageTitleMany}</h1>
               {profiles && shareActions('e-actions e-ppl-share')}
             </header>
 
@@ -152,7 +235,7 @@ export function ComparePeoplePage() {
                 <ul className="e-cp-cards">
                   {names.map((name, index) => {
                     const profile = profiles?.profiles[index];
-                    const slot = index as 0 | 1;
+                    const slot = index;
                     return (
                       <li className="e-cp-card" key={index} style={profileColor(profile ? colorOf(profile, index) : PROFILE_COLORS[index])}>
                         <span className="e-cmpp-ring e-cp-face">
@@ -185,10 +268,16 @@ export function ComparePeoplePage() {
                             </span>
                           )}
                         </div>
+                        {names.length > 2 && index >= 1 && (
+                          <button className="e-cmpp-remove" type="button" aria-label={t.peopleRemove(name)} title={t.peopleRemove(name)} onClick={() => removePerson(index)}>
+                            ×
+                          </button>
+                        )}
                       </li>
                     );
                   })}
                 </ul>
+                {people && people.length < MAX_PEOPLE && <AddPerson onAdd={addPerson} />}
                 {status === 'loading' && (
                   <p className="e-cmp-empty" role="status">
                     {t.peoplePageLoading}

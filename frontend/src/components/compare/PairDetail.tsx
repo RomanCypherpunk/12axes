@@ -13,15 +13,15 @@ import type { NavSection } from './ComparePage';
 import { CountriesPair, PartiesPair, PersonalitiesPair, type NearbyPeople } from './ComparePeopleNearby';
 import { CompareSharedValues, ComparePeopleValues } from './ComparePeopleValues';
 
-export type Names = [string, string];
+export type Names = string[];
 
 export interface Loaded {
-  results: [QuizResult, QuizResult];
+  results: QuizResult[];
   common: IdeologyMatch;
 }
 
-/** Resultado de cada pessoa (e da média das duas) no mesmo endpoint dos resultados; null enquanto carrega ou se falhar. */
-export function usePairResults(people: [PersonResult, PersonResult] | null): { loaded: Loaded | null; failed: boolean } {
+/** Resultado de cada pessoa (e da média de todas) no mesmo endpoint dos resultados; null enquanto carrega ou se falhar. */
+export function usePairResults(people: PersonResult[] | null): { loaded: Loaded | null; failed: boolean } {
   const [state, setState] = useState<{ key: string; loaded: Loaded } | null>(null);
   const [failed, setFailed] = useState(false);
   const key = people ? JSON.stringify(people) : '';
@@ -31,12 +31,12 @@ export function usePairResults(people: [PersonResult, PersonResult] | null): { l
     let cancelled = false;
     setFailed(false);
     Promise.all([
-      fetchSharedResult(people[0].values, religionPreference(people[0])),
-      fetchSharedResult(people[1].values, religionPreference(people[1])),
-      fetchSharedResult(midpoint(people[0].values, people[1].values), null)
+      ...people.map((person) => fetchSharedResult(person.values, religionPreference(person))),
+      fetchSharedResult(midpoint(...people.map((person) => person.values)), null)
     ])
-      .then(([first, second, common]) => {
-        if (!cancelled) setState({ key, loaded: { results: [first, second], common: common.topMatch } });
+      .then((all) => {
+        const common = all[all.length - 1];
+        if (!cancelled) setState({ key, loaded: { results: all.slice(0, -1), common: common.topMatch } });
       })
       .catch(() => {
         if (!cancelled) setFailed(true);
@@ -49,20 +49,29 @@ export function usePairResults(people: [PersonResult, PersonResult] | null): { l
   return { loaded: state?.key === key ? state.loaded : null, failed };
 }
 
-export function pairProfiles(profiles: [CompareProfile, CompareProfile], people: [PersonResult, PersonResult], common: IdeologyMatch | null): CompareProfiles {
-  return { profiles, pairs: [{ first: 0, second: 1, compatibility: pairCompatibility(people[0].values, people[1].values) }], commonIdeology: common };
+/** Um par para cada combinação de duas pessoas (com cinco, dez pares). */
+export function pairProfiles(profiles: CompareProfile[], people: PersonResult[], common: IdeologyMatch | null): CompareProfiles {
+  const pairs = profiles.flatMap((_, first) =>
+    profiles.slice(first + 1).map((__, offset) => ({
+      first,
+      second: first + 1 + offset,
+      compatibility: pairCompatibility(people[first].values, people[first + 1 + offset].values)
+    }))
+  );
+  return { profiles, pairs, commonIdeology: common };
 }
 
 /** Cartão de compartilhamento da dupla: dados, prévia no celular e o botão que baixa a imagem. */
-export function usePairShare(loaded: Loaded | null, profiles: CompareProfiles | null, names: Names, people: [PersonResult, PersonResult] | null, axes: typeof HOME_AXES) {
+export function usePairShare(loaded: Loaded | null, profiles: CompareProfiles | null, names: Names, people: PersonResult[] | null, axes: typeof HOME_AXES) {
   const [isSharing, setIsSharing] = useState(false);
   const [shareError, setShareError] = useState<string | null>(null);
 
   const shareData = useMemo<CompareShareData | null>(() => {
-    if (!people || !loaded || !profiles) return null;
+    // O cartão de compartilhamento é só da dupla: com três ou mais pessoas ele não existe.
+    if (!people || people.length !== 2 || !loaded || !profiles) return null;
     return {
-      names,
-      results: loaded.results,
+      names: [names[0], names[1]],
+      results: [loaded.results[0], loaded.results[1]],
       values: [people[0].values, people[1].values],
       axes,
       religions: [people[0].religion, people[1].religion],
@@ -90,7 +99,8 @@ export function usePairShare(loaded: Loaded | null, profiles: CompareProfiles | 
     }
   };
 
-  const actions = (className: string): ReactNode => (
+  const actions = (className: string): ReactNode =>
+    !shareData ? null : (
     <>
       <div className={className}>
         <button className="e-btn e-btn-primary" type="button" onClick={share} disabled={isSharing}>
@@ -125,9 +135,9 @@ export function buildDetail(
   { results, common }: Loaded,
   { profiles }: CompareProfiles,
   names: Names,
-  people: [PersonResult, PersonResult]
+  people: PersonResult[]
 ): { nearby: ReactNode; nav: NavSection[] } {
-  const nearbyPeople: NearbyPeople = { profiles: [profiles[0], profiles[1]], results };
+  const nearbyPeople: NearbyPeople = { profiles: [profiles[0], profiles[1]], results: [results[0], results[1]] };
   const showParties = PARTIES_ENABLED && results.some((result) => (result.topPartyMatches?.length ?? 0) > 0);
   const hasValues = results.some((result) => (result.politicalValues?.length ?? 0) > 0);
 

@@ -2,11 +2,12 @@ import { useState, type CSSProperties, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { CompareProfile, CompareProfiles, CountryMatch, IdeologyMatch, PartyMatch } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
-import { localCatStyle } from '../../utils/ideologyColors';
+import { catStyle, localCatStyle } from '../../utils/ideologyColors';
 import { resolvePartyLogoSrc } from '../../utils/partyLogos';
 import { Ring, SafeImg } from '../editorial/primitives';
 import { ProfileFace } from '../results/CompareSection';
 import { flagAlt } from '../results/CountriesSection';
+import { InfoSheet } from '../results/InfoSheet';
 import { profileColor } from './CompareAxes';
 import { colorOf } from './profileColors';
 
@@ -56,6 +57,51 @@ function IdeologyCard({ match }: { match: IdeologyMatch | null | undefined }) {
   );
 }
 
+/**
+ * Com três ou mais perfis, quatro colunas de cartão não cabem: cada pessoa vira um quadradinho (o mesmo dos países
+ * por dimensão) com o rosto, o nome e a ideologia; clicar abre o texto da ideologia.
+ */
+function IdeologyTiles({ profiles }: { profiles: CompareProfile[] }) {
+  const [opened, setOpened] = useState<{ profile: CompareProfile; match: IdeologyMatch } | null>(null);
+  return (
+    <>
+      <ul className="e-pv-grid e-cp-ideo-tiles">
+        {profiles.map((profile) => {
+          const match = profile.nearest?.ideology;
+          if (!match) return null;
+          return (
+            <li key={`${profile.item.type}:${profile.item.id}`} className="e-pv-card">
+              <span className="e-pv-cat">{t.comparePageNearestFor(profile.item.name)}</span>
+              <button
+                type="button"
+                className="e-pv-row"
+                style={catStyle(match.category) as CSSProperties}
+                aria-label={t.knowMoreAbout(match.name)}
+                onClick={() => setOpened({ profile, match })}
+              >
+                <span>
+                  <b>{match.category}</b>
+                  <strong>{match.name}</strong>
+                </span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      {opened && (
+        <InfoSheet titleId="cmp-ideology-sheet-title" style={catStyle(opened.match.category) as CSSProperties} onClose={() => setOpened(null)}>
+          <div className="e-value-sheet">
+            <span className="e-dim">{t.comparePageNearestFor(opened.profile.item.name)}</span>
+            <h3 id="cmp-ideology-sheet-title">{opened.match.name}</h3>
+            <span className="e-tag e-tag-cat">{opened.match.category}</span>
+            <p>{opened.match.longDescription || opened.match.description}</p>
+          </div>
+        </InfoSheet>
+      )}
+    </>
+  );
+}
+
 /** Ideologia mais próxima do conjunto dos perfis e, abaixo, a mais próxima de cada um. */
 export function CompareIdeologies({ profiles, common }: { profiles: CompareProfile[]; common: IdeologyMatch | null }) {
   return (
@@ -77,8 +123,47 @@ export function CompareIdeologies({ profiles, common }: { profiles: CompareProfi
           <Ring pct={common.compatibility} size={104} stroke={7} />
         </article>
       )}
-      <NearGrid profiles={profiles} render={(profile) => <IdeologyCard match={profile.nearest?.ideology} />} />
+      {profiles.length >= 3 ? (
+        <IdeologyTiles profiles={profiles} />
+      ) : (
+        <NearGrid profiles={profiles} render={(profile) => <IdeologyCard match={profile.nearest?.ideology} />} />
+      )}
     </section>
+  );
+}
+
+/**
+ * Com três ou mais perfis, os cartões lado a lado não cabem: cada pessoa vira um quadradinho (o mesmo dos países por
+ * dimensão) com a imagem, o nome e a compatibilidade do que ficou mais perto dela.
+ */
+interface Tile {
+  image: ReactNode;
+  name: string;
+  sub?: string;
+  match: number;
+}
+
+function NearTiles({ profiles, tile }: { profiles: CompareProfile[]; tile: (profile: CompareProfile) => Tile | null }) {
+  return (
+    <ul className="e-pv-grid e-cp-ideo-tiles e-cp-near-tiles">
+      {profiles.map((profile) => {
+        const item = tile(profile);
+        if (!item) return null;
+        return (
+          <li key={`${profile.item.type}:${profile.item.id}`} className="e-pv-card">
+            <span className="e-pv-cat">{t.comparePageNearestFor(profile.item.name)}</span>
+            <div className="e-pv-row">
+              {item.image}
+              <span>
+                {item.sub && <b>{item.sub}</b>}
+                <strong>{item.name}</strong>
+              </span>
+              <em>{Math.round(item.match)}%</em>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -108,7 +193,21 @@ export function CompareCountries({ profiles }: { profiles: CompareProfile[] }) {
   return (
     <section className="e-panel" id="cmp-paises">
       <h2>{t.comparePageCountriesTitle}</h2>
-      <NearGrid even profiles={profiles} render={(profile) => <CountryCard match={profile.nearest?.country} />} />
+      {profiles.length >= 3 ? (
+        <NearTiles
+          profiles={profiles}
+          tile={({ nearest }) =>
+            nearest?.country && {
+              image: <SafeImg className="e-near-tile-flag" src={resolveCountryFlagSrc(nearest.country.flagPath)} alt={flagAlt(nearest.country)} fallback={t.flagUnavailable} />,
+              name: nearest.country.name,
+              sub: nearest.country.historical ? nearest.country.period : undefined,
+              match: nearest.country.compatibility
+            }
+          }
+        />
+      ) : (
+        <NearGrid even profiles={profiles} render={(profile) => <CountryCard match={profile.nearest?.country} />} />
+      )}
     </section>
   );
 }
@@ -140,7 +239,21 @@ export function CompareParties({ profiles }: { profiles: CompareProfiles['profil
   return (
     <section className="e-panel" id="cmp-partidos">
       <h2>{t.comparePagePartiesTitle}</h2>
-      <NearGrid even profiles={profiles} render={(profile) => <PartyCard match={profile.nearest?.party} />} />
+      {profiles.length >= 3 ? (
+        <NearTiles
+          profiles={profiles}
+          tile={({ nearest }) =>
+            nearest?.party && {
+              image: <SafeImg className="e-near-tile-logo" src={resolvePartyLogoSrc(nearest.party.logoPath)} alt={t.partyLogoAlt(nearest.party.name)} fallback={t.partyLogoUnavailable} />,
+              name: nearest.party.name,
+              sub: nearest.party.historical && nearest.party.period ? nearest.party.period : nearest.party.countryName,
+              match: nearest.party.compatibility
+            }
+          }
+        />
+      ) : (
+        <NearGrid even profiles={profiles} render={(profile) => <PartyCard match={profile.nearest?.party} />} />
+      )}
     </section>
   );
 }

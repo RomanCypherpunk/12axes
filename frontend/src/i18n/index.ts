@@ -304,6 +304,10 @@ export interface Strings {
   peopleNoOpposite: string;
   peopleBlocked: string;
   peopleRename: (name: string) => string;
+  peopleAddTitle: string;
+  peopleAdd: string;
+  peopleRemove: (name: string) => string;
+  peoplePageTitleMany: string;
   peopleNameInputLabel: string;
   peopleOpenLink: string;
   peoplePersonalitiesTitle: string;
