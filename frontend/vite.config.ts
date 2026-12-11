@@ -34,7 +34,7 @@ function assetFallbackPlugin(cdn: string) {
         .replace(
           `<head>`,
           `<head>
-    <script>window.__ASSET_BASE=${JSON.stringify(base)}</script>`
+    <script>try{window.__ASSET_BASE=sessionStorage.getItem('cdn-down')?'':${JSON.stringify(base)}}catch(e){window.__ASSET_BASE=${JSON.stringify(base)}}</script>`
         )
         .replace(
           script,

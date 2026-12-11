@@ -28,6 +28,19 @@ import './styles/results.css';
 import './styles/editorial.css';
 import './styles/motion.css';
 
+// Se uma tela carregada sob demanda não chega da CDN (a CDN e a hospedagem do HTML fora de sincronia depois de um deploy), a
+// página recarrega uma vez servindo /assets pelo próprio site, em vez de ficar na tela de erro.
+window.addEventListener('vite:preloadError', (event) => {
+  try {
+    if (!(window as { __ASSET_BASE?: string }).__ASSET_BASE || sessionStorage.getItem('cdn-down')) return;
+    sessionStorage.setItem('cdn-down', '1');
+    event.preventDefault();
+    window.location.reload();
+  } catch {
+    // sem sessionStorage: segue o erro normal
+  }
+});
+
 // Depois de um deploy, uma aba aberta pede blocos com hash antigo que não existem mais.
 // Recarrega uma vez para pegar a versão nova; a trava evita laço se o bloco estiver mesmo quebrado.
 window.addEventListener('vite:preloadError', (event) => {
