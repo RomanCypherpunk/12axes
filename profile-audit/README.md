@@ -139,12 +139,12 @@ METODOLOGIA (obrigatória):
 SAIDA (obrigatoria): use a ferramenta Write para gravar UM arquivo JSON estrito (sem markdown, sem comentarios) exatamente neste caminho:
 <caminho absoluto para profile-audit/subagent-out/{catalog}/{id}.json>
 
-Formato exato do JSON (as chaves de "answers" devem ser os ids das perguntas; cada eixo com exatamente 20 respostas; todos os 12 eixos presentes; mais o bloco "archetype" com o número escolhido em cada pergunta de arquétipo do fim deste prompt):
+Formato exato do JSON (as chaves de "answers" devem ser os ids das perguntas; cada eixo com as respostas de todas as perguntas dele no prompt; todos os 12 eixos presentes; mais o bloco "archetype" com o número escolhido em cada tema de arquétipo do fim deste prompt):
 {
   "estrutura": { "personaBrief": "...", "answers": { "estrutura_01": "C", "estrutura_07": "DT", ... } },
   "representacao": { "personaBrief": "...", "answers": { ... } },
   ... (todos os 12 eixos: estrutura, representacao, poder, imigracao, diplomacia, intervencao, economia, controle, comercio, religiao, moral, tecnologia),
-  "archetype": { "sociedade": "7", "poder": "12", "economia": "3", "mundo": "21", "tecnologia": "9" }
+  "archetype": { "economia": "7", "comercio": "3", "estrutura": "5", "representacao": "2", "controle-social": "9", "sociedade": "4", "nacao": "6", "geopolitica": "1", "tecnologia": "8" }
 }
 
 Depois de gravar o arquivo, responda apenas com "OK {catalog}:{id}" e um resumo de 1 linha. Não cole o JSON inteiro na resposta.
@@ -282,35 +282,30 @@ lote**. Só dispare o próximo lote de 15 após confirmação explícita — nã
 
 ## Perguntas de arquétipo
 
-Além das 240 perguntas, o quiz do usuário tem **perguntas de arquétipo** de múltipla escolha
-(`backend/src/main/resources/data/archetype-questions-v2.json`: sociedade, poder, economia, mundo,
-tecnologia). Cada pergunta tem um banco de 24 alternativas, 3 por espectro (as 8 categorias de
-`ideologies.json`, no campo `spectrum`). Cada alternativa tem `effects` por eixo, na mesma escala do
-vetor (0–100, 100 = polo esquerdo de `axes.json`), e entra no resultado do usuário como uma resposta a
-mais em cada eixo que toca. O usuário só vê 3 a 5 alternativas por pergunta, as dos espectros das 10
-ideologias mais compatíveis com ele (`ArchetypeOptionsService`); o perfil escolhe no banco inteiro.
+O quiz do usuário termina com **9 árvores de arquétipo** (`backend/src/main/resources/data/archetype-trees.json`:
+economia, comercio, estrutura, representacao, controle-social, sociedade, nacao, geopolitica, tecnologia). O usuário
+percorre até 3 níveis; a **folha** final pontua em um ou mais eixos (`effects`, mesma escala do vetor, 100 = polo
+esquerdo de `axes.json`) com **peso 2**, igual a duas perguntas comuns (`ScoringService.ARCHETYPE_WEIGHT`).
 
-Para o perfil ser comparável ao usuário, **a auditoria responde as duas partes, como um usuário
-faria**:
-- O prompt termina com o bloco gerado por `python profile-audit/profile_vector.py --prompt-block`
-  (passo 2). O subagente escolhe **uma** alternativa por pergunta, pelo sentido do texto, como um
-  adepto/porta-voz real marcaria, e grava o **número** da alternativa no bloco `archetype` da saída.
-  As alternativas aparecem numeradas e embaralhadas de forma fixa, sem o id (o id diz o espectro e
-  induziria a resposta). Antes de arquivar, `normalize_archetype` troca os números pelos ids.
-- `validate.py` reprova a saída sem o bloco `archetype` ou com alternativa inválida (passo 4).
-- O vetor mesclado soma as 20 respostas de cada eixo e as alternativas de arquétipo que tocam o
-  eixo, com a mesma conta do `ScoringService.java` (passo 5, via `profile_vector.py`).
-- O bloco `archetype` fica arquivado em `answers/` junto com as 240 respostas (passo 7).
-- No resumo final ao usuário, liste as escolhas de arquétipo de cada perfil pelo texto da alternativa
-  (ex.: `Poder: Federação de comunas autogeridas`).
+A partir de 2026-12 **a auditoria responde as mesmas árvores**, como um usuário faria:
+- O prompt termina com o bloco de `python profile-audit/profile_vector.py --prompt-block` (passo 2). Cada tema lista
+  as folhas possíveis como o caminho percorrido (ex.: `Capitalismo de livre mercado > Sem Estado, tudo privado`),
+  numeradas e embaralhadas de forma fixa, sem o id. O subagente escolhe **uma** por tema, como um adepto/porta-voz
+  real marcaria, e grava o **número** no bloco `archetype` (uma chave por tema). `normalize_archetype` troca os
+  números pelos ids das folhas antes de arquivar.
+- `validate.py` reprova a saída sem o bloco ou com folha inválida (passo 4).
+- O vetor soma as respostas dos 12 eixos e as folhas escolhidas (peso 2 nos eixos que elas tocam), via
+  `profile_vector.py` (passo 5). O bloco `archetype` fica arquivado em `answers/` junto com as respostas (passo 7).
+- No resumo final liste as escolhas pelo texto da folha (ex.: `Economia: Capitalismo com mercado regulado > Saúde e previdência públicas`).
 
-Perfis auditados antes desta regra não têm o bloco `archetype` em `answers/`; o validador só avisa
-nesses arquivos antigos, e o vetor deles passa a incluir o arquétipo quando forem reauditados.
-Se as perguntas de arquétipo mudarem, os vetores já mesclados continuam com as alternativas da
-época da auditoria até a próxima reauditoria. O banco antigo (letras A–F) está preservado em
-`archetype-questions-v1.json`, só para leitura: `compute_vector` o usa quando o bloco arquivado tem
-as letras antigas, então recalcular um perfil antigo dá o mesmo vetor. Não há reauditoria em massa
-por causa da troca de banco.
+**Perfis já auditados continuam como estão.** Os que usaram o banco de 24 alternativas (`archetype-questions-v2.json`,
+bloco com chaves `sociedade/poder/economia/mundo/tecnologia`) e os mais antigos (letras A–F, `archetype-questions-v1.json`)
+são recalculados pelo banco da época, e `compute_vector` reconhece o formato sozinho. Só mudam de vetor quando
+forem reauditados. O bloco antigo ainda sai com `--prompt-block-v2`, só para teste.
+
+**Aviso medido (piloto de 2026-12):** as árvores têm poucos caminhos e as folhas tocam vários eixos com peso 2, então
+perfis vizinhos tendem a escolher as mesmas folhas e ficam um pouco mais parecidos (`social-democracia` x
+`socialismo-liberal` foi de 95,0% para 96,9%). Leia os avisos de duplicata do `validate.py` com atenção redobrada.
 
 ## Regras que não podem ser quebradas
 
