@@ -26,6 +26,21 @@ describe('WikiCatalogIndex', () => {
     expect(html).not.toContain('Catálogo');
   });
 
+  it('região e religião: universais aparecem em qualquer região, "global" mostra tudo', () => {
+    const items: WikiListItem[] = [
+      { ...people[0], id: 'br', regions: ['latam'], tags: { religion: ['catholic'] } },
+      { ...people[1], id: 'us', regions: ['europe'], tags: { religion: ['protestant', 'catholic'] } },
+      { ...people[2], id: 'uni', regions: [], tags: { religion: ['none'] } }
+    ];
+    const ids = (region: 'latam' | 'europe' | 'asia' | 'global', religion: string | null) => filterItems(items, null, '', undefined, { region, religion }).map((i) => i.id);
+    expect(ids('global', null)).toEqual(['br', 'us', 'uni']);
+    expect(ids('latam', null)).toEqual(['br', 'uni']);
+    expect(ids('asia', null)).toEqual(['uni']);
+    expect(ids('global', 'catholic')).toEqual(['br', 'us']);
+    expect(ids('europe', 'catholic')).toEqual(['us']);
+    expect(ids('global', 'none')).toEqual(['uni']);
+  });
+
   it('ideologias sem imagem viram o cartão colorido com o espectro', () => {
     const html = renderToStaticMarkup(
       <WikiCatalogIndex

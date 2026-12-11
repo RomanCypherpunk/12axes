@@ -67,6 +67,7 @@ export function LangToggle() {
       <summary aria-label={`${t.langToggleAria}: ${current.label}`} title={current.label}>
         <Flag>{current.flag}</Flag>
         <span className="e-lang-code">{current.short}</span>
+        <span className="e-lang-name">{current.label}</span>
         <svg className="e-lang-caret" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <path d="m6 9 6 6 6-6" />
         </svg>

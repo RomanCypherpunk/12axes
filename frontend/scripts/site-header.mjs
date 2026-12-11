@@ -61,7 +61,7 @@ export function siteHeader({ L, basePath, current, webView }) {
     (option, index) =>
       `<li><a href="${option.prefix}${basePath}" hreflang="${option.hreflang}" lang="${option.code}"${index === currentIndex ? ' aria-current="true"' : ''}>${FLAG_SVGS[index]}${option.label}</a></li>`
   ).join('');
-  const langLinks = `<details class="sh-lang"><summary aria-label="${esc(currentLang.label)}" title="${esc(currentLang.label)}">${FLAG_SVGS[currentIndex]}<span class="sh-lang-code">${currentLang.short}</span>${CARET}</summary><ul class="sh-lang-menu">${langMenu}</ul></details>`;
+  const langLinks = `<details class="sh-lang"><summary aria-label="${esc(currentLang.label)}" title="${esc(currentLang.label)}">${FLAG_SVGS[currentIndex]}<span class="sh-lang-code">${currentLang.short}</span><span class="sh-lang-name">${esc(currentLang.label)}</span>${CARET}</summary><ul class="sh-lang-menu">${langMenu}</ul></details>`;
   const web = webView ? `<a class="sh-btn sh-btn-ghost" href="${prefix}${webView}">${esc(L.s.navWebView)}</a>` : '';
   return `<header class="sh"><div class="sh-wrap">
   <a class="sh-logo" href="${home}" aria-label="12 axes"><b>12</b><span>axes</span></a>

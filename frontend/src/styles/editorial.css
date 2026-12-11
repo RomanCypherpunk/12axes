@@ -62,7 +62,12 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
   .e-nav .e-btn{display:none}
 }
 .e-lang,.e-nav-links .e-lang{position:relative;border:0;box-shadow:none}
-.e-lang>summary,.e-nav-links .e-lang>summary{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px 0 6px;border:1px solid var(--borda);border-radius:999px;cursor:pointer;list-style:none;font-size:13px;font-weight:600;color:var(--tinta);user-select:none}
+.e-lang>summary,.e-nav-links .e-lang>summary{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 12px 0 10px;border:1.5px solid #D2CEC2;border-radius:999px;cursor:pointer;list-style:none;font-size:13.5px;font-weight:600;color:#6F736E;user-select:none}
+.e-lang>summary:hover{background:#ECE8DC;color:var(--floresta,#102E24)}
+.e-lang .e-lang-name{display:none;font-size:13.5px;font-weight:600;line-height:1}
+/* Nome do idioma por extenso (igual ao quiz) onde a barra tem folga e no menu do celular; no meio, só a sigla, para a barra não quebrar. */
+@media (min-width:1400px){.e-nav .e-lang .e-lang-code{display:none}.e-nav .e-lang .e-lang-name{display:inline}}
+@media (max-width:1260px){.e-nav .e-lang .e-lang-code{display:none}.e-nav .e-lang .e-lang-name{display:inline}}
 .e-lang>summary::-webkit-details-marker{display:none}
 .e-lang .e-lang-code{font-size:13px;font-weight:600;line-height:1;letter-spacing:.02em}
 .e-lang>summary:focus-visible{outline:3px solid var(--carmim);outline-offset:2px}

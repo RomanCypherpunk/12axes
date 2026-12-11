@@ -13,7 +13,11 @@
 .sh .sh-links a[aria-current]{color:#101010;font-weight:600}
 /* Seletor de idioma: a bolinha fica sobre a bandeira atual (igual ao da home, .e-lang). */
 .sh .sh-lang{position:relative}
-.sh .sh-lang>summary{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px 0 6px;border:1px solid #E2DDCF;border-radius:999px;cursor:pointer;list-style:none;font-size:13px;font-weight:600;color:#101010;user-select:none}
+.sh .sh-lang>summary{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 12px 0 10px;border:1.5px solid #D2CEC2;border-radius:999px;cursor:pointer;list-style:none;font-size:13.5px;font-weight:600;color:#6F736E;user-select:none}
+.sh .sh-lang>summary:hover{background:#ECE8DC;color:#102E24}
+.sh .sh-lang .sh-lang-name{display:none}
+/* Nome do idioma por extenso (igual ao quiz) só onde a barra tem folga; antes disso fica a sigla, para a barra não quebrar. */
+@media (min-width:1400px){.sh .sh-lang .sh-lang-code{display:none}.sh .sh-lang .sh-lang-name{display:inline}}
 .sh .sh-lang>summary::-webkit-details-marker{display:none}
 .sh .sh-lang .sh-flag{width:22px;height:22px;flex:none;border-radius:50%;stroke:none}
 .sh .sh-caret{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s ease}
