@@ -119,6 +119,9 @@ export interface Strings {
   doneView: string;
   doneRetake: string;
   editAnswersButton: string;
+  simulateButton: string;
+  simulateApply: string;
+  simulateCancel: string;
   editAnswersTitle: string;
   editAnswersGroupsAria: string;
   editAnswersArchetype: string;

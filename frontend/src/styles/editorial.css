@@ -1122,7 +1122,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .e-cmpp h2:focus{outline:none}
 
 /* ── Editar respostas: os 12 eixos à esquerda, as perguntas do eixo como um baralho à direita ── */
-.e-axes-edit{display:flex;justify-content:flex-end;margin-top:20px}
+.e-axes-edit{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;margin-top:20px}
 /* Lápis e texto, sem contorno de botão. */
 .e-axes-edit-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border:0;border-radius:10px;background:none;color:#4A5565;font:400 14px var(--font-body);cursor:pointer;transition:color .15s,background .15s}
 .e-axes-edit-btn svg{flex:none;width:22px;height:22px}
@@ -2092,3 +2092,13 @@ html[data-quiz-theme="dark"] .e-dcard.e-strong .e-tag-white{background:#F4F1E8;c
 .e-near-tile-flag{flex:none;width:48px;height:32px;object-fit:cover;border-radius:5px}
 .e-near-tile-logo{flex:none;width:44px;height:44px;object-fit:contain;padding:3px;box-sizing:border-box;background:#fff;border-radius:10px;border:1px solid var(--borda)}
 html[data-quiz-theme="dark"] .e-near-tile-logo{background:#E4E1D6}
+
+/* ── Simular livremente: o ponto de cada eixo vira um controle arrastável ── */
+.e-asim{position:absolute;left:-10px;right:-10px;top:50%;width:calc(100% + 20px);height:36px;margin:0;transform:translateY(-50%);opacity:0;cursor:grab;touch-action:pan-y}
+.e-asim:active{cursor:grabbing}
+.e-simulating .e-adot,.e-simulating .e-afill{transition:none}
+.e-simulating .e-adot{box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 22%,transparent)}
+.e-axes-apply-btn{padding:9px 18px;border:0;border-radius:10px;background:var(--tinta);color:var(--superficie);font:500 14px var(--font-body);cursor:pointer}
+.e-axes-apply-btn:hover{opacity:.88}
+.e-axes-apply-btn:focus-visible{outline:3px solid var(--carmim);outline-offset:2px}
+.e-axes-apply-btn:disabled,.e-axes-edit-btn:disabled{opacity:.55;cursor:default}

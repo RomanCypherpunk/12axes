@@ -65,11 +65,13 @@ interface ResultsScreenProps {
   religion?: Religion | null;
   /** Abre a edição das respostas; só vem quando este navegador guardou as respostas deste resultado. */
   onEditAnswers?: () => void;
+  /** Simulação livre dos eixos: carrega os resultados da combinação escolhida. */
+  onSimulate?: (leftPercents: Record<string, number>) => void | Promise<void>;
   /** Respostas deste resultado, quando este navegador as tem: o relatório pago usa para mostrar o que mais pesou em cada eixo. */
   premiumAnswers?: SavedAnswers | null;
 }
 
-export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, premiumAnswers }: ResultsScreenProps) {
+export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, premiumAnswers }: ResultsScreenProps) {
   const top = result.topMatch;
   const PAYWALL_ENABLED = useMemo(
     () =>
@@ -335,7 +337,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           {actions}
           {error && <p className="inline-error" role="alert">{error}</p>}
 
-          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
+          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} onSimulate={onSimulate} />
 
           <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
 
