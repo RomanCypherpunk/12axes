@@ -68,7 +68,7 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 **Descrição:** Compara confiança em eleições, anarquia, conselhos, organização voluntária, participação, oposição e instituições democráticas com preferência por liderança forte, tecnocracia, monarquia ou regimes autoritários.
 
-**Como as questões operacionalizam o eixo:** eleições livres, voto universal e secreto, direitos da oposição e da imprensa, cortes constitucionais, referendos, revogação de mandatos, sorteio de cargos e assembleias aparecem no polo democrático. Liderança de exceção, governo sem Congresso, tecnocracia, monarquia, restrição do sufrágio, continuidade pelo desempenho e legitimidade de ditaduras aparecem no polo autocrático. Este eixo mede **quem deve governar e sob quais controles**, não a divisão federal ou unitária do Estado.
+**Como as questões operacionalizam o eixo:** eleições livres, voto universal e secreto, direitos da oposição, transparência de contratos e gastos públicos, cortes constitucionais, referendos, revogação de mandatos, sorteio de cargos e assembleias aparecem no polo democrático. Liderança de exceção, governo sem Congresso, tecnocracia, monarquia, restrição do sufrágio, continuidade pelo desempenho e legitimidade de ditaduras aparecem no polo autocrático. Este eixo mede **quem deve governar e sob quais controles**, não a divisão federal ou unitária do Estado.
 
 ---
 
