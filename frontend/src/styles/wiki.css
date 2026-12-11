@@ -165,3 +165,38 @@
 .e-wiki-values .e-values-grid .e-dim-row strong{overflow-wrap:anywhere;hyphens:auto;white-space:normal}
 .e-wiki-values .e-values-grid .e-dim-row .e-vcoin{flex:none}
 @media (max-width:760px){.e-wiki-values .e-dims.e-values-grid.e-values-2x4{grid-template-columns:minmax(0,1fr)}.e-wiki-value-group h2{font-size:20px}}
+
+/* ── Modo escuro da wiki ─────────────────────────────────────────────────────────────────────── */
+html[data-quiz-theme="dark"] .e-wiki-hero h1,html[data-quiz-theme="dark"] .e-wiki-phrase{color:var(--text-strong)}
+html[data-quiz-theme="dark"] .e-wiki-kicker{color:#E0626B}
+html[data-quiz-theme="dark"] .e-wiki-chips button[aria-pressed="true"]{background:#2E7D5F;border-color:#2E7D5F}
+html[data-quiz-theme="dark"] .e-wiki-pref-menu button:hover{background:rgba(236,232,220,.08)}
+html[data-quiz-theme="dark"] .e-wiki-photo figcaption{background:rgba(0,0,0,.6)}
+html[data-quiz-theme="dark"] .e-wiki-cta{background:#16241E}
+/* Rodapé gerado da wiki (fora do React). */
+html[data-quiz-theme="dark"] footer.foot{background:#0B0D0C;color:#ECE8DC}
+html[data-quiz-theme="dark"] footer.foot .logo,html[data-quiz-theme="dark"] footer.foot .logo b{color:#ECE8DC}
+html[data-quiz-theme="dark"] footer.foot p{color:#A9A79C}
+/* Cabeçalho gerado da wiki (fora do React) no modo escuro. */
+html[data-quiz-theme="dark"] .sh .sh-theme-sun{display:block}
+html[data-quiz-theme="dark"] .sh .sh-theme-moon{display:none}
+html[data-quiz-theme="dark"] .sh{background:rgba(18,21,19,.9);border-bottom-color:#2D332F}
+html[data-quiz-theme="dark"] .sh .sh-logo{color:#ECE8DC}
+html[data-quiz-theme="dark"] .sh .sh-logo b{color:#7CC4A5}
+html[data-quiz-theme="dark"] .sh .sh-links a{color:#A9A79C}
+html[data-quiz-theme="dark"] .sh .sh-links a:hover,html[data-quiz-theme="dark"] .sh .sh-links a[aria-current]{color:#F4F1E8}
+html[data-quiz-theme="dark"] .sh .sh-lang>summary,html[data-quiz-theme="dark"] .sh .sh-theme{border-color:#3A403B;color:#B5B3A8}
+html[data-quiz-theme="dark"] .sh .sh-lang>summary:hover,html[data-quiz-theme="dark"] .sh .sh-theme:hover{background:#232824;color:#F4F1E8}
+html[data-quiz-theme="dark"] .sh .sh-lang-menu,html[data-quiz-theme="dark"] .sh .sh-menu-list{background:#1A1E1B;border-color:#2D332F;box-shadow:0 12px 32px -12px rgba(0,0,0,.7)}
+html[data-quiz-theme="dark"] .sh .sh-links .sh-lang-menu a,html[data-quiz-theme="dark"] .sh .sh-menu-list>a:not(.sh-btn),html[data-quiz-theme="dark"] .sh .sh-menu>summary{color:#ECE8DC}
+html[data-quiz-theme="dark"] .sh .sh-links .sh-lang-menu a:hover,html[data-quiz-theme="dark"] .sh .sh-menu-list>a[aria-current]{background:#232824}
+html[data-quiz-theme="dark"] .sh .sh-btn-primary{background:#2E7D5F;color:#F4F1E8}
+html[data-quiz-theme="dark"] .sh .sh-btn-primary:hover{background:#38916F}
+html[data-quiz-theme="dark"] .sh .sh-btn-ghost{border-color:#ECE8DC;color:#ECE8DC}
+html[data-quiz-theme="dark"] .sh a:focus-visible,html[data-quiz-theme="dark"] .sh button:focus-visible{outline-color:#E0626B}
+html[data-quiz-theme="dark"] .e-wiki-pref-menu button[aria-current="true"]{background:#2E7D5F}
+html[data-quiz-theme="dark"] .e-wiki-chips button[aria-pressed="true"] small{color:#E4EEF6}
+
+html[data-quiz-theme="dark"] .e-wiki .e-wiki-ideo-side .e-wiki-near :is(a.e-dim-row,a.e-wiki-tinted){background:rgba(0,0,0,.3)}
+html[data-quiz-theme="dark"] a.e-wiki-tinted :is(.e-dim,strong){color:#F4F1E8}
+

@@ -225,21 +225,21 @@ export function PoliticalCompassSection({ position, category, ideologyId, moralA
       label: t.dimensionLabels.political,
       name: t.compassSpectrumLabels[spectrum.key],
       description: t.compassSpectrumDescriptions[spectrum.key],
-      style: { '--cat': spectrum.base, '--cat-bg': spectrum.bg } as CSSProperties
+      style: { '--cat-base': spectrum.base, '--cat-pastel': spectrum.bg } as CSSProperties
     },
     {
       key: `economic:${economic}`,
       label: t.dimensionLabels.economic,
       name: economicName(t, economic, method),
       description: t.compassEconomicDescriptions[economic],
-      style: { '--cat': economicColor, '--cat-bg': economicBg } as CSSProperties
+      style: { '--cat-base': economicColor, '--cat-pastel': economicBg } as CSSProperties
     },
     {
       key: `social:${social}`,
       label: t.dimensionLabels.social,
       name: t.compassSocialLabels[social],
       description: t.compassSocialDescriptions[social],
-      style: { '--cat': socialBase, '--cat-bg': socialBg } as CSSProperties
+      style: { '--cat-base': socialBase, '--cat-pastel': socialBg } as CSSProperties
     }
   ];
 

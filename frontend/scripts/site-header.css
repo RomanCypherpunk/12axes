@@ -53,3 +53,9 @@
 /* Hindi: o espaçamento negativo e a entrelinha apertada desmontam o devanágari. */
 :root:lang(hi) * { letter-spacing: normal !important; }
 :root:lang(hi) h1, :root:lang(hi) h2 { line-height: 1.3 !important; }
+
+/* Botão do modo escuro (só nas páginas da wiki) e o cabeçalho no modo escuro. */
+.sh .sh-theme{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1.5px solid #D2CEC2;border-radius:50%;background:transparent;color:#5B5A55;cursor:pointer}
+.sh .sh-theme:hover{background:#ECE8DC;color:#102E24}
+.sh .sh-theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sh .sh-theme-sun{display:none}

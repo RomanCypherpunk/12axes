@@ -43,6 +43,7 @@
   --line: #E2DDCF;
   --line-strong: rgba(16, 16, 16, 0.16);
 
+  --on-solid: #F4F1E8;
   --accent: var(--green-500);
   --accent-bright: var(--green-400);
   --accent-deep: var(--green-700);
@@ -265,4 +266,80 @@ a {
 :root:lang(zh) .e-lang-code,
 :root:lang(zh) .sh-lang-code {
   white-space: nowrap;
+}
+
+/* ── Modo escuro ─────────────────────────────────────────────────────────
+   O atributo fica no <html> (useQuizTheme), porque o painel (?) e o tooltip do glossário renderizam fora do app-shell. */
+html[data-quiz-theme="dark"] {
+  color-scheme: dark;
+
+  --green-50: #16241E;
+  --green-100: #1E3329;
+  --green-400: #5FB08E;
+  --green-500: #3C906E;
+  --green-600: #2C7157;
+  --green-700: #245E48;
+  --green-800: #1B4837;
+  --red-50: #2A1618;
+  --red-100: #3A1B1F;
+  --red-400: #E0626B;
+  --red-500: #C0343F;
+  --red-600: #A82B36;
+  --red-700: #8F1F28;
+
+  --ink-950: #F4F1E8;
+  --ink-900: #ECE8DC;
+  --ink-700: #B5B3A8;
+  --ink-500: #8A887E;
+  --ink-400: #8E8C82;
+  --ink-300: #4A4D47;
+  --ink-100: #2D332F;
+  --ink-50: #232824;
+
+  --canvas: #121513;
+  --paper: #121513;
+  --paper-soft: #1A1E1B;
+  --bg: #121513;
+  --surface: #1A1E1B;
+  --surface-soft: #1A1E1B;
+  --text: #ECE8DC;
+  --text-strong: #F4F1E8;
+  --text-muted: #A9A79C;
+  --text-soft: #8F9086;
+  --line: #2D332F;
+  --line-strong: rgba(236, 232, 220, 0.2);
+
+  --nav-solid: rgba(18, 21, 19, 0.97);
+  --accent: #5FB08E;
+  --accent-bright: #7CC4A5;
+  --accent-deep: #348264;
+  --accent-soft: #16241E;
+  --critical: #E0626B;
+  --critical-deep: #C0343F;
+  --critical-soft: #2A1618;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 14px 30px -18px rgba(0, 0, 0, 0.7);
+  --shadow-lg: 0 26px 52px -28px rgba(0, 0, 0, 0.8);
+  --glass-tint: rgba(26, 30, 27, 0.92);
+  --glass-tint-strong: rgba(26, 30, 27, 0.97);
+  --grad-mesh:
+    radial-gradient(42% 38% at 8% 2%, rgba(95, 176, 142, 0.07), transparent 70%),
+    radial-gradient(40% 36% at 96% 0%, rgba(224, 98, 107, 0.04), transparent 72%);
+
+  --papel: #121513;
+  --floresta: #3C906E;
+  --carmim: #E0626B;
+  --tinta: #F4F1E8;
+  --superficie: #1A1E1B;
+  --borda: #2D332F;
+  --neutro: #232824;
+  --texto-suave: #A9A79C;
+  --painel: #1A1E1B;
+  --linha: #2D332F;
+  --floresta-claro: #1E3329;
+
+  --quiz-green-50: #16241E;
+  --qp-chumbo: #B5B3A8;
 }

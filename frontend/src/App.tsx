@@ -376,7 +376,7 @@ function MainApp() {
   const [error, setError] = useState<string | null>(null);
   const [archetypeIndex, setArchetypeIndex] = useState(0);
   const [archetypeChoices, setArchetypeChoices] = useState<Record<string, string>>({});
-  const quizTheme = useQuizTheme(screen === 'quiz' || screen === 'archetype');
+  const quizTheme = useQuizTheme(true);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   // Quiz deixado pela metade em outra visita (ou antes de um erro/recarga).
   const [savedProgress, setSavedProgress] = useState<SavedProgress | null>(() =>
@@ -1085,7 +1085,10 @@ function MainApp() {
                 <a href="#como-funciona">{t.navHow}</a>
                 <a href="#guia-eixos">{t.navAxes}</a>
                 <CatalogLinks showCompare={false} />
-                <LangToggle />
+                <div className="e-nav-prefs">
+                  <LangToggle />
+                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+                </div>
               </NavLinks>
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={openVariantChooser}>
                 {t.navStart} <ArrowIcon />
@@ -1111,6 +1114,7 @@ function MainApp() {
           {screen === 'results' && (
             <div className="e-nav-actions">
               <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => void changeResultPrefs({ region })} onReligion={(value) => void changeResultPrefs({ religion: value })} />
+              <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
                 {t.redoQuiz} <ArrowIcon />
               </button>

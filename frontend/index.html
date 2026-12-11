@@ -280,6 +280,11 @@
       }
     </script>
     <!-- Google tag (gtag.js) -->
+    <script>
+      try {
+        if (localStorage.getItem('12axes:quiz-theme') === 'dark') document.documentElement.setAttribute('data-quiz-theme', 'dark');
+      } catch (e) {}
+    </script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-JF63DF6BNM"></script>
     <script>
       window.dataLayer = window.dataLayer || [];

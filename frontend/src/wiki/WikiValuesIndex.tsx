@@ -28,7 +28,7 @@ export interface WikiValuesIndexProps {
 }
 
 // Mesmas moedas e caixas da seção "Valores aproximados" dos resultados, no verde escuro do site (nos resultados a cor vem da ideologia de quem fez o teste).
-const COIN_COLORS = { '--cat': 'var(--floresta)', '--cat-bg': '#DCE6E0' } as CSSProperties;
+const COIN_COLORS = { '--cat-base': '#102E24', '--cat-pastel': '#DCE6E0' } as CSSProperties;
 
 // Sem acento e em minúsculas, para a busca achar "Nação" digitando "nacao".
 const fold = (value: string): string => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();

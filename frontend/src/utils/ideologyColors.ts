@@ -148,10 +148,10 @@ export function resolveIdeologyColor(category: string, ideologyId?: string): Ide
 /** Variáveis CSS que os componentes editoriais leem (--cat/--cat-bg ou --c/--cb). */
 export function catStyle(category: string, ideologyId?: string): Record<string, string> {
   const color = resolveIdeologyColor(category, ideologyId);
-  return { '--cat': color.base, '--cat-bg': color.bg };
+  return { '--cat-base': color.base, '--cat-pastel': color.bg };
 }
 
 export function localCatStyle(category: string, ideologyId?: string): Record<string, string> {
   const color = resolveIdeologyColor(category, ideologyId);
-  return { '--c': color.base, '--cb': color.bg };
+  return { '--c-base': color.base, '--c-pastel': color.bg };
 }

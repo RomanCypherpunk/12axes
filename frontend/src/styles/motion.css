@@ -225,7 +225,7 @@ a:hover > .e-arr { transform: translateX(4px); }
 @supports (animation-timeline: scroll()) {
   @keyframes e-m-nav-shade {
     to {
-      background: rgba(244, 241, 232, 0.97);
+      background: var(--nav-solid, rgba(244, 241, 232, 0.97));
       box-shadow: 0 10px 30px rgba(16, 16, 16, 0.07);
     }
   }

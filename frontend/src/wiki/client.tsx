@@ -12,3 +12,16 @@ const data = document.getElementById('wiki-props');
 if (root && data?.textContent) {
   hydrateRoot(root, wikiElement(JSON.parse(data.textContent) as WikiProps));
 }
+
+// Botão do modo escuro no cabeçalho gerado (fora do React): guarda a escolha na mesma chave do quiz e dos resultados.
+document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
+  const html = document.documentElement;
+  const next = html.getAttribute('data-quiz-theme') === 'dark' ? 'light' : 'dark';
+  if (next === 'dark') html.setAttribute('data-quiz-theme', 'dark');
+  else html.removeAttribute('data-quiz-theme');
+  try {
+    window.localStorage.setItem('12axes:quiz-theme', next);
+  } catch {
+    // Armazenamento bloqueado: a escolha vale só nesta página.
+  }
+});

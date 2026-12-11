@@ -11950,8 +11950,9 @@
   --z-gap: var(--paper, #f4f1e8);
   --track:
     repeating-linear-gradient(to right,
-      transparent 0, transparent calc(100% / 7 - 1.5px),
-      var(--z-gap) calc(100% / 7 - 1.5px), var(--z-gap) calc(100% / 7)),
+      var(--z-gap) 0, var(--z-gap) 1px,
+      transparent 1px, transparent calc(100% / 7 - 1px),
+      var(--z-gap) calc(100% / 7 - 1px), var(--z-gap) calc(100% / 7)),
     linear-gradient(to right,
       var(--z-red) calc(100% / 7),
       var(--z-red-mid) calc(100% / 7) calc(200% / 7),
@@ -12506,76 +12507,7 @@
    O atributo fica no <html> só enquanto o quiz está na tela (useQuizTheme), porque o painel (?)
    e o tooltip do glossário renderizam fora do app-shell. Primeiro os tokens, depois os pontos
    com cor fixa. */
-html[data-quiz-theme="dark"] {
-  color-scheme: dark;
-
-  --green-50: #16241E;
-  --green-100: #1E3329;
-  --green-400: #5FB08E;
-  --green-500: #348264;
-  --green-600: #2C7157;
-  --green-700: #245E48;
-  --green-800: #1B4837;
-  --red-50: #2A1618;
-  --red-100: #3A1B1F;
-  --red-400: #E0626B;
-  --red-500: #C0343F;
-  --red-600: #A82B36;
-  --red-700: #8F1F28;
-
-  --ink-950: #F4F1E8;
-  --ink-900: #ECE8DC;
-  --ink-700: #B5B3A8;
-  --ink-500: #8A887E;
-  --ink-400: #6F6E66;
-  --ink-300: #4A4D47;
-  --ink-100: #2D332F;
-  --ink-50: #232824;
-
-  --canvas: #121513;
-  --paper: #121513;
-  --paper-soft: #1A1E1B;
-  --bg: #121513;
-  --surface: #1A1E1B;
-  --surface-soft: #1A1E1B;
-  --text: #ECE8DC;
-  --text-strong: #F4F1E8;
-  --text-muted: #A9A79C;
-  --text-soft: #7E7F76;
-  --line: #2D332F;
-  --line-strong: rgba(236, 232, 220, 0.2);
-
-  --accent: #5FB08E;
-  --accent-bright: #7CC4A5;
-  --accent-deep: #348264;
-  --accent-soft: #16241E;
-  --critical: #E0626B;
-  --critical-deep: #C0343F;
-  --critical-soft: #2A1618;
-
-  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.4);
-  --shadow-md: 0 14px 30px -18px rgba(0, 0, 0, 0.7);
-  --shadow-lg: 0 26px 52px -28px rgba(0, 0, 0, 0.8);
-  --glass-tint: rgba(26, 30, 27, 0.92);
-  --glass-tint-strong: rgba(26, 30, 27, 0.97);
-  --grad-mesh:
-    radial-gradient(42% 38% at 8% 2%, rgba(95, 176, 142, 0.07), transparent 70%),
-    radial-gradient(40% 36% at 96% 0%, rgba(224, 98, 107, 0.04), transparent 72%);
-
-  --papel: #121513;
-  --floresta: #348264;
-  --carmim: #E0626B;
-  --tinta: #F4F1E8;
-  --superficie: #1A1E1B;
-  --borda: #2D332F;
-  --neutro: #232824;
-  --texto-suave: #A9A79C;
-  --floresta-claro: #1E3329;
-
-  --quiz-green-50: #16241E;
-  --qp-chumbo: #B5B3A8;
-}
+/* Os tokens do modo escuro estão em tokens.css (a wiki também os usa). */
 
 html[data-quiz-theme="dark"] .e-nav {
   background: rgba(18, 21, 19, 0.9);

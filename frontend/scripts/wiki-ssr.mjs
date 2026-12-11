@@ -75,7 +75,8 @@ const json = (value) => JSON.stringify(value, (key, item) => (UNUSED_PROPS.test(
 function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, gaSnippet, escapeHtml, body, props, assets, webView, current }) {
   const head = catalogHead(L, { site, basePath, title, description, ogType, ogImage, css: '/wiki-shell.css', jsonLd, gaSnippet, escapeHtml }).replace(
     '</head>',
-    `${assets.css.map((href) => `<link rel="stylesheet" href="${href}" />`).join('\n    ')}
+    `<script>try{if(localStorage.getItem('12axes:quiz-theme')==='dark')document.documentElement.setAttribute('data-quiz-theme','dark')}catch(e){}</script>
+    ${assets.css.map((href) => `<link rel="stylesheet" href="${href}" />`).join('\n    ')}
     <script>window.__WIKI_LANG=${json(L.locale)}</script>
     <script type="module" src="${assets.js}"></script>
   </head>`
@@ -85,7 +86,7 @@ function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, 
 <html lang="${L.s.htmlLang}">
   ${head}
   <body>
-${siteHeader({ L, basePath, current, webView })}
+${siteHeader({ L, basePath, current, webView, themeToggle: true })}
 <div id="wiki-root">${body}</div>
 <script type="application/json" id="wiki-props">${json(props)}</script>
 <footer class="foot"><div class="wrap"><a class="logo" href="${home}"><b>12</b><span>axes</span></a><p>12axes.vercel.app</p></div></footer>

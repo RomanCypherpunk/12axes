@@ -19,7 +19,7 @@ function readStored(): string | null {
 }
 
 /**
- * Tema escuro só enquanto o quiz está na tela (`active`). O atributo vai no <html> e não no
+ * Tema escuro em todo o site enquanto `active`. O atributo vai no <html> e não no
  * app-shell porque o painel (?) e o tooltip do glossário renderizam fora dele.
  */
 export function useQuizTheme(active: boolean) {

@@ -32,6 +32,14 @@ const LANG_OPTIONS = [
   { code: 'hi', prefix: '/hi', hreflang: 'hi', label: 'हिन्दी', short: 'HI' }
 ];
 
+const THEME_LABEL = {
+  pt: 'Alternar modo escuro', en: 'Toggle dark mode', es: 'Alternar modo oscuro', de: 'Dunkelmodus umschalten', it: 'Attiva/disattiva modalità scura',
+  ru: 'Переключить тёмную тему', fr: 'Basculer le mode sombre', zh: '切换深色模式', hi: 'डार्क मोड बदलें'
+};
+const THEME_ICONS =
+  '<svg class="sh-theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3h.393a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 2.992z"/></svg>' +
+  '<svg class="sh-theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /**
@@ -41,7 +49,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  * @param {string} [o.current] books | values | ideologies | personalities | countries | parties
  * @param {string} [o.webView] caminho da teia sem prefixo (ex.: /tree/ideologies?id=anarquismo)
  */
-export function siteHeader({ L, basePath, current, webView }) {
+export function siteHeader({ L, basePath, current, webView, themeToggle = false }) {
   const prefix = L.s.prefix;
   const home = prefix || '/';
   const links = [
@@ -63,9 +71,10 @@ export function siteHeader({ L, basePath, current, webView }) {
   ).join('');
   const langLinks = `<details class="sh-lang"><summary aria-label="${esc(currentLang.label)}" title="${esc(currentLang.label)}">${FLAG_SVGS[currentIndex]}<span class="sh-lang-code">${currentLang.short}</span><span class="sh-lang-name">${esc(currentLang.label)}</span>${CARET}</summary><ul class="sh-lang-menu">${langMenu}</ul></details>`;
   const web = webView ? `<a class="sh-btn sh-btn-ghost" href="${prefix}${webView}">${esc(L.s.navWebView)}</a>` : '';
+  const theme = themeToggle ? `<button class="sh-theme" type="button" data-theme-toggle aria-label="${esc(THEME_LABEL[L.locale] ?? THEME_LABEL.en)}" title="${esc(THEME_LABEL[L.locale] ?? THEME_LABEL.en)}">${THEME_ICONS}</button>` : '';
   return `<header class="sh"><div class="sh-wrap">
   <a class="sh-logo" href="${home}" aria-label="12 axes"><b>12</b><span>axes</span></a>
   <nav class="sh-links" aria-label="${esc(L.s.navCatalog)}">${links}${langLinks}</nav>
-  <div class="sh-actions">${web}<a class="sh-btn sh-btn-primary sh-start" href="${home}">${esc(L.s.navStart)} ${ARROW}</a><details class="sh-menu"><summary aria-label="${esc(L.s.navCatalog)}">${BURGER}</summary><div class="sh-menu-list">${links}<a class="sh-btn sh-btn-primary" href="${home}">${esc(L.s.navStart)} ${ARROW}</a></div></details></div>
+  <div class="sh-actions">${theme}${web}<a class="sh-btn sh-btn-primary sh-start" href="${home}">${esc(L.s.navStart)} ${ARROW}</a><details class="sh-menu"><summary aria-label="${esc(L.s.navCatalog)}">${BURGER}</summary><div class="sh-menu-list">${links}<a class="sh-btn sh-btn-primary" href="${home}">${esc(L.s.navStart)} ${ARROW}</a></div></details></div>
 </div></header>`;
 }

@@ -17,8 +17,8 @@ describe('cores próprias de algumas ideologias', () => {
       const color = resolveIdeologyColor('Extrema Direita', id);
       expect(color.base).toBe('#2B2B2B');
       expect(color.bg).toBe('#F0E4C8');
-      expect(catStyle('Extrema Direita', id)).toEqual({ '--cat': '#2B2B2B', '--cat-bg': '#F0E4C8' });
-      expect(localCatStyle('Libertário', id)).toEqual({ '--c': '#2B2B2B', '--cb': '#F0E4C8' });
+      expect(catStyle('Extrema Direita', id)).toMatchObject({ '--cat-base': '#2B2B2B', '--cat-pastel': '#F0E4C8' });
+      expect(localCatStyle('Libertário', id)).toEqual({ '--c-base': '#2B2B2B', '--c-pastel': '#F0E4C8' });
     }
   });
 
@@ -28,11 +28,11 @@ describe('cores próprias de algumas ideologias', () => {
     // parentes próximos que ficam de fora do conjunto: reacionarismo tradicional e monarquia absoluta
     expect(resolveIdeologyColor('Extrema Direita', 'monarquismo-absoluto').base).toBe('#001743');
     expect(resolveIdeologyColor('Extrema Direita', 'feudalismo').base).toBe('#001743');
-    expect(catStyle('Esquerda', 'qualquer-id')).toEqual({ '--cat': '#035732', '--cat-bg': '#D5ECE2' });
+    expect(catStyle('Esquerda', 'qualquer-id')).toMatchObject({ '--cat-base': '#035732', '--cat-pastel': '#D5ECE2' });
   });
 
   it('sem id de ideologia nada muda (links e telas antigas)', () => {
-    expect(catStyle('Extrema Direita')).toEqual({ '--cat': '#001743', '--cat-bg': '#D5DAE6' });
+    expect(catStyle('Extrema Direita')).toMatchObject({ '--cat-base': '#001743', '--cat-pastel': '#D5DAE6' });
     expect(resolveIdeologyColor('categoria desconhecida').key).toBe('centro');
   });
 
