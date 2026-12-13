@@ -386,7 +386,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .e-toc a{display:flex;gap:12px;align-items:center;padding:9px 10px;border-radius:12px;text-decoration:none;font-size:14.5px}
 .e-toc a:hover{background:var(--neutro)}
 .e-toc a.e-on{background:var(--cat-bg);color:var(--cat);font-weight:600}
-/* Relatório pago: 15 itens, então o menu fica compacto (o do resultado grátis não muda). */
+/* Menu compacto, igual para o resultado grátis e o pago: são até 20 itens. */
 .e-toc.e-toc-premium{padding:16px 10px 12px;max-height:calc(100dvh - 124px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--borda) transparent}
 .e-toc-premium p{padding:0 10px 8px;font-size:11px;margin:0}
 .e-toc-premium .e-toc-group{margin-top:10px;padding:12px 10px 6px;border-top:1px solid var(--borda);color:var(--cat)}

@@ -28,6 +28,12 @@ const PREMIUM_SECTIONS = [
   { id: 'premium-paises', label: () => t.resultsNavLiving }
 ];
 
+// Fecha o menu: as duas seções de comparação, depois do relatório (ou do convite a ele).
+const COMPARE_SECTIONS = [
+  { id: 'comparar-pessoa', label: () => t.resultsNavOtherPerson },
+  { id: 'comparar', label: () => t.resultsNavCompareAnalysis }
+];
+
 // Sem livros recomendados, sem partidos, sem eleição ativa ou sem os eixos da bússola, a seção não é renderizada: o item some e a numeração se ajusta.
 interface ResultsNavProps {
   hasElections?: boolean;
@@ -52,8 +58,10 @@ export function ResultsNav({ hasElections = false, hasBooks = true, hasCompass =
     ({ id }) => (id !== 'eleicoes' || hasElections) && (id !== 'livros' || hasBooks) && (id !== 'bussola' || hasCompass) && (id !== 'partidos' || hasParties) && (id !== 'valores' || hasValues)
   );
   const locked: NavItem[] = !premium && premiumTarget !== null ? [{ id: premiumTarget, label: () => t.resultsNavReport }] : [];
-  const sections: NavItem[] = [...base, ...(premium ? PREMIUM_SECTIONS : locked)];
+  const compare: NavItem[] = only ? [] : COMPARE_SECTIONS;
+  const sections: NavItem[] = [...base, ...(premium ? PREMIUM_SECTIONS : locked), ...compare];
   const firstPremium = premium ? base.length : -1;
+  const firstCompare = compare.length > 0 ? sections.length - compare.length : -1;
 
   const [active, setActive] = useState(SECTIONS[0].id);
   const navRef = useRef<HTMLElement>(null);
@@ -107,13 +115,14 @@ export function ResultsNav({ hasElections = false, hasBooks = true, hasCompass =
   }, [active]);
 
   return (
-    <nav ref={navRef} className={premium ? 'e-panel e-toc e-toc-premium' : 'e-panel e-toc'} aria-label={t.navOnThisPage}>
+    <nav ref={navRef} className="e-panel e-toc e-toc-premium" aria-label={t.navOnThisPage}>
       <p className="e-toc-title">{t.navOnThisPage}</p>
       {sections.map(({ id, label }, index) => {
         const isLocked = !premium && id === premiumTarget;
         return (
           <div key={id} className="e-toc-row">
             {index === firstPremium && <p className="e-toc-group">{t.resultsNavPremiumGroup}</p>}
+            {index === firstCompare && <p className="e-toc-group">{t.resultsNavCompareGroup}</p>}
             <a href={`#${id}`} className={[active === id ? 'e-on' : '', isLocked ? 'e-toc-locked' : ''].filter(Boolean).join(' ') || undefined} aria-current={active === id ? 'location' : undefined}>
               {label()}
               {isLocked && <LockIcon className="e-toc-lock" />}

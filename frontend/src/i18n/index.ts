@@ -396,6 +396,9 @@ export interface Strings {
   navOnThisPage: string;
   resultsNavReport: string;
   resultsNavPremiumGroup: string;
+  resultsNavCompareGroup: string;
+  resultsNavOtherPerson: string;
+  resultsNavCompareAnalysis: string;
   resultsNavAxisByAxis: string;
   resultsNavDisagree: string;
   resultsNavGovernment: string;
