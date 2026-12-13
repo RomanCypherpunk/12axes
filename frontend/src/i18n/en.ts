@@ -247,6 +247,8 @@ export const en: Strings = {
   peopleOther: 'Someone else',
   peopleBoth: 'You two',
   compareBoth: 'Both',
+  peopleGroup: 'You all',
+  compareGroup: 'Together',
   peopleShare: 'Share comparison',
   shareCompareLabel: 'COMPARISON',
   shareCompareFilePrefix: '12axes-comparison',

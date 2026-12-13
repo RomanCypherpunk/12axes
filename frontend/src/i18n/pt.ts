@@ -249,6 +249,8 @@ export const pt: Strings = {
   peopleOther: 'Outra pessoa',
   peopleBoth: 'Vocês',
   compareBoth: 'Os dois',
+  peopleGroup: 'Vocês',
+  compareGroup: 'Juntos',
   peopleShare: 'Compartilhar comparação',
   shareCompareLabel: 'COMPARAÇÃO',
   shareCompareFilePrefix: '12axes-comparacao',

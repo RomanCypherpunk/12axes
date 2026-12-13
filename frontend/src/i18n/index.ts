@@ -293,6 +293,8 @@ export interface Strings {
   peopleYou: string;
   peopleOther: string;
   peopleBoth: string;
+  peopleGroup: string;
+  compareGroup: string;
   compareBoth: string;
   peopleShare: string;
   shareCompareLabel: string;

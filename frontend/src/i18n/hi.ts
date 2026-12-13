@@ -245,6 +245,8 @@ export const hi: Strings = {
   peopleOther: 'दूसरा व्यक्ति',
   peopleBoth: 'आप दोनों',
   compareBoth: 'दोनों',
+  peopleGroup: 'आप सब',
+  compareGroup: 'साथ',
   peopleShare: 'तुलना साझा करें',
   shareCompareLabel: 'तुलना',
   shareCompareFilePrefix: '12axes-comparison',

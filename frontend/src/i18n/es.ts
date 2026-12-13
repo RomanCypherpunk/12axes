@@ -247,6 +247,8 @@ export const es: DeepPartial<Strings> = {
   peopleOther: 'Otra persona',
   peopleBoth: 'Ustedes dos',
   compareBoth: 'Ambos',
+  peopleGroup: 'Ustedes',
+  compareGroup: 'Juntos',
   peopleShare: 'Compartir comparación',
   shareCompareLabel: 'COMPARACIÓN',
   shareCompareFilePrefix: '12axes-comparacion',

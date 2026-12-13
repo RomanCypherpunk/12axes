@@ -243,6 +243,8 @@ export const zh: Strings = {
   peopleOther: '对方',
   peopleBoth: '你们俩',
   compareBoth: '双方',
+  peopleGroup: '你们',
+  compareGroup: '一起',
   peopleShare: '分享对比结果',
   shareCompareLabel: '对比',
   shareCompareFilePrefix: '12axes-comparison',

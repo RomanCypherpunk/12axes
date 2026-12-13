@@ -8,7 +8,7 @@ import { colorOf } from './profileColors';
 // Mesma regra do resultado: perto do centro o eixo é equilibrado e não pende para polo nenhum.
 const BALANCED_DISTANCE = 7.5;
 
-// Na comparação entre duas pessoas as etiquetas mais próximas que isto (em pontos do eixo) viram uma só: "Vocês".
+// Etiquetas mais próximas que isto (em pontos do eixo) viram uma só: "Vocês" (as duas pessoas) ou o grupo todo.
 const MERGE_DISTANCE = 12;
 // A etiqueta é larga: perto das pontas ela encosta na borda em vez de sair da trilha.
 const clampTag = (percent: number): number => Math.max(5, Math.min(95, percent));
@@ -36,31 +36,61 @@ function tagLabel(profile: CompareProfile): string {
  * Etiquetas com o nome (ou "Vocês" quando as duas ficam juntas), no lugar dos rostos.
  * A cor é a da ideologia mais próxima da pessoa, a mesma das iniciais no cartão dela, ou a do espectro do perfil de catálogo.
  */
+/**
+ * Agrupa os perfis cujo valor fica a menos de MERGE_DISTANCE do primeiro do grupo (do menor para o maior valor).
+ * Devolve os índices de cada grupo; quem ficou sozinho é um grupo de um.
+ */
+export function clusterIndexes(values: number[]): number[][] {
+  const order = values.map((_, index) => index).sort((x, y) => values[x] - values[y]);
+  const groups: number[][] = [];
+  for (const index of order) {
+    const group = groups[groups.length - 1];
+    if (group && values[index] - values[group[0]] < MERGE_DISTANCE) group.push(index);
+    else groups.push([index]);
+  }
+  return groups;
+}
+
+/** Rótulo do grupo junto: "Vocês dois" só quando são exatamente duas pessoas; com mais gente, "Vocês" (o idioma não conta quantos). */
+function groupLabel(profiles: CompareProfile[], members: number[]): string {
+  const people = members.every((index) => profiles[index].item.initials);
+  if (members.length === 2 && profiles.length === 2) return people ? t.peopleBoth : t.compareBoth;
+  return people ? t.peopleGroup : t.compareGroup;
+}
+
+/**
+ * Etiquetas com o nome (ou "Vocês" quando duas ou mais ficam juntas), no lugar dos rostos.
+ * A cor é a da ideologia mais próxima da pessoa, a mesma das iniciais no cartão dela, ou a do espectro do perfil de catálogo.
+ */
 export function AxisTags({ axis, profiles }: { axis: Axis; profiles: CompareProfile[] }) {
   const values = profiles.map((profile) => valueOf(profile, axis.id));
   const percent = (value: number): number => Math.round(Math.max(value, 100 - value));
-  if (profiles.length === 2 && Math.abs(values[0] - values[1]) < MERGE_DISTANCE) {
-    const middle = (values[0] + values[1]) / 2;
-    const tip = profiles.map((profile, index) => `${profile.item.name} · ${percent(values[index])}%`).join(' / ');
-    return (
-      <span className="e-cp-pin e-cp-tag is-both" tabIndex={0} data-tip={tip} style={{ left: `${clampTag(100 - middle)}%`, zIndex: 1 }}>
-        {profiles.every((profile) => profile.item.initials) ? t.peopleBoth : t.compareBoth}
-      </span>
-    );
-  }
   return (
     <>
-      {profiles.map((profile, index) => (
-        <span
-          key={`${profile.item.type}:${profile.item.id}`}
-          className="e-cp-pin e-cp-tag"
-          tabIndex={0}
-          data-tip={`${profile.item.name} · ${percent(values[index])}%`}
-          style={{ ...profileColor(colorOf(profile, index)), left: `${clampTag(100 - values[index])}%`, zIndex: index + 1 }}
-        >
-          {tagLabel(profile)}
-        </span>
-      ))}
+      {clusterIndexes(values).map((members) => {
+        if (members.length > 1) {
+          const middle = members.reduce((sum, index) => sum + values[index], 0) / members.length;
+          const tip = members.map((index) => `${profiles[index].item.name} · ${percent(values[index])}%`).join(' / ');
+          return (
+            <span key={members.join('-')} className="e-cp-pin e-cp-tag is-both" tabIndex={0} data-tip={tip} style={{ left: `${clampTag(100 - middle)}%`, zIndex: 1 }}>
+              {groupLabel(profiles, members)}
+            </span>
+          );
+        }
+        const index = members[0];
+        const profile = profiles[index];
+        return (
+          <span
+            key={`${profile.item.type}:${profile.item.id}`}
+            className="e-cp-pin e-cp-tag"
+            tabIndex={0}
+            data-tip={`${profile.item.name} · ${percent(values[index])}%`}
+            style={{ ...profileColor(colorOf(profile, index)), left: `${clampTag(100 - values[index])}%`, zIndex: index + 1 }}
+          >
+            {tagLabel(profile)}
+          </span>
+        );
+      })}
     </>
   );
 }

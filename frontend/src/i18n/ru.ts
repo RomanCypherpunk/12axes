@@ -258,6 +258,8 @@ export const ru: Strings = {
   peopleOther: 'Другой человек',
   peopleBoth: 'Вы оба',
   compareBoth: 'Оба',
+  peopleGroup: 'Вы',
+  compareGroup: 'Вместе',
   peopleShare: 'Поделиться сравнением',
   shareCompareLabel: 'СРАВНЕНИЕ',
   shareCompareFilePrefix: '12axes-comparison',
