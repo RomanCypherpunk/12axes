@@ -4964,5 +4964,24 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "nop-polonia",
+    "name": "Renascimento Nacional da Polônia (NOP)",
+    "category": "Partido",
+    "description": "Partido ultranacionalista polonês fundado em 1981, que se diz herdeiro do Acampamento Nacional-Radical pré-guerra. Defende a Terceira Posição, corporativismo, distributismo e catolicismo tradicional, e se opõe à UE, ao capitalismo e ao sionismo.",
+    "logoPath": "/parties/logos/nop-polonia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:NOP_P%C5%82omie%C5%84_Symbol.svg",
+    "logoNote": "Símbolo oficial (chama) mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "polonia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
   }
 ]

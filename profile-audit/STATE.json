@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-11T19:41:56Z",
+  "lastUpdated": "2026-12-13T22:59:56Z",
   "personality": {
     "totalProfiles": 889,
     "pending": [],
@@ -1561,7 +1561,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 274,
+    "totalProfiles": 275,
     "pending": [],
     "done": [
       "nsdap",
@@ -1837,7 +1837,8 @@
       "samoobrona",
       "ruch-narodowy",
       "ccf",
-      "partido-whig-eua"
+      "partido-whig-eua",
+      "nop-polonia"
     ]
   }
 }
