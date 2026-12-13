@@ -4983,5 +4983,25 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "pfr-rsi",
+    "name": "Partido Fascista Republicano (PFR)",
+    "category": "Partido",
+    "description": "Partido único da República Social Italiana, fundado por Mussolini em 1943 como sucessor do PNF, sob ocupação nazista. Pelo Manifesto de Verona, defendia a república, o fim da monarquia, a socialização das empresas e a guerra ao lado da Alemanha.",
+    "logoPath": "/parties/logos/pfr-rsi.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Republican_Fascist_Party_symbol_1.svg",
+    "logoNote": "Símbolo do partido mostrado no infobox da Wikipédia, em formato quadrado 1:1.",
+    "countryId": "republica-social-italiana",
+    "historical": true,
+    "period": "1943–1945",
+    "religions": [
+      "catholic",
+      "other"
+    ],
+    "regions": [
+      "europe"
+    ]
   }
 ]
