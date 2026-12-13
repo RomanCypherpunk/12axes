@@ -310,6 +310,9 @@ export interface Strings {
   peopleBlocked: string;
   peopleRename: (name: string) => string;
   peopleAddTitle: string;
+  peopleAddTabPerson: string;
+  peopleAddTabCatalog: string;
+  peopleCatalogError: string;
   peopleAdd: string;
   peopleRemove: (name: string) => string;
   peoplePageTitleMany: string;

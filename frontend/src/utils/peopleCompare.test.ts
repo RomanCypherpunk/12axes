@@ -173,3 +173,16 @@ describe('comparação com mais de duas pessoas', () => {
     expect(midpoint([0, 90], [30, 0], [60, 0])).toEqual([30, 30]);
   });
 });
+
+describe('perfis do catálogo na comparação entre pessoas', () => {
+  it('o "tipo:id" de cada entrada vai e volta pela URL; pessoa fica null', () => {
+    const vector = '50,50,50,50,50,50,50,50,50,50,50,50';
+    const url = `?a=${vector}&b=${vector}&bk=personality:donald-trump&c=${vector}&ck=planeta:x`;
+    const back = parsePeopleCompareUrl(url, ['A', 'B', 'C']);
+    expect(back?.refs).toEqual([null, 'personality:donald-trump', null]);
+    const built = peopleCompareUrl({ names: ['A', 'B', 'C'], people: back!.people, refs: back!.refs });
+    expect(new URLSearchParams(built.split('?')[1]).get('bk')).toBe('personality:donald-trump');
+    expect(new URLSearchParams(built.split('?')[1]).get('ck')).toBeNull();
+    expect(parsePeopleCompareUrl(`?a=${vector}&b=${vector}`, ['A', 'B'])?.refs).toBeUndefined();
+  });
+});

@@ -73,7 +73,15 @@ export const MAX_PEOPLE = 5;
 export interface PeopleCompareLink {
   names: string[];
   people: PersonResult[];
+  /** Por pessoa, "tipo:id" quando a entrada é um perfil do catálogo (personality, ideology, party, country); null para uma pessoa. */
+  refs?: (string | null)[];
 }
+
+const CATALOG_TYPES = ['personality', 'ideology', 'party', 'country'];
+const parseCatalogRef = (raw: string | null): string | null => {
+  const colon = (raw ?? '').indexOf(':');
+  return colon > 0 && CATALOG_TYPES.includes((raw as string).slice(0, colon)) && (raw as string).length > colon + 1 ? (raw as string) : null;
+};
 
 const round1 = (value: number): number => Math.round(value * 10) / 10;
 
@@ -101,7 +109,7 @@ export function firstName(name: string): string {
 // A pessoa i vai na URL como a letra i do alfabeto: a/an/ra (primeira), b/bn/rb (segunda), c/cn/rc... até e.
 const PERSON_LETTERS = ['a', 'b', 'c', 'd', 'e'] as const;
 
-export function peopleCompareUrl({ names, people }: PeopleCompareLink): string {
+export function peopleCompareUrl({ names, people, refs }: PeopleCompareLink): string {
   const params = new URLSearchParams();
   people.slice(0, MAX_PEOPLE).forEach((person, index) => {
     const letter = PERSON_LETTERS[index];
@@ -109,6 +117,8 @@ export function peopleCompareUrl({ names, people }: PeopleCompareLink): string {
     params.set(letter, person.values.map(round1).join(','));
     const religion = religionPreference(person);
     if (religion) params.set(`r${letter}`, religion);
+    const ref = refs?.[index];
+    if (ref) params.set(`${letter}k`, ref);
   });
   return `${PEOPLE_COMPARE_PATH}?${params.toString()}`;
 }
@@ -121,14 +131,16 @@ export function parsePeopleCompareUrl(search: string, fallbackNames: string[]): 
   const params = new URLSearchParams(search);
   const names: string[] = [];
   const people: PersonResult[] = [];
+  const refs: (string | null)[] = [];
   for (let index = 0; index < PERSON_LETTERS.length; index += 1) {
     const letter = PERSON_LETTERS[index];
     const values = parseVector(params.get(letter));
     if (!values) break;
     names.push(cleanName(params.get(`${letter}n`), fallbackNames[index] ?? `${fallbackNames[fallbackNames.length - 1]} ${index + 1}`));
     people.push({ values, ...personReligion(params.get(`r${letter}`)) });
+    refs.push(parseCatalogRef(params.get(`${letter}k`)));
   }
-  return people.length >= 2 ? { names, people } : null;
+  return people.length >= 2 ? { names, people, ...(refs.some(Boolean) ? { refs } : {}) } : null;
 }
 
 // Compatibilidade entre dois vetores: mesma fórmula do backend (ProfileMatchScorer.compatibility), para

@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { HOME_AXES } from '../../data/homeAxes';
 import { LANG, langPrefix, t } from '../../i18n';
-import type { CompareProfile, CompareProfiles, QuizResult } from '../../types/quiz';
+import { fetchCompare, fetchCompareCatalog } from '../../services/quizApi';
+import type { CompareItem, CompareProfile, CompareProfiles, QuizResult } from '../../types/quiz';
 import {
   cleanName,
   MAX_NAME_LENGTH,
@@ -14,7 +15,7 @@ import {
   type PersonResult
 } from '../../utils/peopleCompare';
 import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
-import { ProfileFace } from '../results/CompareSection';
+import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { SharePhoneStage } from '../results/SharePhoneStage';
 import { profileColor } from './CompareAxes';
 import { CompareNav, CompareResults } from './ComparePage';
@@ -27,17 +28,12 @@ const LINK = typeof window === 'undefined' ? null : parsePeopleCompareUrl(window
 
 // Cada pessoa vira um "perfil" da comparação: o vetor é o dela e o rosto são as iniciais do nome, na cor da sua
 // ideologia mais próxima. Ideologia, país e partido mais próximos vêm do mesmo endpoint dos resultados.
-function toProfile(id: string, name: string, person: PersonResult, result: QuizResult): CompareProfile {
+function toProfile(id: string, name: string, person: PersonResult, result: QuizResult, catalogItem?: CompareItem): CompareProfile {
   return {
-    item: {
-      type: 'ideology',
-      id,
-      name,
-      caption: result.topMatch.name,
-      category: result.topMatch.category,
-      historical: false,
-      initials: personInitials(name)
-    },
+    // Perfil do catálogo: mantém o tipo, o id e a imagem (retrato, bandeira, logo); a cor segue a ideologia mais próxima, como nas pessoas.
+    item: catalogItem
+      ? { ...catalogItem, name, caption: result.topMatch.name, category: result.topMatch.category }
+      : { type: 'ideology', id, name, caption: result.topMatch.name, category: result.topMatch.category, historical: false, initials: personInitials(name) },
     vector: Object.fromEntries(HOME_AXES.map((axis, index) => [axis.id, person.values[index]])),
     nearest: {
       ideology: result.topMatch,
@@ -48,7 +44,9 @@ function toProfile(id: string, name: string, person: PersonResult, result: QuizR
 }
 
 /** "Adicionar pessoa": nome e link do resultado de mais uma pessoa (até MAX_PEOPLE no total). */
-function AddPerson({ onAdd }: { onAdd: (name: string, person: PersonResult) => void }) {
+type OnAdd = (name: string, person: PersonResult, item?: CompareItem) => void;
+
+function AddPersonForm({ onAdd }: { onAdd: OnAdd }) {
   const [name, setName] = useState('');
   const [link, setLink] = useState('');
   const [error, setError] = useState<string | null>(null);
@@ -72,8 +70,7 @@ function AddPerson({ onAdd }: { onAdd: (name: string, person: PersonResult) => v
   };
 
   return (
-    <form className="e-cmpp-add" onSubmit={submit} noValidate>
-      <h3>{t.peopleAddTitle}</h3>
+    <form onSubmit={submit} noValidate>
       <div className="e-cmpp-add-row">
         <input
           type="text"
@@ -105,6 +102,85 @@ function AddPerson({ onAdd }: { onAdd: (name: string, person: PersonResult) => v
   );
 }
 
+/**
+ * "Adicionar perfil do catálogo": busca uma personalidade, ideologia, partido ou país e o põe na comparação como mais
+ * uma entrada (o vetor do perfil vira os valores dela, e o nome é o do perfil).
+ */
+function AddCatalogForm({ viewer, onAdd }: { viewer: number[]; onAdd: OnAdd }) {
+  const [catalog, setCatalog] = useState<CompareItem[] | null>(null);
+  const [query, setQuery] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState(false);
+  const requested = useRef(false);
+
+  const loadCatalog = () => {
+    if (requested.current) return;
+    requested.current = true;
+    fetchCompareCatalog()
+      .then(setCatalog)
+      .catch(() => {
+        requested.current = false;
+        setError(true);
+      });
+  };
+
+  const choose = (item: CompareItem) => {
+    setBusy(true);
+    setError(false);
+    fetchCompare(item.type, item.id, viewer)
+      .then((detail) => {
+        const values = HOME_AXES.map((axis) => detail.vector[axis.id]);
+        if (values.some((value) => typeof value !== 'number')) throw new Error('vector');
+        onAdd(cleanName(item.name, t.peopleOther), { values, religion: null }, item);
+        setQuery('');
+      })
+      .catch(() => setError(true))
+      .finally(() => setBusy(false));
+  };
+
+  const options = catalog && query.trim() ? searchItems(catalog, query) : [];
+  return (
+    <div aria-busy={busy}>
+      <CompareSearchField
+        listId="cmpp-catalog-options"
+        query={query}
+        options={busy ? [] : options}
+        showEmpty={Boolean(catalog) && query.trim().length > 0 && options.length === 0}
+        onFocus={loadCatalog}
+        onQueryChange={(value) => {
+          loadCatalog();
+          setQuery(value);
+        }}
+        onChoose={choose}
+      />
+      {error && (
+        <p className="inline-error" role="alert">
+          {t.peopleCatalogError}
+        </p>
+      )}
+    </div>
+  );
+}
+
+/** Mais uma pessoa pelo link do resultado, ou um perfil do catálogo (até MAX_PEOPLE no total). */
+function AddPerson({ onAdd, viewer }: { onAdd: OnAdd; viewer: number[] }) {
+  const [mode, setMode] = useState<'person' | 'catalog'>('person');
+  return (
+    <div className="e-cmpp-add">
+      <h3>{t.peopleAddTitle}</h3>
+      <div className="e-cmpp-add-tabs" role="group" aria-label={t.peopleAddTitle}>
+        <button type="button" aria-pressed={mode === 'person'} onClick={() => setMode('person')}>
+          {t.peopleAddTabPerson}
+        </button>
+        <button type="button" aria-pressed={mode === 'catalog'} onClick={() => setMode('catalog')}>
+          {t.peopleAddTabCatalog}
+        </button>
+      </div>
+      {mode === 'person' ? <AddPersonForm onAdd={onAdd} /> : <AddCatalogForm viewer={viewer} onAdd={onAdd} />}
+    </div>
+  );
+}
+
 function PencilIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -128,6 +204,9 @@ export function ComparePeoplePage() {
   const axes = useMemo(() => HOME_AXES.map((axis) => ({ ...axis, ...(t.homeAxes[axis.id] ?? {}) })), []);
   const [names, setNames] = useState<Names>(LINK?.names ?? FALLBACK_NAMES);
   const [people, setPeople] = useState<PersonResult[] | null>(LINK?.people ?? null);
+  // Por entrada, "tipo:id" quando é um perfil do catálogo (senão null, uma pessoa); `items` guarda o perfil (imagem, nome) pelo mesmo "tipo:id".
+  const [refs, setRefs] = useState<(string | null)[]>(LINK?.refs ?? []);
+  const [items, setItems] = useState<Record<string, CompareItem>>({});
   const [editing, setEditing] = useState<number | null>(null);
   const [draft, setDraft] = useState('');
   const nameInput = useRef<HTMLInputElement>(null);
@@ -140,6 +219,22 @@ export function ComparePeoplePage() {
     document.title = t.peoplePageDocTitle;
   }, []);
 
+  // Link com perfis do catálogo: busca o catálogo uma vez para pôr de volta o retrato, a bandeira ou o logo.
+  useEffect(() => {
+    if (!LINK?.refs?.some(Boolean)) return;
+    fetchCompareCatalog()
+      .then((catalog) => setItems((current) => ({ ...Object.fromEntries(catalog.filter((item) => LINK.refs?.includes(`${item.type}:${item.id}`)).map((item) => [`${item.type}:${item.id}`, item])), ...current })))
+      .catch(() => undefined);
+  }, []);
+
+  /** O perfil do catálogo da entrada i; sem o catálogo carregado ainda, só o tipo e o id (a face vira bolinha). */
+  const catalogItemAt = (index: number): CompareItem | undefined => {
+    const ref = refs[index];
+    if (!ref) return undefined;
+    const colon = ref.indexOf(':');
+    return items[ref] ?? { type: ref.slice(0, colon) as CompareItem['type'], id: ref.slice(colon + 1), name: names[index], caption: '', category: '', historical: false };
+  };
+
   useEffect(() => {
     if (editing !== null) nameInput.current?.select();
   }, [editing]);
@@ -148,11 +243,11 @@ export function ComparePeoplePage() {
   const profiles = useMemo<CompareProfiles | null>(() => {
     if (!people || !loaded) return null;
     return pairProfiles(
-      people.map((person, index) => toProfile(String.fromCharCode(97 + index), names[index], person, loaded.results[index])),
+      people.map((person, index) => toProfile(String.fromCharCode(97 + index), names[index], person, loaded.results[index], catalogItemAt(index))),
       people,
       loaded.common
     );
-  }, [loaded, names, people]);
+  }, [loaded, names, people, refs, items]);
 
   const { actions: shareActions, stage } = usePairShare(loaded, profiles, names, people, axes);
 
@@ -168,26 +263,31 @@ export function ComparePeoplePage() {
     next[editing] = cleanName(draft, fallbackName(editing));
     setNames(next);
     setEditing(null);
-    window.history.replaceState(null, '', peopleCompareUrl({ names: next, people }));
+    window.history.replaceState(null, '', peopleCompareUrl({ names: next, people, refs }));
   };
 
   // Mais uma pessoa entra no fim (ou sai, da terceira em diante); o link da barra de endereço acompanha.
-  const addPerson = (name: string, person: PersonResult) => {
+  const addPerson = (name: string, person: PersonResult, item?: CompareItem) => {
     if (!people || people.length >= MAX_PEOPLE) return;
     const nextNames = [...names, name];
     const nextPeople = [...people, person];
+    const nextRefs = [...people.map((_, index) => refs[index] ?? null), item ? `${item.type}:${item.id}` : null];
+    if (item) setItems((current) => ({ ...current, [`${item.type}:${item.id}`]: item }));
     setNames(nextNames);
     setPeople(nextPeople);
-    window.history.replaceState(null, '', peopleCompareUrl({ names: nextNames, people: nextPeople }));
+    setRefs(nextRefs);
+    window.history.replaceState(null, '', peopleCompareUrl({ names: nextNames, people: nextPeople, refs: nextRefs }));
   };
   const removePerson = (index: number) => {
     if (!people || people.length <= 2) return;
     const nextNames = names.filter((_, i) => i !== index);
     const nextPeople = people.filter((_, i) => i !== index);
+    const nextRefs = people.map((_, i) => refs[i] ?? null).filter((_, i) => i !== index);
     setEditing(null);
     setNames(nextNames);
     setPeople(nextPeople);
-    window.history.replaceState(null, '', peopleCompareUrl({ names: nextNames, people: nextPeople }));
+    setRefs(nextRefs);
+    window.history.replaceState(null, '', peopleCompareUrl({ names: nextNames, people: nextPeople, refs: nextRefs }));
   };
 
   const home = langPrefix(LANG) || '/';
@@ -242,6 +342,7 @@ export function ComparePeoplePage() {
                           {profile ? <ProfileFace item={profile.item} className="e-avatar" /> : <span className="e-avatar e-cmp-dot" aria-hidden="true" />}
                         </span>
                         <div className="e-cp-text">
+                          <span className="e-cp-type">{refs[index] ? t.compareTypeLabels[catalogItemAt(index)!.type] : t.peopleAddTabPerson}</span>
                           {editing === slot ? (
                             <form className="e-ppl-rename" onSubmit={commitEdit}>
                               <input
@@ -277,7 +378,7 @@ export function ComparePeoplePage() {
                     );
                   })}
                 </ul>
-                {people && people.length < MAX_PEOPLE && <AddPerson onAdd={addPerson} />}
+                {people && people.length < MAX_PEOPLE && <AddPerson onAdd={addPerson} viewer={people[0].values} />}
                 {status === 'loading' && (
                   <p className="e-cmp-empty" role="status">
                     {t.peoplePageLoading}

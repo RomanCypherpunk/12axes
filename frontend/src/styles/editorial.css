@@ -2071,6 +2071,9 @@ html[data-quiz-theme="dark"] .e-share-stage>h2{color:#F4F1E8}
 /* Comparação entre pessoas: "Adicionar pessoa" e o botão de remover (com três ou mais) */
 .e-cmpp-add{margin:4px 0 18px;padding:16px;border:1px dashed var(--borda);border-radius:20px}
 .e-cmpp-add h3{margin:0 0 10px;font-size:16px}
+.e-cmpp-add-tabs{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}
+.e-cmpp-add-tabs button{padding:7px 14px;border:1.5px solid var(--borda);border-radius:999px;background:none;color:var(--texto-suave);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.e-cmpp-add-tabs button[aria-pressed="true"]{background:var(--floresta);border-color:var(--floresta);color:#fff}
 .e-cmpp-add-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:10px}
 .e-cmpp-add-row input{min-width:0;padding:10px 14px;border:1.5px solid var(--borda);border-radius:12px;background:var(--superficie);color:var(--tinta);font:inherit;font-size:15px}
 .e-cmpp-add-row input:focus{outline:none;border-color:var(--floresta)}
