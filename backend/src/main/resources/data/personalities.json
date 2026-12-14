@@ -15165,5 +15165,53 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "vaush",
+    "name": "Vaush",
+    "role": "Streamer socialista libertário",
+    "category": "ativista",
+    "lifespan": "1994–",
+    "description": "Youtuber e streamer americano de esquerda, ligado ao BreadTube, que se define como socialista libertário de mercado. Defende a abolição do capitalismo, os direitos LGBT e o voto democrata como redução de danos; combate o autoritarismo de esquerda.",
+    "imagePath": "/personalities/portraits/vaush.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Vaush",
+    "imageNote": "Retrato de Vaush via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "destiny",
+    "name": "Destiny",
+    "role": "Debatedor político e streamer",
+    "category": "ativista",
+    "lifespan": "1988–",
+    "description": "Streamer e debatedor político americano, nascido Steven Bonnell II, de liberalismo social e economia de mercado, que passou do libertarianismo ao liberalismo. Apoia Israel e a Ucrânia, defende o Partido Democrata e opõe-se à direita radical e à esquerda autoritária.",
+    "imagePath": "/personalities/portraits/destiny.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Destiny_(streamer)",
+    "imageNote": "Retrato de Destiny via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "asmongold",
+    "name": "Asmongold",
+    "role": "Streamer conservador",
+    "category": "ativista",
+    "lifespan": "1990–",
+    "description": "Streamer e youtuber americano, nascido Zack Hoyt, que passou de World of Warcraft ao comentário político conservador e anti-woke. Defende imigração dura, contra a esquerda e os liberais, é cético com os conservadores e vê Trump com ressalvas.",
+    "imagePath": "/personalities/portraits/asmongold.jpg",
+    "imageSourceName": "mn2s.com",
+    "imageSourceUrl": "https://mn2s.com/wp-content/uploads/2023/07/Asmongold.png",
+    "imageNote": "Retrato de Asmongold via mn2s.com.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   }
 ]
