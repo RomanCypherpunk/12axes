@@ -45,6 +45,12 @@ public class RoutingPaymentGateway implements PaymentGateway {
     }
 
     @Override
+    public Optional<String> findBuyerEmail(String paymentRef) {
+        PaymentGateway gateway = paymentRef != null && paymentRef.startsWith(PADDLE_PREFIX) ? paddle : brazil;
+        return gateway == null ? Optional.empty() : gateway.findBuyerEmail(paymentRef);
+    }
+
+    @Override
     public boolean isRefunded(String paymentRef) {
         PaymentGateway gateway = paymentRef != null && paymentRef.startsWith(PADDLE_PREFIX) ? paddle : brazil;
         return gateway != null && gateway.isRefunded(paymentRef);

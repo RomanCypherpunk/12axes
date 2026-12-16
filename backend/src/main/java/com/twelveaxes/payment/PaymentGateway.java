@@ -47,4 +47,12 @@ public interface PaymentGateway extends RefundChecker {
 
     /** O pagamento pelo codigo da volta do pagamento ({@code ?pay=}), ou vazio se ainda nao foi encontrado. */
     Optional<PaidPayment> findByNonce(String nonce);
+
+    /**
+     * O e-mail do comprador que o proprio gateway guarda, para pagamentos cujo {@link PaidPayment#email} veio vazio porque
+     * foi digitado na pagina de pagamento dele (Paddle), e nao no site. Os demais gateways nao tem o que responder.
+     */
+    default Optional<String> findBuyerEmail(String paymentRef) {
+        return Optional.empty();
+    }
 }

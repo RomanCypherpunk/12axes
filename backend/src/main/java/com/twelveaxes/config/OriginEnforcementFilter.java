@@ -41,7 +41,8 @@ public class OriginEnforcementFilter extends OncePerRequestFilter {
     private static final Logger LOG = LoggerFactory.getLogger(OriginEnforcementFilter.class);
     private static final String HEALTH_PATH = "/api/health";
     private static final String API_PREFIX = "/api/";
-    // Webhooks de servidores (AbacatePay): nao vem de navegador, entao nao tem Origin. Quem os autentica e o segredo do endereco.
+    // Webhooks de servidores (AbacatePay, Paddle): nao vem de navegador, entao nao tem Origin. Quem os autentica e o segredo
+    // (no endereco ou na assinatura).
     private static final String WEBHOOK_PREFIX = "/api/webhooks/";
     private static final String FETCH_SITE_HEADER = "Sec-Fetch-Site";
     private static final String FORBIDDEN_BODY =

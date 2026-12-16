@@ -124,6 +124,16 @@ public class PaddleGatewayImpl implements PaymentGateway {
                 textOrNull(customData.path("email")), textOrNull(customData.path("return_url")), textOrNull(customData.path("lang"))));
     }
 
+    /** Precisa de uma chave de API com leitura de clientes (customer.read), alem de transacoes. */
+    @Override
+    public Optional<String> findBuyerEmail(String paymentRef) {
+        if (paymentRef == null || !TRANSACTION_ID.matcher(paymentRef).matches()) {
+            return Optional.empty();
+        }
+        JsonNode data = send(get("/transactions/" + paymentRef + "?include=customer")).path("data");
+        return Optional.ofNullable(textOrNull(data.path("customer").path("email")));
+    }
+
     private static String textOrNull(JsonNode node) {
         String text = node.asText("");
         return text.isBlank() ? null : text;

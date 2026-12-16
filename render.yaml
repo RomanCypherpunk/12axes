@@ -35,6 +35,9 @@ services:
       # Segredo do webhook: o mesmo valor que vai no endereço cadastrado no painel da AbacatePay (?webhookSecret=...).
       - key: ABACATEPAY_WEBHOOK_SECRET
         sync: false
+      # Webhook da Paddle (compras em dólar): chave secreta do destino de notificação (pdl_ntfset_...) criado no painel da Paddle.
+      - key: PADDLE_WEBHOOK_SECRET
+        sync: false
       # Segredo que assina os tokens de acesso. O Render gera um valor aleatório na criação; trocá-lo invalida todos os acessos.
       - key: ENTITLEMENT_SECRET
         generateValue: true
