@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-16T18:20:23Z",
+  "lastUpdated": "2026-12-16T23:16:47Z",
   "personality": {
     "totalProfiles": 902,
     "pending": [],
@@ -1208,7 +1208,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 366,
+    "totalProfiles": 376,
     "pending": [],
     "done": [
       "brasil",
@@ -1576,7 +1576,17 @@
       "japao-muromachi",
       "japao-yamato",
       "china-de-beiyang",
-      "reino-da-iugoslavia"
+      "reino-da-iugoslavia",
+      "congo-belga",
+      "monaco-belle-epoque",
+      "australia-federacao",
+      "cidade-livre-de-danzig",
+      "israel-trabalhista",
+      "eua-arkansas",
+      "eua-connecticut",
+      "gaza-do-hamas",
+      "coreia-do-norte-de-kim-il-sung",
+      "singapura-de-lee-kuan-yew"
     ]
   },
   "totalProfiles": 1207,

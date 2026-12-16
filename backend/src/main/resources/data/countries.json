@@ -5781,5 +5781,159 @@
     "religions": [
       "orthodox"
     ]
+  },
+  {
+    "id": "congo-belga",
+    "name": "Congo Belga",
+    "category": "Colônia paternalista-extrativa",
+    "description": "Colônia administrada pela Bélgica por um governador-geral, sem voto para os congoleses, com segregação, trabalho forçado, grandes concessionárias de mineração e ensino entregue às missões católicas.",
+    "flagPath": "/countries/flags/congo-belga.png",
+    "historical": true,
+    "period": "1908–1960",
+    "vector": null,
+    "religions": [
+      "catholic"
+    ],
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Congo_Free_State.svg",
+    "flagNote": "Bandeira azul com estrela amarela, usada pelo Congo Belga (1908–1960)."
+  },
+  {
+    "id": "monaco-belle-epoque",
+    "name": "Mônaco da Belle Époque",
+    "category": "Principado cassino-rentista",
+    "description": "Principado soberano dos Grimaldi enriquecido pelo cassino de Monte Carlo, sem imposto de renda, aberto à elite cosmopolita europeia, com o catolicismo como religião de Estado e Constituição só em 1911.",
+    "flagPath": "/countries/flags/monaco-belle-epoque.png",
+    "historical": true,
+    "period": "1870–1914",
+    "vector": null,
+    "religions": [
+      "catholic"
+    ],
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg",
+    "flagNote": "Bandeira vermelha e branca adotada em 1881."
+  },
+  {
+    "id": "australia-federacao",
+    "name": "Comunidade da Austrália",
+    "category": "Domínio protecionista-trabalhista",
+    "description": "Federação autogovernada dentro do Império Britânico, com a política da Austrália Branca, tarifas protecionistas, arbitragem trabalhista, voto feminino precoce e defesa atrelada a Londres.",
+    "flagPath": "/countries/flags/australia-federacao.png",
+    "historical": true,
+    "period": "1901–1942",
+    "vector": null,
+    "religions": [],
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(1903–1908).svg",
+    "flagNote": "Blue Ensign australiana de 1903–1908."
+  },
+  {
+    "id": "cidade-livre-de-danzig",
+    "name": "Cidade Livre de Danzig",
+    "category": "Cidade-Estado semiautônoma",
+    "description": "Cidade-Estado portuária de maioria alemã sob proteção da Liga das Nações, em união aduaneira com a Polônia, desmilitarizada, com parlamento eleito que o partido nazista passou a dominar a partir de 1933.",
+    "flagPath": "/countries/flags/cidade-livre-de-danzig.png",
+    "historical": true,
+    "period": "1920–1939",
+    "vector": null,
+    "religions": [],
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Free_City_of_Danzig.svg",
+    "flagNote": "Bandeira oficial da Cidade Livre de Danzig (1920–1939)."
+  },
+  {
+    "id": "israel-trabalhista",
+    "name": "Israel Trabalhista",
+    "category": "Social-democracia sionista",
+    "description": "Israel sob governos trabalhistas: democracia parlamentar, Histadrut dona de grande parte da economia, kibutzim, absorção em massa de imigrantes judeus, exército popular forte e status quo religioso.",
+    "flagPath": "/countries/flags/israel-trabalhista.png",
+    "historical": true,
+    "period": "1948–1977",
+    "vector": null,
+    "religions": [
+      "judaism"
+    ],
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg",
+    "flagNote": "Bandeira adotada em 1948."
+  },
+  {
+    "id": "eua-arkansas",
+    "name": "Arkansas (Estados Unidos)",
+    "category": "Região conservadora-rural",
+    "description": "Estado sulista de maioria evangélica, governado por republicanos, com direito ao trabalho, impostos em queda, agronegócio, sede do Walmart, proibição quase total do aborto e defesa forte das armas.",
+    "flagPath": "/countries/flags/eua-arkansas.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": [
+      "protestant"
+    ]
+  },
+  {
+    "id": "eua-connecticut",
+    "name": "Connecticut (Estados Unidos)",
+    "category": "Região liberal-financeira",
+    "description": "Estado da Nova Inglaterra de renda alta, sede de seguradoras e fundos de investimento, governado por democratas, com controle rígido de armas, aborto protegido em lei, sindicatos fortes e políticas climáticas.",
+    "flagPath": "/countries/flags/eua-connecticut.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": []
+  },
+  {
+    "id": "gaza-do-hamas",
+    "name": "Gaza sob o Hamas",
+    "category": "Autoritarismo islamista armado",
+    "description": "Faixa de Gaza governada pelo Hamas após expulsar o Fatah, sem novas eleições, com oposição reprimida, costumes islâmicos impostos, braço armado em guerra com Israel e dependência de ajuda externa.",
+    "flagPath": "/countries/flags/gaza-do-hamas.png",
+    "historical": true,
+    "period": "2007–2023",
+    "vector": null,
+    "religions": [
+      "sunni"
+    ],
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hamas.svg",
+    "flagNote": "Bandeira do Hamas, usada pelo governo da Faixa de Gaza."
+  },
+  {
+    "id": "coreia-do-norte-de-kim-il-sung",
+    "name": "Coreia do Norte de Kim Il-sung",
+    "category": "Stalinismo nacional-militarista",
+    "description": "Regime do fundador Kim Il-sung: partido único, culto à personalidade, ideologia Juche, indústria e terra coletivizadas sob planos centrais, Guerra da Coreia, militarização intensa e religião perseguida.",
+    "flagPath": "/countries/flags/coreia-do-norte-de-kim-il-sung.png",
+    "historical": true,
+    "period": "1948–1994",
+    "vector": null,
+    "religions": [],
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(1948–1992).svg",
+    "flagNote": "Bandeira norte-coreana do período de Kim Il-sung."
+  },
+  {
+    "id": "singapura-de-lee-kuan-yew",
+    "name": "Singapura de Lee Kuan Yew",
+    "category": "Autoritarismo desenvolvimentista",
+    "description": "Governo de Lee Kuan Yew: domínio do PAP, oposição e imprensa contidas, leis severas, industrialização por capital estrangeiro, porto livre, habitação pública em massa e serviço militar obrigatório.",
+    "flagPath": "/countries/flags/singapura-de-lee-kuan-yew.png",
+    "historical": true,
+    "period": "1959–1990",
+    "vector": null,
+    "religions": [],
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+    "flagNote": "Bandeira adotada em 1959."
   }
 ]

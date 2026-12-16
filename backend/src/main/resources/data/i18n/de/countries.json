@@ -2194,5 +2194,65 @@
     "name": "Königreich Jugoslawien",
     "description": "Karađorđević-Monarchie, die Serben, Kroaten und Slowenen vereinte: serbischer Zentralismus, instabiles Parlament, Königsdiktatur Alexanders ab 1929, Bodenreform, kroatische Spannungen und Annäherung an die Achse vor dem Putsch von 1941.",
     "category": "Multiethnische autoritäre Monarchie"
+  },
+  {
+    "id": "congo-belga",
+    "name": "Belgisch-Kongo",
+    "description": "Von Belgien über einen Generalgouverneur regierte Kolonie ohne Wahlrecht für Kongolesen, mit Segregation, Zwangsarbeit, großen Bergbau-Konzessionsgesellschaften und Schulwesen in der Hand katholischer Missionen.",
+    "category": "Paternalistisch-extraktive Kolonie"
+  },
+  {
+    "id": "monaco-belle-epoque",
+    "name": "Monaco der Belle Époque",
+    "description": "Durch das Casino von Monte Carlo reich gewordenes Fürstentum der Grimaldi, ohne Einkommensteuer, offen für Europas kosmopolitische Elite, mit Katholizismus als Staatsreligion und einer Verfassung erst 1911.",
+    "category": "Casino-Rentierfürstentum"
+  },
+  {
+    "id": "australia-federacao",
+    "name": "Commonwealth of Australia",
+    "description": "Selbstverwaltete Föderation im Britischen Empire mit White-Australia-Politik, Schutzzöllen, verpflichtender Arbeitsschlichtung, frühem Frauenwahlrecht und an London gebundener Verteidigung.",
+    "category": "Protektionistisches Arbeiter-Dominion"
+  },
+  {
+    "id": "cidade-livre-de-danzig",
+    "name": "Freie Stadt Danzig",
+    "description": "Mehrheitlich deutscher Hafen-Stadtstaat unter Völkerbundschutz, in Zollunion mit Polen und entmilitarisiert, mit einem gewählten Parlament, das ab 1933 von der NSDAP beherrscht wurde.",
+    "category": "Halbautonomer Stadtstaat"
+  },
+  {
+    "id": "israel-trabalhista",
+    "name": "Israel der Arbeitspartei",
+    "description": "Israel unter Regierungen der Arbeitspartei: parlamentarische Demokratie, Histadrut als Eigentümerin großer Teile der Wirtschaft, Kibbuzim, Massenaufnahme jüdischer Einwanderer, starke Volksarmee und religiöser Status quo.",
+    "category": "Zionistische Sozialdemokratie"
+  },
+  {
+    "id": "eua-arkansas",
+    "name": "Arkansas (Vereinigte Staaten)",
+    "description": "Südstaat, überwiegend evangelikal und republikanisch regiert, mit Right-to-Work-Gesetzen, sinkenden Steuern, Agrarwirtschaft, Walmart-Hauptsitz, fast vollständigem Abtreibungsverbot und starkem Waffenrecht.",
+    "category": "Konservativ-ländliche Region"
+  },
+  {
+    "id": "eua-connecticut",
+    "name": "Connecticut (Vereinigte Staaten)",
+    "description": "Einkommensstarker Neuengland-Staat, Sitz von Versicherern und Investmentfonds, von Demokraten regiert, mit strengem Waffenrecht, gesetzlich geschützter Abtreibung, starken Gewerkschaften und Klimapolitik.",
+    "category": "Liberal-finanzwirtschaftliche Region"
+  },
+  {
+    "id": "gaza-do-hamas",
+    "name": "Gaza unter der Hamas",
+    "description": "Gazastreifen, seit der Vertreibung der Fatah von der Hamas regiert, ohne Neuwahlen, mit unterdrückter Opposition, erzwungenen islamischen Sitten, bewaffnetem Flügel im Krieg mit Israel und Abhängigkeit von Auslandshilfe.",
+    "category": "Bewaffneter islamistischer Autoritarismus"
+  },
+  {
+    "id": "coreia-do-norte-de-kim-il-sung",
+    "name": "Nordkorea unter Kim Il-sung",
+    "description": "Regime des Gründers Kim Il-sung: Einparteienherrschaft, Personenkult, Juche-Ideologie, kollektivierte Industrie und Landwirtschaft unter Zentralplänen, Koreakrieg, starke Militarisierung und verfolgte Religion.",
+    "category": "National-militaristischer Stalinismus"
+  },
+  {
+    "id": "singapura-de-lee-kuan-yew",
+    "name": "Singapur unter Lee Kuan Yew",
+    "description": "Regierung Lee Kuan Yews: PAP-Dominanz, eingeschränkte Opposition und Presse, harte Gesetze, von Auslandskapital getriebene Industrialisierung, Freihafen, sozialer Massenwohnungsbau und Wehrpflicht.",
+    "category": "Entwicklungsorientierter Autoritarismus"
   }
 ]

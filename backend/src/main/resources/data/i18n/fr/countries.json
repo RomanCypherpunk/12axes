@@ -2194,5 +2194,65 @@
     "name": "Royaume de Yougoslavie",
     "description": "Monarchie des Karađorđević unissant Serbes, Croates et Slovènes : centralisme serbe, parlement instable, dictature royale d’Alexandre dès 1929, réforme agraire, tensions croates et rapprochement avec l’Axe avant le coup d’État de 1941.",
     "category": "Monarchie autoritaire multiethnique"
+  },
+  {
+    "id": "congo-belga",
+    "name": "Congo belge",
+    "description": "Colonie dirigée par la Belgique via un gouverneur général, sans droit de vote pour les Congolais, avec ségrégation, travail forcé, grandes sociétés minières concessionnaires et enseignement confié aux missions catholiques.",
+    "category": "Colonie paternaliste et extractive"
+  },
+  {
+    "id": "monaco-belle-epoque",
+    "name": "Monaco de la Belle Époque",
+    "description": "Principauté des Grimaldi enrichie par le casino de Monte-Carlo, sans impôt sur le revenu, ouverte à l’élite cosmopolite européenne, avec le catholicisme religion d’État et une constitution seulement en 1911.",
+    "category": "Principauté rentière du casino"
+  },
+  {
+    "id": "australia-federacao",
+    "name": "Commonwealth d’Australie",
+    "description": "Fédération autonome au sein de l’Empire britannique, avec la politique de l’Australie blanche, des droits de douane protecteurs, un arbitrage obligatoire du travail, un suffrage féminin précoce et une défense liée à Londres.",
+    "category": "Dominion protectionniste et travailliste"
+  },
+  {
+    "id": "cidade-livre-de-danzig",
+    "name": "Ville libre de Dantzig",
+    "description": "Cité-État portuaire à majorité allemande protégée par la Société des Nations, en union douanière avec la Pologne et démilitarisée, dotée d’un parlement élu que le Parti nazi domina à partir de 1933.",
+    "category": "Cité-État semi-autonome"
+  },
+  {
+    "id": "israel-trabalhista",
+    "name": "Israël travailliste",
+    "description": "Israël sous les travaillistes : démocratie parlementaire, une Histadrout détenant une grande part de l’économie, kibboutz, absorption massive d’immigrants juifs, une forte armée du peuple et un statu quo religieux.",
+    "category": "Social-démocratie sioniste"
+  },
+  {
+    "id": "eua-arkansas",
+    "name": "Arkansas (États-Unis)",
+    "description": "État du Sud largement évangélique, dirigé par les républicains, avec lois « right-to-work », impôts en baisse, agro-industrie, siège de Walmart, interdiction quasi totale de l’avortement et droit aux armes étendu.",
+    "category": "Région conservatrice et rurale"
+  },
+  {
+    "id": "eua-connecticut",
+    "name": "Connecticut (États-Unis)",
+    "description": "État aisé de Nouvelle-Angleterre, siège d’assureurs et de fonds d’investissement, dirigé par les démocrates, avec contrôle strict des armes, avortement protégé par la loi, syndicats forts et politiques climatiques.",
+    "category": "Région libérale et financière"
+  },
+  {
+    "id": "gaza-do-hamas",
+    "name": "Gaza sous le Hamas",
+    "description": "Bande de Gaza gouvernée par le Hamas après l’éviction du Fatah, sans nouvelles élections, opposition réprimée, mœurs islamiques imposées, branche armée en guerre contre Israël et dépendance à l’aide étrangère.",
+    "category": "Autoritarisme islamiste armé"
+  },
+  {
+    "id": "coreia-do-norte-de-kim-il-sung",
+    "name": "Corée du Nord de Kim Il-sung",
+    "description": "Régime du fondateur Kim Il-sung, avec parti unique, culte de la personnalité, idéologie du Juche, industrie et terres collectivisées sous plans centraux, guerre de Corée, forte militarisation et religion persécutée.",
+    "category": "Stalinisme national-militariste"
+  },
+  {
+    "id": "singapura-de-lee-kuan-yew",
+    "name": "Singapour de Lee Kuan Yew",
+    "description": "Gouvernement de Lee Kuan Yew, marqué par l’hégémonie du PAP, l’opposition et la presse bridées, des lois sévères, l’industrialisation par capitaux étrangers, un port franc, le logement public massif et le service militaire obligatoire.",
+    "category": "Autoritarisme développementiste"
   }
 ]

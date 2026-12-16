@@ -2194,5 +2194,65 @@
     "name": "Regno di Jugoslavia",
     "description": "Monarchia dei Karađorđević che univa serbi, croati e sloveni: centralismo serbo, parlamento instabile, dittatura regia di re Alessandro dal 1929, riforma agraria, tensioni croate e avvicinamento all'Asse prima del colpo di Stato del 1941.",
     "category": "Monarchia autoritaria multietnica"
+  },
+  {
+    "id": "congo-belga",
+    "name": "Congo Belga",
+    "description": "Colonia amministrata dal Belgio tramite un governatore generale, senza voto per i congolesi, con segregazione, lavoro forzato, grandi compagnie minerarie concessionarie e istruzione affidata alle missioni cattoliche.",
+    "category": "Colonia paternalista-estrattiva"
+  },
+  {
+    "id": "monaco-belle-epoque",
+    "name": "Monaco della Belle Époque",
+    "description": "Principato dei Grimaldi arricchito dal casinò di Monte Carlo, senza imposta sul reddito, aperto all'élite cosmopolita europea, con il cattolicesimo religione di Stato e una costituzione solo nel 1911.",
+    "category": "Principato-rentier del casinò"
+  },
+  {
+    "id": "australia-federacao",
+    "name": "Commonwealth dell'Australia",
+    "description": "Federazione autogovernata nell'Impero britannico, con la politica dell'Australia Bianca, dazi protettivi, arbitrato obbligatorio del lavoro, suffragio femminile precoce e difesa legata a Londra.",
+    "category": "Dominion protezionista-laburista"
+  },
+  {
+    "id": "cidade-livre-de-danzig",
+    "name": "Città Libera di Danzica",
+    "description": "Città-stato portuale a maggioranza tedesca sotto la protezione della Società delle Nazioni, in unione doganale con la Polonia e smilitarizzata, con un parlamento eletto dominato dal Partito Nazista dal 1933.",
+    "category": "Città-stato semiautonoma"
+  },
+  {
+    "id": "israel-trabalhista",
+    "name": "Israele laburista",
+    "description": "Israele sotto governi laburisti: democrazia parlamentare, un'Histadrut proprietaria di gran parte dell'economia, kibbutz, assorbimento di massa di immigrati ebrei, un forte esercito di popolo e uno status quo religioso.",
+    "category": "Socialdemocrazia sionista"
+  },
+  {
+    "id": "eua-arkansas",
+    "name": "Arkansas (Stati Uniti)",
+    "description": "Stato del Sud in gran parte evangelico a guida repubblicana, con leggi «right-to-work», tasse in calo, agroindustria, sede di Walmart, divieto quasi totale di aborto e forte diritto alle armi.",
+    "category": "Regione conservatrice e rurale"
+  },
+  {
+    "id": "eua-connecticut",
+    "name": "Connecticut (Stati Uniti)",
+    "description": "Stato del New England ad alto reddito, sede di assicurazioni e fondi d'investimento, governato dai democratici, con rigido controllo delle armi, aborto tutelato per legge, sindacati forti e politiche climatiche.",
+    "category": "Regione liberale e finanziaria"
+  },
+  {
+    "id": "gaza-do-hamas",
+    "name": "Gaza sotto Hamas",
+    "description": "Striscia di Gaza governata da Hamas dopo la cacciata di Fatah, senza nuove elezioni, con opposizione repressa, costumi islamici imposti, un braccio armato in guerra con Israele e dipendenza dagli aiuti esteri.",
+    "category": "Autoritarismo islamista armato"
+  },
+  {
+    "id": "coreia-do-norte-de-kim-il-sung",
+    "name": "Corea del Nord di Kim Il-sung",
+    "description": "Regime del fondatore Kim Il-sung: partito unico, culto della personalità, ideologia Juche, industria e terra collettivizzate con piani centrali, guerra di Corea, forte militarizzazione e religione perseguitata.",
+    "category": "Stalinismo nazional-militarista"
+  },
+  {
+    "id": "singapura-de-lee-kuan-yew",
+    "name": "Singapore di Lee Kuan Yew",
+    "description": "Governo di Lee Kuan Yew: dominio del PAP, opposizione e stampa limitate, leggi severe, industrializzazione trainata da capitali esteri, porto franco, edilizia pubblica di massa e servizio militare obbligatorio.",
+    "category": "Autoritarismo sviluppista"
   }
 ]
