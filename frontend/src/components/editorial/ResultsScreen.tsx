@@ -229,6 +229,14 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   );
 
   // O PDF é do Relatório completo: sem acesso (e com a compra ligada), o botão abre o modal de compra em vez de imprimir.
+  // Botão "Baixar em PDF" do e-mail (?pdf=1): com o relatório liberado e carregado, abre a impressão uma vez.
+  const pdfRequested = useRef(new URLSearchParams(window.location.search).get('pdf') === '1');
+  useEffect(() => {
+    if (!pdfRequested.current || !shownReport) return;
+    pdfRequested.current = false;
+    setPrintingPdf(true);
+  }, [shownReport]);
+
   const handlePdf = () => {
     const action = pdfButtonAction(SALES_OPEN, hasPremium);
     track('pdf_export_click', { locked: action === 'openModal' });

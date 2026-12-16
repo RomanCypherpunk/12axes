@@ -32,7 +32,7 @@ const MAX_ATTEMPTS = 20;
 
 // A volta do pagamento traz ?unlock=<sessão> (retorno do checkout) ou ?pay=<código> (link do recibo).
 // ?gift=<senha> é o link de cortesia (GIFT_KEY no servidor): libera sem pagamento; o token é salvo e o parâmetro permanece na URL.
-const PAYMENT_PARAMS = ['unlock', 'pay', 'gift', 'access'] as const;
+const PAYMENT_PARAMS = ['unlock', 'pay', 'gift', 'access', 'pdf'] as const;
 
 function paymentFromUrl(): { sessionId?: string; pay?: string; gift?: string } | null {
   const params = new URLSearchParams(window.location.search);
