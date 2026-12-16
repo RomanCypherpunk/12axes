@@ -679,6 +679,8 @@ export const ru: Strings = {
   partiesDistantTitle: 'Дальше всего от вас',
   partyLogoAlt: (name) => `Символ: ${name}`,
   partyLogoUnavailable: 'Символ недоступен',
+  personalityCurrentTab: 'Современник',
+  personalityHistoricalTab: 'Историческая',
   personalitiesSectionTitle: 'Ближайшие к вам фигуры',
   personalitiesByAreaTitle: 'Также близки вам, по областям',
   dimensionsTitle: 'Также близки вам, по измерениям вашего профиля',

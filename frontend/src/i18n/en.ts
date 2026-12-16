@@ -668,6 +668,8 @@ export const en: Strings = {
   partiesDistantTitle: 'Furthest from you',
   partyLogoAlt: (name) => `Symbol of ${name}`,
   partyLogoUnavailable: 'Symbol unavailable',
+  personalityCurrentTab: 'Current',
+  personalityHistoricalTab: 'Historical',
   personalitiesSectionTitle: 'Figures closest to you',
   personalitiesByAreaTitle: 'Also close to you, by field',
   dimensionsTitle: 'Also close to you, by dimension of your profile',

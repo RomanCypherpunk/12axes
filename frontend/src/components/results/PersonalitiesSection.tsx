@@ -3,13 +3,15 @@ import { t } from '../../i18n';
 import type { Axis, AxisResult, DimensionMatch, PersonalityMatch, ProfileDimension } from '../../types/quiz';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import { SafeImg } from '../editorial/primitives';
-import { DimList, FarList, MatchHero, type DimItem, type FarItem } from './parts';
+import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from './parts';
 import { ProfileSheet } from './ProfileSheet';
 
 interface PersonalitiesSectionProps {
   axes: Axis[];
   results: Map<string, AxisResult>;
   top: PersonalityMatch;
+  /** A mais compatível do outro tempo (atual ou histórica); com ela, o card vira duas abas. */
+  contrast?: PersonalityMatch | null;
   dimensions: DimensionMatch[];
   distant: PersonalityMatch[];
   /** Para reusar a seção fora dos resultados (página de comparação entre pessoas). */
@@ -30,6 +32,9 @@ export function Portrait({ match, className }: { match: PersonalityMatch; classN
     />
   );
 }
+
+/** Viva = o período não tem ano final ("1964–", "1948–presente"). Mesma regra do servidor. */
+const isAlive = (lifespan: string) => !/[–—-][^–—-]*\d/.test(lifespan ?? '');
 
 /** Card da personalidade mais compatível. */
 export function PersonalityHero({ match }: { match: PersonalityMatch }) {
@@ -63,15 +68,34 @@ export function personalityFarItems(distant: PersonalityMatch[]): FarItem[] {
   return distant.map((match) => ({ key: match.personalityId, name: match.name, caption: match.role }));
 }
 
-export function PersonalitiesSection({ top, dimensions, distant, axes, results, title, id, header, footer }: PersonalitiesSectionProps) {
+export function PersonalitiesSection({ top, contrast, dimensions, distant, axes, results, title, id, header, footer }: PersonalitiesSectionProps) {
   const [info, setInfo] = useState<PersonalityMatch | null>(null);
+
+  const [tab, setTab] = useState<'top' | 'contrast'>('top');
+  const eraLabel = (match: PersonalityMatch) => (isAlive(match.lifespan) ? t.personalityCurrentTab : t.personalityHistoricalTab);
 
   return (
     <section className="e-panel" id={id ?? 'personalidades'} data-reveal>
       <h2>{title ?? t.personalitiesSectionTitle}</h2>
       {header}
 
-      <PersonalityHero match={top} />
+      {contrast && (
+        <Tabs
+          label={title ?? t.personalitiesSectionTitle}
+          value={tab}
+          options={[
+            { value: 'top', label: eraLabel(top) },
+            { value: 'contrast', label: eraLabel(contrast) }
+          ]}
+          onChange={setTab}
+        />
+      )}
+      {/* A chave remonta o card ao trocar de aba: o "saber mais" aberto não passa para a outra pessoa. */}
+      {contrast && tab === 'contrast' ? (
+        <PersonalityHero key={contrast.personalityId} match={contrast} />
+      ) : (
+        <PersonalityHero key={top.personalityId} match={top} />
+      )}
 
       <DimList items={personalityDimItems(dimensions, setInfo)} />
 

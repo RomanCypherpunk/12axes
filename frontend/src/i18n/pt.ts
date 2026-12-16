@@ -657,6 +657,8 @@ export const pt: Strings = {
   partiesDistantTitle: 'Os mais distantes de você',
   partyLogoAlt: (name) => `Símbolo de ${name}`,
   partyLogoUnavailable: 'Símbolo indisponível',
+  personalityCurrentTab: 'Atual',
+  personalityHistoricalTab: 'Histórica',
   personalitiesSectionTitle: 'Personalidades mais próximas de você',
   personalitiesByAreaTitle: 'Também próximos, por área de atuação',
   dimensionsTitle: 'Também próximos, por dimensão do seu perfil',

@@ -463,6 +463,8 @@ export interface Strings {
   partyLogoAlt: (name: string) => string;
   partyLogoUnavailable: string;
   personalitiesSectionTitle: string;
+  personalityCurrentTab: string;
+  personalityHistoricalTab: string;
   personalitiesByAreaTitle: string;
   dimensionsTitle: string;
   dimensionLabels: Record<ProfileDimension, string>;

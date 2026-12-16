@@ -521,6 +521,8 @@ export const zh: Strings = {
   partiesDistantTitle: '离你最远',
   partyLogoAlt: (name) => `${name}的标志`,
   partyLogoUnavailable: '暂无标志',
+  personalityCurrentTab: '当代',
+  personalityHistoricalTab: '历史',
   personalitiesSectionTitle: '最接近你的人物',
   personalitiesByAreaTitle: '各领域中与你相近的人物',
   dimensionsTitle: '按画像维度看，这些也与你相近',

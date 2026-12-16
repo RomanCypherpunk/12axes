@@ -655,6 +655,8 @@ export const hi: Strings = {
   partiesDistantTitle: 'आपसे सबसे दूर',
   partyLogoAlt: (name) => `${name} का चिह्न`,
   partyLogoUnavailable: 'चिह्न उपलब्ध नहीं',
+  personalityCurrentTab: 'वर्तमान',
+  personalityHistoricalTab: 'ऐतिहासिक',
   personalitiesSectionTitle: 'आपके सबसे क़रीबी व्यक्तित्व',
   personalitiesByAreaTitle: 'क्षेत्र के हिसाब से भी आपके क़रीब',
   dimensionsTitle: 'आपकी प्रोफ़ाइल के हर आयाम में भी क़रीब',

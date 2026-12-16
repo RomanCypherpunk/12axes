@@ -11,6 +11,7 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.regex.Pattern;
 import org.springframework.stereotype.Service;
 
 @Service
@@ -18,6 +19,7 @@ public class PersonalityMatcherService {
     private static final int TOP_MATCHES = 8;
     private static final int CATEGORY_MATCHES = 3;
     private static final int BOTTOM_MATCHES = 3;
+    private static final Pattern HAS_END_YEAR = Pattern.compile("[–—-][^–—-]*\\d");
 
     private final QuizDataService dataService;
     private final ProfileMatchScorer profileMatchScorer;
@@ -48,6 +50,24 @@ public class PersonalityMatcherService {
 
     public PersonalityMatch findTopMatch(List<AxisResult> axisResults, String lang) {
         return findMatches(axisResults, lang).getFirst();
+    }
+
+    // A mais compativel do "outro tempo": histórica se a mais compativel de todas e atual (viva), e vice-versa. Nulo se nao houver.
+    public PersonalityMatch findContrastMatch(List<AxisResult> axisResults, String lang, String religion) {
+        List<PersonalityMatch> ranking = rankAll(axisResults, lang, religion);
+        if (ranking.isEmpty()) {
+            return null;
+        }
+        boolean topAlive = isAlive(ranking.getFirst().lifespan());
+        return ranking.stream()
+                .filter(match -> isAlive(match.lifespan()) != topAlive)
+                .findFirst()
+                .orElse(null);
+    }
+
+    // Viva = o periodo nao tem ano final ("1964–", "1948–presente"); "1906–1982" e "384–322 a.C." tem.
+    private static boolean isAlive(String lifespan) {
+        return lifespan == null || !HAS_END_YEAR.matcher(lifespan).find();
     }
 
     // Tres personalidades de categorias distintas entre si e diferentes da

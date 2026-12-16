@@ -368,6 +368,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           <PersonalitiesSection
             footer={shareButton('personalities')}
             top={result.topPersonalityMatch}
+            contrast={result.contrastPersonalityMatch}
             dimensions={result.dimensionMatches}
             distant={result.bottomPersonalityMatches}
             axes={axes}

@@ -668,6 +668,8 @@ export const fr: DeepPartial<Strings> = {
   partiesDistantTitle: 'Les plus éloignés de vous',
   partyLogoAlt: (name) => `Symbole de ${name}`,
   partyLogoUnavailable: 'Symbole indisponible',
+  personalityCurrentTab: 'Actuelle',
+  personalityHistoricalTab: 'Historique',
   personalitiesSectionTitle: 'Figures les plus proches de vous',
   personalitiesByAreaTitle: 'Aussi proches de vous, par domaine',
   dimensionsTitle: 'Aussi proches de vous, par dimension de votre profil',

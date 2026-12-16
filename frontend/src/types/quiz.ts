@@ -261,6 +261,7 @@ export interface QuizResult {
   countryDimensionMatches: CountryDimensionMatch[];
   bottomCountryMatches: CountryMatch[];
   topPersonalityMatch: PersonalityMatch;
+  contrastPersonalityMatch?: PersonalityMatch | null;
   personalityMatches: PersonalityMatch[];
   dimensionMatches: DimensionMatch[];
   bottomPersonalityMatches: PersonalityMatch[];

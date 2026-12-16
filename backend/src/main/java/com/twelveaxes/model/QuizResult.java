@@ -19,6 +19,7 @@ import java.util.List;
  * @param topPersonalityMatch personalidade mais compativel, de qualquer categoria
  * @param personalityMatches personalidades mais compativeis, sem filtro por categoria
  * @param dimensionMatches personalidade mais compativel em cada dimensao (politica, social, economica)
+ * @param contrastPersonalityMatch a mais compativel do outro tempo (historica se a do topo e atual, e vice-versa)
  * @param bottomPersonalityMatches personalidades mais distantes do catalogo
  * @param mostUnusualAxis eixo em que o usuario mais destoa do catalogo de ideologias
  * @param mostCommonAxis eixo em que o usuario mais se aproxima do catalogo
@@ -43,6 +44,7 @@ public record QuizResult(
         List<CountryDimensionMatch> countryDimensionMatches,
         List<CountryMatch> bottomCountryMatches,
         PersonalityMatch topPersonalityMatch,
+        PersonalityMatch contrastPersonalityMatch,
         List<PersonalityMatch> personalityMatches,
         List<DimensionMatch> dimensionMatches,
         List<PersonalityMatch> bottomPersonalityMatches,

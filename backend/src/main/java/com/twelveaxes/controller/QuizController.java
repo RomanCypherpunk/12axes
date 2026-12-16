@@ -165,6 +165,13 @@ public class QuizController {
         var matches = matcherService.findMatches(axes, lang, religion);
         var personalityMatches = personalityMatcherService.findMatches(axes, lang, religion);
         var topPersonality = personalityMatches.getFirst();
+        var contrastPersonality = personalityMatcherService.findContrastMatch(axes, lang, religion);
+        // Quem esta no card principal (nas duas abas) nao se repete nas dimensoes.
+        var featuredIds = new java.util.HashSet<String>();
+        featuredIds.add(topPersonality.personalityId());
+        if (contrastPersonality != null) {
+            featuredIds.add(contrastPersonality.personalityId());
+        }
         // A personalidade mais compativel de cada area e conteudo do Relatorio Completo: aqui so alimenta a escolha dos livros.
         var categoryBestMatches = personalityMatcherService.findBestPerCategory(axes, lang, religion);
         var topCountry = countryMatcherService.findTopMatch(axes, lang, religion);
@@ -192,8 +199,9 @@ public class QuizController {
                         axes, lang, List.of(topCountry.countryId(), topHistoricalCountry.countryId()), religion),
                 countryMatcherService.findBottomMatches(axes, lang, religion),
                 topPersonality,
+                contrastPersonality,
                 personalityMatches,
-                dimensionMatcherService.findAll(axes, lang, topPersonality.personalityId(), religion),
+                dimensionMatcherService.findAll(axes, lang, featuredIds, religion),
                 personalityMatcherService.findBottomMatches(axes, lang, religion),
                 axisOutlierService.findMostUnusual(axes, lang),
                 axisOutlierService.findMostCommon(axes, lang),

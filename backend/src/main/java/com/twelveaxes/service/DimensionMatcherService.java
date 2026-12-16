@@ -97,11 +97,14 @@ public class DimensionMatcherService {
 
     public List<DimensionMatch> findAll(
             List<AxisResult> axisResults, String lang, String excludeId, String religion) {
+        return findAll(axisResults, lang, excludeId == null ? Set.of() : Set.of(excludeId), religion);
+    }
+
+    /** Como o anterior, deixando de fora todos os destaques (as duas abas do card principal). */
+    public List<DimensionMatch> findAll(
+            List<AxisResult> axisResults, String lang, Set<String> excludeIds, String religion) {
         List<DimensionMatch> matches = new ArrayList<>();
-        Set<String> excludedIds = new LinkedHashSet<>();
-        if (excludeId != null) {
-            excludedIds.add(excludeId);
-        }
+        Set<String> excludedIds = new LinkedHashSet<>(excludeIds);
         addIfPresent(matches, excludedIds, POLITICAL, POLITICAL_CATEGORIES, axisResults, lang, religion);
         addIfPresent(matches, excludedIds, SOCIAL, SOCIAL_CATEGORIES, axisResults, lang, religion);
         addIfPresent(matches, excludedIds, ECONOMIC, ECONOMIC_CATEGORIES, axisResults, lang, religion);
