@@ -12498,6 +12498,19 @@
   width: 20px;
   height: 20px;
 }
+/* No cabeçalho, o mesmo cinza e contorno dos botões de idioma, região e religião ao lado. */
+.e-nav-actions .theme-toggle { border-color: #D2CEC2; color: #6F736E; }
+.e-nav-actions .theme-toggle:hover { background: #ECE8DC; color: var(--floresta, #102E24); }
+html[data-quiz-theme="dark"] .e-nav-actions .theme-toggle { border-color: #3A3F3B; color: #A7ABA5; }
+html[data-quiz-theme="dark"] .e-nav-actions .theme-toggle:hover { background: #232824; color: #F4F1E8; }
+/* Preferências num contorno só (quiz e resultados): os botões de dentro perdem a borda própria e viram trechos da mesma pílula. */
+.e-nav-actions .e-pref-group { display: flex; align-items: center; gap: 2px; padding: 2px; border: 1.5px solid #D2CEC2; border-radius: 999px; }
+.e-nav-actions .e-pref-group .e-pref > summary { height: 36px; border-color: transparent; }
+.e-nav-actions .e-pref-group .theme-toggle { width: 36px; height: 36px; border-color: transparent; }
+html[data-quiz-theme="dark"] .e-nav-actions .e-pref-group { border-color: #3A3F3B; }
+html[data-quiz-theme="dark"] .e-nav-actions .e-pref-group .e-pref > summary,
+html[data-quiz-theme="dark"] .e-nav-actions .e-pref-group .theme-toggle { border-color: transparent; }
+@media (max-width: 1100px) { .e-nav-actions .e-pref-group { gap: 0; } .e-nav-actions .e-pref-group .e-pref > summary, .e-nav-actions .e-pref-group .theme-toggle { height: 34px; } .e-nav-actions .e-pref-group .theme-toggle { width: 34px; } }
 @media (max-width: 760px) {
   .e-nav-actions { gap: 8px; }
   .theme-toggle { width: 38px; height: 38px; }
@@ -12823,4 +12836,6 @@ html[data-quiz-theme="dark"] .e-nav-actions .e-pref > summary {
     border-color: #3A3F3B;
     color: #A7ABA5;
   }
+  /* Dentro do contorno único, o botão de tema não tem borda própria. */
+  html .app-shell[data-screen="quiz"] .e-nav-actions .e-pref-group .theme-toggle { width: 34px; height: 34px; border-color: transparent; }
 }

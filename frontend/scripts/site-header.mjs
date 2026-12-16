@@ -74,7 +74,7 @@ export function siteHeader({ L, basePath, current, webView, themeToggle = false 
   const theme = themeToggle ? `<button class="sh-theme" type="button" data-theme-toggle aria-label="${esc(THEME_LABEL[L.locale] ?? THEME_LABEL.en)}" title="${esc(THEME_LABEL[L.locale] ?? THEME_LABEL.en)}">${THEME_ICONS}</button>` : '';
   return `<header class="sh"><div class="sh-wrap">
   <a class="sh-logo" href="${home}" aria-label="12 axes"><b>12</b><span>axes</span></a>
-  <nav class="sh-links" aria-label="${esc(L.s.navCatalog)}">${links}${langLinks}</nav>
-  <div class="sh-actions">${theme}${web}<a class="sh-btn sh-btn-primary sh-start" href="${home}">${esc(L.s.navStart)} ${ARROW}</a><details class="sh-menu"><summary aria-label="${esc(L.s.navCatalog)}">${BURGER}</summary><div class="sh-menu-list">${links}<a class="sh-btn sh-btn-primary" href="${home}">${esc(L.s.navStart)} ${ARROW}</a></div></details></div>
+  <nav class="sh-links" aria-label="${esc(L.s.navCatalog)}">${links}${theme ? '' : langLinks}</nav>
+  <div class="sh-actions">${theme ? `<div class="sh-prefs">${langLinks}${theme}</div>` : ''}${web}<a class="sh-btn sh-btn-primary sh-start" href="${home}">${esc(L.s.navStart)} ${ARROW}</a><details class="sh-menu"><summary aria-label="${esc(L.s.navCatalog)}">${BURGER}</summary><div class="sh-menu-list">${links}<a class="sh-btn sh-btn-primary" href="${home}">${esc(L.s.navStart)} ${ARROW}</a></div></details></div>
 </div></header>`;
 }

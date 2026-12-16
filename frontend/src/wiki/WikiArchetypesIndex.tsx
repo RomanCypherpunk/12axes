@@ -1,6 +1,7 @@
 import { useState, type CSSProperties } from 'react';
+import { ArchetypeCard } from '../components/results/ArchetypeSection';
 import { InfoSheet } from '../components/results/InfoSheet';
-import { ARCHETYPE_LABELS, ARCHETYPES, type Archetype } from '../data/archetypes';
+import { ARCHETYPES, type Archetype } from '../data/archetypes';
 import type { Lang } from '../i18n';
 import '../styles/archetype.css';
 
@@ -9,8 +10,6 @@ const art = (archetype: Archetype) => `/archetypes/${archetype.id}.jpg`;
 /** Página /archetype: os arquétipos em blocos 1:1; clicar abre a descrição e o que cada um valoriza. */
 export function WikiArchetypesIndex({ lang, title, lead }: { lang: Lang; title: string; lead: string }) {
   const [selected, setSelected] = useState<Archetype | null>(null);
-  const labels = ARCHETYPE_LABELS[lang];
-  const text = selected?.[lang];
 
   return (
     <main className="ed e-res e-wiki">
@@ -31,22 +30,10 @@ export function WikiArchetypesIndex({ lang, title, lead }: { lang: Lang; title: 
           ))}
         </ul>
 
-        {selected && text && (
-          <InfoSheet titleId="archetype-sheet-title" style={{ '--arch': selected.color } as CSSProperties} onClose={() => setSelected(null)}>
-            <div className="e-arch-sheet">
-              <img src={art(selected)} alt="" width={640} height={640} />
-              <h3 id="archetype-sheet-title">{text.name}</h3>
-              <p>{text.description}</p>
-              {([[labels.political, text.political], [labels.social, text.social], [labels.economic, text.economic]] as const).map(([label, tags]) => (
-                <div key={label}>
-                  <h4>{label}</h4>
-                  <ul>
-                    {tags.map((tag) => (
-                      <li key={tag}>{tag}</li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
+        {selected && (
+          <InfoSheet titleId="archetype-sheet-title" className="e-arch-modal" style={{ '--arch': selected.color } as CSSProperties} onClose={() => setSelected(null)}>
+            <div className="e-arch">
+              <ArchetypeCard archetype={selected} lang={lang} titleId="archetype-sheet-title" />
             </div>
           </InfoSheet>
         )}

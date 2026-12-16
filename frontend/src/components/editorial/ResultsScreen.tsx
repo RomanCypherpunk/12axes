@@ -40,7 +40,8 @@ import { PreviewSwitch } from '../results/PreviewSwitch';
 import { usePremiumAccess } from '../results/usePremiumAccess';
 import { LockIcon } from '../results/LockIcon';
 import { SectionShareButton, type ShareKind } from '../results/SectionShareButton';
-import { DownloadIcon, Ring, ShareImageIcon } from './primitives';
+import { CsvIcon, DownloadIcon, Ring, ShareImageIcon } from './primitives';
+import { downloadRankingXlsx } from '../../utils/rankingXlsx';
 import { track } from '../../utils/analytics';
 import { pdfButtonAction } from '../../utils/pdfAccess';
 import { paywallEnabled, paywallMode, salesOpen } from '../../utils/paywallFlag';
@@ -305,16 +306,19 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     };
   }, [printingPdf, pdfMap]);
 
-  // Compartilhar, baixar o PDF e exportar a planilha: logo depois do cartão do resultado e, com acesso, de novo no fim.
+  // Compartilhar e baixar o PDF ficam logo depois do cartão do resultado; com acesso, o PDF e a planilha voltam no fim do relatório.
+  const pdfButton = (
+    <button className="e-btn e-btn-ghost e-btn-wrap" type="button" onClick={handlePdf} disabled={printingPdf || (hasPremium && !shownReport)}>
+      {printingPdf ? t.generatingPdf : SALES_OPEN || hasPremium ? t.downloadPdfFull : t.downloadPdf}{' '}
+      {SALES_OPEN && !hasPremium ? <LockIcon className="e-btn-lock" /> : <DownloadIcon />}
+    </button>
+  );
   const actions = (
     <div className="e-actions">
       <button className="e-btn e-btn-primary" type="button" onClick={onShare} disabled={isSharing}>
         {isSharing ? t.generatingPng : t.saveOrShare} <ShareImageIcon />
       </button>
-      <button className="e-btn e-btn-ghost e-btn-wrap" type="button" onClick={handlePdf} disabled={printingPdf || (hasPremium && !shownReport)}>
-        {printingPdf ? t.generatingPdf : SALES_OPEN || hasPremium ? t.downloadPdfFull : t.downloadPdf}{' '}
-        {SALES_OPEN && !hasPremium ? <LockIcon className="e-btn-lock" /> : <DownloadIcon />}
-      </button>
+      {pdfButton}
     </div>
   );
 
@@ -452,6 +456,16 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             </Suspense>
           ) : (
             SALES_OPEN && <PaywallSection access={access} onOpen={openPaywall} result={result} axes={axes} results={axisResults} religion={religion ?? null} />
+          )}
+
+          {/* Fim do relatório (depois de "Guarde o seu acesso"): o PDF de novo e a planilha do ranking completo. */}
+          {hasPremium && shownReport && (
+            <div className="e-actions">
+              {pdfButton}
+              <button className="e-btn e-btn-ghost e-btn-wrap" type="button" onClick={() => void downloadRankingXlsx(shownReport.ranking, LANG, top.category)}>
+                {t.exportCsv} <CsvIcon />
+              </button>
+            </div>
           )}
 
 

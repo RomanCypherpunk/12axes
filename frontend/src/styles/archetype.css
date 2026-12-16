@@ -37,11 +37,12 @@
 .e-arch-grid img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
 .e-arch-grid button:hover img,.e-arch-grid button:focus-visible img{transform:scale(1.04)}
 .e-arch-grid span{position:absolute;inset:auto 0 0;padding:40px 14px 14px;background:linear-gradient(transparent,var(--arch) 85%);color:#f5f1e8;font-family:var(--font-display);font-size:17px;font-weight:700;line-height:1.15;text-align:left}
-.e-arch-sheet{display:flex;flex-direction:column;gap:10px}
-.e-arch-sheet img{width:100%;max-width:320px;height:auto;aspect-ratio:1;object-fit:cover;align-self:center;border-radius:18px}
-.e-arch-sheet h3{margin:6px 0 0;font-size:24px;line-height:1.15;text-align:center}
-.e-arch-sheet p{margin:0 0 4px;font-size:15px;line-height:1.55;text-align:center}
-.e-arch-sheet h4{margin:6px 0;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--texto-suave)}
-.e-arch-sheet ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
-.e-arch-sheet li{padding:5px 11px;border-radius:999px;background:var(--arch);color:#f5f1e8;font-size:13px}
+/* O modal usa o mesmo cartão dos resultados: largo no computador (arte ao lado), empilhado no celular. */
+.e-axis-sheet.e-arch-modal{width:min(880px,100%);padding:0;background:var(--arch);border:0}
+.e-arch-modal .e-axis-sheet-handle{position:absolute;top:8px;left:calc(50% - 20px);z-index:2;margin:0}
+.e-arch-modal .e-axis-sheet-close{z-index:2}
+.e-arch-modal .e-arch-card{border-radius:0}
+.e-arch-modal .e-arch-art h3{margin:0;font-size:clamp(26px,4.4cqw,42px)}
+.e-arch-modal .e-arch-body{padding-top:64px}
+@media (max-width:720px){.e-arch-modal .e-arch-body{padding-top:18px}}
 @media (prefers-reduced-motion:reduce){.e-arch-grid img{transition:none}}

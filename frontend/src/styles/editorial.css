@@ -1485,7 +1485,7 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-prem-save-field{flex:1 1 280px;min-width:0;font:inherit;font-size:13.5px;color:var(--texto-suave);background:var(--papel);border:1px solid var(--borda);border-radius:999px;padding:11px 18px;text-overflow:ellipsis}
 .e-prem-save-field:focus-visible{outline:3px solid var(--carmim);outline-offset:2px}
 .e-prem-save-row .e-btn{flex:none}
-@media (max-width:560px){.e-prem-save-row{flex-direction:column}.e-prem-save-row .e-btn{width:100%}}
+@media (max-width:560px){.e-prem-save-row{flex-direction:column}.e-prem-save-field{flex:none;width:100%;box-sizing:border-box}.e-prem-save-row .e-btn{width:100%}}
 .e-prem-dev{font-size:12.5px;font-weight:600;color:var(--carmim);background:var(--papel);border:1px dashed var(--carmim);border-radius:12px;padding:8px 14px;margin:0 0 -8px}
 .e-prem-axes{list-style:none;display:grid;gap:0;margin:18px 0 0;padding:0}
 .e-prem-axis{border:0;border-top:1px solid var(--borda);border-radius:0;padding:26px 0 28px;background:none;min-width:0}
@@ -2074,7 +2074,12 @@ html[data-quiz-theme="dark"] :is(.e-logoimg,.e-match .e-logobig,.e-ppl-logo-lg,.
 /* "Reiniciar quiz": contornado como no claro */
 html[data-quiz-theme="dark"] .e-nav .e-nav-actions .e-btn-primary{background:#121513;color:#F4F1E8;border-color:#2E7D5F}
 html[data-quiz-theme="dark"] .e-nav .e-nav-actions .e-btn-primary:hover:not(:disabled){background:rgba(46,125,95,.18)}
-.e-nav-prefs{display:flex;align-items:center;gap:10px}
+.e-nav-prefs{display:flex;align-items:center;gap:2px;padding:2px;border:1.5px solid #D2CEC2;border-radius:999px}
+.e-nav-prefs .e-lang>summary{height:36px;border-color:transparent}
+.e-nav-prefs .theme-toggle{width:36px;height:36px;border-color:transparent;color:#6F736E}
+html[data-quiz-theme="dark"] .e-nav-prefs{border-color:#3A403B}
+html[data-quiz-theme="dark"] .e-nav-prefs .e-lang>summary{border-color:transparent}
+html[data-quiz-theme="dark"] .e-nav-prefs .theme-toggle{border-color:transparent;color:#B5B3A8}
 html[data-quiz-theme="dark"] .e-share-stage{background:linear-gradient(165deg,#1E2420 0%,#171B18 55%,#101311 100%)}
 html[data-quiz-theme="dark"] .e-share-stage::before{background:radial-gradient(60% 70% at 50% 30%,rgba(255,255,255,.07),rgba(255,255,255,0) 70%)}
 html[data-quiz-theme="dark"] .e-share-stage::after{background:radial-gradient(closest-side,rgba(0,0,0,.6),rgba(0,0,0,0))}
