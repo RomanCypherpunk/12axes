@@ -25,7 +25,7 @@ import { Img, Logo, PageHeader, Ring, SectionHead } from './pdfParts';
 import { PremiumPdfPages } from './PremiumPdfPages';
 import { CountryMapPages } from './CountryMapPages';
 import type { CountryScore, SpectrumScore } from '../../services/quizApi';
-import { SpectraRadar } from '../results/SpectraSection';
+import { SpectraChart } from '../results/SpectraSection';
 import type { MapRegionData } from '../../utils/countryMapData';
 import { pct } from '../editorial/primitives';
 import { axisLeaning, displayRank } from '../results/AxesSection';
@@ -375,7 +375,7 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
 
             <section className="rp-sec">
               <SectionHead title={t.spectraTitle} />
-              <SpectraRadar spectra={spectra} print />
+              <SpectraChart spectra={spectra} print />
             </section>
           </div>
         ) : null}

@@ -17,6 +17,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class IdeologyMatcherService {
     private static final int TOP_MATCHES = 4;
+    private static final int SPECTRUM_TOP = 3;
     private final QuizDataService dataService;
     private final ProfileMatchScorer profileMatchScorer;
     private final RequestMemo<List<Object>, List<IdeologyCandidate>> rankingMemo = new RequestMemo<>();
@@ -65,19 +66,29 @@ public class IdeologyMatcherService {
                 .toList();
     }
 
-    // Um valor por espectro (categoria): a compatibilidade do usuario com o perfil mediano dele.
+    // Um valor por espectro (categoria): a media de tres compatibilidades do usuario, com o perfil mediano do espectro,
+    // com o perfil mediano das tres ideologias dele mais compativeis e com a mais compativel.
     public List<SpectrumScore> findSpectra(List<AxisResult> axisResults, String lang, String religion) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         String normalizedLang = QuizDataService.normalizeLang(lang);
         Map<String, String> ptCategories = ptCategories();
         Map<String, Map<String, Double>> medians = spectrumMedians();
-        Map<String, Ideology> closestByCategory = new LinkedHashMap<>();
-        rankCandidates(userVector, normalizedLang, religion)
-                .forEach(candidate -> closestByCategory.putIfAbsent(candidate.ideology().category(), candidate.ideology()));
-        return closestByCategory.entrySet().stream()
+        // O ranking ja vem do mais ao menos compativel: os primeiros de cada categoria sao os mais proximos.
+        Map<String, List<IdeologyCandidate>> topByCategory = new LinkedHashMap<>();
+        rankCandidates(userVector, normalizedLang, religion).forEach(candidate -> {
+            List<IdeologyCandidate> top = topByCategory.computeIfAbsent(candidate.ideology().category(), ignored -> new ArrayList<>());
+            if (top.size() < SPECTRUM_TOP) {
+                top.add(candidate);
+            }
+        });
+        return topByCategory.entrySet().stream()
                 .map(entry -> {
-                    Ideology closest = entry.getValue();
-                    double compatibility = profileMatchScorer.compatibility(userVector, medians.get(ptCategories.get(closest.id())));
+                    List<IdeologyCandidate> top = entry.getValue();
+                    Ideology closest = top.getFirst().ideology();
+                    double spectrum = profileMatchScorer.compatibility(userVector, medians.get(ptCategories.get(closest.id())));
+                    double topMedian = profileMatchScorer.compatibility(userVector,
+                            medianOf(top.stream().map(IdeologyCandidate::targetVector).toList()));
+                    double compatibility = (spectrum + topMedian + top.getFirst().compatibility()) / 3.0;
                     return new SpectrumScore(entry.getKey(), Math.round(compatibility * 10.0) / 10.0, closest.id(), closest.name());
                 })
                 .sorted(Comparator.comparingDouble(SpectrumScore::compatibility).reversed()

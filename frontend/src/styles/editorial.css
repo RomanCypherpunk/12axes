@@ -1990,21 +1990,29 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-dims .e-dim-row.e-has-link>a.e-stretch{grid-area:auto;align-self:auto;justify-self:auto}
 
 /* Espectros políticos: radar dos 8 espectros */
-.e-spectra svg{display:block;width:100%;max-width:460px;height:auto;margin:0 auto;overflow:visible}
-.e-spectra-grid{fill:none;stroke:var(--texto-suave);stroke-opacity:.35;stroke-width:1}
-.e-spectra-area{fill:var(--cat,var(--floresta));fill-opacity:.18;stroke:var(--cat,var(--floresta));stroke-width:2;stroke-linejoin:round}
-.e-spectra-item{cursor:pointer;outline:none}
-.e-spectra-item text{fill:currentColor;font-size:15px;font-weight:500}
-.e-spectra-item.is-on text{font-weight:800}
-.e-spectra-dot{stroke:#fff;stroke-width:2}
-.e-spectra-item:focus-visible .e-spectra-dot{stroke:currentColor}
-.e-spectra-info{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;margin:8px 0 0;font-size:14px}
-.e-spectra-info i{width:10px;height:10px;border-radius:50%}
-.e-spectra-info span{color:var(--texto-suave)}
-@media (max-width:520px){
-  .e-spectra svg{margin-top:10px}
-  .e-spectra-item text{font-size:13px}
-}
+.e-spectra{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));align-items:center;gap:22px 30px;margin-top:14px}
+.e-spectra-wheel{position:relative;width:100%;max-width:360px;margin:0 auto}
+.e-spectra-wheel svg{display:block;width:100%;height:auto}
+.e-spectra-slice{cursor:pointer}
+.e-spectra-slice path{fill:var(--spec);transition:opacity .15s}
+.e-spectra-track{opacity:.1}
+.e-spectra-slice.is-on .e-spectra-track{opacity:.24}
+.e-spectra-center{position:absolute;inset:0;margin:auto;width:33%;height:33%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.2;pointer-events:none}
+.e-spectra-center strong{font-family:var(--font-display);font-size:24px;color:var(--spec)}
+.e-spectra-center b{font-size:11.5px}
+.e-spectra-list{list-style:none;margin:0;padding:0;display:grid;gap:2px;min-width:0}
+.e-spectra-list li{display:grid;grid-template-columns:9px minmax(0,1fr) auto;align-items:center;column-gap:9px;padding:7px 10px;border-radius:10px;cursor:pointer}
+.e-spectra-list li.is-on{background:color-mix(in srgb,var(--spec) 9%,transparent)}
+.e-spectra-list i{width:9px;height:9px;border-radius:2px;background:var(--spec)}
+.e-spectra-list p{margin:0;font-size:13.5px;min-width:0}
+.e-spectra-list span{font-size:11.5px;color:var(--texto-suave);margin-left:4px}
+.e-spectra-list strong{font-size:13.5px}
+.e-spectra-list em{grid-column:2/-1;height:3px;margin-top:5px;border-radius:99px;background:color-mix(in srgb,var(--texto-suave) 18%,transparent);overflow:hidden}
+.e-spectra-list u{display:block;height:100%;background:var(--spec)}
+/* As cores mais escuras somem no fundo escuro: clareia só o desenho. */
+html[data-quiz-theme="dark"] .e-spectra-slice path{fill:color-mix(in srgb,var(--spec),#fff 35%)}
+html[data-quiz-theme="dark"] .e-spectra-center strong{color:inherit}
+html[data-quiz-theme="dark"] .e-spectra-list :is(i,u){background:color-mix(in srgb,var(--spec),#fff 35%)}
 
 /* ── Modo escuro (tokens em tokens.css): ajustes dos pontos com cor fixa ─────────────────────────── */
 html[data-quiz-theme="dark"] .e-dark{background:#16241E}
