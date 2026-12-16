@@ -36,6 +36,10 @@ function snapshot(vector: string, religion: string | null) {
     personalities: r.personalityMatches.map((m) => row(m.personalityId, m)),
     personalityDims: r.dimensionMatches.map((d) => dim(d.dimension, d.match.personalityId, d.match)),
     bottomPersonalities: r.bottomPersonalityMatches.map((m) => row(m.personalityId, m)),
+    personalityContrast: r.contrastPersonalityMatch ? [row(r.contrastPersonalityMatch.personalityId, r.contrastPersonalityMatch)] : [],
+    countryGroups: (r.countryGroups ?? []).map(
+      (g) => `${g.group}:${g.top.countryId}:${g.dimensions.map((d) => dim(d.dimension, d.match.countryId, d.match)).join('|')}`
+    ),
     countryTop: [row(r.topCountryMatch.countryId, r.topCountryMatch)],
     countryHistorical: [row(r.topHistoricalCountryMatch.countryId, r.topHistoricalCountryMatch)],
     countries: r.topCountryMatches.map((m) => row(m.countryId, m)),

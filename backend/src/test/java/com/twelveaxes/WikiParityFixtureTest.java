@@ -121,6 +121,12 @@ class WikiParityFixtureTest {
         result.dimensionMatches().forEach(dim -> personDims.add(dim.dimension() + ":" + dim.match().personalityId() + ":" + format(dim.match().compatibility())));
         node.set("personalityDims", personDims);
         node.set("bottomPersonalities", people(result.bottomPersonalityMatches(), mapper));
+        node.set("personalityContrast", people(result.contrastPersonalityMatch() == null ? List.of() : List.of(result.contrastPersonalityMatch()), mapper));
+        ArrayNode countryGroups = mapper.createArrayNode();
+        result.countryGroups().forEach(group -> countryGroups.add(group.group() + ":" + group.top().countryId() + ":" + group.dimensions().stream()
+                .map(dim -> dim.dimension() + ":" + dim.match().countryId() + ":" + format(dim.match().compatibility()))
+                .collect(java.util.stream.Collectors.joining("|"))));
+        node.set("countryGroups", countryGroups);
         node.set("countryTop", countries(List.of(result.topCountryMatch()), mapper));
         node.set("countryHistorical", countries(List.of(result.topHistoricalCountryMatch()), mapper));
         node.set("countries", countries(result.topCountryMatches(), mapper));

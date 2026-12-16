@@ -388,6 +388,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             current={result.topCountryMatch}
             historical={result.topHistoricalCountryMatch}
             dimensions={result.countryDimensionMatches}
+            groups={result.countryGroups}
             distant={result.bottomCountryMatches}
             axes={axes}
             results={axisResults}

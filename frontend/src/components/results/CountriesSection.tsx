@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { t } from '../../i18n';
-import type { Axis, AxisResult, CountryDimensionMatch, CountryMatch, ProfileDimension } from '../../types/quiz';
+import type { Axis, AxisResult, CountryDimensionMatch, CountryGroup, CountryMatch, ProfileDimension } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { splitName } from '../../utils/countryMapData';
 import { SafeImg } from '../editorial/primitives';
@@ -13,6 +13,8 @@ interface CountriesSectionProps {
   current: CountryMatch;
   historical: CountryMatch;
   dimensions: CountryDimensionMatch[];
+  /** Com elas, as abas passam a ser Atuais, Históricos e Regiões, cada uma com as próprias dimensões. */
+  groups?: CountryGroup[];
   distant: CountryMatch[];
   /** Para reusar a seção fora dos resultados (página de comparação entre pessoas). */
   title?: string;
@@ -65,9 +67,11 @@ export function countryFarItems(distant: CountryMatch[]): FarItem[] {
   return distant.map((match) => ({ key: match.countryId, name: match.name, caption: caption(match) }));
 }
 
-export function CountriesSection({ current, historical, dimensions, distant, axes, results, title, id, header, footer }: CountriesSectionProps) {
-  const [tab, setTab] = useState<'current' | 'historical'>('current');
-  const shown = tab === 'current' ? current : historical;
+export function CountriesSection({ current, historical, dimensions, groups, distant, axes, results, title, id, header, footer }: CountriesSectionProps) {
+  const [tab, setTab] = useState<CountryGroup['group']>('current');
+  const groupLabels = { current: t.countryGroupCurrent, historical: t.countryGroupHistorical, region: t.countryGroupRegion };
+  const group = groups?.find((item) => item.group === tab) ?? groups?.[0];
+  const shown = group ? group.top : tab === 'current' ? current : historical;
   const [info, setInfo] = useState<CountryMatch | null>(null);
 
   return (
@@ -76,17 +80,21 @@ export function CountriesSection({ current, historical, dimensions, distant, axe
       {header}
       <Tabs
         label={title ?? t.countriesSectionTitle}
-        value={tab}
+        value={group?.group ?? tab}
         onChange={setTab}
-        options={[
-          { value: 'current', label: t.countryCurrentTab },
-          { value: 'historical', label: t.countryHistoricalTab }
-        ]}
+        options={
+          groups?.length
+            ? groups.map((item) => ({ value: item.group, label: groupLabels[item.group] }))
+            : [
+                { value: 'current', label: t.countryCurrentTab },
+                { value: 'historical', label: t.countryHistoricalTab }
+              ]
+        }
       />
 
       <CountryHero key={shown.countryId} match={shown} />
 
-      <DimList items={countryDimItems(dimensions, setInfo)} />
+      <DimList items={countryDimItems(group?.dimensions ?? dimensions, setInfo)} />
 
       <FarList title={t.countriesDistantTitle} items={countryFarItems(distant)} />
       {footer}

@@ -11,6 +11,7 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.Predicate;
 import org.springframework.stereotype.Service;
 
 /**
@@ -42,15 +43,25 @@ public class CountryDimensionMatcherService {
             String lang,
             List<String> excludeIds,
             String religion) {
+        return findAll(axisResults, lang, excludeIds, religion, country -> true);
+    }
+
+    /** Como o anterior, so entre os paises que {@code pool} aceita (uma aba da secao). */
+    public List<CountryDimensionMatch> findAll(
+            List<AxisResult> axisResults,
+            String lang,
+            List<String> excludeIds,
+            String religion,
+            Predicate<Country> pool) {
         Set<String> excludedIds = new LinkedHashSet<>(excludeIds);
         List<CountryDimensionMatch> matches = new ArrayList<>();
 
         addIfPresent(matches, excludedIds, DimensionMatcherService.POLITICAL,
-                DimensionMatcherService.POLITICAL_AXES, null, axisResults, lang, religion);
+                DimensionMatcherService.POLITICAL_AXES, null, axisResults, lang, religion, pool);
         addIfPresent(matches, excludedIds, DimensionMatcherService.SOCIAL,
-                DimensionMatcherService.SOCIAL_AXES, null, axisResults, lang, religion);
+                DimensionMatcherService.SOCIAL_AXES, null, axisResults, lang, religion, pool);
         addIfPresent(matches, excludedIds, DimensionMatcherService.ECONOMIC,
-                DimensionMatcherService.ECONOMIC_AXES, DimensionMatcherService.economicWeights(), axisResults, lang, religion);
+                DimensionMatcherService.ECONOMIC_AXES, DimensionMatcherService.economicWeights(), axisResults, lang, religion, pool);
 
         return List.copyOf(matches);
     }
@@ -63,8 +74,9 @@ public class CountryDimensionMatcherService {
             Map<String, Double> axisWeights,
             List<AxisResult> axisResults,
             String lang,
-            String religion) {
-        CountryMatch match = findBestFor(axisIds, axisWeights, axisResults, lang, religion, excludedIds);
+            String religion,
+            Predicate<Country> pool) {
+        CountryMatch match = findBestFor(axisIds, axisWeights, axisResults, lang, religion, excludedIds, pool);
         if (match != null) {
             matches.add(new CountryDimensionMatch(dimension, match));
             excludedIds.add(match.countryId());
@@ -77,10 +89,12 @@ public class CountryDimensionMatcherService {
             List<AxisResult> axisResults,
             String lang,
             String religion,
-            Set<String> excludedIds) {
+            Set<String> excludedIds,
+            Predicate<Country> pool) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         List<Country> countries = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
                 .filter(country -> !excludedIds.contains(country.id()))
+                .filter(pool)
                 .filter(country -> ReligionFilter.allows(country.religions(), religion))
                 .toList();
         if (countries.isEmpty()) {

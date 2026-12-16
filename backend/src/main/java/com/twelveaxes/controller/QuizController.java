@@ -3,6 +3,7 @@ package com.twelveaxes.controller;
 import com.twelveaxes.exception.ResourceNotFoundException;
 import com.twelveaxes.model.AxisResult;
 import com.twelveaxes.model.Country;
+import com.twelveaxes.model.CountryGroup;
 import com.twelveaxes.model.CountryScore;
 import com.twelveaxes.model.Ideology;
 import com.twelveaxes.model.Party;
@@ -99,6 +100,36 @@ public class QuizController {
     ) {
         String key = dataService.normalizeVariant(variant) + "|" + QuizDataService.normalizeLang(lang);
         return quizCache.get(key, () -> dataService.getQuiz(variant, lang));
+    }
+
+    // 88,5 aparece como 89% na tela.
+    private static final double MIN_REGION_MATCH = 88.5;
+
+    // As abas da secao de paises. Regiao historica conta como historica; grupo sem ninguem (filtro de religiao) fica de fora.
+    private List<CountryGroup> countryGroups(List<AxisResult> axes, String lang, String religion) {
+        var countries = dataService.getCountries(QuizDataService.normalizeLang(lang));
+        var regionIds = countries.stream()
+                .filter(country -> country.region() && !country.historical())
+                .map(Country::id)
+                .collect(java.util.stream.Collectors.toSet());
+        var ranking = countryMatcherService.findAll(axes, lang, religion);
+        var groups = new java.util.ArrayList<CountryGroup>();
+        for (String group : List.of("current", "historical", "region")) {
+            java.util.function.BiPredicate<String, Boolean> belongs = (id, historical) -> switch (group) {
+                case "historical" -> historical;
+                case "region" -> regionIds.contains(id);
+                default -> !historical && !regionIds.contains(id);
+            };
+            ranking.stream()
+                    .filter(match -> belongs.test(match.countryId(), match.historical()))
+                    .findFirst()
+                    // A aba de regioes so aparece quando a melhor regiao e muito proxima.
+                    .filter(top -> !"region".equals(group) || top.compatibility() >= MIN_REGION_MATCH)
+                    .ifPresent(top -> groups.add(new CountryGroup(group, top, countryDimensionMatcherService.findAll(
+                            axes, lang, List.of(top.countryId()), religion,
+                            country -> belongs.test(country.id(), country.historical())))));
+        }
+        return groups;
     }
 
     @PostMapping("/api/results")
@@ -198,6 +229,7 @@ public class QuizController {
                 countryDimensionMatcherService.findAll(
                         axes, lang, List.of(topCountry.countryId(), topHistoricalCountry.countryId()), religion),
                 countryMatcherService.findBottomMatches(axes, lang, religion),
+                countryGroups(axes, lang, religion),
                 topPersonality,
                 contrastPersonality,
                 personalityMatches,

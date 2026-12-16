@@ -287,7 +287,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
             />
           )}
 
-          <PersonalitiesSection top={result.topPersonalityMatch} dimensions={result.dimensionMatches} distant={[]} axes={axes} results={results} />
+          <PersonalitiesSection top={result.topPersonalityMatch} contrast={result.contrastPersonalityMatch} dimensions={result.dimensionMatches} distant={[]} axes={axes} results={results} />
 
           <AreasSection generalMatches={result.personalityMatches} areaMatches={[]} axes={axes} results={results} areaLocked />
 
@@ -295,6 +295,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
             current={result.topCountryMatch}
             historical={result.topHistoricalCountryMatch}
             dimensions={result.countryDimensionMatches}
+            groups={result.countryGroups}
             distant={[]}
             axes={axes}
             results={results}

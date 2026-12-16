@@ -3,6 +3,7 @@
 
 import type {
   AxisResult,
+  CountryGroup,
   CountryMatch,
   IdeologyMatch,
   PartyMatch,
@@ -24,7 +25,7 @@ export interface PersonalityItem {
 }
 export interface CountryItem {
   id: string; name: string; category: string; description: string; flagPath: string; flagKind?: string;
-  flagSourceName?: string; flagSourceUrl?: string; flagNote?: string; historical?: boolean; period?: string; religions?: string[];
+  flagSourceName?: string; flagSourceUrl?: string; flagNote?: string; historical?: boolean; region?: boolean; period?: string; religions?: string[];
 }
 export interface PartyItem {
   id: string; name: string; category: string; description: string; logoPath: string; logoSourceName?: string;
@@ -244,7 +245,28 @@ export function computeResult(vector: Vector, rawReligion: string | null, catalo
   const personalityMatches = people.slice(0, PERSONALITY_TOP).map((ranked) => personalityMatch(ranked, vectors.personality));
   const topPersonality = personalityMatches[0];
 
+  // PersonalityMatcherService.findContrastMatch: a mais compatível do outro tempo (viva x morta).
+  const isAlive = (lifespan: string | undefined) => !/[–—-][^–—-]*\d/.test(lifespan ?? '');
+  const contrast = people.find((ranked) => isAlive(ranked.item.lifespan) !== isAlive(topPersonality?.lifespan));
+  const featuredIds = [topPersonality?.personalityId, contrast?.item.id].filter((id): id is string => Boolean(id));
+
   const countries = rankCatalog(user, catalogs.countries, vectors.country, religion);
+  // QuizController.countryGroups: as abas da seção de países.
+  const groupOf = (item: CountryItem): CountryGroup['group'] => (item.historical ? 'historical' : item.region ? 'region' : 'current');
+  const countryGroups = (['current', 'historical', 'region'] as const).flatMap((group) => {
+    const top = countries.find((ranked) => groupOf(ranked.item) === group);
+    // A aba de regiões só aparece quando a melhor região é muito próxima (88,5 aparece como 89%).
+    if (!top || (group === 'region' && top.compatibility < 88.5)) return [];
+    const pool = catalogs.countries.filter((item) => groupOf(item) === group);
+    return [{
+      group,
+      top: countryMatch(top, vectors.country),
+      dimensions: axisDimensions(user, pool, vectors.country, religion, [top.item.id]).map(({ dimension, ranked }) => ({
+        dimension,
+        match: countryMatch(ranked, vectors.country)
+      }))
+    }];
+  });
   const topCountry = countries.find((ranked) => !ranked.item.historical);
   const topHistoricalCountry = countries.find((ranked) => Boolean(ranked.item.historical));
   if (!topCountry || !topHistoricalCountry) throw new Error('Nenhum pais disponivel para matching');
@@ -269,9 +291,11 @@ export function computeResult(vector: Vector, rawReligion: string | null, catalo
       ({ dimension, ranked }) => ({ dimension, match: countryMatch(ranked, vectors.country) })
     ),
     bottomCountryMatches: bottomOf(countries).map((ranked) => countryMatch(ranked, vectors.country)),
+    countryGroups,
     topPersonalityMatch: topPersonality,
+    contrastPersonalityMatch: contrast ? personalityMatch(contrast, vectors.personality) : null,
     personalityMatches,
-    dimensionMatches: personalityDimensions(user, catalogs.personalities, vectors.personality, religion, topPersonality?.personalityId ?? null).map(
+    dimensionMatches: personalityDimensions(user, catalogs.personalities, vectors.personality, religion, featuredIds).map(
       ({ dimension, ranked }) => ({ dimension, match: personalityMatch(ranked, vectors.personality) })
     ),
     bottomPersonalityMatches: bottomOf(people).map((ranked) => personalityMatch(ranked, vectors.personality)),

@@ -43,6 +43,7 @@ public record QuizResult(
         CountryMatch topHistoricalCountryMatch,
         List<CountryDimensionMatch> countryDimensionMatches,
         List<CountryMatch> bottomCountryMatches,
+        List<CountryGroup> countryGroups,
         PersonalityMatch topPersonalityMatch,
         PersonalityMatch contrastPersonalityMatch,
         List<PersonalityMatch> personalityMatches,

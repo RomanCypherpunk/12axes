@@ -455,6 +455,9 @@ export interface Strings {
   countriesSectionTitle: string;
   countryCurrentTab: string;
   countryHistoricalTab: string;
+  countryGroupCurrent: string;
+  countryGroupHistorical: string;
+  countryGroupRegion: string;
   countriesDistantTitle: string;
   partiesSectionTitle: string;
   partyCurrentTab: string;

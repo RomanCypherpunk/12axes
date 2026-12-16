@@ -140,9 +140,9 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
 
 /** DimensionMatcherService.findAll: personalidades por área, nos 12 eixos. */
 export function personalityDimensions<T extends CatalogItem & { category?: string }>(
-  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeId: string | null
+  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeIds: string[]
 ) {
-  return dimensionMatches(user, items, vectors, religion, excludeId ? [excludeId] : [], PERSONALITY_DIMENSIONS);
+  return dimensionMatches(user, items, vectors, religion, excludeIds, PERSONALITY_DIMENSIONS);
 }
 
 /** CountryDimensionMatcherService / PartyDimensionMatcherService.findAll: por grupo de eixos. */
