@@ -4758,5 +4758,73 @@
       "moral": 39.1,
       "tecnologia": 54.0
     }
+  },
+  {
+    "partyId": "komeito",
+    "vector": {
+      "estrutura": 49.4,
+      "representacao": 82.5,
+      "poder": 47.3,
+      "imigracao": 35.5,
+      "diplomacia": 21.4,
+      "intervencao": 61.8,
+      "economia": 51.9,
+      "controle": 61.0,
+      "comercio": 40.9,
+      "religiao": 50.9,
+      "moral": 48.2,
+      "tecnologia": 47.2
+    }
+  },
+  {
+    "partyId": "partido-socialista-do-japao",
+    "vector": {
+      "estrutura": 55.5,
+      "representacao": 88.8,
+      "poder": 36.3,
+      "imigracao": 29.3,
+      "diplomacia": 8.0,
+      "intervencao": 79.8,
+      "economia": 90.5,
+      "controle": 83.8,
+      "comercio": 68.4,
+      "religiao": 82.5,
+      "moral": 66.6,
+      "tecnologia": 33.5
+    }
+  },
+  {
+    "partyId": "tpp",
+    "vector": {
+      "estrutura": 40.4,
+      "representacao": 83.6,
+      "poder": 46.0,
+      "imigracao": 48.0,
+      "diplomacia": 42.3,
+      "intervencao": 51.8,
+      "economia": 49.6,
+      "controle": 52.7,
+      "comercio": 43.2,
+      "religiao": 66.6,
+      "moral": 55.2,
+      "tecnologia": 62.0
+    }
+  },
+  {
+    "partyId": "dab",
+    "vector": {
+      "estrutura": 27.5,
+      "representacao": 39.7,
+      "poder": 78.2,
+      "imigracao": 64.4,
+      "diplomacia": 48.0,
+      "intervencao": 59.8,
+      "economia": 50.7,
+      "controle": 58.8,
+      "comercio": 26.1,
+      "religiao": 65.5,
+      "moral": 30.0,
+      "tecnologia": 59.7
+    }
   }
 ]

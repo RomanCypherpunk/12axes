@@ -1678,5 +1678,29 @@
     "name": "Il Sud è il mio Paese",
     "description": "Movimento fondato nel 1992 che cerca l’autodeterminazione dei tre stati del sud del Brasile come paese indipendente, con mezzi pacifici e democratici, tramite consultazioni popolari informali come il Plebisul.",
     "category": "Movimento"
+  },
+  {
+    "id": "komeito",
+    "name": "Komeito",
+    "description": "Partito fondato nel 1964 con il sostegno del movimento buddista Soka Gakkai. Centrista, difende il welfare, il pacifismo e la cautela sulla revisione costituzionale. Ha governato per decenni con il PLD e ha lasciato l’alleanza nel 2025.",
+    "category": "Partito"
+  },
+  {
+    "id": "partido-socialista-do-japao",
+    "name": "Partito Socialista Giapponese",
+    "description": "Principale opposizione giapponese durante la Guerra fredda, riuniva socialisti e marxisti. Sosteneva la pianificazione economica, sindacati forti, la neutralità disarmata, la Costituzione pacifista e la fine dell’alleanza militare con gli Stati Uniti.",
+    "category": "Partito"
+  },
+  {
+    "id": "tpp",
+    "name": "Partito Popolare di Taiwan (TPP)",
+    "description": "Partito fondato nel 2019 da Ko Wen-je come alternativa al KMT e al DPP. Pragmatico e tecnocratico, difende la trasparenza, politiche basate sui dati, il dialogo con Pechino senza unificazione e riforme del sistema di governo.",
+    "category": "Partito"
+  },
+  {
+    "id": "dab",
+    "name": "Alleanza Democratica per Hong Kong (DAB)",
+    "description": "Il maggiore partito filo-Pechino di Hong Kong, fondato nel 1992. Sostiene il governo centrale, la legge sulla sicurezza nazionale e il principio del governo dei patrioti, con politiche sociali rivolte alla base popolare e al commercio locale.",
+    "category": "Partito"
   }
 ]

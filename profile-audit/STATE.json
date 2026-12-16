@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-16T16:33:13Z",
+  "lastUpdated": "2026-12-16T16:55:09Z",
   "personality": {
-    "totalProfiles": 896,
+    "totalProfiles": 899,
     "pending": [],
     "done": [
       "lenin",
@@ -900,7 +900,10 @@
       "asmongold",
       "abdul-malik-al-houthi",
       "stepan-bandera",
-      "muqtada-al-sadr"
+      "muqtada-al-sadr",
+      "joshua-wong",
+      "jimmy-lai",
+      "shintaro-ishihara"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1575,7 +1578,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 280,
+    "totalProfiles": 284,
     "pending": [],
     "done": [
       "nsdap",
@@ -1857,7 +1860,11 @@
       "pkk",
       "houthis",
       "oun-b",
-      "o-sul-e-o-meu-pais"
+      "o-sul-e-o-meu-pais",
+      "komeito",
+      "partido-socialista-do-japao",
+      "tpp",
+      "dab"
     ]
   }
 }

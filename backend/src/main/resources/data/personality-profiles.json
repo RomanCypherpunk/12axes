@@ -15230,5 +15230,56 @@
       "moral": 9.0,
       "tecnologia": 50.6
     }
+  },
+  {
+    "personalityId": "joshua-wong",
+    "vector": {
+      "estrutura": 71.8,
+      "representacao": 91.3,
+      "poder": 28.3,
+      "imigracao": 36.6,
+      "diplomacia": 32.3,
+      "intervencao": 44.3,
+      "economia": 59.8,
+      "controle": 53.7,
+      "comercio": 31.8,
+      "religiao": 49.5,
+      "moral": 62.0,
+      "tecnologia": 51.8
+    }
+  },
+  {
+    "personalityId": "jimmy-lai",
+    "vector": {
+      "estrutura": 78.6,
+      "representacao": 91.3,
+      "poder": 26.8,
+      "imigracao": 36.6,
+      "diplomacia": 50.9,
+      "intervencao": 32.3,
+      "economia": 14.5,
+      "controle": 11.9,
+      "comercio": 18.6,
+      "religiao": 29.3,
+      "moral": 30.0,
+      "tecnologia": 59.7
+    }
+  },
+  {
+    "personalityId": "shintaro-ishihara",
+    "vector": {
+      "estrutura": 49.4,
+      "representacao": 63.5,
+      "poder": 76.4,
+      "imigracao": 85.7,
+      "diplomacia": 82.8,
+      "intervencao": 25.6,
+      "economia": 43.1,
+      "controle": 63.1,
+      "comercio": 73.1,
+      "religiao": 49.8,
+      "moral": 24.4,
+      "tecnologia": 66.6
+    }
   }
 ]

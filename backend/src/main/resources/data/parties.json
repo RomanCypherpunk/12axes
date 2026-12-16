@@ -5078,5 +5078,75 @@
     "regions": [
       "latam"
     ]
+  },
+  {
+    "id": "komeito",
+    "name": "Komeito",
+    "category": "Partido",
+    "description": "Partido fundado em 1964 com apoio do movimento budista Soka Gakkai. Centrista, defende bem-estar social, pacifismo e cautela na revisão constitucional. Governou por décadas com o PLD e rompeu a aliança em 2025.",
+    "logoPath": "/parties/logos/komeito.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_Komeito.svg",
+    "logoNote": "Logo do partido, em formato quadrado 1:1.",
+    "countryId": "japao",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "buddhism"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "partido-socialista-do-japao",
+    "name": "Partido Socialista do Japão",
+    "category": "Partido",
+    "description": "Principal oposição japonesa na Guerra Fria, reunia socialistas e marxistas. Defendia economia planejada, sindicatos fortes, neutralidade desarmada, a Constituição pacifista e o fim da aliança militar com os Estados Unidos.",
+    "logoPath": "/parties/logos/partido-socialista-do-japao.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:日本社会党党旗.svg",
+    "logoNote": "Bandeira do partido, em formato quadrado 1:1.",
+    "countryId": "japao",
+    "historical": true,
+    "period": "1945–1996",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "tpp",
+    "name": "Partido do Povo de Taiwan (TPP)",
+    "category": "Partido",
+    "description": "Partido fundado em 2019 por Ko Wen-je como alternativa ao KMT e ao DPP. Pragmático e tecnocrático, defende transparência, política baseada em dados, diálogo com Pequim sem unificação e reformas do sistema de governo.",
+    "logoPath": "/parties/logos/tpp.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Emblem_of_Taiwan_People's_Party_2019.svg",
+    "logoNote": "Emblema do partido, em formato quadrado 1:1.",
+    "countryId": "taiwan",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "dab",
+    "name": "Aliança Democrática pela Melhoria de Hong Kong (DAB)",
+    "category": "Partido",
+    "description": "Maior partido pró-Pequim de Hong Kong, fundado em 1992. Apoia o governo central, a lei de segurança nacional e o princípio de patriotas governando a cidade, com políticas sociais voltadas à base popular e ao comércio local.",
+    "logoPath": "/parties/logos/dab.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Democratic_Alliance_for_the_Betterment_and_Progress_of_Hong_Kong.svg",
+    "logoNote": "Logo do partido, em formato quadrado 1:1.",
+    "countryId": "hong-kong",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   }
 ]
