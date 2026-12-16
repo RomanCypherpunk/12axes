@@ -1654,5 +1654,29 @@
     "name": "Parti fasciste républicain (PFR)",
     "description": "Parti unique de la République sociale italienne, fondé par Mussolini en 1943 comme successeur du PNF, sous occupation nazie. Le Manifeste de Vérone prônait la république, la fin de la monarchie, la socialisation des entreprises et la guerre aux côtés de l’Allemagne.",
     "category": "Parti"
+  },
+  {
+    "id": "pkk",
+    "name": "Parti des travailleurs du Kurdistan (PKK)",
+    "description": "Organisation kurde fondée par Abdullah Öcalan en 1978, passée du marxisme-léninisme séparatiste au confédéralisme démocratique, avec autogestion locale, féminisme et écologie. Elle a combattu la Turquie jusqu’à annoncer sa dissolution en 2025.",
+    "category": "Organisation armée"
+  },
+  {
+    "id": "houthis",
+    "name": "Houthis (Ansar Allah)",
+    "description": "Mouvement armé zaïdite du nord du Yémen qui tient Sanaa depuis 2014. Il défend un pouvoir religieux guidé par des descendants du Prophète, l’hostilité aux États-Unis, à Israël et à l’Arabie saoudite et l’alignement sur l’axe mené par l’Iran.",
+    "category": "Organisation armée"
+  },
+  {
+    "id": "oun-b",
+    "name": "Organisation des nationalistes ukrainiens (OUN-B)",
+    "description": "Aile radicale du nationalisme ukrainien dirigée par Stepan Bandera. Elle visa un État indépendant à parti unique par la lutte armée, collabora avec l’Allemagne nazie en 1941 et compta des membres impliqués dans des massacres de Polonais et de Juifs.",
+    "category": "Organisation armée"
+  },
+  {
+    "id": "o-sul-e-o-meu-pais",
+    "name": "Le Sud est mon pays",
+    "description": "Mouvement fondé en 1992 qui réclame l’autodétermination des trois États du sud du Brésil en pays indépendant, par des voies pacifiques et démocratiques, au moyen de consultations populaires informelles comme le Plebisul.",
+    "category": "Mouvement"
   }
 ]

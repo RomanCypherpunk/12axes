@@ -1654,5 +1654,29 @@
     "name": "Partido Fascista Republicano (PFR)",
     "description": "Partido único de la República Social Italiana, fundado por Mussolini en 1943 como sucesor del PNF, bajo ocupación nazi. Con el Manifiesto de Verona pidió una república, el fin de la monarquía, la socialización de las empresas y la guerra junto a Alemania.",
     "category": "Partido"
+  },
+  {
+    "id": "pkk",
+    "name": "Partido de los Trabajadores del Kurdistán (PKK)",
+    "description": "Organización kurda fundada por Abdullah Öcalan en 1978, que pasó del marxismo-leninismo separatista al confederalismo democrático, con autogobierno local, feminismo y ecología. Combatió a Turquía hasta anunciar su disolución en 2025.",
+    "category": "Organización armada"
+  },
+  {
+    "id": "houthis",
+    "name": "Hutíes (Ansar Allah)",
+    "description": "Movimiento armado zaidí del norte de Yemen que controla Saná desde 2014. Defiende un gobierno religioso guiado por descendientes del Profeta, hostilidad a Estados Unidos, Israel y Arabia Saudí y alineamiento con el eje liderado por Irán.",
+    "category": "Organización armada"
+  },
+  {
+    "id": "oun-b",
+    "name": "Organización de Nacionalistas Ucranianos (OUN-B)",
+    "description": "Ala radical del nacionalismo ucraniano dirigida por Stepán Bandera. Buscó un Estado independiente de partido único por la lucha armada, colaboró con la Alemania nazi en 1941 y tuvo miembros implicados en masacres de polacos y judíos.",
+    "category": "Organización armada"
+  },
+  {
+    "id": "o-sul-e-o-meu-pais",
+    "name": "El Sur es mi País",
+    "description": "Movimiento fundado en 1992 que busca la autodeterminación de los tres estados del sur de Brasil como país independiente, por vías pacíficas y democráticas, mediante consultas populares informales como el Plebisul.",
+    "category": "Movimiento"
   }
 ]

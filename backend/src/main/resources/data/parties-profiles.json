@@ -4690,5 +4690,73 @@
       "moral": 15.3,
       "tecnologia": 72.0
     }
+  },
+  {
+    "partyId": "pkk",
+    "vector": {
+      "estrutura": 88.3,
+      "representacao": 84.1,
+      "poder": 28.2,
+      "imigracao": 13.9,
+      "diplomacia": 26.6,
+      "intervencao": 72.5,
+      "economia": 83.8,
+      "controle": 72.5,
+      "comercio": 75.2,
+      "religiao": 84.1,
+      "moral": 66.6,
+      "tecnologia": 26.6
+    }
+  },
+  {
+    "partyId": "houthis",
+    "vector": {
+      "estrutura": 19.8,
+      "representacao": 21.8,
+      "poder": 83.0,
+      "imigracao": 74.3,
+      "diplomacia": 82.2,
+      "intervencao": 32.7,
+      "economia": 58.1,
+      "controle": 71.5,
+      "comercio": 79.3,
+      "religiao": 3.7,
+      "moral": 11.1,
+      "tecnologia": 37.4
+    }
+  },
+  {
+    "partyId": "oun-b",
+    "vector": {
+      "estrutura": 14.2,
+      "representacao": 29.5,
+      "poder": 84.6,
+      "imigracao": 89.1,
+      "diplomacia": 85.6,
+      "intervencao": 41.8,
+      "economia": 69.8,
+      "controle": 76.1,
+      "comercio": 77.3,
+      "religiao": 35.0,
+      "moral": 14.1,
+      "tecnologia": 56.1
+    }
+  },
+  {
+    "partyId": "o-sul-e-o-meu-pais",
+    "vector": {
+      "estrutura": 91.7,
+      "representacao": 87.5,
+      "poder": 38.2,
+      "imigracao": 55.0,
+      "diplomacia": 30.3,
+      "intervencao": 65.1,
+      "economia": 38.4,
+      "controle": 34.4,
+      "comercio": 37.5,
+      "religiao": 57.5,
+      "moral": 39.1,
+      "tecnologia": 54.0
+    }
   }
 ]

@@ -70,7 +70,7 @@ function formatApiError(message: string, status: number): string {
 
 // O endpoint é cacheado pelo navegador por um dia; `rv` acompanha o formato do payload (2: traz as árvores de
 // arquétipo e o quiz curto com 2 perguntas por eixo) para quem já abriu o quiz não ficar com o antigo.
-const QUIZ_VERSION = 5;
+const QUIZ_VERSION = 6;
 
 export function fetchQuiz(variant: QuizVariant = 'short'): Promise<QuizPayload> {
   return request<QuizPayload>(`/api/quiz?variant=${variant}&lang=${LANG}&rv=${QUIZ_VERSION}`);
@@ -93,7 +93,7 @@ export function submitResults(
 // o mesmo link não ficar com uma versão antiga (sem os valores políticos, por exemplo). 3: saiu a lista de áreas de atuação,
 // que agora é do Relatório completo.
 // 4: os valores políticos viraram oito categorias, com nomes novos.
-const SHARED_RESULT_VERSION = 19;
+const SHARED_RESULT_VERSION = 20;
 
 export function fetchSharedResult(leftPercents: number[], religion: string | null = null): Promise<QuizResult> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
@@ -115,7 +115,7 @@ export interface CountryScore {
 }
 
 // Cacheado pelo navegador por um dia: `rv` muda quando o formato da resposta muda. 2: bandeira e tipo de regime. 3: `inTop`. 4: subregiões (`region` e `parentId`).
-const COUNTRIES_MAP_VERSION = 5;
+const COUNTRIES_MAP_VERSION = 6;
 
 export function fetchCountriesMap(leftPercents: number[], religion: string | null = null): Promise<CountryScore[]> {
   const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
@@ -136,7 +136,7 @@ export function fetchSpectra(leftPercents: number[], religion: string | null = n
 
 // A busca de perfis acha qualquer um do catálogo: o filtro de religião dos rankings não vale aqui, porque quem digita o nome
 // de um perfil (Distributismo, que é só para cristãos nos rankings) quer encontrá-lo. `rv` troca a URL em cache de uma hora.
-const COMPARE_CATALOG_VERSION = 5;
+const COMPARE_CATALOG_VERSION = 6;
 
 export function fetchCompareCatalog(_religion: string | null = null): Promise<CompareItem[]> {
   return request<CompareItem[]>(`/api/compare/catalog?lang=${LANG}&rv=${COMPARE_CATALOG_VERSION}`);
@@ -144,7 +144,7 @@ export function fetchCompareCatalog(_religion: string | null = null): Promise<Co
 
 // `rv` acompanha o formato da resposta: o endpoint é cacheado por uma hora e, sem isso, quem já abriu uma
 // comparação ficaria com a resposta antiga (sem `religions`).
-const COMPARE_DETAIL_VERSION = 6;
+const COMPARE_DETAIL_VERSION = 7;
 
 export function fetchCompare(type: CompareType, id: string, leftPercents: number[]): Promise<CompareDetail> {
   const values = leftPercents.map((value) => Math.round(value * 10) / 10).join(',');
@@ -155,7 +155,7 @@ export function fetchCompare(type: CompareType, id: string, leftPercents: number
 
 // `v` acompanha o formato da resposta: o endpoint é cacheado por uma hora e, sem isso, quem já abriu uma
 // comparação ficaria com a resposta antiga (sem as ideologias, países e partidos mais próximos).
-const COMPARE_PROFILES_VERSION = 5;
+const COMPARE_PROFILES_VERSION = 6;
 
 export function fetchCompareProfiles(refs: CompareRef[]): Promise<CompareProfiles> {
   return request<CompareProfiles>(

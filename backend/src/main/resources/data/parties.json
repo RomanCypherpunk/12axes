@@ -5003,5 +5003,80 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "pkk",
+    "name": "Partido dos Trabalhadores do Curdistão (PKK)",
+    "category": "Organização armada",
+    "description": "Organização curda fundada por Abdullah Öcalan em 1978, que passou do marxismo-leninismo separatista ao confederalismo democrático, com autogoverno local, feminismo e ecologia. Lutou contra a Turquia até anunciar a dissolução em 2025.",
+    "logoPath": "/parties/logos/pkk.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kurdistan_Workers'_Party.svg",
+    "logoNote": "Bandeira do PKK, em formato quadrado 1:1.",
+    "countryId": "turquia",
+    "historical": true,
+    "period": "1978–2025",
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
+  },
+  {
+    "id": "houthis",
+    "name": "Houthis (Ansar Allah)",
+    "category": "Organização armada",
+    "description": "Movimento armado zaidita do norte do Iêmen que controla Sanaa desde 2014. Defende governo religioso guiado por descendentes do Profeta, hostilidade a Estados Unidos, Israel e Arábia Saudita e alinhamento ao eixo liderado pelo Irã.",
+    "logoPath": "/parties/logos/houthis.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Slogan_of_the_Houthi_Movement.svg",
+    "logoNote": "Bandeira com o lema do movimento, em formato quadrado 1:1.",
+    "countryId": "iemen",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "shia"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "oun-b",
+    "name": "Organização dos Nacionalistas Ucranianos (OUN-B)",
+    "category": "Organização armada",
+    "description": "Ala radical do nacionalismo ucraniano liderada por Stepan Bandera. Defendia um Estado independente sob partido único por meio de luta armada, colaborou com a Alemanha nazista em 1941 e teve membros ligados a massacres de poloneses e judeus.",
+    "logoPath": "/parties/logos/oun-b.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:OUN-B-01.svg",
+    "logoNote": "Bandeira da ala de Bandera, em formato quadrado 1:1.",
+    "countryId": "ucrania",
+    "historical": true,
+    "period": "1940–1959",
+    "religions": [
+      "catholic",
+      "orthodox",
+      "other"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "o-sul-e-o-meu-pais",
+    "name": "O Sul é o Meu País",
+    "category": "Movimento",
+    "description": "Movimento fundado em 1992 que defende a autodeterminação do Paraná, de Santa Catarina e do Rio Grande do Sul como país independente, por via pacífica e democrática, com consultas populares informais como o Plebisul.",
+    "logoPath": "/parties/logos/o-sul-e-o-meu-pais.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Bandeira_do_movimento_O_Sul_É_o_Meu_País.svg",
+    "logoNote": "Bandeira do movimento, em formato quadrado 1:1.",
+    "countryId": "brasil",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   }
 ]

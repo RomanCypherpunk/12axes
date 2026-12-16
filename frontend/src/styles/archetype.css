@@ -20,6 +20,18 @@
   .e-arch-art h3{left:20px;bottom:10px;font-size:clamp(26px,8cqw,38px)}
   .e-arch-body{padding:18px 20px 24px}
 }
+.e-arch-toggle{display:none;align-items:center;gap:10px;padding:0;border:0;background:none;cursor:pointer;text-align:left;font:600 13.5px var(--font-body);color:#fff}
+.e-arch-toggle::before{content:'+';flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.18);font-size:15px;line-height:1}
+.e-arch-toggle[aria-expanded=true]::before{content:'–'}
+/* Celular: o cartão abre só com a arte e os traços; o resto fica no "+". */
+@container (max-width:520px){
+  .e-arch-body{padding:14px 20px 18px}
+  .e-arch-toggle{display:inline-flex;align-self:flex-start}
+  .e-arch-toggle[aria-expanded=true]{margin-bottom:16px}
+  .e-arch-more.is-closed{display:none}
+  .e-arch-traits{margin-top:14px;padding-top:14px}
+}
+@media print{.e-arch-toggle{display:none}.e-arch-more.is-closed{display:block}}
 
 /* Comparação entre pessoas: um cartão por arquétipo, na cor dele. */
 .e-arch-trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,340px));justify-content:center;gap:14px;list-style:none;margin:16px 0 0;padding:0}
