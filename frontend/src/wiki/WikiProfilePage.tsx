@@ -1,4 +1,4 @@
-import type { CSSProperties, ReactNode } from 'react';
+import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { LANG, t } from '../i18n';
 import type { Axis, AxisResult, QuizResult } from '../types/quiz';
 import { SafeImg } from '../components/editorial/primitives';
@@ -15,6 +15,9 @@ import { ARCHETYPE_LABELS, describeInThird } from '../data/archetypes';
 import { findArchetypes } from '../utils/archetype';
 import { ResultsNav } from '../components/results/ResultsNav';
 import { SignatureSection } from '../components/results/SignatureSection';
+import { SpectraSection } from '../components/results/SpectraSection';
+import { loadLastResult } from '../utils/lastResult';
+import { parseResultLink, peopleCompareUrl } from '../utils/peopleCompare';
 import { resolveCountryFlagSrc } from '../utils/countryFlags';
 import { resolvePartyLogoSrc } from '../utils/partyLogos';
 import { catStyle } from '../utils/ideologyColors';
@@ -71,7 +74,7 @@ export interface WikiProfileProps {
 // Ordem das seções pedida pelo autor (spec da reforma da wiki).
 const PROFILE_PATH: Record<ProfileKind, string> = { country: 'countries', personality: 'personalities', party: 'parties', ideology: 'ideologies' };
 
-export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'paises', 'personalidades', 'areas', 'partidos', 'arquetipo', 'bussola', 'ideologias'];
+export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'bussola', 'arquetipo', 'personalidades', 'areas', 'paises', 'partidos', 'espectros', 'ideologias'];
 
 /** `external`: o card leva a outro perfil, aberto em outra aba. */
 function NearCard({ href, label, name, visual, tint, external }: { href: string; label: string; name: string; visual?: ReactNode; tint?: CSSProperties; external?: boolean }) {
@@ -99,6 +102,42 @@ function compassFace(subject: WikiSubject): ReactNode {
     return <SafeImg className="e-compass-img e-wiki-mk-flag" src={resolveCountryFlagSrc(subject.image.src)} alt="" fallback={fallback} />;
   }
   return <SafeImg className="e-compass-img e-wiki-mk-logo" src={resolvePartyLogoSrc(subject.image.src)} alt="" fallback={fallback} />;
+}
+
+/**
+ * "Comparar com outro perfil" e, para quem já fez o teste neste navegador (último resultado guardado, como na home),
+ * "Comparar com seu resultado". O resultado salvo só existe no navegador: o botão entra depois da hidratação.
+ */
+function CompareActions({ subject, text, vector, axes }: { subject: WikiSubject; text: WikiText; vector: Record<string, number>; axes: Axis[] }) {
+  const [yourHref, setYourHref] = useState<string | null>(null);
+  useEffect(() => {
+    const saved = loadLastResult();
+    const mine = saved ? parseResultLink(saved.url) : null;
+    if (!mine?.ok) return;
+    const lang = subject.prefix.replace('/', '');
+    const url = peopleCompareUrl({
+      names: [t.peopleYou, subject.name],
+      people: [
+        { values: mine.values, religion: mine.religion },
+        { values: axes.map((axis) => vector[axis.id] ?? 50), religion: null }
+      ],
+      refs: [null, `${subject.kind}:${subject.id}`]
+    });
+    setYourHref(lang ? `${url}&lang=${lang}` : url);
+  }, [subject.id, subject.kind, subject.name, subject.prefix, axes, vector]);
+
+  return (
+    <div className="e-wiki-actions">
+      <a className="e-btn e-btn-primary e-wiki-compare" href={subject.compareHref}>
+        {text.compare}
+      </a>
+      {yourHref && (
+        <a className="e-btn e-btn-ghost e-wiki-compare" href={yourHref}>
+          {text.compareYou}
+        </a>
+      )}
+    </div>
+  );
 }
 
 export function WikiProfilePage({ subject, result, axes, religion, text }: WikiProfileProps) {
@@ -170,9 +209,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
                 )}
                 <h1>{subject.name}</h1>
                 <p className="e-wiki-desc">{subject.description}</p>
-                <a className="e-btn e-btn-primary e-wiki-compare" href={subject.compareHref}>
-                  {text.compare}
-                </a>
+                <CompareActions subject={subject} text={text} vector={vector} axes={axes} />
               </div>
               <aside className="e-wiki-ideo-side">
                 <ul className="e-wiki-near">{nearCards}</ul>
@@ -210,9 +247,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
             )}
             <p className="e-wiki-desc">{subject.description}</p>
             <ul className="e-wiki-near">{nearCards}</ul>
-            <a className="e-btn e-btn-primary e-wiki-compare" href={subject.compareHref}>
-              {text.compare}
-            </a>
+            <CompareActions subject={subject} text={text} vector={vector} axes={axes} />
           </div>
           {subject.image && (
             <figure className={subject.image.fit === 'contain' ? 'e-wiki-photo e-wiki-emblem' : 'e-wiki-photo'}>
@@ -239,6 +274,23 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
 
           <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={results} />
 
+          {compass && (
+            <PoliticalCompassSection position={compass} category={spectrumCategory} ideologyId={spectrumIdeologyId} moralAxis={axes.find((axis) => axis.id === 'moral')} face={compassFace(subject)} />
+          )}
+
+          {archetypes && (
+            <ArchetypeSection
+              primary={archetypes[0]}
+              secondary={archetypes[1]}
+              title={ARCHETYPE_LABELS[LANG].approx}
+              description={describeInThird(archetypes[0], LANG, subject.name)}
+            />
+          )}
+
+          <PersonalitiesSection top={result.topPersonalityMatch} dimensions={result.dimensionMatches} distant={[]} axes={axes} results={results} />
+
+          <AreasSection generalMatches={result.personalityMatches} areaMatches={[]} axes={axes} results={results} areaLocked />
+
           <CountriesSection
             current={result.topCountryMatch}
             historical={result.topHistoricalCountryMatch}
@@ -247,10 +299,6 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
             axes={axes}
             results={results}
           />
-
-          <PersonalitiesSection top={result.topPersonalityMatch} dimensions={result.dimensionMatches} distant={[]} axes={axes} results={results} />
-
-          <AreasSection generalMatches={result.personalityMatches} areaMatches={[]} axes={axes} results={results} areaLocked />
 
           {(result.topPartyMatches?.length ?? 0) > 0 && (
             <PartiesSection
@@ -264,18 +312,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
             />
           )}
 
-          {archetypes && (
-            <ArchetypeSection
-              primary={archetypes[0]}
-              secondary={archetypes[1]}
-              title={ARCHETYPE_LABELS[LANG].approx}
-              description={describeInThird(archetypes[0], LANG, subject.name)}
-            />
-          )}
-
-          {compass && (
-            <PoliticalCompassSection position={compass} category={spectrumCategory} ideologyId={spectrumIdeologyId} moralAxis={axes.find((axis) => axis.id === 'moral')} face={compassFace(subject)} />
-          )}
+          <SpectraSection vector={axes.map((axis) => vector[axis.id] ?? 50)} religion={null} />
 
           <IdeologiesSection others={result.matches.slice(0, 3)} />
 

@@ -41,6 +41,18 @@ describe('WikiCatalogIndex', () => {
     expect(ids('global', 'none')).toEqual(['uni']);
   });
 
+  it('arquétipo: o filtro do funil mostra só os itens do arquétipo escolhido', () => {
+    const items: WikiListItem[] = [
+      { ...people[0], id: 'a', tags: { archetype: ['regente-nacional'] } },
+      { ...people[1], id: 'b', tags: { archetype: ['tribuno-da-igualdade'] } },
+      { ...people[2], id: 'c', tags: { archetype: ['regente-nacional'] } }
+    ];
+    const only = (...chosen: string[]) => filterItems(items, null, '', { poles: {}, extra: { archetype: chosen } }).map((i) => i.id);
+    expect(only('regente-nacional')).toEqual(['a', 'c']);
+    expect(only('regente-nacional', 'tribuno-da-igualdade')).toEqual(['a', 'b', 'c']);
+    expect(only()).toEqual(['a', 'b', 'c']);
+  });
+
   it('ideologias sem imagem viram o cartão colorido com o espectro', () => {
     const html = renderToStaticMarkup(
       <WikiCatalogIndex

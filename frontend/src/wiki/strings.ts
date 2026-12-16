@@ -344,6 +344,8 @@ export interface WikiText {
   nearestPerson: string;
   nearestCountry: string;
   compare: string;
+  /** Só aparece para quem já fez o teste neste navegador. */
+  compareYou: string;
   ctaTitle: string;
   ctaText: (name: string) => string;
   ctaButton: string;
@@ -355,55 +357,55 @@ export interface WikiText {
 export const WIKI_TEXT: Record<WikiLang, WikiText> = {
   pt: {
     nearestSpectrum: 'Espectro mais próximo', nearestIdeology: 'Ideologia mais próxima', nearestPerson: 'Personalidade mais próxima',
-    nearestCountry: 'País mais próximo', compare: 'Comparar com…', ctaTitle: 'E você, com quem se parece?',
+    nearestCountry: 'País mais próximo', compare: 'Comparar com outro perfil', compareYou: 'Comparar com seu resultado', ctaTitle: 'E você, com quem se parece?',
     ctaText: (n) => `Responda ao quiz e veja sua compatibilidade com ${n}, ideologias, países e personalidades nos 12 eixos.`,
     ctaButton: 'Fazer o teste', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar mais'
   },
   en: {
     nearestSpectrum: 'Closest spectrum', nearestIdeology: 'Closest ideology', nearestPerson: 'Closest figure',
-    nearestCountry: 'Closest country', compare: 'Compare with…', ctaTitle: 'And you, who are you like?',
+    nearestCountry: 'Closest country', compare: 'Compare with another profile', compareYou: 'Compare with your result', ctaTitle: 'And you, who are you like?',
     ctaText: (n) => `Take the quiz and see how you match ${n}, ideologies, countries and figures on the 12 axes.`,
     ctaButton: 'Take the test', all: 'All', showing: (s, t) => `Showing ${s} of ${t}`, more: 'Show more'
   },
   es: {
     nearestSpectrum: 'Espectro más cercano', nearestIdeology: 'Ideología más cercana', nearestPerson: 'Personalidad más cercana',
-    nearestCountry: 'País más cercano', compare: 'Comparar con…', ctaTitle: 'Y tú, ¿a quién te pareces?',
+    nearestCountry: 'País más cercano', compare: 'Comparar con otro perfil', compareYou: 'Comparar con tu resultado', ctaTitle: 'Y tú, ¿a quién te pareces?',
     ctaText: (n) => `Responde el test y ve tu compatibilidad con ${n}, ideologías, países y personalidades en los 12 ejes.`,
     ctaButton: 'Hacer el test', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar más'
   },
   de: {
     nearestSpectrum: 'Nächstes Spektrum', nearestIdeology: 'Nächste Ideologie', nearestPerson: 'Nächste Persönlichkeit',
-    nearestCountry: 'Nächstes Land', compare: 'Vergleichen mit…', ctaTitle: 'Und wem ähnelst du?',
+    nearestCountry: 'Nächstes Land', compare: 'Mit anderem Profil vergleichen', compareYou: 'Mit deinem Ergebnis vergleichen', ctaTitle: 'Und wem ähnelst du?',
     ctaText: (n) => `Mach das Quiz und sieh deine Übereinstimmung mit ${n}, Ideologien, Ländern und Persönlichkeiten auf den 12 Achsen.`,
     ctaButton: 'Zum Test', all: 'Alle', showing: (s, t) => `${s} von ${t}`, more: 'Mehr anzeigen'
   },
   it: {
     nearestSpectrum: 'Spettro più vicino', nearestIdeology: 'Ideologia più vicina', nearestPerson: 'Personalità più vicina',
-    nearestCountry: 'Paese più vicino', compare: 'Confronta con…', ctaTitle: 'E tu, a chi somigli?',
+    nearestCountry: 'Paese più vicino', compare: 'Confronta con un altro profilo', compareYou: 'Confronta con il tuo risultato', ctaTitle: 'E tu, a chi somigli?',
     ctaText: (n) => `Fai il quiz e scopri la tua compatibilità con ${n}, ideologie, paesi e personalità sui 12 assi.`,
     ctaButton: 'Fai il test', all: 'Tutti', showing: (s, t) => `${s} di ${t}`, more: 'Mostra altri'
   },
   fr: {
     nearestSpectrum: 'Spectre le plus proche', nearestIdeology: 'Idéologie la plus proche', nearestPerson: 'Personnalité la plus proche',
-    nearestCountry: 'Pays le plus proche', compare: 'Comparer avec…', ctaTitle: 'Et vous, à qui ressemblez-vous ?',
+    nearestCountry: 'Pays le plus proche', compare: 'Comparer avec un autre profil', compareYou: 'Comparer avec votre résultat', ctaTitle: 'Et vous, à qui ressemblez-vous ?',
     ctaText: (n) => `Répondez au quiz et voyez votre compatibilité avec ${n}, des idéologies, des pays et des personnalités sur les 12 axes.`,
     ctaButton: 'Faire le test', all: 'Tous', showing: (s, t) => `${s} sur ${t}`, more: 'Afficher plus'
   },
   ru: {
     nearestSpectrum: 'Ближайший спектр', nearestIdeology: 'Ближайшая идеология', nearestPerson: 'Ближайшая личность',
-    nearestCountry: 'Ближайшая страна', compare: 'Сравнить с…', ctaTitle: 'А на кого похожи вы?',
+    nearestCountry: 'Ближайшая страна', compare: 'Сравнить с другим профилем', compareYou: 'Сравнить с вашим результатом', ctaTitle: 'А на кого похожи вы?',
     ctaText: (n) => `Пройдите тест и узнайте свою совместимость: ${n}, идеологии, страны и личности по 12 осям.`,
     ctaButton: 'Пройти тест', all: 'Все', showing: (s, t) => `Показано ${s} из ${t}`, more: 'Показать ещё'
   },
   zh: {
     nearestSpectrum: '最接近的光谱', nearestIdeology: '最接近的意识形态', nearestPerson: '最接近的人物',
-    nearestCountry: '最接近的国家', compare: '与……对比', ctaTitle: '那你和谁相像？',
+    nearestCountry: '最接近的国家', compare: '与其他档案对比', compareYou: '与你的结果对比', ctaTitle: '那你和谁相像？',
     ctaText: (n) => `做个测试，看看你在12条轴上与${n}以及各种意识形态、国家和人物的匹配度。`,
     ctaButton: '开始测试', all: '全部', showing: (s, t) => `显示${s} / ${t}`, more: '显示更多'
   },
   hi: {
     nearestSpectrum: 'सबसे क़रीबी स्पेक्ट्रम', nearestIdeology: 'सबसे क़रीबी विचारधारा', nearestPerson: 'सबसे क़रीबी व्यक्तित्व',
-    nearestCountry: 'सबसे क़रीबी देश', compare: 'तुलना करें…', ctaTitle: 'और आप किससे मिलते हैं?',
+    nearestCountry: 'सबसे क़रीबी देश', compare: 'किसी अन्य प्रोफ़ाइल से तुलना करें', compareYou: 'अपने नतीजे से तुलना करें', ctaTitle: 'और आप किससे मिलते हैं?',
     ctaText: (n) => `प्रश्नोत्तरी दें और 12 अक्षों पर ${n}, विचारधाराओं, देशों और व्यक्तित्वों से अपनी अनुकूलता देखें।`,
     ctaButton: 'टेस्ट दें', all: 'सभी', showing: (s, t) => `${t} में से ${s} दिख रहे हैं`, more: 'और दिखाएँ'
   }
@@ -491,6 +493,7 @@ export const WIKI_ARCHETYPES_TEXT: Record<WikiLang, { title: string; lead: strin
 /** Textos do botão "Filtrar" das listas. */
 export interface WikiFilterText {
   title: string;
+  archetype: string;
   clear: string;
   religion: string;
   regionLabel: string;
@@ -503,13 +506,13 @@ export interface WikiFilterText {
 }
 
 export const WIKI_FILTER_TEXT: Record<WikiLang, WikiFilterText> = {
-  pt: { title: 'Filtrar', clear: 'Limpar filtros', religion: 'Religião', era: 'Época', current: 'Atual', historical: 'Histórico', regionLabel: 'Região', regions: { latam: 'América Latina', europe: 'América do Norte e Europa', asia: 'Ásia e Austrália', global: 'Mundo todo' }, religions: { catholic: 'Catolicismo', protestant: 'Protestantismo', orthodox: 'Ortodoxia', sunni: 'Islã sunita', shia: 'Islã xiita', judaism: 'Judaísmo', buddhism: 'Budismo', hinduism: 'Hinduísmo', other: 'Outra', none: 'Sem religião' } },
-  en: { title: 'Filter', clear: 'Clear filters', religion: 'Religion', era: 'Era', current: 'Current', historical: 'Historical', regionLabel: 'Region', regions: { latam: 'Latin America', europe: 'North America and Europe', asia: 'Asia and Australia', global: 'The whole world' }, religions: { catholic: 'Catholicism', protestant: 'Protestantism', orthodox: 'Orthodoxy', sunni: 'Sunni Islam', shia: 'Shia Islam', judaism: 'Judaism', buddhism: 'Buddhism', hinduism: 'Hinduism', other: 'Other', none: 'No religion' } },
-  es: { title: 'Filtrar', clear: 'Limpiar filtros', religion: 'Religión', era: 'Época', current: 'Actual', historical: 'Histórico', regionLabel: 'Región', regions: { latam: 'América Latina', europe: 'América del Norte y Europa', asia: 'Asia y Australia', global: 'Todo el mundo' }, religions: { catholic: 'Catolicismo', protestant: 'Protestantismo', orthodox: 'Ortodoxia', sunni: 'Islam suní', shia: 'Islam chií', judaism: 'Judaísmo', buddhism: 'Budismo', hinduism: 'Hinduismo', other: 'Otra', none: 'Sin religión' } },
-  de: { title: 'Filtern', clear: 'Filter löschen', religion: 'Religion', era: 'Epoche', current: 'Aktuell', historical: 'Historisch', regionLabel: 'Region', regions: { latam: 'Lateinamerika', europe: 'Nordamerika und Europa', asia: 'Asien und Australien', global: 'Die ganze Welt' }, religions: { catholic: 'Katholizismus', protestant: 'Protestantismus', orthodox: 'Orthodoxie', sunni: 'Sunnitischer Islam', shia: 'Schiitischer Islam', judaism: 'Judentum', buddhism: 'Buddhismus', hinduism: 'Hinduismus', other: 'Andere', none: 'Ohne Religion' } },
-  it: { title: 'Filtra', clear: 'Cancella filtri', religion: 'Religione', era: 'Epoca', current: 'Attuale', historical: 'Storico', regionLabel: 'Regione', regions: { latam: 'America Latina', europe: 'Nord America ed Europa', asia: 'Asia e Australia', global: 'Tutto il mondo' }, religions: { catholic: 'Cattolicesimo', protestant: 'Protestantesimo', orthodox: 'Ortodossia', sunni: 'Islam sunnita', shia: 'Islam sciita', judaism: 'Ebraismo', buddhism: 'Buddhismo', hinduism: 'Induismo', other: 'Altra', none: 'Nessuna religione' } },
-  ru: { title: 'Фильтр', clear: 'Сбросить', religion: 'Религия', era: 'Эпоха', current: 'Современные', historical: 'Исторические', regionLabel: 'Регион', regions: { latam: 'Латинская Америка', europe: 'Северная Америка и Европа', asia: 'Азия и Австралия', global: 'Весь мир' }, religions: { catholic: 'Католицизм', protestant: 'Протестантизм', orthodox: 'Православие', sunni: 'Суннитский ислам', shia: 'Шиитский ислам', judaism: 'Иудаизм', buddhism: 'Буддизм', hinduism: 'Индуизм', other: 'Другая', none: 'Без религии' } },
-  fr: { title: 'Filtrer', clear: 'Effacer les filtres', religion: 'Religion', era: 'Époque', current: 'Actuel', historical: 'Historique', regionLabel: 'Région', regions: { latam: 'Amérique latine', europe: 'Amérique du Nord et Europe', asia: 'Asie et Australie', global: 'Le monde entier' }, religions: { catholic: 'Catholicisme', protestant: 'Protestantisme', orthodox: 'Orthodoxie', sunni: 'Islam sunnite', shia: 'Islam chiite', judaism: 'Judaïsme', buddhism: 'Bouddhisme', hinduism: 'Hindouisme', other: 'Autre', none: 'Sans religion' } },
-  zh: { title: '筛选', clear: '清除筛选', religion: '宗教', era: '时代', current: '现今', historical: '历史', regionLabel: '地区', regions: { latam: '拉丁美洲', europe: '北美和欧洲', asia: '亚洲和澳大利亚', global: '全世界' }, religions: { catholic: '天主教', protestant: '新教', orthodox: '东正教', sunni: '伊斯兰教逊尼派', shia: '伊斯兰教什叶派', judaism: '犹太教', buddhism: '佛教', hinduism: '印度教', other: '其他', none: '无宗教' } },
-  hi: { title: 'फ़िल्टर', clear: 'फ़िल्टर हटाएँ', religion: 'धर्म', era: 'युग', current: 'मौजूदा', historical: 'ऐतिहासिक', regionLabel: 'क्षेत्र', regions: { latam: 'लैटिन अमेरिका', europe: 'उत्तरी अमेरिका और यूरोप', asia: 'एशिया और ऑस्ट्रेलिया', global: 'पूरी दुनिया' }, religions: { catholic: 'कैथोलिक', protestant: 'प्रोटेस्टेंट', orthodox: 'ऑर्थोडॉक्स', sunni: 'सुन्नी इस्लाम', shia: 'शिया इस्लाम', judaism: 'यहूदी धर्म', buddhism: 'बौद्ध धर्म', hinduism: 'हिंदू धर्म', other: 'अन्य', none: 'कोई धर्म नहीं' } }
+  pt: { title: 'Filtrar', archetype: 'Arquétipo', clear: 'Limpar filtros', religion: 'Religião', era: 'Época', current: 'Atual', historical: 'Histórico', regionLabel: 'Região', regions: { latam: 'América Latina', europe: 'América do Norte e Europa', asia: 'Ásia e Austrália', global: 'Mundo todo' }, religions: { catholic: 'Catolicismo', protestant: 'Protestantismo', orthodox: 'Ortodoxia', sunni: 'Islã sunita', shia: 'Islã xiita', judaism: 'Judaísmo', buddhism: 'Budismo', hinduism: 'Hinduísmo', other: 'Outra', none: 'Sem religião' } },
+  en: { title: 'Filter', archetype: 'Archetype', clear: 'Clear filters', religion: 'Religion', era: 'Era', current: 'Current', historical: 'Historical', regionLabel: 'Region', regions: { latam: 'Latin America', europe: 'North America and Europe', asia: 'Asia and Australia', global: 'The whole world' }, religions: { catholic: 'Catholicism', protestant: 'Protestantism', orthodox: 'Orthodoxy', sunni: 'Sunni Islam', shia: 'Shia Islam', judaism: 'Judaism', buddhism: 'Buddhism', hinduism: 'Hinduism', other: 'Other', none: 'No religion' } },
+  es: { title: 'Filtrar', archetype: 'Arquetipo', clear: 'Limpiar filtros', religion: 'Religión', era: 'Época', current: 'Actual', historical: 'Histórico', regionLabel: 'Región', regions: { latam: 'América Latina', europe: 'América del Norte y Europa', asia: 'Asia y Australia', global: 'Todo el mundo' }, religions: { catholic: 'Catolicismo', protestant: 'Protestantismo', orthodox: 'Ortodoxia', sunni: 'Islam suní', shia: 'Islam chií', judaism: 'Judaísmo', buddhism: 'Budismo', hinduism: 'Hinduismo', other: 'Otra', none: 'Sin religión' } },
+  de: { title: 'Filtern', archetype: 'Archetyp', clear: 'Filter löschen', religion: 'Religion', era: 'Epoche', current: 'Aktuell', historical: 'Historisch', regionLabel: 'Region', regions: { latam: 'Lateinamerika', europe: 'Nordamerika und Europa', asia: 'Asien und Australien', global: 'Die ganze Welt' }, religions: { catholic: 'Katholizismus', protestant: 'Protestantismus', orthodox: 'Orthodoxie', sunni: 'Sunnitischer Islam', shia: 'Schiitischer Islam', judaism: 'Judentum', buddhism: 'Buddhismus', hinduism: 'Hinduismus', other: 'Andere', none: 'Ohne Religion' } },
+  it: { title: 'Filtra', archetype: 'Archetipo', clear: 'Cancella filtri', religion: 'Religione', era: 'Epoca', current: 'Attuale', historical: 'Storico', regionLabel: 'Regione', regions: { latam: 'America Latina', europe: 'Nord America ed Europa', asia: 'Asia e Australia', global: 'Tutto il mondo' }, religions: { catholic: 'Cattolicesimo', protestant: 'Protestantesimo', orthodox: 'Ortodossia', sunni: 'Islam sunnita', shia: 'Islam sciita', judaism: 'Ebraismo', buddhism: 'Buddhismo', hinduism: 'Induismo', other: 'Altra', none: 'Nessuna religione' } },
+  ru: { title: 'Фильтр', archetype: 'Архетип', clear: 'Сбросить', religion: 'Религия', era: 'Эпоха', current: 'Современные', historical: 'Исторические', regionLabel: 'Регион', regions: { latam: 'Латинская Америка', europe: 'Северная Америка и Европа', asia: 'Азия и Австралия', global: 'Весь мир' }, religions: { catholic: 'Католицизм', protestant: 'Протестантизм', orthodox: 'Православие', sunni: 'Суннитский ислам', shia: 'Шиитский ислам', judaism: 'Иудаизм', buddhism: 'Буддизм', hinduism: 'Индуизм', other: 'Другая', none: 'Без религии' } },
+  fr: { title: 'Filtrer', archetype: 'Archétype', clear: 'Effacer les filtres', religion: 'Religion', era: 'Époque', current: 'Actuel', historical: 'Historique', regionLabel: 'Région', regions: { latam: 'Amérique latine', europe: 'Amérique du Nord et Europe', asia: 'Asie et Australie', global: 'Le monde entier' }, religions: { catholic: 'Catholicisme', protestant: 'Protestantisme', orthodox: 'Orthodoxie', sunni: 'Islam sunnite', shia: 'Islam chiite', judaism: 'Judaïsme', buddhism: 'Bouddhisme', hinduism: 'Hindouisme', other: 'Autre', none: 'Sans religion' } },
+  zh: { title: '筛选', archetype: '原型', clear: '清除筛选', religion: '宗教', era: '时代', current: '现今', historical: '历史', regionLabel: '地区', regions: { latam: '拉丁美洲', europe: '北美和欧洲', asia: '亚洲和澳大利亚', global: '全世界' }, religions: { catholic: '天主教', protestant: '新教', orthodox: '东正教', sunni: '伊斯兰教逊尼派', shia: '伊斯兰教什叶派', judaism: '犹太教', buddhism: '佛教', hinduism: '印度教', other: '其他', none: '无宗教' } },
+  hi: { title: 'फ़िल्टर', archetype: 'आर्केटाइप', clear: 'फ़िल्टर हटाएँ', religion: 'धर्म', era: 'युग', current: 'मौजूदा', historical: 'ऐतिहासिक', regionLabel: 'क्षेत्र', regions: { latam: 'लैटिन अमेरिका', europe: 'उत्तरी अमेरिका और यूरोप', asia: 'एशिया और ऑस्ट्रेलिया', global: 'पूरी दुनिया' }, religions: { catholic: 'कैथोलिक', protestant: 'प्रोटेस्टेंट', orthodox: 'ऑर्थोडॉक्स', sunni: 'सुन्नी इस्लाम', shia: 'शिया इस्लाम', judaism: 'यहूदी धर्म', buddhism: 'बौद्ध धर्म', hinduism: 'हिंदू धर्म', other: 'अन्य', none: 'कोई धर्म नहीं' } }
 };

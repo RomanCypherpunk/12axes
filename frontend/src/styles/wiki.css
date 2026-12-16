@@ -13,7 +13,9 @@
 .e-wiki-near strong{display:block;font-family:var(--font-display);font-size:15px;overflow-wrap:normal;hyphens:auto;font-weight:600;line-height:1.25;margin-top:3px}
 .e-wiki-near .e-vcoin{width:44px;height:44px;flex:none}
 .e-wiki-near .e-wiki-face{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none}
-.e-wiki-compare{margin-top:24px;color:#fff}
+.e-wiki-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.e-wiki-compare{margin-top:0;color:#fff}
+.e-wiki-actions .e-btn-ghost{color:var(--tinta)}
 /* A moldura da página (wiki-shell.css) põe a{color:inherit}: os links-botão precisam da cor de volta. */
 .e-wiki a.e-btn-primary{color:#fff}
 .e-wiki-photo{margin:0;position:relative;background:var(--cat-bg);min-height:340px}

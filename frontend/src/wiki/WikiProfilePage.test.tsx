@@ -12,7 +12,7 @@ import { WikiProfilePage } from './WikiProfilePage';
 const catalogs = loadCatalogs(resolve(__dirname, '../../../backend/src/main/resources/data'), 'pt');
 
 describe('WikiProfilePage', () => {
-  it('cabeçalho e as oito seções, na ordem pedida, sem os mais distantes', () => {
+  it('cabeçalho e as dez seções, na ordem pedida, sem os mais distantes', () => {
     const person = catalogs.personalities.find((p) => p.id === 'donald-trump')!;
     const result = buildProfileResult({ catalog: 'personality', id: 'donald-trump' }, catalogs);
     applyPerspective(t, 'pt', person.name);
@@ -31,7 +31,7 @@ describe('WikiProfilePage', () => {
         text={WIKI_TEXT.pt}
       />
     );
-    const order = ['eixos-resultado', 'assinatura', 'paises', 'personalidades', 'areas', 'partidos', 'arquetipo', 'bussola', 'ideologias'].map((id) =>
+    const order = ['eixos-resultado', 'assinatura', 'bussola', 'arquetipo', 'personalidades', 'areas', 'paises', 'partidos', 'espectros', 'ideologias'].map((id) =>
       html.indexOf(`id="${id}"`)
     );
     expect(order.every((position) => position > 0)).toBe(true);
@@ -46,7 +46,9 @@ describe('WikiProfilePage', () => {
     expect(html).toContain(`href="/personalities/${result.topPersonalityMatch.personalityId}"`);
     expect(html).toContain('Mediana das personalidades');
     expect(html).toContain(result.topMatch.name);
-    expect(html).toContain('Comparar com…');
+    expect(html).toContain('Comparar com outro perfil');
+    // "Comparar com seu resultado" só aparece no navegador, para quem já fez o teste.
+    expect(html).not.toContain('Comparar com seu resultado');
     expect(html).toContain(`O que distingue ${person.name}`);
     expect(html).not.toContain(t.ideologyDistantTitle);
     expect(html).not.toContain('O que te distingue');

@@ -218,21 +218,23 @@ const polesOf = (vector, catalogs) =>
   catalogs.axes.map((axis) => (vector?.[axis.id] === undefined ? '-' : vector[axis.id] >= 57.5 ? 'L' : vector[axis.id] <= 42.5 ? 'R' : '-')).join('');
 
 /** Polos, religião e (nos partidos) época de cada item, e as seções extras do filtro. */
-function withFilters(list, kind, L, catalogs, filterText) {
+function withFilters(list, kind, L, catalogs, filterText, server) {
   const source = { personality: catalogs.personalities, ideology: catalogs.ideologies, country: catalogs.countries, party: catalogs.parties }[kind];
   const byId = new Map(source.map((entry) => [entry.id, entry]));
   const items = list.items.map((item) => {
     const entry = byId.get(item.id);
     const religions = (entry.religions ?? []).filter((r) => r !== 'only');
-    const tags = { religion: religions.length > 0 ? religions : ['none'] };
+    const vector = catalogs.vectors[kind].get(item.id);
+    const archetype = server.archetypeIdOf(vector);
+    const tags = { religion: religions.length > 0 ? religions : ['none'], ...(archetype ? { archetype: [archetype] } : {}) };
     if (kind === 'party') tags.era = [entry.historical ? 'historical' : 'current'];
-    const next = { ...item, poles: polesOf(catalogs.vectors[kind].get(item.id), catalogs), tags };
+    const next = { ...item, poles: polesOf(vector, catalogs), tags };
     // Países não têm região; ideologias universais têm lista vazia (aparecem em todas).
     if (kind !== 'country') next.regions = entry.regions ?? [];
     return next;
   });
   // Religião e região ficam em botões ao lado do filtro; o painel guarda só os eixos (e a época dos partidos).
-  const sections = [];
+  const sections = [{ id: 'archetype', label: filterText.archetype, options: server.archetypeOptions(L.locale) }];
   if (kind === 'party') {
     sections.push({ id: 'era', label: filterText.era, options: [{ id: 'current', label: filterText.current }, { id: 'historical', label: filterText.historical }] });
   }
@@ -333,7 +335,7 @@ export function wikiIndexPage(server, catalogs, L, kind, ctx) {
   const { site, gaSnippet, escapeHtml, title, description, assets } = ctx;
   const prefix = L.s.prefix;
   const path = PLURAL_PATH[kind];
-  const { items, groups, groupColors, sections, axes } = withFilters(listOf(kind, L, catalogs), kind, L, catalogs, server.WIKI_FILTER_TEXT[L.locale]);
+  const { items, groups, groupColors, sections, axes } = withFilters(listOf(kind, L, catalogs), kind, L, catalogs, server.WIKI_FILTER_TEXT[L.locale], server);
   const props = { kind: 'index', lang: L.locale, catalog: kind, items, groups, groupColors, sections, axes };
   const basePath = `/${path}`;
   const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: L.s.htmlLang, url: `${site}${prefix}${basePath}` }];
