@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-16T18:12:06Z",
+  "lastUpdated": "2026-12-16T18:20:23Z",
   "personality": {
-    "totalProfiles": 901,
+    "totalProfiles": 902,
     "pending": [],
     "done": [
       "lenin",
@@ -905,7 +905,8 @@
       "jimmy-lai",
       "shintaro-ishihara",
       "huey-long",
-      "thomas-sowell"
+      "thomas-sowell",
+      "karl-popper"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
