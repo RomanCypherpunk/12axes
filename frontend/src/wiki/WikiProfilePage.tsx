@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { t } from '../i18n';
+import { LANG, t } from '../i18n';
 import type { Axis, AxisResult, QuizResult } from '../types/quiz';
 import { SafeImg } from '../components/editorial/primitives';
 import { AreasSection } from '../components/results/AreasSection';
@@ -10,7 +10,9 @@ import { PartiesSection } from '../components/results/PartiesSection';
 import { ProfileLinks, type ProfileKind, type ProfileRef } from '../components/results/parts';
 import { PersonalitiesSection } from '../components/results/PersonalitiesSection';
 import { PoliticalCompassSection } from '../components/results/PoliticalCompassSection';
-import { PoliticalValuesSection } from '../components/results/PoliticalValuesSection';
+import { ArchetypeSection } from '../components/results/ArchetypeSection';
+import { ARCHETYPE_LABELS, describeInThird } from '../data/archetypes';
+import { findArchetypes } from '../utils/archetype';
 import { ResultsNav } from '../components/results/ResultsNav';
 import { SignatureSection } from '../components/results/SignatureSection';
 import { resolveCountryFlagSrc } from '../utils/countryFlags';
@@ -69,7 +71,7 @@ export interface WikiProfileProps {
 // Ordem das seções pedida pelo autor (spec da reforma da wiki).
 const PROFILE_PATH: Record<ProfileKind, string> = { country: 'countries', personality: 'personalities', party: 'parties', ideology: 'ideologies' };
 
-export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'paises', 'personalidades', 'areas', 'partidos', 'valores', 'bussola', 'ideologias'];
+export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'paises', 'personalidades', 'areas', 'partidos', 'arquetipo', 'bussola', 'ideologias'];
 
 /** `external`: o card leva a outro perfil, aberto em outra aba. */
 function NearCard({ href, label, name, visual, tint, external }: { href: string; label: string; name: string; visual?: ReactNode; tint?: CSSProperties; external?: boolean }) {
@@ -104,6 +106,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
   const results = new Map<string, AxisResult>(result.axes.map((axis) => [axis.axisId, axis]));
   const vector = Object.fromEntries(result.axes.map((axis) => [axis.axisId, axis.leftPercent]));
   const compass = compassFromVector(vector);
+  const archetypes = findArchetypes(results);
   const closest = result.topPersonalityMatch;
   // O país do cabeçalho é o mais próximo de todos (atuais, históricos e regiões); a seção Países separa em abas.
   const country = result.topCountryMatches[0] ?? result.topCountryMatch;
@@ -261,7 +264,14 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
             />
           )}
 
-          <PoliticalValuesSection values={result.politicalValues ?? []} category={spectrumCategory} ideologyId={spectrumIdeologyId} religion={religion} />
+          {archetypes && (
+            <ArchetypeSection
+              primary={archetypes[0]}
+              secondary={archetypes[1]}
+              title={ARCHETYPE_LABELS[LANG].approx}
+              description={describeInThird(archetypes[0], LANG, subject.name)}
+            />
+          )}
 
           {compass && (
             <PoliticalCompassSection position={compass} category={spectrumCategory} ideologyId={spectrumIdeologyId} moralAxis={axes.find((axis) => axis.id === 'moral')} face={compassFace(subject)} />
@@ -281,7 +291,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
         </div>
 
         <aside className="e-side" aria-label={t.navOnThisPage}>
-          <ResultsNav only={WIKI_SECTIONS.filter((id) => id !== 'partidos' || (result.topPartyMatches?.length ?? 0) > 0)} />
+          <ResultsNav hasArchetype={archetypes !== null} only={WIKI_SECTIONS.filter((id) => id !== 'partidos' || (result.topPartyMatches?.length ?? 0) > 0)} />
         </aside>
       </div>
     </main>

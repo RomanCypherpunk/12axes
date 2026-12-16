@@ -44,7 +44,7 @@ export const zh: Strings = {
   navSpectrum: '政治光谱',
   navFaq: '常见问题',
   navBooks: '书籍',
-  navValues: '价值观',
+  navArchetypes: '原型',
   navIdeologies: '意识形态',
   navPersonalities: '人物',
   navCountries: '国家',
@@ -273,12 +273,9 @@ export const zh: Strings = {
   peopleNameInputLabel: '名字',
   peopleOpenLink: '打开对比页面',
   peoplePersonalitiesTitle: '最接近的人物',
-  peopleValuesTitle: '价值观',
-  peopleSharedValuesTitle: '共同价值观',
+  peopleArchetypesTitle: '原型',
   peoplePairsTitle: '你们之间的匹配度',
   peopleNavPersonalities: '人物',
-  peopleNavValues: '价值观',
-  peopleNavSharedValues: '共同点',
   peoplePageDocTitle: '与他人对比 | 12 Axes',
   peoplePageTitle: '你们两人在12条轴上的位置',
   peoplePagePeopleTitle: '参与者',
@@ -417,6 +414,9 @@ export const zh: Strings = {
   resultsNavReport: '完整分析',
   resultsNavPremiumGroup: '完整报告',
   resultsNavCompareGroup: '对比',
+  resultsNavProfileGroup: '你的画像',
+  resultsNavMatchGroup: '匹配度',
+  resultsNavPartyGroup: '政党与意识形态',
   resultsNavOtherPerson: '另一个人',
   resultsNavCompareAnalysis: '对比分析',
   resultsNavAxisByAxis: '逐轴解读',
@@ -443,12 +443,9 @@ export const zh: Strings = {
   resultsNavParties: '政党',
   resultsNavIdeologies: '意识形态',
   resultsNavCompass: '政治坐标',
-  resultsNavValues: '价值观',
   resultsNavSpectra: '光谱',
   spectraTitle: '政治光谱',
   spectraClosest: (ideology) => `最接近的意识形态：${ideology}`,
-  valuesSectionTitle: '你的价值观',
-  valuesNeutralTag: '均衡立场',
   valueInfoAria: (name) => `${name}详情`,
   compassTitle: '政治坐标',
   compassAuthoritarian: '威权',
@@ -693,7 +690,6 @@ export const zh: Strings = {
   shareElectionsTitle: '最接近我画像的候选人 | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `（${party}）` : ''}：与我匹配度${percent}%。做测试找出你的：12axes.vercel.app`,
   sharePartiesCta: '分享相近政党',
-  shareCompassCta: '分享价值观和政治坐标',
   shareMapCta: '分享地图',
   shareMapFilePrefix: '12axes-map',
   shareMapTitle: '我的匹配度地图 | 12axes.vercel.app',
@@ -730,7 +726,6 @@ export const zh: Strings = {
     `👉 做测试找出你的：\nhttps://12axes.vercel.app/zh`,
   shareNearbyPersonalities: '相近人物',
   shareNearbyParties: '相近政党',
-  shareValuesCompass: '价值观与政治坐标',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: '最接近我画像的人物 | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -744,12 +739,6 @@ export const zh: Strings = {
     `来看看12 Axes政治测试上最接近我政治画像的政党！\n\n` +
     `🏛️ 最匹配的现今政党：\n` +
     `${name} - 匹配度${percent}%\n\n` +
-    `👉 做测试找出你的：\nhttps://12axes.vercel.app/zh`,
-  shareCompassFilePrefix: '12axes-compass',
-  shareCompassTitle: '我的价值观和政治坐标 | 12axes.vercel.app',
-  shareCompassMessage: (ideology) =>
-    `来看看我在12 Axes政治测试上的价值观和政治坐标！\n\n` +
-    `💡 我的意识形态：\n${ideology}\n\n` +
     `👉 做测试找出你的：\nhttps://12axes.vercel.app/zh`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `我在12 Axes政治测试上测出了自己的意识形态画像！\n\n` +

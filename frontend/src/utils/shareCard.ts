@@ -467,7 +467,7 @@ function buildSharePersonalityPortrait(
   return card;
 }
 
-function buildShareAxesColumn(
+export function buildShareAxesColumn(
   result: QuizResult,
   quiz: QuizPayload,
   color: { base: string; bg: string },
@@ -658,7 +658,7 @@ interface ShareListItem {
   initials: string;
 }
 
-function shareBox(style: Style): HTMLElement {
+export function shareBox(style: Style): HTMLElement {
   return el('div', {
     display: 'flex',
     flexDirection: 'column',

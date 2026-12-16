@@ -5,6 +5,7 @@ import { hydrateRoot } from 'react-dom/client';
 import '../styles/tokens.css';
 import '../styles/editorial.css';
 import '../styles/wiki.css';
+import '../styles/archetype.css';
 import { wikiElement, type WikiProps } from './element';
 
 const root = document.getElementById('wiki-root');

@@ -9,7 +9,7 @@ export const ES = {
     prefix: '/es',
     home: 'Inicio',
     navBooks: 'Libros',
-    navValues: 'Valores',
+    navArchetypes: 'Arquetipos',
     navIdeologies: 'Ideologías',
     navCountries: 'Países',
     navCompare: 'Comparar',

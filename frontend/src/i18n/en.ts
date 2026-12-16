@@ -45,7 +45,7 @@ export const en: Strings = {
   navSpectrum: 'Spectrum',
   navFaq: 'FAQ',
   navBooks: 'Books',
-  navValues: 'Values',
+  navArchetypes: 'Archetypes',
   navIdeologies: 'Ideologies',
   navPersonalities: 'Personalities',
   navCountries: 'Countries',
@@ -277,12 +277,9 @@ export const en: Strings = {
   peopleNameInputLabel: 'Name',
   peopleOpenLink: 'Open the comparison',
   peoplePersonalitiesTitle: 'Closest personalities',
-  peopleValuesTitle: 'Values',
-  peopleSharedValuesTitle: 'Shared values',
+  peopleArchetypesTitle: 'Archetypes',
   peoplePairsTitle: 'Compatibility between you',
   peopleNavPersonalities: 'Personalities',
-  peopleNavValues: 'Values',
-  peopleNavSharedValues: 'In common',
   peoplePageDocTitle: 'Compare with someone else | 12 Axes',
   peoplePageTitle: 'The two of you, on the 12 axes',
   peoplePagePeopleTitle: 'People',
@@ -553,6 +550,9 @@ export const en: Strings = {
   resultsNavReport: 'Full analysis',
   resultsNavPremiumGroup: 'Full report',
   resultsNavCompareGroup: 'Compare',
+  resultsNavProfileGroup: 'Your profile',
+  resultsNavMatchGroup: 'Compatibility',
+  resultsNavPartyGroup: 'Parties and Ideologies',
   resultsNavOtherPerson: 'Another person',
   resultsNavCompareAnalysis: 'Comparative analysis',
   resultsNavAxisByAxis: 'Axis by axis',
@@ -579,12 +579,9 @@ export const en: Strings = {
   resultsNavParties: 'Parties',
   resultsNavIdeologies: 'Ideologies',
   resultsNavCompass: 'Compass',
-  resultsNavValues: 'Values',
   resultsNavSpectra: 'Spectra',
   spectraTitle: 'Political spectra',
   spectraClosest: (ideology) => `Closest ideology: ${ideology}`,
-  valuesSectionTitle: 'Your values',
-  valuesNeutralTag: 'Balanced position',
   valueInfoAria: (name) => `Details about ${name}`,
   compassTitle: 'Political compass',
   compassAuthoritarian: 'Authority',
@@ -851,7 +848,6 @@ export const en: Strings = {
   shareElectionsTitle: 'The candidate closest to my profile | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% match with me. Take the quiz and find yours: 12axes.vercel.app`,
   sharePartiesCta: 'Share nearby parties',
-  shareCompassCta: 'Share values and compass',
   shareMapCta: 'Share map',
   shareMapFilePrefix: '12axes-map',
   shareMapTitle: 'My compatibility map | 12axes.vercel.app',
@@ -888,7 +884,6 @@ export const en: Strings = {
     `👉 Take the test and find yours:\nhttps://12axes.vercel.app/en`,
   shareNearbyPersonalities: 'NEARBY PERSONALITIES',
   shareNearbyParties: 'NEARBY PARTIES',
-  shareValuesCompass: 'VALUES AND COMPASS',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'The personalities closest to my profile | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -902,12 +897,6 @@ export const en: Strings = {
     `See the parties closest to my political profile on the 12 Axes Political Quiz!\n\n` +
     `🏛️ Most compatible present-day party:\n` +
     `${name} - ${percent}% compatibility\n\n` +
-    `👉 Take the test and find yours:\nhttps://12axes.vercel.app/en`,
-  shareCompassFilePrefix: '12axes-compass',
-  shareCompassTitle: 'My values and my political compass | 12axes.vercel.app',
-  shareCompassMessage: (ideology) =>
-    `See my values and my political compass on the 12 Axes Political Quiz!\n\n` +
-    `💡 My ideology:\n${ideology}\n\n` +
     `👉 Take the test and find yours:\nhttps://12axes.vercel.app/en`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `I discovered my ideological profile on the 12 Axes Political Quiz!\n\n` +

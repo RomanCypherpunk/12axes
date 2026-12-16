@@ -8,7 +8,7 @@ import { COMPASS_QUADRANTS, COMPASS_QUADRANT_ORDER } from '../../utils/compassQu
 import { CompassBlend } from './CompassBlend';
 import { clickableProps, InfoSheet } from './InfoSheet';
 import { DimRow } from './parts';
-import { ValueCoin } from './ValueCoin';
+import { Coin } from './Coin';
 
 // Cores dos polos do eixo `moral` (rosa e marrom em axes.json); estas são só o plano B se o eixo faltar.
 const FALLBACK_PROGRESSIVE = '#D23E84';
@@ -262,7 +262,7 @@ export function PoliticalCompassSection({ position, category, ideologyId, moralA
                 key={tile.key}
                 style={tile.style}
                 open={{ label: t.valueInfoAria(tile.name), onOpen: () => setSelectedTile(tile) }}
-                visual={<ValueCoin valueId="" name={tile.name} size={48} coin={COMPASS_COINS[tile.key]} />}
+                visual={<Coin size={48} coin={COMPASS_COINS[tile.key]} />}
                 label={tile.label}
                 name={tile.name}
               >
@@ -278,7 +278,7 @@ export function PoliticalCompassSection({ position, category, ideologyId, moralA
       {selectedTile && (
         <InfoSheet titleId="compass-tile-title" style={selectedTile.style} onClose={() => setSelectedTile(null)}>
           <div className="e-value-sheet">
-            <ValueCoin valueId="" name={selectedTile.name} size={120} coin={COMPASS_COINS[selectedTile.key]} />
+            <Coin size={120} coin={COMPASS_COINS[selectedTile.key]} />
             <span className="e-dim">{selectedTile.label}</span>
             <h3 id="compass-tile-title" style={{ whiteSpace: 'pre-line' }}>{selectedTile.name}</h3>
             <p>{selectedTile.description}</p>
@@ -291,7 +291,7 @@ export function PoliticalCompassSection({ position, category, ideologyId, moralA
           <div className="e-compass-read-axes">
             {tiles.slice(0, 2).map((tile, index) => (
               <div key={tile.key} className="e-value-sheet" style={tile.style}>
-                <ValueCoin valueId="" name={tile.name} size={104} coin={COMPASS_COINS[tile.key]} />
+                <Coin size={104} coin={COMPASS_COINS[tile.key]} />
                 <span className="e-dim">{tile.label}</span>
                 <h3 id={index === 0 ? 'compass-info-title' : undefined}>{tile.name}</h3>
                 <p>{tile.description}</p>

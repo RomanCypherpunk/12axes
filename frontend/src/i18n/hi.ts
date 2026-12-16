@@ -44,7 +44,7 @@ export const hi: Strings = {
   navSpectrum: 'स्पेक्ट्रम',
   navFaq: 'सामान्य सवाल',
   navBooks: 'किताबें',
-  navValues: 'मूल्य',
+  navArchetypes: 'आर्केटाइप',
   navIdeologies: 'विचारधाराएँ',
   navPersonalities: 'व्यक्तित्व',
   navCountries: 'देश',
@@ -275,12 +275,9 @@ export const hi: Strings = {
   peopleNameInputLabel: 'नाम',
   peopleOpenLink: 'तुलना खोलें',
   peoplePersonalitiesTitle: 'सबसे क़रीबी व्यक्तित्व',
-  peopleValuesTitle: 'मूल्य',
-  peopleSharedValuesTitle: 'साझा मूल्य',
+  peopleArchetypesTitle: 'आर्केटाइप',
   peoplePairsTitle: 'आपकी आपसी अनुकूलता',
   peopleNavPersonalities: 'व्यक्तित्व',
-  peopleNavValues: 'मूल्य',
-  peopleNavSharedValues: 'साझा',
   peoplePageDocTitle: 'किसी और से तुलना करें | 12 Axes',
   peoplePageTitle: '12 अक्षों पर आप दोनों',
   peoplePagePeopleTitle: 'लोग',
@@ -540,6 +537,9 @@ export const hi: Strings = {
   resultsNavReport: 'पूरा विश्लेषण',
   resultsNavPremiumGroup: 'पूरी रिपोर्ट',
   resultsNavCompareGroup: 'तुलना',
+  resultsNavProfileGroup: 'आपकी प्रोफ़ाइल',
+  resultsNavMatchGroup: 'अनुकूलता',
+  resultsNavPartyGroup: 'दल और विचारधाराएँ',
   resultsNavOtherPerson: 'दूसरा व्यक्ति',
   resultsNavCompareAnalysis: 'तुलनात्मक विश्लेषण',
   resultsNavAxisByAxis: 'अक्ष-दर-अक्ष',
@@ -566,12 +566,9 @@ export const hi: Strings = {
   resultsNavParties: 'दल',
   resultsNavIdeologies: 'विचारधाराएँ',
   resultsNavCompass: 'कंपास',
-  resultsNavValues: 'मूल्य',
   resultsNavSpectra: 'स्पेक्ट्रम',
   spectraTitle: 'राजनीतिक स्पेक्ट्रम',
   spectraClosest: (ideology) => `सबसे क़रीबी विचारधारा: ${ideology}`,
-  valuesSectionTitle: 'आपके मूल्य',
-  valuesNeutralTag: 'संतुलित रुख़',
   valueInfoAria: (name) => `${name} का ब्योरा`,
   compassTitle: 'राजनीतिक कंपास',
   compassAuthoritarian: 'सत्ता',
@@ -838,7 +835,6 @@ export const hi: Strings = {
   shareElectionsTitle: 'मेरी प्रोफ़ाइल के सबसे क़रीबी उम्मीदवार | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: मुझसे ${percent}% मेल। टेस्ट दें और अपना जानें: 12axes.vercel.app`,
   sharePartiesCta: 'क़रीबी दल साझा करें',
-  shareCompassCta: 'मूल्य और कंपास साझा करें',
   shareMapCta: 'नक़्शा साझा करें',
   shareMapFilePrefix: '12axes-map',
   shareMapTitle: 'मेरा अनुकूलता नक़्शा | 12axes.vercel.app',
@@ -875,7 +871,6 @@ export const hi: Strings = {
     `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
   shareNearbyPersonalities: 'क़रीबी व्यक्तित्व',
   shareNearbyParties: 'क़रीबी दल',
-  shareValuesCompass: 'मूल्य और कंपास',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'मेरी प्रोफ़ाइल के सबसे क़रीबी व्यक्तित्व | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -889,12 +884,6 @@ export const hi: Strings = {
     `12 Axes राजनीतिक टेस्ट पर मेरी प्रोफ़ाइल के सबसे क़रीबी दल देखें!\n\n` +
     `🏛️ सबसे अनुकूल मौजूदा दल:\n` +
     `${name} - ${percent}% अनुकूलता\n\n` +
-    `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
-  shareCompassFilePrefix: '12axes-compass',
-  shareCompassTitle: 'मेरे मूल्य और राजनीतिक कंपास | 12axes.vercel.app',
-  shareCompassMessage: (ideology) =>
-    `12 Axes राजनीतिक टेस्ट पर मेरे मूल्य और राजनीतिक कंपास देखें!\n\n` +
-    `💡 मेरी विचारधारा:\n${ideology}\n\n` +
     `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `12 Axes राजनीतिक टेस्ट पर मेरी वैचारिक प्रोफ़ाइल!\n\n` +

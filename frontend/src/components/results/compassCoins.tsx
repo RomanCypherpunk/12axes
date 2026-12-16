@@ -1,4 +1,4 @@
-import type { CoinStyle } from './valueCoins';
+import type { CoinStyle } from './Coin';
 
 const coin = (viewBox: string, d: string): CoinStyle => ({ viewBox, glyph: <path d={d} /> });
 

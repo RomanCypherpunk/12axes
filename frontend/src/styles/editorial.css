@@ -389,11 +389,22 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 /* Menu compacto, igual para o resultado grátis e o pago: são até 20 itens. */
 .e-toc.e-toc-premium{padding:16px 10px 12px;max-height:calc(100dvh - 124px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--borda) transparent}
 .e-toc-premium p{padding:0 10px 8px;font-size:11px;margin:0}
-.e-toc-premium .e-toc-group{margin-top:10px;padding:12px 10px 6px;border-top:1px solid var(--borda);color:var(--cat)}
+.e-toc-premium .e-toc-title{display:flex;justify-content:space-between;gap:8px}
+.e-toc-progress{height:3px;margin:0 10px 8px;border-radius:3px;background:var(--borda)}
+.e-toc-progress i{display:block;height:100%;border-radius:3px;background:var(--cat);transition:width .25s ease}
 .e-toc-premium a{gap:10px;padding:6px 10px;border-radius:10px;font-size:13.5px;line-height:1.25;position:relative}
 .e-toc-premium a span{font-size:12px;width:18px;flex:none;font-variant-numeric:tabular-nums}
 .e-toc-premium a.e-on::before{content:"";position:absolute;left:0;top:7px;bottom:7px;width:3px;border-radius:3px;background:var(--cat)}
-@media (max-height:760px){.e-toc-premium{padding-top:12px}.e-toc-premium a{padding:4px 10px;font-size:13px}.e-toc-premium .e-toc-group{margin-top:6px;padding-top:8px}}
+/* Gavetas do menu: só a da seção em leitura fica aberta; a fechada sai também do teclado (visibility). */
+.e-toc-drawer+.e-toc-drawer{border-top:1px solid var(--borda)}
+.e-toc-premium a.e-toc-head{justify-content:space-between;padding-top:10px;padding-bottom:10px;font-weight:600}
+.e-toc-premium a.e-toc-head span{width:auto;color:var(--texto-suave);font-weight:500}
+.e-toc-body{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease,visibility .25s}
+.e-toc-body>div{overflow:hidden;min-height:0;padding-left:8px}
+.e-toc-drawer.e-open .e-toc-body{grid-template-rows:1fr;visibility:visible}
+.e-toc-drawer.e-open .e-toc-body>div{padding-bottom:6px}
+@media (prefers-reduced-motion:reduce){.e-toc-body{transition:none}}
+@media (max-height:760px){.e-toc-premium{padding-top:12px}.e-toc-premium a{padding:4px 10px;font-size:13px}.e-toc-premium a.e-toc-head{padding-top:7px;padding-bottom:7px}}
 /* phrase */
 .e-phrase{display:grid;grid-template-columns:auto 1fr;gap:18px;margin:0}
 .e-phrase .e-q{font-family:var(--font-display);font-weight:700;font-size:64px;line-height:.75;color:var(--cat);opacity:.9}

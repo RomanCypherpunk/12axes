@@ -135,9 +135,6 @@ class WikiParityFixtureTest {
         result.partyDimensionMatches().forEach(dim -> partyDims.add(dim.dimension() + ":" + dim.match().partyId() + ":" + format(dim.match().compatibility())));
         node.set("partyDims", partyDims);
         node.set("bottomParties", parties(result.bottomPartyMatches(), mapper));
-        ArrayNode values = mapper.createArrayNode();
-        result.politicalValues().forEach(value -> values.add(value.categoryId() + ":" + value.valueId() + (value.neutral() ? ":neutral" : "")));
-        node.set("values", values);
         node.set("unusual", outlier(result.mostUnusualAxis(), mapper));
         node.set("common", outlier(result.mostCommonAxis(), mapper));
         node.set("tension", tension(result.axisTension(), mapper));

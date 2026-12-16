@@ -9,7 +9,7 @@ export const FR = {
     prefix: '/fr',
     home: 'Accueil',
     navBooks: 'Livres',
-    navValues: 'Valeurs',
+    navArchetypes: 'Archétypes',
     navIdeologies: 'Idéologies',
     navCountries: 'Pays',
     navCompare: 'Comparer',

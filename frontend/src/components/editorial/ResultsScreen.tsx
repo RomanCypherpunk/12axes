@@ -25,7 +25,8 @@ import { ResultsNav } from '../results/ResultsNav';
 import { applyGovernmentSwaps, loadGovernmentPicks, loadGovernmentSwaps, saveGovernmentPicks, saveGovernmentSwaps, type GovernmentPicks, type GovernmentSwaps } from '../../utils/governmentSwaps';
 import { SharePreviewSection } from '../results/SharePreviewSection';
 import { SignatureSection } from '../results/SignatureSection';
-import { PoliticalValuesSection } from '../results/PoliticalValuesSection';
+import { ArchetypeSection } from '../results/ArchetypeSection';
+import { findArchetypes } from '../../utils/archetype';
 import { SpectraSection } from '../results/SpectraSection';
 import { computeCompass } from '../../utils/politicalCompass';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
@@ -106,14 +107,14 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     [PAYWALL_ENABLED]
   );
   const showParties = PARTIES_ENABLED && (result.topPartyMatches?.length ?? 0) > 0;
-  const politicalValues = result.politicalValues ?? [];
   const compass = computeCompass(axisResults);
+  const archetypes = findArchetypes(axisResults);
   const [printingPdf, setPrintingPdf] = useState(false);
   // Eleição mostrada na seção "Eleições" (o seletor de país ao lado do compartilhar escolhe qual).
   const [electionIndex, setElectionIndex] = useState(0);
   const elections = result.elections ?? [];
   const shownElection = elections[electionIndex % Math.max(elections.length, 1)];
-  // Cartão de compartilhamento de uma seção (países, personalidades, partidos ou valores e bússola). O módulo do cartão (e o
+  // Cartão de compartilhamento de uma seção (países, personalidades, partidos ou arquétipo). O módulo do cartão (e o
   // html-to-image) só carrega no clique.
   const [sharingKind, setSharingKind] = useState<ShareKind | null>(null);
   // Região aberta no mapa: é a que o cartão do mapa mostra.
@@ -130,7 +131,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       else if (kind === 'personalities') await (await import('../../utils/personalitiesShareCard')).exportPersonalitiesShare(result, sharedReligion);
       else if (kind === 'parties') await (await import('../../utils/partiesShareCard')).exportPartiesShare(result, sharedReligion);
       else if (kind === 'elections') await (await import('../../utils/electionsShareCard')).exportElectionsShare(result, shownElection, sharedReligion);
-      else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(result, axes, sharedReligion);
+      else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(result, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
       else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(result, mapRegion.current, sharedReligion);
       else if (shownReport) {
         // As seções do relatório pago usam o relatório que já está carregado na página, com as trocas do governo ideal que o usuário fez.
@@ -355,9 +356,10 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               category={top.category}
               ideologyId={top.ideologyId}
               moralAxis={axes.find((axis) => axis.id === 'moral')}
-              footer={shareButton('compass')}
             />
           )}
+
+          {archetypes && <ArchetypeSection primary={archetypes[0]} secondary={archetypes[1]} footer={shareButton('archetype')} />}
 
           <PersonalitiesSection
             footer={shareButton('personalities')}
@@ -422,7 +424,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             />
           )}
 
-          <PoliticalValuesSection values={politicalValues} category={top.category} ideologyId={top.ideologyId} religion={religion} footer={shareButton('compass')} />
 
           <SpectraSection vector={premiumVector} religion={religion ?? null} />
 
@@ -480,7 +481,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         </div>
 
         <aside className="e-side" aria-label={t.resultsSummaryAria}>
-          <ResultsNav hasElections={(result.elections?.length ?? 0) > 0} premium={hasPremium} premiumTarget={SALES_OPEN ? 'relatorio-completo' : null} hasBooks={(result.bookRecommendations?.length ?? 0) > 0} hasCompass={compass !== null} hasParties={showParties} hasValues={politicalValues.length > 0} />
+          <ResultsNav hasElections={(result.elections?.length ?? 0) > 0} premium={hasPremium} premiumTarget={SALES_OPEN ? 'relatorio-completo' : null} hasBooks={(result.bookRecommendations?.length ?? 0) > 0} hasCompass={compass !== null} hasParties={showParties} hasArchetype={archetypes !== null} />
         </aside>
       </div>
       {printingPdf && pdfMap !== undefined && pdfButtonAction(SALES_OPEN, hasPremium) === 'print' &&

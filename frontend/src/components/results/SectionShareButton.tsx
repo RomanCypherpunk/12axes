@@ -1,16 +1,17 @@
 import type { KeyboardEvent, MouseEvent, ReactNode } from 'react';
-import { t } from '../../i18n';
+import { ARCHETYPE_LABELS } from '../../data/archetypes';
+import { LANG, t } from '../../i18n';
 import { PoleIcon } from '../AxisIcon';
 
 /** Os cartões de compartilhamento que uma seção da página pode gerar. */
-export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'compass' | 'government' | 'areas' | 'timeline' | 'living' | 'map';
+export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'archetype' | 'government' | 'areas' | 'timeline' | 'living' | 'map';
 
 const LABELS: Record<ShareKind, () => string> = {
   countries: () => t.shareCountriesCta,
   personalities: () => t.sharePersonalitiesCta,
   parties: () => t.sharePartiesCta,
   elections: () => t.shareElectionsCta,
-  compass: () => t.shareCompassCta,
+  archetype: () => ARCHETYPE_LABELS[LANG].share,
   government: () => t.shareGovernmentCta,
   areas: () => t.shareAreasCta,
   timeline: () => t.shareTimelineCta,
@@ -46,10 +47,10 @@ function ShareIcon({ kind }: { kind: ShareKind }) {
           <path d="M9 15h6" />
         </>
       )}
-      {kind === 'compass' && (
+      {kind === 'archetype' && (
         <>
-          <circle cx="12" cy="12" r="9" />
-          <path d="m15.5 8.5-2 5-5 2 2-5z" />
+          <path d="M12 3 4 6v6c0 4.5 3.4 7.7 8 9 4.6-1.3 8-4.5 8-9V6z" />
+          <path d="m9 12 2 2 4-4" />
         </>
       )}
       {kind === 'government' && (

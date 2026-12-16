@@ -135,7 +135,6 @@ English is kept by hand. Other languages (`i18n/es/`, `i18n/de/`, `i18n/it/`, `i
 | `countries.json` / `countries-profiles.json` | Countries, regions, and historical regimes |
 | `personalities.json` / `personality-profiles.json` | Political figures and intellectuals |
 | `books.json` | Book recommendations |
-| `political-values.json` | The named values of six categories, each with its profile on the axes |
 
 On startup the backend refuses to run if any catalog entry lacks a vector or a vector does not have exactly the 12 known axes.
 

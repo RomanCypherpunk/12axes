@@ -31,12 +31,14 @@ describe('WikiProfilePage', () => {
         text={WIKI_TEXT.pt}
       />
     );
-    const order = ['eixos-resultado', 'assinatura', 'paises', 'personalidades', 'areas', 'partidos', 'valores', 'bussola', 'ideologias'].map((id) =>
+    const order = ['eixos-resultado', 'assinatura', 'paises', 'personalidades', 'areas', 'partidos', 'arquetipo', 'bussola', 'ideologias'].map((id) =>
       html.indexOf(`id="${id}"`)
     );
     expect(order.every((position) => position > 0)).toBe(true);
     expect([...order].sort((a, b) => a - b)).toEqual(order);
     expect(html).toContain(`>${person.name}</h1>`);
+    expect(html).toContain('Arquétipo aproximado');
+    expect(html).toContain(`${person.name} tende a acreditar que`);
     expect(html).toContain(`<span class="e-tag e-tag-solid">${person.role}</span>`);
     expect(html).toContain('<span class="e-tag e-tag-neutral">Política</span>');
     expect(html).toContain('Espectro mais próximo');

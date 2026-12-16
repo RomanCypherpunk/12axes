@@ -238,14 +238,20 @@
 .rp .cmp-tiles svg{display:block;flex:none}
 .rp .el-note{font-size:8.5px;color:var(--suave);margin-top:3mm}
 
-/* seus valores: usa os cartões .dims/.dc dos perfis (4x2); só a moeda precisa de margem */
-.rp .dc .v-wrap svg{display:block}
-.rp .dims.v4{grid-template-columns:repeat(4,minmax(0,1fr))}
-.rp .dims.v4 .dc{min-width:0;align-content:start}
-.rp .dims.v4 .dc>.dim,.rp .dims.v4 .dc>b{min-width:0;overflow-wrap:anywhere}
-.rp .dims.v4 .dc>b{white-space:pre-line}
-/* a regra geral ".rp svg" põe contorno escuro em todo SVG; nas moedas o ícone é só preenchimento */
-.rp .e-vcoin svg{stroke:none}
+/* arquétipo: arte e texto, os três grupos de valores e as relações */
+.rp .arch{border-top:3.5px solid var(--arch);background:var(--neutro);border-radius:14px;padding:4.5mm;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.rp .arch-main{display:grid;grid-template-columns:38mm 1fr;gap:5mm;align-items:start}
+.rp .arch-main img{width:38mm;height:38mm;object-fit:cover;border-radius:10px}
+.rp .arch h3{font-size:19px;line-height:1.15;margin:0 0 2mm;color:var(--arch)}
+.rp .arch p{font-size:10.5px;color:var(--suave)}
+.rp .arch-values,.rp .arch-rel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3mm;margin-top:4mm}
+.rp .arch ul{list-style:none;margin:0;padding:0}
+.rp .arch .lab{display:block;font-size:8px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--suave)}
+.rp .arch-values li{font-size:10px;margin-top:1mm}
+.rp .arch ul.arch-rel{margin-top:4mm}
+.rp .arch-rel li{display:flex;gap:2.5mm;align-items:center;min-width:0}
+.rp .arch-rel img{width:11mm;height:11mm;border-radius:6px;object-fit:cover;flex:none}
+.rp .arch-rel b{display:block;font-size:10px;line-height:1.2}
 
 /* sumário em duas colunas quando há muitas seções (a capa tem altura fixa) */
 .rp .toc-2 ol{columns:2;column-gap:9mm}

@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT.parent / 'backend/src/main/resources/data/i18n'
-FILES = ['axes', 'questions', 'glossary', 'question-help', 'political-values', 'axis-analysis',
+FILES = ['axes', 'questions', 'glossary', 'question-help', 'axis-analysis',
          'ideologies', 'countries', 'parties', 'personalities']
 DICT_FILES = {'axis-analysis'}  # {chave: texto}; os demais são listas de {id, campos}
 SHARED = {'ideologies', 'countries', 'parties'}  # "category" se repete: traduzida uma vez só, em tm/<lang>.json

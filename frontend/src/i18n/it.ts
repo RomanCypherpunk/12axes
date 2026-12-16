@@ -45,7 +45,7 @@ export const it: DeepPartial<Strings> = {
   navSpectrum: 'Spettro',
   navFaq: 'FAQ',
   navBooks: 'Libri',
-  navValues: 'Valori',
+  navArchetypes: 'Archetipi',
   navIdeologies: 'Ideologie',
   navPersonalities: 'Personalità',
   navCountries: 'Paesi',
@@ -277,12 +277,9 @@ export const it: DeepPartial<Strings> = {
   peopleNameInputLabel: 'Nome',
   peopleOpenLink: 'Apri il confronto',
   peoplePersonalitiesTitle: 'Personalità più vicine',
-  peopleValuesTitle: 'Valori',
-  peopleSharedValuesTitle: 'Valori condivisi',
+  peopleArchetypesTitle: 'Archetipi',
   peoplePairsTitle: 'Compatibilità tra di voi',
   peopleNavPersonalities: 'Personalità',
-  peopleNavValues: 'Valori',
-  peopleNavSharedValues: 'In comune',
   peoplePageDocTitle: 'Confrontati con qualcun altro | 12 Axes',
   peoplePageTitle: 'Voi due, sui 12 assi',
   peoplePagePeopleTitle: 'Persone',
@@ -553,6 +550,9 @@ export const it: DeepPartial<Strings> = {
   resultsNavReport: 'Analisi completa',
   resultsNavPremiumGroup: 'Rapporto completo',
   resultsNavCompareGroup: 'Confronto',
+  resultsNavProfileGroup: 'Il tuo profilo',
+  resultsNavMatchGroup: 'Compatibilità',
+  resultsNavPartyGroup: 'Partiti e ideologie',
   resultsNavOtherPerson: 'Un\'altra persona',
   resultsNavCompareAnalysis: 'Analisi comparativa',
   resultsNavAxisByAxis: 'Asse per asse',
@@ -579,12 +579,9 @@ export const it: DeepPartial<Strings> = {
   resultsNavParties: 'Partiti',
   resultsNavIdeologies: 'Ideologie',
   resultsNavCompass: 'Bussola',
-  resultsNavValues: 'Valori',
   resultsNavSpectra: 'Spettri',
   spectraTitle: 'Spettri politici',
   spectraClosest: (ideology) => `Ideologia più vicina: ${ideology}`,
-  valuesSectionTitle: 'I tuoi valori',
-  valuesNeutralTag: 'Posizione equilibrata',
   valueInfoAria: (name) => `Dettagli su ${name}`,
   compassTitle: 'Bussola politica',
   compassAuthoritarian: 'Autorità',
@@ -851,7 +848,6 @@ export const it: DeepPartial<Strings> = {
   shareElectionsTitle: 'Il candidato più vicino al mio profilo | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% di compatibilità con me. Fai il test e scopri il tuo: 12axes.vercel.app`,
   sharePartiesCta: 'Condividi i partiti vicini',
-  shareCompassCta: 'Condividi valori e bussola',
   shareMapCta: 'Condividi la mappa',
   shareMapFilePrefix: '12axes-mappa',
   shareMapTitle: 'La mia mappa di compatibilità | 12axes.vercel.app',
@@ -888,7 +884,6 @@ export const it: DeepPartial<Strings> = {
     `👉 Fai il test e scopri i tuoi:\nhttps://12axes.vercel.app/it`,
   shareNearbyPersonalities: 'PERSONALITÀ VICINE',
   shareNearbyParties: 'PARTITI VICINI',
-  shareValuesCompass: 'VALORI E BUSSOLA',
   sharePersonalitiesFilePrefix: '12axes-personalita',
   sharePersonalitiesTitle: 'Le personalità più vicine al mio profilo | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -903,12 +898,6 @@ export const it: DeepPartial<Strings> = {
     `🏛️ Partito attuale più compatibile:\n` +
     `${name} - ${percent}% di compatibilità\n\n` +
     `👉 Fai il test e scopri il tuo:\nhttps://12axes.vercel.app/it`,
-  shareCompassFilePrefix: '12axes-bussola',
-  shareCompassTitle: 'I miei valori e la mia bussola politica | 12axes.vercel.app',
-  shareCompassMessage: (ideology) =>
-    `Guarda i miei valori e la mia bussola politica nel Test Politico 12 Axes!\n\n` +
-    `💡 La mia ideologia:\n${ideology}\n\n` +
-    `👉 Fai il test e scopri la tua:\nhttps://12axes.vercel.app/it`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Ho scoperto il mio profilo ideologico nel Test Politico 12 Axes!\n\n` +
     `💡 Ideologia più compatibile:\n` +

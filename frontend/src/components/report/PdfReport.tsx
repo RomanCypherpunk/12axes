@@ -32,11 +32,12 @@ import { axisLeaning, displayRank } from '../results/AxesSection';
 import { AmazonIcon } from '../results/BooksSection';
 import { CompassBlend } from '../results/CompassBlend';
 import { COMPASS_COINS } from '../results/compassCoins';
-import { valueCardName } from '../../utils/politicalValues';
+import { ARCHETYPE_LABELS, type Archetype } from '../../data/archetypes';
+import { allyAndRival, findArchetypes } from '../../utils/archetype';
 import { compassClamp, compassView } from '../results/PoliticalCompassSection';
 import { COMPASS_QUADRANTS, COMPASS_QUADRANT_ORDER } from '../../utils/compassQuadrants';
 import { commonNote, unusualLead } from '../results/SignatureSection';
-import { ValueCoin } from '../results/ValueCoin';
+import { Coin } from '../results/Coin';
 import { computeCompass, economicName, type CompassPosition } from '../../utils/politicalCompass';
 
 interface PdfReportProps {
@@ -64,14 +65,14 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
   const partyTop = result.topPartyMatches ?? [];
   const showParties = PARTIES_ENABLED && partyTop.length > 0;
   const hasBooks = books.length > 0;
-  const values = result.politicalValues ?? [];
-  const hasValues = values.length > 0;
+  const archetypes = findArchetypes(axisResults);
   const elections = (result.elections ?? []).filter((election) => election.candidates.length > 0);
   // A mesma ordem da página de resultados.
   const sections = [
     t.axesSectionTitle,
     t.signatureTitle,
     ...(compass ? [t.compassTitle] : []),
+    ...(archetypes ? [ARCHETYPE_LABELS[LANG].title] : []),
     t.personalitiesSectionTitle,
     ...(result.personalityMatches.length > 0 ? [t.areasGeneralTitle] : []),
     t.countriesSectionTitle,
@@ -79,7 +80,6 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
     ...(hasBooks ? [t.booksTitle] : []),
     ...(showParties ? [t.partiesSectionTitle] : []),
     ...(elections.length > 0 ? [t.electionsClosestLabel] : []),
-    ...(hasValues ? [t.valuesSectionTitle] : []),
     ...(spectra?.length ? [t.spectraTitle] : []),
     t.otherMatches,
     ...(premium ? [P.axisTitle, P.disagreeTitle, P.governmentTitle, P.timelineTitle, P.countriesTitle] : [])
@@ -193,7 +193,7 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
           </section>
         </div>
 
-        {/* PÁGINA 3: Bússola política e Personalidades */}
+        {/* PÁGINA 3: Bússola política e Arquétipo */}
         <div className="rp-page">
           <PageHeader topName={top.name} />
 
@@ -203,6 +203,18 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
               <Compass position={compass} category={top.category} ideologyId={top.ideologyId} moralAxis={axes.find((axis) => axis.id === 'moral')} />
             </section>
           )}
+
+          {archetypes && (
+            <section className="rp-sec">
+              <SectionHead title={ARCHETYPE_LABELS[LANG].title} />
+              <ArchetypeBlock primary={archetypes[0]} secondary={archetypes[1]} />
+            </section>
+          )}
+        </div>
+
+        {/* Personalidades */}
+        <div className="rp-page">
+          <PageHeader topName={top.name} />
 
           <section className="rp-sec">
             <SectionHead title={t.personalitiesSectionTitle} />
@@ -356,34 +368,17 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
           </div>
         )}
 
-        {/* PÁGINA 7: Seus valores, Outras ideologias e Fechamento */}
-        <div className="rp-page">
-          <PageHeader topName={top.name} />
+        {/* Espectros, Outras ideologias e Fechamento */}
+        {spectra?.length ? (
+          <div className="rp-page">
+            <PageHeader topName={top.name} />
 
-          {hasValues && (
-            <section className="rp-sec">
-              <SectionHead title={t.valuesSectionTitle} />
-              <ul className="dims v4">
-                {values.map((value) => (
-                  <li className="dc" key={value.categoryId}>
-                    <span className="v-wrap">
-                      <ValueCoin valueId={value.valueId} name={value.name} size={44} religion={religion} />
-                    </span>
-                    <span className="dim">{value.categoryLabel}</span>
-                    <b>{valueCardName(value.name)}</b>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-
-          {spectra?.length ? (
             <section className="rp-sec">
               <SectionHead title={t.spectraTitle} />
               <SpectraRadar spectra={spectra} print />
             </section>
-          ) : null}
-        </div>
+          </div>
+        ) : null}
 
         <div className="rp-page">
           <PageHeader topName={top.name} />
@@ -448,7 +443,7 @@ function Compass({ position, category, ideologyId, moralAxis }: { position: Comp
         <ul className="cmp-tiles">
           {tiles.map((tile) => (
             <li key={tile.key} style={{ '--cat': tile.base, '--cat-bg': tile.bg } as CSSProperties}>
-              <ValueCoin valueId="" name={tile.name} size={30} coin={COMPASS_COINS[tile.key]} />
+              <Coin size={30} coin={COMPASS_COINS[tile.key]} />
               <div>
                 <span className="dim">{tile.label}</span>
                 <b>{tile.name}</b>
@@ -458,6 +453,52 @@ function Compass({ position, category, ideologyId, moralAxis }: { position: Comp
         </ul>
       </div>
     </div>
+  );
+}
+
+function ArchetypeBlock({ primary, secondary }: { primary: Archetype; secondary: Archetype }) {
+  const labels = ARCHETYPE_LABELS[LANG];
+  const text = primary[LANG];
+  const [, rival] = allyAndRival(primary);
+  const art = (archetype: Archetype) => `/archetypes/${archetype.id}.jpg`;
+  const groups = [
+    [labels.political, text.political],
+    [labels.social, text.social],
+    [labels.economic, text.economic]
+  ] as const;
+  return (
+    <article className="arch" style={{ '--arch': primary.color } as CSSProperties}>
+      <div className="arch-main">
+        <img src={art(primary)} alt="" />
+        <div>
+          <h3>{text.name}</h3>
+          <p>{text.description}</p>
+        </div>
+      </div>
+      <div className="arch-values">
+        {groups.map(([label, tags]) => (
+          <div key={label}>
+            <span className="lab">{label}</span>
+            <ul>
+              {tags.map((tag) => (
+                <li key={tag}>{tag}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <ul className="arch-rel">
+        {([[labels.traits, secondary], [labels.rival, rival]] as const).map(([label, other]) => (
+          <li key={label}>
+            <img src={art(other)} alt="" />
+            <span>
+              <span className="lab">{label}</span>
+              <b>{other[LANG].name}</b>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </article>
   );
 }
 

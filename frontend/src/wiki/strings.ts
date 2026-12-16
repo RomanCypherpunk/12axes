@@ -107,7 +107,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'Países mais próximos',
     personalitiesSectionTitle: 'Personalidades mais próximas',
     partiesSectionTitle: 'Partidos mais próximos',
-    valuesSectionTitle: 'Valores aproximados'
   }),
   en: (n, k) => ({
     areasGeneralTitle: 'Overall compatibility',
@@ -132,7 +131,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'Closest countries',
     personalitiesSectionTitle: 'Closest figures',
     partiesSectionTitle: 'Closest parties',
-    valuesSectionTitle: 'Approximate values'
   }),
   es: (n, k) => ({
     areasGeneralTitle: 'Compatibilidad general',
@@ -157,7 +155,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'Países más cercanos',
     personalitiesSectionTitle: 'Personalidades más cercanas',
     partiesSectionTitle: 'Partidos más cercanos',
-    valuesSectionTitle: 'Valores aproximados'
   }),
   de: (n, k) => ({
     areasGeneralTitle: 'Gesamtübereinstimmung',
@@ -182,7 +179,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'Nächste Länder',
     personalitiesSectionTitle: 'Nächste Persönlichkeiten',
     partiesSectionTitle: 'Nächste Parteien',
-    valuesSectionTitle: 'Ungefähre Werte'
   }),
   it: (n, k) => ({
     areasGeneralTitle: 'Compatibilità generale',
@@ -207,7 +203,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'Paesi più vicini',
     personalitiesSectionTitle: 'Personalità più vicine',
     partiesSectionTitle: 'Partiti più vicini',
-    valuesSectionTitle: 'Valori approssimativi'
   }),
   fr: (n, k) => ({
     areasGeneralTitle: 'Compatibilité générale',
@@ -232,7 +227,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'Pays les plus proches',
     personalitiesSectionTitle: 'Personnalités les plus proches',
     partiesSectionTitle: 'Partis les plus proches',
-    valuesSectionTitle: 'Valeurs approximatives'
   }),
   ru: (n, k) => ({
     areasGeneralTitle: 'Общая совместимость',
@@ -257,7 +251,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'Ближайшие страны',
     personalitiesSectionTitle: 'Ближайшие личности',
     partiesSectionTitle: 'Ближайшие партии',
-    valuesSectionTitle: 'Примерные ценности'
   }),
   zh: (n, k) => ({
     areasGeneralTitle: '总体匹配',
@@ -282,7 +275,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: '最接近的国家',
     personalitiesSectionTitle: '最接近的人物',
     partiesSectionTitle: '最接近的政党',
-    valuesSectionTitle: '大致价值观'
   }),
   hi: (n, k) => ({
     areasGeneralTitle: 'कुल अनुकूलता',
@@ -307,7 +299,6 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'सबसे क़रीबी देश',
     personalitiesSectionTitle: 'सबसे क़रीबी व्यक्तित्व',
     partiesSectionTitle: 'सबसे क़रीबी दल',
-    valuesSectionTitle: 'अनुमानित मूल्य'
   })
 };
 
@@ -484,22 +475,17 @@ export const WIKI_LIST_TEXT: Record<WikiLang, Record<WikiKind, WikiListText>> = 
   }
 };
 
-/** Lista e metadados da página de valores (/values): sem perfil individual, o cartão traz a descrição e as réguas. */
-export interface WikiValuesText extends WikiListText {
-  pageTitle: (count: number, categories: number) => string;
-  pageDescription: (count: number, categories: number) => string;
-}
-
-export const WIKI_VALUES_TEXT: Record<WikiLang, WikiValuesText> = {
-  pt: { title: 'Valores políticos', lead: (c) => `Todos os ${c} valores que o resultado pode apontar para você, em 8 categorias, com a posição de cada um nos eixos.`, search: 'Buscar valor', panel: 'Todos os valores', empty: 'Nenhum valor encontrado.', pageTitle: (c, k) => `Valores políticos: ${c} valores em ${k} categorias | 12 Axes`, pageDescription: (c, k) => `Todos os ${c} valores políticos do 12 Axes em ${k} categorias, com a posição de cada um nos eixos. Descubra os seus no teste, grátis.` },
-  en: { title: 'Political values', lead: (c) => `All ${c} values your result can point to, in 8 categories, with each one's position on the axes.`, search: 'Search value', panel: 'All values', empty: 'No value found.', pageTitle: (c, k) => `Political values: ${c} values in ${k} categories | 12 Axes`, pageDescription: (c, k) => `All ${c} political values in 12 Axes across ${k} categories, with each one's position on the axes. Find yours in the free test.` },
-  es: { title: 'Valores políticos', lead: (c) => `Los ${c} valores a los que puede apuntar tu resultado, en 8 categorías, con la posición de cada uno en los ejes.`, search: 'Buscar valor', panel: 'Todos los valores', empty: 'No se encontró ningún valor.', pageTitle: (c, k) => `Valores políticos: ${c} valores en ${k} categorías | 12 Axes`, pageDescription: (c, k) => `Los ${c} valores políticos de 12 Axes en ${k} categorías, con la posición de cada uno en los ejes. Descubre los tuyos en el test gratuito.` },
-  de: { title: 'Politische Werte', lead: (c) => `Alle ${c} Werte, auf die dein Ergebnis hinweisen kann, in 8 Kategorien, mit der Position jedes Werts auf den Achsen.`, search: 'Wert suchen', panel: 'Alle Werte', empty: 'Kein Wert gefunden.', pageTitle: (c, k) => `Politische Werte: ${c} Werte in ${k} Kategorien | 12 Axes`, pageDescription: (c, k) => `Alle ${c} politischen Werte von 12 Axes in ${k} Kategorien, mit der Position jedes Werts auf den Achsen. Finde deine im kostenlosen Test.` },
-  it: { title: 'Valori politici', lead: (c) => `Tutti i ${c} valori a cui può indicare il tuo risultato, in 8 categorie, con la posizione di ciascuno sugli assi.`, search: 'Cerca valore', panel: 'Tutti i valori', empty: 'Nessun valore trovato.', pageTitle: (c, k) => `Valori politici: ${c} valori in ${k} categorie | 12 Axes`, pageDescription: (c, k) => `Tutti i ${c} valori politici di 12 Axes in ${k} categorie, con la posizione di ciascuno sugli assi. Scopri i tuoi nel test gratuito.` },
-  fr: { title: 'Valeurs politiques', lead: (c) => `Les ${c} valeurs que peut indiquer votre résultat, en 8 catégories, avec la position de chacune sur les axes.`, search: 'Chercher une valeur', panel: 'Toutes les valeurs', empty: 'Aucune valeur trouvée.', pageTitle: (c, k) => `Valeurs politiques : ${c} valeurs en ${k} catégories | 12 Axes`, pageDescription: (c, k) => `Les ${c} valeurs politiques de 12 Axes en ${k} catégories, avec la position de chacune sur les axes. Découvrez les vôtres dans le test gratuit.` },
-  ru: { title: 'Политические ценности', lead: (c) => `Все ${c} ценностей, на которые может указать ваш результат, в 8 категориях, с положением каждой на осях.`, search: 'Искать ценность', panel: 'Все ценности', empty: 'Ничего не найдено.', pageTitle: (c, k) => `Политические ценности: ${c} ценностей в ${k} категориях | 12 Axes`, pageDescription: (c, k) => `Все ${c} политических ценностей 12 Axes в ${k} категориях, с положением каждой на осях. Узнайте свои в бесплатном тесте.` },
-  zh: { title: '政治价值观', lead: (c) => `测试结果可能指向的${c}种价值观，分为8类，附各自在坐标轴上的位置。`, search: '搜索价值观', panel: '全部价值观', empty: '没有找到价值观。', pageTitle: (c, k) => `政治价值观：${k}类共${c}种 | 12 Axes`, pageDescription: (c, k) => `12 Axes的${c}种政治价值观，分为${k}类，附各自在坐标轴上的位置。到免费测试中找出你的价值观。` },
-  hi: { title: 'राजनीतिक मूल्य', lead: (c) => `सभी ${c} मूल्य जिनकी ओर आपका नतीजा इशारा कर सकता है, 8 श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ।`, search: 'मूल्य खोजें', panel: 'सभी मूल्य', empty: 'कोई मूल्य नहीं मिला।', pageTitle: (c, k) => `राजनीतिक मूल्य: ${k} श्रेणियों में ${c} मूल्य | 12 Axes`, pageDescription: (c, k) => `12 Axes के सभी ${c} राजनीतिक मूल्य ${k} श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ। मुफ़्त टेस्ट में अपने मूल्य जानें।` }
+/** Textos da página /archetype; `{n}` é o número de arquétipos. */
+export const WIKI_ARCHETYPES_TEXT: Record<WikiLang, { title: string; lead: string; pageTitle: string; pageDescription: string }> = {
+  pt: { title: "Arquétipos políticos", lead: "Os {n} arquétipos que o resultado pode apontar para você. Clique em um para ver o que ele valoriza.", pageTitle: "Arquétipos políticos: os {n} perfis do 12 Axes | 12 Axes", pageDescription: "Conheça os {n} arquétipos políticos do 12 Axes e o que cada um valoriza na política, na sociedade e na economia. Descubra o seu no teste grátis." },
+  en: { title: "Political archetypes", lead: "The {n} archetypes your result can point to. Click one to see what it values.", pageTitle: "Political archetypes: the {n} profiles of 12 Axes | 12 Axes", pageDescription: "Meet the {n} political archetypes of 12 Axes and what each one values in politics, society and the economy. Find yours in the free test." },
+  es: { title: "Arquetipos políticos", lead: "Los {n} arquetipos a los que puede apuntar tu resultado. Haz clic en uno para ver lo que valora.", pageTitle: "Arquetipos políticos: los {n} perfiles de 12 Axes | 12 Axes", pageDescription: "Conoce los {n} arquetipos políticos de 12 Axes y lo que valora cada uno en política, sociedad y economía. Descubre el tuyo en el test gratuito." },
+  de: { title: "Politische Archetypen", lead: "Die {n} Archetypen, auf die dein Ergebnis hinweisen kann. Klicke auf einen, um zu sehen, was ihm wichtig ist.", pageTitle: "Politische Archetypen: die {n} Profile von 12 Axes | 12 Axes", pageDescription: "Lerne die {n} politischen Archetypen von 12 Axes kennen und was jedem in Politik, Gesellschaft und Wirtschaft wichtig ist. Finde deinen im kostenlosen Test." },
+  fr: { title: "Archétypes politiques", lead: "Les {n} archétypes que peut indiquer ton résultat. Clique sur l’un d’eux pour voir ce qu’il défend.", pageTitle: "Archétypes politiques : les {n} profils de 12 Axes | 12 Axes", pageDescription: "Découvre les {n} archétypes politiques de 12 Axes et ce que chacun défend en politique, dans la société et en économie. Trouve le tien avec le test gratuit." },
+  it: { title: "Archetipi politici", lead: "I {n} archetipi a cui può indicare il tuo risultato. Clicca su uno per vedere a cosa dà valore.", pageTitle: "Archetipi politici: i {n} profili di 12 Axes | 12 Axes", pageDescription: "Scopri i {n} archetipi politici di 12 Axes e a cosa dà valore ciascuno in politica, società ed economia. Trova il tuo con il test gratuito." },
+  ru: { title: "Политические архетипы", lead: "{n} архетипов, на которые может указать ваш результат. Нажмите на любой, чтобы узнать, что он ценит.", pageTitle: "Политические архетипы: {n} профилей 12 Axes | 12 Axes", pageDescription: "Познакомьтесь с {n} политическими архетипами 12 Axes и тем, что каждый ценит в политике, обществе и экономике. Узнайте свой в бесплатном тесте." },
+  zh: { title: "政治原型", lead: "测试结果可能指向的{n}种原型。点击任意一个，看看它看重什么。", pageTitle: "政治原型：12 Axes 的{n}种画像 | 12 Axes", pageDescription: "认识 12 Axes 的{n}种政治原型，了解它们在政治、社会和经济上看重什么。到免费测试中找出你的原型。" },
+  hi: { title: "राजनीतिक आर्केटाइप", lead: "{n} आर्केटाइप जिनकी ओर आपका नतीजा इशारा कर सकता है। किसी पर क्लिक करके देखें कि वह किसे महत्व देता है।", pageTitle: "राजनीतिक आर्केटाइप: 12 Axes की {n} प्रोफ़ाइलें | 12 Axes", pageDescription: "12 Axes के {n} राजनीतिक आर्केटाइप जानें और देखें कि हर एक राजनीति, समाज और अर्थव्यवस्था में किसे महत्व देता है। मुफ़्त टेस्ट में अपना खोजें।" }
 };
 
 /** Textos do botão "Filtrar" das listas. */

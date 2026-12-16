@@ -46,7 +46,6 @@ function snapshot(vector: string, religion: string | null) {
     parties: (r.topPartyMatches ?? []).map((m) => row(m.partyId, m)),
     partyDims: (r.partyDimensionMatches ?? []).map((d) => dim(d.dimension, d.match.partyId, d.match)),
     bottomParties: (r.bottomPartyMatches ?? []).map((m) => row(m.partyId, m)),
-    values: (r.politicalValues ?? []).map((v) => `${v.categoryId}:${v.valueId}${v.neutral ? ':neutral' : ''}`),
     unusual: outlier(r.mostUnusualAxis),
     common: outlier(r.mostCommonAxis),
     tension: r.axisTension && {
