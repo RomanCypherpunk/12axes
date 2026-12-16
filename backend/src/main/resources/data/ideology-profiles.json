@@ -4775,5 +4775,124 @@
       "moral": 80.2,
       "tecnologia": 3.7
     }
+  },
+  {
+    "ideologyId": "republicanismo-tradicional",
+    "vector": {
+      "estrutura": 21.0,
+      "representacao": 74.2,
+      "poder": 50.4,
+      "imigracao": 62.7,
+      "diplomacia": 45.3,
+      "intervencao": 53.9,
+      "economia": 52.0,
+      "controle": 56.2,
+      "comercio": 63.9,
+      "religiao": 72.3,
+      "moral": 20.0,
+      "tecnologia": 54.0
+    }
+  },
+  {
+    "ideologyId": "republicanismo-federal",
+    "vector": {
+      "estrutura": 77.8,
+      "representacao": 90.2,
+      "poder": 20.7,
+      "imigracao": 24.1,
+      "diplomacia": 17.3,
+      "intervencao": 67.8,
+      "economia": 71.1,
+      "controle": 65.2,
+      "comercio": 58.6,
+      "religiao": 87.0,
+      "moral": 68.9,
+      "tecnologia": 57.5
+    }
+  },
+  {
+    "ideologyId": "militarismo-progressista",
+    "vector": {
+      "estrutura": 27.9,
+      "representacao": 82.5,
+      "poder": 41.2,
+      "imigracao": 43.4,
+      "diplomacia": 57.8,
+      "intervencao": 36.8,
+      "economia": 68.9,
+      "controle": 70.2,
+      "comercio": 69.5,
+      "religiao": 80.2,
+      "moral": 66.6,
+      "tecnologia": 67.5
+    }
+  },
+  {
+    "ideologyId": "social-democracia-securitaria",
+    "vector": {
+      "estrutura": 23.3,
+      "representacao": 76.9,
+      "poder": 59.5,
+      "imigracao": 72.7,
+      "diplomacia": 54.4,
+      "intervencao": 36.8,
+      "economia": 66.6,
+      "controle": 53.7,
+      "comercio": 46.6,
+      "religiao": 64.3,
+      "moral": 60.7,
+      "tecnologia": 51.8
+    }
+  },
+  {
+    "ideologyId": "socialismo-marcial",
+    "vector": {
+      "estrutura": 24.1,
+      "representacao": 84.5,
+      "poder": 59.2,
+      "imigracao": 64.4,
+      "diplomacia": 69.7,
+      "intervencao": 46.4,
+      "economia": 85.2,
+      "controle": 81.6,
+      "comercio": 78.6,
+      "religiao": 60.9,
+      "moral": 30.0,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "ideologyId": "social-democracia-federalista",
+    "vector": {
+      "estrutura": 77.5,
+      "representacao": 86.7,
+      "poder": 30.6,
+      "imigracao": 40.0,
+      "diplomacia": 16.1,
+      "intervencao": 58.7,
+      "economia": 71.2,
+      "controle": 69.3,
+      "comercio": 45.5,
+      "religiao": 79.1,
+      "moral": 78.0,
+      "tecnologia": 47.2
+    }
+  },
+  {
+    "ideologyId": "nacionalismo-federalista",
+    "vector": {
+      "estrutura": 87.7,
+      "representacao": 81.5,
+      "poder": 39.0,
+      "imigracao": 56.1,
+      "diplomacia": 33.2,
+      "intervencao": 56.4,
+      "economia": 59.0,
+      "controle": 73.4,
+      "comercio": 74.8,
+      "religiao": 59.8,
+      "moral": 44.8,
+      "tecnologia": 59.3
+    }
   }
 ]

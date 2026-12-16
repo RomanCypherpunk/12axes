@@ -1965,5 +1965,54 @@
     "description": "Linker Anarchismus, der individuelle Freiheiten, föderale Selbstverwaltung und die bewaffnete Verteidigung eines Volkes und seiner Kultur durch Volksmilizen verbindet. Ein Nationalismus der Befreiung ohne Staat, Hierarchie oder rassischen Ethnozentrismus; anders als der rechte Nationalanarchismus.",
     "phrase": "Ich will ein freies, bewaffnetes Volk, das sich in Versammlungen und Föderationen selbst regiert, ohne Staat und Chefs, und sein Land und seine Kultur gegen die Maschine verteidigt.",
     "category": "Anarchistisch"
+  },
+  {
+    "id": "republicanismo-tradicional",
+    "name": "Traditioneller Republikanismus",
+    "description": "Republikanismus mit säkularem Staat und repräsentativen Institutionen, der konservative Sitten bewahrt: Bürgertugend, Familie, öffentliche Schule und patriotische Pflicht, mit schrittweisen Reformen, nach dem Vorbild von Juárez, Giolitti und der Dritten Republik.",
+    "phrase": "Ich will eine säkulare Bürgerrepublik mit öffentlicher Schule, Familie und Bürgerpflicht, die schrittweise reformiert und ihre Wirtschaft schützt.",
+    "category": "Mitte"
+  },
+  {
+    "id": "republicanismo-federal",
+    "name": "Föderaler Republikanismus",
+    "description": "Lehre von Francisco Pi y Margall und den föderalen Republikanern des 19. Jahrhunderts: säkulare Republik, in der die Souveränität durch Verträge von Gemeinden und Staaten aufsteigt, mit allgemeinem Wahlrecht, Bürgerrechten, Sozialreform und ohne Privilegien.",
+    "phrase": "Ich will eine von unten vereinbarte Republik mit souveränen Gemeinden und Ländern, vollen Freiheiten, Frieden und Gerechtigkeit für Arbeitende.",
+    "category": "Linke"
+  },
+  {
+    "id": "militarismo-progressista",
+    "name": "Progressiver Militarismus",
+    "description": "Strömung, die im bewaffneten Bürger und in den Streitkräften einen Motor des Fortschritts sieht: demokratische, säkulare Nation, Modernisierung, soziale Rechte, Schutz der nationalen Wirtschaft und staatsbürgerliche Integration, in der Tradition Garibaldis.",
+    "phrase": "Ich will ein Volk von Bürgersoldaten, das die säkulare Republik verteidigt, die Nation modernisiert und allen Rechte und Arbeit sichert.",
+    "category": "Linke"
+  },
+  {
+    "id": "social-democracia-securitaria",
+    "name": "Sicherheitsorientierte Sozialdemokratie",
+    "description": "Sozialdemokratie, die Sozialstaat, Gewerkschaften und gemischte Wirtschaft mit starker Verteidigung, nationaler Identität, gesteuerter Zuwanderung mit fordernder Integration und konsequenter innerer Sicherheit verbindet, wie in Mette Frederiksens Dänemark.",
+    "phrase": "Ich will starken Sozialstaat und Gewerkschaften in einer sicheren Nation, mit robuster Verteidigung, kontrollierten Grenzen und geforderter Integration.",
+    "category": "Linke"
+  },
+  {
+    "id": "socialismo-marcial",
+    "name": "Martialischer Sozialismus",
+    "description": "Sozialismus des Bürgersoldaten: Umverteilung von Land und Reichtum, öffentliches Eigentum an strategischen Sektoren, Volksbeteiligung und ein bewaffnetes, diszipliniertes Volk zur Verteidigung der Nation, von den Gracchen bis zu Ben-Gurions Arbeiterbewegung.",
+    "phrase": "Ich will Land und Reichtum geteilt unter bewaffneten, disziplinierten Bürgern, die gemeinsam entscheiden und ihre Nation verteidigen.",
+    "category": "Linke"
+  },
+  {
+    "id": "social-democracia-federalista",
+    "name": "Föderalistische Sozialdemokratie",
+    "description": "Sozialdemokratie autonomer Nationen und Regionen: Sozialstaat, Gewerkschaften und gemischte Wirtschaft unter starken Regionalregierungen, die eigene Sprache und Kultur schützen und mehr Selbstverwaltung anstreben, wie in Katalonien und Québec.",
+    "phrase": "Ich will starken Sozialstaat und Gewerkschaften in selbstregierten Nationen, mit eigener Sprache, weiten Freiheiten und Mitsprache vor Ort.",
+    "category": "Linke"
+  },
+  {
+    "id": "nacionalismo-federalista",
+    "name": "Föderalistischer Nationalismus",
+    "description": "Regional verwurzelter Nationalismus, der dezentrale Macht will und eine Sezession nicht ausschließt: eigener Kulturstolz und Identität, politische Selbstverwaltung und Entwicklungswirtschaft mit Industrie, Kredit und Schutz für die eigene Nation.",
+    "phrase": "Ich will, dass mein Land sich selbst regiert, Kultur und Industrie schützt und notfalls eigene Wege gehen darf.",
+    "category": "Mitte"
   }
 ]

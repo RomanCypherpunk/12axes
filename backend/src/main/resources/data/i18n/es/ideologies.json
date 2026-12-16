@@ -1965,5 +1965,54 @@
     "description": "Anarquismo de izquierdas que une libertades individuales, autogobierno federativo y la defensa armada de un pueblo y su cultura mediante milicias populares. Un nacionalismo de liberación, sin Estado, jerarquía ni etnocentrismo racial; a diferencia del nacional-anarquismo de derechas.",
     "phrase": "Quiero un pueblo libre y armado, gobernado en asambleas y federaciones, sin Estado ni patrones, que defiende su tierra y su cultura frente a la máquina.",
     "category": "Anarquista"
+  },
+  {
+    "id": "republicanismo-tradicional",
+    "name": "Republicanismo Tradicional",
+    "description": "Republicanismo de Estado laico e instituciones representativas que conserva costumbres conservadoras: virtud cívica, familia, escuela pública y deber patriótico, con reformas graduales, al estilo de Juárez, Giolitti y la Tercera República francesa.",
+    "phrase": "Quiero una república laica de ciudadanos, con escuela pública, familia y deber cívico, que reforme poco a poco y proteja su economía.",
+    "category": "Centro"
+  },
+  {
+    "id": "republicanismo-federal",
+    "name": "Republicanismo Federal",
+    "description": "Doctrina de Francisco Pi y Margall y de los republicanos federales del siglo XIX: república laica en la que la soberanía asciende mediante pactos de municipios y estados, con sufragio universal, libertades civiles, reforma social y sin privilegios.",
+    "phrase": "Quiero una república pactada desde abajo, con municipios y estados soberanos, libertades plenas, paz y justicia para quien trabaja.",
+    "category": "Izquierda"
+  },
+  {
+    "id": "militarismo-progressista",
+    "name": "Militarismo Progresista",
+    "description": "Corriente que ve en el ciudadano armado y en las fuerzas armadas un motor de progreso: nación democrática y laica, modernización, derechos sociales, protección de la economía nacional e integración cívica, en la tradición de los voluntarios de Garibaldi.",
+    "phrase": "Quiero un pueblo de ciudadanos soldados que defienda la república laica, modernice la nación y garantice derechos y trabajo a todos.",
+    "category": "Izquierda"
+  },
+  {
+    "id": "social-democracia-securitaria",
+    "name": "Socialdemocracia Securitaria",
+    "description": "Socialdemocracia que une Estado de bienestar, sindicatos y economía mixta con una defensa fuerte, identidad nacional, inmigración controlada con integración exigente y firmeza en seguridad pública, como en la Dinamarca de Mette Frederiksen.",
+    "phrase": "Quiero bienestar y sindicatos fuertes en una nación segura, con defensa sólida, fronteras controladas e integración exigida.",
+    "category": "Izquierda"
+  },
+  {
+    "id": "socialismo-marcial",
+    "name": "Socialismo Marcial",
+    "description": "Socialismo del ciudadano soldado: redistribución de tierra y riqueza, propiedad pública de los sectores estratégicos, participación popular y un pueblo armado y disciplinado que defiende la nación, de los hermanos Graco al laborismo pionero de Ben-Gurión.",
+    "phrase": "Quiero tierra y riqueza repartidas entre ciudadanos armados y disciplinados, que decidan juntos y defiendan la nación que construyen.",
+    "category": "Izquierda"
+  },
+  {
+    "id": "social-democracia-federalista",
+    "name": "Socialdemocracia Federalista",
+    "description": "Socialdemocracia de naciones y regiones autónomas: Estado de bienestar, sindicatos y economía mixta gestionados por gobiernos regionales fuertes, que defienden su lengua y cultura y buscan más autogobierno, como en Cataluña y Quebec.",
+    "phrase": "Quiero bienestar y sindicatos fuertes en manos de naciones autónomas, con lengua propia, amplias libertades y voz para quienes viven allí.",
+    "category": "Izquierda"
+  },
+  {
+    "id": "nacionalismo-federalista",
+    "name": "Nacionalismo Federalista",
+    "description": "Nacionalismo de base regional que quiere poder descentralizado y no descarta la secesión: orgullo e identidad cultural propios, autogobierno político y desarrollismo económico, con industria, crédito y protección al servicio de la propia nación.",
+    "phrase": "Quiero que mi tierra se gobierne sola, con su cultura e industria protegidas y el derecho a seguir su camino si es necesario.",
+    "category": "Centro"
   }
 ]

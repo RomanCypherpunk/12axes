@@ -1965,5 +1965,54 @@
     "description": "Anarchisme de gauche qui unit libertés individuelles, autogouvernement fédératif et défense armée d'un peuple et de sa culture par des milices populaires. Un nationalisme de libération, sans État, hiérarchie ni ethnocentrisme racial, à la différence du national-anarchisme de droite.",
     "phrase": "Je veux un peuple libre et armé, qui se gouverne en assemblées et en fédérations, sans État ni patrons, et défend sa terre et sa culture face à la machine.",
     "category": "Anarchiste"
+  },
+  {
+    "id": "republicanismo-tradicional",
+    "name": "Républicanisme traditionnel",
+    "description": "Républicanisme de l’État laïque et des institutions représentatives qui garde des mœurs conservatrices : vertu civique, famille, école publique et devoir patriotique, avec des réformes graduelles, à la manière de Juárez, Giolitti et la Troisième République.",
+    "phrase": "Je veux une république laïque de citoyens, avec école publique, famille et devoir civique, qui réforme pas à pas et protège son économie.",
+    "category": "Centre"
+  },
+  {
+    "id": "republicanismo-federal",
+    "name": "Républicanisme fédéral",
+    "description": "Doctrine de Francisco Pi y Margall et des républicains fédéraux du XIXe siècle : république laïque où la souveraineté monte par des pactes entre communes et États, avec suffrage universel, libertés civiles, réforme sociale et sans privilèges.",
+    "phrase": "Je veux une république pactisée par la base, avec communes et États souverains, pleines libertés, paix et justice pour les travailleurs.",
+    "category": "Gauche"
+  },
+  {
+    "id": "militarismo-progressista",
+    "name": "Militarisme progressiste",
+    "description": "Courant qui voit dans le citoyen en armes et les forces armées un moteur de progrès : nation démocratique et laïque, modernisation, droits sociaux, protection de l’économie nationale et intégration civique, dans la tradition des volontaires de Garibaldi.",
+    "phrase": "Je veux un peuple de citoyens-soldats qui défende la république laïque, modernise la nation et garantisse droits et travail à tous.",
+    "category": "Gauche"
+  },
+  {
+    "id": "social-democracia-securitaria",
+    "name": "Social-démocratie sécuritaire",
+    "description": "Social-démocratie qui unit État-providence, syndicats et économie mixte à une défense forte, l’identité nationale, une immigration maîtrisée avec intégration exigeante et la fermeté en sécurité publique, comme dans le Danemark de Mette Frederiksen.",
+    "phrase": "Je veux une protection sociale et des syndicats forts dans une nation sûre : défense solide, frontières contrôlées et intégration exigée.",
+    "category": "Gauche"
+  },
+  {
+    "id": "socialismo-marcial",
+    "name": "Socialisme martial",
+    "description": "Socialisme du citoyen-soldat : redistribution des terres et des richesses, propriété publique des secteurs stratégiques, participation populaire et un peuple armé et discipliné pour défendre la nation, des Gracques au travaillisme pionnier de Ben Gourion.",
+    "phrase": "Je veux des terres et des richesses partagées entre citoyens armés et disciplinés, qui décident ensemble et défendent leur nation.",
+    "category": "Gauche"
+  },
+  {
+    "id": "social-democracia-federalista",
+    "name": "Social-démocratie fédéraliste",
+    "description": "Social-démocratie de nations et régions autonomes : État-providence, syndicats et économie mixte gérés par des gouvernements régionaux forts, qui défendent leur langue et leur culture et veulent plus d’autonomie, comme en Catalogne et au Québec.",
+    "phrase": "Je veux une protection sociale et des syndicats forts gérés par des nations autonomes, avec leur langue, de larges libertés et une voix locale.",
+    "category": "Gauche"
+  },
+  {
+    "id": "nacionalismo-federalista",
+    "name": "Nationalisme fédéraliste",
+    "description": "Nationalisme à base régionale qui veut un pouvoir décentralisé et n’exclut pas la sécession : fierté et identité culturelle propres, autonomie politique et développementisme économique, avec industrie, crédit et protection au service de la nation.",
+    "phrase": "Je veux que ma terre se gouverne elle-même, protège sa culture et son industrie et puisse suivre sa propre voie s’il le faut.",
+    "category": "Centre"
   }
 ]

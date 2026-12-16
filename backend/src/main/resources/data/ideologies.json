@@ -4017,5 +4017,89 @@
     "personalityId": "nestor-makhno",
     "religions": [],
     "regions": []
+  },
+  {
+    "id": "republicanismo-tradicional",
+    "name": "Republicanismo Tradicional",
+    "category": "Centro",
+    "description": "Republicanismo de Estado laico e instituições representativas que mantém costumes conservadores: virtude cívica, família, escola pública e dever patriótico, com reformas graduais, no molde de Juárez, Giolitti e da Terceira República Francesa.",
+    "phrase": "Quero uma república laica de cidadãos, com escola pública, família e dever cívico, que reforme aos poucos e proteja sua economia.",
+    "vector": null,
+    "countryId": "terceira-republica-francesa",
+    "personalityId": "giovanni-giolitti",
+    "religions": [],
+    "regions": []
+  },
+  {
+    "id": "republicanismo-federal",
+    "name": "Republicanismo Federal",
+    "category": "Esquerda",
+    "description": "Doutrina de Francisco Pi y Margall e dos republicanos federais do século XIX: república laica em que a soberania sobe por pactos de municípios e estados, com sufrágio universal, liberdades civis, reforma social e abolição de privilégios.",
+    "phrase": "Quero uma república pactuada de baixo para cima, com municípios e estados soberanos, liberdades plenas, paz e justiça para quem trabalha.",
+    "vector": null,
+    "countryId": "segunda-republica-espanhola",
+    "personalityId": "rosselli",
+    "religions": [],
+    "regions": []
+  },
+  {
+    "id": "militarismo-progressista",
+    "name": "Militarismo Progressista",
+    "category": "Esquerda",
+    "description": "Corrente que vê no cidadão armado e nas forças armadas um motor de progresso: nação democrática e laica, modernização, direitos sociais, proteção da economia nacional e integração cívica, na tradição dos voluntários republicanos de Garibaldi.",
+    "phrase": "Quero um povo de cidadãos-soldados que defenda a república laica, modernize a nação e garanta direitos e trabalho a todos.",
+    "vector": null,
+    "countryId": "reino-de-italia",
+    "personalityId": "giuseppe-garibaldi",
+    "religions": [],
+    "regions": []
+  },
+  {
+    "id": "social-democracia-securitaria",
+    "name": "Social-Democracia Securitária",
+    "category": "Esquerda",
+    "description": "Social-democracia que une Estado de bem-estar, sindicatos e economia mista a defesa forte, identidade nacional, imigração controlada com integração exigente e rigor na segurança pública, como na Dinamarca de Mette Frederiksen.",
+    "phrase": "Quero bem-estar e sindicatos fortes dentro de uma nação segura, com defesa robusta, fronteiras controladas e integração exigida.",
+    "vector": null,
+    "countryId": "dinamarca",
+    "personalityId": "helmut-schmidt",
+    "religions": [],
+    "regions": []
+  },
+  {
+    "id": "socialismo-marcial",
+    "name": "Socialismo Marcial",
+    "category": "Esquerda",
+    "description": "Socialismo do cidadão-soldado: redistribuição de terra e riqueza, propriedade pública dos setores estratégicos, participação popular e um povo armado e disciplinado para defender a nação, dos irmãos Graco ao trabalhismo pioneiro de Ben-Gurion.",
+    "phrase": "Quero terra e riqueza repartidas entre cidadãos armados e disciplinados, que decidam juntos e defendam a nação que constroem.",
+    "vector": null,
+    "countryId": "israel",
+    "personalityId": "david-ben-gurion",
+    "religions": [],
+    "regions": []
+  },
+  {
+    "id": "social-democracia-federalista",
+    "name": "Social-Democracia Federalista",
+    "category": "Esquerda",
+    "description": "Social-democracia de nações e regiões autônomas: Estado de bem-estar, sindicatos e economia mista geridos por governos regionais fortes, com defesa da língua e da cultura próprias e mais autogoverno, como na Catalunha e no Quebec.",
+    "phrase": "Quero bem-estar e sindicatos fortes geridos por nações autônomas, com língua própria, liberdades amplas e voz de quem vive ali.",
+    "vector": null,
+    "countryId": "quebec",
+    "personalityId": "rene-levesque",
+    "religions": [],
+    "regions": []
+  },
+  {
+    "id": "nacionalismo-federalista",
+    "name": "Nacionalismo Federalista",
+    "category": "Centro",
+    "description": "Nacionalismo de base regional que quer poder descentralizado e não descarta secessão: orgulho e identidade cultural próprios, autogoverno político e desenvolvimentismo econômico, com indústria, crédito e proteção voltados à própria nação.",
+    "phrase": "Quero minha terra mandando em si mesma, com cultura e indústria próprias protegidas, e o direito de seguir sozinha se preciso.",
+    "vector": null,
+    "countryId": "flandres",
+    "personalityId": "leonel-brizola",
+    "religions": [],
+    "regions": []
   }
 ]
