@@ -115,6 +115,10 @@
   writing-mode: vertical-rl;
   transform: translateY(-50%) rotate(180deg);
 }
+/* Em chinês os ideogramas ficam em pé: girar 180° os deixaria de cabeça para baixo. */
+:lang(zh) .tree-page .tree-compass-left {
+  transform: translateY(-50%);
+}
 .tree-page .tree-compass-right {
   right: 14px;
   top: 50%;

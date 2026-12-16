@@ -905,6 +905,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .e-compass-lbl.is-bottom{grid-column:2;grid-row:3;text-align:center}
 .e-compass-lbl.is-left{grid-column:1;grid-row:2;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center}
 .e-compass-lbl.is-right{grid-column:3;grid-row:2;writing-mode:vertical-rl;text-align:center}
+:lang(zh) .e-compass-lbl.is-left{transform:none}
 .e-compass-plot{grid-column:2;grid-row:2;position:relative;aspect-ratio:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
 .e-compass-quad{display:grid;place-items:center;padding:8%;text-align:center;white-space:pre-line;font-size:11.5px;font-weight:500;line-height:1.25}
 /* Degradê quadradinho a quadradinho entre os quadrantes (compassBlendCells), por baixo das linhas. */

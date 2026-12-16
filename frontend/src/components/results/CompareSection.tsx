@@ -309,7 +309,9 @@ function ComparisonSheet({ detail, axes, results, userCategory, religion, onClos
         religion: itemReligions[0] ?? null,
         religionFilter: itemReligions.length > 1 ? itemReligions.join(',') : null
       }
-    ]
+    ],
+    // O segundo é um perfil do catálogo: sem isso a página o mostraria como uma pessoa, sem imagem.
+    refs: [null, `${item.type}:${item.id}`]
   });
 
   return (

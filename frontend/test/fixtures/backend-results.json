@@ -1029,7 +1029,7 @@
   "personality:steve-bannon" : {
     "v" : "22.50,60.00,51.20,87.50,72.50,52.50,50.00,50.00,90.00,16.30,7.50,52.50",
     "religion" : "catholic",
-    "ideologies" : [ "conservadorismo-nacional:97.30:99.60", "populismo-de-direita:95.80:99.30", "conservadorismo-cristao:93.50:98.60", "nacionalismo-xintoista:94.40:98.90" ],
+    "ideologies" : [ "conservadorismo-nacional:97.30:99.60", "populismo-de-direita:95.80:99.30", "conservadorismo-cristao:93.50:98.60", "trabalhismo-de-direita:93.40:98.20" ],
     "bottomIdeology" : [ "tecno-comunismo:28.00:0.00" ],
     "personalities" : [ "steve-bannon:100.00:99.90", "tommy-robinson:96.70:99.80", "jd-vance:95.80:99.60", "karol-nawrocki:95.80:99.60", "jean-marie-le-pen:94.70:99.20", "marcus-garvey:95.00:99.40", "sohei-kamiya:94.70:99.20", "matteo-salvini:93.70:98.80" ],
     "personalityDims" : [ "political:tommy-robinson:96.70", "social:marcus-garvey:95.00", "economic:jd-vance:95.80" ],
@@ -1293,7 +1293,7 @@
   "personality:viktor-orban" : {
     "v" : "26.00,45.40,72.20,86.00,54.50,49.00,48.20,69.50,64.50,11.70,8.90,48.70",
     "religion" : "protestant",
-    "ideologies" : [ "conservadorismo-nacional:97.30:99.60", "populismo-de-direita:95.70:98.60", "nacionalismo-xintoista:95.70:98.60", "corporativismo:93.90:96.80" ],
+    "ideologies" : [ "conservadorismo-nacional:97.30:99.60", "populismo-de-direita:95.70:98.60", "corporativismo:93.90:96.80", "conservadorismo-cristao:93.80:96.40" ],
     "bottomIdeology" : [ "feminismo-libertario:25.40:0.00" ],
     "personalities" : [ "viktor-orban:100.00:99.90", "marcus-garvey:95.70:99.20", "frederico-augusto-i:94.30:98.40", "benjamin-disraeli:93.60:97.80", "tomas-de-aquino:94.40:98.80", "john-a-macdonald:93.30:97.40", "jd-vance:93.10:97.10", "richard-nixon:93.00:96.90" ],
     "personalityDims" : [ "political:marcus-garvey:95.70", "social:tomas-de-aquino:94.40", "economic:frederico-augusto-i:94.30" ],
@@ -12547,7 +12547,7 @@
   "personality:dominik-tarczynski" : {
     "v" : "23.80,70.00,66.20,86.20,75.00,21.20,51.20,66.20,75.00,8.80,7.50,46.20",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-xintoista:96.80:99.60", "conservadorismo-nacional:95.50:98.60", "nacionalismo-de-direita:95.30:98.20", "populismo-de-direita:95.20:97.90" ],
+    "ideologies" : [ "conservadorismo-nacional:95.50:98.60", "nacionalismo-de-direita:95.30:98.20", "populismo-de-direita:95.20:97.90", "trabalhismo-de-direita:93.90:97.50" ],
     "bottomIdeology" : [ "feminismo-libertario:26.90:0.00" ],
     "personalities" : [ "dominik-tarczynski:100.00:99.90", "jaroslaw-kaczynski:97.80:99.80", "franjo-tudjman:95.90:99.60", "jean-marie-le-pen:95.60:99.40", "karol-nawrocki:95.50:99.30", "adam-doboszynski:94.60:99.10", "tommy-robinson:94.50:99.00", "andrzej-duda:93.50:98.70" ],
     "personalityDims" : [ "political:jaroslaw-kaczynski:97.80", "social:adam-doboszynski:94.60", "economic:franjo-tudjman:95.90" ],
@@ -23258,7 +23258,7 @@
   "personality:jan-iii-sobieski" : {
     "v" : "27.10,45.40,66.30,58.70,80.20,15.00,37.50,51.70,58.60,4.50,8.90,42.90",
     "religion" : "catholic",
-    "ideologies" : [ "populismo-de-direita:96.10:99.60", "conservadorismo-nacional:92.90:98.20", "aceleracionismo-cristao:92.50:97.50", "nacionalismo-xintoista:92.50:97.50" ],
+    "ideologies" : [ "populismo-de-direita:96.10:99.60", "conservadorismo-nacional:92.90:98.20", "aceleracionismo-cristao:92.50:97.50", "nacionalismo-messianico:92.20:97.20" ],
     "bottomIdeology" : [ "tecno-comunismo:21.20:0.00" ],
     "personalities" : [ "jan-iii-sobieski:100.00:99.90", "vitor-emanuel-iii:93.70:99.20", "franjo-tudjman:93.50:99.10", "olavo-de-carvalho:93.80:99.30", "ferdinando-i-das-duas-sicilias:93.30:99.00", "fernando-iii-de-castela:93.20:98.80", "dominik-tarczynski:93.10:98.50", "dom-joao-iv-portugal:93.00:98.30" ],
     "personalityDims" : [ "political:vitor-emanuel-iii:93.70", "social:olavo-de-carvalho:93.80", "economic:franjo-tudjman:93.50" ],
@@ -24608,7 +24608,7 @@
   "personality:jean-marie-le-pen" : {
     "v" : "18.80,72.80,69.90,98.00,80.70,37.10,36.30,43.30,90.70,16.40,10.10,47.60",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-de-direita:95.10:99.60", "populismo-de-direita:93.90:99.30", "conservadorismo-nacional:93.70:98.90", "nacionalismo-xintoista:92.90:97.90" ],
+    "ideologies" : [ "nacionalismo-de-direita:95.10:99.60", "populismo-de-direita:93.90:99.30", "conservadorismo-nacional:93.70:98.90", "conservadorismo-americano:90.20:97.50" ],
     "bottomIdeology" : [ "tecno-comunismo:23.50:0.00" ],
     "personalities" : [ "jean-marie-le-pen:100.00:99.90", "eric-zemmour:96.70:99.80", "dominik-tarczynski:95.60:99.70", "andre-ventura:95.50:99.60", "santiago-abascal:95.30:99.40", "bruno-retailleau:94.60:99.20", "steve-bannon:94.70:99.30", "tommy-robinson:93.90:99.10" ],
     "personalityDims" : [ "political:eric-zemmour:96.70", "social:steve-bannon:94.70", "economic:dominik-tarczynski:95.60" ],
@@ -25060,7 +25060,7 @@
   "personality:michael-collins" : {
     "v" : "47.40,83.50,72.20,71.90,61.70,57.40,67.90,72.20,76.40,31.80,14.60,40.50",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-xintoista:94.60:99.60", "pancasila:93.70:99.30", "nacionalismo-cultural:93.50:98.90", "trabalhismo-de-direita:93.00:98.60" ],
+    "ideologies" : [ "pancasila:93.70:99.30", "nacionalismo-cultural:93.50:98.90", "trabalhismo-de-direita:93.00:98.60", "conservadorismo-nacional:92.10:98.20" ],
     "bottomIdeology" : [ "feminismo-libertario:30.50:0.00" ],
     "personalities" : [ "michael-collins:100.00:99.90", "sohei-kamiya:97.30:99.80", "karol-nawrocki:91.70:99.10", "adam-doboszynski:91.70:99.10", "augusto-cesar-sandino:92.20:99.30", "janio-quadros:91.00:98.50", "robert-fico:90.90:98.40", "andrzej-duda:90.70:98.20" ],
     "personalityDims" : [ "political:sohei-kamiya:97.30", "social:adam-doboszynski:91.70", "economic:karol-nawrocki:91.70" ],
@@ -29194,7 +29194,7 @@
   "personality:anthony-garotinho" : {
     "v" : "55.70,82.30,73.40,64.60,46.90,56.70,73.90,79.30,71.70,11.70,14.90,56.00",
     "religion" : "protestant",
-    "ideologies" : [ "pancasila:93.80:99.60", "conservadorismo-paternalista:91.30:98.20", "nacionalismo-cultural:91.00:97.90", "nacionalismo-xintoista:90.60:97.50" ],
+    "ideologies" : [ "pancasila:93.80:99.60", "conservadorismo-paternalista:91.30:98.20", "nacionalismo-cultural:91.00:97.90", "trabalhismo:89.90:96.80" ],
     "bottomIdeology" : [ "feminismo-libertario:35.80:0.00" ],
     "personalities" : [ "anthony-garotinho:100.00:99.90", "cabo-daciolo:92.30:99.40", "benjamin-disraeli:91.30:98.80", "sohei-kamiya:91.30:98.80", "augusto-cesar-sandino:90.00:97.90", "eneas-carneiro:89.80:97.60", "george-weah:89.20:97.00", "viktor-orban:88.60:96.40" ],
     "personalityDims" : [ "political:cabo-daciolo:92.30", "social:marcus-garvey:88.90", "economic:benjamin-disraeli:91.30" ],
@@ -29241,7 +29241,7 @@
   "personality:cabo-daciolo" : {
     "v" : "27.10,77.50,53.20,73.00,58.10,52.60,73.20,75.50,78.80,4.50,10.10,26.20",
     "religion" : "protestant",
-    "ideologies" : [ "nacionalismo-xintoista:95.20:99.60", "pancasila:92.10:97.90", "conservadorismo-nacional:91.70:97.50", "nacional-distributismo:91.20:97.20" ],
+    "ideologies" : [ "pancasila:92.10:97.90", "conservadorismo-nacional:91.70:97.50", "nacional-distributismo:91.20:97.20", "conservadorismo-paternalista:90.40:96.80" ],
     "bottomIdeology" : [ "feminismo-libertario:27.60:0.00" ],
     "personalities" : [ "cabo-daciolo:100.00:99.90", "sohei-kamiya:95.50:99.70", "augusto-cesar-sandino:92.70:99.30", "anthony-garotinho:92.30:98.90", "tiberio-graco:91.50:98.70", "benjamin-disraeli:90.40:98.00", "viktor-orban:90.20:97.50", "caio-graco:90.20:97.50" ],
     "personalityDims" : [ "political:sohei-kamiya:95.50", "social:tommy-robinson:89.40", "economic:augusto-cesar-sandino:92.70" ],
@@ -34118,7 +34118,7 @@
   "personality:tommy-robinson" : {
     "v" : "29.90,72.90,44.60,95.20,76.10,33.60,50.40,47.00,71.10,17.80,21.00,50.10",
     "religion" : "catholic,protestant",
-    "ideologies" : [ "conservadorismo-nacional:95.90:99.60", "conservadorismo-americano:93.80:98.90", "nacionalismo-xintoista:94.10:99.30", "populismo-de-direita:93.40:98.60" ],
+    "ideologies" : [ "conservadorismo-nacional:95.90:99.60", "conservadorismo-americano:93.80:98.90", "populismo-de-direita:93.40:98.60", "nacionalismo-de-direita:92.80:98.20" ],
     "bottomIdeology" : [ "tecno-comunismo:27.60:0.00" ],
     "personalities" : [ "tommy-robinson:100.00:99.90", "karol-nawrocki:97.60:99.80", "steve-bannon:96.70:99.70", "andrzej-duda:95.60:99.60", "andre-ventura:95.30:99.40", "dominik-tarczynski:94.50:99.20", "sohei-kamiya:94.80:99.30", "rupert-lowe:94.40:99.10" ],
     "personalityDims" : [ "political:karol-nawrocki:97.60", "social:steve-bannon:96.70", "economic:andrzej-duda:95.60" ],
@@ -37229,7 +37229,7 @@
   "personality:jaroslaw-kaczynski" : {
     "v" : "12.00,68.10,74.40,83.30,65.40,20.50,68.60,72.40,68.70,17.80,10.30,49.00",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-xintoista:95.90:99.60", "trabalhismo-de-direita:95.40:99.30", "conservadorismo-socialista:93.50:97.90", "nacionalismo-gaullista:93.50:97.90" ],
+    "ideologies" : [ "trabalhismo-de-direita:95.40:99.30", "conservadorismo-socialista:93.50:97.90", "nacionalismo-gaullista:93.50:97.90", "conservadorismo-nacional:93.00:97.50" ],
     "bottomIdeology" : [ "feminismo-libertario:25.10:0.00" ],
     "personalities" : [ "jaroslaw-kaczynski:100.00:99.90", "dominik-tarczynski:97.80:99.80", "franjo-tudjman:95.50:99.40", "charles-de-gaulle:94.10:99.00", "karol-nawrocki:93.50:98.80", "andrzej-duda:92.10:98.00", "vitor-emanuel-iii:92.00:97.80", "jean-marie-le-pen:91.70:97.60" ],
     "personalityDims" : [ "political:dominik-tarczynski:97.80", "social:adam-doboszynski:91.60", "economic:franjo-tudjman:95.50" ],
@@ -37276,7 +37276,7 @@
   "personality:karol-nawrocki" : {
     "v" : "25.10,77.60,49.40,73.80,70.40,33.00,55.10,54.20,66.30,19.00,11.50,54.90",
     "religion" : "catholic",
-    "ideologies" : [ "conservadorismo-nacional:97.20:99.60", "nacionalismo-xintoista:95.10:98.90", "conservadorismo-cristao:93.90:98.60", "trabalhismo-de-direita:93.50:97.90" ],
+    "ideologies" : [ "conservadorismo-nacional:97.20:99.60", "conservadorismo-cristao:93.90:98.60", "trabalhismo-de-direita:93.50:97.90", "nacionalismo-cultural:93.70:98.20" ],
     "bottomIdeology" : [ "feminismo-libertario:29.70:0.00" ],
     "personalities" : [ "karol-nawrocki:100.00:99.90", "andrzej-duda:98.50:99.80", "tommy-robinson:97.60:99.70", "dominik-tarczynski:95.50:99.40", "steve-bannon:95.80:99.60", "sohei-kamiya:94.60:99.30", "charles-de-gaulle:94.00:99.00", "jaroslaw-kaczynski:93.50:98.50" ],
     "personalityDims" : [ "political:andrzej-duda:98.50", "social:tommy-robinson:97.60", "economic:dominik-tarczynski:95.50" ],
@@ -37898,7 +37898,7 @@
   "personality:yogi-adityanath" : {
     "v" : "28.70,57.40,82.70,85.80,82.10,25.20,45.40,68.20,63.70,9.80,21.90,53.70",
     "religion" : "hinduism",
-    "ideologies" : [ "nacionalismo-hindu:98.70:99.60", "populismo-de-direita:96.50:99.30", "nacionalismo-de-direita:94.80:98.20", "nacionalismo-xintoista:95.20:98.60" ],
+    "ideologies" : [ "nacionalismo-hindu:98.70:99.60", "populismo-de-direita:96.50:99.30", "nacionalismo-de-direita:94.80:98.20", "nacionalismo-messianico:94.10:97.90" ],
     "bottomIdeology" : [ "tecno-comunismo:27.40:0.00" ],
     "personalities" : [ "yogi-adityanath:100.00:99.90", "narendra-modi:95.10:99.10", "ms-golwalkar:93.60:97.80", "shinzo-abe:93.80:98.30", "sardar-vallabhbhai-patel:91.60:95.30", "julio-cesar:92.40:96.20", "eric-zemmour:92.00:95.90", "chanakya:91.10:93.80" ],
     "personalityDims" : [ "political:narendra-modi:95.10", "social:raphael-machado:88.10", "economic:shinzo-abe:93.80" ],
@@ -39735,7 +39735,7 @@
   "personality:adam-doboszynski" : {
     "v" : "37.60,69.20,51.80,89.10,61.00,41.20,62.00,61.90,87.30,5.70,5.30,17.40",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-xintoista:95.70:99.60", "nacional-distributismo:93.90:98.90", "conservadorismo-nacional:92.90:98.60", "tradicionalismo-carlista:91.20:97.90" ],
+    "ideologies" : [ "nacional-distributismo:93.90:98.90", "conservadorismo-nacional:92.90:98.60", "tradicionalismo-carlista:91.20:97.90", "conservadorismo-cristao:90.90:97.50" ],
     "bottomIdeology" : [ "feminismo-libertario:24.70:0.00" ],
     "personalities" : [ "adam-doboszynski:100.00:99.90", "sohei-kamiya:96.20:99.70", "dominik-tarczynski:94.60:99.60", "hilaire-belloc:93.40:99.40", "steve-bannon:92.60:99.30", "michael-collins:91.70:99.10", "jaroslaw-kaczynski:91.60:99.00", "tommy-robinson:92.00:99.20" ],
     "personalityDims" : [ "political:sohei-kamiya:96.20", "social:hilaire-belloc:93.40", "economic:dominik-tarczynski:94.60" ],
@@ -48521,7 +48521,7 @@
   "ideology:islamismo" : {
     "v" : "24.80,63.20,66.30,59.90,72.40,46.70,59.10,61.60,56.80,2.10,10.10,50.00",
     "religion" : "sunni,shia",
-    "ideologies" : [ "islamismo:100.00:99.60", "conservadorismo-nacional:96.00:99.30", "nacionalismo-xintoista:94.70:98.90", "pancasila:94.20:98.20" ],
+    "ideologies" : [ "islamismo:100.00:99.60", "conservadorismo-nacional:96.00:99.30", "pancasila:94.20:98.20", "conservadorismo-paternalista:93.90:97.20" ],
     "bottomIdeology" : [ "feminismo-libertario:27.30:0.00" ],
     "personalities" : [ "necmettin-erbakan:94.40:99.60", "mahmoud-ahmadinejad:93.60:98.90", "masoud-pezeshkian:93.60:98.90", "sayyid-qutb:94.20:99.20", "averroes:94.30:99.30", "prabowo-subianto:93.30:98.50", "muhammad-abduh:93.40:98.80", "adnan-menderes:92.10:97.50" ],
     "personalityDims" : [ "political:mahmoud-ahmadinejad:93.60", "social:averroes:94.30", "economic:masoud-pezeshkian:93.60" ],
@@ -48779,7 +48779,7 @@
   "ideology:nacionalismo-budista" : {
     "v" : "21.10,54.30,77.90,86.00,74.30,47.10,56.60,66.00,72.90,6.90,20.80,31.00",
     "religion" : "buddhism",
-    "ideologies" : [ "nacionalismo-budista:100.00:99.60", "nacionalismo-xintoista:97.60:99.30", "populismo-de-direita:95.40:98.60", "conservadorismo-nacional:94.60:98.20" ],
+    "ideologies" : [ "nacionalismo-budista:100.00:99.60", "populismo-de-direita:95.40:98.60", "conservadorismo-nacional:94.60:98.20", "corporativismo:94.00:96.10" ],
     "bottomIdeology" : [ "feminismo-libertario:25.00:0.00" ],
     "personalities" : [ "yukio-mishima:95.20:99.30", "thubten-gyatso:93.50:97.80", "sohei-kamiya:93.10:97.40", "saigo-takamori:92.80:97.10", "martin-heidegger:91.60:96.00", "raphael-machado:90.70:94.20", "eric-zemmour:89.20:92.30", "maximilien-robespierre:88.50:90.30" ],
     "personalityDims" : [ "political:sohei-kamiya:93.10", "social:thubten-gyatso:93.50", "economic:saigo-takamori:92.80" ],
@@ -60010,7 +60010,7 @@
   "country:sri-lanka" : {
     "v" : "23.60,77.50,73.40,70.70,40.20,68.10,54.40,62.80,47.20,12.70,14.60,33.30",
     "religion" : "buddhism,hinduism",
-    "ideologies" : [ "conservadorismo-paternalista:93.70:99.60", "nacionalismo-xintoista:92.70:98.90", "pancasila:91.30:98.20", "conservadorismo-nacional:90.80:97.90" ],
+    "ideologies" : [ "conservadorismo-paternalista:93.70:99.60", "pancasila:91.30:98.20", "conservadorismo-nacional:90.80:97.90", "nacionalismo-budista:90.50:97.20" ],
     "bottomIdeology" : [ "feminismo-libertario:37.20:0.00" ],
     "personalities" : [ "swrd-bandaranaike:90.10:97.10", "sohei-kamiya:90.20:97.30", "augusto-cesar-sandino:89.80:96.90", "norodom-sihanouk:89.20:96.30", "hipolito-yrigoyen:88.60:95.90", "peter-magyar:87.80:94.70", "narendra-modi:86.60:92.90", "socrates:87.00:93.40" ],
     "personalityDims" : [ "political:sohei-kamiya:90.20", "social:socrates:87.00", "economic:augusto-cesar-sandino:89.80" ],
@@ -60327,7 +60327,7 @@
   "country:senegal" : {
     "v" : "20.00,76.30,72.20,44.40,36.00,58.90,69.70,77.90,65.70,20.00,11.30,36.90",
     "religion" : "sunni",
-    "ideologies" : [ "pancasila:96.10:99.60", "conservadorismo-paternalista:93.70:99.30", "socialismo-islamico:92.80:98.90", "nacionalismo-xintoista:90.60:98.20" ],
+    "ideologies" : [ "pancasila:96.10:99.60", "conservadorismo-paternalista:93.70:99.30", "socialismo-islamico:92.80:98.90", "nacionalismo-cultural:90.50:97.90" ],
     "bottomIdeology" : [ "feminismo-libertario:35.10:0.00" ],
     "personalities" : [ "said-nursi:95.30:99.80", "prabowo-subianto:94.00:99.60", "augusto-cesar-sandino:93.70:99.30", "joko-widodo:93.20:99.10", "necmettin-erbakan:92.90:98.90", "muhammad-abduh:92.20:98.40", "alija-izetbegovic:91.00:97.40", "anwar-ibrahim:90.90:97.20" ],
     "personalityDims" : [ "political:prabowo-subianto:94.00", "social:muhammad-abduh:92.20", "economic:augusto-cesar-sandino:93.70" ],
@@ -64288,7 +64288,7 @@
   "country:reino-da-grecia" : {
     "v" : "23.60,65.60,69.90,76.50,69.50,25.70,36.30,49.30,69.30,17.60,13.70,52.40",
     "religion" : "orthodox",
-    "ideologies" : [ "conservadorismo-nacional:97.40:99.30", "populismo-de-direita:97.40:99.30", "nacionalismo-de-direita:96.60:98.60", "nacionalismo-xintoista:96.40:98.20" ],
+    "ideologies" : [ "conservadorismo-nacional:97.40:99.30", "populismo-de-direita:97.40:99.30", "nacionalismo-de-direita:96.60:98.60", "conservadorismo-cristao:93.80:96.80" ],
     "bottomIdeology" : [ "tecno-comunismo:25.90:0.00" ],
     "personalities" : [ "eric-zemmour:94.40:98.10", "shinzo-abe:94.30:97.90", "cicero:93.50:96.60", "boris-iii:91.70:94.40", "nicolas-sarkozy:91.70:94.40", "hjalmar-schacht:92.20:95.30", "henry-clay-frick:91.80:94.60", "nicolau-ii:90.70:93.40" ],
     "personalityDims" : [ "political:shinzo-abe:94.30", "social:jordan-peterson:89.90", "economic:cicero:93.50" ],
@@ -71606,7 +71606,7 @@
   "party:lei-e-justica" : {
     "v" : "22.40,65.60,71.00,83.70,69.50,19.80,66.10,76.70,65.70,6.90,6.50,48.70",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-xintoista:95.60:99.60", "trabalhismo-de-direita:94.70:98.90", "falangismo:93.50:98.20", "conservadorismo-nacional:93.10:97.50" ],
+    "ideologies" : [ "trabalhismo-de-direita:94.70:98.90", "falangismo:93.50:98.20", "conservadorismo-nacional:93.10:97.50", "populismo-de-direita:92.90:97.20" ],
     "bottomIdeology" : [ "feminismo-libertario:24.40:0.00" ],
     "personalities" : [ "jaroslaw-kaczynski:99.20:99.90", "dominik-tarczynski:98.40:99.80", "franjo-tudjman:95.70:99.40", "karol-nawrocki:93.50:98.90", "charles-de-gaulle:92.60:98.20", "adam-doboszynski:92.60:98.20", "andrzej-duda:92.00:97.60", "ferdinando-i-das-duas-sicilias:92.00:97.60" ],
     "personalityDims" : [ "political:dominik-tarczynski:98.40", "social:adam-doboszynski:92.60", "economic:franjo-tudjman:95.70" ],
@@ -71882,7 +71882,7 @@
   "party:fpo" : {
     "v" : "30.70,81.10,53.20,90.80,48.60,72.90,50.60,38.60,78.80,22.40,14.90,44.00",
     "religion" : "catholic",
-    "ideologies" : [ "conservadorismo-cristao:93.80:99.60", "conservadorismo-nacional:92.80:98.90", "nacionalismo-xintoista:90.50:98.60", "nacionalismo-cultural:89.50:98.20" ],
+    "ideologies" : [ "conservadorismo-cristao:93.80:99.60", "conservadorismo-nacional:92.80:98.90", "nacionalismo-cultural:89.50:98.20", "conservadorismo-paternalista:88.40:97.50" ],
     "bottomIdeology" : [ "tecno-comunismo:33.10:0.00" ],
     "personalities" : [ "steve-bannon:94.70:99.90", "sohei-kamiya:93.80:99.70", "matteo-salvini:92.40:99.40", "grzegorz-braun:91.70:99.10", "michael-collins:91.50:99.00", "tommy-robinson:91.90:99.30", "robert-fico:91.00:98.70", "karol-nawrocki:90.70:98.50" ],
     "personalityDims" : [ "political:sohei-kamiya:93.80", "social:tommy-robinson:91.90", "economic:matteo-salvini:92.40" ],
@@ -72023,7 +72023,7 @@
   "party:fratelli-ditalia" : {
     "v" : "24.80,78.70,52.00,80.10,49.30,36.40,36.30,39.80,68.10,14.00,12.50,46.30",
     "religion" : "catholic",
-    "ideologies" : [ "conservadorismo-nacional:97.10:99.30", "conservadorismo-cristao:96.40:98.90", "nacionalismo-xintoista:93.80:98.60", "conservadorismo-americano:93.10:98.20" ],
+    "ideologies" : [ "conservadorismo-nacional:97.10:99.30", "conservadorismo-cristao:96.40:98.90", "conservadorismo-americano:93.10:98.20", "conservadorismo:92.30:97.90" ],
     "bottomIdeology" : [ "tecno-comunismo:28.30:0.00" ],
     "personalities" : [ "andrzej-duda:96.40:99.70", "bruno-retailleau:96.40:99.70", "karol-nawrocki:96.30:99.60", "andre-ventura:96.20:99.40", "tommy-robinson:95.90:99.30", "steve-bannon:94.60:99.00", "matteo-salvini:94.10:98.70", "dom-bertrand:94.40:98.90" ],
     "personalityDims" : [ "political:bruno-retailleau:96.40", "social:tommy-robinson:95.90", "economic:karol-nawrocki:96.30" ],
@@ -74446,7 +74446,7 @@
   "party:shas" : {
     "v" : "30.70,58.50,69.90,76.40,58.80,44.80,64.30,69.80,51.40,1.20,10.60,45.20",
     "religion" : "judaism",
-    "ideologies" : [ "nacionalismo-xintoista:95.80:99.30", "conservadorismo-nacional:95.30:98.90", "conservadorismo-paternalista:94.20:97.50", "liberalismo-new-deal:94.20:97.50" ],
+    "ideologies" : [ "conservadorismo-nacional:95.30:98.90", "conservadorismo-paternalista:94.20:97.50", "liberalismo-new-deal:94.20:97.50", "teocracia-judaica:93.50:96.40" ],
     "bottomIdeology" : [ "feminismo-libertario:25.90:0.00" ],
     "personalities" : [ "benjamin-disraeli:94.20:99.40", "abraham-isaac-kook:93.70:98.90", "sohei-kamiya:92.10:97.20", "tiberio-graco:88.80:92.60", "augusto-cesar-sandino:88.00:90.50", "eneas-carneiro:87.70:89.60", "saigo-takamori:87.60:89.10", "caio-graco:86.50:86.30" ],
     "personalityDims" : [ "political:sohei-kamiya:92.10", "social:abraham-isaac-kook:93.70", "economic:tiberio-graco:88.80" ],
@@ -78619,7 +78619,7 @@
   "party:reconquista-portugal" : {
     "v" : "21.20,66.80,53.20,98.00,70.00,52.60,43.50,46.90,75.20,9.30,11.30,50.00",
     "religion" : "catholic",
-    "ideologies" : [ "conservadorismo-nacional:96.80:99.60", "populismo-de-direita:95.40:99.30", "nacionalismo-xintoista:95.00:98.90", "conservadorismo-cristao:93.50:97.90" ],
+    "ideologies" : [ "conservadorismo-nacional:96.80:99.60", "populismo-de-direita:95.40:99.30", "conservadorismo-cristao:93.50:97.90", "nacionalismo-de-direita:92.10:96.80" ],
     "bottomIdeology" : [ "tecno-comunismo:25.30:0.00" ],
     "personalities" : [ "steve-bannon:98.30:99.90", "tommy-robinson:97.40:99.80", "jean-marie-le-pen:95.50:99.70", "karol-nawrocki:95.40:99.60", "andre-ventura:94.90:99.40", "jd-vance:94.50:99.20", "afonso-goncalves:94.80:99.30", "matteo-salvini:94.20:99.00" ],
     "personalityDims" : [ "political:tommy-robinson:97.40", "social:afonso-goncalves:94.80", "economic:jean-marie-le-pen:95.50" ],
@@ -79840,7 +79840,7 @@
   "party:pas-malasia" : {
     "v" : "60.90,70.50,70.80,63.10,46.70,47.20,58.40,67.40,63.30,0.30,11.20,39.40",
     "religion" : "sunni",
-    "ideologies" : [ "islamismo:93.00:98.60", "conservadorismo-nacional:92.20:97.90", "conservadorismo-paternalista:92.20:97.90", "nacionalismo-xintoista:91.70:97.20" ],
+    "ideologies" : [ "islamismo:93.00:98.60", "conservadorismo-nacional:92.20:97.90", "conservadorismo-paternalista:92.20:97.90", "pancasila:91.10:96.80" ],
     "bottomIdeology" : [ "feminismo-libertario:32.80:0.00" ],
     "personalities" : [ "said-nursi:92.60:99.30", "sohei-kamiya:91.40:98.40", "aristoteles:90.90:98.00", "anwar-ibrahim:90.10:97.30", "muhammad-abduh:90.30:97.50", "mohammad-hatta:89.30:96.10", "joko-widodo:89.20:95.70", "necmettin-erbakan:89.20:95.70" ],
     "personalityDims" : [ "political:sohei-kamiya:91.40", "social:aristoteles:90.90", "economic:anwar-ibrahim:90.10" ],
@@ -80063,7 +80063,7 @@
   "party:partido-democrata-turquia" : {
     "v" : "14.40,61.00,79.10,71.50,66.90,16.00,39.60,70.40,49.50,39.20,14.30,58.30",
     "religion" : "sunni",
-    "ideologies" : [ "liberalismo-new-deal:94.40:99.30", "nacionalismo-de-direita:93.50:98.90", "nacionalismo:93.30:98.60", "nacionalismo-xintoista:92.60:98.20" ],
+    "ideologies" : [ "liberalismo-new-deal:94.40:99.30", "nacionalismo-de-direita:93.50:98.90", "nacionalismo:93.30:98.60", "nacionalismo-messianico:92.20:97.90" ],
     "bottomIdeology" : [ "anarco-naturalismo:27.90:0.00" ],
     "personalities" : [ "adnan-menderes:98.40:99.90", "shinzo-abe:96.10:99.70", "georges-pompidou:95.50:99.60", "sergei-melikov:93.50:98.50", "pericles:93.00:98.30", "deodoro-da-fonseca:92.80:97.80", "nicolas-sarkozy:92.80:97.80", "yevgeny-prigozhin:92.90:98.10" ],
     "personalityDims" : [ "political:shinzo-abe:96.10", "social:averroes:89.50", "economic:georges-pompidou:95.50" ],
@@ -80890,7 +80890,7 @@
   "party:samoobrona" : {
     "v" : "22.80,78.80,58.90,75.00,50.20,53.90,78.90,83.50,93.30,21.70,13.60,38.00",
     "religion" : "catholic",
-    "ideologies" : [ "trabalhismo-de-direita:94.20:99.60", "pancasila:93.50:98.90", "conservadorismo-socialista:92.80:98.20", "nacionalismo-xintoista:93.40:98.60" ],
+    "ideologies" : [ "trabalhismo-de-direita:94.20:99.60", "pancasila:93.50:98.90", "conservadorismo-socialista:92.80:98.20", "nacionalismo-gaullista:91.70:97.50" ],
     "bottomIdeology" : [ "agorismo:30.00:0.00" ],
     "personalities" : [ "michael-collins:94.70:99.80", "adam-doboszynski:94.30:99.60", "sohei-kamiya:94.40:99.70", "charles-coughlin:92.50:99.10", "augusto-cesar-sandino:93.00:99.30", "jaroslaw-kaczynski:92.40:98.90", "gennady-zyuganov:92.20:98.80", "dominik-tarczynski:91.00:98.40" ],
     "personalityDims" : [ "political:adam-doboszynski:94.30", "social:charles-coughlin:92.50", "economic:sohei-kamiya:94.40" ],
@@ -82515,7 +82515,7 @@
   "random:31" : {
     "v" : "36.00,44.00,57.10,98.00,35.80,36.50,76.00,35.00,36.90,4.00,21.00,40.60",
     "religion" : "shia",
-    "ideologies" : [ "conservadorismo-tecnocratico:87.70:98.60", "conservadorismo-nacional:85.80:97.50", "nacionalismo-xintoista:85.90:97.90", "populismo-de-direita:84.80:96.80" ],
+    "ideologies" : [ "conservadorismo-tecnocratico:87.70:98.60", "conservadorismo-nacional:85.80:97.50", "populismo-de-direita:84.80:96.80", "islamismo:84.60:96.40" ],
     "bottomIdeology" : [ "tecno-comunismo:29.90:0.00" ],
     "personalities" : [ "nasser-al-din-shah:85.80:99.00", "masoud-pezeshkian:82.80:93.40", "cicero:82.70:93.20", "peter-magyar:81.80:89.50", "sohei-kamiya:81.80:89.50", "mahmoud-ahmadinejad:80.90:88.10", "qaboos-bin-said:80.80:87.90", "saigo-takamori:80.90:88.10" ],
     "personalityDims" : [ "political:masoud-pezeshkian:82.80", "social:ali-al-sistani:80.20", "economic:cicero:82.70" ],

@@ -836,8 +836,8 @@
     "id": "conservadorismo-americano",
     "name": "American Conservatism",
     "category": "Right",
-    "description": "Platform of the Republican Party, combining border security and deportations, tariffs and industrial protectionism, tax cuts and deregulation, gun rights, Christian values and returning abortion to the states.",
-    "phrase": "I want a secure border with deportations, tariffs protecting industry, tax cuts, gun rights and Christian values as the national banner."
+    "description": "Platform of the Republican Party, combining border security and deportations, tariffs and industrial protectionism, tax cuts and deregulation, gun rights, traditional religious values and returning abortion to the states.",
+    "phrase": "I want a secure border with deportations, tariffs protecting industry, tax cuts, gun rights and religious values as the national banner."
   },
   {
     "id": "democracia-securitaria",
@@ -1291,8 +1291,8 @@
     "id": "republicanismo-confederal",
     "name": "Confederal Republicanism",
     "category": "Right",
-    "description": "Tradition of republics made of sovereign provinces or cantons, such as the Dutch Republic and the old Swiss Confederacy, with local self-government, open trade, armed neutrality and deep-rooted Protestant faith.",
-    "phrase": "I want sovereign provinces united by a republican pact, open commerce, local militias and Protestant faith."
+    "description": "Tradition of republics made of sovereign provinces or cantons, such as the Dutch Republic and the old Swiss Confederacy, with local self-government, open trade, armed neutrality and a strong local religious life.",
+    "phrase": "I want sovereign provinces united by a republican pact, open commerce, local militias and a faith rooted in each province."
   },
   {
     "id": "anarcoprimitivismo",
@@ -1402,8 +1402,8 @@
     "id": "feudalismo",
     "name": "Feudalism",
     "category": "Right",
-    "description": "A medieval order based on personal bonds of vassalage between lord and vassals, with land granted as fiefs, a hereditary warrior nobility, serfs bound to the land, the Church as moral authority, and power fragmented among local lords.",
-    "phrase": "I want lords and vassals bound by fealty, the Church at the center, and each in their estate: those who pray, fight, or till."
+    "description": "A medieval order based on personal bonds of vassalage between lord and vassals, with land granted as fiefs, a hereditary warrior nobility, serfs bound to the land, the clergy as moral authority, and power fragmented among local lords.",
+    "phrase": "I want lords and vassals bound by fealty, the clergy at the center, and each in their estate: those who pray, fight, or till."
   },
   {
     "id": "tradicionalismo-carlista",
@@ -1708,9 +1708,9 @@
   },
   {
     "id": "nacionalismo-messianico",
-    "name": "Messianic Nationalism",
+    "name": "Religious Nationalism",
     "category": "Right",
-    "description": "Nationalism that sees the nation as a chosen people with a historical and religious mission to guide other peoples, uniting faith, a strong state, cultural assimilation, expanding influence and an economy directed to the national destiny.",
+    "description": "Nationalism that fuses national identity and religion, seeing the nation as guardian of the faith with a historical mission to guide other peoples, and combines it with a strong state, cultural assimilation, expanding influence and an economy directed to the national destiny.",
     "phrase": "I want a nation that sees itself as chosen for a historical and faith-based mission, with a strong state, cultural assimilation, growing influence and a directed economy."
   },
   {

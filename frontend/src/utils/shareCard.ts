@@ -826,7 +826,8 @@ function buildShareCompass(position: CompassPosition, color: { base: string; bg:
     }, text);
     if (row === '2') {
       node.style.setProperty('writing-mode', 'vertical-rl');
-      if (column === '1') node.style.transform = 'rotate(180deg)';
+      // Em chinês o ideograma fica em pé: girar 180° o deixaria de cabeça para baixo.
+      if (column === '1' && !t.htmlLang.startsWith('zh')) node.style.transform = 'rotate(180deg)';
     }
     return node;
   };

@@ -215,6 +215,7 @@
 .rp .cmp-top{grid-column:2;grid-row:1}.rp .cmp-bottom{grid-column:2;grid-row:3}
 .rp .cmp-left{grid-column:1;grid-row:2;writing-mode:vertical-rl;transform:rotate(180deg)}
 .rp .cmp-right{grid-column:3;grid-row:2;writing-mode:vertical-rl}
+:lang(zh) .rp .cmp-left{transform:none}
 .rp .cmp-plot{grid-column:2;grid-row:2;position:relative;aspect-ratio:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
 .rp .cmp-quad{display:grid;place-items:center;padding:8%;text-align:center;white-space:pre-line;font-size:7px;font-weight:500;line-height:1.25}
 /* stroke:none porque .rp svg dá contorno aos ícones, que aqui cobriria os quadradinhos de preto. */
