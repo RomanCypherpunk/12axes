@@ -10,6 +10,7 @@ import com.twelveaxes.payment.PaymentGateway;
 import com.twelveaxes.payment.PaymentGateway.PaidPayment;
 import com.twelveaxes.payment.PaymentGatewayException;
 import com.twelveaxes.payment.TransactionalMailSender;
+import com.twelveaxes.service.LowMatchAlert;
 import java.net.URI;
 import java.net.URISyntaxException;
 import java.nio.charset.StandardCharsets;
@@ -51,6 +52,7 @@ public class AbacatePayWebhookController {
     private final ObjectProvider<PaymentGateway> gatewayProvider;
     private final ObjectProvider<TransactionalMailSender> mailProvider;
     private final EntitlementToken entitlementToken;
+    private final LowMatchAlert lowMatchAlert;
     private final boolean paymentsEnabled;
     private final byte[] webhookSecret;
     private final Duration tokenValidity;
@@ -61,6 +63,7 @@ public class AbacatePayWebhookController {
             ObjectProvider<PaymentGateway> gatewayProvider,
             ObjectProvider<TransactionalMailSender> mailProvider,
             EntitlementToken entitlementToken,
+            LowMatchAlert lowMatchAlert,
             @Value("${app.payments.enabled:false}") boolean paymentsEnabled,
             @Value("${app.payments.abacatepay-webhook-secret:}") String webhookSecret,
             @Value("${app.payments.token-valid-days:365}") long tokenValidDays,
@@ -69,6 +72,7 @@ public class AbacatePayWebhookController {
         this.gatewayProvider = gatewayProvider;
         this.mailProvider = mailProvider;
         this.entitlementToken = entitlementToken;
+        this.lowMatchAlert = lowMatchAlert;
         this.paymentsEnabled = paymentsEnabled;
         this.webhookSecret = webhookSecret == null ? new byte[0] : webhookSecret.trim().getBytes(StandardCharsets.UTF_8);
         this.tokenValidity = Duration.ofDays(tokenValidDays);
@@ -155,6 +159,7 @@ public class AbacatePayWebhookController {
             return ResponseEntity.status(HttpStatus.BAD_GATEWAY).build();
         }
         LOG.info("E-mail de acesso enviado para o pagamento {}", payment.paymentRef());
+        lowMatchAlert.check(mailer, payment, resultUrl.get());
         return ResponseEntity.ok().build();
     }
 

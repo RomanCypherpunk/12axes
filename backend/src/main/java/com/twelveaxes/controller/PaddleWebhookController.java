@@ -10,6 +10,7 @@ import com.twelveaxes.payment.PaymentGateway;
 import com.twelveaxes.payment.PaymentGateway.PaidPayment;
 import com.twelveaxes.payment.PaymentGatewayException;
 import com.twelveaxes.payment.TransactionalMailSender;
+import com.twelveaxes.service.LowMatchAlert;
 import java.net.URI;
 import java.net.URISyntaxException;
 import java.nio.charset.StandardCharsets;
@@ -58,6 +59,7 @@ public class PaddleWebhookController {
     private final ObjectProvider<PaymentGateway> gatewayProvider;
     private final ObjectProvider<TransactionalMailSender> mailProvider;
     private final EntitlementToken entitlementToken;
+    private final LowMatchAlert lowMatchAlert;
     private final Clock clock;
     private final ObjectMapper json = new ObjectMapper();
     private final boolean paymentsEnabled;
@@ -69,6 +71,7 @@ public class PaddleWebhookController {
             ObjectProvider<PaymentGateway> gatewayProvider,
             ObjectProvider<TransactionalMailSender> mailProvider,
             EntitlementToken entitlementToken,
+            LowMatchAlert lowMatchAlert,
             Clock clock,
             @Value("${app.payments.enabled:false}") boolean paymentsEnabled,
             @Value("${app.payments.paddle-webhook-secret:}") String webhookSecret,
@@ -78,6 +81,7 @@ public class PaddleWebhookController {
         this.gatewayProvider = gatewayProvider;
         this.mailProvider = mailProvider;
         this.entitlementToken = entitlementToken;
+        this.lowMatchAlert = lowMatchAlert;
         this.clock = clock;
         this.paymentsEnabled = paymentsEnabled;
         this.webhookSecret = webhookSecret == null ? new byte[0] : webhookSecret.trim().getBytes(StandardCharsets.UTF_8);
@@ -164,6 +168,7 @@ public class PaddleWebhookController {
             return ResponseEntity.status(HttpStatus.BAD_GATEWAY).build();
         }
         LOG.info("E-mail de acesso enviado para o pagamento {}", payment.paymentRef());
+        lowMatchAlert.check(mailer, payment, resultUrl.get());
         return ResponseEntity.ok().build();
     }
 
