@@ -76,6 +76,7 @@ export const pt: Strings = {
   denominationLabel: 'Vertente cristã',
   denominationQuestion: 'Qual é a sua vertente cristã? Usamos isso só para ajustar as recomendações.',
   denominationNames: { catholic: 'Católica', protestant: 'Protestante', orthodox: 'Ortodoxa' },
+  denominationOther: 'Outra',
   islamBranchLabel: 'Vertente islâmica',
   islamBranchQuestion: 'Qual é a sua vertente do islamismo? Usamos isso só para ajustar as recomendações.',
   islamBranchNames: { sunni: 'Sunita', shia: 'Xiita', islam: 'Outro' },

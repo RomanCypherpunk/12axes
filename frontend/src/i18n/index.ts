@@ -165,6 +165,7 @@ export interface Strings {
   denominationLabel: string;
   denominationQuestion: string;
   denominationNames: Record<'catholic' | 'protestant' | 'orthodox', string>;
+  denominationOther: string;
   islamBranchLabel: string;
   islamBranchQuestion: string;
   islamBranchNames: Record<'sunni' | 'shia' | 'islam', string>;

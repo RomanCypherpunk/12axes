@@ -12115,6 +12115,10 @@
 :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option:focus-visible {
   transform: none;
 }
+/* Quatro alternativas (ex.: vertentes cristãs): grade 2x2. */
+:is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-grid:has(> :nth-child(4):last-child) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 /* Alternativa em faixa (ex.: "Sem religião"): linha inteira, ícone ao lado do nome, um pouco afastada
    da grade para ler como "nenhuma das opções acima". */
 :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .archetype-option--wide {

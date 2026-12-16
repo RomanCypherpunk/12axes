@@ -10,6 +10,9 @@ export type IslamicBranch = (typeof ISLAMIC_BRANCHES)[number];
 // expande nas duas vertentes. Também é o valor dos links antigos, de antes da divisão em vertentes.
 export const ISLAM_GENERIC = 'islam';
 
+// "Só cristão": o mesmo para o cristianismo, expandido pelo backend nas três denominações. Também é o valor dos links antigos.
+export const CHRISTIANITY_GENERIC = 'christianity';
+
 // Ids das perguntas de religião do quiz (App.tsx) e das duas de vertente. Ficam junto das respostas de arquétipo no progresso
 // salvo, mas não são perguntas de arquétipo: o servidor recusa (400) o pedido se elas forem junto.
 export const RELIGION_STEP_ID = 'religiao';
@@ -21,7 +24,7 @@ export const RELIGION_STEP_IDS: readonly string[] = [RELIGION_STEP_ID, DENOMINAT
 // oculta quem é ligado a uma religião específica e mantém só os com "other" e os seculares.
 export const OTHER_RELIGION = 'other';
 
-export const RELIGIONS = [...CHRISTIAN_DENOMINATIONS, ...ISLAMIC_BRANCHES, 'judaism', 'buddhism', 'hinduism', OTHER_RELIGION, ISLAM_GENERIC] as const;
+export const RELIGIONS = [...CHRISTIAN_DENOMINATIONS, ...ISLAMIC_BRANCHES, 'judaism', 'buddhism', 'hinduism', OTHER_RELIGION, ISLAM_GENERIC, CHRISTIANITY_GENERIC] as const;
 export type Religion = (typeof RELIGIONS)[number];
 
 // Alternativas da primeira pergunta de religião (antes da escolha da denominação cristã), na
@@ -29,7 +32,6 @@ export type Religion = (typeof RELIGIONS)[number];
 export const RELIGION_CHOICES = ['christianity', 'judaism', 'islam', 'buddhism', 'hinduism'] as const;
 export type ReligionChoice = (typeof RELIGION_CHOICES)[number];
 
-// Link antigo com religion=christianity (antes das denominações) vira "sem filtro".
 export function parseReligion(raw: string | null | undefined): Religion | null {
   const value = raw?.trim().toLowerCase();
   return (RELIGIONS as readonly string[]).includes(value ?? '') ? (value as Religion) : null;

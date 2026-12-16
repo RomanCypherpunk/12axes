@@ -87,6 +87,7 @@ export const ru: Strings = {
   denominationLabel: 'Христианская традиция',
   denominationQuestion: 'К какой христианской традиции вы принадлежите?',
   denominationNames: { catholic: 'Католичество', protestant: 'Протестантство', orthodox: 'Православие' },
+  denominationOther: 'Другое',
   islamBranchLabel: 'Направление ислама',
   islamBranchQuestion: 'К какому направлению ислама вы принадлежите?',
   islamBranchNames: { sunni: 'Суннизм', shia: 'Шиизм', islam: 'Другое' },

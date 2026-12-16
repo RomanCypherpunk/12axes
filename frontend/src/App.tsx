@@ -21,7 +21,7 @@ import { loadLastResult, saveLastResult, type LastResult } from './utils/lastRes
 import { parseShortResult, SHORT_RESULT_PATH } from './utils/shortLinks';
 import { track } from './utils/analytics';
 import type { AnswerSet } from './utils/editAnswers';
-import { CHRISTIAN_DENOMINATIONS, DENOMINATION_STEP_ID, ISLAM_BRANCH_STEP_ID, ISLAM_GENERIC, ISLAMIC_BRANCHES, parseReligion, RELIGION_STEP_ID, RELIGION_STEP_IDS, type Religion } from './utils/religion';
+import { CHRISTIAN_DENOMINATIONS, CHRISTIANITY_GENERIC, DENOMINATION_STEP_ID, ISLAM_BRANCH_STEP_ID, ISLAM_GENERIC, ISLAMIC_BRANCHES, parseReligion, RELIGION_STEP_ID, RELIGION_STEP_IDS, type Religion } from './utils/religion';
 import { PEOPLE_COMPARE_PATH, RESULT_URL_KEYS } from './utils/peopleCompare';
 import {
   answeredCount as savedAnsweredCount,
@@ -143,7 +143,9 @@ const RELIGION_OPTIONS = [
   { choice: 'other', id: 'G' },
   { choice: 'none', id: 'F' }
 ] as const;
-const DENOMINATION_OPTION_IDS = ['A', 'B', 'C'];
+const DENOMINATION_OPTION_IDS = ['A', 'B', 'C', 'D'];
+// A quarta opção é o cristianismo sem vertente definida.
+const DENOMINATION_CHOICES = [...CHRISTIAN_DENOMINATIONS, CHRISTIANITY_GENERIC] as const;
 // "Só muçulmano" (sem vertente, ibadita, amadiya...) vai como "islam": o backend o expande nas duas vertentes.
 const ISLAM_BRANCH_CHOICES = [...ISLAMIC_BRANCHES, ISLAM_GENERIC] as const;
 
@@ -198,9 +200,9 @@ function denominationQuestion(): ArchetypeQuestion {
     text: t.denominationQuestion,
     icon: RELIGION_QUESTION_ICON,
     layout: 'tiles',
-    options: CHRISTIAN_DENOMINATIONS.map((id, index) => ({
+    options: DENOMINATION_CHOICES.map((id, index) => ({
       id: DENOMINATION_OPTION_IDS[index],
-      text: t.denominationNames[id],
+      text: id === CHRISTIANITY_GENERIC ? t.denominationOther : t.denominationNames[id],
       icon: RELIGION_ICONS[id]
     }))
   };
@@ -262,7 +264,7 @@ function withoutChoice(choices: Record<string, string>, id: string): Record<stri
 // Religião usada no filtro do resultado: a vertente cristã ou islâmica escolhida ou a outra religião.
 function resolveReligion(choices: Record<string, string>): Religion | null {
   if (chosenChristianity(choices)) {
-    return CHRISTIAN_DENOMINATIONS[DENOMINATION_OPTION_IDS.indexOf(choices[DENOMINATION_STEP_ID] ?? '')] ?? null;
+    return DENOMINATION_CHOICES[DENOMINATION_OPTION_IDS.indexOf(choices[DENOMINATION_STEP_ID] ?? '')] ?? null;
   }
   if (chosenIslam(choices)) {
     // Pulou a vertente (ou é um resultado salvo antes dela): vale "outro" (as duas vertentes), não "sem filtro".
@@ -275,7 +277,7 @@ function resolveReligion(choices: Record<string, string>): Religion | null {
 // Respostas de religião (e vertente) que correspondem a uma religião escolhida no cabeçalho.
 function religionChoices(value: Religion | 'none'): Record<string, string> {
   const idOf = (choice: (typeof RELIGION_OPTIONS)[number]['choice']) => RELIGION_OPTIONS.find((option) => option.choice === choice)!.id;
-  const christian = CHRISTIAN_DENOMINATIONS.indexOf(value as (typeof CHRISTIAN_DENOMINATIONS)[number]);
+  const christian = (DENOMINATION_CHOICES as readonly string[]).indexOf(value);
   if (christian >= 0) {
     return { [RELIGION_STEP_ID]: idOf('christianity'), [DENOMINATION_STEP_ID]: DENOMINATION_OPTION_IDS[christian] };
   }

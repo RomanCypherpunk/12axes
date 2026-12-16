@@ -75,6 +75,7 @@ export const hi: Strings = {
   denominationLabel: 'ईसाई परंपरा',
   denominationQuestion: 'आप किस ईसाई परंपरा को मानते हैं?',
   denominationNames: { catholic: 'कैथोलिक', protestant: 'प्रोटेस्टेंट', orthodox: 'ऑर्थोडॉक्स' },
+  denominationOther: 'अन्य',
   islamBranchLabel: 'इस्लाम की शाखा',
   islamBranchQuestion: 'आप इस्लाम की किस शाखा को मानते हैं?',
   islamBranchNames: { sunni: 'सुन्नी', shia: 'शिया', islam: 'अन्य' },

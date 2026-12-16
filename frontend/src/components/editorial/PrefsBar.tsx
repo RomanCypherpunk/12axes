@@ -13,7 +13,7 @@ export type RegionPref = Region | null;
 export type ReligionPref = Religion | 'none' | null;
 
 const RELIGION_OPTIONS: (Religion | 'none')[] = [
-  'catholic', 'protestant', 'orthodox', 'judaism', 'sunni', 'shia', 'islam', 'buddhism', 'hinduism', 'other', 'none'
+  'catholic', 'protestant', 'orthodox', 'christianity', 'judaism', 'sunni', 'shia', 'islam', 'buddhism', 'hinduism', 'other', 'none'
 ];
 
 function religionName(value: Religion | 'none'): string {
@@ -27,8 +27,9 @@ function religionName(value: Religion | 'none'): string {
     case 'sunni':
     case 'shia':
       return t.islamBranchNames[value];
+    case 'christianity':
     case 'islam':
-      return t.religionNames.islam;
+      return t.religionNames[value];
     default:
       return t.religionNames[value as 'judaism' | 'buddhism' | 'hinduism' | 'other'];
   }

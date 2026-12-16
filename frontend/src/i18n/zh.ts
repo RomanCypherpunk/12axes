@@ -75,6 +75,7 @@ export const zh: Strings = {
   denominationLabel: '基督教派别',
   denominationQuestion: '你属于哪个基督教派别？',
   denominationNames: { catholic: '天主教', protestant: '新教', orthodox: '东正教' },
+  denominationOther: '其他',
   islamBranchLabel: '伊斯兰教派别',
   islamBranchQuestion: '你属于哪个伊斯兰教派别？',
   islamBranchNames: { sunni: '逊尼派', shia: '什叶派', islam: '其他' },

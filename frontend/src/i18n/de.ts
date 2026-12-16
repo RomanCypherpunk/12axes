@@ -76,6 +76,7 @@ export const de: DeepPartial<Strings> = {
   denominationLabel: 'Christliche Tradition',
   denominationQuestion: 'Welcher christlichen Tradition gehörst du an?',
   denominationNames: { catholic: 'Katholisch', protestant: 'Protestantisch', orthodox: 'Orthodox' },
+  denominationOther: 'Andere',
   islamBranchLabel: 'Islamische Richtung',
   islamBranchQuestion: 'Welcher Richtung des Islam gehörst du an?',
   islamBranchNames: { sunni: 'Sunnitisch', shia: 'Schiitisch', islam: 'Andere' },

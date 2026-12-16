@@ -76,6 +76,7 @@ export const en: Strings = {
   denominationLabel: 'Christian tradition',
   denominationQuestion: 'Which Christian tradition do you follow?',
   denominationNames: { catholic: 'Catholic', protestant: 'Protestant', orthodox: 'Orthodox' },
+  denominationOther: 'Other',
   islamBranchLabel: 'Branch of Islam',
   islamBranchQuestion: 'Which branch of Islam do you follow?',
   islamBranchNames: { sunni: 'Sunni', shia: 'Shia', islam: 'Other' },
