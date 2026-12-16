@@ -29,6 +29,16 @@ describe('findArchetypes', () => {
     }
   });
 
+  it('ranks by compatibility, not only by distance', () => {
+    // Guardião da Tradição é o mais próximo em distância; Monarca das Máquinas, o mais compatível.
+    const [primary, secondary] = findArchetypes(results([70.6, 22.3, 65.7, 85.1, 82, 29.6, 19.4, 24.6, 44.7, 37.4, 17.7, 70.6]))!;
+    expect([primary.id, secondary.id]).toEqual(['monarca-das-maquinas', 'guardiao-da-tradicao']);
+  });
+
+  it('keeps the Conciliador when it is the nearest by distance', () => {
+    expect(findArchetypes(results(Array(12).fill(50)))![0].id).toBe('conciliador');
+  });
+
   it('returns null when an axis is missing', () => {
     const partial = results(ARCHETYPES[0].centroid);
     partial.delete('moral');
