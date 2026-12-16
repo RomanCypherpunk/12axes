@@ -1702,5 +1702,23 @@
     "name": "Alliance démocratique pour Hong Kong (DAB)",
     "description": "Principal parti pro-Pékin de Hong Kong, fondé en 1992. Il soutient le gouvernement central, la loi sur la sécurité nationale et le principe du gouvernement par les patriotes, avec des politiques sociales tournées vers la base et le commerce local.",
     "category": "Parti"
+  },
+  {
+    "id": "partido-verde-ecologista-do-mexico",
+    "name": "Parti vert écologiste du Mexique (PVEM)",
+    "description": "Fondé en 1986, écologiste dans le discours et pragmatique dans ses alliances : il a soutenu le PAN, le PRI puis Morena. Il a réclamé la peine de mort pour les ravisseurs, défend la cause animale et reste proche des milieux d’affaires.",
+    "category": "Parti"
+  },
+  {
+    "id": "etnocacerismo",
+    "name": "Ethnocacérisme",
+    "description": "Mouvement péruvien lié à la famille Humala et à Antauro Humala. Il mêle nationalisme ethnique andin, militarisme, contrôle public des ressources, défense de la feuille de coca, hostilité au Chili et sanctions sévères contre la corruption.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "movimento-larouche",
+    "name": "Mouvement LaRouche",
+    "description": "Mouvement de Lyndon LaRouche, passé du trotskisme à un dirigisme conspirationniste. Il prône le crédit public, les grands travaux, l’industrie, le nucléaire et l’espace, et attaque la finance britannique et l’écologisme.",
+    "category": "Mouvement"
   }
 ]

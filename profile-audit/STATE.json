@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-16T17:38:57Z",
+  "lastUpdated": "2026-12-16T18:02:48Z",
   "personality": {
     "totalProfiles": 900,
     "pending": [],
@@ -1579,7 +1579,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 284,
+    "totalProfiles": 287,
     "pending": [],
     "done": [
       "nsdap",
@@ -1865,7 +1865,10 @@
       "komeito",
       "partido-socialista-do-japao",
       "tpp",
-      "dab"
+      "dab",
+      "partido-verde-ecologista-do-mexico",
+      "etnocacerismo",
+      "movimento-larouche"
     ]
   }
 }

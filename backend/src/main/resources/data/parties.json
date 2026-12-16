@@ -5148,5 +5148,56 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "partido-verde-ecologista-do-mexico",
+    "name": "Partido Verde Ecologista (PVEM)",
+    "category": "Partido",
+    "description": "Partido fundado em 1986, ambientalista no discurso e pragmático nas alianças: apoiou PAN, PRI e hoje o Morena. Já defendeu pena de morte para sequestradores, promove causas animais e é próximo de interesses empresariais.",
+    "logoPath": "/parties/logos/partido-verde-ecologista-do-mexico.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Partido_Verde_(México).svg",
+    "logoNote": "Logo do partido, em formato quadrado 1:1.",
+    "countryId": "mexico",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "etnocacerismo",
+    "name": "Etnocacerismo",
+    "category": "Movimento",
+    "description": "Movimento peruano ligado à família Humala e a Antauro Humala. Une nacionalismo étnico andino, militarismo, estatização dos recursos naturais, defesa da folha de coca, hostilidade ao Chile e punição severa à corrupção.",
+    "logoPath": "/parties/logos/etnocacerismo.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Ethnocacerist_Movement_(Qullasuyu).svg",
+    "logoNote": "Bandeira do movimento, em formato quadrado 1:1.",
+    "countryId": "peru",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "movimento-larouche",
+    "name": "Movimento LaRouche",
+    "category": "Movimento",
+    "description": "Movimento de Lyndon LaRouche, que passou do trotskismo a um dirigismo conspiratório. Defende crédito estatal, grandes obras, indústria, energia nuclear e exploração espacial, e ataca o sistema financeiro britânico e o ambientalismo.",
+    "logoPath": "/parties/logos/movimento-larouche.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Schiller-Institut-Logo.svg",
+    "logoNote": "Logo do Instituto Schiller, organização do movimento, em formato quadrado 1:1.",
+    "countryId": "estados-unidos",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   }
 ]

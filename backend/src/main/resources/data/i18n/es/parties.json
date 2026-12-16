@@ -1702,5 +1702,23 @@
     "name": "Alianza Democrática por Hong Kong (DAB)",
     "description": "El mayor partido favorable a Pekín de Hong Kong, fundado en 1992. Apoya al gobierno central, la ley de seguridad nacional y el principio de que gobiernen los patriotas, con políticas sociales dirigidas a las bases y al comercio local.",
     "category": "Partido"
+  },
+  {
+    "id": "partido-verde-ecologista-do-mexico",
+    "name": "Partido Verde Ecologista de México (PVEM)",
+    "description": "Fundado en 1986, ecologista en el discurso y pragmático en las alianzas: ha apoyado al PAN, al PRI y hoy a Morena. Llegó a defender la pena de muerte para secuestradores, promueve causas animales y es cercano a intereses empresariales.",
+    "category": "Partido"
+  },
+  {
+    "id": "etnocacerismo",
+    "name": "Etnocacerismo",
+    "description": "Movimiento peruano ligado a la familia Humala y a Antauro Humala. Une nacionalismo étnico andino, militarismo, control estatal de los recursos naturales, defensa de la hoja de coca, hostilidad a Chile y castigo severo de la corrupción.",
+    "category": "Movimiento"
+  },
+  {
+    "id": "movimento-larouche",
+    "name": "Movimiento LaRouche",
+    "description": "Movimiento de Lyndon LaRouche, que pasó del trotskismo a un dirigismo conspirativo. Defiende crédito estatal, grandes obras, industria, energía nuclear y exploración espacial, y ataca al sistema financiero británico y al ecologismo.",
+    "category": "Movimiento"
   }
 ]

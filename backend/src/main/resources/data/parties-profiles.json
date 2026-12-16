@@ -4826,5 +4826,56 @@
       "moral": 30.0,
       "tecnologia": 59.7
     }
+  },
+  {
+    "partyId": "partido-verde-ecologista-do-mexico",
+    "vector": {
+      "estrutura": 44.2,
+      "representacao": 76.9,
+      "poder": 58.4,
+      "imigracao": 35.2,
+      "diplomacia": 21.8,
+      "intervencao": 65.5,
+      "economia": 52.7,
+      "controle": 58.0,
+      "comercio": 46.6,
+      "religiao": 63.2,
+      "moral": 55.0,
+      "tecnologia": 39.1
+    }
+  },
+  {
+    "partyId": "etnocacerismo",
+    "vector": {
+      "estrutura": 30.4,
+      "representacao": 45.7,
+      "poder": 77.8,
+      "imigracao": 79.6,
+      "diplomacia": 80.6,
+      "intervencao": 37.9,
+      "economia": 77.7,
+      "controle": 83.0,
+      "comercio": 86.2,
+      "religiao": 61.1,
+      "moral": 17.5,
+      "tecnologia": 43.6
+    }
+  },
+  {
+    "partyId": "movimento-larouche",
+    "vector": {
+      "estrutura": 25.6,
+      "representacao": 66.9,
+      "poder": 54.1,
+      "imigracao": 46.8,
+      "diplomacia": 32.0,
+      "intervencao": 64.4,
+      "economia": 63.6,
+      "controle": 81.3,
+      "comercio": 77.0,
+      "religiao": 58.7,
+      "moral": 27.7,
+      "tecnologia": 77.4
+    }
   }
 ]
