@@ -86,13 +86,15 @@ interface SharePhoneStageProps {
   title: string;
   colors: ShareStageColors;
   src: string | null;
+  /** Imagem da tela do celular, quando é diferente do cartão à frente. */
+  phoneSrc?: string | null;
   isSharing: boolean;
   onShare: () => void;
   sectionRef?: Ref<HTMLElement>;
 }
 
 /** Palco com o título, um iPhone 3D e o cartão inteiro à frente, sobre um degradê claro do espectro. */
-export function SharePhoneStage({ id, title, colors, src, isSharing, onShare, sectionRef }: SharePhoneStageProps) {
+export function SharePhoneStage({ id, title, colors, src, phoneSrc = src, isSharing, onShare, sectionRef }: SharePhoneStageProps) {
   return (
     <section
       className="e-share-preview e-share-stage"
@@ -114,8 +116,8 @@ export function SharePhoneStage({ id, title, colors, src, isSharing, onShare, se
             <i className="e-phone-btn is-vol-down" aria-hidden="true" />
             <i className="e-phone-btn is-power" aria-hidden="true" />
             <span className="e-phone-screen">
-              {src ? (
-                <img src={src} alt="" width={1080} height={1920} draggable={false} />
+              {phoneSrc ? (
+                <img src={phoneSrc} alt="" width={1080} height={1920} draggable={false} />
               ) : (
                 <span className="e-share-skeleton" role="status" aria-label={t.sharePreviewLoading} />
               )}

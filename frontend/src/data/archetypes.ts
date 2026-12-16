@@ -989,6 +989,210 @@ export const ARCHETYPES: Archetype[] = [
       social: ["संयम", "सहिष्णुता", "सह-अस्तित्व"],
       economic: ["मिश्रित अर्थव्यवस्था", "वित्तीय ज़िम्मेदारी", "व्यावहारिकता"]
     }
+  },
+  {
+    id: 'tribuno-da-igualdade',
+    color: '#8E1A55',
+    centroid: [40.0, 78.0, 42.0, 25.0, 38.0, 50.0, 75.0, 63.0, 40.0, 82.0, 77.0, 72.0],
+    pt: {
+      name: "Tribuno da Igualdade",
+      description: "Você acredita que a democracia só se completa quando todos têm condições de participar. Reformas podem mudar vidas sem precisar romper as regras.",
+      political: ["Democracia", "Reformas", "Liberdades civis"],
+      social: ["Igualdade", "Laicidade", "Diversidade"],
+      economic: ["Serviços públicos", "Redistribuição", "Inovação"]
+    },
+    en: {
+      name: "Tribune of Equality",
+      description: "You believe democracy is only complete when everyone has the means to take part. Reforms can change lives without breaking the rules.",
+      political: ["Democracy", "Reform", "Civil liberties"],
+      social: ["Equality", "Secularism", "Diversity"],
+      economic: ["Public services", "Redistribution", "Innovation"]
+    },
+    es: {
+      name: "Tribuno de la Igualdad",
+      description: "Crees que la democracia solo está completa cuando todos tienen medios para participar. Las reformas pueden cambiar vidas sin romper las reglas.",
+      political: ["Democracia", "Reformas", "Libertades civiles"],
+      social: ["Igualdad", "Laicidad", "Diversidad"],
+      economic: ["Servicios públicos", "Redistribución", "Innovación"]
+    },
+    de: {
+      name: "Tribun der Gleichheit",
+      description: "Du glaubst, dass Demokratie erst vollständig ist, wenn alle die Mittel zur Teilhabe haben. Reformen können Leben verändern, ohne die Regeln zu brechen.",
+      political: ["Demokratie", "Reformen", "Bürgerrechte"],
+      social: ["Gleichheit", "Laizität", "Vielfalt"],
+      economic: ["Öffentliche Dienste", "Umverteilung", "Innovation"]
+    },
+    fr: {
+      name: "Tribun de l’Égalité",
+      description: "Tu crois que la démocratie n’est complète que lorsque chacun a les moyens d’y participer. Les réformes peuvent changer des vies sans briser les règles.",
+      political: ["Démocratie", "Réformes", "Libertés civiles"],
+      social: ["Égalité", "Laïcité", "Diversité"],
+      economic: ["Services publics", "Redistribution", "Innovation"]
+    },
+    it: {
+      name: "Tribuno dell’Uguaglianza",
+      description: "Credi che la democrazia sia completa solo quando tutti hanno i mezzi per partecipare. Le riforme possono cambiare la vita senza rompere le regole.",
+      political: ["Democrazia", "Riforme", "Libertà civili"],
+      social: ["Uguaglianza", "Laicità", "Diversità"],
+      economic: ["Servizi pubblici", "Redistribuzione", "Innovazione"]
+    },
+    ru: {
+      name: "Трибун равенства",
+      description: "Вы верите, что демократия полна лишь тогда, когда у каждого есть возможность участвовать. Реформы способны менять жизнь, не ломая правил.",
+      political: ["Демократия", "Реформы", "Гражданские свободы"],
+      social: ["Равенство", "Светскость", "Разнообразие"],
+      economic: ["Общественные услуги", "Перераспределение", "Инновации"]
+    },
+    zh: {
+      name: "平等护民官",
+      description: "你相信只有当人人都有条件参与时，民主才算完整。改革无需打破规则，也能改变人生。",
+      political: ["民主", "改革", "公民自由"],
+      social: ["平等", "政教分离", "多元"],
+      economic: ["公共服务", "再分配", "创新"]
+    },
+    hi: {
+      name: "समानता के प्रवक्ता",
+      description: "आप मानते हैं कि लोकतंत्र तभी पूरा होता है जब हर किसी के पास भागीदारी के साधन हों। सुधार नियम तोड़े बिना भी जीवन बदल सकते हैं।",
+      political: ["लोकतंत्र", "सुधार", "नागरिक स्वतंत्रता"],
+      social: ["समानता", "धर्मनिरपेक्षता", "विविधता"],
+      economic: ["सार्वजनिक सेवाएँ", "पुनर्वितरण", "नवाचार"]
+    }
+  },
+  {
+    id: 'sentinela-da-fe',
+    color: '#4E2E16',
+    centroid: [61.7, 28.0, 66.1, 75.9, 68.1, 39.5, 58.7, 64.8, 79.9, 12.4, 13.3, 21.7],
+    pt: {
+      name: "Sentinela da Fé",
+      description: "Você acredita que um povo sem fé e sem raízes se perde. O que é sagrado vem antes do lucro e da novidade.",
+      political: ["Autoridade", "Soberania", "Identidade"],
+      social: ["Religião", "Família", "Tradição"],
+      economic: ["Proteção local", "Vida no campo", "Limites ao mercado"]
+    },
+    en: {
+      name: "Sentinel of Faith",
+      description: "You believe a people without faith and roots loses its way. What is sacred comes before profit and novelty.",
+      political: ["Authority", "Sovereignty", "Identity"],
+      social: ["Religion", "Family", "Tradition"],
+      economic: ["Local protection", "Rural life", "Limits on markets"]
+    },
+    es: {
+      name: "Centinela de la Fe",
+      description: "Crees que un pueblo sin fe ni raíces se pierde. Lo sagrado está antes que el lucro y la novedad.",
+      political: ["Autoridad", "Soberanía", "Identidad"],
+      social: ["Religión", "Familia", "Tradición"],
+      economic: ["Protección local", "Vida rural", "Límites al mercado"]
+    },
+    de: {
+      name: "Wächter des Glaubens",
+      description: "Du glaubst, dass ein Volk ohne Glauben und Wurzeln sich verliert. Das Heilige steht über Profit und Neuem.",
+      political: ["Autorität", "Souveränität", "Identität"],
+      social: ["Religion", "Familie", "Tradition"],
+      economic: ["Schutz des Lokalen", "Landleben", "Grenzen für den Markt"]
+    },
+    fr: {
+      name: "Sentinelle de la Foi",
+      description: "Tu crois qu’un peuple sans foi ni racines se perd. Le sacré passe avant le profit et la nouveauté.",
+      political: ["Autorité", "Souveraineté", "Identité"],
+      social: ["Religion", "Famille", "Tradition"],
+      economic: ["Protection locale", "Vie rurale", "Limites au marché"]
+    },
+    it: {
+      name: "Sentinella della Fede",
+      description: "Credi che un popolo senza fede e senza radici si perda. Ciò che è sacro viene prima del profitto e della novità.",
+      political: ["Autorità", "Sovranità", "Identità"],
+      social: ["Religione", "Famiglia", "Tradizione"],
+      economic: ["Tutela del locale", "Vita rurale", "Limiti al mercato"]
+    },
+    ru: {
+      name: "Страж веры",
+      description: "Вы верите, что народ без веры и корней теряет путь. Священное важнее прибыли и новизны.",
+      political: ["Авторитет", "Суверенитет", "Идентичность"],
+      social: ["Религия", "Семья", "Традиция"],
+      economic: ["Защита местного", "Сельская жизнь", "Пределы рынка"]
+    },
+    zh: {
+      name: "信仰守望者",
+      description: "你相信没有信仰和根基的民族会迷失方向。神圣之物高于利润和新潮。",
+      political: ["权威", "主权", "认同"],
+      social: ["宗教", "家庭", "传统"],
+      economic: ["保护本土", "乡村生活", "限制市场"]
+    },
+    hi: {
+      name: "आस्था के प्रहरी",
+      description: "आप मानते हैं कि आस्था और जड़ों के बिना लोग भटक जाते हैं। पवित्र का स्थान मुनाफ़े और नएपन से पहले है।",
+      political: ["अधिकार", "संप्रभुता", "पहचान"],
+      social: ["धर्म", "परिवार", "परंपरा"],
+      economic: ["स्थानीय संरक्षण", "ग्रामीण जीवन", "बाज़ार पर सीमाएँ"]
+    }
+  },
+  {
+    id: 'marechal-do-povo',
+    color: '#8F3308',
+    centroid: [16.0, 33.2, 76.9, 39.8, 41.5, 58.6, 84.8, 87.5, 77.6, 80.6, 61.8, 49.4],
+    pt: {
+      name: "Marechal do Povo",
+      description: "Você acredita que um povo só se liberta com um comando firme e um projeto comum. A unidade vem primeiro, e o resto depois.",
+      political: ["Liderança forte", "Soberania", "Mobilização"],
+      social: ["Coletivo", "Disciplina", "Laicidade"],
+      economic: ["Estatização", "Planejamento", "Autossuficiência"]
+    },
+    en: {
+      name: "Marshal of the People",
+      description: "You believe a people only frees itself with firm command and a shared project. Unity comes first, everything else after.",
+      political: ["Strong leadership", "Sovereignty", "Mobilization"],
+      social: ["Collective", "Discipline", "Secularism"],
+      economic: ["Nationalization", "Planning", "Self-sufficiency"]
+    },
+    es: {
+      name: "Mariscal del Pueblo",
+      description: "Crees que un pueblo solo se libera con un mando firme y un proyecto común. La unidad va primero, y lo demás después.",
+      political: ["Liderazgo fuerte", "Soberanía", "Movilización"],
+      social: ["Colectivo", "Disciplina", "Laicidad"],
+      economic: ["Estatización", "Planificación", "Autosuficiencia"]
+    },
+    de: {
+      name: "Marschall des Volkes",
+      description: "Du glaubst, dass ein Volk sich nur mit fester Führung und einem gemeinsamen Projekt befreit. Zuerst kommt die Einheit, dann alles andere.",
+      political: ["Starke Führung", "Souveränität", "Mobilisierung"],
+      social: ["Kollektiv", "Disziplin", "Laizität"],
+      economic: ["Verstaatlichung", "Planung", "Selbstversorgung"]
+    },
+    fr: {
+      name: "Maréchal du Peuple",
+      description: "Tu crois qu’un peuple ne se libère qu’avec un commandement ferme et un projet commun. L’unité d’abord, le reste ensuite.",
+      political: ["Direction forte", "Souveraineté", "Mobilisation"],
+      social: ["Collectif", "Discipline", "Laïcité"],
+      economic: ["Nationalisation", "Planification", "Autosuffisance"]
+    },
+    it: {
+      name: "Maresciallo del Popolo",
+      description: "Credi che un popolo si liberi solo con un comando saldo e un progetto comune. Prima viene l’unità, poi tutto il resto.",
+      political: ["Guida forte", "Sovranità", "Mobilitazione"],
+      social: ["Collettivo", "Disciplina", "Laicità"],
+      economic: ["Statalizzazione", "Pianificazione", "Autosufficienza"]
+    },
+    ru: {
+      name: "Маршал народа",
+      description: "Вы верите, что народ освобождается лишь под твёрдым руководством и с общим проектом. Сначала единство, потом всё остальное.",
+      political: ["Сильное руководство", "Суверенитет", "Мобилизация"],
+      social: ["Коллектив", "Дисциплина", "Светскость"],
+      economic: ["Национализация", "Планирование", "Самообеспечение"]
+    },
+    zh: {
+      name: "人民元帅",
+      description: "你相信一个民族只有依靠坚定的领导和共同的目标才能获得解放。团结第一，其余次之。",
+      political: ["强力领导", "主权", "动员"],
+      social: ["集体", "纪律", "政教分离"],
+      economic: ["国有化", "计划经济", "自给自足"]
+    },
+    hi: {
+      name: "जनता के सेनानायक",
+      description: "आप मानते हैं कि मज़बूत नेतृत्व और साझा लक्ष्य से ही कोई जनता मुक्त होती है। पहले एकता, बाकी सब बाद में।",
+      political: ["मज़बूत नेतृत्व", "संप्रभुता", "लामबंदी"],
+      social: ["सामूहिकता", "अनुशासन", "धर्मनिरपेक्षता"],
+      economic: ["राष्ट्रीयकरण", "योजना", "आत्मनिर्भरता"]
+    }
   }
 ];
 

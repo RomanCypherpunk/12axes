@@ -9,8 +9,8 @@ const results = (values: readonly number[]) =>
   new Map(ORDER.map((axisId, i) => [axisId, { axisId, leftPercent: values[i] } as AxisResult]));
 
 describe('findArchetypes', () => {
-  it('has 14 archetypes, each with art and every language', () => {
-    expect(ARCHETYPES).toHaveLength(14);
+  it('has 17 archetypes, each with art and every language', () => {
+    expect(ARCHETYPES).toHaveLength(17);
     for (const a of ARCHETYPES) {
       expect(existsSync(`public/archetypes/${a.id}.jpg`), a.id).toBe(true);
       expect(a.centroid).toHaveLength(12);
