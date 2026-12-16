@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-16T18:02:48Z",
+  "lastUpdated": "2026-12-16T18:12:06Z",
   "personality": {
-    "totalProfiles": 900,
+    "totalProfiles": 901,
     "pending": [],
     "done": [
       "lenin",
@@ -904,7 +904,8 @@
       "joshua-wong",
       "jimmy-lai",
       "shintaro-ishihara",
-      "huey-long"
+      "huey-long",
+      "thomas-sowell"
     ],
     "lastUpdated": "2026-11-06T13:54:09Z",
     "audited": 509,
@@ -1579,7 +1580,7 @@
   },
   "totalProfiles": 1207,
   "party": {
-    "totalProfiles": 287,
+    "totalProfiles": 289,
     "pending": [],
     "done": [
       "nsdap",
@@ -1868,7 +1869,9 @@
       "dab",
       "partido-verde-ecologista-do-mexico",
       "etnocacerismo",
-      "movimento-larouche"
+      "movimento-larouche",
+      "panteras-negras",
+      "fatah"
     ]
   }
 }

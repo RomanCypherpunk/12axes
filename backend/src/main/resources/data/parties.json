@@ -5199,5 +5199,39 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "panteras-negras",
+    "name": "Partido dos Panteras Negras",
+    "category": "Partido",
+    "description": "Organização negra revolucionária fundada em 1966 por Huey Newton e Bobby Seale. Uniu autodefesa armada contra a violência policial, marxismo, anti-imperialismo e programas comunitários como café da manhã e clínicas gratuitas.",
+    "logoPath": "/parties/logos/panteras-negras.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Panther_Party_(emblem).png",
+    "logoNote": "Emblema do partido, em formato quadrado 1:1.",
+    "countryId": "estados-unidos",
+    "historical": true,
+    "period": "1966–1982",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "fatah",
+    "name": "Fatah",
+    "category": "Partido",
+    "description": "Movimento nacionalista palestino fundado por Yasser Arafat no fim dos anos 1950. Principal força da OLP, passou da luta armada às negociações com Israel e à solução de dois Estados, e governa a Autoridade Palestina na Cisjordânia.",
+    "logoPath": "/parties/logos/fatah.png",
+    "logoSourceName": "Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Fatah_logo.png",
+    "logoNote": "Emblema oficial do movimento, via Wikipédia em inglês (uso justo), em formato quadrado 1:1.",
+    "countryId": "palestina",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   }
 ]
