@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-17T13:06:40Z",
+  "lastUpdated": "2026-12-17T13:24:49Z",
   "personality": {
     "totalProfiles": 902,
     "pending": [],
@@ -1208,7 +1208,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 386,
+    "totalProfiles": 388,
     "pending": [],
     "done": [
       "brasil",
@@ -1596,7 +1596,9 @@
       "eua-de-obama",
       "eua-de-clinton",
       "reino-unido-de-tony-blair",
-      "china-de-deng-xiaoping"
+      "china-de-deng-xiaoping",
+      "suica-republica-liberal",
+      "argentina-republica-liberal"
     ]
   },
   "totalProfiles": 1207,

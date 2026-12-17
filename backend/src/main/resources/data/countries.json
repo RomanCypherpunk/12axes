@@ -6071,5 +6071,35 @@
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
     "flagNote": "Bandeira da República Popular da China, a mesma no período.",
     "religions": []
+  },
+  {
+    "id": "suica-republica-liberal",
+    "name": "Suíça da República Liberal",
+    "category": "República federal liberal-radical",
+    "description": "Primeiras décadas do Estado federal criado em 1848 sob os radicais: república parlamentar e cantonal, mercado interno unificado, livre comércio, neutralidade armada, exército de milícia e conflito com o catolicismo ultramontano.",
+    "flagPath": "/countries/flags/suica.gif",
+    "historical": true,
+    "period": "1848–1874",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg",
+    "flagNote": "A Suíça já usava a cruz branca sobre vermelho no período.",
+    "religions": []
+  },
+  {
+    "id": "argentina-republica-liberal",
+    "name": "Argentina da República Liberal",
+    "category": "República liberal-oligárquica agroexportadora",
+    "description": "República da Constituição de 1853 até o golpe de 1930: elites liberais, federalismo com intervenções do centro, economia agroexportadora aberta ao capital estrangeiro, imigração europeia em massa, ensino laico e sufrágio ampliado em 1912.",
+    "flagPath": "/countries/flags/argentina.png",
+    "historical": true,
+    "period": "1853–1930",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+    "flagNote": "A Argentina já usava a bandeira celeste e branca no período.",
+    "religions": []
   }
 ]
