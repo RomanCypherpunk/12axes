@@ -1,5 +1,6 @@
 import { useRef, useState, type FormEvent } from 'react';
 import { t } from '../../i18n';
+import { track } from '../../utils/analytics';
 import type { Axis, AxisResult } from '../../types/quiz';
 import { cleanName, MAX_NAME_LENGTH, parseResultLink, peopleCompareUrl, RESULT_URL_KEYS, type ResultLinkProblem } from '../../utils/peopleCompare';
 import type { Religion } from '../../utils/religion';
@@ -70,6 +71,7 @@ export function ComparePersonSection({ axes, results, religion }: ComparePersonS
       return false;
     }
     setError(null);
+    track('button_click_compare', { type: 'person' });
     const you = axes.map((axis) => results.get(axis.id)?.leftPercent ?? 50);
     const url = peopleCompareUrl({
       names: [t.peopleYou, cleanName(rawName, t.peopleOther)],

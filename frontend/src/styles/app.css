@@ -12265,7 +12265,7 @@
 }
 @media (max-width: 760px) {
   /* Celular: as quatro alternativas em linhas, nome à esquerda e bandeiras à direita, sem o marcador, para usar a largura toda. */
-  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-grid:has(.archetype-flags) {
+  :is(.app-shell[data-screen="quiz"], .e-edit-sheet) .archetype-card--tiles .answer-grid.answer-grid:has(.archetype-flags) {
     grid-template-columns: 1fr;
     gap: 8px;
   }

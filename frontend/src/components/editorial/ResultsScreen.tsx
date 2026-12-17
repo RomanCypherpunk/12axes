@@ -76,6 +76,21 @@ interface ResultsScreenProps {
   continueQuiz?: ContinueQuizProps | null;
 }
 
+// Um evento do GA4 por botão de compartilhar (nomes definidos para os relatórios).
+const SHARE_EVENTS: Record<ShareKind, string> = {
+  archetype: 'button_click_share_archetype',
+  personalities: 'button_click_share_personalities',
+  countries: 'button_click_share_countries',
+  map: 'button_click_share_map',
+  parties: 'button_click_share_parties',
+  elections: 'button_click_share_elections',
+  spectra: 'button_click_share_espectrum',
+  government: 'button_click_share_government',
+  timeline: 'button_click_share_timeline',
+  living: 'button_click_share_countriesToLive',
+  areas: 'button_click_share_areas'
+};
+
 export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, premiumAnswers, continueQuiz }: ResultsScreenProps) {
   const top = result.topMatch;
   const PAYWALL_ENABLED = useMemo(
@@ -129,6 +144,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     setSharingKind(kind);
     setShareError(null);
     track('share_section', { section: kind });
+    track(SHARE_EVENTS[kind]);
     try {
       const sharedReligion = religion ?? null;
       if (kind === 'countries') await (await import('../../utils/countriesShareCard')).exportCountriesShare(result, sharedReligion);
@@ -317,9 +333,14 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       {SALES_OPEN && !hasPremium ? <LockIcon className="e-btn-lock" /> : <DownloadIcon />}
     </button>
   );
+  // O cartão do resultado: o botão e a prévia do celular chamam o mesmo compartilhamento.
+  const shareResult = () => {
+    track('button_click_share_result');
+    onShare();
+  };
   const actions = (
     <div className="e-actions">
-      <button className="e-btn e-btn-share" type="button" onClick={onShare} disabled={isSharing}>
+      <button className="e-btn e-btn-share" type="button" onClick={shareResult} disabled={isSharing}>
         {isSharing ? t.generatingPng : t.saveOrShare} <ShareImageIcon />
       </button>
       {pdfButton}
@@ -332,7 +353,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       <div className="e-wrap e-res-grid">
         <div className="e-res-main">
           {/* Cartão do resultado e as ações (compartilhar e PDF completo): logo depois da ideologia. */}
-          <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
+          <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={shareResult} />
 
           {actions}
           {error && <p className="inline-error" role="alert">{error}</p>}

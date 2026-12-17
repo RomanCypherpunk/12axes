@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, type Ref } from 'react';
 import { t } from '../../i18n';
+import { track } from '../../utils/analytics';
 import { fetchCompare, fetchCompareCatalog } from '../../services/quizApi';
 import type { Axis, AxisResult, CompareDetail, CompareItem, CompareProfile, PersonalityMatch } from '../../types/quiz';
 import { compareAxes, summaryKinds, type CompareAxisRow } from '../../utils/compareAxes';
@@ -186,6 +187,7 @@ export function CompareSection({ axes, results, religion, userCategory, closest,
 
   const view = async () => {
     if (!selected) return;
+    track('button_click_compare', { type: selected.type });
     const request = ++requestRef.current;
     setLoading(true);
     setError(false);

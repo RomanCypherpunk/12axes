@@ -378,6 +378,7 @@ function MainApp() {
   const [error, setError] = useState<string | null>(null);
   const [archetypeIndex, setArchetypeIndex] = useState(0);
   const [archetypeChoices, setArchetypeChoices] = useState<Record<string, string>>({});
+  const regionStartTrackedRef = useRef(false);
   const quizTheme = useQuizTheme(true);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   // Quiz deixado pela metade em outra visita (ou antes de um erro/recarga).
@@ -609,6 +610,7 @@ function MainApp() {
     clearPendingAdvance();
     resetSharedUrl();
     clearProgress();
+    regionStartTrackedRef.current = false;
     setContinuing(false);
     setSavedProgress(null);
     setSwappedIds(new Set());
@@ -643,6 +645,8 @@ function MainApp() {
     const archetypeCount = buildArchetypeSteps(restored.archetypeQuestions, restoredChoices).length;
     setSelectedVariant(saved.variant);
     setContinuing(saved.continues === true);
+    // Retomar um teste que já passou da pergunta de região não conta outro início.
+    regionStartTrackedRef.current = saved.stage !== 'archetype' || saved.index > 0;
     setSwappedIds(new Set());
     setQuiz(restored);
     setAnswers(saved.answers);
@@ -885,6 +889,11 @@ function MainApp() {
     if (!quiz) {
       return;
     }
+    // A região só é conhecida ao sair da primeira pergunta: o início por região é contado aqui, uma vez por teste.
+    if (archetypeSteps[archetypeIndex]?.id === REGION_STEP_ID && !regionStartTrackedRef.current) {
+      regionStartTrackedRef.current = true;
+      track(`quiz_start_${regionFromChoices(choices) ?? 'global'}`, { variant: quiz.variant ?? selectedVariant });
+    }
     // As perguntas seguintes dependem das escolhas (o nível seguinte de um tema, a vertente cristã), então a
     // sequência é refeita com as novas escolhas. Depois da última entrada, calcula o resultado.
     const nextSteps = buildArchetypeSteps(quiz.archetypeQuestions, choices);
@@ -1110,6 +1119,7 @@ function MainApp() {
       });
       setScreen('results');
       track('quiz_complete', { variant: quiz.variant ?? selectedVariant });
+      track(`quiz_complete_${regionFromChoices(archetype) ?? 'global'}`, { variant: quiz.variant ?? selectedVariant });
     } catch (err) {
       setError(err instanceof Error ? err.message : t.errCalc);
     } finally {
