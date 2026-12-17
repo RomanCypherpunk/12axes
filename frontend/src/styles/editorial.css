@@ -2173,10 +2173,15 @@ html[data-quiz-theme="dark"] .e-near-tile-logo{background:#E4E1D6}
 .e-rhero-score{display:flex;align-items:center;gap:14px;margin:0;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.25)}
 .e-rhero-score strong{font-family:var(--font-display);font-size:54px;font-weight:700;letter-spacing:-.05em;line-height:1}
 .e-rhero-score span{max-width:130px;font-size:12px;line-height:1.4;color:rgba(255,255,255,.85)}
-.e-rhero dl{margin:0}
-.e-rhero dl>div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25)}
-.e-rhero dt{font-size:11.5px;color:rgba(255,255,255,.72)}
-.e-rhero dd{margin:2px 0 0;font-family:var(--font-display);font-size:15px;font-weight:600;line-height:1.3}
+.e-rhero-side ul{margin:0;padding:0;list-style:none}
+.e-rhero-side li{border-bottom:1px solid rgba(255,255,255,.25)}
+.ed .e-rhero-side li a{display:flex;align-items:center;gap:12px;padding:12px 0;color:#fff;text-decoration:none}
+.ed .e-rhero-side li a:hover strong{text-decoration:underline;text-underline-offset:3px}
+.e-rhero-side li a>span{min-width:0}
+.e-rhero-face{flex:none;width:48px;height:48px;object-fit:cover;object-position:50% 20%;border-radius:12px}
+.e-rhero-flag{flex:none;width:48px;height:32px;object-fit:cover;border-radius:6px}
+.e-rhero-side li em{display:block;font-style:normal;font-size:11.5px;color:rgba(255,255,255,.72)}
+.e-rhero-side li strong{display:block;margin-top:2px;font-family:var(--font-display);font-size:15px;font-weight:600;line-height:1.3}
 @media (max-width:860px){
   .e-rhero{padding:32px 0;margin-bottom:24px}
   .e-rhero .e-wrap{grid-template-columns:minmax(0,1fr);gap:28px}
