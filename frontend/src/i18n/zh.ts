@@ -791,6 +791,7 @@ export const zh: Strings = {
   shareCountryCurrent: '当代',
   shareCountryHistorical: '历史',
   shareCountryRegion: '地区',
+  shareElectionsParty: '政党',
   shareFooterCta: '测出你的画像',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

@@ -937,6 +937,7 @@ export const es: DeepPartial<Strings> = {
   shareCountryCurrent: 'Actual',
   shareCountryHistorical: 'Histórico',
   shareCountryRegion: 'Región',
+  shareElectionsParty: 'Partido',
   shareFooterCta: 'DESCUBRE TU PERFIL',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

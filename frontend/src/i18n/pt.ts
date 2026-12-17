@@ -938,6 +938,7 @@ export const pt: Strings = {
   shareCountryCurrent: 'Atual',
   shareCountryHistorical: 'Histórico',
   shareCountryRegion: 'Região',
+  shareElectionsParty: 'Partido',
   shareFooterCta: 'DESCUBRA SEU PERFIL',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

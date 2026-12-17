@@ -795,7 +795,7 @@ const COMPASS_SIDE = 392;
 const COMPASS_MARKER = 42;
 
 /** A bússola política: o mesmo degradê da página (compassBlendCells), a grade, os eixos e o "X" de onde a pessoa está. */
-function buildShareCompass(position: CompassPosition, color: { base: string; bg: string }): HTMLElement {
+export function buildShareCompass(position: CompassPosition, color: { base: string; bg: string }, side: number = COMPASS_SIDE): HTMLElement {
   const box = shareBox({ flex: '1 1 0', minWidth: '0', padding: '22px 22px 18px' });
   box.append(shareBoxTitle(t.compassTitle, color.bg));
 
@@ -803,8 +803,8 @@ function buildShareCompass(position: CompassPosition, color: { base: string; bg:
     flex: '1 1 auto',
     minHeight: '0',
     display: 'grid',
-    gridTemplateColumns: `22px ${COMPASS_SIDE}px 22px`,
-    gridTemplateRows: `auto ${COMPASS_SIDE}px auto`,
+    gridTemplateColumns: `22px ${side}px 22px`,
+    gridTemplateRows: `auto ${side}px auto`,
     gap: '10px 8px',
     alignContent: 'center',
     justifyContent: 'center',
@@ -832,11 +832,11 @@ function buildShareCompass(position: CompassPosition, color: { base: string; bg:
     return node;
   };
 
-  const grid = el('div', { gridColumn: '2', gridRow: '2', position: 'relative', width: `${COMPASS_SIDE}px`, height: `${COMPASS_SIDE}px` });
+  const grid = el('div', { gridColumn: '2', gridRow: '2', position: 'relative', width: `${side}px`, height: `${side}px` });
   const blend = svgEl('svg', {
     viewBox: `0 0 ${COMPASS_CELLS} ${COMPASS_CELLS}`,
-    width: COMPASS_SIDE,
-    height: COMPASS_SIDE,
+    width: side,
+    height: side,
     preserveAspectRatio: 'none',
     'shape-rendering': 'crispEdges'
   });
@@ -846,8 +846,8 @@ function buildShareCompass(position: CompassPosition, color: { base: string; bg:
   // As duas linhas do "+": a cor do espectro do cartão, 50% mais escura.
   const axisInk = mixHex(color.base, '#000000', 0.5);
   const mark = (style: Style) => el('i', { position: 'absolute', display: 'block', ...style });
-  const lines = svgEl('svg', { viewBox: `0 0 ${COMPASS_SIDE} ${COMPASS_SIDE}`, width: COMPASS_SIDE, height: COMPASS_SIDE });
-  lines.append(svgEl('path', { d: compassGridPath(COMPASS_SIDE), stroke: gridLine, 'stroke-width': 1, fill: 'none' }));
+  const lines = svgEl('svg', { viewBox: `0 0 ${side} ${side}`, width: side, height: side });
+  lines.append(svgEl('path', { d: compassGridPath(side), stroke: gridLine, 'stroke-width': 1, fill: 'none' }));
   Object.assign(lines.style, { position: 'absolute', inset: '0' });
   grid.append(
     blend,

@@ -949,6 +949,7 @@ export const en: Strings = {
   shareCountryCurrent: 'Current',
   shareCountryHistorical: 'Historical',
   shareCountryRegion: 'Region',
+  shareElectionsParty: 'Party',
   shareFooterCta: 'DISCOVER YOUR PROFILE',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

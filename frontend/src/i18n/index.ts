@@ -678,6 +678,7 @@ export interface Strings {
   shareCountryCurrent: string;
   shareCountryHistorical: string;
   shareCountryRegion: string;
+  shareElectionsParty: string;
   shareFooterCta: string;
   shareFooterUrl: string;
   supportTitle: string;

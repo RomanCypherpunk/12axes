@@ -936,6 +936,7 @@ export const hi: Strings = {
   shareCountryCurrent: 'वर्तमान',
   shareCountryHistorical: 'ऐतिहासिक',
   shareCountryRegion: 'क्षेत्र',
+  shareElectionsParty: 'दल',
   shareFooterCta: 'अपनी प्रोफ़ाइल जानें',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

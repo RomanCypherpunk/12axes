@@ -960,6 +960,7 @@ export const ru: Strings = {
   shareCountryCurrent: 'Современная',
   shareCountryHistorical: 'Историческая',
   shareCountryRegion: 'Регион',
+  shareElectionsParty: 'Партия',
   shareFooterCta: 'УЗНАЙТЕ СВОЙ ПРОФИЛЬ',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',
