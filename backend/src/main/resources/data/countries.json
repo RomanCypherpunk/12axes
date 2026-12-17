@@ -6489,5 +6489,41 @@
     "flagNote": "A Argentina já usava a bandeira celeste e branca no período.",
     "religions": [],
     "regions": ["latam"]
+  },
+  {
+    "id": "mexico-de-porfirio-diaz",
+    "name": "México de Porfirio Díaz",
+    "category": "Autocracia modernizadora liberal",
+    "description": "O Porfiriato manteve Díaz no poder com eleições controladas, repressão e caciques leais, sob o lema \"ordem e progresso\": positivismo, ferrovias, capital estrangeiro e concentração de terras.",
+    "flagPath": "/countries/flags/mexico-de-porfirio-diaz.png",
+    "historical": true,
+    "period": "1876–1911",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico_(1893%E2%80%931916).svg",
+    "flagNote": "Bandeira mexicana com o escudo de 1893–1916.",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "confederacao-germanica",
+    "name": "Confederação Germânica",
+    "category": "Confederação monárquica restauradora",
+    "description": "Liga de Estados soberanos criada em Viena, presidida pela Áustria e disputada com a Prússia. A Dieta de Frankfurt reprimiu liberais e nacionalistas sob a ordem monárquica de Metternich.",
+    "flagPath": "/countries/flags/confederacao-germanica.png",
+    "historical": true,
+    "period": "1815–1866",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_German_Confederation_(war).svg",
+    "flagNote": "Bandeira de guerra da Confederação (1848): tricolor preto, vermelho e dourado com a águia bicéfala.",
+    "religions": ["catholic", "protestant"],
+    "regions": [
+      "europe"
+    ]
   }
 ]

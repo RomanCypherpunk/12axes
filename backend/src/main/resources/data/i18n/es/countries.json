@@ -2326,5 +2326,17 @@
     "name": "Argentina liberal",
     "description": "República desde la Constitución de 1853 hasta el golpe de 1930: élites liberales, federalismo con intervenciones del centro, economía agroexportadora abierta al capital extranjero, inmigración europea masiva, enseñanza laica y voto ampliado en 1912.",
     "category": "República liberal-oligárquica agroexportadora"
+  },
+  {
+    "id": "mexico-de-porfirio-diaz",
+    "name": "México de Porfirio Díaz",
+    "description": "El Porfiriato mantuvo a Díaz en el poder con elecciones controladas, represión y caciques leales, bajo el lema «orden y progreso»: positivismo, ferrocarriles, capital extranjero y concentración de tierras.",
+    "category": "Autocracia liberal modernizadora"
+  },
+  {
+    "id": "confederacao-germanica",
+    "name": "Confederación Germánica",
+    "description": "Liga de Estados soberanos creada en Viena, presidida por Austria y disputada por Prusia. Su Dieta de Fráncfort reprimió a liberales y nacionalistas bajo el orden monárquico de Metternich.",
+    "category": "Confederación monárquica restauracionista"
   }
 ]
