@@ -957,6 +957,8 @@ export const ru: Strings = {
   shareYourAxes: 'ВАШИ 12 ОСЕЙ',
   shareOtherPersonalities: 'ДРУГИЕ ЛИЧНОСТИ',
   shareNearbyCountries: 'БЛИЖАЙШИЕ СТРАНЫ',
+  shareCountryCurrent: 'Современная',
+  shareCountryHistorical: 'Историческая',
   shareFooterCta: 'УЗНАЙТЕ СВОЙ ПРОФИЛЬ',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

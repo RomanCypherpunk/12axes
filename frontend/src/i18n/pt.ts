@@ -935,6 +935,8 @@ export const pt: Strings = {
   shareYourAxes: 'SEUS 12 EIXOS',
   shareOtherPersonalities: 'OUTRAS PERSONALIDADES',
   shareNearbyCountries: 'PAÍSES PRÓXIMOS',
+  shareCountryCurrent: 'Atual',
+  shareCountryHistorical: 'Histórico',
   shareFooterCta: 'DESCUBRA SEU PERFIL',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

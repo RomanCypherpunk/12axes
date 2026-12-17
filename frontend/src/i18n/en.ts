@@ -946,6 +946,8 @@ export const en: Strings = {
   shareYourAxes: 'YOUR 12 AXES',
   shareOtherPersonalities: 'OTHER PERSONALITIES',
   shareNearbyCountries: 'NEARBY COUNTRIES',
+  shareCountryCurrent: 'Current',
+  shareCountryHistorical: 'Historical',
   shareFooterCta: 'DISCOVER YOUR PROFILE',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

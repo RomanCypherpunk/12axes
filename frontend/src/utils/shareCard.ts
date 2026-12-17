@@ -977,7 +977,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
 
 type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
-  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'tint' | 'qr';
+  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'panel' | 'flagunder' | 'tint' | 'qr';
 
 interface ShareImageSlot {
   kind: ShareImageKind;
@@ -996,7 +996,7 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
   const slots = collectImageSlots(target);
   // Carrega as imagens em paralelo com o render do DOM.
   const imagesPromise = Promise.all(
-    slots.map((slot) => (slot.kind === 'tint' || slot.kind === 'qr' || slot.kind === 'mosaic' ? Promise.resolve(null) : loadImage(slot.src).catch(() => null)))
+    slots.map((slot) => (slot.kind === 'tint' || slot.kind === 'qr' || slot.kind === 'mosaic' || slot.kind === 'panel' ? Promise.resolve(null) : loadImage(slot.src).catch(() => null)))
   );
   // O mosaico da época mais compatível tem 4 imagens: o `src` dele é uma lista JSON de { src, fit }.
   const mosaicsPromise = Promise.all(slots.map((slot) => (slot.kind === 'mosaic' ? loadMosaic(slot.src) : Promise.resolve(null))));
@@ -1034,6 +1034,19 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       const picture = images[index];
       if (picture) drawCover(ctx, picture, slot.rect, 0.15);
       ctx.restore();
+    } else if (slot.kind === 'panel') {
+      // A caixa e a bandeira ficam embaixo do DOM, para a etiqueta sobre a bandeira ser texto do cartão.
+      ctx.save();
+      roundedRectPath(ctx, slot.rect, 36);
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.22)';
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = rgba(SHARE_COLORS.papel, 0.14);
+      ctx.stroke();
+      ctx.restore();
+    } else if (slot.kind === 'flagunder') {
+      const picture = images[index];
+      if (picture) drawFlagCover(ctx, picture, slot.rect);
     } else if (slot.kind === 'tint') {
       // Fica embaixo do DOM: o texto do cartão é desenhado por cima do degradê.
       drawTintCard(ctx, slot.rect, slot.tint ?? base);
@@ -1053,7 +1066,7 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       return;
     }
     const image = images[index];
-    if (!image || slot.kind === 'portrait' || slot.kind === 'phototop' || slot.kind === 'tint') {
+    if (!image || slot.kind === 'portrait' || slot.kind === 'phototop' || slot.kind === 'panel' || slot.kind === 'flagunder' || slot.kind === 'tint') {
       return;
     }
     ctx.save();
@@ -1138,7 +1151,7 @@ function collectImageSlots(root: HTMLElement): ShareImageSlot[] {
       const kind = frame.dataset.shareImage as ShareImageKind;
       const src = frame.dataset.shareSrc ?? '';
       const rect = frame.getBoundingClientRect();
-      if ((!src && kind !== 'tint') || rect.width <= 0 || rect.height <= 0) {
+      if ((!src && kind !== 'tint' && kind !== 'panel') || rect.width <= 0 || rect.height <= 0) {
         return null;
       }
       return {

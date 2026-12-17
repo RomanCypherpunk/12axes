@@ -675,6 +675,8 @@ export interface Strings {
   shareYourAxes: string;
   shareOtherPersonalities: string;
   shareNearbyCountries: string;
+  shareCountryCurrent: string;
+  shareCountryHistorical: string;
   shareFooterCta: string;
   shareFooterUrl: string;
   supportTitle: string;

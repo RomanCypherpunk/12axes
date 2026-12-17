@@ -933,6 +933,8 @@ export const hi: Strings = {
   shareYourAxes: 'आपके 12 अक्ष',
   shareOtherPersonalities: 'अन्य व्यक्तित्व',
   shareNearbyCountries: 'क़रीबी देश',
+  shareCountryCurrent: 'वर्तमान',
+  shareCountryHistorical: 'ऐतिहासिक',
   shareFooterCta: 'अपनी प्रोफ़ाइल जानें',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

@@ -788,6 +788,8 @@ export const zh: Strings = {
   shareYourAxes: '你的12条轴',
   shareOtherPersonalities: '其他人物',
   shareNearbyCountries: '相近国家',
+  shareCountryCurrent: '当代',
+  shareCountryHistorical: '历史',
   shareFooterCta: '测出你的画像',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

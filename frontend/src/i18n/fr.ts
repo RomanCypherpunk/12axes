@@ -946,6 +946,8 @@ export const fr: DeepPartial<Strings> = {
   shareYourAxes: 'VOS 12 AXES',
   shareOtherPersonalities: 'AUTRES PERSONNALITÉS',
   shareNearbyCountries: 'PAYS PROCHES',
+  shareCountryCurrent: 'Actuel',
+  shareCountryHistorical: 'Historique',
   shareFooterCta: 'DÉCOUVREZ VOTRE PROFIL',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',
