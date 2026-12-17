@@ -268,7 +268,8 @@ public class QuizDataService {
                     country.region(),
                     YearText.localize(country.period(), lang),
                     country.vector(),
-                    country.religions()
+                    country.religions(),
+                    country.regions()
             );
         }).toList();
 

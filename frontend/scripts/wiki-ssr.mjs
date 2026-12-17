@@ -229,8 +229,8 @@ function withFilters(list, kind, L, catalogs, filterText, server) {
     const tags = { religion: religions.length > 0 ? religions : ['none'], ...(archetype ? { archetype: [archetype] } : {}) };
     if (kind === 'party') tags.era = [entry.historical ? 'historical' : 'current'];
     const next = { ...item, poles: polesOf(vector, catalogs), tags };
-    // Países não têm região; ideologias universais têm lista vazia (aparecem em todas).
-    if (kind !== 'country') next.regions = entry.regions ?? [];
+    // Ideologias universais têm lista vazia (aparecem em todas).
+    next.regions = entry.regions ?? [];
     return next;
   });
   // Religião e região ficam em botões ao lado do filtro; o painel guarda só os eixos (e a época dos partidos).

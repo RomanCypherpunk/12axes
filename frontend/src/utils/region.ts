@@ -1,5 +1,5 @@
-// Quiz por região: a primeira tela do quiz pergunta quais personalidades e partidos a pessoa quer ver no resultado.
-// Mesmos ids de ReligionFilter.REGIONS no backend; "global" mostra tudo (não vai para o servidor). Países nunca são filtrados.
+// Quiz por região: a primeira tela do quiz pergunta quais personalidades, partidos e países a pessoa quer ver no resultado.
+// Mesmos ids de ReligionFilter.REGIONS no backend; "global" mostra tudo (não vai para o servidor). No mapa, o filtro vale só na aba Mundo.
 export const REGION_STEP_ID = 'regiao';
 
 // Ordem na tela (duas colunas): Mundo | América do Norte e Europa / América Latina | Ásia.

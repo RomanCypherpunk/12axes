@@ -40,6 +40,9 @@ class RegionFilterTest {
         dataService.getPersonalities(QuizDataService.LANG_PT).forEach(p -> assertThat(p.regions())
                 .as("personality %s precisa de regions", p.id()).isNotEmpty()
                 .allSatisfy(r -> assertThat(r).isIn(ReligionFilter.ALLOWED_REGIONS)).doesNotHaveDuplicates());
+        dataService.getCountries(QuizDataService.LANG_PT).forEach(c -> assertThat(c.regions())
+                .as("country %s precisa de regions", c.id()).isNotEmpty()
+                .allSatisfy(r -> assertThat(r).isIn(ReligionFilter.ALLOWED_REGIONS)).doesNotHaveDuplicates());
         dataService.getParties().forEach(p -> assertThat(p.regions())
                 .as("party %s precisa de regions", p.id()).isNotEmpty()
                 .allSatisfy(r -> assertThat(r).isIn(ReligionFilter.ALLOWED_REGIONS)).doesNotHaveDuplicates());
@@ -72,20 +75,23 @@ class RegionFilterTest {
         dataService.getPersonalities(QuizDataService.LANG_PT).forEach(p -> regions.put("personality:" + p.id(), p.regions()));
         dataService.getIdeologies(QuizDataService.LANG_PT).forEach(i -> regions.put("ideology:" + i.id(), i.regions()));
         dataService.getParties().forEach(p -> regions.put("party:" + p.id(), p.regions()));
-        QuizResult general = fetch(null);
+        dataService.getCountries(QuizDataService.LANG_PT).forEach(c -> regions.put("country:" + c.id(), c.regions()));
         for (String region : ReligionFilter.REGIONS) {
             QuizResult filtered = fetch(region);
             String pref = ReligionFilter.normalize(null, region);
             Stream.of(
                             filtered.personalityMatches().stream().map(m -> "personality:" + m.personalityId()),
                             filtered.matches().stream().map(m -> "ideology:" + m.ideologyId()),
-                            filtered.topPartyMatches().stream().map(m -> "party:" + m.partyId()))
+                            filtered.topPartyMatches().stream().map(m -> "party:" + m.partyId()),
+                            filtered.topCountryMatches().stream().map(m -> "country:" + m.countryId()),
+                            filtered.countryGroups().stream().map(g -> "country:" + g.top().countryId()),
+                            java.util.stream.Stream.of("country:" + filtered.topCountryMatch().countryId(),
+                                    "country:" + filtered.topHistoricalCountryMatch().countryId()))
                     .flatMap(Function.identity())
                     .forEach(id -> assertThat(ReligionFilter.regionAllows(regions.get(id), pref))
                             .as("%s nao deveria aparecer com region=%s", id, region).isTrue());
             assertThat(filtered.personalityMatches()).isNotEmpty();
-            // Paises nunca sao filtrados por regiao.
-            assertThat(filtered.topCountryMatches()).isEqualTo(general.topCountryMatches());
+            assertThat(filtered.topCountryMatches()).isNotEmpty();
         }
     }
 

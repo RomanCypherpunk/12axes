@@ -66,7 +66,7 @@ export const pt: Strings = {
   regionShortNames: { latam: "América Latina", europe: "América do Norte e Europa", asia: "Ásia e Austrália", global: "Mundo todo" },
   religionNoneShort: "Sem religião",
   regionQuestion: "Escolha a região do seu quiz",
-  regionHelp: "Escolha a região para o resultado mostrar só personalidades e partidos dela, como políticos do seu país. A Europa inclui a Rússia e a América do Norte; a Ásia inclui o Oriente Médio e a Oceania. Ideologias de outros lugares (como o peronismo ou o socialismo chinês) também ficam de fora, e os países aparecem sempre todos. Em Mundo todo, você vê todo o catálogo, inclusive a África.",
+  regionHelp: "Escolha a região para o resultado mostrar só personalidades, partidos e países dela, como políticos do seu país. A Europa inclui a Rússia e a América do Norte; a Ásia inclui o Oriente Médio e a Oceania. Ideologias de outros lugares (como o peronismo ou o socialismo chinês) também ficam de fora. Em Mundo todo, você vê todo o catálogo, inclusive a África.",
   regionNames: { latam: "Apenas América Latina", europe: "Apenas América do Norte e Europa", asia: "Apenas Ásia e Oceania", global: "Mundo todo" },
   religionLabel: 'Religião',
   religionQuestion: 'Você segue alguma religião? Usamos isso só para ajustar as recomendações.',

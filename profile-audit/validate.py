@@ -306,9 +306,9 @@ def main():
     vec = compute_vector(data, qmap)
 
     # ---------- [REGIAO] ----------
-    # Espelha RegionFilterTest.java: personalidade e partido precisam de ao menos uma regiao;
-    # ideologia pode ser [] (aparece em todos os modos); pais nao tem regions.
-    if entrada is not None and catalog in ("personality", "party", "ideology"):
+    # Espelha RegionFilterTest.java: personalidade, partido e pais precisam de ao menos uma regiao;
+    # ideologia pode ser [] (aparece em todos os modos).
+    if entrada is not None and catalog in ("personality", "party", "ideology", "country"):
         regions = entrada.get("regions")
         if regions is None:
             errors.append(f"[REGIAO] {pid} sem campo 'regions' (ideologia usa [] se servir a todas as regioes)")

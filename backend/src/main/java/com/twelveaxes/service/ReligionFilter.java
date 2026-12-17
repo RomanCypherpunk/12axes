@@ -96,8 +96,8 @@ public final class ReligionFilter {
 
     /**
      * Regioes do quiz regional. O usuario escolhe uma; "global" (ou nenhuma) nao filtra. Perfis (personalidades e
-     * partidos) marcados so com "global" (Africa) aparecem apenas no modo Global; ideologias sem marcacao aparecem
-     * em todos os modos. Paises nunca sao filtrados por regiao.
+     * partidos e paises) marcados so com "global" (Africa) aparecem apenas no modo Global; ideologias sem marcacao aparecem
+     * em todos os modos.
      */
     public static final List<String> REGIONS = List.of("latam", "europe", "asia");
 
@@ -158,7 +158,7 @@ public final class ReligionFilter {
         return regions.contains(region);
     }
 
-    /** Filtro de religiao e de regiao juntos, para personalidades, partidos e ideologias. */
+    /** Filtro de religiao e de regiao juntos, para personalidades, partidos, ideologias e paises. */
     public static boolean allows(List<String> religions, List<String> regions, String preference) {
         return regionAllows(regions, preference) && allows(religions, preference);
     }

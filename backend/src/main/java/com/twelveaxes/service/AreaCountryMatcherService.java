@@ -62,7 +62,7 @@ public class AreaCountryMatcherService {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         List<Country> countries = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
                 .filter(country -> !country.region())
-                .filter(country -> ReligionFilter.allows(country.religions(), religion))
+                .filter(country -> ReligionFilter.allows(country.religions(), country.regions(), religion))
                 .toList();
         if (countries.isEmpty()) {
             return List.of();

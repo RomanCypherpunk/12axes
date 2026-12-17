@@ -40,6 +40,8 @@ public record Country(
         boolean region,
         String period,
         Map<String, Double> vector,
-        List<String> religions
+        List<String> religions,
+        /* Regioes do quiz regional (latam, europe, asia, global), como nas personalidades. */
+        List<String> regions
 ) {
 }

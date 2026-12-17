@@ -66,7 +66,7 @@ export const en: Strings = {
   regionShortNames: { latam: "Latin America", europe: "North America and Europe", asia: "Asia and Australia", global: "The whole world" },
   religionNoneShort: "No religion",
   regionQuestion: "Choose your quiz region",
-  regionHelp: "Pick the region so the result only shows personalities and parties from it, like politicians from your country. Europe includes Russia and North America; Asia includes the Middle East and Oceania. Ideologies tied to other places (such as Peronism or Chinese socialism) are left out too, and every country is always shown. With The whole world, you see the whole catalog, including Africa.",
+  regionHelp: "Pick the region so the result only shows personalities, parties and countries from it, like politicians from your country. Europe includes Russia and North America; Asia includes the Middle East and Oceania. Ideologies tied to other places (such as Peronism or Chinese socialism) are left out too. With The whole world, you see the whole catalog, including Africa.",
   regionNames: { latam: "Latin America only", europe: "North America and Europe only", asia: "Asia and Oceania only", global: "The whole world" },
   religionLabel: 'Religion',
   religionQuestion: 'Do you follow a religion? We only use this to tailor your recommendations.',

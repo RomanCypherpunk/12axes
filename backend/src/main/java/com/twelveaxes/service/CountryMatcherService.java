@@ -106,7 +106,7 @@ public class CountryMatcherService {
         return current.stream()
                 .map(country -> new CountryScore(country.id(), country.name(), country.category(), country.flagPath(),
                         toCandidate(country, userVector).compatibility(),
-                        religion == null || ReligionFilter.allows(country.religions(), religion),
+                        religion == null || ReligionFilter.allows(country.religions(), country.regions(), religion),
                         country.region(),
                         country.region() ? idByName.get(parentName(country.name())) : null))
                 .sorted(Comparator.comparingDouble(CountryScore::compatibility).reversed())
@@ -141,7 +141,7 @@ public class CountryMatcherService {
         double[] percentiles = profileMatchScorer.percentiles(catalogScores);
         return java.util.stream.IntStream.range(0, candidates.size())
                 .mapToObj(i -> new CountryCandidate(candidates.get(i).country(), candidates.get(i).compatibility(), percentiles[i]))
-                .filter(candidate -> ReligionFilter.allows(candidate.country().religions(), religion))
+                .filter(candidate -> ReligionFilter.allows(candidate.country().religions(), candidate.country().regions(), religion))
                 .sorted(order)
                 .map(this::toMatch)
                 .toList();

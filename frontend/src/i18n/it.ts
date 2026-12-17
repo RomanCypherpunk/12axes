@@ -66,7 +66,7 @@ export const it: DeepPartial<Strings> = {
   regionShortNames: { latam: "America Latina", europe: "Nord America ed Europa", asia: "Asia e Australia", global: "Tutto il mondo" },
   religionNoneShort: "Nessuna religione",
   regionQuestion: "Scegli la regione del tuo quiz",
-  regionHelp: "Scegli la regione perché il risultato mostri solo personalità e partiti di lì, come i politici del tuo paese. L'Europa include la Russia e il Nord America; l'Asia include il Medio Oriente e l'Oceania. Anche le ideologie di altri luoghi (come il peronismo o il socialismo cinese) restano fuori, e i paesi compaiono sempre tutti. Con Tutto il mondo vedi tutto il catalogo, Africa compresa.",
+  regionHelp: "Scegli la regione perché il risultato mostri solo personalità, partiti e paesi di lì, come i politici del tuo paese. L'Europa include la Russia e il Nord America; l'Asia include il Medio Oriente e l'Oceania. Anche le ideologie di altri luoghi (come il peronismo o il socialismo cinese) restano fuori. Con Tutto il mondo vedi tutto il catalogo, Africa compresa.",
   regionNames: { latam: "Solo America Latina", europe: "Solo Nord America ed Europa", asia: "Solo Asia e Oceania", global: "Tutto il mondo" },
   religionLabel: 'Religione',
   religionQuestion: 'Appartieni a una religione? Lo usiamo solo per adattare i tuoi consigli.',

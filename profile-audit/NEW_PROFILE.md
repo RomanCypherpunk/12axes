@@ -265,7 +265,7 @@ exercício do poder é o que define a figura, e `teorico` se a obra escrita é o
 O teste `PersonalityCategoryTest` falha se qualquer perfil ficar sem `category` ou usar um
 valor fora dos 8.
 
-### O campo `regions` (personalidade, partido e ideologia)
+### O campo `regions` (os quatro catálogos)
 
 `regions` alimenta o **quiz por região**: a primeira tela do quiz pergunta de onde a pessoa quer ver personalidades e
 partidos, e o resultado só mostra perfis marcados com a região escolhida. Vive **só no JSON PT**, como `category`.
@@ -279,7 +279,9 @@ Oriente Médio e Oceania) e `global` (África, que só aparece no modo "Mundo to
 - **Ideologia**: `[]` por padrão (aparece em todos os modos). Só marque quando a ideologia é específica de um lugar e
   não faz sentido fora dele (Nacionalismo Varguista = `["latam"]`, Socialismo Chinês = `["asia"]`, Franquismo =
   `["europe"]`). Doutrinas universais (Nazismo, Fascismo, Maoísmo, Sionismo, Liberalismo) ficam `[]`.
-- **País**: nunca tem `regions`; os países aparecem sempre todos.
+- **País** (atual, histórico ou subregião): onde fica o território; os EUA e o Canadá são `europe`, o Egito é `["asia", "global"]`, quem
+  se estende por Europa e Ásia (Turquia, Rússia, Cáucaso, Cazaquistão) leva as duas; impérios levam todas as regiões onde tiveram território ou presença
+  relevante (Império Britânico leva as quatro). **Obrigatório**, nunca `[]`.
 
 Confira também `docs/arquetipos/regioes.md` (contagem por região e espectro): o objetivo é completar os espectros com
 poucas personalidades em cada região. Os testes
