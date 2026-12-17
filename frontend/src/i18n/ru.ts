@@ -959,6 +959,7 @@ export const ru: Strings = {
   shareNearbyCountries: 'БЛИЖАЙШИЕ СТРАНЫ',
   shareCountryCurrent: 'Современная',
   shareCountryHistorical: 'Историческая',
+  shareCountryRegion: 'Регион',
   shareFooterCta: 'УЗНАЙТЕ СВОЙ ПРОФИЛЬ',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

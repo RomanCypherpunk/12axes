@@ -948,6 +948,7 @@ export const fr: DeepPartial<Strings> = {
   shareNearbyCountries: 'PAYS PROCHES',
   shareCountryCurrent: 'Actuel',
   shareCountryHistorical: 'Historique',
+  shareCountryRegion: 'Région',
   shareFooterCta: 'DÉCOUVREZ VOTRE PROFIL',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

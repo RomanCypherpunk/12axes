@@ -677,6 +677,7 @@ export interface Strings {
   shareNearbyCountries: string;
   shareCountryCurrent: string;
   shareCountryHistorical: string;
+  shareCountryRegion: string;
   shareFooterCta: string;
   shareFooterUrl: string;
   supportTitle: string;

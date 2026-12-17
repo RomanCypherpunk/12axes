@@ -937,6 +937,7 @@ export const pt: Strings = {
   shareNearbyCountries: 'PAÍSES PRÓXIMOS',
   shareCountryCurrent: 'Atual',
   shareCountryHistorical: 'Histórico',
+  shareCountryRegion: 'Região',
   shareFooterCta: 'DESCUBRA SEU PERFIL',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

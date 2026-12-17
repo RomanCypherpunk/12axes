@@ -790,6 +790,7 @@ export const zh: Strings = {
   shareNearbyCountries: '相近国家',
   shareCountryCurrent: '当代',
   shareCountryHistorical: '历史',
+  shareCountryRegion: '地区',
   shareFooterCta: '测出你的画像',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',

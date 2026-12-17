@@ -935,6 +935,7 @@ export const hi: Strings = {
   shareNearbyCountries: 'क़रीबी देश',
   shareCountryCurrent: 'वर्तमान',
   shareCountryHistorical: 'ऐतिहासिक',
+  shareCountryRegion: 'क्षेत्र',
   shareFooterCta: 'अपनी प्रोफ़ाइल जानें',
   shareFooterUrl: '12AXES.VERCEL.APP',
   supportTitle: '',
