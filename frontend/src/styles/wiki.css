@@ -265,3 +265,36 @@ html[data-quiz-theme="dark"] a.e-wiki-tinted :is(.e-dim,strong){color:#F4F1E8}
 .e-wiki-people strong{display:block;font-size:14px;font-weight:600;line-height:1.3;margin-top:2px}
 .e-wiki-people a:hover strong{text-decoration:underline;text-underline-offset:3px}
 .e-wiki-people em{display:block;font-style:normal;font-size:12px;line-height:1.4;color:var(--texto-suave);margin-top:1px}
+/* Perfil: a faixa de fora a fora (classes do cabeçalho dos resultados), com a imagem à esquerda e os mais próximos à direita. */
+.e-wiki .e-rhero.e-whero .e-wrap{display:flex;gap:44px;align-items:center}
+.e-whero .e-rhero-main{flex:1 1 0;min-width:0}
+.e-whero .e-rhero-side{flex:0 0 260px}
+.e-whero .e-rhero-eyebrow .e-tag{background:rgba(255,255,255,.16);color:#fff;font-size:11.5px;letter-spacing:.04em;text-transform:none;white-space:normal}
+.ed .e-whero .e-whero-phrase{margin:18px 0 0;font-family:var(--font-display);font-size:clamp(17px,1.7vw,21px);font-weight:600;line-height:1.45;color:#fff;max-width:62ch}
+.ed .e-whero .e-wiki-desc{margin:14px 0 0;font-size:15px;line-height:1.65;color:rgba(255,255,255,.88);max-width:66ch}
+.e-whero-photo{flex:none;width:210px;margin:0}
+.e-whero-img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:20px}
+.e-whero-photo.is-country{width:240px}
+.e-whero-photo.is-country .e-whero-img{aspect-ratio:3/2;border-radius:12px}
+.e-whero-photo.is-party{width:170px}
+.e-whero-photo.is-party .e-whero-img{aspect-ratio:1/1;object-fit:contain;background:#fff;padding:16px}
+.e-whero-photo figcaption{margin-top:8px;font-size:11px;color:rgba(255,255,255,.7)}
+.e-wiki .e-whero-photo figcaption a{color:inherit;text-decoration:none}
+/* Os mais próximos viram linhas separadas por filetes, em branco. */
+/* A bandeira no formato do site (3:2, cantos arredondados), não no quadrado das fotos. */
+.e-wiki .e-whero .e-wiki-near a.e-dim-row>.e-wiki-flag{width:48px;height:32px;align-self:center;object-fit:cover;border-radius:6px}
+.e-wiki .e-whero .e-wiki-near{display:flex;flex-direction:column;gap:0;margin:0}
+.e-wiki .e-whero .e-wiki-near a.e-dim-row{flex-direction:row;align-items:center;justify-content:flex-start;gap:12px;padding:12px 0;border-radius:0;border-bottom:1px solid rgba(255,255,255,.25);background:transparent;color:#fff}
+.e-wiki .e-whero .e-wiki-near a.e-dim-row :is(.e-dim,strong){display:block;color:#fff}
+.e-wiki .e-whero .e-wiki-near a.e-wiki-tinted{justify-content:flex-start;text-align:left}
+.e-wiki .e-whero .e-wiki-near a.e-dim-row strong{font-size:15px}
+.e-wiki .e-whero .e-wiki-near .e-dim{opacity:.72;letter-spacing:.08em}
+.e-wiki .e-whero .e-wiki-compare.e-btn-primary{background:#fff;border-color:#fff;color:var(--hero)}
+.e-wiki .e-whero .e-wiki-compare.e-btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+@media (max-width:860px){
+  .e-wiki .e-rhero.e-whero .e-wrap{flex-direction:column;align-items:stretch;gap:24px}
+  .e-whero .e-rhero-main,.e-whero .e-rhero-side{flex:none}
+  .e-whero-photo{width:180px}
+  .e-whero-photo.is-country{width:220px}
+  .e-whero-photo.is-party{width:140px}
+}

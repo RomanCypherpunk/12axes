@@ -65,3 +65,12 @@
 .sh .sh-prefs .sh-theme{width:36px;height:36px;border-color:transparent}
 html[data-quiz-theme="dark"] .sh .sh-prefs{border-color:#3A403B}
 html[data-quiz-theme="dark"] .sh .sh-prefs .sh-lang>summary,html[data-quiz-theme="dark"] .sh .sh-prefs .sh-theme{border-color:transparent}
+/* Perfil da wiki: sobre a faixa na cor do espectro a barra veste a mesma cor, um pouco mais escura, com tudo em branco. */
+.sh{transition:background-color .25s,border-color .25s}
+.sh.is-tinted{background:color-mix(in srgb,var(--hero) 84%,#000);border-bottom-color:rgba(255,255,255,.14)}
+.sh.is-tinted .sh-logo,.sh.is-tinted .sh-logo b,.sh.is-tinted .sh-links>a{color:#fff}
+.sh.is-tinted .sh-lang>summary,.sh.is-tinted .sh-actions button,.sh.is-tinted .sh-menu>summary{color:#fff;border-color:rgba(255,255,255,.35);background:transparent}
+/* Idioma e tema continuam num contorno só, sem divisão por dentro. */
+.sh.is-tinted .sh-prefs{border-color:rgba(255,255,255,.35)}
+.sh.is-tinted .sh-prefs .sh-lang>summary,.sh.is-tinted .sh-prefs .sh-theme{border-color:transparent}
+.sh.is-tinted .sh-btn{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}

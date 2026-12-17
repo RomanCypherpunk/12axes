@@ -70,8 +70,9 @@ describe('WikiProfilePage', () => {
         text={WIKI_TEXT.pt}
       />
     );
-    expect(html).toContain('e-wiki-ideo-side');
-    expect(html.indexOf('e-wiki-near')).toBeLessThan(html.indexOf('e-wiki-phrase-card'));
+    // A frase abre a faixa do cabeçalho, antes da descrição e dos mais próximos.
+    expect(html).toContain('e-rhero e-whero');
+    expect(html.indexOf('e-whero-phrase')).toBeLessThan(html.indexOf('e-wiki-near'));
     expect(html).toContain(ideology.phrase!);
     expect(html).toContain('Mediana das ideologias');
     expect(html).toContain('País mais próximo');

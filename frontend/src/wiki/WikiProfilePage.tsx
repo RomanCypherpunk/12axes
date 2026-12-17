@@ -20,9 +20,11 @@ import { loadLastResult } from '../utils/lastResult';
 import { parseResultLink, peopleCompareUrl } from '../utils/peopleCompare';
 import { resolveCountryFlagSrc } from '../utils/countryFlags';
 import { resolvePartyLogoSrc } from '../utils/partyLogos';
-import { catStyle } from '../utils/ideologyColors';
+import { useTintedNav } from '../hooks/useTintedNav';
+import { catStyle, resolveIdeologyColor } from '../utils/ideologyColors';
 import { personalityInitials, resolvePersonalityImageSrc } from '../utils/personalityImage';
 import { compassFromVector } from '../utils/politicalCompass';
+import { nearestCountry } from '../utils/nearestCountry';
 import type { Religion } from '../utils/religion';
 import type { WikiKind, WikiText } from './strings';
 
@@ -147,12 +149,15 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
   const compass = compassFromVector(vector);
   const archetypes = findArchetypes(results);
   const closest = result.topPersonalityMatch;
-  // O país do cabeçalho é o mais próximo de todos (atuais, históricos e regiões); a seção Países separa em abas.
-  const country = result.topCountryMatches[0] ?? result.topCountryMatch;
+  // O país do cabeçalho: atual ou histórico, o que combinar mais; sem subregiões.
+  const country = nearestCountry(result);
   const p = subject.prefix;
   // O espectro do perfil: numa ideologia é o dela mesma; nos outros perfis, o da ideologia mais próxima.
   const spectrumCategory = subject.kind === 'ideology' ? subject.colorCategory ?? top.category : top.category;
   const spectrumIdeologyId = subject.kind === 'ideology' ? subject.colorIdeologyId ?? top.ideologyId : top.ideologyId;
+  const heroColor = resolveIdeologyColor(subject.colorCategory ?? top.category, subject.colorIdeologyId ?? top.ideologyId).base;
+  // A barra das páginas da wiki é o cabeçalho gerado, fora do React.
+  const hero = useTintedNav('.sh', heroColor);
   const pageColor = catStyle(subject.colorCategory ?? top.category, subject.colorIdeologyId ?? top.ideologyId) as CSSProperties;
 
   const spectrumCard = (
@@ -195,63 +200,13 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
 
   return (
     <ProfileLinks.Provider value={profileHref}>
-    <main className="ed e-res e-wiki" style={pageColor}>
-      <div className="e-wrap">
-        {subject.kind === 'ideology' ? (
-          // Ideologia, como na versão anterior da wiki: duas colunas (texto | mais próximos) e a frase num cartão abaixo.
-          <>
-            <article className="e-panel e-wiki-hero e-wiki-ideo">
-              <div className="e-wiki-hero-text">
-                {subject.tags[0] && (
-                  <p className="e-wiki-tags">
-                    <span className="e-tag e-tag-solid">{subject.tags[0].label}</span>
-                  </p>
-                )}
-                <h1>{subject.name}</h1>
-                <p className="e-wiki-desc">{subject.description}</p>
-                <CompareActions subject={subject} text={text} vector={vector} axes={axes} />
-              </div>
-              <aside className="e-wiki-ideo-side">
-                <ul className="e-wiki-near">{nearCards}</ul>
-              </aside>
-            </article>
-            {subject.phrase && (
-              <figure className="e-panel e-wiki-phrase-card">
-                <span className="e-wiki-q" aria-hidden="true">“</span>
-                <div>
-                  {subject.phraseTitle && <p className="e-wiki-eyebrow">— {subject.phraseTitle}</p>}
-                  <blockquote>{subject.phrase}</blockquote>
-                  {subject.phraseNote && (
-                    <figcaption>
-                      {subject.phraseNote[0]}
-                      <b>{subject.phraseNote[1]}</b>
-                      {subject.phraseNote[2]}
-                    </figcaption>
-                  )}
-                </div>
-              </figure>
-            )}
-          </>
-        ) : (
-        <article className="e-panel e-wiki-hero">
-          <div className="e-wiki-hero-text">
-            <h1>{subject.name}</h1>
-            {subject.tags.length > 0 && (
-              <p className="e-wiki-tags">
-                {subject.tags.map((tag) => (
-                  <span key={tag.label} className={tag.solid ? 'e-tag e-tag-solid' : 'e-tag e-tag-neutral'}>
-                    {tag.label}
-                  </span>
-                ))}
-              </p>
-            )}
-            <p className="e-wiki-desc">{subject.description}</p>
-            <ul className="e-wiki-near">{nearCards}</ul>
-            <CompareActions subject={subject} text={text} vector={vector} axes={axes} />
-          </div>
+    <main className="ed e-res has-hero e-wiki" style={pageColor}>
+      {/* Faixa de fora a fora na cor do espectro, como o cabeçalho dos resultados. */}
+      <header ref={hero} className="e-rhero e-whero" style={{ '--hero': heroColor } as CSSProperties}>
+        <div className="e-wrap">
           {subject.image && (
-            <figure className={subject.image.fit === 'contain' ? 'e-wiki-photo e-wiki-emblem' : 'e-wiki-photo'}>
-              <SafeImg className="e-wiki-img" src={subject.image.src} alt={subject.image.alt} fallback={personalityInitials(subject.name)} />
+            <figure className={`e-whero-photo is-${subject.kind}`}>
+              <SafeImg className="e-whero-img" src={subject.image.src} alt={subject.image.alt} fallback={personalityInitials(subject.name)} />
               {subject.image.credit && (
                 <figcaption>
                   {subject.image.creditUrl ? (
@@ -265,9 +220,29 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
               )}
             </figure>
           )}
-        </article>
-        )}
-      </div>
+          <div className="e-rhero-main">
+            {subject.tags.length > 0 && (
+              <p className="e-rhero-eyebrow">
+                {subject.tags.map((tag) => (
+                  <span key={tag.label} className={tag.solid ? 'e-tag e-tag-solid' : 'e-tag e-tag-neutral'}>
+                    {tag.label}
+                  </span>
+                ))}
+              </p>
+            )}
+            <h1>{subject.name}</h1>
+            {/* Nas ideologias, a frase abre; a descrição vem embaixo dela. */}
+            {subject.phrase && (
+              <blockquote className="e-whero-phrase">“{subject.phrase}”</blockquote>
+            )}
+            <p className="e-wiki-desc">{subject.description}</p>
+            <CompareActions subject={subject} text={text} vector={vector} axes={axes} />
+          </div>
+          <aside className="e-rhero-side">
+            <ul className="e-wiki-near">{nearCards}</ul>
+          </aside>
+        </div>
+      </header>
       <div className="e-wrap e-res-grid e-wiki-body">
         <div className="e-res-main">
           <AxesSection axes={axes} results={results} religion={religion} />

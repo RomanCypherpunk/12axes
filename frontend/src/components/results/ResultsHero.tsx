@@ -1,8 +1,10 @@
-import { useEffect, useRef, type CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
+import { useTintedNav } from '../../hooks/useTintedNav';
 import { t } from '../../i18n';
 import type { QuizResult } from '../../types/quiz';
 import { resolveIdeologyColor } from '../../utils/ideologyColors';
 import { PhraseSection } from './PhraseSection';
+import { nearestCountry } from '../../utils/nearestCountry';
 
 /**
  * Cabeçalho dos resultados: uma faixa de fora a fora na cor do espectro, com a ideologia à esquerda e, à direita, a
@@ -11,8 +13,7 @@ import { PhraseSection } from './PhraseSection';
 export function ResultsHero({ result }: { result: QuizResult }) {
   const top = result.topMatch;
   const color = resolveIdeologyColor(top.category, top.ideologyId);
-  // O mesmo país da aba "Atuais" da seção de países: sem regimes do passado nem subregiões.
-  const country = result.countryGroups?.find((group) => group.group === 'current')?.top ?? result.topCountryMatch;
+  const country = nearestCountry(result);
   const party = result.topPartyMatches?.[0] ?? result.topPartyMatch;
   const nearest = [
     [t.heroNearestPerson, result.topPersonalityMatch?.name],
@@ -20,23 +21,7 @@ export function ResultsHero({ result }: { result: QuizResult }) {
     [t.heroNearestParty, party?.name]
   ].filter(([, name]) => name);
 
-  // A barra do topo (fora deste componente) veste a cor da faixa enquanto a faixa está atrás dela; ao rolar, volta ao normal.
-  const hero = useRef<HTMLElement>(null);
-  useEffect(() => {
-    const nav = document.querySelector<HTMLElement>('.e-nav');
-    if (!nav) return undefined;
-    nav.style.setProperty('--hero', color.base);
-    const update = () => nav.classList.toggle('is-tinted', (hero.current?.getBoundingClientRect().bottom ?? 0) > nav.offsetHeight);
-    update();
-    window.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
-    return () => {
-      window.removeEventListener('scroll', update);
-      window.removeEventListener('resize', update);
-      nav.classList.remove('is-tinted');
-      nav.style.removeProperty('--hero');
-    };
-  }, [color.base]);
+  const hero = useTintedNav('.e-nav', color.base);
 
   return (
     <header ref={hero} className="e-rhero" style={{ '--hero': color.base } as CSSProperties}>
