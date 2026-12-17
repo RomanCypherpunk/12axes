@@ -977,7 +977,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
 
 type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
-  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'tint' | 'qr';
+  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'tint' | 'qr';
 
 interface ShareImageSlot {
   kind: ShareImageKind;
@@ -1024,6 +1024,16 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
   slots.forEach((slot, index) => {
     if (slot.kind === 'portrait') {
       drawPortrait(ctx, images[index], slot.rect, base);
+    } else if (slot.kind === 'phototop') {
+      // Embaixo do DOM, só com os cantos de cima arredondados: a etiqueta sobre a foto é texto do cartão.
+      ctx.save();
+      roundedTopPath(ctx, slot.rect, 36);
+      ctx.clip();
+      ctx.fillStyle = mixHex(base, '#000000', 0.6);
+      ctx.fillRect(slot.rect.x, slot.rect.y, slot.rect.width, slot.rect.height);
+      const picture = images[index];
+      if (picture) drawCover(ctx, picture, slot.rect, 0.15);
+      ctx.restore();
     } else if (slot.kind === 'tint') {
       // Fica embaixo do DOM: o texto do cartão é desenhado por cima do degradê.
       drawTintCard(ctx, slot.rect, slot.tint ?? base);
@@ -1043,7 +1053,7 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       return;
     }
     const image = images[index];
-    if (!image || slot.kind === 'portrait' || slot.kind === 'tint') {
+    if (!image || slot.kind === 'portrait' || slot.kind === 'phototop' || slot.kind === 'tint') {
       return;
     }
     ctx.save();

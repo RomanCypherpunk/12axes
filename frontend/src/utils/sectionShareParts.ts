@@ -45,9 +45,11 @@ function wrapCount(text: string, weight: number, family: string, size: number, w
   for (const paragraph of text.split('\n')) {
     lines += 1;
     let line = '';
-    for (const word of paragraph.split(/\s+|(?<=-)/)) {
+    // Chinês não tem espaços: o navegador quebra a linha entre os caracteres, então cada um conta como um pedaço.
+    for (const word of paragraph.split(/\s+|(?<=-)|(?<=[\u3400-\u9fff])|(?=[\u3400-\u9fff])/)) {
       if (textWidth(word, weight, size, family) + tracking * size * word.length > width) tooWide = true;
-      const candidate = line ? `${line}${line.endsWith('-') ? '' : ' '}${word}` : word;
+      const glued = line.endsWith('-') || /[\u3400-\u9fff]$/.test(line) || /^[\u3400-\u9fff]/.test(word);
+      const candidate = line ? `${line}${glued ? '' : ' '}${word}` : word;
       const measured = textWidth(candidate, weight, size, family) + tracking * size * candidate.length;
       if (measured > width && line) {
         lines += 1;

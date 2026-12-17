@@ -4,23 +4,19 @@ import { resolveIdeologyColor } from './ideologyColors';
 import { personalityInitials, resolvePersonalityImageSrc } from './personalityImage';
 import type { Religion } from './religion';
 import { buildShareFooter, buildShareHeader, buildShareIdentity } from './shareCard';
+import { fitFontSize, textWidth } from './compareShareCard';
 import {
-  CARD_CONTENT_HEIGHT,
   CONTENT_WIDTH,
   P,
   SAFETY,
   SHARE_FONT_BODY,
   SHARE_FONT_DISPLAY,
   darkShell,
-  dimensionLine,
-  dimensionsBox,
   downloadAndShare,
   el,
   farBox,
-  farBoxHeight,
   farRowCount,
   fitBlock,
-  mixHex,
   percentText,
   renderSectionPng,
   rgba,
@@ -33,123 +29,172 @@ import { shortResultUrl } from './shortLinks';
  * Os nomes mais longos do catálogo têm 35 caracteres ("Luiz Philippe de Orleans e Bragança").
  */
 
-// A foto tem 710px, como no desenho, e só diminui quando os "mais distantes" ocupam várias linhas (nomes longos): o espaço que falta
-// sai dela, para os blocos nunca encostarem. 782 = o que não muda (cabeçalho, ideologia, as três linhas e o rodapé); 70 = a folga mínima.
-const HERO_MAX = 710;
-const HERO_MIN = 560;
-const FIXED_HEIGHT = 782;
-const MIN_GAPS = 70;
-const HERO_PADDING = 40;
-const NAME_LINE_HEIGHT = 1.1;
+// Os dois destaques ocupam a altura que sobra (a foto é que cresce ou encolhe): os blocos de baixo têm a altura do
+// próprio conteúdo e nada se sobrepõe, mesmo com nomes longos ou os "mais distantes" em várias linhas.
+const HERO_GAP = 22;
+const DIM_GAP = 18;
+const HERO_PADDING = 30;
+const DIM_PADDING = 22;
+const DIM_PHOTO_HEIGHT = 290;
+// Com os "mais distantes" em três linhas, os cartões de baixo cedem altura para os destaques.
+const DIM_PHOTO_COMPACT = 230;
+// Sem contraste, o destaque único não ocupa a largura toda: a foto ficaria tão baixa que cortaria o rosto.
+const SINGLE_HERO_WIDTH = 560;
+const NAME_LINE_HEIGHT = 1.12;
+const ROLE_LINE_HEIGHT = 1.25;
+const RADIUS = '36px';
+const BOX_BACKGROUND = 'rgba(0, 0, 0, 0.22)';
 
-/** A personalidade mais compatível: a foto cobre a caixa (véu e degradê desenhados no canvas) e o texto fica embaixo, à esquerda. */
-function hero(match: PersonalityMatch, color: Palette, height: number): HTMLElement {
-  const frame = el('div', { position: 'relative', height: `${height}px`, borderRadius: '36px', overflow: 'hidden' });
-  frame.dataset.shareImage = 'portrait';
-  frame.dataset.shareSrc = resolvePersonalityImageSrc(match.imagePath);
+/** Viva = o período não tem ano final ("1964–", "1948–presente"). Mesma regra do servidor. */
+const isAlive = (lifespan: string) => !/[–—-][^–—-]*\d/.test(lifespan ?? '');
 
-  // O nome pode ter até duas linhas (a altura do bloco é a de duas linhas no tamanho máximo); a fonte diminui nos nomes longos.
-  const nameSize = fitBlock(match.name, {
-    weight: 600,
-    family: SHARE_FONT_DISPLAY,
-    width: (CONTENT_WIDTH - HERO_PADDING * 2) * SAFETY,
-    height: 2 * 62 * NAME_LINE_HEIGHT,
-    lineHeight: NAME_LINE_HEIGHT,
-    max: 62,
-    min: 28,
-    tracking: -0.0242
-  });
-  const text = el('div', {
-    position: 'absolute',
-    left: `${HERO_PADDING}px`,
-    right: `${HERO_PADDING}px`,
-    bottom: '36px',
-    display: 'flex',
-    flexDirection: 'column',
-    gap: '6px'
-  });
-  text.append(
-    el('div', {
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '700',
-      fontSize: '128px',
-      lineHeight: '1',
-      letterSpacing: '-4px',
-      color: color.bg
-    }, percentText(match.compatibility)),
-    el('div', {
-      fontFamily: SHARE_FONT_BODY,
-      fontWeight: '600',
-      fontSize: '28px',
-      letterSpacing: '4px',
-      textTransform: 'uppercase',
-      color: color.bg
-    }, t.shareMostCompatible),
-    el('div', {
-      marginTop: '10px',
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '600',
-      fontSize: `${nameSize}px`,
-      lineHeight: String(NAME_LINE_HEIGHT),
-      letterSpacing: '-0.0242em',
-      overflowWrap: 'break-word',
-      color: P
-    }, match.name)
-  );
-  frame.append(text);
-  return frame;
+/** Uma ou duas linhas: vale para todos os cartões da mesma fileira, para fotos e textos ficarem alinhados. */
+function rowLines(texts: string[], weight: number, family: string, size: number, width: number): number {
+  return texts.some((text) => textWidth(text, weight, size, family) > width) ? 2 : 1;
 }
 
-/** O retrato redondo das linhas "politicamente / socialmente / economicamente" (84px, cortado do centro para cima como no resto do site). */
-function avatar(match: PersonalityMatch, color: Palette): HTMLElement {
-  const frame = el('div', {
+/** Um texto em no máximo `lines` linhas, numa altura fixa: a fonte diminui até caber. */
+function textBlock(text: string, lines: number, spec: { weight: number; family: string; max: number; min: number; lineHeight: number; width: number; color: string; marginTop: number }): HTMLElement {
+  const height = Math.ceil(lines * spec.max * spec.lineHeight);
+  const size = fitBlock(text, { weight: spec.weight, family: spec.family, width: spec.width, height, lineHeight: spec.lineHeight, max: spec.max, min: spec.min, tracking: 0 });
+  return el('div', {
     flex: '0 0 auto',
-    width: '84px',
-    height: '84px',
-    borderRadius: '50%',
+    marginTop: `${spec.marginTop}px`,
+    height: `${height}px`,
     overflow: 'hidden',
-    background: mixHex(color.base, '#000000', 0.6),
-    display: 'grid',
-    placeItems: 'center',
+    fontFamily: spec.family,
+    fontWeight: String(spec.weight),
+    fontSize: `${size}px`,
+    lineHeight: String(spec.lineHeight),
+    overflowWrap: 'break-word',
+    color: spec.color
+  }, text);
+}
+
+/** O rótulo em caixa-alta, numa linha só: a fonte diminui nos idiomas em que ele é comprido. */
+function caps(text: string, max: number, tracking: number, width: number, color: string): HTMLElement {
+  const upper = text.toLocaleUpperCase(LANG);
+  return el('div', {
+    flex: '0 0 auto',
+    marginTop: '6px',
+    fontFamily: SHARE_FONT_BODY,
+    fontWeight: '600',
+    fontSize: `${fitFontSize(upper, 600, SHARE_FONT_BODY, width, 1, max, 11, tracking)}px`,
+    letterSpacing: `${tracking}em`,
+    lineHeight: '1.3',
+    whiteSpace: 'nowrap',
+    overflow: 'hidden',
+    color
+  }, upper);
+}
+
+function percent(value: number, size: number, color: string): HTMLElement {
+  return el('div', {
+    flex: '0 0 auto',
     fontFamily: SHARE_FONT_DISPLAY,
     fontWeight: '700',
-    fontSize: '24px',
-    color: rgba(P, 0.7)
-  }, personalityInitials(match.name));
-  // A imagem é desenhada no canvas por cima destas iniciais (que só ficam visíveis se a imagem não carregar).
-  frame.dataset.shareImage = 'avatar';
+    fontSize: `${size}px`,
+    lineHeight: '1',
+    letterSpacing: '-0.02em',
+    color
+  }, percentText(value));
+}
+
+/** A área da foto: transparente no DOM, a imagem é desenhada no canvas por baixo (assim a etiqueta fica por cima). */
+function photo(match: PersonalityMatch, style: Partial<CSSStyleDeclaration>): HTMLElement {
+  const frame = el('div', { position: 'relative', borderRadius: `${RADIUS} ${RADIUS} 0 0`, overflow: 'hidden', ...style });
+  frame.dataset.shareImage = 'phototop';
   frame.dataset.shareSrc = resolvePersonalityImageSrc(match.imagePath);
   return frame;
 }
 
-function dimensionRow(item: DimensionMatch, color: Palette): HTMLElement {
-  return dimensionLine(
-    {
-      label: t.dimensionLabels[item.dimension],
-      name: item.match.name,
-      pct: item.match.compatibility,
-      visual: avatar(item.match, color),
-      visualWidth: 84,
-      visualHeight: 84
-    },
-    color
+function textArea(padding: string): HTMLElement {
+  return el('div', { flex: '0 0 auto', display: 'flex', flexDirection: 'column', padding, borderRadius: `0 0 ${RADIUS} ${RADIUS}`, background: BOX_BACKGROUND });
+}
+
+/** A mais compatível de um tempo (atual ou histórica). */
+function hero(match: PersonalityMatch, era: string | null, color: Palette, width: number, nameLines: number, roleLines: number): HTMLElement {
+  const inner = (width - HERO_PADDING * 2) * SAFETY;
+  const wrap = el('div', { flex: '0 0 auto', width: `${width}px`, display: 'flex', flexDirection: 'column', minHeight: '0' });
+  const frame = photo(match, { flex: '1 1 0', minHeight: '0' });
+  if (era) {
+    const label = era.toLocaleUpperCase(LANG);
+    frame.append(el('div', {
+      position: 'absolute',
+      top: '22px',
+      left: '22px',
+      maxWidth: `${width - 44}px`,
+      padding: '12px 20px',
+      borderRadius: '999px',
+      background: 'rgba(0, 0, 0, 0.55)',
+      border: `2px solid ${rgba(P, 0.3)}`,
+      fontFamily: SHARE_FONT_BODY,
+      fontWeight: '600',
+      fontSize: `${fitFontSize(label, 600, SHARE_FONT_BODY, inner - 44, 1, 21, 13, 0.14)}px`,
+      letterSpacing: '0.14em',
+      lineHeight: '1.2',
+      whiteSpace: 'nowrap',
+      color: P
+    }, label));
+  }
+  const text = textArea(`22px ${HERO_PADDING}px 28px`);
+  text.append(
+    percent(match.compatibility, 72, color.bg),
+    caps(t.shareMostCompatible, 22, 0.14, inner, color.bg),
+    textBlock(match.name, nameLines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 42, min: 20, lineHeight: NAME_LINE_HEIGHT, width: inner, color: P, marginTop: 8 }),
+    textBlock(match.role ?? '', roleLines, { weight: 500, family: SHARE_FONT_BODY, max: 24, min: 15, lineHeight: ROLE_LINE_HEIGHT, width: inner, color: rgba(P, 0.75), marginTop: 4 })
   );
+  wrap.append(frame, text);
+  return wrap;
+}
+
+/** Os dois destaques lado a lado, atual à esquerda e histórica à direita; sem contraste, um só na largura toda. */
+function heroRow(top: PersonalityMatch, contrast: PersonalityMatch | null | undefined, color: Palette): HTMLElement {
+  const matches = contrast ? [top, contrast].sort((a, b) => Number(isAlive(b.lifespan)) - Number(isAlive(a.lifespan))) : [top];
+  const width = matches.length > 1 ? (CONTENT_WIDTH - HERO_GAP) / 2 : SINGLE_HERO_WIDTH;
+  const inner = (width - HERO_PADDING * 2) * SAFETY;
+  const nameLines = rowLines(matches.map((match) => match.name), 600, SHARE_FONT_DISPLAY, 42, inner);
+  const roleLines = rowLines(matches.map((match) => match.role ?? ''), 500, SHARE_FONT_BODY, 24, inner);
+  const row = el('div', { display: 'flex', justifyContent: 'center', gap: `${HERO_GAP}px`, flex: '1 1 0', minHeight: '0' });
+  matches.forEach((match) => {
+    const era = contrast ? (isAlive(match.lifespan) ? t.personalityCurrentTab : t.personalityHistoricalTab) : null;
+    row.append(hero(match, era, color, width, nameLines, roleLines));
+  });
+  return row;
+}
+
+/** Os cartões "politicamente / socialmente / economicamente", com a foto em cima. */
+function dimensionCards(items: DimensionMatch[], color: Palette, photoHeight: number): HTMLElement {
+  const width = (CONTENT_WIDTH - DIM_GAP * 2) / 3;
+  const inner = (width - DIM_PADDING * 2) * SAFETY;
+  const nameLines = rowLines(items.map((item) => item.match.name), 600, SHARE_FONT_DISPLAY, 28, inner);
+  const row = el('div', { display: 'flex', justifyContent: 'center', gap: `${DIM_GAP}px`, flex: '0 0 auto' });
+  items.forEach(({ dimension, match }) => {
+    const card = el('div', { flex: '0 0 auto', width: `${width}px`, display: 'flex', flexDirection: 'column' });
+    const text = textArea(`16px ${DIM_PADDING}px 22px`);
+    text.append(
+      percent(match.compatibility, 46, color.bg),
+      caps(t.dimensionLabels[dimension], 18, 0.14, inner, color.bg),
+      textBlock(match.name, nameLines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 28, min: 15, lineHeight: NAME_LINE_HEIGHT, width: inner, color: P, marginTop: 4 })
+    );
+    card.append(photo(match, { height: `${photoHeight}px`, flex: '0 0 auto' }), text);
+    row.append(card);
+  });
+  return row;
 }
 
 export function buildPersonalitiesShareCard(result: QuizResult, religion: Religion | null): { stage: HTMLDivElement; target: HTMLDivElement } {
   const color = resolveIdeologyColor(result.topMatch.category, result.topMatch.ideologyId);
   const { stage, target } = darkShell(color);
+  target.style.gap = '22px';
   const distant = (result.bottomPersonalityMatches ?? []).map((match) => match.name);
-  // Com três linhas de etiquetas a caixa fica compacta e a foto cede o resto do espaço.
-  const rows = farRowCount(distant);
-  const compact = rows >= 3;
-  const heroHeight = Math.round(Math.max(HERO_MIN, Math.min(HERO_MAX, CARD_CONTENT_HEIGHT - MIN_GAPS - FIXED_HEIGHT - farBoxHeight(rows, compact))));
+  const dimensions = result.dimensionMatches ?? [];
   target.append(
     buildShareHeader(t.shareNearbyPersonalities),
     buildShareIdentity(result, color.bg),
-    hero(result.topPersonalityMatch, color, heroHeight),
-    dimensionsBox((result.dimensionMatches ?? []).map((item) => dimensionRow(item, color))),
-    farBox(t.personalitiesDistantTitle, distant, color, compact),
+    heroRow(result.topPersonalityMatch, result.contrastPersonalityMatch, color),
+    ...(dimensions.length ? [dimensionCards(dimensions, color, farRowCount(distant) >= 3 ? DIM_PHOTO_COMPACT : DIM_PHOTO_HEIGHT)] : []),
+    farBox(t.personalitiesDistantTitle, distant, color, farRowCount(distant) >= 2),
     buildShareFooter(
       t.shareFooterCta,
       shortResultUrl(
