@@ -7,6 +7,7 @@ import { loadCatalogs } from './engine/catalogs.ts';
 import { buildProfileResult } from './engine/profileResult.ts';
 import { profileReligion } from './engine/religion.ts';
 import { ARCHETYPES } from '../data/archetypes';
+import { P } from '../components/results/premium/premiumText';
 import { findArchetypes } from '../utils/archetype';
 import type { AxisResult } from '../types/quiz';
 
@@ -31,6 +32,9 @@ export function archetypeIdOf(vector: Record<string, number> | undefined): strin
 export function archetypeOptions(locale: keyof (typeof ARCHETYPES)[number]): { id: string; label: string }[] {
   return ARCHETYPES.map((a) => ({ id: a.id, label: (a[locale] as { name: string }).name }));
 }
+
+/** Os nomes das eras da linha do tempo, no idioma deste módulo: a lista de países usa as mesmas. */
+export const eraNames = () => P.timelineEraNames;
 
 export { WIKI_FILTER_TEXT, WIKI_ARCHETYPES_TEXT } from './strings';
 export { buildProfileResult, loadCatalogs };

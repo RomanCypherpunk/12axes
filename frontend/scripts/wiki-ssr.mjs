@@ -97,15 +97,15 @@ ${siteHeader({ L, basePath, current, webView, themeToggle: true })}
 // ── Catálogos ───────────────────────────────────────────────────────────────
 
 const COUNTRY_KIND = {
-  pt: { current: 'País atual', historical: 'Regime histórico' },
-  en: { current: 'Present-day country', historical: 'Historical regime' },
-  es: { current: 'País actual', historical: 'Régimen histórico' },
-  de: { current: 'Heutiges Land', historical: 'Historisches Regime' },
-  it: { current: 'Paese attuale', historical: 'Regime storico' },
-  fr: { current: 'Pays actuel', historical: 'Régime historique' },
-  zh: { current: '现今国家', historical: '历史政权' },
-  hi: { current: 'मौजूदा देश', historical: 'ऐतिहासिक शासन' },
-  ru: { current: 'Современная страна', historical: 'Исторический режим' }
+  pt: { current: 'País atual', historical: 'Regime histórico', groups: { current: 'Atuais', region: 'Regiões' } },
+  en: { current: 'Present-day country', historical: 'Historical regime', groups: { current: 'Present day', region: 'Regions' } },
+  es: { current: 'País actual', historical: 'Régimen histórico', groups: { current: 'Actuales', region: 'Regiones' } },
+  de: { current: 'Heutiges Land', historical: 'Historisches Regime', groups: { current: 'Heute', region: 'Regionen' } },
+  it: { current: 'Paese attuale', historical: 'Regime storico', groups: { current: 'Attuali', region: 'Regioni' } },
+  fr: { current: 'Pays actuel', historical: 'Régime historique', groups: { current: 'Actuels', region: 'Régions' } },
+  zh: { current: '现今国家', historical: '历史政权', groups: { current: '现今', region: '地区' } },
+  hi: { current: 'मौजूदा देश', historical: 'ऐतिहासिक शासन', groups: { current: 'मौजूदा', region: 'क्षेत्र' } },
+  ru: { current: 'Современная страна', historical: 'Исторический режим', groups: { current: 'Современные', region: 'Регионы' } }
 };
 
 const PLURAL_PATH = { personality: 'personalities', ideology: 'ideologies', country: 'countries', party: 'parties' };
@@ -242,7 +242,35 @@ function withFilters(list, kind, L, catalogs, filterText, server) {
 }
 
 /** Itens e filtros da lista de cada catálogo. */
-function listOf(kind, L, catalogs) {
+/** Os tipos da lista de partidos, na ordem da navegação: o rótulo do catálogo e o plural dele. */
+const PARTY_GROUPS = {
+  pt: [['Partido', 'Partidos'], ['Movimento', 'Movimentos'], ['Organização armada', 'Organizações armadas'], ['Casa dinástica', 'Casas dinásticas']],
+  en: [['Party', 'Parties'], ['Movement', 'Movements'], ['Armed organization', 'Armed organizations'], ['Dynastic house', 'Dynastic houses']],
+  es: [['Partido', 'Partidos'], ['Movimiento', 'Movimientos'], ['Organización armada', 'Organizaciones armadas'], ['Casa dinástica', 'Casas dinásticas']],
+  de: [['Partei', 'Parteien'], ['Bewegung', 'Bewegungen'], ['Bewaffnete Organisation', 'Bewaffnete Organisationen'], ['Dynastisches Herrscherhaus', 'Dynastische Herrscherhäuser']],
+  it: [['Partito', 'Partiti'], ['Movimento', 'Movimenti'], ['Organizzazione armata', 'Organizzazioni armate'], ['Casa dinastica', 'Case dinastiche']],
+  fr: [['Parti', 'Partis'], ['Mouvement', 'Mouvements'], ['Organisation armée', 'Organisations armées'], ['Maison dynastique', 'Maisons dynastiques']],
+  ru: [['Партия', 'Партии'], ['Движение', 'Движения'], ['Вооруженная организация', 'Вооруженные организации'], ['Династический дом', 'Династические дома']],
+  zh: [['政党', '政党'], ['运动', '运动'], ['武装组织', '武装组织'], ['王朝家族', '王朝家族']],
+  hi: [['दल', 'दल'], ['आंदोलन', 'आंदोलन'], ['सशस्त्र संगठन', 'सशस्त्र संगठन'], ['राजवंश', 'राजवंश']]
+};
+
+/** As eras da linha do tempo (as mesmas de EraResolver, no backend): o regime histórico entra pelo primeiro ano do período. */
+const ERAS = [['antiguidade', 476], ['medieval', 1500], ['moderna', 1800], ['xix', 1900], ['xx', 2000], ['xxi', Infinity]];
+const BC = /a\.\s?C\.|BC\b|v\. Chr\.|av\. J\.-C\.|до н\. э\.|公元前|ई\.पू\./g;
+const AD = /d\.\s?C\.|AD\b|n\. Chr\.|apr\. J\.-C\.|(?<!до )н\. э\.|公元(?!前)|ई\.(?!पू)/g;
+export function eraOfPeriod(period) {
+  const text = (period ?? '').replace(AD, 'd.C.').replace(BC, 'a.C.');
+  // Período inteiro a.C. quando só a ponta final traz a marca ("509–27 a.C.").
+  const allBc = text.includes('a.C.') && !text.includes('d.C.');
+  const part = text.split('–').find((piece) => /\d/.test(piece));
+  if (!part) return 'xxi';
+  const value = Number(part.match(/\d+/)[0]);
+  const year = allBc || part.includes('a.C.') ? -value : value;
+  return ERAS.find(([, end]) => year < end)[0];
+}
+
+function listOf(kind, L, catalogs, server) {
   const prefix = L.s.prefix;
   const collator = new Intl.Collator(L.s.htmlLang);
   const byName = (a, b) => collator.compare(a.name, b.name);
@@ -283,35 +311,48 @@ function listOf(kind, L, catalogs) {
   }
   if (kind === 'country') {
     const k = COUNTRY_KIND[L.locale];
-    const items = [...catalogs.countries].sort(byName).map((c) => ({
-      id: c.id,
-      name: c.name,
-      subtitle: [c.category, c.historical ? c.period : ''].filter(Boolean).join(' · '),
-      group: c.historical ? 'historical' : 'current',
-      groupLabel: c.historical ? k.historical : k.current,
-      href: href(c),
-      image: c.flagPath ?? '',
-      imageShape: 'flag'
-    }));
-    const groups = [
-      { id: 'current', label: k.current, count: items.filter((i) => i.group === 'current').length },
-      { id: 'historical', label: k.historical, count: items.filter((i) => i.group === 'historical').length }
-    ].filter((g) => g.count > 0);
+    // Como os grupos aparecem na lista: os regimes do passado por era, depois os países de hoje e as subregiões (Texas, Catalunha...).
+    const labels = { ...server.eraNames(), ...k.groups };
+    const items = [...catalogs.countries].sort(byName).map((c) => {
+      const group = c.historical ? eraOfPeriod(c.period) : c.region ? 'region' : 'current';
+      return {
+        id: c.id,
+        name: c.name,
+        subtitle: [c.category, c.historical ? c.period : ''].filter(Boolean).join(' · '),
+        group,
+        groupLabel: labels[group],
+        caption: c.historical ? c.period : '',
+        href: href(c),
+        image: c.flagPath ?? '',
+        imageShape: 'flag'
+      };
+    });
+    const groups = [...ERAS.map(([id]) => id), 'current', 'region']
+      .map((id) => ({ id, label: labels[id], count: items.filter((i) => i.group === id).length }))
+      .filter((g) => g.count > 0);
     return { items, groups };
   }
   const countryName = new Map(catalogs.countries.map((c) => [c.id, c.name]));
+  const countries = new Map(catalogs.countries.map((c) => [c.id, c]));
+  const types = PARTY_GROUPS[L.locale];
+  const unknown = catalogs.parties.filter((p) => !types.some(([type]) => type === p.category));
+  if (unknown.length > 0) throw new Error(`parties: tipo desconhecido: ${unknown.map((p) => `${p.id} (${p.category})`).join(', ')}`);
   const items = [...catalogs.parties].sort(byName).map((p) => ({
     id: p.id,
     name: p.name,
     subtitle: [countryName.get(p.countryId), p.historical ? p.period : ''].filter(Boolean).join(' · '),
+    country: countryName.get(p.countryId) ?? '',
+    countryFlag: countries.get(p.countryId)?.flagPath ?? '',
+    // O período; quem ainda existe e não tem um mostra "Atual".
+    caption: p.period || server.WIKI_FILTER_TEXT[L.locale].current,
     group: p.category,
     groupLabel: p.category,
     href: href(p),
     image: p.logoPath ?? '',
     imageShape: 'logo'
   }));
-  const order = [...new Set(catalogs.parties.map((p) => p.category))];
-  return { items, groups: order.map((id) => ({ id, label: id, count: items.filter((i) => i.group === id).length })) };
+  const groups = types.map(([id, label]) => ({ id, label, count: items.filter((i) => i.group === id).length })).filter((g) => g.count > 0);
+  return { items, groups };
 }
 
 /** Página /archetype: os arquétipos em blocos. */
@@ -335,7 +376,7 @@ export function wikiIndexPage(server, catalogs, L, kind, ctx) {
   const { site, gaSnippet, escapeHtml, title, description, assets } = ctx;
   const prefix = L.s.prefix;
   const path = PLURAL_PATH[kind];
-  const { items, groups, groupColors, sections, axes } = withFilters(listOf(kind, L, catalogs), kind, L, catalogs, server.WIKI_FILTER_TEXT[L.locale], server);
+  const { items, groups, groupColors, sections, axes } = withFilters(listOf(kind, L, catalogs, server), kind, L, catalogs, server.WIKI_FILTER_TEXT[L.locale], server);
   const props = { kind: 'index', lang: L.locale, catalog: kind, items, groups, groupColors, sections, axes };
   const basePath = `/${path}`;
   const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: L.s.htmlLang, url: `${site}${prefix}${basePath}` }];

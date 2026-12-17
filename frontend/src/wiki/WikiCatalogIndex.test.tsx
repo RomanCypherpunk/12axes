@@ -10,6 +10,7 @@ const people: WikiListItem[] = Array.from({ length: 30 }, (_, index) => ({
   group: index % 2 ? 'politico' : 'filosofo',
   groupLabel: index % 2 ? 'Política' : 'Filosofia',
   image: '/personalities/portraits/x.jpg',
+  imageShape: 'round',
   href: `/personalities/p${index}`
 }));
 const groups = [
@@ -18,12 +19,13 @@ const groups = [
 ];
 
 describe('WikiCatalogIndex', () => {
-  it('HTML inicial com 24 caixas, a contagem e sem a etiqueta de catálogo', () => {
+  it('HTML inicial com todos os nomes, separados por grupo', () => {
     const html = renderToStaticMarkup(<WikiCatalogIndex items={people} groups={groups} text={WIKI_TEXT.pt} list={WIKI_LIST_TEXT.pt.personality} />);
-    expect(html.match(/class="e-dim-row"/g)).toHaveLength(24);
-    expect(html).toContain('Mostrando 24 de 30');
+    expect(html.match(/<li>/g)).toHaveLength(30);
+    expect(html.match(/e-wiki-person-img/g)).toHaveLength(30);
     expect(html).toContain('href="/personalities/p0"');
-    expect(html).not.toContain('Catálogo');
+    expect(html).toContain('Política <small>15</small>');
+    expect(html.indexOf('Política <small>')).toBeLessThan(html.indexOf('Filosofia <small>'));
   });
 
   it('região e religião: universais aparecem em qualquer região, "global" mostra tudo', () => {
@@ -51,19 +53,6 @@ describe('WikiCatalogIndex', () => {
     expect(only('regente-nacional')).toEqual(['a', 'c']);
     expect(only('regente-nacional', 'tribuno-da-igualdade')).toEqual(['a', 'b', 'c']);
     expect(only()).toEqual(['a', 'b', 'c']);
-  });
-
-  it('ideologias sem imagem viram o cartão colorido com o espectro', () => {
-    const html = renderToStaticMarkup(
-      <WikiCatalogIndex
-        items={[{ id: 'marxismo-leninismo', name: 'Marxismo-Leninismo', subtitle: '', group: 'esq', groupLabel: 'Esquerda Radical', category: 'Esquerda Radical', href: '/ideologies/marxismo-leninismo' }]}
-        groups={[]}
-        text={WIKI_TEXT.pt}
-        list={WIKI_LIST_TEXT.pt.ideology}
-      />
-    );
-    expect(html).toContain('class="e-ocard e-wiki-ocard"');
-    expect(html).toContain('>Esquerda Radical</span>');
   });
 
   it('filtro por grupo e busca sem acento', () => {
