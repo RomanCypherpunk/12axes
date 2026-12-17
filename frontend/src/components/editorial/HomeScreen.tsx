@@ -7,6 +7,8 @@ import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import { catStyle, localCatStyle, SPECTRUM_ORDER } from '../../utils/ideologyColors';
 import { assetUrl, retryLocalAsset } from '../../utils/assetUrl';
+import { HomeLastResult } from './HomeLastResult';
+import type { LastResult } from '../../utils/lastResult';
 import { QUIZ_FORMATS } from './formats';
 import { ArrowIcon, ClockIcon, pct, Ring, SafeImg } from './primitives';
 
@@ -15,6 +17,8 @@ interface HomeScreenProps {
   /** Todos os exemplos: o herói os alterna como um baralho. `example` é o que abre o baralho. */
   examples: ExampleResult[];
   axes: Axis[];
+  /** Resultado de quem já fez o teste neste navegador: aparece no lugar do exemplo. */
+  lastResult: LastResult | null;
   showBelowFold: boolean;
   onOpenChooser: () => void;
   onStart: (variant: QuizVariant) => void;
@@ -65,8 +69,14 @@ const DISCOVERY_ICONS: Record<string, ReactNode> = {
   )
 };
 
-export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChooser, onStart }: HomeScreenProps) {
+export function HomeScreen({ example, examples, axes, lastResult, showBelowFold, onOpenChooser, onStart }: HomeScreenProps) {
   const style = (example ? catStyle(example.ideology.category) : undefined) as CSSProperties | undefined;
+  const exampleCard = example && (
+    <>
+      <p className="e-hero-example-label">{t.heroTeaserTag}</p>
+      {examples.length > 1 ? <HeroDeck examples={examples} /> : <HeroExample example={example} />}
+    </>
+  );
 
   return (
     <div className="ed" style={style}>
@@ -122,16 +132,11 @@ export function HomeScreen({ example, examples, axes, showBelowFold, onOpenChoos
               ))}
             </ul>
           </div>
-          <div className="e-hero-result">
-            {example && (
-              <>
-                <p className="e-hero-example-label">{t.heroTeaserTag}</p>
-                {examples.length > 1 ? (
-                  <HeroDeck examples={examples} />
-                ) : (
-                  <HeroExample example={example} />
-                )}
-              </>
+          <div className={lastResult ? 'e-hero-result is-mine' : 'e-hero-result'}>
+            {lastResult ? (
+              <HomeLastResult lastResult={lastResult} axes={axes} fallback={exampleCard} />
+            ) : (
+              exampleCard
             )}
           </div>
         </div>

@@ -19,6 +19,7 @@ export const hi: Strings = {
   resumeUnavailable: 'पिछली प्रश्नोत्तरी दोबारा नहीं खुल सकी। कृपया नई शुरू करें।',
   doneTitle: 'आप यह टेस्ट दे चुके हैं',
   doneBody: (name) => `आपका नतीजा था: ${name}। यह इस ब्राउज़र में सहेजा हुआ है, बस दोबारा खोलें।`,
+  lastResultTitle: 'आपका पिछला नतीजा',
   doneView: 'नतीजे देखें',
   doneRetake: 'टेस्ट दोबारा दें',
   editAnswersButton: 'जवाब बदलें',

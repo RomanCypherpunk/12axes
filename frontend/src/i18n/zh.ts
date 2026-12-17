@@ -19,6 +19,7 @@ export const zh: Strings = {
   resumeUnavailable: '无法恢复上次的测试，请重新开始。',
   doneTitle: '你已经做过这个测试',
   doneBody: (name) => `你的结果是${name}。结果保存在本浏览器中，直接打开即可。`,
+  lastResultTitle: '你的上次结果',
   doneView: '查看结果',
   doneRetake: '重新测试',
   editAnswersButton: '修改回答',

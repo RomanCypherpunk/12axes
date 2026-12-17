@@ -20,6 +20,7 @@ export const pt: Strings = {
   resumeUnavailable: 'Não foi possível retomar o quiz anterior. Comece um novo.',
   doneTitle: 'Você já fez o teste',
   doneBody: (name) => `Seu resultado foi ${name}. Ele está guardado neste navegador, é só abrir de novo.`,
+  lastResultTitle: 'Seu último resultado',
   doneView: 'Ver resultados',
   doneRetake: 'Refazer o teste',
   editAnswersButton: 'Editar respostas',

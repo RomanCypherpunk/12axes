@@ -103,7 +103,7 @@ export function SharePhoneStage({ id, title, colors, src, phoneSrc = src, isShar
       style={{ '--stage-from': colors.from, '--stage-mid': colors.mid, '--stage-to': colors.to, '--stage-screen': colors.screen } as CSSProperties}
       data-reveal
     >
-      <h2>{title}</h2>
+      {title && <h2>{title}</h2>}
       <div className="e-share-pair">
         <button className="e-phone" type="button" onClick={onShare} disabled={isSharing || !src} aria-label={t.saveOrShare} tabIndex={-1}>
           <span className="e-phone-body">

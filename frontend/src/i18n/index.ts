@@ -116,6 +116,8 @@ export interface Strings {
   resumeUnavailable: string;
   doneTitle: string;
   doneBody: (name: string) => string;
+  /** Rótulo da home sobre o cartão de quem já fez o teste. */
+  lastResultTitle: string;
   doneView: string;
   doneRetake: string;
   editAnswersButton: string;

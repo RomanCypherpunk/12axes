@@ -20,6 +20,7 @@ export const en: Strings = {
   resumeUnavailable: 'The previous quiz could not be resumed. Please start a new one.',
   doneTitle: 'You have already taken the test',
   doneBody: (name) => `Your result was ${name}. It is saved in this browser, just open it again.`,
+  lastResultTitle: 'Your last result',
   doneView: 'View results',
   doneRetake: 'Retake the test',
   editAnswersButton: 'Edit answers',

@@ -20,6 +20,7 @@ export const it: DeepPartial<Strings> = {
   resumeUnavailable: 'Non è stato possibile riprendere il test precedente. Avviane uno nuovo.',
   doneTitle: 'Hai già fatto il test',
   doneBody: (name) => `Il tuo risultato era ${name}. È salvato in questo browser, basta riaprirlo.`,
+  lastResultTitle: 'Il tuo ultimo risultato',
   doneView: 'Vedi i risultati',
   doneRetake: 'Rifai il test',
   editAnswersButton: 'Modifica le risposte',

@@ -31,6 +31,7 @@ export const ru: Strings = {
   resumeUnavailable: 'Не удалось продолжить предыдущий тест. Пожалуйста, начните новый.',
   doneTitle: 'Вы уже прошли тест',
   doneBody: (name) => `Ваш результат: ${name}. Он сохранен в этом браузере, просто откройте его снова.`,
+  lastResultTitle: 'Ваш последний результат',
   doneView: 'Посмотреть результаты',
   doneRetake: 'Пройти тест заново',
   editAnswersButton: 'Изменить ответы',

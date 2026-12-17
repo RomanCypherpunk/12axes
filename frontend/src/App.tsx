@@ -1145,7 +1145,7 @@ function MainApp() {
       </header>
       <span id="conteudo-principal" className="skip-target" tabIndex={-1} />
 
-      {screen === 'home' && (savedProgress || lastResult || error) && (
+      {screen === 'home' && (savedProgress || error) && (
         <div className="ed e-resume" role="status" aria-live="polite">
           <div className="e-wrap">
             <div className="e-resume-card e-dark">
@@ -1174,25 +1174,6 @@ function MainApp() {
                   </div>
                 </>
               )}
-              {!savedProgress && lastResult && (
-                <>
-                  <div className="e-resume-body">
-                    <h3>{t.doneTitle}</h3>
-                    <p className="e-resume-text">{t.doneBody(lastResult.name)}</p>
-                    <div className="e-resume-bar" aria-hidden="true">
-                      <span style={{ width: '100%' }} />
-                    </div>
-                  </div>
-                  <div className="e-resume-actions">
-                    <a className="e-btn e-btn-light" href={lastResult.url}>
-                      {t.doneView} <ArrowIcon />
-                    </a>
-                    <button className="e-btn e-btn-ghost" type="button" onClick={openVariantChooser}>
-                      {t.doneRetake}
-                    </button>
-                  </div>
-                </>
-              )}
               {error && <p className="e-resume-error" role="alert">{error}</p>}
             </div>
           </div>
@@ -1204,6 +1185,7 @@ function MainApp() {
           example={currentExample}
           examples={allExamples}
           axes={homeAxes}
+          lastResult={lastResult}
           showBelowFold={isHomeSeoReady}
           onOpenChooser={openVariantChooser}
           onStart={(variant) => void startQuiz(variant)}
