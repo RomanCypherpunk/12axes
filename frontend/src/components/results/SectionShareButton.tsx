@@ -4,7 +4,7 @@ import { LANG, t } from '../../i18n';
 import { PoleIcon } from '../AxisIcon';
 
 /** Os cartões de compartilhamento que uma seção da página pode gerar. */
-export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'archetype' | 'government' | 'areas' | 'timeline' | 'living' | 'map';
+export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'archetype' | 'government' | 'areas' | 'timeline' | 'living' | 'map' | 'spectra';
 
 const LABELS: Record<ShareKind, () => string> = {
   countries: () => t.shareCountriesCta,
@@ -16,7 +16,8 @@ const LABELS: Record<ShareKind, () => string> = {
   areas: () => t.shareAreasCta,
   timeline: () => t.shareTimelineCta,
   living: () => t.shareLivingCta,
-  map: () => t.shareMapCta
+  map: () => t.shareMapCta,
+  spectra: () => t.shareSpectraCta
 };
 
 // Os ícones: países usa a bandeira do polo "Protecionismo"; os outros são traços simples, no mesmo estilo dos ícones dos botões.
@@ -83,6 +84,13 @@ function ShareIcon({ kind }: { kind: ShareKind }) {
           <path d="M9 4v14M15 6v14" />
         </>
       )}
+      {kind === 'spectra' && (
+        <>
+          <circle cx="12" cy="12" r="9" />
+          <circle cx="12" cy="12" r="3" />
+          <path d="M12 3v6M12 15v6M3 12h6M15 12h6" />
+        </>
+      )}
       {kind === 'living' && (
         <>
           <path d="m3 11 9-8 9 8" />
@@ -109,7 +117,7 @@ interface SectionShareButtonProps {
 /** O botão que gera e compartilha o cartão da seção: embaixo dela, centralizado, com o texto e o ícone do cartão. */
 export function SectionShareButton({ kind, sharing, error, onShare, extra }: SectionShareButtonProps) {
   const shareButton = (
-    <button className="e-btn e-btn-ghost e-btn-sm" type="button" onClick={onShare} disabled={sharing}>
+    <button className="e-btn e-btn-share e-btn-sm" type="button" onClick={onShare} disabled={sharing}>
       {sharing ? t.generatingPng : LABELS[kind]()}
       <ShareIcon kind={kind} />
     </button>

@@ -133,6 +133,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       else if (kind === 'parties') await (await import('../../utils/partiesShareCard')).exportPartiesShare(result, sharedReligion);
       else if (kind === 'elections') await (await import('../../utils/electionsShareCard')).exportElectionsShare(result, shownElection, sharedReligion);
       else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(result, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
+      else if (kind === 'spectra') await (await import('../../utils/spectraShareCard')).exportSpectraShare(result, sharedReligion);
       else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(result, mapRegion.current, sharedReligion);
       else if (shownReport) {
         // As seções do relatório pago usam o relatório que já está carregado na página, com as trocas do governo ideal que o usuário fez.
@@ -315,7 +316,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   );
   const actions = (
     <div className="e-actions">
-      <button className="e-btn e-btn-primary" type="button" onClick={onShare} disabled={isSharing}>
+      <button className="e-btn e-btn-share" type="button" onClick={onShare} disabled={isSharing}>
         {isSharing ? t.generatingPng : t.saveOrShare} <ShareImageIcon />
       </button>
       {pdfButton}
@@ -431,7 +432,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           )}
 
 
-          <SpectraSection vector={premiumVector} religion={religion ?? null} />
+          <SpectraSection vector={premiumVector} religion={religion ?? null} footer={shareButton('spectra')} />
 
           <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
 

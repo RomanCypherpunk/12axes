@@ -1,30 +1,8 @@
-import { useEffect, useState, type CSSProperties } from 'react';
+import { useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import { fetchSpectra, type SpectrumScore } from '../../services/quizApi';
 import { resolveIdeologyColor } from '../../utils/ideologyColors';
-
-// Medidas do desenho: o miolo leva o texto, as fatias crescem dele até a borda.
-const SIZE = 320;
-const INNER = 58;
-const OUTER = 158;
-const GAP = 0.04; // meio vão entre fatias, em radianos
-const MIN_FILL = 0.14; // a menor fatia continua visível
-
-// As compatibilidades ficam todas altas e próximas: o preenchimento começa na dezena abaixo da menor, para a
-// inclinação aparecer. A borda é sempre 100%.
-const floorOf = (scores: number[]): number => Math.max(0, Math.floor((Math.min(...scores) - 10) / 10) * 10);
-
-// Ordem das fatias, no sentido horário a partir do topo. A lista ao lado vai por porcentagem.
-const WHEEL_ORDER = ['ext-direita', 'direita', 'libertario', 'centro', 'anarquismo', 'esquerda', 'esq-radical', 'terceira'];
-const wheelPosition = (item: SpectrumScore) => WHEEL_ORDER.indexOf(resolveIdeologyColor(item.category).key);
-
-function wedge(index: number, total: number, outer: number): string {
-  const step = (Math.PI * 2) / total;
-  const from = index * step - Math.PI / 2 + GAP;
-  const to = from + step - GAP * 2;
-  const at = (angle: number, radius: number) => `${(SIZE / 2 + Math.cos(angle) * radius).toFixed(2)} ${(SIZE / 2 + Math.sin(angle) * radius).toFixed(2)}`;
-  return `M ${at(from, INNER)} L ${at(from, outer)} A ${outer} ${outer} 0 0 1 ${at(to, outer)} L ${at(to, INNER)} A ${INNER} ${INNER} 0 0 0 ${at(from, INNER)} Z`;
-}
+import { INNER, OUTER, SIZE, fillFor, floorOf, wedge, wheelPosition } from '../../utils/spectraWheel';
 
 /** Gráfico de fatias com a inclinação do usuário a cada espectro político, e a lista ao lado. */
 // `print` é o PDF: nada fica selecionado além do primeiro colocado.
@@ -34,7 +12,7 @@ export function SpectraChart({ spectra, print = false }: { spectra: SpectrumScor
   const [activeId, setActiveId] = useState<string | null>(null);
   const active = items.find((item) => item.category === activeId) ?? items[0];
   const floor = floorOf(items.map((item) => item.compatibility));
-  const fillOf = (value: number) => MIN_FILL + ((1 - MIN_FILL) * (value - floor)) / Math.max(1, 100 - floor);
+  const fillOf = (value: number) => fillFor(value, floor);
   const stateOf = (item: SpectrumScore) => (item === active && !print ? ' is-on' : '');
   const handlers = (item: SpectrumScore) => {
     const show = () => setActiveId(item.category);
@@ -83,7 +61,7 @@ export function SpectraChart({ spectra, print = false }: { spectra: SpectrumScor
   );
 }
 
-export function SpectraSection({ vector, religion }: { vector: number[]; religion: string | null }) {
+export function SpectraSection({ vector, religion, footer }: { vector: number[]; religion: string | null; footer?: ReactNode }) {
   const [spectra, setSpectra] = useState<SpectrumScore[] | null>(null);
   const key = `${vector.join(',')}|${religion}`;
 
@@ -102,6 +80,7 @@ export function SpectraSection({ vector, religion }: { vector: number[]; religio
     <section className="e-panel" id="espectros" data-reveal>
       <h2>{t.spectraTitle}</h2>
       {spectra && spectra.length > 2 && <SpectraChart spectra={spectra} />}
+      {spectra && spectra.length > 2 && footer}
     </section>
   );
 }
