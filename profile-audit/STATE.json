@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-16T23:30:01Z",
+  "lastUpdated": "2026-12-17T00:11:46Z",
   "personality": {
     "totalProfiles": 903,
     "pending": [],
@@ -1209,7 +1209,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 376,
+    "totalProfiles": 382,
     "pending": [],
     "done": [
       "brasil",
@@ -1587,7 +1587,13 @@
       "eua-connecticut",
       "gaza-do-hamas",
       "coreia-do-norte-de-kim-il-sung",
-      "singapura-de-lee-kuan-yew"
+      "singapura-de-lee-kuan-yew",
+      "estado-wa",
+      "prospera",
+      "ilhas-cayman",
+      "transnistria",
+      "tibete-china",
+      "eua-dakota-do-sul"
     ]
   },
   "totalProfiles": 1207,

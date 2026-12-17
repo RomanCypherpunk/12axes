@@ -5935,5 +5935,81 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
     "flagNote": "Bandeira adotada em 1959."
+  },
+  {
+    "id": "estado-wa",
+    "name": "Estado Wa (Mianmar)",
+    "category": "Partido-Estado armado autônomo",
+    "description": "Zona autônoma na fronteira com a China, governada pelo Partido Unido do Estado Wa, de origem maoísta, com exército próprio, sem eleições, terra estatal e economia de mineração, borracha e comércio chinês.",
+    "flagPath": "/countries/flags/estado-wa.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": []
+  },
+  {
+    "id": "prospera",
+    "name": "Próspera (Honduras)",
+    "category": "Zona privada libertária",
+    "description": "Zona econômica privada na ilha de Roatán, administrada por empresa estrangeira, com regulação à escolha, impostos baixos, arbitragem privada, adesão por contrato e uso de bitcoin, em disputa judicial com Honduras.",
+    "flagPath": "/countries/flags/prospera.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": []
+  },
+  {
+    "id": "ilhas-cayman",
+    "name": "Ilhas Cayman (Reino Unido)",
+    "category": "Centro financeiro offshore",
+    "description": "Território britânico autogovernado no Caribe, sem imposto de renda, lucro ou herança, centro mundial de fundos e bancos offshore, parlamento eleito, maioria cristã e grande força de trabalho estrangeira.",
+    "flagPath": "/countries/flags/ilhas-cayman.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": [
+      "protestant"
+    ]
+  },
+  {
+    "id": "transnistria",
+    "name": "Transnístria (Moldávia)",
+    "category": "Região separatista neossoviética",
+    "description": "Território separatista da Moldávia sem reconhecimento internacional, apoiado por tropas russas, com símbolos soviéticos, economia dominada pelo conglomerado Sheriff, oposição contida e forte presença estatal.",
+    "flagPath": "/countries/flags/transnistria.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": []
+  },
+  {
+    "id": "tibete-china",
+    "name": "Tibete (China)",
+    "category": "Região autônoma sob controle partidário",
+    "description": "Região autônoma governada pelo Partido Comunista Chinês, com forte vigilância, budismo tibetano sob controle estatal, assimilação em mandarim, repressão ao separatismo e economia movida por obras e subsídios centrais.",
+    "flagPath": "/countries/flags/tibete-china.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": []
+  },
+  {
+    "id": "eua-dakota-do-sul",
+    "name": "Dakota do Sul (Estados Unidos)",
+    "category": "Região conservadora de baixo imposto",
+    "description": "Estado rural das Grandes Planícies sob domínio republicano, sem imposto de renda, com agropecuária, setor financeiro atraído pela desregulação, proibição quase total do aborto e forte defesa das armas.",
+    "flagPath": "/countries/flags/eua-dakota-do-sul.png",
+    "historical": false,
+    "region": true,
+    "period": "",
+    "vector": null,
+    "religions": [
+      "protestant"
+    ]
   }
 ]

@@ -6390,5 +6390,107 @@
       "moral": 21.1,
       "tecnologia": 73.3
     }
+  },
+  {
+    "countryId": "estado-wa",
+    "vector": {
+      "estrutura": 46.2,
+      "representacao": 7.9,
+      "poder": 88.0,
+      "imigracao": 59.4,
+      "diplomacia": 68.1,
+      "intervencao": 52.7,
+      "economia": 52.7,
+      "controle": 67.0,
+      "comercio": 50.2,
+      "religiao": 86.0,
+      "moral": 31.4,
+      "tecnologia": 64.0
+    }
+  },
+  {
+    "countryId": "prospera",
+    "vector": {
+      "estrutura": 86.4,
+      "representacao": 47.1,
+      "poder": 21.6,
+      "imigracao": 28.6,
+      "diplomacia": 23.5,
+      "intervencao": 66.2,
+      "economia": 6.5,
+      "controle": 12.1,
+      "comercio": 8.4,
+      "religiao": 67.9,
+      "moral": 56.1,
+      "tecnologia": 85.1
+    }
+  },
+  {
+    "countryId": "ilhas-cayman",
+    "vector": {
+      "estrutura": 45.1,
+      "representacao": 80.5,
+      "poder": 52.1,
+      "imigracao": 65.0,
+      "diplomacia": 26.0,
+      "intervencao": 61.8,
+      "economia": 32.7,
+      "controle": 32.3,
+      "comercio": 31.8,
+      "religiao": 28.1,
+      "moral": 25.5,
+      "tecnologia": 47.2
+    }
+  },
+  {
+    "countryId": "transnistria",
+    "vector": {
+      "estrutura": 23.9,
+      "representacao": 36.2,
+      "poder": 80.5,
+      "imigracao": 56.5,
+      "diplomacia": 52.5,
+      "intervencao": 51.8,
+      "economia": 50.0,
+      "controle": 64.3,
+      "comercio": 59.3,
+      "religiao": 48.4,
+      "moral": 17.5,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "countryId": "tibete-china",
+    "vector": {
+      "estrutura": 7.9,
+      "representacao": 13.9,
+      "poder": 89.7,
+      "imigracao": 77.5,
+      "diplomacia": 66.6,
+      "intervencao": 44.6,
+      "economia": 69.3,
+      "controle": 77.3,
+      "comercio": 60.5,
+      "religiao": 88.2,
+      "moral": 37.5,
+      "tecnologia": 46.0
+    }
+  },
+  {
+    "countryId": "eua-dakota-do-sul",
+    "vector": {
+      "estrutura": 68.0,
+      "representacao": 83.7,
+      "poder": 47.9,
+      "imigracao": 67.3,
+      "diplomacia": 71.5,
+      "intervencao": 29.0,
+      "economia": 19.1,
+      "controle": 18.9,
+      "comercio": 52.3,
+      "religiao": 25.9,
+      "moral": 16.4,
+      "tecnologia": 57.2
+    }
   }
 ]

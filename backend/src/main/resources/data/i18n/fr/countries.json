@@ -2254,5 +2254,41 @@
     "name": "Singapour de Lee Kuan Yew",
     "description": "Gouvernement de Lee Kuan Yew, marqué par l’hégémonie du PAP, l’opposition et la presse bridées, des lois sévères, l’industrialisation par capitaux étrangers, un port franc, le logement public massif et le service militaire obligatoire.",
     "category": "Autoritarisme développementiste"
+  },
+  {
+    "id": "estado-wa",
+    "name": "État Wa (Birmanie)",
+    "description": "Zone autonome à la frontière chinoise, dirigée par le Parti uni de l’État Wa, d’origine maoïste, avec sa propre armée, sans élections, des terres d’État et une économie minière, de caoutchouc et de commerce avec la Chine.",
+    "category": "Parti-État armé autonome"
+  },
+  {
+    "id": "prospera",
+    "name": "Próspera (Honduras)",
+    "description": "Zone économique privée sur l’île de Roatán gérée par une entreprise étrangère, avec réglementation au choix, impôts faibles, arbitrage privé, adhésion par contrat et usage du bitcoin, en litige juridique avec le Honduras.",
+    "category": "Zone privée libertarienne"
+  },
+  {
+    "id": "ilhas-cayman",
+    "name": "Îles Caïmans (Royaume-Uni)",
+    "description": "Territoire britannique autonome des Caraïbes sans impôt sur le revenu, les bénéfices ou les successions, pôle mondial des fonds et banques offshore, avec un parlement élu, une majorité chrétienne et de nombreux travailleurs étrangers.",
+    "category": "Centre financier offshore"
+  },
+  {
+    "id": "transnistria",
+    "name": "Transnistrie (Moldavie)",
+    "description": "Territoire séparatiste non reconnu de Moldavie, soutenu par des troupes russes, avec des symboles soviétiques, une économie dominée par le conglomérat Sheriff, une opposition bridée et une forte présence de l’État.",
+    "category": "Région séparatiste néosoviétique"
+  },
+  {
+    "id": "tibete-china",
+    "name": "Tibet (Chine)",
+    "description": "Région autonome dirigée par le Parti communiste chinois : forte surveillance, bouddhisme tibétain contrôlé par l’État, assimilation par le mandarin, répression du séparatisme et économie portée par des projets centraux et des subventions.",
+    "category": "Région autonome contrôlée par le parti"
+  },
+  {
+    "id": "eua-dakota-do-sul",
+    "name": "Dakota du Sud (États-Unis)",
+    "description": "État rural des Grandes Plaines dominé par les républicains, sans impôt sur le revenu, avec agriculture et élevage, un secteur financier attiré par la déréglementation, une interdiction quasi totale de l’avortement et un large droit aux armes.",
+    "category": "Région conservatrice à faible fiscalité"
   }
 ]

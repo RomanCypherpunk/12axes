@@ -2254,5 +2254,41 @@
     "name": "Singapur de Lee Kuan Yew",
     "description": "Gobierno de Lee Kuan Yew: dominio del PAP, oposición y prensa restringidas, leyes severas, industrialización impulsada por capital extranjero, puerto franco, vivienda pública masiva y servicio militar obligatorio.",
     "category": "Autoritarismo desarrollista"
+  },
+  {
+    "id": "estado-wa",
+    "name": "Estado Wa (Myanmar)",
+    "description": "Zona autónoma en la frontera con China, gobernada por el Partido del Estado Wa Unido, de raíz maoísta, con ejército propio, sin elecciones, tierra estatal y una economía de minería, caucho y comercio con China.",
+    "category": "Partido-Estado armado autónomo"
+  },
+  {
+    "id": "prospera",
+    "name": "Próspera (Honduras)",
+    "description": "Zona económica privada en la isla de Roatán gestionada por una empresa extranjera, con regulación a elegir, impuestos bajos, arbitraje privado, adhesión por contrato y uso de bitcoin, en disputa legal con Honduras.",
+    "category": "Zona privada libertaria"
+  },
+  {
+    "id": "ilhas-cayman",
+    "name": "Islas Caimán (Reino Unido)",
+    "description": "Territorio británico autogobernado del Caribe sin impuesto sobre la renta, las ganancias ni las herencias, centro mundial de fondos y bancos offshore, con parlamento electo, mayoría cristiana y muchos trabajadores extranjeros.",
+    "category": "Centro financiero offshore"
+  },
+  {
+    "id": "transnistria",
+    "name": "Transnistria (Moldavia)",
+    "description": "Territorio separatista no reconocido de Moldavia, respaldado por tropas rusas, con símbolos soviéticos, economía dominada por el conglomerado Sheriff, oposición contenida y fuerte presencia del Estado.",
+    "category": "Región separatista neosoviética"
+  },
+  {
+    "id": "tibete-china",
+    "name": "Tíbet (China)",
+    "description": "Región autónoma gobernada por el Partido Comunista de China, con fuerte vigilancia, budismo tibetano controlado por el Estado, asimilación al mandarín, represión del separatismo y economía impulsada por proyectos centrales y subsidios.",
+    "category": "Región autónoma controlada por el partido"
+  },
+  {
+    "id": "eua-dakota-do-sul",
+    "name": "Dakota del Sur (Estados Unidos)",
+    "description": "Estado rural de las Grandes Llanuras bajo dominio republicano, sin impuesto sobre la renta, con agricultura y ganadería, un sector financiero atraído por la desregulación, prohibición casi total del aborto y amplio derecho a las armas.",
+    "category": "Región conservadora de bajos impuestos"
   }
 ]
