@@ -31,30 +31,30 @@ import { shortResultUrl } from './shortLinks';
 
 // Os dois destaques ocupam a altura que sobra (a foto é que cresce ou encolhe): os blocos de baixo têm a altura do
 // próprio conteúdo e nada se sobrepõe, mesmo com nomes longos ou os "mais distantes" em várias linhas.
-const HERO_GAP = 22;
-const DIM_GAP = 18;
-const HERO_PADDING = 30;
-const DIM_PADDING = 22;
+export const HERO_GAP = 22;
+export const DIM_GAP = 18;
+export const HERO_PADDING = 30;
+export const DIM_PADDING = 22;
 const DIM_PHOTO_HEIGHT = 290;
 // Com os "mais distantes" em três linhas, os cartões de baixo cedem altura para os destaques.
 const DIM_PHOTO_COMPACT = 230;
 // Sem contraste, o destaque único não ocupa a largura toda: a foto ficaria tão baixa que cortaria o rosto.
 const SINGLE_HERO_WIDTH = 560;
-const NAME_LINE_HEIGHT = 1.12;
+export const NAME_LINE_HEIGHT = 1.12;
 const ROLE_LINE_HEIGHT = 1.25;
-const RADIUS = '36px';
+export const RADIUS = '36px';
 const BOX_BACKGROUND = 'rgba(0, 0, 0, 0.22)';
 
 /** Viva = o período não tem ano final ("1964–", "1948–presente"). Mesma regra do servidor. */
 const isAlive = (lifespan: string) => !/[–—-][^–—-]*\d/.test(lifespan ?? '');
 
 /** Uma ou duas linhas: vale para todos os cartões da mesma fileira, para fotos e textos ficarem alinhados. */
-function rowLines(texts: string[], weight: number, family: string, size: number, width: number): number {
+export function rowLines(texts: string[], weight: number, family: string, size: number, width: number): number {
   return texts.some((text) => textWidth(text, weight, size, family) > width) ? 2 : 1;
 }
 
 /** Um texto em no máximo `lines` linhas, numa altura fixa: a fonte diminui até caber. */
-function textBlock(text: string, lines: number, spec: { weight: number; family: string; max: number; min: number; lineHeight: number; width: number; color: string; marginTop: number }): HTMLElement {
+export function textBlock(text: string, lines: number, spec: { weight: number; family: string; max: number; min: number; lineHeight: number; width: number; color: string; marginTop: number }): HTMLElement {
   const height = Math.ceil(lines * spec.max * spec.lineHeight);
   const size = fitBlock(text, { weight: spec.weight, family: spec.family, width: spec.width, height, lineHeight: spec.lineHeight, max: spec.max, min: spec.min, tracking: 0 });
   return el('div', {
@@ -72,7 +72,7 @@ function textBlock(text: string, lines: number, spec: { weight: number; family: 
 }
 
 /** O rótulo em caixa-alta, numa linha só: a fonte diminui nos idiomas em que ele é comprido. */
-function caps(text: string, max: number, tracking: number, width: number, color: string): HTMLElement {
+export function caps(text: string, max: number, tracking: number, width: number, color: string): HTMLElement {
   const upper = text.toLocaleUpperCase(LANG);
   return el('div', {
     flex: '0 0 auto',
@@ -88,7 +88,7 @@ function caps(text: string, max: number, tracking: number, width: number, color:
   }, upper);
 }
 
-function percent(value: number, size: number, color: string): HTMLElement {
+export function percent(value: number, size: number, color: string): HTMLElement {
   return el('div', {
     flex: '0 0 auto',
     fontFamily: SHARE_FONT_DISPLAY,
@@ -108,8 +108,30 @@ function photo(match: PersonalityMatch, style: Partial<CSSStyleDeclaration>): HT
   return frame;
 }
 
-function textArea(padding: string): HTMLElement {
+export function textArea(padding: string): HTMLElement {
   return el('div', { flex: '0 0 auto', display: 'flex', flexDirection: 'column', padding, borderRadius: `0 0 ${RADIUS} ${RADIUS}`, background: BOX_BACKGROUND });
+}
+
+/** A etiqueta "Atual" ou "Histórica" no canto de cima do destaque. */
+export function eraChip(era: string, width: number, inner: number): HTMLElement {
+  const label = era.toLocaleUpperCase(LANG);
+  return el('div', {
+    position: 'absolute',
+    top: '22px',
+    left: '22px',
+    maxWidth: `${width - 44}px`,
+    padding: '12px 20px',
+    borderRadius: '999px',
+    background: 'rgba(0, 0, 0, 0.72)',
+    border: `2px solid ${rgba(P, 0.3)}`,
+    fontFamily: SHARE_FONT_BODY,
+    fontWeight: '600',
+    fontSize: `${fitFontSize(label, 600, SHARE_FONT_BODY, inner - 44, 1, 21, 13, 0.14)}px`,
+    letterSpacing: '0.14em',
+    lineHeight: '1.2',
+    whiteSpace: 'nowrap',
+    color: P
+  }, label);
 }
 
 /** A mais compatível de um tempo (atual ou histórica). */
@@ -118,24 +140,7 @@ function hero(match: PersonalityMatch, era: string | null, color: Palette, width
   const wrap = el('div', { flex: '0 0 auto', width: `${width}px`, display: 'flex', flexDirection: 'column', minHeight: '0' });
   const frame = photo(match, { flex: '1 1 0', minHeight: '0' });
   if (era) {
-    const label = era.toLocaleUpperCase(LANG);
-    frame.append(el('div', {
-      position: 'absolute',
-      top: '22px',
-      left: '22px',
-      maxWidth: `${width - 44}px`,
-      padding: '12px 20px',
-      borderRadius: '999px',
-      background: 'rgba(0, 0, 0, 0.55)',
-      border: `2px solid ${rgba(P, 0.3)}`,
-      fontFamily: SHARE_FONT_BODY,
-      fontWeight: '600',
-      fontSize: `${fitFontSize(label, 600, SHARE_FONT_BODY, inner - 44, 1, 21, 13, 0.14)}px`,
-      letterSpacing: '0.14em',
-      lineHeight: '1.2',
-      whiteSpace: 'nowrap',
-      color: P
-    }, label));
+    frame.append(eraChip(era, width, inner));
   }
   const text = textArea(`22px ${HERO_PADDING}px 28px`);
   text.append(

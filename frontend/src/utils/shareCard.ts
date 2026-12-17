@@ -977,7 +977,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
 
 type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
-  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'panel' | 'flagunder' | 'tint' | 'qr';
+  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'panel' | 'flagunder' | 'logofit' | 'tint' | 'qr';
 
 interface ShareImageSlot {
   kind: ShareImageKind;
@@ -1077,6 +1077,15 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       ctx.clip();
       drawCover(ctx, image, slot.rect, 0.2);
       if (slot.kind === 'photofade') drawBottomFade(ctx, slot.rect, slot.tint ?? base);
+    } else if (slot.kind === 'logofit') {
+      // O logo inteiro, sem deformar, sobre branco (que cobre a inicial usada quando o logo não carrega).
+      const { x, y, width, height } = slot.rect;
+      const scale = Math.min(width / image.naturalWidth, height / image.naturalHeight);
+      const logoWidth = image.naturalWidth * scale;
+      const logoHeight = image.naturalHeight * scale;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(x, y, width, height);
+      ctx.drawImage(image, x + (width - logoWidth) / 2, y + (height - logoHeight) / 2, logoWidth, logoHeight);
     } else if (slot.kind === 'flagfit') {
       drawFlagFit(ctx, image, slot.rect);
     } else if (slot.kind === 'flagcover') {
