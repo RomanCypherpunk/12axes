@@ -5,6 +5,7 @@ import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/per
 import { SafeImg } from '../editorial/primitives';
 import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from './parts';
 import { ProfileSheet } from './ProfileSheet';
+import { ArtCard } from './ArtCard';
 
 interface PersonalitiesSectionProps {
   axes: Axis[];
@@ -72,6 +73,7 @@ export function PersonalitiesSection({ top, contrast, dimensions, distant, axes,
   const [info, setInfo] = useState<PersonalityMatch | null>(null);
 
   const [tab, setTab] = useState<'top' | 'contrast'>('top');
+  const shown = contrast && tab === 'contrast' ? contrast : top;
   const eraLabel = (match: PersonalityMatch) => (isAlive(match.lifespan) ? t.personalityCurrentTab : t.personalityHistoricalTab);
 
   return (
@@ -91,11 +93,16 @@ export function PersonalitiesSection({ top, contrast, dimensions, distant, axes,
         />
       )}
       {/* A chave remonta o card ao trocar de aba: o "saber mais" aberto não passa para a outra pessoa. */}
-      {contrast && tab === 'contrast' ? (
-        <PersonalityHero key={contrast.personalityId} match={contrast} />
-      ) : (
-        <PersonalityHero key={top.personalityId} match={top} />
-      )}
+      <ArtCard
+        key={shown.personalityId}
+        visual={<Portrait match={shown} className="e-art-img" />}
+        compatibility={shown.compatibility}
+        name={shown.name}
+        role={shown.role}
+        eyebrow={shown.lifespan}
+        description={shown.description}
+        profile={{ kind: 'personality', id: shown.personalityId }}
+      />
 
       <DimList items={personalityDimItems(dimensions, setInfo)} />
 

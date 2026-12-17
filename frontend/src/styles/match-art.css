@@ -1,0 +1,62 @@
+/* Teste de layout: a personalidade mais compatível dentro do cartão de arquétipo (archetype.css), na cor do espectro. */
+.e-art-wrap{container-type:inline-size}
+/* No escuro --cat vira o tom pastel do espectro: o fundo usa sempre o tom cheio, para o texto claro aparecer. */
+.e-art-card{--arch:var(--cat-base,var(--cat))}
+.e-art-card .e-arch-art .e-art-img{display:flex;align-items:center;justify-content:center;width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:center top;font-size:64px;font-weight:700}
+.e-art-card .e-arch-art::after{display:none}
+.e-art-match{display:flex;align-items:center;gap:12px;margin:0 0 10px;color:#fff}
+.e-art-match strong{font-family:var(--font-display,'Sora',sans-serif);font-size:clamp(40px,8cqw,56px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.e-art-card .e-arch-body h3{margin:0 0 14px;color:#fff;font-family:var(--font-display,'Sora',sans-serif);font-size:clamp(26px,5cqw,40px);letter-spacing:-.04em;line-height:1.08;text-wrap:balance}
+.e-art-card h3 a{color:inherit;text-decoration:none}
+.e-art-card h3 a:hover{text-decoration:underline}
+/* Como o cartão de compartilhar o resultado, na cor do espectro: a foto 1:1 se dissolvendo nela e, ao lado (embaixo no
+   celular), percentual, rótulo, nome, papel e o "saber mais". */
+.e-art-card{background:var(--arch)}
+.e-art-card .e-art-match{margin:0;color:var(--cat-pastel,var(--cat-bg))}
+.e-art-kicker{margin:8px 0 6px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--cat-pastel,var(--cat-bg))}
+.e-art-card .e-arch-body h3{margin:0}
+.e-art-role{margin:6px 0 16px;font-size:14px;line-height:1.35;color:rgba(255,255,255,.82)}
+@media screen{
+  .e-art-card .e-arch-toggle{display:inline-flex;align-self:flex-start}
+  .e-art-card .e-arch-toggle[aria-expanded=true]{margin-bottom:16px}
+  .e-art-card .e-arch-more.is-closed{display:none}
+}
+@media print{.e-art-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+/* Sempre deitado, também no celular: foto à esquerda, informações à direita. No computador a foto 1:1 dita a altura. */
+.e-art-card.e-arch-card{grid-template-columns:1fr 1fr}
+.e-art-card .e-arch-art .e-art-img{height:100%;-webkit-mask-image:linear-gradient(to right,#000 72%,transparent);mask-image:linear-gradient(to right,#000 72%,transparent)}
+@container (max-width:520px){
+  .e-art-card.e-arch-card{grid-template-columns:44% minmax(0,1fr);grid-template-rows:auto auto auto auto auto auto}
+  .e-art-card .e-arch-art{grid-column:1;grid-row:1/6}
+  .e-art-card .e-arch-art .e-art-img{position:absolute;inset:0;aspect-ratio:auto;-webkit-mask-image:linear-gradient(to right,#000 76%,transparent);mask-image:linear-gradient(to right,#000 76%,transparent)}
+  /* O corpo se desfaz para a descrição aberta ocupar a largura toda, abaixo da foto. */
+  .e-art-card .e-arch-body{display:contents}
+  .e-art-card .e-art-match,.e-art-card .e-art-kicker,.e-art-card .e-arch-body h3,.e-art-card .e-art-role,.e-art-card .e-arch-toggle{grid-column:2;padding:0 12px 0 6px}
+  .e-art-card .e-art-match{padding-top:28px}
+  .e-art-card .e-art-match strong{font-size:34px}
+  .e-art-card .e-art-kicker{margin:6px 0 4px;font-size:10px;letter-spacing:.12em}
+  .e-art-card .e-arch-body h3{font-size:20px}
+  .e-art-card .e-art-role{margin:4px 0 10px;font-size:12px}
+  .e-art-card .e-arch-toggle{margin:0;padding-bottom:28px;font-size:12px}
+  .e-art-card .e-arch-more{grid-column:1/-1;padding:14px 18px 18px}
+}
+/* Também próximos: foto quadrada no canto e, ao lado, porcentagem, categoria e nome. */
+.e-panel .e-art-wrap~.e-dims .e-dim-row{--foto:104px;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:4px;min-height:var(--foto);padding:10px 12px 10px calc(var(--foto) + 14px);overflow:hidden}
+.e-panel .e-art-wrap~.e-dims .e-dim-row>.e-avatar{position:absolute;left:0;top:calc(50% - var(--foto) / 2);width:var(--foto);height:var(--foto);border-radius:0;object-fit:cover;object-position:center top}
+.e-panel .e-art-wrap~.e-dims .e-dim-row>.e-pctc{order:-1;font-size:24px;text-align:left;min-width:0}
+/* Três colunas no computador: foto menor para o texto caber. */
+@media (min-width:721px){
+  .e-panel .e-art-wrap~.e-dims .e-dim-row{--foto:90px;gap:1px;padding:3px 6px 3px calc(var(--foto) + 10px)}
+  /* A foto tem a altura inteira do cartão. */
+  .e-panel .e-art-wrap~.e-dims .e-dim-row>.e-avatar{top:0;height:100%}
+  .e-panel .e-art-wrap~.e-dims .e-dim-row>.e-pctc{font-size:19px}
+  .e-panel .e-art-wrap~.e-dims .e-dim-row strong{font-size:12.5px;line-height:1.25;margin-top:0}
+  .e-panel .e-art-wrap~.e-dims .e-dim{font-size:9.5px;letter-spacing:.04em;overflow-wrap:anywhere}
+}
+/* Celular: foto e cartão cerca de 30% menores, com o texto mais justo para caber. */
+@media (max-width:720px){
+  .e-panel .e-art-wrap~.e-dims .e-dim-row{--foto:74px;gap:1px;padding-top:4px;padding-bottom:4px;border-radius:16px}
+  .e-panel .e-art-wrap~.e-dims .e-dim-row>.e-pctc{font-size:18px}
+  .e-panel .e-art-wrap~.e-dims .e-dim{font-size:9px;line-height:1.3}
+  .e-panel .e-art-wrap~.e-dims .e-dim-row strong{font-size:12.5px;line-height:1.25;margin-top:0}
+}
