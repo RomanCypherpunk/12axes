@@ -114,6 +114,12 @@ export interface Strings {
   resumeContinue: string;
   resumeDiscard: string;
   resumeUnavailable: string;
+  /** Cabeçalho dos resultados. */
+  heroYourResult: string;
+  heroMatch: (name: string) => string;
+  heroNearestPerson: string;
+  heroNearestCountry: string;
+  heroNearestParty: string;
   doneTitle: string;
   doneBody: (name: string) => string;
   /** Rótulo da home sobre o cartão de quem já fez o teste. */

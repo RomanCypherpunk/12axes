@@ -20,12 +20,12 @@ import { IdeologiesSection } from '../results/IdeologiesSection';
 import { PartiesSection } from '../results/PartiesSection';
 import { PersonalitiesSection } from '../results/PersonalitiesSection';
 import { PoliticalCompassSection } from '../results/PoliticalCompassSection';
-import { PhraseSection } from '../results/PhraseSection';
 import { ResultsNav } from '../results/ResultsNav';
 import { applyGovernmentSwaps, loadGovernmentPicks, loadGovernmentSwaps, saveGovernmentPicks, saveGovernmentSwaps, type GovernmentPicks, type GovernmentSwaps } from '../../utils/governmentSwaps';
 import { SharePreviewSection } from '../results/SharePreviewSection';
 import { SignatureSection } from '../results/SignatureSection';
 import { ArchetypeSection } from '../results/ArchetypeSection';
+import { ResultsHero } from '../results/ResultsHero';
 import { findArchetypes } from '../../utils/archetype';
 import { SpectraSection } from '../results/SpectraSection';
 import { computeCompass } from '../../utils/politicalCompass';
@@ -40,7 +40,7 @@ import { PreviewSwitch } from '../results/PreviewSwitch';
 import { usePremiumAccess } from '../results/usePremiumAccess';
 import { LockIcon } from '../results/LockIcon';
 import { SectionShareButton, type ShareKind } from '../results/SectionShareButton';
-import { CsvIcon, DownloadIcon, Ring, ShareImageIcon } from './primitives';
+import { CsvIcon, DownloadIcon, ShareImageIcon } from './primitives';
 import { downloadRankingXlsx } from '../../utils/rankingXlsx';
 import { track } from '../../utils/analytics';
 import { pdfButtonAction } from '../../utils/pdfAccess';
@@ -324,27 +324,10 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   );
 
   const screen = (
-    <main className="ed e-res" id="resultados" style={catStyle(top.category, top.ideologyId) as CSSProperties}>
+    <main className="ed e-res has-hero" id="resultados" style={catStyle(top.category, top.ideologyId) as CSSProperties}>
+      <ResultsHero result={result} />
       <div className="e-wrap e-res-grid">
         <div className="e-res-main">
-          <header className="e-res-head">
-            <h1>
-              {t.resultsH1Pre}
-              <span>{t.resultsH1Em}</span>
-            </h1>
-          </header>
-
-          <article className="e-panel e-top">
-            <div className="e-top-head">
-              <div>
-                <span className="e-tag e-tag-solid">{top.category}</span>
-                <h2 className={top.name.length >= 18 ? 'e-long-name' : undefined}>{top.name}</h2>
-              </div>
-              <Ring pct={top.compatibility} size={120} stroke={6} />
-            </div>
-            <PhraseSection match={top} />
-          </article>
-
           {/* Cartão do resultado e as ações (compartilhar e PDF completo): logo depois da ideologia. */}
           <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
 
