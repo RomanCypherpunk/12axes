@@ -2143,3 +2143,13 @@ html[data-quiz-theme="dark"] .e-near-tile-logo{background:#E4E1D6}
 @media (max-width:720px){.e-home-last,.e-home-last .e-share-stage{min-height:520px}}
 /* Em uma coluna, quem já fez o teste vê o próprio resultado antes das opções de quiz. */
 @media (max-width:980px){.e-hero .e-wrap>.e-hero-result.is-mine{order:-1;margin-top:0}.e-hero .e-wrap>.e-hero-result.is-mine .e-hero-example-label{margin-top:0}}
+/* Compartilhar e PDF do resultado com o mesmo tamanho: o contorno duplo do de compartilhar passa 4,5px para fora de cada
+   lado, por isso o outro é 9px maior. No celular os dois ocupam a largura toda. */
+.ed .e-actions{align-items:center}
+.ed .e-actions .e-btn-share{min-height:50px}
+.ed .e-actions .e-btn-ghost{min-height:59px}
+@media (max-width:640px){
+  .ed .e-actions{flex-direction:column;align-items:stretch}
+  .ed .e-actions .e-btn{width:100%;justify-content:center}
+  .ed .e-actions .e-btn-share{width:calc(100% - 10px)}
+}

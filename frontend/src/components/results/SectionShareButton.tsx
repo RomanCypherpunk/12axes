@@ -2,6 +2,7 @@ import type { KeyboardEvent, MouseEvent, ReactNode } from 'react';
 import { ARCHETYPE_LABELS } from '../../data/archetypes';
 import { LANG, t } from '../../i18n';
 import { PoleIcon } from '../AxisIcon';
+import { SHARE_BUTTON_ICONS, type FilledShareIcon } from './shareButtonIcons';
 
 /** Os cartões de compartilhamento que uma seção da página pode gerar. */
 export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'archetype' | 'government' | 'areas' | 'timeline' | 'living' | 'map' | 'spectra';
@@ -20,50 +21,23 @@ const LABELS: Record<ShareKind, () => string> = {
   spectra: () => t.shareSpectraCta
 };
 
-// Os ícones: países usa a bandeira do polo "Protecionismo"; os outros são traços simples, no mesmo estilo dos ícones dos botões.
+// Os ícones: países usa a bandeira do polo "Protecionismo"; os de `SHARE_BUTTON_ICONS` são preenchidos; o resto é de traço.
 function ShareIcon({ kind }: { kind: ShareKind }) {
   if (kind === 'countries') {
     return <PoleIcon axisId="comercio" side="left" className="e-arr" />;
   }
+  // O candidato das eleições usa a mesma urna dos partidos.
+  const filled = (SHARE_BUTTON_ICONS as Partial<Record<ShareKind, FilledShareIcon>>)[kind === 'elections' ? 'parties' : kind];
+  if (filled) {
+    return (
+      // `.e-arr` desenha só o contorno: o preenchimento vem por cima, no estilo.
+      <svg className="e-arr" viewBox={filled.viewBox} aria-hidden="true" style={{ fill: 'currentColor', stroke: 'none' }}>
+        <path d={filled.d} fillRule={filled.evenOdd ? 'evenodd' : undefined} clipRule={filled.evenOdd ? 'evenodd' : undefined} />
+      </svg>
+    );
+  }
   return (
     <svg className="e-arr" viewBox="0 0 24 24" aria-hidden="true">
-      {kind === 'personalities' && (
-        <>
-          <circle cx="12" cy="8" r="4" />
-          <path d="M4 21a8 8 0 0 1 16 0" />
-        </>
-      )}
-      {kind === 'parties' && (
-        <>
-          <path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
-          <path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
-          <path d="M3 20a5 5 0 0 1 10 0" />
-          <path d="M11 20a5 5 0 0 1 10 0" />
-        </>
-      )}
-      {kind === 'elections' && (
-        <>
-          <path d="M5 10h14v10H5z" />
-          <path d="M9 10V6l3 3 3-3v4" />
-          <path d="M9 15h6" />
-        </>
-      )}
-      {kind === 'archetype' && (
-        <>
-          <path d="M12 3 4 6v6c0 4.5 3.4 7.7 8 9 4.6-1.3 8-4.5 8-9V6z" />
-          <path d="m9 12 2 2 4-4" />
-        </>
-      )}
-      {kind === 'government' && (
-        <>
-          <path d="M5 11h14" />
-          <path d="M7 11v8" />
-          <path d="M17 11v8" />
-          <path d="M12 5v14" />
-          <path d="M4 19h16" />
-          <path d="m12 4 8 4H4z" />
-        </>
-      )}
       {kind === 'areas' && (
         <>
           <circle cx="12" cy="12" r="9" />
@@ -76,19 +50,6 @@ function ShareIcon({ kind }: { kind: ShareKind }) {
         <>
           <circle cx="12" cy="12" r="9" />
           <path d="M12 7v5l3 2" />
-        </>
-      )}
-      {kind === 'map' && (
-        <>
-          <path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2z" />
-          <path d="M9 4v14M15 6v14" />
-        </>
-      )}
-      {kind === 'spectra' && (
-        <>
-          <circle cx="12" cy="12" r="9" />
-          <circle cx="12" cy="12" r="3" />
-          <path d="M12 3v6M12 15v6M3 12h6M15 12h6" />
         </>
       )}
       {kind === 'living' && (
