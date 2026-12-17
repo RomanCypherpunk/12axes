@@ -6011,5 +6011,65 @@
     "religions": [
       "protestant"
     ]
+  },
+  {
+    "id": "eua-de-obama",
+    "name": "Estados Unidos de Obama",
+    "category": "República liberal-reformista",
+    "description": "Estados Unidos sob Obama: resposta à crise de 2008 com estímulo e nova regulação financeira, ampliação da cobertura de saúde, pauta social liberal, diplomacia multilateral e uso de drones no exterior.",
+    "flagPath": "/countries/flags/estados-unidos.gif",
+    "historical": true,
+    "period": "2009–2017",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States.svg",
+    "flagNote": "Bandeira dos Estados Unidos com 50 estrelas, a mesma no período.",
+    "religions": []
+  },
+  {
+    "id": "eua-de-clinton",
+    "name": "Estados Unidos de Clinton",
+    "category": "República liberal de terceira via",
+    "description": "Estados Unidos sob Clinton: centrismo de terceira via, equilíbrio fiscal, livre comércio, desregulação financeira, reforma restritiva da assistência social, lei penal dura e intervenções nos Bálcãs.",
+    "flagPath": "/countries/flags/estados-unidos.gif",
+    "historical": true,
+    "period": "1993–2001",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States.svg",
+    "flagNote": "Bandeira dos Estados Unidos com 50 estrelas, a mesma no período.",
+    "religions": []
+  },
+  {
+    "id": "reino-unido-de-tony-blair",
+    "name": "Reino Unido de Tony Blair",
+    "category": "Monarquia parlamentar de terceira via",
+    "description": "Reino Unido do Novo Trabalhismo: economia de mercado com mais gasto em saúde e educação, independência do Banco da Inglaterra, devolução à Escócia e Gales, legislação de segurança dura e intervenções no exterior.",
+    "flagPath": "/countries/flags/reino-unido.gif",
+    "historical": true,
+    "period": "1997–2007",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom.svg",
+    "flagNote": "Bandeira do Reino Unido, a mesma no período.",
+    "religions": []
+  },
+  {
+    "id": "china-de-deng-xiaoping",
+    "name": "China de Deng Xiaoping",
+    "category": "Socialismo de reforma e abertura",
+    "description": "China da reforma e abertura: o Partido Comunista mantém o monopólio do poder enquanto descoletiviza o campo, cria zonas econômicas especiais, atrai capital estrangeiro e moderniza ciência e indústria.",
+    "flagPath": "/countries/flags/china.gif",
+    "historical": true,
+    "period": "1978–1992",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
+    "flagNote": "Bandeira da República Popular da China, a mesma no período.",
+    "religions": []
   }
 ]

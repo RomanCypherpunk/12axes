@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-17T00:50:29Z",
+  "lastUpdated": "2026-12-17T01:28:00Z",
   "personality": {
     "totalProfiles": 903,
     "pending": [],
@@ -1209,7 +1209,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 382,
+    "totalProfiles": 386,
     "pending": [],
     "done": [
       "brasil",
@@ -1593,7 +1593,11 @@
       "ilhas-cayman",
       "transnistria",
       "tibete-china",
-      "eua-dakota-do-sul"
+      "eua-dakota-do-sul",
+      "eua-de-obama",
+      "eua-de-clinton",
+      "reino-unido-de-tony-blair",
+      "china-de-deng-xiaoping"
     ]
   },
   "totalProfiles": 1207,

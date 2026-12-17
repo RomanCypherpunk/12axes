@@ -2290,5 +2290,29 @@
     "name": "Dakota du Sud (États-Unis)",
     "description": "État rural des Grandes Plaines dominé par les républicains, sans impôt sur le revenu, avec agriculture et élevage, un secteur financier attiré par la déréglementation, une interdiction quasi totale de l’avortement et un large droit aux armes.",
     "category": "Région conservatrice à faible fiscalité"
+  },
+  {
+    "id": "eua-de-obama",
+    "name": "Les États-Unis d’Obama",
+    "description": "Les États-Unis sous Obama : relance et nouvelle régulation financière après la crise de 2008, couverture santé élargie, programme socialement libéral, diplomatie multilatérale et guerre des drones à l’étranger.",
+    "category": "République libérale réformiste"
+  },
+  {
+    "id": "eua-de-clinton",
+    "name": "Les États-Unis de Clinton",
+    "description": "Les États-Unis sous Clinton : centrisme de la troisième voie, budgets équilibrés, libre-échange, déréglementation financière, réforme restrictive de l’aide sociale, lois pénales sévères et interventions dans les Balkans.",
+    "category": "République libérale de la troisième voie"
+  },
+  {
+    "id": "reino-unido-de-tony-blair",
+    "name": "Le Royaume-Uni de Tony Blair",
+    "description": "Le Royaume-Uni sous le New Labour : économie de marché, plus de dépenses pour la santé et l’éducation, Banque d’Angleterre indépendante, dévolution à l’Écosse et au pays de Galles, lois sécuritaires dures et interventions extérieures.",
+    "category": "Monarchie parlementaire de la troisième voie"
+  },
+  {
+    "id": "china-de-deng-xiaoping",
+    "name": "La Chine de Deng Xiaoping",
+    "description": "La Chine de la réforme et de l’ouverture : le Parti communiste garde le monopole du pouvoir tout en décollectivisant l’agriculture, en créant des zones économiques spéciales, en attirant des capitaux étrangers et en modernisant science et industrie.",
+    "category": "Socialisme de réforme et d’ouverture"
   }
 ]

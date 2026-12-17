@@ -2290,5 +2290,29 @@
     "name": "Dakota del Sur (Estados Unidos)",
     "description": "Estado rural de las Grandes Llanuras bajo dominio republicano, sin impuesto sobre la renta, con agricultura y ganadería, un sector financiero atraído por la desregulación, prohibición casi total del aborto y amplio derecho a las armas.",
     "category": "Región conservadora de bajos impuestos"
+  },
+  {
+    "id": "eua-de-obama",
+    "name": "Estados Unidos de Obama",
+    "description": "Estados Unidos bajo Obama: estímulo y nueva regulación financiera tras la crisis de 2008, ampliación de la cobertura sanitaria, agenda socialmente liberal, diplomacia multilateral y guerra con drones en el exterior.",
+    "category": "República liberal reformista"
+  },
+  {
+    "id": "eua-de-clinton",
+    "name": "Estados Unidos de Clinton",
+    "description": "Estados Unidos bajo Clinton: centrismo de Tercera Vía, presupuestos equilibrados, libre comercio, desregulación financiera, una reforma restrictiva de la asistencia social, leyes penales duras e intervenciones en los Balcanes.",
+    "category": "República liberal de Tercera Vía"
+  },
+  {
+    "id": "reino-unido-de-tony-blair",
+    "name": "Reino Unido de Tony Blair",
+    "description": "El Reino Unido bajo el Nuevo Laborismo: economía de mercado con más gasto en salud y educación, Banco de Inglaterra independiente, autonomía para Escocia y Gales, leyes de seguridad duras e intervenciones en el exterior.",
+    "category": "Monarquía parlamentaria de Tercera Vía"
+  },
+  {
+    "id": "china-de-deng-xiaoping",
+    "name": "La China de Deng Xiaoping",
+    "description": "China de la reforma y apertura: el Partido Comunista mantiene el monopolio del poder mientras descolectiviza la agricultura, crea zonas económicas especiales, atrae capital extranjero y moderniza la ciencia y la industria.",
+    "category": "Socialismo de reforma y apertura"
   }
 ]

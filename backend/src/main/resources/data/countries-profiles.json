@@ -4269,18 +4269,18 @@
   {
     "countryId": "polonia-lituania",
     "vector": {
-      "estrutura": 78.0,
-      "representacao": 81.7,
-      "poder": 40.0,
-      "imigracao": 31.4,
-      "diplomacia": 47.4,
-      "intervencao": 55.0,
-      "economia": 22.0,
-      "controle": 24.2,
-      "comercio": 24.4,
-      "religiao": 22.2,
-      "moral": 9.9,
-      "tecnologia": 32.4
+      "estrutura": 72.1,
+      "representacao": 72.6,
+      "poder": 40.9,
+      "imigracao": 36.3,
+      "diplomacia": 46.2,
+      "intervencao": 52.6,
+      "economia": 23.2,
+      "controle": 29.3,
+      "comercio": 26.6,
+      "religiao": 21.1,
+      "moral": 13.1,
+      "tecnologia": 32.1
     }
   },
   {
@@ -6491,6 +6491,74 @@
       "religiao": 25.9,
       "moral": 16.4,
       "tecnologia": 57.2
+    }
+  },
+  {
+    "countryId": "eua-de-obama",
+    "vector": {
+      "estrutura": 46.0,
+      "representacao": 82.5,
+      "poder": 47.9,
+      "imigracao": 30.9,
+      "diplomacia": 47.5,
+      "intervencao": 28.9,
+      "economia": 49.6,
+      "controle": 58.9,
+      "comercio": 37.5,
+      "religiao": 58.6,
+      "moral": 70.0,
+      "tecnologia": 60.9
+    }
+  },
+  {
+    "countryId": "eua-de-clinton",
+    "vector": {
+      "estrutura": 48.6,
+      "representacao": 81.5,
+      "poder": 55.0,
+      "imigracao": 37.7,
+      "diplomacia": 51.0,
+      "intervencao": 25.5,
+      "economia": 33.4,
+      "controle": 47.8,
+      "comercio": 22.7,
+      "religiao": 50.9,
+      "moral": 43.6,
+      "tecnologia": 58.6
+    }
+  },
+  {
+    "countryId": "reino-unido-de-tony-blair",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 72.5,
+      "poder": 64.2,
+      "imigracao": 45.7,
+      "diplomacia": 58.9,
+      "intervencao": 23.2,
+      "economia": 42.5,
+      "controle": 36.3,
+      "comercio": 19.3,
+      "religiao": 45.0,
+      "moral": 60.9,
+      "tecnologia": 62.0
+    }
+  },
+  {
+    "countryId": "china-de-deng-xiaoping",
+    "vector": {
+      "estrutura": 27.8,
+      "representacao": 15.9,
+      "poder": 88.8,
+      "imigracao": 68.5,
+      "diplomacia": 58.2,
+      "intervencao": 63.2,
+      "economia": 59.1,
+      "controle": 70.5,
+      "comercio": 55.2,
+      "religiao": 91.6,
+      "moral": 34.1,
+      "tecnologia": 77.7
     }
   }
 ]
