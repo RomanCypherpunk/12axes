@@ -1,10 +1,11 @@
-import { useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisResult, CountryDimensionMatch, CountryGroup, CountryMatch, ProfileDimension } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { splitName } from '../../utils/countryMapData';
 import { SafeImg } from '../editorial/primitives';
 import { ProfileSheet } from './ProfileSheet';
+import { COUNTRY_TAB_EVENT } from './countryTab';
 import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from './parts';
 
 interface CountriesSectionProps {
@@ -69,6 +70,11 @@ export function countryFarItems(distant: CountryMatch[]): FarItem[] {
 
 export function CountriesSection({ current, historical, dimensions, groups, distant, axes, results, title, id, header, footer }: CountriesSectionProps) {
   const [tab, setTab] = useState<CountryGroup['group']>('current');
+  useEffect(() => {
+    const show = (event: Event) => setTab((event as CustomEvent<CountryGroup['group']>).detail);
+    window.addEventListener(COUNTRY_TAB_EVENT, show);
+    return () => window.removeEventListener(COUNTRY_TAB_EVENT, show);
+  }, []);
   const groupLabels = { current: t.countryGroupCurrent, historical: t.countryGroupHistorical, region: t.countryGroupRegion };
   const group = groups?.find((item) => item.group === tab) ?? groups?.[0];
   const shown = group ? group.top : tab === 'current' ? current : historical;

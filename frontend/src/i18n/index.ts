@@ -118,8 +118,8 @@ export interface Strings {
   heroYourResult: string;
   heroMatch: (name: string) => string;
   heroNearestPerson: string;
-  heroNearestCountry: string;
-  heroNearestParty: string;
+  heroNearestCurrent: string;
+  heroNearestHistorical: string;
   doneTitle: string;
   doneBody: (name: string) => string;
   /** Rótulo da home sobre o cartão de quem já fez o teste. */

@@ -4,19 +4,24 @@ import { t } from '../../i18n';
 import type { QuizResult } from '../../types/quiz';
 import { resolveIdeologyColor } from '../../utils/ideologyColors';
 import { PhraseSection } from './PhraseSection';
-import { nearestCountry } from '../../utils/nearestCountry';
+import { showCountryTab } from './countryTab';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import { SafeImg } from '../editorial/primitives';
 
 /**
  * Cabeçalho dos resultados: uma faixa de fora a fora na cor do espectro, com a ideologia à esquerda e, à direita, a
- * compatibilidade, a personalidade e o país mais próximos. O menu "Nesta página" começa abaixo dela.
+ * compatibilidade, a personalidade, o país atual e o regime histórico mais próximos. O menu "Nesta página" começa abaixo dela.
  */
 export function ResultsHero({ result }: { result: QuizResult }) {
   const top = result.topMatch;
   const color = resolveIdeologyColor(top.category, top.ideologyId);
-  const country = nearestCountry(result);
+  // O país de hoje e o regime do passado mais próximos, os mesmos das abas "Atuais" e "Históricos" da seção de países.
+  const topOf = (name: 'current' | 'historical') => result.countryGroups?.find((group) => group.group === name)?.top;
+  const countries = [
+    { tab: 'current' as const, label: t.heroNearestCurrent, match: topOf('current') ?? result.topCountryMatch },
+    { tab: 'historical' as const, label: t.heroNearestHistorical, match: topOf('historical') ?? result.topHistoricalCountryMatch }
+  ];
   const person = result.topPersonalityMatch;
 
   const hero = useTintedNav('.e-nav', color.base);
@@ -49,16 +54,19 @@ export function ResultsHero({ result }: { result: QuizResult }) {
                 </a>
               </li>
             )}
-            {country && (
-              <li>
-                <a href="#paises">
-                  <SafeImg className="e-rhero-flag" src={resolveCountryFlagSrc(country.flagPath)} alt="" fallback="" />
-                  <span>
-                    <em>{t.heroNearestCountry}</em>
-                    <strong>{country.name}</strong>
-                  </span>
-                </a>
-              </li>
+            {countries.map(
+              ({ tab, label, match }) =>
+                match && (
+                  <li key={tab}>
+                    <a href="#paises" onClick={() => showCountryTab(tab)}>
+                      <SafeImg className="e-rhero-flag" src={resolveCountryFlagSrc(match.flagPath)} alt="" fallback="" />
+                      <span>
+                        <em>{label}</em>
+                        <strong>{match.name}</strong>
+                      </span>
+                    </a>
+                  </li>
+                )
             )}
           </ul>
         </div>
