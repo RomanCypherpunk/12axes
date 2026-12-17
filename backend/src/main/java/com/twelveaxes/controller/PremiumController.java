@@ -98,17 +98,29 @@ public class PremiumController {
         }
 
         String normalizedReligion = ReligionFilter.normalize(religion, region);
+        ResultRequest answers = answersFor(request, values, lang);
+        return answers == null
+                ? premiumReportService.report(axes, lang, normalizedReligion)
+                : premiumReportService.report(answers, lang, normalizedReligion);
+    }
+
+    /**
+     * As respostas so entram se ainda produzirem exatamente estes 12 valores: o relatorio de um resultado nao mostra o
+     * que pesou nas respostas de outro. Quando nao batem, sao ignoradas em vez de recusadas: o navegador guarda o que
+     * foi respondido no dia do quiz, e o banco de perguntas muda depois. Recusar trancava quem ja pagou.
+     */
+    private ResultRequest answersFor(PremiumRequest request, List<Double> values, String lang) {
         if (request.answers() == null || request.answers().isEmpty()) {
-            return premiumReportService.report(axes, lang, normalizedReligion);
+            return null;
         }
-        // Com respostas, elas precisam produzir exatamente estes 12 valores: o relatorio de um resultado nao
-        // mostra o que pesou nas respostas de outro.
         ResultRequest answers = new ResultRequest(request.answers(), "short", request.archetype());
-        List<Double> fromAnswers = scoringService.score(answers, lang).stream().map(AxisResult::leftPercent).toList();
-        if (!EntitlementToken.hashOf(fromAnswers).equals(EntitlementToken.hashOf(values))) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "As respostas nao correspondem ao resultado informado");
+        try {
+            List<Double> fromAnswers = scoringService.score(answers, lang).stream().map(AxisResult::leftPercent).toList();
+            return EntitlementToken.hashOf(fromAnswers).equals(EntitlementToken.hashOf(values)) ? answers : null;
+        } catch (ResponseStatusException e) {
+            LOG.info("Respostas antigas ignoradas no relatorio: {}", e.getReason());
+            return null;
         }
-        return premiumReportService.report(answers, lang, normalizedReligion);
     }
 
     /**

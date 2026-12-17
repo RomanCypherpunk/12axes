@@ -189,15 +189,22 @@ class PremiumControllerTest {
                 .andExpect(jsonPath("$.axisAnalysis[0].impacts.length()").isNotEmpty());
     }
 
+    // O comprador abre o relatório semanas depois: o banco de perguntas pode ter mudado e as respostas guardadas no
+    // navegador já não batem. O que ele pagou é o relatório dos 12 valores, que sai sem o detalhe das respostas.
     @Test
-    void rejectsAnswersThatDoNotProduceTheGivenVector() throws Exception {
+    void staleAnswersDoNotLockTheBuyerOutOfTheReport() throws Exception {
         String token = entitlementToken.issue(hashOf(mixed()), PAYMENT, Duration.ofDays(365));
-        java.util.Map<String, Object> mismatch = new java.util.LinkedHashMap<>();
-        mismatch.put("v", scoringService.score(mixed(), "pt").stream().map(axis -> String.valueOf(axis.leftPercent()))
-                .collect(java.util.stream.Collectors.joining(",")));
-        mismatch.put("answers", neutral().answers());
+        String vector = scoringService.score(mixed(), "pt").stream().map(axis -> String.valueOf(axis.leftPercent()))
+                .collect(java.util.stream.Collectors.joining(","));
+        List<Object> removedQuestion = new java.util.ArrayList<>(mixed().answers());
+        removedQuestion.add(new SubmittedAnswer("comercio_removida", AnswerValue.NEUTRAL));
 
-        reportWith(objectMapper.writeValueAsString(mismatch), token).andExpect(status().isBadRequest());
+        for (Object answers : List.of(neutral().answers(), removedQuestion)) {
+            reportWith(objectMapper.writeValueAsString(java.util.Map.of("v", vector, "answers", answers)), token)
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.axisAnalysis.length()").value(12))
+                    .andExpect(jsonPath("$.axisAnalysis[0].impacts.length()").value(0));
+        }
     }
 
     @Test
