@@ -112,6 +112,7 @@ export interface Strings {
   resumeTitle: string;
   resumeBody: (answered: number, total: number) => string;
   resumeContinue: string;
+  continueTo: (total: number) => string;
   resumeDiscard: string;
   resumeUnavailable: string;
   /** Cabeçalho dos resultados. */

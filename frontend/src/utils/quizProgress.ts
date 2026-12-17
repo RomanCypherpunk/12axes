@@ -22,6 +22,8 @@ export interface SavedProgress {
   answers: Record<string, StoredAnswer>;
   archetypeChoices: Record<string, string>;
   stage: ProgressStage;
+  /** Continuação de um resultado já concluído para uma versão maior do quiz. */
+  continues?: boolean;
   /** Índice da pergunta (stage quiz) ou da pergunta de arquétipo (stage archetype). */
   index: number;
   savedAt: number;
@@ -48,7 +50,9 @@ export function parseProgress(raw: string | null, now = Date.now()): SavedProgre
     if (!data || typeof data !== 'object' || (data.v !== VERSION && data.v !== 1)) {
       return null;
     }
-    if (typeof data.savedAt !== 'number' || now - data.savedAt > MAX_AGE_MS || data.savedAt > now + 60_000) {
+    // A continuação de um resultado não vence, como o próprio resultado guardado.
+    const maxAge = data.continues === true ? Infinity : MAX_AGE_MS;
+    if (typeof data.savedAt !== 'number' || now - data.savedAt > maxAge || data.savedAt > now + 60_000) {
       return null;
     }
     if (typeof data.variant !== 'string' || !VARIANTS.has(data.variant)) {

@@ -1,10 +1,10 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
-import { pickReplacement, replacementCandidates, selectAllQuestionsBalanced, selectAndBalanceQuestions } from './utils/quizSelection';
+import { pickReplacement, replacementCandidates, selectAllQuestionsBalanced, selectAndBalanceQuestions, extendQuestions } from './utils/quizSelection';
 import { HOME_AXES } from './data/homeAxes';
 import type { ExampleResult } from './data/exampleResult';
 import { LANG, t } from './i18n';
 import { fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
-import { ADVERTISED_QUESTIONS, SEGMENTS, buildFlow, flowPosition, flowProgress, type FlowEntry } from './utils/quizFlow';
+import { ADVERTISED_QUESTIONS, SEGMENTS, buildFlow, flowPosition, flowProgress, continuedCount, type FlowEntry } from './utils/quizFlow';
 import { keepShownChoices, scoredArchetypeChoices, themesSteps } from './utils/archetypeChoices';
 import type { ArchetypeQuestion, QuestionIcon, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
 import { preciseValue, toSubmittedAnswer, type StoredAnswer } from './utils/answers';
@@ -394,6 +394,8 @@ function MainApp() {
   const [editReplacements, setEditReplacements] = useState<Record<string, string>>({});
   const [isSavingEdit, setIsSavingEdit] = useState(false);
   const [editError, setEditError] = useState<string | null>(null);
+  // Quiz em andamento é a continuação de um resultado: o avanço pula o que já foi respondido.
+  const [continuing, setContinuing] = useState(false);
   const advanceTimerRef = useRef<number | null>(null);
   const isAdvancingRef = useRef(false);
   // Pool completo (240 perguntas) recebido do backend, guardado para poder
@@ -415,10 +417,19 @@ function MainApp() {
   const flowIndex = flowPosition(flow, here);
   // O contador mostra o número que a versão anuncia (36, 60 ou 240), e os 12 nós da barra fecham a cada 1/12 dele: cada
   // tema começa um nó, junto das perguntas comuns dele. As perguntas seguintes de um tema não avançam o número.
-  const counter = useMemo(
+  const flowCounter = useMemo(
     () => flowProgress(flow, archetypeSteps, archetypeThemeIds, quiz?.questions.length ?? 0, flowIndex, ADVERTISED_QUESTIONS[quiz?.variant ?? selectedVariant]),
     [flow, archetypeSteps, archetypeThemeIds, quiz, flowIndex, selectedVariant]
   );
+  // Na continuação o contador segue o mesmo número do botão do resultado (36/60, 60/240), não a posição na sequência.
+  const counter = useMemo(() => {
+    if (!continuing || !quiz || (quiz.variant !== 'extended' && quiz.variant !== 'extreme')) {
+      return flowCounter;
+    }
+    const total = ADVERTISED_QUESTIONS[quiz.variant];
+    const done = continuedCount(quiz.variant, quiz.questions.filter((question) => !answers[question.id]).length);
+    return { current: Math.min(total, done + 1), total, before: done / total };
+  }, [continuing, quiz, answers, flowCounter]);
 
   useEffect(() => {
     if (SHARED_RESULT_VALUES) {
@@ -538,9 +549,10 @@ function MainApp() {
       answers,
       archetypeChoices,
       stage: screen === 'archetype' ? 'archetype' : 'quiz',
+      continues: continuing || undefined,
       index: screen === 'archetype' ? archetypeIndex : currentIndex
     });
-  }, [quiz, screen, answers, archetypeChoices, currentIndex, archetypeIndex, selectedVariant]);
+  }, [quiz, screen, answers, archetypeChoices, currentIndex, archetypeIndex, selectedVariant, continuing]);
 
   const resultByAxis = useMemo(() => {
     if (!result) {
@@ -597,6 +609,7 @@ function MainApp() {
     clearPendingAdvance();
     resetSharedUrl();
     clearProgress();
+    setContinuing(false);
     setSavedProgress(null);
     setSwappedIds(new Set());
     setSelectedVariant(variant);
@@ -629,6 +642,7 @@ function MainApp() {
     const restoredChoices = keepShownChoices(saved.archetypeChoices, restored.archetypeQuestions ?? []);
     const archetypeCount = buildArchetypeSteps(restored.archetypeQuestions, restoredChoices).length;
     setSelectedVariant(saved.variant);
+    setContinuing(saved.continues === true);
     setSwappedIds(new Set());
     setQuiz(restored);
     setAnswers(saved.answers);
@@ -655,7 +669,12 @@ function MainApp() {
     setIsLoading(true);
     try {
       const payload = await fetchQuiz(savedProgress.variant);
-      const restored = restoreQuiz(payload, savedProgress);
+      let restored = restoreQuiz(payload, savedProgress);
+      // A continuação não vence: se uma pergunta saiu do banco, outra entra no lugar em vez de perder tudo.
+      if (!restored && savedProgress.continues && savedProgress.variant !== 'short') {
+        const questions = extendQuestions(payload.questions, savedProgress.questionIds, savedProgress.variant);
+        restored = { ...payload, variant: savedProgress.variant, questions, questionCount: questions.length };
+      }
       if (!restored) {
         // As perguntas mudaram depois de um deploy: não dá para continuar com segurança.
         clearProgress();
@@ -667,6 +686,49 @@ function MainApp() {
       resetSharedUrl();
       applyProgress(restored, savedProgress);
       setSavedProgress(null);
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : '';
+      setError(msg && msg !== 'Failed to fetch' ? msg : t.errLoadQuiz);
+    } finally {
+      setIsLoading(false);
+    }
+  }
+
+  // A próxima entrada da sequência. Na continuação, é a próxima ainda sem resposta.
+  function nextEntry(entries: FlowEntry[], from: number, steps: ArchetypeQuestion[], nextAnswers: Record<string, StoredAnswer>, choices: Record<string, string>): FlowEntry | undefined {
+    if (!continuing) {
+      return entries[from + 1];
+    }
+    return entries.slice(from + 1).find((entry) =>
+      entry.kind === 'question' ? !nextAnswers[quiz!.questions[entry.index].id] : choices[steps[entry.index].id] === undefined
+    );
+  }
+
+  // "Continuar para 60/240": retoma a continuação guardada ou monta uma nova a partir das respostas deste resultado.
+  async function continueQuiz() {
+    const saved = editableAnswers;
+    const pending = loadProgress();
+    const inProgress = pending?.continues ? pending : null;
+    if (!saved || saved.variant === 'extreme') {
+      return;
+    }
+    const variant = inProgress?.variant ?? (saved.variant === 'short' ? 'extended' : 'extreme');
+    clearPendingAdvance();
+    setError(null);
+    setIsLoading(true);
+    try {
+      const payload = await fetchQuiz(variant);
+      const choices = inProgress?.archetypeChoices ?? saved.archetypeChoices;
+      const given = inProgress?.answers ?? saved.answers;
+      const questions = extendQuestions(payload.questions, inProgress?.questionIds ?? saved.questionIds, variant as 'extended' | 'extreme');
+      const first = questions.findIndex((question) => !given[question.id]);
+      poolRef.current = payload;
+      resetSharedUrl();
+      applyProgress(
+        { ...payload, variant, questions, questionCount: questions.length },
+        { v: 2, savedAt: Date.now(), continues: true, variant, questionIds: questions.map((question) => question.id), answers: given, archetypeChoices: choices, stage: 'quiz', index: Math.max(0, first) }
+      );
+      track('quiz_continue', { variant });
     } catch (err) {
       const msg = err instanceof Error ? err.message : '';
       setError(msg && msg !== 'Failed to fetch' ? msg : t.errLoadQuiz);
@@ -715,9 +777,11 @@ function MainApp() {
     }
     clearPendingAdvance();
     setNavDirection('forward');
-    const next = flow[flowIndex + 1];
+    const next = nextEntry(flow, flowIndex, archetypeSteps, answers, archetypeChoices);
     if (next) {
       goToEntry(next);
+    } else if (continuing) {
+      void submitQuiz();
     }
   }
 
@@ -756,8 +820,11 @@ function MainApp() {
       return;
     }
 
-    const next = flow[flowIndex + 1];
+    const next = nextEntry(flow, flowIndex, archetypeSteps, nextAnswers, archetypeChoices);
     if (!next) {
+      if (continuing) {
+        void submitQuiz(nextAnswers);
+      }
       return;
     }
 
@@ -820,8 +887,9 @@ function MainApp() {
     }
     // As perguntas seguintes dependem das escolhas (o nível seguinte de um tema, a vertente cristã), então a
     // sequência é refeita com as novas escolhas. Depois da última entrada, calcula o resultado.
-    const nextFlow = buildFlow(quiz.questions.length, buildArchetypeSteps(quiz.archetypeQuestions, choices), archetypeThemeIds);
-    const next = nextFlow[flowPosition(nextFlow, { kind: 'step', index: archetypeIndex }) + 1];
+    const nextSteps = buildArchetypeSteps(quiz.archetypeQuestions, choices);
+    const nextFlow = buildFlow(quiz.questions.length, nextSteps, archetypeThemeIds);
+    const next = nextEntry(nextFlow, flowPosition(nextFlow, { kind: 'step', index: archetypeIndex }), nextSteps, answers, choices);
     if (!next) {
       void submitQuiz(answers, choices);
       return;
@@ -932,6 +1000,19 @@ function MainApp() {
     }
   }
 
+  // O botão do cabeçalho: com o que já conta como feito na versão maior.
+  function continueProps() {
+    if (!editableAnswers || editableAnswers.variant === 'extreme') {
+      return null;
+    }
+    const pending = loadProgress();
+    const inProgress = pending?.continues ? pending : null;
+    const variant = inProgress?.variant ?? (editableAnswers.variant === 'short' ? 'extended' : 'extreme');
+    const unanswered = inProgress ? inProgress.questionIds.length - savedAnsweredCount(inProgress) : Infinity;
+    const done = continuedCount(variant as 'extended' | 'extreme', unanswered);
+    return { total: ADVERTISED_QUESTIONS[variant], done, busy: isLoading, onContinue: () => void continueQuiz() };
+  }
+
   async function openEditAnswers() {
     if (!editableAnswers) {
       return;
@@ -978,6 +1059,8 @@ function MainApp() {
       const chosenReligion = resolveReligion(choices);
       setRegion(regionFromChoices(edited.archetypeChoices));
       const nextResult = await submitResults(editableAnswers.variant, payload, scoredArchetypeChoices(choices), chosenReligion);
+      // Uma continuação pela metade partia das respostas antigas.
+      if (loadProgress()?.continues) clearProgress();
       showFinishedResult(nextResult, chosenReligion, {
         variant: editableAnswers.variant,
         questionIds: editQuiz.questions.map((question) => question.id),
@@ -1018,6 +1101,7 @@ function MainApp() {
         chosenReligion
       );
       clearProgress();
+      setContinuing(false);
       showFinishedResult(nextResult, chosenReligion, {
         variant: quiz.variant ?? selectedVariant,
         questionIds: quiz.questions.map((question) => question.id),
@@ -1380,6 +1464,7 @@ function MainApp() {
             onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
             onSimulate={simulateAxes}
             premiumAnswers={editableAnswers}
+            continueQuiz={continueProps()}
           />
         </Suspense>
       )}

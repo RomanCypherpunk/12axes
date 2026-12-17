@@ -16,6 +16,7 @@ export const de: DeepPartial<Strings> = {
   resumeTitle: 'Mach dort weiter, wo du aufgehört hast',
   resumeBody: (answered, total) => `Du hast ${answered} von ${total} Fragen beantwortet. Deine Antworten sind in diesem Browser gespeichert.`,
   resumeContinue: 'Weiter',
+  continueTo: (total) => `Weiter zu ${total} Fragen`,
   resumeDiscard: 'Neu starten',
   resumeUnavailable: 'Der vorherige Test konnte nicht fortgesetzt werden. Starte bitte einen neuen.',
   heroYourResult: 'Dein Ergebnis',

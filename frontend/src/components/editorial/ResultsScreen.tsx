@@ -4,6 +4,7 @@ import { LANG, t } from '../../i18n';
 import type { Axis, AxisResult, PersonalityMatch, PremiumReport, QuizPayload, QuizResult } from '../../types/quiz';
 import { catStyle } from '../../utils/ideologyColors';
 import { PdfReport } from '../report/PdfReport';
+import { ContinueQuiz, type ContinueQuizProps } from '../results/ContinueQuiz';
 import '../../styles/report.css';
 import { BooksSection } from '../results/BooksSection';
 import { AreasSection } from '../results/AreasSection';
@@ -71,9 +72,11 @@ interface ResultsScreenProps {
   onSimulate?: (leftPercents: Record<string, number>) => void | Promise<void>;
   /** Respostas deste resultado, quando este navegador as tem: o relatório pago usa para mostrar o que mais pesou em cada eixo. */
   premiumAnswers?: SavedAnswers | null;
+  /** Só no resultado da própria pessoa em versão menor que a de 240: continuar o quiz de onde ele está. */
+  continueQuiz?: ContinueQuizProps | null;
 }
 
-export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, premiumAnswers }: ResultsScreenProps) {
+export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, premiumAnswers, continueQuiz }: ResultsScreenProps) {
   const top = result.topMatch;
   const PAYWALL_ENABLED = useMemo(
     () =>
@@ -325,7 +328,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
 
   const screen = (
     <main className="ed e-res has-hero" id="resultados" style={catStyle(top.category, top.ideologyId) as CSSProperties}>
-      <ResultsHero result={result} />
+      <ResultsHero result={result} extra={continueQuiz && <ContinueQuiz {...continueQuiz} />} />
       <div className="e-wrap e-res-grid">
         <div className="e-res-main">
           {/* Cartão do resultado e as ações (compartilhar e PDF completo): logo depois da ideologia. */}

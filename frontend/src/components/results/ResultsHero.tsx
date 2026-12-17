@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { useTintedNav } from '../../hooks/useTintedNav';
 import { t } from '../../i18n';
 import type { QuizResult } from '../../types/quiz';
@@ -13,7 +13,7 @@ import { SafeImg } from '../editorial/primitives';
  * Cabeçalho dos resultados: uma faixa de fora a fora na cor do espectro, com a ideologia à esquerda e, à direita, a
  * compatibilidade, a personalidade, o país atual e o regime histórico mais próximos. O menu "Nesta página" começa abaixo dela.
  */
-export function ResultsHero({ result }: { result: QuizResult }) {
+export function ResultsHero({ result, extra }: { result: QuizResult; extra?: ReactNode }) {
   const top = result.topMatch;
   const color = resolveIdeologyColor(top.category, top.ideologyId);
   // O país de hoje e o regime do passado mais próximos, os mesmos das abas "Atuais" e "Históricos" da seção de países.
@@ -35,6 +35,7 @@ export function ResultsHero({ result }: { result: QuizResult }) {
           </p>
           <h1>{top.name}</h1>
           <PhraseSection match={top} />
+          {extra}
         </div>
         <div className="e-rhero-side">
           <p className="e-rhero-score">

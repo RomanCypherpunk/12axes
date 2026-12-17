@@ -15,6 +15,7 @@ export const zh: Strings = {
   resumeTitle: '从上次中断处继续',
   resumeBody: (answered, total) => `你已回答${total}道题中的${answered}道。回答保存在本浏览器中。`,
   resumeContinue: '继续',
+  continueTo: (total) => `继续做到${total}题`,
   resumeDiscard: '重新开始',
   resumeUnavailable: '无法恢复上次的测试，请重新开始。',
   heroYourResult: '你的结果',

@@ -1,0 +1,9 @@
+/* "Continuar para N perguntas", no cabeçalho do resultado (sempre sobre a cor do espectro). */
+.e-continue{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px 12px;max-width:340px;margin-top:22px}
+/* Vazado, como o "Refazer quiz" do topo. */
+.ed .e-continue .e-continue-btn{grid-column:1/-1;justify-content:center;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.ed .e-continue .e-continue-btn:hover:not(:disabled){background:rgba(255,255,255,.12)}
+.e-continue-bar{height:6px;border-radius:999px;background:rgba(255,255,255,.25);overflow:hidden}
+.e-continue-bar span{display:block;height:100%;border-radius:999px;background:#fff}
+.e-continue small{font-size:12px;font-weight:600;color:rgba(255,255,255,.85);font-variant-numeric:tabular-nums}
+@media print{.e-continue{display:none}}

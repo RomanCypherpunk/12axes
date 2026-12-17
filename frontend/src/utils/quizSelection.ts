@@ -85,6 +85,35 @@ export function selectAllQuestionsBalanced(payload: QuizPayload): QuizPayload {
   };
 }
 
+/**
+ * "Continuar para a versão maior": mantém as perguntas já respondidas, na ordem, e acrescenta no fim só as que faltam
+ * (4 por eixo no quiz estendido, equilibrando os polos; o banco inteiro no extremo). Pergunta guardada que saiu do banco
+ * cai e é reposta por outra do eixo.
+ */
+export function extendQuestions(pool: Question[], keptIds: string[], variant: 'extended' | 'extreme'): Question[] {
+  const byId = new Map(pool.map((question) => [question.id, question]));
+  const kept = keptIds.flatMap((id) => byId.get(id) ?? []);
+  const used = new Set(kept.map((question) => question.id));
+  const unused = shuffleArray(pool.filter((question) => !used.has(question.id)));
+  if (variant === 'extreme') {
+    return [...kept, ...interleaveByPole(unused)];
+  }
+  const added: Question[] = [];
+  for (const axisId of new Set(pool.map((question) => question.axisId))) {
+    const chosen = kept.filter((question) => question.axisId === axisId);
+    const spare = unused.filter((question) => question.axisId === axisId);
+    while (chosen.length < 4 && spare.length > 0) {
+      const lefts = chosen.filter((question) => question.agreePole === 'LEFT').length;
+      const wanted = lefts * 2 > chosen.length ? 'RIGHT' : 'LEFT';
+      const at = Math.max(0, spare.findIndex((question) => question.agreePole === wanted));
+      const [next] = spare.splice(at, 1);
+      chosen.push(next);
+      added.push(next);
+    }
+  }
+  return [...kept, ...interleaveByPole(added)];
+}
+
 // Reordena para alternar afirmações LEFT/RIGHT enquanto houver de ambos os lados.
 export function interleaveByPole(questions: Question[]): Question[] {
   const leftQueue = shuffleArray(questions.filter((q) => q.agreePole === 'LEFT'));

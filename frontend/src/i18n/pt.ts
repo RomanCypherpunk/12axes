@@ -16,6 +16,7 @@ export const pt: Strings = {
   resumeTitle: 'Continue de onde parou',
   resumeBody: (answered, total) => `Você já respondeu ${answered} de ${total} perguntas. Suas respostas estão guardadas neste navegador.`,
   resumeContinue: 'Continuar',
+  continueTo: (total) => `Continuar para ${total} perguntas`,
   resumeDiscard: 'Começar de novo',
   resumeUnavailable: 'Não foi possível retomar o quiz anterior. Comece um novo.',
   heroYourResult: 'Seu resultado',

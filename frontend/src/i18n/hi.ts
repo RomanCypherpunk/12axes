@@ -15,6 +15,7 @@ export const hi: Strings = {
   resumeTitle: 'जहाँ छोड़ा था वहीं से शुरू करें',
   resumeBody: (answered, total) => `आपने ${total} में से ${answered} सवालों के जवाब दिए हैं। आपके जवाब इस ब्राउज़र में सहेजे हुए हैं।`,
   resumeContinue: 'जारी रखें',
+  continueTo: (total) => `${total} प्रश्नों तक जारी रखें`,
   resumeDiscard: 'नए सिरे से शुरू करें',
   resumeUnavailable: 'पिछली प्रश्नोत्तरी दोबारा नहीं खुल सकी। कृपया नई शुरू करें।',
   heroYourResult: 'आपका नतीजा',

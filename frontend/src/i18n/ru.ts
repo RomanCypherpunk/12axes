@@ -27,6 +27,7 @@ export const ru: Strings = {
   resumeTitle: 'Продолжите с того места, где остановились',
   resumeBody: (answered, total) => `Вы ответили на ${answered} из ${total} вопросов. Ваши ответы сохранены в этом браузере.`,
   resumeContinue: 'Продолжить',
+  continueTo: (total) => `Продолжить до ${total} вопросов`,
   resumeDiscard: 'Начать заново',
   resumeUnavailable: 'Не удалось продолжить предыдущий тест. Пожалуйста, начните новый.',
   heroYourResult: 'Ваш результат',

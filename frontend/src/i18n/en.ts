@@ -16,6 +16,7 @@ export const en: Strings = {
   resumeTitle: 'Pick up where you left off',
   resumeBody: (answered, total) => `You have answered ${answered} of ${total} questions. Your answers are saved in this browser.`,
   resumeContinue: 'Continue',
+  continueTo: (total) => `Continue to ${total} questions`,
   resumeDiscard: 'Start over',
   resumeUnavailable: 'The previous quiz could not be resumed. Please start a new one.',
   heroYourResult: 'Your result',

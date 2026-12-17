@@ -16,6 +16,7 @@ export const es: DeepPartial<Strings> = {
   resumeTitle: 'Retoma donde lo dejaste',
   resumeBody: (answered, total) => `Has respondido ${answered} de ${total} preguntas. Tus respuestas están guardadas en este navegador.`,
   resumeContinue: 'Continuar',
+  continueTo: (total) => `Continuar hasta ${total} preguntas`,
   resumeDiscard: 'Empezar de nuevo',
   resumeUnavailable: 'No se pudo retomar el test anterior. Empieza uno nuevo.',
   heroYourResult: 'Tu resultado',
