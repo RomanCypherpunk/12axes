@@ -259,6 +259,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
               secondary={archetypes[1]}
               title={ARCHETYPE_LABELS[LANG].approx}
               description={describeInThird(archetypes[0], LANG, subject.name)}
+              secondaryDescription={describeInThird(archetypes[1], LANG, subject.name)}
             />
           )}
 

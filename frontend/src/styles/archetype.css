@@ -12,7 +12,13 @@
 .e-arch-body h4{margin:0 0 8px;font-size:13px;font-weight:600;color:#fff}
 .e-arch-body ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 14px;padding:0}
 .e-arch-body li{padding:5px 13px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);font-size:13px;font-weight:500}
-.e-arch-traits{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.22);font-size:13px}
+.e-arch-traits{display:flex;align-items:center;gap:10px;width:100%;margin:10px 0 0;padding:18px 0 0;border:0;border-top:1px solid rgba(255,255,255,.22);background:none;cursor:pointer;text-align:left;font:13px var(--font-body);color:#fff}
+.e-arch-traits strong{text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:3px}
+.e-arch-traits:hover strong{text-decoration-color:#fff}
+.e-arch-traits:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+.e-arch-swap{margin-left:auto;font-size:16px;opacity:.75;transition:transform .2s ease}
+.e-arch-traits:hover .e-arch-swap{opacity:1;transform:rotate(180deg)}
+.e-arch-flip{perspective:1400px}
 .e-arch-traits img{border-radius:50%;flex:none}
 @container (max-width:720px){
   .e-arch-card{grid-template-columns:1fr}

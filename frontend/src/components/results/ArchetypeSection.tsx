@@ -1,4 +1,4 @@
-import { useId, useState, type CSSProperties, type ReactNode } from 'react';
+import { useId, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ARCHETYPE_LABELS, type Archetype } from '../../data/archetypes';
 import { LANG, t, type Lang } from '../../i18n';
 import '../../styles/archetype.css';
@@ -52,20 +52,50 @@ export function ArchetypeCard({ archetype, lang = LANG, description, titleId, co
   );
 }
 
-export function ArchetypeSection({ primary, secondary, footer, title, description }: { primary: Archetype; secondary: Archetype; footer?: ReactNode; title?: string; description?: string }) {
+/** O cartão do arquétipo principal; o "Com traços de" vira o cartão para o segundo (e volta). */
+export function ArchetypeSection({ primary, secondary, footer, title, description, secondaryDescription }: { primary: Archetype; secondary: Archetype; footer?: ReactNode; title?: string; description?: string; secondaryDescription?: string }) {
   const labels = ARCHETYPE_LABELS[LANG];
+  const [swapped, setSwapped] = useState(false);
+  const stage = useRef<HTMLDivElement>(null);
+  const flipping = useRef(false);
+  const shown = swapped ? secondary : primary;
+  const other = swapped ? primary : secondary;
+
+  // Meia volta, troca o conteúdo com o cartão de perfil e completa a volta. Sem animação disponível, só troca.
+  const flip = async () => {
+    if (flipping.current) return;
+    const node = stage.current;
+    if (!node?.animate || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      setSwapped((value) => !value);
+      return;
+    }
+    flipping.current = true;
+    const next = new Image();
+    next.src = art(other);
+    const out = node.animate([{ transform: 'rotateY(0)' }, { transform: 'rotateY(90deg)' }], { duration: 220, easing: 'ease-in', fill: 'forwards' });
+    await Promise.all([out.finished, next.decode?.().catch(() => undefined)]);
+    setSwapped((value) => !value);
+    node.animate([{ transform: 'rotateY(-90deg)' }, { transform: 'rotateY(0)' }], { duration: 260, easing: 'ease-out' });
+    out.cancel();
+    flipping.current = false;
+  };
 
   return (
     <section className="e-arch" id="arquetipo" data-reveal>
       <h2>{title ?? labels.title}</h2>
-      <ArchetypeCard archetype={primary} description={description} collapsible>
-        <p className="e-arch-traits">
-          <img src={art(secondary)} alt="" width={26} height={26} loading="lazy" />
-          <span>
-            {labels.traits}: <strong>{secondary[LANG].name}</strong>
-          </span>
-        </p>
-      </ArchetypeCard>
+      <div className="e-arch-flip">
+        <div ref={stage}>
+          <ArchetypeCard archetype={shown} description={swapped ? secondaryDescription : description} collapsible>
+            <button type="button" className="e-arch-traits" onClick={flip}>
+              <img src={art(other)} alt="" width={26} height={26} loading="lazy" />
+              <span>
+                {swapped ? labels.back : labels.traits}: <strong>{other[LANG].name}</strong>
+              </span>
+              <span className="e-arch-swap" aria-hidden="true">⇄</span>
+            </button>
+          </ArchetypeCard>
+        </div>
+      </div>
       {footer}
     </section>
   );
