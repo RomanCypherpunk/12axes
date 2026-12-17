@@ -44,6 +44,8 @@ public record QuizResult(
         List<CountryDimensionMatch> countryDimensionMatches,
         List<CountryMatch> bottomCountryMatches,
         List<CountryGroup> countryGroups,
+        // Os tres paises do card de compartilhamento, sem regioes atuais.
+        List<CountryMatch> cardCountryMatches,
         PersonalityMatch topPersonalityMatch,
         PersonalityMatch contrastPersonalityMatch,
         List<PersonalityMatch> personalityMatches,

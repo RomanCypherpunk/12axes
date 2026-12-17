@@ -3,6 +3,7 @@ package com.twelveaxes.controller;
 import com.twelveaxes.exception.ResourceNotFoundException;
 import com.twelveaxes.model.AxisResult;
 import com.twelveaxes.model.Country;
+import com.twelveaxes.model.CountryMatch;
 import com.twelveaxes.model.CountryGroup;
 import com.twelveaxes.model.CountryScore;
 import com.twelveaxes.model.Ideology;
@@ -104,6 +105,18 @@ public class QuizController {
 
     // 88,5 aparece como 89% na tela.
     private static final double MIN_REGION_MATCH = 88.5;
+
+    // Os tres paises do card de compartilhamento: atuais e historicos, sem regioes atuais.
+    private List<CountryMatch> cardCountries(List<AxisResult> axes, String lang, String religion) {
+        var regionIds = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
+                .filter(country -> country.region() && !country.historical())
+                .map(Country::id)
+                .collect(java.util.stream.Collectors.toSet());
+        return countryMatcherService.findAll(axes, lang, religion).stream()
+                .filter(match -> !regionIds.contains(match.countryId()))
+                .limit(3)
+                .toList();
+    }
 
     // As abas da secao de paises. Regiao historica conta como historica; grupo sem ninguem (filtro de religiao) fica de fora.
     private List<CountryGroup> countryGroups(List<AxisResult> axes, String lang, String religion) {
@@ -230,6 +243,7 @@ public class QuizController {
                         axes, lang, List.of(topCountry.countryId(), topHistoricalCountry.countryId()), religion),
                 countryMatcherService.findBottomMatches(axes, lang, religion),
                 countryGroups(axes, lang, religion),
+                cardCountries(axes, lang, religion),
                 topPersonality,
                 contrastPersonality,
                 personalityMatches,

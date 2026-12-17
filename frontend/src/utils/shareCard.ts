@@ -630,7 +630,7 @@ function buildShareBottom(result: QuizResult, color: { base: string; bg: string 
     ),
     buildShareListBox(
       t.resultsNavCountries,
-      (result.topCountryMatches ?? []).slice(0, 3).map((country) => {
+      (result.cardCountryMatches ?? result.topCountryMatches ?? []).slice(0, 3).map((country) => {
         // "Flórida (Estados Unidos)": o país vai numa segunda linha, menor.
         const parts = /^(.+?)\s*\((.+)\)$/.exec(country.name);
         return {

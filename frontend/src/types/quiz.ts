@@ -267,6 +267,8 @@ export interface QuizResult {
   countryDimensionMatches: CountryDimensionMatch[];
   /** As abas da seção de países; o motor da wiki não as calcula. */
   countryGroups?: CountryGroup[];
+  /** Os países do card de compartilhamento, sem regiões; o motor da wiki não os calcula. */
+  cardCountryMatches?: CountryMatch[];
   bottomCountryMatches: CountryMatch[];
   topPersonalityMatch: PersonalityMatch;
   contrastPersonalityMatch?: PersonalityMatch | null;
