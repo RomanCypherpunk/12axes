@@ -5233,5 +5233,80 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "tisza",
+    "name": "Respeito e Liberdade (Tisza)",
+    "category": "Partido",
+    "description": "Partido de Péter Magyar, no governo desde a eleição de 2026, quando obteve dois terços do Parlamento. De centro-direita e pró-União Europeia, promete combater a corrupção do sistema de Orbán, garantir a independência da Justiça e adotar o euro.",
+    "logoPath": "/parties/logos/tisza.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Tisza_Logo,_2026.svg",
+    "logoNote": "Símbolo oficial de Respeito e Liberdade (Tisza) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "hungria",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "mi-hazank",
+    "name": "Movimento Nossa Pátria (Mi Hazánk)",
+    "category": "Partido",
+    "description": "Partido de extrema direita fundado em 2018 por László Toroczkai, dissidente do Jobbik. Defende o nacionalismo húngaro, o conservadorismo cristão, a restrição radical à imigração e a oposição à União Europeia e à ajuda militar à Ucrânia.",
+    "logoPath": "/parties/logos/mi-hazank.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Our_Homeland_Movement.svg",
+    "logoNote": "Símbolo oficial de Movimento Nossa Pátria (Mi Hazánk) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "hungria",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic",
+      "protestant"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "mszp",
+    "name": "Partido Socialista Húngaro (MSZP)",
+    "category": "Partido",
+    "description": "Herdeiro social-democrata do partido comunista, foi um dos dois maiores partidos húngaros até 2010. Governou em 1994–1998 e 2002–2010, levou o país à União Europeia em 2004 e adotou ajustes fiscais e reformas de mercado.",
+    "logoPath": "/parties/logos/mszp.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Hungarian_Socialist_Party_logo_pre-2022.gif",
+    "logoNote": "Símbolo oficial de Partido Socialista Húngaro (MSZP) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "hungria",
+    "historical": true,
+    "period": "1989–2010",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "jobbik-era-radical",
+    "name": "Jobbik (era radical)",
+    "category": "Partido",
+    "description": "Movimento nacionalista radical que virou a terceira força húngara em 2010. Defendia o nacionalismo étnico, a revisão do Tratado de Trianon, o euroceticismo e uma retórica hostil a ciganos e judeus, com laços com a Guarda Húngara.",
+    "logoPath": "/parties/logos/jobbik-era-radical.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Jobbik.svg",
+    "logoNote": "Símbolo oficial de Jobbik (era radical) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "hungria",
+    "historical": true,
+    "period": "2003–2014",
+    "religions": [
+      "catholic",
+      "protestant",
+      "other"
+    ],
+    "regions": [
+      "europe"
+    ]
   }
 ]

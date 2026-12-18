@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-17T22:00:00Z",
+  "lastUpdated": "2026-12-18T11:30:26Z",
   "personality": {
     "totalProfiles": 918,
     "pending": [],
@@ -1621,7 +1621,7 @@
   },
   "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 289,
+    "totalProfiles": 293,
     "pending": [],
     "done": [
       "nsdap",
@@ -1912,7 +1912,11 @@
       "etnocacerismo",
       "movimento-larouche",
       "panteras-negras",
-      "fatah"
+      "fatah",
+      "tisza",
+      "mi-hazank",
+      "mszp",
+      "jobbik-era-radical"
     ]
   }
 }

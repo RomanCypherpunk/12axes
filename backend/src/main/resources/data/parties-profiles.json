@@ -4911,5 +4911,73 @@
       "moral": 20.9,
       "tecnologia": 47.2
     }
+  },
+  {
+    "partyId": "tisza",
+    "vector": {
+      "estrutura": 31.3,
+      "representacao": 87.8,
+      "poder": 45.2,
+      "imigracao": 76.9,
+      "diplomacia": 41.9,
+      "intervencao": 53.9,
+      "economia": 45.2,
+      "controle": 42.7,
+      "comercio": 42.0,
+      "religiao": 46.1,
+      "moral": 36.8,
+      "tecnologia": 60.9
+    }
+  },
+  {
+    "partyId": "mi-hazank",
+    "vector": {
+      "estrutura": 31.3,
+      "representacao": 84.8,
+      "poder": 51.1,
+      "imigracao": 93.0,
+      "diplomacia": 51.9,
+      "intervencao": 56.0,
+      "economia": 57.9,
+      "controle": 59.7,
+      "comercio": 82.1,
+      "religiao": 19.1,
+      "moral": 9.6,
+      "tecnologia": 30.6
+    }
+  },
+  {
+    "partyId": "mszp",
+    "vector": {
+      "estrutura": 30.1,
+      "representacao": 86.7,
+      "poder": 36.3,
+      "imigracao": 42.3,
+      "diplomacia": 32.8,
+      "intervencao": 51.6,
+      "economia": 51.9,
+      "controle": 48.5,
+      "comercio": 33.0,
+      "religiao": 73.4,
+      "moral": 66.6,
+      "tecnologia": 59.7
+    }
+  },
+  {
+    "partyId": "jobbik-era-radical",
+    "vector": {
+      "estrutura": 24.7,
+      "representacao": 65.8,
+      "poder": 79.8,
+      "imigracao": 92.2,
+      "diplomacia": 61.1,
+      "intervencao": 44.5,
+      "economia": 63.0,
+      "controle": 68.5,
+      "comercio": 85.2,
+      "religiao": 20.2,
+      "moral": 7.3,
+      "tecnologia": 31.5
+    }
   }
 ]

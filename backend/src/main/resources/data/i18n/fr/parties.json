@@ -1732,5 +1732,29 @@
     "name": "Fatah",
     "description": "Mouvement nationaliste palestinien fondé par Yasser Arafat à la fin des années 1950. Force principale de l'OLP, il est passé de la lutte armée aux négociations avec Israël et à la solution à deux États, et dirige l'Autorité palestinienne.",
     "category": "Parti"
+  },
+  {
+    "id": "tisza",
+    "name": "Respect et Liberté (Tisza)",
+    "description": "Parti de Péter Magyar, au gouvernement depuis les élections de 2026, où il a obtenu les deux tiers du Parlement. De centre droit et pro-européen, il promet de lutter contre la corruption du système Orbán, de garantir l’indépendance de la justice et d’adopter l’euro.",
+    "category": "Parti"
+  },
+  {
+    "id": "mi-hazank",
+    "name": "Mouvement Notre Patrie (Mi Hazánk)",
+    "description": "Parti d’extrême droite fondé en 2018 par László Toroczkai, dissident du Jobbik. Il défend le nationalisme hongrois, le conservatisme chrétien, des restrictions radicales à l’immigration, et s’oppose à l’Union européenne et à l’aide militaire à l’Ukraine.",
+    "category": "Parti"
+  },
+  {
+    "id": "mszp",
+    "name": "Parti socialiste hongrois (MSZP)",
+    "description": "Héritier social-démocrate du parti communiste, l’un des deux plus grands partis de Hongrie jusqu’en 2010. Il a gouverné en 1994–1998 et 2002–2010, fait entrer le pays dans l’Union européenne en 2004 et adopté l’austérité budgétaire et des réformes de marché.",
+    "category": "Parti"
+  },
+  {
+    "id": "jobbik-era-radical",
+    "name": "Jobbik (époque radicale)",
+    "description": "Mouvement nationaliste radical devenu en 2010 la troisième force de Hongrie. Il défendait le nationalisme ethnique, la révision du traité de Trianon, l’euroscepticisme et une rhétorique hostile envers les Roms et les Juifs, avec des liens avec la Garde hongroise.",
+    "category": "Parti"
   }
 ]

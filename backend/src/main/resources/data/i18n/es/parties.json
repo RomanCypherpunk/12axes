@@ -1732,5 +1732,29 @@
     "name": "Fatah",
     "description": "Movimiento nacionalista palestino fundado por Yasser Arafat a fines de los años cincuenta. Fuerza principal de la OLP, pasó de la lucha armada a negociar con Israel y aceptar dos Estados, y gobierna la Autoridad Palestina en Cisjordania.",
     "category": "Partido"
+  },
+  {
+    "id": "tisza",
+    "name": "Respeto y Libertad (Tisza)",
+    "description": "Partido de Péter Magyar, en el gobierno desde las elecciones de 2026, en las que obtuvo dos tercios del Parlamento. De centroderecha y proeuropeo, promete combatir la corrupción del sistema de Orbán, garantizar la independencia judicial y adoptar el euro.",
+    "category": "Partido"
+  },
+  {
+    "id": "mi-hazank",
+    "name": "Movimiento Nuestra Patria (Mi Hazánk)",
+    "description": "Partido de extrema derecha fundado en 2018 por László Toroczkai, disidente de Jobbik. Defiende el nacionalismo húngaro, el conservadurismo cristiano y restricciones radicales a la inmigración, y se opone a la Unión Europea y a la ayuda militar a Ucrania.",
+    "category": "Partido"
+  },
+  {
+    "id": "mszp",
+    "name": "Partido Socialista Húngaro (MSZP)",
+    "description": "Heredero socialdemócrata del partido comunista, uno de los dos mayores partidos de Hungría hasta 2010. Gobernó en 1994–1998 y 2002–2010, llevó al país a la Unión Europea en 2004 y adoptó austeridad fiscal y reformas de mercado.",
+    "category": "Partido"
+  },
+  {
+    "id": "jobbik-era-radical",
+    "name": "Jobbik (era radical)",
+    "description": "Movimiento nacionalista radical que se convirtió en la tercera fuerza de Hungría en 2010. Defendía el nacionalismo étnico, la revisión del Tratado de Trianón, el euroescepticismo y una retórica hostil hacia gitanos y judíos, con vínculos con la Guardia Húngara.",
+    "category": "Partido"
   }
 ]
