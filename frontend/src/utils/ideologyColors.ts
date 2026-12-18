@@ -29,7 +29,7 @@ const PALETTE: Record<IdeologyColorKey, IdeologyColor> = {
   anarquismo: { key: 'anarquismo', base: '#2B2B2B', bg: '#E2DFD8' }
 };
 
-// Conjunto próprio do cluster neorreacionário (neorreação, iluminismo sombrio, aceleracionismo de direita, tecno-monarquismo, tecno-feudalismo, neocameralismo e tecno-comercialismo): base do anarquismo (grafite) com o pastel do libertário (creme dourado).
+// Conjunto próprio do cluster neorreacionário (neorreação, iluminismo sombrio, aceleracionismo de direita, tecno-monarquismo, tecno-feudalismo, neocameralismo, tecno-comercialismo e missionarismo): base do anarquismo (grafite) com o pastel do libertário (creme dourado).
 const DARK_YELLOW = { base: '#2B2B2B', bg: '#F0E4C8' };
 
 /**
@@ -43,7 +43,8 @@ const IDEOLOGY_OVERRIDES: Record<string, { base: string; bg: string }> = {
   'tecno-monarquismo': DARK_YELLOW,
   'tecno-feudalismo': DARK_YELLOW,
   neocameralismo: DARK_YELLOW,
-  'tecno-comercialismo': DARK_YELLOW
+  'tecno-comercialismo': DARK_YELLOW,
+  missionarismo: DARK_YELLOW
 };
 
 // Nomes de categoria vindos da API (PT, EN e ES) e ids do espectro da home.

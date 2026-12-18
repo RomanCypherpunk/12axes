@@ -8,7 +8,8 @@ const DARK_IDEOLOGIES = [
   'tecno-monarquismo',
   'tecno-feudalismo',
   'neocameralismo',
-  'tecno-comercialismo'
+  'tecno-comercialismo',
+  'missionarismo'
 ];
 
 describe('cores próprias de algumas ideologias', () => {

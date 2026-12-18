@@ -15577,5 +15577,40 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "gilles-deleuze",
+    "name": "Gilles Deleuze",
+    "role": "Coautor de O Anti-Édipo",
+    "category": "filosofo",
+    "lifespan": "1925–1995",
+    "description": "Filósofo francês do pós-estruturalismo, Deleuze fez da diferença e do desejo forças criadoras. Com Guattari, criticou em O Anti-Édipo e Mil Platôs o capitalismo, o Estado e a psicanálise, propondo micropolítica, nomadismo e rizoma.",
+    "imagePath": "/personalities/portraits/gilles-deleuze.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:AVT_Gilles-Deleuze_6342.webp",
+    "imageNote": "Retrato de Gilles Deleuze via Wikimedia Commons (CC BY-SA 4.0).",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "eduardo-bolsonaro",
+    "name": "Eduardo Bolsonaro",
+    "role": "Ex-deputado filho de Bolsonaro",
+    "category": "ativista",
+    "lifespan": "1984–",
+    "description": "Ex-deputado federal por São Paulo e filho de Jair Bolsonaro, vive nos EUA desde 2025 e defendeu sanções americanas a Moraes e ao Brasil; perdeu o mandato por faltas e foi condenado pelo STF por coação. Defende armas, valores cristãos, Israel e Trump.",
+    "imagePath": "/personalities/portraits/eduardo-bolsonaro.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://pt.wikipedia.org/wiki/Eduardo_Bolsonaro",
+    "imageNote": "Retrato de Eduardo Bolsonaro (Gage Skidmore) via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic",
+      "protestant"
+    ],
+    "regions": [
+      "latam"
+    ]
   }
 ]
