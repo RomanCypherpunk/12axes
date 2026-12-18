@@ -292,7 +292,7 @@ function panel(column: Column, color: Palette, nameLines: number): HTMLElement {
 }
 
 /** Os blocos do meio: três empilhados quando há região, senão os destaques e as listas em duas colunas. */
-function middle(result: QuizResult, color: Palette): HTMLElement[] {
+export function middle(result: QuizResult, color: Palette): HTMLElement[] {
   const shown = columns(result);
   if (shown.some((column) => column.key === 'region')) {
     const lines = lineCount(shown.map((column) => nameParts(column.top).main), 600, SHARE_FONT_DISPLAY, 38, SIDE_WIDTH * SAFETY);

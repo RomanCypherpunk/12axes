@@ -403,7 +403,7 @@ function wrapLines(text: string, weight: number, family: string, size: number, w
 }
 
 /** A personalidade mais compatível numa moldura escura: a foto em cima e, embaixo, o percentual, o nome e o papel. */
-function buildSharePersonalityPortrait(
+export function buildSharePersonalityPortrait(
   person: PersonalityMatch,
   color: { base: string; bg: string }
 ): HTMLElement {
@@ -650,7 +650,7 @@ function buildShareBottom(result: QuizResult, color: { base: string; bg: string 
   return row;
 }
 
-interface ShareListItem {
+export interface ShareListItem {
   label: string;
   sublabel?: string;
   pct: number;
@@ -682,7 +682,7 @@ function shareBoxTitle(title: string, color: string): HTMLElement {
   }, title);
 }
 
-function buildShareListBox(
+export function buildShareListBox(
   title: string,
   items: ShareListItem[],
   color: { base: string; bg: string },
@@ -890,8 +890,8 @@ export function buildShareCompass(position: CompassPosition, color: { base: stri
 export const SHARE_QR_SIZE = 150;
 
 // Altura do retrato e dos eixos; a parte de baixo (listas e bússola) fica com o que sobra até o rodapé.
-const COLUMNS_HEIGHT = 820;
-const LISTS_WIDTH = 420;
+export const COLUMNS_HEIGHT = 820;
+export const LISTS_WIDTH = 420;
 // O que sobra para o nome do polo: a coluna dos eixos menos o ícone, a barra, o percentual e os espaços.
 const AXIS_LABEL_WIDTH = 226;
 
@@ -977,7 +977,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
 
 type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
-  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'panel' | 'flagunder' | 'artunder' | 'logofit' | 'tint' | 'qr';
+  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'photoleft' | 'phototop' | 'panel' | 'flagunder' | 'artunder' | 'logofit' | 'tint' | 'qr';
 
 interface ShareImageSlot {
   kind: ShareImageKind;
@@ -1001,9 +1001,12 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
   // O mosaico da época mais compatível tem 4 imagens: o `src` dele é uma lista JSON de { src, fit }.
   const mosaicsPromise = Promise.all(slots.map((slot) => (slot.kind === 'mosaic' ? loadMosaic(slot.src) : Promise.resolve(null))));
 
+  // Cartões largos (várias colunas lado a lado) dizem a largura em data-share-width; os demais têm a de story.
+  const width = Number(target.dataset.shareWidth) || SHARE_WIDTH;
+  const height = Number(target.dataset.shareHeight) || SHARE_HEIGHT;
   const domDataUrl = await toPng(target, {
-    width: SHARE_WIDTH,
-    height: SHARE_HEIGHT,
+    width,
+    height,
     pixelRatio: 1,
     cacheBust: false,
     skipFonts: false
@@ -1011,15 +1014,15 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
   const [domLayer, images, mosaics] = await Promise.all([loadImage(domDataUrl), imagesPromise, mosaicsPromise]);
 
   const canvas = document.createElement('canvas');
-  canvas.width = SHARE_WIDTH;
-  canvas.height = SHARE_HEIGHT;
+  canvas.width = width;
+  canvas.height = height;
   const ctx = canvas.getContext('2d');
   if (!ctx) {
     throw new Error('Canvas indisponível');
   }
 
   const base = target.dataset.shareBase ?? '#101010';
-  drawBackground(ctx, base, target.dataset.shareCircle ?? base, target.dataset.shareGradient);
+  drawBackground(ctx, base, target.dataset.shareCircle ?? base, target.dataset.shareGradient, width, height);
 
   slots.forEach((slot, index) => {
     if (slot.kind === 'portrait') {
@@ -1063,7 +1066,7 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
     }
   });
 
-  ctx.drawImage(domLayer, 0, 0, SHARE_WIDTH, SHARE_HEIGHT);
+  ctx.drawImage(domLayer, 0, 0, width, height);
 
   slots.forEach((slot, index) => {
     if (slot.kind === 'qr') {
@@ -1087,6 +1090,11 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       ctx.clip();
       drawCover(ctx, image, slot.rect, 0.2);
       if (slot.kind === 'photofade') drawBottomFade(ctx, slot.rect, slot.tint ?? base);
+    } else if (slot.kind === 'photoleft') {
+      // Foto de ponta a ponta no lado esquerdo de uma linha: só os cantos da esquerda são redondos (os da linha).
+      roundedLeftPath(ctx, slot.rect, 28);
+      ctx.clip();
+      drawCover(ctx, image, slot.rect, 0.2);
     } else if (slot.kind === 'logofit') {
       // O logo inteiro, sem deformar, sobre branco (que cobre a inicial usada quando o logo não carrega).
       const { x, y, width, height } = slot.rect;
@@ -1244,7 +1252,7 @@ function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
 }
 
 // Fundo da cor da categoria com o círculo claro no canto superior direito.
-function drawBackground(ctx: CanvasRenderingContext2D, base: string, circle: string, gradient?: string) {
+function drawBackground(ctx: CanvasRenderingContext2D, base: string, circle: string, gradient: string | undefined, width: number, height: number) {
   if (gradient) {
     // "cor1;cor2[;...]": degradê a 160° (cartão de comparação: de uma cor para a da outra pessoa) e círculo translúcido
     // no canto, como no desenho. Em CSS, 160° vai quase para baixo e um pouco para a direita; a linha do degradê
@@ -1253,24 +1261,24 @@ function drawBackground(ctx: CanvasRenderingContext2D, base: string, circle: str
     const angle = (160 * Math.PI) / 180;
     const dx = Math.sin(angle);
     const dy = -Math.cos(angle);
-    const half = (Math.abs(SHARE_WIDTH * dx) + Math.abs(SHARE_HEIGHT * dy)) / 2;
-    const cx = SHARE_WIDTH / 2;
-    const cy = SHARE_HEIGHT / 2;
+    const half = (Math.abs(width * dx) + Math.abs(height * dy)) / 2;
+    const cx = width / 2;
+    const cy = height / 2;
     const fill = ctx.createLinearGradient(cx - dx * half, cy - dy * half, cx + dx * half, cy + dy * half);
     stops.forEach((stop, index) => fill.addColorStop(stops.length === 1 ? 0 : index / (stops.length - 1), stop));
     ctx.fillStyle = fill;
-    ctx.fillRect(0, 0, SHARE_WIDTH, SHARE_HEIGHT);
+    ctx.fillRect(0, 0, width, height);
     ctx.fillStyle = 'rgba(255, 255, 255, 0.07)';
     ctx.beginPath();
-    ctx.arc(SHARE_WIDTH - 90, 40, 340, 0, Math.PI * 2);
+    ctx.arc(width - 90, 40, 340, 0, Math.PI * 2);
     ctx.fill();
     return;
   }
   ctx.fillStyle = base;
-  ctx.fillRect(0, 0, SHARE_WIDTH, SHARE_HEIGHT);
+  ctx.fillRect(0, 0, width, height);
   ctx.fillStyle = circle;
   ctx.beginPath();
-  ctx.arc(SHARE_WIDTH, 0, 400, 0, Math.PI * 2);
+  ctx.arc(width, 0, 400, 0, Math.PI * 2);
   ctx.fill();
 }
 
@@ -1443,6 +1451,19 @@ function drawBottomFade(ctx: CanvasRenderingContext2D, rect: CanvasRect, color: 
   gradient.addColorStop(1, rgba(color, 0.75));
   ctx.fillStyle = gradient;
   ctx.fillRect(rect.x, rect.y, rect.width, rect.height);
+}
+
+/** Retângulo com só os dois cantos da esquerda arredondados. */
+function roundedLeftPath(ctx: CanvasRenderingContext2D, rect: CanvasRect, radius: number) {
+  const { x, y, width, height } = rect;
+  ctx.beginPath();
+  ctx.moveTo(x + width, y);
+  ctx.lineTo(x + radius, y);
+  ctx.quadraticCurveTo(x, y, x, y + radius);
+  ctx.lineTo(x, y + height - radius);
+  ctx.quadraticCurveTo(x, y + height, x + radius, y + height);
+  ctx.lineTo(x + width, y + height);
+  ctx.closePath();
 }
 
 /** Retângulo com só os dois cantos de cima arredondados. */

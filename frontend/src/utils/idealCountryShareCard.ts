@@ -17,10 +17,10 @@ import { shortResultUrl } from './shortLinks';
 
 const INK = SHARE_COLORS.tinta;
 
-const artUrl = (country: IdealCountry) => `/ideal-countries/${country.id}.jpg`;
+export const artUrl = (country: IdealCountry) => `/ideal-countries/${country.id}.jpg`;
 
 /** A ficha: arte (desenhada embaixo do DOM) com o degradê e o nome por cima, no canto de baixo à esquerda. */
-function buildCard(country: IdealCountry, src: string, base: string): HTMLElement {
+export function buildCard(country: IdealCountry, src: string, base: string, nameSize = 84): HTMLElement {
   const card = el('div', { position: 'relative', flex: '1 1 0', minHeight: '0', borderRadius: '36px', overflow: 'hidden' });
   card.dataset.shareImage = 'artunder';
   card.dataset.shareSrc = src;
@@ -40,7 +40,7 @@ function buildCard(country: IdealCountry, src: string, base: string): HTMLElemen
       bottom: '40px',
       fontFamily: SHARE_FONT_DISPLAY,
       fontWeight: '700',
-      fontSize: '84px',
+      fontSize: `${nameSize}px`,
       lineHeight: '1.05',
       letterSpacing: '-2px',
       color: '#FFFFFF'
@@ -68,7 +68,7 @@ export function buildIdealCountryShareCard(result: QuizResult, country: IdealCou
 }
 
 /** O país ideal do resultado, no idioma da página; null quando faltam eixos. */
-function resolve(result: QuizResult): IdealCountry | null {
+export function resolve(result: QuizResult): IdealCountry | null {
   const found = findIdealCountry(new Map<string, AxisResult>(result.axes.map((axis) => [axis.axisId, axis])));
   return found ? localizeIdealCountry(found, LANG) : null;
 }

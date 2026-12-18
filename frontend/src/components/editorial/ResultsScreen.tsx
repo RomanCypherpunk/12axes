@@ -23,6 +23,7 @@ import { PersonalitiesSection } from '../results/PersonalitiesSection';
 import { PoliticalCompassSection } from '../results/PoliticalCompassSection';
 import { ResultsNav } from '../results/ResultsNav';
 import { applyGovernmentSwaps, loadGovernmentPicks, loadGovernmentSwaps, saveGovernmentPicks, saveGovernmentSwaps, type GovernmentPicks, type GovernmentSwaps } from '../../utils/governmentSwaps';
+import { FullSharePreviewSection } from '../results/FullSharePreviewSection';
 import { SharePreviewSection } from '../results/SharePreviewSection';
 import { SignatureSection } from '../results/SignatureSection';
 import { ArchetypeSection } from '../results/ArchetypeSection';
@@ -93,7 +94,8 @@ const SHARE_EVENTS: Record<ShareKind, string> = {
   government: 'button_click_share_government',
   timeline: 'button_click_share_timeline',
   living: 'button_click_share_countriesToLive',
-  areas: 'button_click_share_areas'
+  areas: 'button_click_share_areas',
+  full: 'button_click_share_full'
 };
 
 export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, premiumAnswers, continueQuiz }: ResultsScreenProps) {
@@ -161,6 +163,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       else if (kind === 'elections') await (await import('../../utils/electionsShareCard')).exportElectionsShare(result, shownElection, sharedReligion);
       else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(result, axes, sharedReligion);
       else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(result, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
+      else if (kind === 'full') await (await import('../../utils/fullShareCard')).exportFullShare(result, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
       else if (kind === 'idealCountry') await (await import('../../utils/idealCountryShareCard')).exportIdealCountryShare(result, sharedReligion);
       else if (kind === 'spectra') await (await import('../../utils/spectraShareCard')).exportSpectraShare(result, sharedReligion);
       else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(result, mapRegion.current, sharedReligion);
@@ -456,6 +459,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           <SpectraSection vector={premiumVector} religion={religion ?? null} footer={shareButton('spectra')} />
 
           <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
+
+          <FullSharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={sharingKind === 'full'} onShare={() => void shareSection('full')} footer={shareButton('full')} />
 
           {hasPremium ? (
             <Suspense fallback={null}>

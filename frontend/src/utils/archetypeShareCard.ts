@@ -29,26 +29,26 @@ const COLUMNS_HEIGHT = 820;
 const ART_WIDTH = 392;
 
 /** `ratio` da cor `hex` sobre outra, em hex (os ajudantes do cartão só leem hex). */
-function blend(hex: string, other: string, ratio: number): string {
+export function blend(hex: string, other: string, ratio: number): string {
   const channel = (color: string, i: number) => parseInt(color.slice(1 + i * 2, 3 + i * 2), 16);
   return `#${[0, 1, 2].map((i) => Math.round(channel(hex, i) * ratio + channel(other, i) * (1 - ratio)).toString(16).padStart(2, '0')).join('')}`;
 }
 
-const artSrc = (archetype: Archetype) => `/archetypes/${archetype.id}.jpg`;
+export const artSrc = (archetype: Archetype) => `/archetypes/${archetype.id}.jpg`;
 
 function text(value: string, size: number, style: Partial<CSSStyleDeclaration> = {}): HTMLElement {
   return el('div', { fontFamily: SHARE_FONT_BODY, fontSize: `${size}px`, lineHeight: '1.3', color: SHARE_COLORS.papel, ...style }, value);
 }
 
-const eyebrow = (value: string, color: string) => text(value, 21, { fontWeight: '600', letterSpacing: '4px', textTransform: 'uppercase', color });
-const title = (value: string, size: number) =>
+export const eyebrow = (value: string, color: string) => text(value, 21, { fontWeight: '600', letterSpacing: '4px', textTransform: 'uppercase', color });
+export const title = (value: string, size: number) =>
   text(value, size, { fontFamily: SHARE_FONT_DISPLAY, fontWeight: '700', lineHeight: '1.1', letterSpacing: '-1px' });
 
 /** Arte em cima, texto embaixo; a arte se funde com o fundo da caixa. */
-function artTile(archetype: Archetype, box: HTMLElement, fade: string, caption: HTMLElement[]) {
+export function artTile(source: Archetype | string, box: HTMLElement, fade: string, caption: HTMLElement[]) {
   const art = el('div', { flex: '1 1 0', minHeight: '0', borderRadius: '36px 36px 0 0', overflow: 'hidden' });
   art.dataset.shareImage = 'photofade';
-  art.dataset.shareSrc = artSrc(archetype);
+  art.dataset.shareSrc = typeof source === 'string' ? source : artSrc(source);
   art.dataset.shareTint = fade;
   const words = el('div', { flex: '0 0 auto', display: 'flex', flexDirection: 'column', gap: '6px', padding: '14px 28px 26px' });
   words.append(...caption);
@@ -65,7 +65,7 @@ function buildArt(archetype: Archetype): HTMLElement {
 }
 
 /** Aliado e adversário: cada caixa na cor do próprio arquétipo. */
-function buildRelations(archetype: Archetype): HTMLElement {
+export function buildRelations(archetype: Archetype): HTMLElement {
   const row = el('div', { display: 'flex', gap: '24px', flex: '1 1 0', minHeight: '0' });
   const [ally, rival] = allyAndRival(archetype);
   const labels = ARCHETYPE_LABELS[LANG];
