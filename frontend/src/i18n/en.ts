@@ -801,6 +801,8 @@ export const en: Strings = {
   signatureAtMedian: 'At the median',
   signatureAtCentre: 'At the centre',
   tensionRareShort: (count, total) => `Only ${count} of ${total} ideologies hold both of these positions.`,
+  tensionSentence: (c, a, b) => `Only ${c} ${c === 1 ? 'ideology holds' : 'ideologies hold'} both ${a} and ${b}: an unusual trait of your thinking.`,
+  tensionSentenceUnique: (a, b) => `No ideology in the catalog holds both ${a} and ${b}: a unique trait of your thinking.`,
   personalityCategories: {
     politico: 'Politics',
     religioso: 'Religion',

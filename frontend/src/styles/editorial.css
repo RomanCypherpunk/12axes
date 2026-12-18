@@ -450,6 +450,8 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .e-dcard .e-big{font-family:var(--font-display);font-weight:600;font-size:38px;line-height:1;letter-spacing:-.05em;color:var(--tinta);margin:0;white-space:nowrap}
 .e-dcard.e-strong .e-big{font-size:56px;color:var(--cat)}
 .e-dcard .e-big small{font-size:30px;letter-spacing:0;margin-left:2px}
+.e-dcard .e-cap.e-lead{font-size:18px;line-height:1.4;color:var(--tinta)}
+.e-dcard .e-cap.e-lead b{font-weight:700;color:var(--cat)}
 .e-dcard .e-cap{font-size:14px;color:color-mix(in srgb,var(--tinta) 82%,transparent);line-height:1.45}
 .e-mbar{position:relative;height:8px;margin:20px 0 0;border-radius:8px;background:rgba(16,16,16,.12)}
 .e-strong .e-mbar{background:color-mix(in srgb,var(--cat) 15%,transparent)}
@@ -984,6 +986,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
   .e-dcard .e-big,.e-dcard.e-strong .e-big{font-size:42px}
   .e-dcard .e-big small{font-size:22px}
   .e-dcard-body .e-cap{flex:none;font-size:13.5px;line-height:1.45}
+  .e-dcard .e-cap.e-lead{font-size:16px}
   .e-mbar{margin-top:18px}
   .e-tension{grid-template-columns:1fr;gap:12px}
   .e-tension p,.e-tension p b{font-size:13.5px;font-weight:400;line-height:1.45;color:var(--tinta)}
@@ -2116,7 +2119,8 @@ html[data-quiz-theme="dark"] .e-share-stage>h2{color:#F4F1E8}
 .e-cp-ideo-tiles .e-pv-row b{text-transform:none}
 /* Cartão "Onde mais divergem" no escuro: fundo escuro em vez do pastel da página sem espectro. */
 html[data-quiz-theme="dark"] .e-dcard.e-strong{background:#232A26}
-html[data-quiz-theme="dark"] .e-dcard.e-strong .e-big{color:#7CC4A5}
+html[data-quiz-theme="dark"] .e-dcard.e-strong .e-big,html[data-quiz-theme="dark"] .e-dcard.e-strong .e-lead{color:#F4F1E8}
+html[data-quiz-theme="dark"] .e-dcard.e-strong .e-lead b{color:#7CC4A5}
 html[data-quiz-theme="dark"] .e-dcard.e-strong .e-tag-white{background:#F4F1E8;color:#102E24}
 
 /* Países e partidos mais próximos com três ou mais perfis: um quadradinho por pessoa */

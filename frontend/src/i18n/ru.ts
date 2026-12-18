@@ -812,6 +812,8 @@ export const ru: Strings = {
   signatureAtMedian: 'На медиане',
   signatureAtCentre: 'В центре',
   tensionRareShort: (count, total) => `Обе эти позиции разделяют лишь ${count} из ${total} идеологий.`,
+  tensionSentence: (c, a, b) => `Сочетание «${a}» и «${b}» есть лишь у ${c} ${c === 1 ? 'идеологии' : 'идеологий'}: необычная черта вашего мышления.`,
+  tensionSentenceUnique: (a, b) => `Ни у одной идеологии каталога нет сочетания «${a}» и «${b}»: уникальная черта вашего мышления.`,
   personalityCategories: {
     politico: 'Политика',
     religioso: 'Религия',

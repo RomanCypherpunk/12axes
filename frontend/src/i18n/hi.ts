@@ -788,6 +788,8 @@ export const hi: Strings = {
   signatureAtMedian: 'माध्यिका पर',
   signatureAtCentre: 'केंद्र पर',
   tensionRareShort: (count, total) => `${total} में से सिर्फ़ ${count} विचारधाराएँ ये दोनों रुख़ ${count === 1 ? 'रखती है' : 'रखती हैं'}।`,
+  tensionSentence: (c, a, b) => `सिर्फ़ ${c} विचारधाराएँ ${a} और ${b} दोनों रखती हैं: आपकी सोच की एक असामान्य विशेषता।`,
+  tensionSentenceUnique: (a, b) => `सूची की कोई भी विचारधारा ${a} और ${b} दोनों नहीं रखती: आपकी सोच की एक अनोखी विशेषता।`,
   personalityCategories: {
     politico: 'राजनीति',
     religioso: 'धर्म',

@@ -569,6 +569,8 @@ export interface Strings {
   signatureAtMedian: string;
   signatureAtCentre: string;
   tensionRareShort: (count: number, total: number) => string;
+  tensionSentence: (count: number, firstPole: string, secondPole: string) => string;
+  tensionSentenceUnique: (firstPole: string, secondPole: string) => string;
   personalityCategories: Record<PersonalityCategory, string>;
   redoAnalysis: string;
   share: string;

@@ -768,8 +768,8 @@ export const pt: Strings = {
   dimensionsTitleShort: 'Também próximos, por dimensão',
   phraseNote: (ideology) => `É assim que alguém do ${ideology} resumiria a sociedade que quer.`,
   signatureTitle: 'O que te distingue',
-  signatureUnusualLabel: 'Sua posição mais incomum',
-  signatureCommonLabel: 'Sua posição mais comum',
+  signatureUnusualLabel: 'Posição mais incomum',
+  signatureCommonLabel: 'Posição mais comum',
   signatureUnusualLead: (pole, percent) => `Você puxa mais para ${pole.toLowerCase()} que ${Math.round(percent)}% das ideologias do catálogo.`,
   signatureUnusualLeadMax: (pole) => `Nenhuma ideologia do catálogo puxa tanto para ${pole.toLowerCase()} quanto você.`,
   signatureUnusualLeadBalanced: (axis, pole, percent) =>
@@ -790,6 +790,8 @@ export const pt: Strings = {
   signatureAtMedian: 'Na mediana',
   signatureAtCentre: 'No centro',
   tensionRareShort: (count, total) => `Só ${count} de ${total} ideologias juntam essas duas posições.`,
+  tensionSentence: (c, a, b) => `Apenas ${c} ${c === 1 ? 'ideologia junta' : 'ideologias juntam'} ${a} e ${b}: um traço incomum do seu pensamento.`,
+  tensionSentenceUnique: (a, b) => `Nenhuma ideologia do catálogo junta ${a} e ${b}: um traço único do seu pensamento.`,
   personalityCategories: {
     politico: 'Política',
     religioso: 'Religião',

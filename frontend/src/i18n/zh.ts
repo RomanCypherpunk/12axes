@@ -643,6 +643,8 @@ export const zh: Strings = {
   signatureAtMedian: '位于中位数',
   signatureAtCentre: '位于中点',
   tensionRareShort: (count, total) => `${total}种意识形态中只有${count}种同时持有这两种立场。`,
+  tensionSentence: (c, a, b) => `只有${c}种意识形态同时具备“${a}”和“${b}”：这是你思维中不常见的特点。`,
+  tensionSentenceUnique: (a, b) => `资料库中没有任何意识形态同时具备“${a}”和“${b}”：这是你思维中独有的特点。`,
   personalityCategories: {
     politico: '政治',
     religioso: '宗教',

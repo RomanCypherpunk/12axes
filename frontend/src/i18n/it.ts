@@ -801,6 +801,8 @@ export const it: DeepPartial<Strings> = {
   signatureAtMedian: 'Sulla mediana',
   signatureAtCentre: 'Al centro',
   tensionRareShort: (count, total) => `Solo ${count} ideologie su ${total} sostengono entrambe queste posizioni.`,
+  tensionSentence: (c, a, b) => `Solo ${c} ${c === 1 ? 'ideologia unisce' : 'ideologie uniscono'} ${a} e ${b}: un tratto insolito del tuo pensiero.`,
+  tensionSentenceUnique: (a, b) => `Nessuna ideologia del catalogo unisce ${a} e ${b}: un tratto unico del tuo pensiero.`,
   personalityCategories: {
     politico: 'Politica',
     religioso: 'Religione',

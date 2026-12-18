@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisOutlier, AxisResult, AxisTension } from '../../types/quiz';
 
@@ -68,7 +68,7 @@ function TensionCard({ tension, axes, results }: { tension: AxisTension; axes: A
         </div>
       </div>
       <div>
-        <p>{unique ? t.tensionUnique : <b>{t.tensionRareShort(tension.matchingIdeologies, tension.catalogSize)}</b>}</p>
+        <p>{unique ? t.tensionSentenceUnique(tension.firstPole, tension.secondPole) : t.tensionSentence(tension.matchingIdeologies, tension.firstPole, tension.secondPole)}</p>
         {tension.examples.length > 0 && (
           <ul className="e-chips">
             {tension.examples.map((name) => (
@@ -120,14 +120,14 @@ function SignatureCard({ outlier, strong, label, results }: SignatureCardProps) 
   const median = clamp(100 - outlier.catalogMedian);
   const you = clamp(100 - outlier.userPercent);
 
-  let big = '';
   let cap: string;
   if (strong) {
-    big = outlier.balanced ? '' : String(outlier.abovePercent >= 99.5 ? 100 : Math.round(outlier.abovePercent));
-    cap = outlier.balanced ? unusualLead(outlier) : t.signatureBigCap(outlier.abovePole);
+    // A posição mais incomum é uma frase inteira ("Você puxa mais para religioso que 92% das ideologias do catálogo."), com a
+    // porcentagem em destaque, em vez de um número solto com a legenda ao lado.
+    cap = unusualLead(outlier);
   } else {
-    big = outlier.balanced ? t.signatureAtCentre : t.signatureAtMedian;
-    cap = commonNote(outlier);
+    // A posição mais comum também é uma frase só ("Sua posição em Economia é praticamente a mediana do catálogo.").
+    cap = outlier.balanced ? t.signatureCommonNoteBalanced(outlier.label) : t.signatureCommonLead(outlier.label);
   }
 
   return (
@@ -137,13 +137,7 @@ function SignatureCard({ outlier, strong, label, results }: SignatureCardProps) 
         <h3>{outlier.label}</h3>
       </div>
       <div className="e-dcard-body">
-        {big && (
-          <p className="e-big">
-            {big}
-            {strong && <small>%</small>}
-          </p>
-        )}
-        <p className="e-cap">{cap}</p>
+        <p className="e-cap e-lead">{strong ? highlightPercent(cap, outlier) : cap}</p>
       </div>
       <div className="e-mbar" aria-hidden="true">
         <span className="e-mtrack" />
@@ -158,6 +152,20 @@ function SignatureCard({ outlier, strong, label, results }: SignatureCardProps) 
         </div>
       )}
     </article>
+  );
+}
+
+/** O texto com a porcentagem ("92%") em negrito e na cor do cartão; sem porcentagem na frase, o texto fica como está. */
+function highlightPercent(text: string, outlier: AxisOutlier): ReactNode {
+  const percent = `${Math.round(outlier.abovePercent)}%`;
+  const at = text.indexOf(percent);
+  if (outlier.balanced || at < 0) return text;
+  return (
+    <>
+      {text.slice(0, at)}
+      <b>{percent}</b>
+      {text.slice(at + percent.length)}
+    </>
   );
 }
 
