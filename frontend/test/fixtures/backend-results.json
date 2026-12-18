@@ -44,7 +44,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "personality:stalin" : {
@@ -92,7 +92,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:mao-zedong" : {
@@ -140,7 +140,7 @@
   "personality:trotsky" : {
     "v" : "31.20,48.80,73.80,21.20,78.80,52.50,93.80,93.80,70.00,95.00,73.80,86.20",
     "religion" : null,
-    "ideologies" : [ "comunismo:97.90:99.70", "socialismo-marxista:96.00:99.30", "marxismo-leninismo:94.60:99.00", "comunismo-tan-malakista:94.00:98.30" ],
+    "ideologies" : [ "comunismo:97.90:99.70", "socialismo-marxista:96.00:99.30", "marxismo-leninismo:94.60:99.00", "socialismo-blanquista:94.00:98.30" ],
     "bottomIdeology" : [ "anarcoconservadorismo:27.40:0.00" ],
     "personalities" : [ "trotsky:100.00:99.90", "grigory-zinoviev:98.20:99.80", "ernst-thalmann:96.60:99.70", "lenin:93.40:99.60", "gramsci:92.50:99.30", "elias-jabbour:92.70:99.50", "samora-machel:91.80:99.20", "luis-carlos-prestes:91.60:99.10" ],
     "personalityDims" : [ "political:grigory-zinoviev:98.20", "social:luis-carlos-prestes:91.60", "economic:ernst-thalmann:96.60" ],
@@ -182,7 +182,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "personality:anton-pannekoek" : {
@@ -320,7 +320,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:deng-xiaoping" : {
@@ -368,7 +368,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "personality:ferdinand-lassalle" : {
@@ -416,7 +416,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:ataturk" : {
@@ -464,7 +464,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "personality:garrett-hardin" : {
@@ -512,7 +512,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "personality:otto-neurath" : {
@@ -560,13 +560,13 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:eduard-bernstein" : {
     "v" : "28.70,86.20,33.80,30.00,16.20,77.50,73.80,72.50,38.80,70.00,65.00,61.30",
     "religion" : null,
-    "ideologies" : [ "social-democracia:95.90:99.70", "socialismo-liberal:94.90:99.00", "socialismo-luxemburguista:94.90:99.00", "eurocomunismo:94.50:98.60" ],
+    "ideologies" : [ "social-democracia:95.90:99.70", "socialismo-luxemburguista:94.90:99.00", "socialismo-liberal:94.90:99.00", "eurocomunismo:94.50:98.60" ],
     "bottomIdeology" : [ "feudalismo:26.10:0.00" ],
     "personalities" : [ "eduard-bernstein:100.00:99.90", "olof-palme:98.80:99.80", "gough-whitlam:97.70:99.70", "jean-jaures:96.80:99.30", "joseph-stiglitz:96.90:99.50", "stephen-hawking:97.10:99.60", "einstein:96.60:99.20", "leon-blum:96.20:99.10" ],
     "personalityDims" : [ "political:olof-palme:98.80", "social:stephen-hawking:97.10", "economic:gough-whitlam:97.70" ],
@@ -608,7 +608,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:ernst-niekisch" : {
@@ -656,7 +656,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:gregor-strasser" : {
@@ -1046,7 +1046,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:steve-bannon" : {
@@ -1538,7 +1538,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:curtis-yarvin" : {
@@ -2120,7 +2120,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:henri-de-saint-simon" : {
@@ -2474,7 +2474,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:thomas-paine" : {
@@ -2798,7 +2798,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:john-rawls" : {
@@ -2972,7 +2972,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "personality:ray-kurzweil" : {
@@ -3104,7 +3104,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:evo-morales" : {
@@ -3152,7 +3152,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:bismarck" : {
@@ -3476,7 +3476,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:tito" : {
@@ -3524,7 +3524,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:oskar-lange" : {
@@ -3572,7 +3572,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:proudhon" : {
@@ -3620,7 +3620,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:ocalan" : {
@@ -3998,7 +3998,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:rosselli" : {
@@ -4730,13 +4730,13 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:adam-smith" : {
     "v" : "68.80,47.50,40.00,40.00,32.50,66.20,31.20,35.00,18.80,60.00,40.00,67.50",
     "religion" : null,
-    "ideologies" : [ "capitalismo:94.20:99.70", "municipalismo:92.80:99.30", "federalismo:92.50:99.00", "liberalismo:90.20:98.30" ],
+    "ideologies" : [ "capitalismo:94.20:99.70", "municipalismo:92.80:99.30", "federalismo:92.50:99.00", "republicanismo-kantiano:90.20:98.30" ],
     "bottomIdeology" : [ "nazismo-esoterico:29.70:0.30" ],
     "personalities" : [ "adam-smith:100.00:99.90", "leopoldo-i-da-toscana:93.50:99.60", "domingo-cavallo:93.70:99.70", "wilhelm-von-humboldt:94.40:99.80", "benjamin-constant:92.80:99.20", "robert-lucas:93.10:99.50", "paulo-guedes:92.90:99.30", "jorge-paulo-lemann:92.60:99.10" ],
     "personalityDims" : [ "political:leopoldo-i-da-toscana:93.50", "social:wilhelm-von-humboldt:94.40", "economic:robert-lucas:93.10" ],
@@ -5918,7 +5918,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:lula-da-silva" : {
@@ -5966,7 +5966,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:nayib-bukele" : {
@@ -6254,7 +6254,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:frantz-fanon" : {
@@ -6350,7 +6350,7 @@
       "second" : "Imigração:Multicultura",
       "matching" : 20,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
+      "examples" : [ "Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
     }
   },
   "personality:nelson-mandela" : {
@@ -6578,7 +6578,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:theodor-herzl" : {
@@ -6668,7 +6668,7 @@
       "second" : "Imigração:Multicultura",
       "matching" : 20,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
+      "examples" : [ "Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
     }
   },
   "personality:simon-bolivar" : {
@@ -6800,7 +6800,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:isaiah-berlin" : {
@@ -6890,7 +6890,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:nathaniel-branden" : {
@@ -7262,7 +7262,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:fernando-henrique-cardoso" : {
@@ -7712,7 +7712,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:jose-mujica" : {
@@ -7892,7 +7892,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "personality:ronald-reagan" : {
@@ -8162,7 +8162,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:george-washington" : {
@@ -8426,7 +8426,7 @@
   "personality:maximilien-robespierre" : {
     "v" : "18.80,50.00,71.20,61.30,70.00,45.00,66.20,70.00,70.00,55.00,31.20,27.50",
     "religion" : "other",
-    "ideologies" : [ "nacionalismo:92.50:99.70", "trabalhismo-de-direita:90.80:99.00", "nacionalismo-xintoista:90.80:99.00", "pancasila:90.60:98.30" ],
+    "ideologies" : [ "nacionalismo:92.50:99.70", "nacionalismo-xintoista:90.80:99.00", "trabalhismo-de-direita:90.80:99.00", "pancasila:90.60:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:24.30:0.00" ],
     "personalities" : [ "maximilien-robespierre:100.00:99.90", "nicolas-maduro:92.90:99.60", "simon-bolivar:92.90:99.60", "hirohito:92.00:99.10", "saigo-takamori:92.40:99.20", "jozef-pilsudski:91.40:98.90", "sun-yat-sen:91.40:98.90", "deodoro-da-fonseca:90.60:98.20" ],
     "personalityDims" : [ "political:simon-bolivar:92.90", "social:socrates:90.30", "economic:hirohito:92.00" ],
@@ -8876,7 +8876,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:foucault" : {
@@ -9020,7 +9020,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "personality:rousseau" : {
@@ -9068,7 +9068,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:hobbes" : {
@@ -9512,7 +9512,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:dalai-lama" : {
@@ -9656,7 +9656,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:janos-kadar" : {
@@ -9704,7 +9704,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "personality:h-l-mencken" : {
@@ -10016,7 +10016,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "personality:joao-calvino" : {
@@ -10064,7 +10064,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:dom-manuel-i" : {
@@ -10202,7 +10202,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:guillaume-faye" : {
@@ -10766,7 +10766,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:woodrow-wilson" : {
@@ -10958,7 +10958,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "personality:harry-truman" : {
@@ -11468,7 +11468,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "personality:jd-vance" : {
@@ -11822,7 +11822,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:alberto-fujimori" : {
@@ -12218,7 +12218,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:mannerheim" : {
@@ -12350,7 +12350,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:martin-heidegger" : {
@@ -12626,7 +12626,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:pericles" : {
@@ -12722,7 +12722,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:che-guevara" : {
@@ -12770,7 +12770,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "personality:ho-chi-minh" : {
@@ -12818,7 +12818,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "personality:dominik-tarczynski" : {
@@ -12956,7 +12956,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "personality:david-ricardo" : {
@@ -13052,7 +13052,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:karl-polanyi" : {
@@ -13100,7 +13100,7 @@
   "personality:friedrich-engels" : {
     "v" : "30.00,76.20,35.00,23.80,47.50,73.80,85.00,75.00,37.50,93.80,76.20,67.50",
     "religion" : null,
-    "ideologies" : [ "socialismo-luxemburguista:94.50:99.70", "socialismo:94.20:99.30", "socialismo-de-mercado:94.10:99.00", "social-democracia:93.00:98.30" ],
+    "ideologies" : [ "socialismo-luxemburguista:94.50:99.70", "socialismo:94.20:99.30", "socialismo-de-mercado:94.10:99.00", "socialismo-marxista:93.00:98.30" ],
     "bottomIdeology" : [ "feudalismo:23.50:0.00" ],
     "personalities" : [ "friedrich-engels:100.00:99.90", "leon-blum:96.50:99.80", "alex-williams:96.00:99.70", "rudolf-hilferding:94.70:99.20", "karl-marx:94.60:99.10", "pablo-picasso:95.20:99.60", "alan-turing:95.10:99.30", "bhagat-singh:95.10:99.30" ],
     "personalityDims" : [ "political:leon-blum:96.50", "social:pablo-picasso:95.20", "economic:rudolf-hilferding:94.70" ],
@@ -13142,7 +13142,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:carl-menger" : {
@@ -13190,7 +13190,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:henry-ford" : {
@@ -13286,7 +13286,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "personality:warren-buffett" : {
@@ -13466,7 +13466,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:olavo-de-carvalho" : {
@@ -13562,7 +13562,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:charlie-kirk" : {
@@ -13706,7 +13706,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:martinho-lutero" : {
@@ -13754,7 +13754,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:paulo-de-tarso" : {
@@ -13898,7 +13898,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:jack-ma" : {
@@ -14036,7 +14036,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:espinosa" : {
@@ -14222,7 +14222,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "personality:jiang-zemin" : {
@@ -14270,7 +14270,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:hu-jintao" : {
@@ -14318,7 +14318,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:tony-blair" : {
@@ -14738,7 +14738,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:barao-de-maua" : {
@@ -14876,7 +14876,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "personality:alexandre-de-moraes" : {
@@ -15146,7 +15146,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "personality:cristovao-colombo" : {
@@ -15482,7 +15482,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:sergio-moro" : {
@@ -15572,7 +15572,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:robert-oppenheimer" : {
@@ -15716,7 +15716,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:santos-dumont" : {
@@ -15764,7 +15764,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:tiradentes" : {
@@ -15950,7 +15950,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:franz-kafka" : {
@@ -16088,7 +16088,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:romeu-zema" : {
@@ -16466,7 +16466,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:felipe-vi" : {
@@ -16886,7 +16886,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:sergio-mattarella" : {
@@ -17066,7 +17066,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:ahmed-al-sharaa" : {
@@ -17378,7 +17378,7 @@
   "personality:fernando-iii-de-castela" : {
     "v" : "56.60,23.30,68.60,48.00,77.90,24.50,49.60,58.00,35.30,4.50,11.30,33.30",
     "religion" : "catholic",
-    "ideologies" : [ "cesarismo:91.50:99.00", "monarquismo-federalista:90.80:98.60", "imperialismo-federalista:90.60:98.30", "conservadorismo-tecnocratico:87.80:96.90" ],
+    "ideologies" : [ "cesarismo:91.50:99.00", "monarquismo-federalista:90.80:98.60", "imperialismo-federalista:90.60:98.30", "tradicionalismo-carlista:87.80:96.90" ],
     "bottomIdeology" : [ "tecno-comunismo:28.60:0.00" ],
     "personalities" : [ "fernando-iii-de-castela:100.00:99.90", "balduino-iv:96.30:99.80", "joseph-de-maistre:96.10:99.70", "jan-iii-sobieski:93.20:99.50", "franz-ferdinand:91.60:99.00", "juan-manuel-de-rosas:91.40:98.80", "dom-joao-iv-portugal:91.20:98.70", "carlos-magno:90.40:98.60" ],
     "personalityDims" : [ "political:balduino-iv:96.30", "social:joseph-de-maistre:96.10", "economic:jan-iii-sobieski:93.20" ],
@@ -17462,7 +17462,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:sayyid-qutb" : {
@@ -18266,7 +18266,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:swrd-bandaranaike" : {
@@ -18314,7 +18314,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:jose-ii-da-austria" : {
@@ -18764,7 +18764,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "personality:anthony-albanese" : {
@@ -19202,7 +19202,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:sigmund-freud" : {
@@ -19340,7 +19340,7 @@
       "second" : "Imigração:Multicultura",
       "matching" : 20,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
+      "examples" : [ "Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
     }
   },
   "personality:dante-alighieri" : {
@@ -19688,7 +19688,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:epicteto" : {
@@ -19736,7 +19736,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:oliver-cromwell" : {
@@ -19826,7 +19826,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:democrito" : {
@@ -20000,7 +20000,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:mark-fisher" : {
@@ -20048,7 +20048,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "personality:enrico-berlinguer" : {
@@ -20234,7 +20234,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:kalevi-sorsa" : {
@@ -20372,7 +20372,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:eduard-limonov" : {
@@ -20420,7 +20420,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:nicola-bombacci" : {
@@ -20906,7 +20906,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "personality:james-connolly" : {
@@ -21044,7 +21044,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:thomas-carlyle" : {
@@ -21266,7 +21266,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:aldo-moro" : {
@@ -21458,7 +21458,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:rupert-murdoch" : {
@@ -21788,7 +21788,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:miguel-diaz-canel" : {
@@ -21836,7 +21836,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:to-lam" : {
@@ -21884,7 +21884,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:mohamed-bin-zayed-al-nahyan" : {
@@ -22346,7 +22346,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:josiah-warren" : {
@@ -22574,7 +22574,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:kazuo-inamori" : {
@@ -22766,7 +22766,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:luiz-philippe-de-orleans-e-braganca" : {
@@ -23132,13 +23132,13 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:jones-manoel" : {
     "v" : "27.00,72.10,35.00,18.80,47.40,66.90,97.20,92.50,74.00,83.30,86.00,64.10",
     "religion" : null,
-    "ideologies" : [ "socialismo:97.30:99.70", "socialismo-brasileiro:97.10:99.30", "comunismo-tan-malakista:95.00:98.60", "eurocomunismo:95.00:98.60" ],
+    "ideologies" : [ "socialismo:97.30:99.70", "socialismo-brasileiro:97.10:99.30", "eurocomunismo:95.00:98.60", "comunismo-tan-malakista:95.00:98.60" ],
     "bottomIdeology" : [ "feudalismo:31.80:0.00" ],
     "personalities" : [ "jones-manoel:100.00:99.90", "carlos-marighella:98.50:99.80", "darcy-ribeiro:97.80:99.70", "bertolt-brecht:97.30:99.60", "graciliano-ramos:96.90:99.20", "oscar-niemeyer:96.90:99.20", "bhagat-singh:97.10:99.50", "aneurin-bevan:96.40:99.10" ],
     "personalityDims" : [ "political:bhagat-singh:97.10", "social:darcy-ribeiro:97.80", "economic:aneurin-bevan:96.40" ],
@@ -23180,7 +23180,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:guilherme-freire" : {
@@ -23678,7 +23678,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:georges-danton" : {
@@ -23858,7 +23858,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:abdullah-ii" : {
@@ -24044,7 +24044,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:leopoldo-i-da-toscana" : {
@@ -24140,7 +24140,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:frederico-augusto-i" : {
@@ -24356,7 +24356,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:eleftherios-venizelos" : {
@@ -24548,7 +24548,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:jawaharlal-nehru" : {
@@ -24596,7 +24596,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:chanakya" : {
@@ -25106,7 +25106,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:jean-marie-le-pen" : {
@@ -25250,7 +25250,7 @@
   "personality:francois-mitterrand" : {
     "v" : "36.70,78.70,44.90,49.80,55.20,37.60,70.30,73.40,49.00,63.10,50.20,65.30",
     "religion" : null,
-    "ideologies" : [ "militarismo-progressista:94.10:99.70", "nacional-desenvolvimentismo:93.80:99.00", "socialismo-fabiano:93.80:99.00", "dirigismo:93.10:98.30" ],
+    "ideologies" : [ "militarismo-progressista:94.10:99.70", "socialismo-fabiano:93.80:99.00", "nacional-desenvolvimentismo:93.80:99.00", "dirigismo:93.10:98.30" ],
     "bottomIdeology" : [ "feudalismo:40.20:0.00" ],
     "personalities" : [ "francois-mitterrand:100.00:99.90", "rodrigo-loconte:96.70:99.80", "aldo-rebelo:95.20:99.70", "jose-serra:95.10:99.60", "einar-gerhardsen:94.80:99.50", "clement-attlee:94.40:99.30", "harry-truman:94.30:99.20", "ciro-gomes:94.20:99.00" ],
     "personalityDims" : [ "political:aldo-rebelo:95.20", "social:karl-popper:93.10", "economic:jose-serra:95.10" ],
@@ -25334,7 +25334,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:thomas-malthus" : {
@@ -25478,7 +25478,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "personality:klaus-schwab" : {
@@ -25760,7 +25760,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:floriano-peixoto" : {
@@ -25808,7 +25808,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:henri-bergson" : {
@@ -25856,7 +25856,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:rene-guenon" : {
@@ -25904,7 +25904,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Anarcoconservadorismo" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Anarcoconservadorismo" ]
     }
   },
   "personality:abelardo-de-la-espriella" : {
@@ -26096,7 +26096,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:amadeo-bordiga" : {
@@ -26522,7 +26522,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:juan-manuel-santos" : {
@@ -26756,7 +26756,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 4,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Juche", "Pacifismo Militar", "Socialismo Marxista" ]
+      "examples" : [ "Jucheismo", "Pacifismo Militar", "Marxismo" ]
     }
   },
   "personality:tiberio-graco" : {
@@ -26948,7 +26948,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "personality:wat-tyler" : {
@@ -27147,7 +27147,7 @@
     "v" : "96.20,97.10,7.50,14.00,1.60,96.00,60.30,67.50,27.60,98.80,82.40,72.50",
     "religion" : null,
     "ideologies" : [ "tecno-anarquismo:96.20:99.70", "anarco-progressismo:95.40:99.30", "anarcossindicalismo:94.20:99.00", "comunismo-de-conselhos:94.10:98.60" ],
-    "bottomIdeology" : [ "populismo-de-direita:28.00:0.30" ],
+    "bottomIdeology" : [ "nacionalismo-salazarista:28.00:0.30" ],
     "personalities" : [ "william-godwin:100.00:99.90", "antonio-negri:95.50:99.50", "alexander-berkman:95.90:99.70", "johann-most:95.90:99.70", "kotoku-shusui:95.80:99.60", "rudolf-rocker:94.30:99.30", "emile-armand:94.10:99.20", "elisee-reclus:94.00:99.10" ],
     "personalityDims" : [ "political:antonio-negri:95.50", "social:alexander-berkman:95.90", "economic:george-soros:88.80" ],
     "bottomPersonalities" : [ "osama-bin-laden:24.10:0.00", "rei-davi:25.90:0.10", "nicolau-ii:26.30:0.20" ],
@@ -27470,7 +27470,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 4,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Juche", "Pacifismo Militar", "Socialismo Marxista" ]
+      "examples" : [ "Jucheismo", "Pacifismo Militar", "Marxismo" ]
     }
   },
   "personality:zakhar-prilepin" : {
@@ -27890,7 +27890,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:carlos-drummond-de-andrade" : {
@@ -27980,7 +27980,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:necmettin-erbakan" : {
@@ -28262,7 +28262,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:chiang-ching-kuo" : {
@@ -28352,7 +28352,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:michal-kalecki" : {
@@ -28400,7 +28400,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:dmitry-medvedev" : {
@@ -28580,7 +28580,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:julio-prestes" : {
@@ -28628,7 +28628,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:joao-figueiredo" : {
@@ -28814,7 +28814,7 @@
   "personality:miguel-primo-de-rivera" : {
     "v" : "11.60,19.80,80.20,75.30,70.70,28.10,60.20,83.80,91.10,15.20,12.50,64.10",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-varguista:98.20:99.30", "conservadorismo-autoritario:97.80:99.00", "falangismo:97.10:97.90", "monarquismo-absoluto:97.10:97.90" ],
+    "ideologies" : [ "nacionalismo-varguista:98.20:99.30", "conservadorismo-autoritario:97.80:99.00", "monarquismo-absoluto:97.10:97.90", "falangismo:97.10:97.90" ],
     "bottomIdeology" : [ "feminismo-libertario:23.60:0.00" ],
     "personalities" : [ "miguel-primo-de-rivera:100.00:99.90", "dom-manuel-i:97.00:99.10", "jose-antonio-primo-de-rivera:97.00:99.10", "gregor-strasser:96.80:98.90", "stepan-bandera:96.80:98.90", "plinio-salgado:96.50:98.40", "roman-dmowski:96.50:98.40", "gustavo-barroso:97.00:99.10" ],
     "personalityDims" : [ "political:dom-manuel-i:97.00", "social:charles-coughlin:90.90", "economic:jose-antonio-primo-de-rivera:97.00" ],
@@ -29408,7 +29408,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:porfirio-diaz" : {
@@ -29504,7 +29504,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:robert-menzies" : {
@@ -29648,7 +29648,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:fethullah-gulen" : {
@@ -30362,7 +30362,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:cleitinho-azevedo" : {
@@ -31418,7 +31418,7 @@
       "second" : "Imigração:Multicultura",
       "matching" : 20,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
+      "examples" : [ "Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
     }
   },
   "personality:clement-attlee" : {
@@ -31562,7 +31562,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:jose-maria-aznar" : {
@@ -31934,7 +31934,7 @@
   "personality:willy-brandt" : {
     "v" : "49.80,89.40,44.90,30.70,26.40,47.00,69.10,61.50,32.40,66.70,50.20,52.40",
     "religion" : null,
-    "ideologies" : [ "social-democracia-brasileira:93.70:99.30", "centrismo:93.60:99.00", "social-democracia-nordica:92.60:98.30", "socialismo-fabiano:92.60:98.30" ],
+    "ideologies" : [ "social-democracia-brasileira:93.70:99.30", "centrismo:93.60:99.00", "socialismo-fabiano:92.60:98.30", "social-democracia-nordica:92.60:98.30" ],
     "bottomIdeology" : [ "feudalismo:34.10:0.00" ],
     "personalities" : [ "willy-brandt:100.00:99.90", "roy-cooper:97.20:99.80", "sadiq-khan:95.90:99.70", "gabriel-boric:95.80:99.30", "rafael-fonteles:95.60:99.10", "antonio-costa:95.50:98.80", "felipe-gonzalez:95.50:98.80", "manmohan-singh:95.50:98.80" ],
     "personalityDims" : [ "political:sadiq-khan:95.90", "social:thomas-mann:95.80", "economic:gabriel-boric:95.80" ],
@@ -32072,7 +32072,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:delfim-netto" : {
@@ -32420,7 +32420,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:muhammad-ali" : {
@@ -32516,7 +32516,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:george-weah" : {
@@ -32564,7 +32564,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:charlie-chaplin" : {
@@ -32804,7 +32804,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "personality:christian-lindner" : {
@@ -33128,7 +33128,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:gunter-grass" : {
@@ -33176,13 +33176,13 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "personality:thomas-mann" : {
     "v" : "33.10,87.00,36.50,30.70,31.20,44.60,69.10,69.80,32.40,61.90,70.50,50.00",
     "religion" : null,
-    "ideologies" : [ "socialismo-liberal:95.30:99.70", "social-democracia:94.70:99.30", "liberalismo-keynesiano:94.30:98.60", "socialismo-fabiano:94.30:98.60" ],
+    "ideologies" : [ "socialismo-liberal:95.30:99.70", "social-democracia:94.70:99.30", "socialismo-fabiano:94.30:98.60", "liberalismo-keynesiano:94.30:98.60" ],
     "bottomIdeology" : [ "feudalismo:30.50:0.00" ],
     "personalities" : [ "thomas-mann:100.00:99.90", "antonio-costa:98.30:99.80", "gabriel-boric:97.60:99.30", "james-talarico:97.60:99.30", "mario-soares:97.50:99.20", "jurgen-habermas:97.60:99.30", "hyman-minsky:98.10:99.70", "gough-whitlam:96.90:99.00" ],
     "personalityDims" : [ "political:gabriel-boric:97.60", "social:jurgen-habermas:97.60", "economic:james-talarico:97.60" ],
@@ -33590,7 +33590,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:slobodan-milosevic" : {
@@ -33638,7 +33638,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:nicolae-ceausescu" : {
@@ -33686,7 +33686,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:palmiro-togliatti" : {
@@ -33734,7 +33734,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:franjo-tudjman" : {
@@ -33872,7 +33872,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:franco-freda" : {
@@ -33920,7 +33920,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:boris-yeltsin" : {
@@ -34016,7 +34016,7 @@
       "second" : "Imigração:Assimilação",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Libertarianismo Nacional" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Libertarianismo Nacional" ]
     }
   },
   "personality:marc-andreessen" : {
@@ -34154,7 +34154,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "personality:ioannis-metaxas" : {
@@ -34244,7 +34244,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:auberon-herbert" : {
@@ -34340,7 +34340,7 @@
   "personality:georgios-papadopoulos" : {
     "v" : "8.30,8.30,94.10,87.00,83.50,16.00,42.70,71.00,59.80,8.60,5.20,64.20",
     "religion" : "orthodox",
-    "ideologies" : [ "conservadorismo-autoritario:97.20:99.30", "monarquismo-absoluto:97.20:99.30", "nacionalismo-putinista:97.00:99.00", "imperialismo:94.80:97.90" ],
+    "ideologies" : [ "monarquismo-absoluto:97.20:99.30", "conservadorismo-autoritario:97.20:99.30", "nacionalismo-putinista:97.00:99.00", "imperialismo:94.80:97.90" ],
     "bottomIdeology" : [ "feminismo-libertario:26.10:0.00" ],
     "personalities" : [ "georgios-papadopoulos:100.00:99.90", "constantino-o-grande:97.50:99.30", "putin:97.30:98.80", "dmitry-medvedev:97.10:98.70", "ioannis-metaxas:95.50:97.60", "aleksandr-dugin:93.80:96.20", "justiniano-i:93.20:95.50", "giovanni-gentile:92.50:94.90" ],
     "personalityDims" : [ "political:constantino-o-grande:97.50", "social:zakhar-prilepin:89.50", "economic:dmitry-medvedev:97.10" ],
@@ -35066,7 +35066,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:tony-benn" : {
@@ -35204,7 +35204,7 @@
   "personality:georges-clemenceau" : {
     "v" : "18.00,71.30,57.60,72.70,81.10,16.30,59.80,71.60,65.00,95.50,43.00,71.40",
     "religion" : null,
-    "ideologies" : [ "dirigismo:92.60:99.30", "republicanismo-maquiavelico:89.80:98.60", "socialismo-lassalliano:89.80:98.60", "futurismo:89.60:98.30" ],
+    "ideologies" : [ "dirigismo:92.60:99.30", "socialismo-lassalliano:89.80:98.60", "republicanismo-maquiavelico:89.80:98.60", "futurismo:89.60:98.30" ],
     "bottomIdeology" : [ "anarco-monarquismo:36.90:0.00" ],
     "personalities" : [ "georges-clemenceau:100.00:99.90", "eduard-limonov:93.80:99.60", "georges-pompidou:92.70:99.30", "john-curtin:90.70:99.10", "euclides-da-cunha:91.20:99.20", "georges-danton:90.10:98.90", "pericles:90.00:98.80", "ferdinand-lassalle:90.20:99.00" ],
     "personalityDims" : [ "political:georges-pompidou:92.70", "social:eduard-limonov:93.80", "economic:john-curtin:90.70" ],
@@ -35606,7 +35606,7 @@
   "personality:gough-whitlam" : {
     "v" : "23.10,84.80,34.00,22.00,18.30,55.10,72.90,72.80,38.80,66.40,72.10,59.20",
     "religion" : null,
-    "ideologies" : [ "social-democracia:96.90:99.70", "socialismo-liberal:95.40:99.30", "liberalismo-keynesiano:94.00:99.00", "social-desenvolvimentismo:93.90:98.30" ],
+    "ideologies" : [ "social-democracia:96.90:99.70", "socialismo-liberal:95.40:99.30", "liberalismo-keynesiano:94.00:99.00", "socialismo-luxemburguista:93.90:98.30" ],
     "bottomIdeology" : [ "feudalismo:28.10:0.00" ],
     "personalities" : [ "gough-whitlam:100.00:99.90", "eduard-bernstein:97.70:99.80", "joseph-stiglitz:97.50:99.70", "olof-palme:97.00:99.60", "leon-blum:96.60:99.00", "mario-soares:96.50:98.90", "jurgen-habermas:96.70:99.20", "hyman-minsky:96.70:99.20" ],
     "personalityDims" : [ "political:eduard-bernstein:97.70", "social:jurgen-habermas:96.70", "economic:olof-palme:97.00" ],
@@ -35648,7 +35648,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:bob-hawke" : {
@@ -35696,7 +35696,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "personality:paul-keating" : {
@@ -35744,7 +35744,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:john-curtin" : {
@@ -35792,7 +35792,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:peter-dutton" : {
@@ -35936,7 +35936,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:tommy-douglas" : {
@@ -36032,7 +36032,7 @@
       "second" : "Imigração:Assimilação",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Libertarianismo Nacional" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Libertarianismo Nacional" ]
     }
   },
   "personality:helmut-schmidt" : {
@@ -36584,7 +36584,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:masoud-pezeshkian" : {
@@ -37358,7 +37358,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:arthur-do-val" : {
@@ -37454,7 +37454,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:san-martin" : {
@@ -37544,7 +37544,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:agustin-laje" : {
@@ -37778,7 +37778,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:alberto-benegas-lynch" : {
@@ -37910,7 +37910,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:joao-paulo-ii" : {
@@ -38150,7 +38150,7 @@
       "second" : "Imigração:Assimilação",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Libertarianismo Nacional" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Libertarianismo Nacional" ]
     }
   },
   "personality:adrian-zandberg" : {
@@ -38198,7 +38198,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:leszek-balcerowicz" : {
@@ -38822,7 +38822,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "personality:ito-hirobumi" : {
@@ -39002,7 +39002,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:sohei-kamiya" : {
@@ -39356,7 +39356,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:tomas-borge" : {
@@ -39404,7 +39404,7 @@
       "second" : "Imigração:Multicultura",
       "matching" : 20,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
+      "examples" : [ "Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
     }
   },
   "personality:daniel-ortega" : {
@@ -39494,7 +39494,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:pavel-durov" : {
@@ -39716,7 +39716,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "personality:leon-blum" : {
@@ -39764,7 +39764,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "personality:charles-maurras" : {
@@ -40100,7 +40100,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:gabriel-attal" : {
@@ -40244,7 +40244,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "personality:jack-layton" : {
@@ -40754,7 +40754,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "personality:destiny" : {
@@ -40970,7 +40970,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "personality:joshua-wong" : {
@@ -41882,7 +41882,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "ideology:socialismo-stalinista" : {
@@ -41930,7 +41930,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:comunismo-maoista" : {
@@ -42020,7 +42020,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "ideology:comunismo-nacional" : {
@@ -42068,7 +42068,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:socialismo-pol-potista" : {
@@ -42116,7 +42116,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "ideology:socialismo-denguista" : {
@@ -42164,7 +42164,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "ideology:progressismo-autoritario" : {
@@ -42212,7 +42212,7 @@
       "second" : "Imigração:Multicultura",
       "matching" : 20,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
+      "examples" : [ "Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
     }
   },
   "ideology:ecoautoritarismo" : {
@@ -42308,7 +42308,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:nacional-bolchevismo" : {
@@ -42698,7 +42698,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:neoconservadorismo" : {
@@ -42794,7 +42794,7 @@
   "ideology:conservadorismo-autoritario" : {
     "v" : "8.80,25.00,87.50,86.20,82.50,18.80,52.50,81.20,83.80,6.20,7.50,56.20",
     "religion" : "catholic,protestant,orthodox,judaism,sunni,shia,buddhism,hinduism,other",
-    "ideologies" : [ "conservadorismo-autoritario:100.00:99.70", "monarquismo-absoluto:98.40:99.30", "nacionalismo-putinista:97.90:99.00", "integralismo-brasileiro:97.30:97.90" ],
+    "ideologies" : [ "conservadorismo-autoritario:100.00:99.70", "monarquismo-absoluto:98.40:99.30", "nacionalismo-putinista:97.90:99.00", "nacionalismo-franquista:97.30:97.90" ],
     "bottomIdeology" : [ "feminismo-libertario:24.00:0.00" ],
     "personalities" : [ "ioannis-metaxas:99.00:99.90", "leon-degrell:98.80:99.80", "putin:98.30:99.60", "miguel-primo-de-rivera:97.80:99.30", "recep-tayyip-erdogan:97.80:99.30", "carlos-x-gustavo:97.70:99.00", "dmitry-medvedev:97.70:99.00", "jose-antonio-primo-de-rivera:97.70:99.00" ],
     "personalityDims" : [ "political:leon-degrell:98.80", "social:ali-khamenei:98.30", "economic:miguel-primo-de-rivera:97.80" ],
@@ -43016,7 +43016,7 @@
   "ideology:cameralismo" : {
     "v" : "6.20,5.00,86.20,37.50,32.50,57.50,62.50,86.20,82.50,48.80,25.00,63.70",
     "religion" : null,
-    "ideologies" : [ "cameralismo:100.00:99.70", "autoritarismo-modernizador:89.80:99.30", "socialismo-agrario:89.20:98.60", "socialismo-bolivariano:89.20:98.60" ],
+    "ideologies" : [ "cameralismo:100.00:99.70", "autoritarismo-modernizador:89.80:99.30", "socialismo-bolivariano:89.20:98.60", "socialismo-agrario:89.20:98.60" ],
     "bottomIdeology" : [ "feminismo-libertario:35.60:0.00" ],
     "personalities" : [ "delfim-netto:91.80:99.90", "getulio-vargas:91.10:99.80", "tomas-borge:90.90:99.70", "kwame-nkrumah:90.80:99.60", "klemens-von-metternich:90.70:99.50", "lukashenko:90.10:99.20", "ernesto-geisel:89.90:99.00", "frederico-augusto-i:89.90:99.00" ],
     "personalityDims" : [ "political:getulio-vargas:91.10", "social:confucio:89.10", "economic:tomas-borge:90.90" ],
@@ -43280,7 +43280,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "ideology:democracia-crista" : {
@@ -43418,7 +43418,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:neoliberalismo" : {
@@ -43952,7 +43952,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "ideology:conservadorismo" : {
@@ -44312,7 +44312,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "ideology:mutualismo" : {
@@ -44444,7 +44444,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "ideology:social-democracia-crista" : {
@@ -44540,7 +44540,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:socialismo" : {
@@ -44588,7 +44588,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:socialismo-liberal" : {
@@ -44636,7 +44636,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "ideology:ecossocialismo" : {
@@ -45002,7 +45002,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "ideology:libertarianismo-hoppeano" : {
@@ -45050,7 +45050,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "ideology:capitalismo" : {
@@ -45182,7 +45182,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "ideology:ecoconservadorismo" : {
@@ -45278,7 +45278,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "ideology:libertarianismo-bleeding-heart" : {
@@ -45368,7 +45368,7 @@
       "second" : "Imigração:Assimilação",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Libertarianismo Nacional" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Libertarianismo Nacional" ]
     }
   },
   "ideology:monarquismo-libertario" : {
@@ -45464,7 +45464,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "ideology:conservadorismo-libertario" : {
@@ -45602,7 +45602,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "ideology:anarcodistributismo" : {
@@ -45914,7 +45914,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:desenvolvimentismo-de-estado" : {
@@ -46106,7 +46106,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "ideology:tecno-socialismo" : {
@@ -46154,7 +46154,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "ideology:tecno-fascismo" : {
@@ -46376,7 +46376,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "ideology:socialismo-bolivariano" : {
@@ -46424,7 +46424,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "ideology:nacional-desenvolvimentismo" : {
@@ -46556,7 +46556,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "ideology:socialismo-anticolonial" : {
@@ -46604,7 +46604,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "ideology:socialismo-juche" : {
@@ -46652,7 +46652,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 4,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Juche", "Pacifismo Militar", "Socialismo Marxista" ]
+      "examples" : [ "Jucheismo", "Pacifismo Militar", "Marxismo" ]
     }
   },
   "ideology:tecno-comunismo" : {
@@ -46880,7 +46880,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:centrismo-liberal" : {
@@ -47240,7 +47240,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "ideology:conservadorismo-americano" : {
@@ -47336,7 +47336,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 4,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Juche", "Pacifismo Militar", "Socialismo Marxista" ]
+      "examples" : [ "Jucheismo", "Pacifismo Militar", "Marxismo" ]
     }
   },
   "ideology:democracia-securitaria" : {
@@ -47480,7 +47480,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:mercantilismo" : {
@@ -47618,7 +47618,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "ideology:aristotelismo" : {
@@ -47666,7 +47666,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "ideology:monarquismo-financeiro" : {
@@ -47762,7 +47762,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "ideology:autoritarismo-libertario" : {
@@ -47858,7 +47858,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "ideology:militarismo-libertario" : {
@@ -47960,7 +47960,7 @@
   "ideology:sindicalismo-revolucionario" : {
     "v" : "78.30,69.80,26.60,28.10,29.00,74.50,83.00,66.30,71.70,77.70,35.70,57.00",
     "religion" : null,
-    "ideologies" : [ "sindicalismo-revolucionario:100.00:99.70", "republicanismo-federal:93.40:99.30", "anarquismo-kropotkiniano:92.10:98.60", "confederalismo-democratico:92.10:98.60" ],
+    "ideologies" : [ "sindicalismo-revolucionario:100.00:99.70", "republicanismo-federal:93.40:99.30", "confederalismo-democratico:92.10:98.60", "anarquismo-kropotkiniano:92.10:98.60" ],
     "bottomIdeology" : [ "neoliberalismo-autoritario:29.90:0.00" ],
     "personalities" : [ "john-maclean:94.70:99.90", "abraham-guillen:94.50:99.70", "orwell:94.60:99.80", "leonel-brizola:92.80:99.60", "miguel-arraes:91.50:99.30", "jose-carlos-mariategui:91.60:99.50", "keir-hardie:91.20:99.20", "jose-mujica:90.90:98.80" ],
     "personalityDims" : [ "political:abraham-guillen:94.50", "social:orwell:94.60", "economic:leonel-brizola:92.80" ],
@@ -48098,7 +48098,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "ideology:liberal-desenvolvimentismo" : {
@@ -48194,7 +48194,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "ideology:aristocratismo-nietzschiano" : {
@@ -48242,7 +48242,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "ideology:catolicismo" : {
@@ -48338,7 +48338,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:mutualismo-proudhoniano" : {
@@ -48386,7 +48386,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:republicanismo-kantiano" : {
@@ -48482,7 +48482,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "ideology:socialismo-marxista" : {
@@ -48530,7 +48530,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "ideology:platonismo" : {
@@ -48578,7 +48578,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "ideology:democracia-ateniense" : {
@@ -48716,7 +48716,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "ideology:tecnocracia-liberal" : {
@@ -48902,7 +48902,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:socialismo-utopico" : {
@@ -49130,7 +49130,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Anarcoconservadorismo" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Anarcoconservadorismo" ]
     }
   },
   "ideology:terceira-via" : {
@@ -49412,7 +49412,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "ideology:conservadorismo-reaganista" : {
@@ -49640,7 +49640,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:liberalismo-new-deal" : {
@@ -49814,7 +49814,7 @@
       "second" : "Imigração:Multicultura",
       "matching" : 20,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
+      "examples" : [ "Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
     }
   },
   "ideology:anarquismo-kropotkiniano" : {
@@ -50090,7 +50090,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "ideology:anarcoprimitivismo" : {
@@ -50186,7 +50186,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "ideology:catolicismo-universalista" : {
@@ -50330,7 +50330,7 @@
   "ideology:republicanismo-confederal" : {
     "v" : "85.00,57.50,42.50,48.80,55.00,58.80,25.00,26.20,21.20,16.20,15.00,62.50",
     "religion" : "catholic,protestant,other",
-    "ideologies" : [ "republicanismo-confederal:100.00:99.70", "capitalismo-agrario:94.60:99.30", "conservadorismo-libertario:94.20:99.00", "conservadorismo-reaganista:91.80:98.30" ],
+    "ideologies" : [ "republicanismo-confederal:100.00:99.70", "capitalismo-agrario:94.60:99.30", "conservadorismo-libertario:94.20:99.00", "distributismo-de-livre-mercado:91.80:98.30" ],
     "bottomIdeology" : [ "socialismo-pol-potista:30.40:0.00" ],
     "personalities" : [ "jorginho-mello:95.00:99.90", "romeu-zema:94.70:99.80", "luiz-philippe-de-orleans-e-braganca:93.70:99.60", "william-gladstone:93.40:99.50", "otto-von-habsburg:92.60:99.30", "luciano-hang:92.50:99.20", "hans-adam-ii:92.40:99.10", "stephen-harper:91.50:99.00" ],
     "personalityDims" : [ "political:romeu-zema:94.70", "social:william-f-buckley:91.40", "economic:luiz-philippe-de-orleans-e-braganca:93.70" ],
@@ -50414,7 +50414,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "ideology:socialismo-patriotico" : {
@@ -50546,7 +50546,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:islamismo" : {
@@ -50768,7 +50768,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "ideology:liberalismo-islamico" : {
@@ -50948,7 +50948,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "ideology:feudalismo" : {
@@ -51218,7 +51218,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:teocracia-budista" : {
@@ -51314,7 +51314,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "ideology:teocracia-judaica" : {
@@ -51674,7 +51674,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:neocameralismo" : {
@@ -51770,7 +51770,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:socialismo-chines" : {
@@ -51818,7 +51818,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:nacionalismo-de-direita" : {
@@ -51914,7 +51914,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "ideology:republicanismo-maquiavelico" : {
@@ -52232,7 +52232,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "ideology:tecnoprogressismo" : {
@@ -52328,7 +52328,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "ideology:vitalismo" : {
@@ -52466,7 +52466,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Anarcoconservadorismo" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Anarcoconservadorismo" ]
     }
   },
   "ideology:liberalismo-pragmatico" : {
@@ -52970,7 +52970,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:nacionalismo-messianico" : {
@@ -53060,7 +53060,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "ideology:capitalismo-dinastico" : {
@@ -53198,7 +53198,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "ideology:neofascismo" : {
@@ -53462,7 +53462,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "ideology:comunismo-tan-malakista" : {
@@ -53510,7 +53510,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "ideology:pancasila" : {
@@ -53738,7 +53738,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "ideology:pan-eslavismo" : {
@@ -53828,7 +53828,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:nacionalismo-metaxista" : {
@@ -54260,7 +54260,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:modernismo-reacionario" : {
@@ -54308,7 +54308,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:extropianismo" : {
@@ -54632,7 +54632,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "ideology:nacional-anarquismo" : {
@@ -54728,7 +54728,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "ideology:republicanismo-federal" : {
@@ -54824,7 +54824,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "ideology:social-democracia-securitaria" : {
@@ -55154,7 +55154,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:chile" : {
@@ -55202,7 +55202,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:bolivia" : {
@@ -55250,7 +55250,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:venezuela" : {
@@ -55382,7 +55382,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:suica" : {
@@ -55922,7 +55922,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:coreia-do-norte" : {
@@ -55970,7 +55970,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:singapura" : {
@@ -56066,7 +56066,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "country:indonesia" : {
@@ -56558,7 +56558,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:republica-de-veneza" : {
@@ -56924,7 +56924,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "country:china-maoista" : {
@@ -57014,7 +57014,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "country:aragao-e-catalunha-anarquistas-revolucao-espanhola" : {
@@ -57422,7 +57422,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:espanha-franquista" : {
@@ -57518,7 +57518,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "country:emirados-arabes-unidos" : {
@@ -58190,7 +58190,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:italia" : {
@@ -58238,7 +58238,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "country:espanha" : {
@@ -58370,7 +58370,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "country:australia" : {
@@ -58466,7 +58466,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "country:irlanda" : {
@@ -58688,7 +58688,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:siria" : {
@@ -58916,7 +58916,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "country:el-salvador" : {
@@ -59060,7 +59060,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "country:japao-meiji" : {
@@ -59384,7 +59384,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "country:luxemburgo" : {
@@ -59666,7 +59666,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:comuna-de-paris" : {
@@ -59894,7 +59894,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "country:chile-de-allende" : {
@@ -59942,7 +59942,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "country:burkina-faso-de-sankara" : {
@@ -59990,7 +59990,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:eua-confederados" : {
@@ -60038,7 +60038,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:macau" : {
@@ -60218,7 +60218,7 @@
   "country:imperio-russo-czarista" : {
     "v" : "11.20,7.50,87.50,85.00,80.00,12.50,40.00,71.20,67.50,2.50,7.50,40.00",
     "religion" : "orthodox",
-    "ideologies" : [ "conservadorismo-autoritario:97.20:99.00", "monarquismo-absoluto:97.20:99.00", "integralismo-brasileiro:97.10:98.60", "quarta-teoria-politica:96.40:98.30" ],
+    "ideologies" : [ "monarquismo-absoluto:97.20:99.00", "conservadorismo-autoritario:97.20:99.00", "integralismo-brasileiro:97.10:98.60", "quarta-teoria-politica:96.40:98.30" ],
     "bottomIdeology" : [ "tecno-anarquismo:23.50:0.00" ],
     "personalities" : [ "georgios-papadopoulos:98.00:99.90", "constantino-o-grande:96.30:98.50", "putin:96.00:98.20", "aleksandr-dugin:96.40:98.80", "justiniano-i:95.40:97.60", "dimitrije-ljotic:95.20:97.40", "dmitry-medvedev:95.10:97.30", "nicolau-ii:94.70:96.80" ],
     "personalityDims" : [ "political:constantino-o-grande:96.30", "social:dostoievski:91.50", "economic:justiniano-i:95.40" ],
@@ -60302,7 +60302,7 @@
   "country:imperio-portugues" : {
     "v" : "7.50,6.20,68.80,76.20,81.20,18.80,52.50,70.00,71.20,4.00,21.30,58.80",
     "religion" : "catholic",
-    "ideologies" : [ "integralismo-brasileiro:96.70:99.00", "monarquismo-absoluto:96.70:99.00", "imperialismo:96.60:98.60", "conservadorismo-autoritario:96.00:98.30" ],
+    "ideologies" : [ "monarquismo-absoluto:96.70:99.00", "integralismo-brasileiro:96.70:99.00", "imperialismo:96.60:98.60", "conservadorismo-autoritario:96.00:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:24.30:0.00" ],
     "personalities" : [ "dom-manuel-i:98.80:99.90", "jose-antonio-primo-de-rivera:98.10:99.80", "plinio-salgado:96.70:99.20", "carl-schmitt:96.60:99.00", "filipe-ii-da-espanha:96.40:98.60", "louis-xiv:96.40:98.60", "miguel-primo-de-rivera:96.40:98.60", "constantino-o-grande:96.10:98.50" ],
     "personalityDims" : [ "political:jose-antonio-primo-de-rivera:98.10", "social:raphael-machado:91.40", "economic:plinio-salgado:96.70" ],
@@ -60470,7 +60470,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "country:alemanha-oriental" : {
@@ -60518,7 +60518,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "country:islandia" : {
@@ -60734,7 +60734,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:confederacao-helvetica" : {
@@ -60968,7 +60968,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:belgica" : {
@@ -61160,7 +61160,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:eslovaquia" : {
@@ -61478,7 +61478,7 @@
       "second" : "Imigração:Assimilação",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Libertarianismo Nacional" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Libertarianismo Nacional" ]
     }
   },
   "country:peru-fujimorista" : {
@@ -61928,7 +61928,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:siria-de-assad" : {
@@ -61976,7 +61976,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:ira-pahlavi" : {
@@ -62150,7 +62150,7 @@
   "country:reino-de-castela" : {
     "v" : "53.00,15.00,84.00,77.70,76.70,4.30,41.10,67.10,72.90,3.30,7.70,51.20",
     "religion" : "catholic",
-    "ideologies" : [ "integralismo-brasileiro:94.00:99.70", "imperialismo-federalista:91.90:98.60", "conservadorismo-autoritario:91.60:97.60", "tradicionalismo-carlista:91.60:97.60" ],
+    "ideologies" : [ "integralismo-brasileiro:94.00:99.70", "imperialismo-federalista:91.90:98.60", "tradicionalismo-carlista:91.60:97.60", "conservadorismo-autoritario:91.60:97.60" ],
     "bottomIdeology" : [ "tecno-comunismo:25.40:0.00" ],
     "personalities" : [ "carlos-v:98.40:99.90", "carlos-magno:97.70:99.80", "filipe-ii-da-espanha:96.60:99.60", "dom-joao-iv-portugal:95.00:99.20", "francisco-i-da-austria:94.90:98.90", "jose-antonio-primo-de-rivera:94.90:98.90", "juan-manuel-de-rosas:94.70:98.60", "charles-maurras:94.70:98.60" ],
     "personalityDims" : [ "political:carlos-magno:97.70", "social:joseph-de-maistre:94.80", "economic:filipe-ii-da-espanha:96.60" ],
@@ -62234,7 +62234,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:reino-da-hungria" : {
@@ -62768,7 +62768,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:turquia-de-ataturk" : {
@@ -62816,7 +62816,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "country:daguestao" : {
@@ -62954,7 +62954,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:senegal" : {
@@ -63968,7 +63968,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "country:croacia" : {
@@ -64244,7 +64244,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:imperio-austriaco" : {
@@ -64544,7 +64544,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:kuwait" : {
@@ -64760,7 +64760,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:uzbequistao" : {
@@ -64808,7 +64808,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:cazaquistao" : {
@@ -65072,7 +65072,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:kosovo" : {
@@ -65120,7 +65120,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:bosnia" : {
@@ -65216,7 +65216,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:camboja" : {
@@ -65264,7 +65264,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:quirguistao" : {
@@ -65360,7 +65360,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:tadjiquistao" : {
@@ -65450,7 +65450,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:etiopia" : {
@@ -65630,7 +65630,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:angola" : {
@@ -65804,7 +65804,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:zimbabue" : {
@@ -65894,7 +65894,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:tanzania" : {
@@ -66032,7 +66032,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:malta" : {
@@ -66080,7 +66080,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:moldavia" : {
@@ -66128,7 +66128,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:camaroes" : {
@@ -66218,7 +66218,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:macedonia-do-norte" : {
@@ -66266,7 +66266,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:guiana" : {
@@ -66314,7 +66314,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:reino-da-bulgaria" : {
@@ -66404,7 +66404,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:polonia-lituania" : {
@@ -66500,7 +66500,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "country:califado-omiada" : {
@@ -66590,7 +66590,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:imperio-cajar" : {
@@ -66782,7 +66782,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:reino-da-saxonia" : {
@@ -66998,7 +66998,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:reino-da-grecia" : {
@@ -67784,7 +67784,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:cuba-de-fidel-castro" : {
@@ -68012,7 +68012,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "country:segunda-republica-espanhola" : {
@@ -68060,7 +68060,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "country:brasil-republica-velha" : {
@@ -68108,7 +68108,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:franca-de-vichy" : {
@@ -68156,7 +68156,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:comunidade-da-inglaterra" : {
@@ -68300,7 +68300,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:eua-arizona" : {
@@ -68624,7 +68624,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "country:flandres" : {
@@ -68672,7 +68672,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "country:veneto" : {
@@ -68816,7 +68816,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:japao-do-alto-crescimento" : {
@@ -69134,7 +69134,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:romenia-legionaria" : {
@@ -69488,7 +69488,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "country:mocambique-de-samora-machel" : {
@@ -69536,7 +69536,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "country:polonia-socialista" : {
@@ -69584,7 +69584,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:andaluzia" : {
@@ -70052,7 +70052,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "country:libia" : {
@@ -70142,7 +70142,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "country:alberta" : {
@@ -70592,7 +70592,7 @@
   "country:ira-sassanida" : {
     "v" : "24.40,9.00,80.50,56.30,79.00,11.40,55.50,73.00,64.90,5.70,8.90,53.60",
     "religion" : "other",
-    "ideologies" : [ "cesarismo:94.30:97.90", "corporativismo:94.20:97.60", "imperialismo:94.00:97.20", "conservadorismo-autoritario:93.90:96.50" ],
+    "ideologies" : [ "cesarismo:94.30:97.90", "corporativismo:94.20:97.60", "imperialismo:94.00:97.20", "monarquismo-absoluto:93.90:96.50" ],
     "bottomIdeology" : [ "feminismo-libertario:23.60:0.00" ],
     "personalities" : [ "raphael-machado:93.20:95.20", "julio-cesar:92.00:93.20", "imperador-meiji:91.90:93.00", "hideki-tojo:91.70:92.30", "stepan-bandera:91.50:92.10", "kita-ikki:90.90:91.50", "guillaume-faye:90.70:91.40", "napoleao-bonaparte:90.90:91.50" ],
     "personalityDims" : [ "political:imperador-meiji:91.90", "social:yukio-mishima:90.10", "economic:hideki-tojo:91.70" ],
@@ -71432,7 +71432,7 @@
   "country:china-ming" : {
     "v" : "9.90,6.30,93.70,81.30,84.40,16.70,58.10,72.10,87.10,28.90,10.00,34.60",
     "religion" : "other",
-    "ideologies" : [ "conservadorismo-autoritario:96.40:98.60", "monarquismo-absoluto:96.40:98.60", "nazismo-esoterico:96.30:98.30", "reacionarismo:95.90:97.90" ],
+    "ideologies" : [ "monarquismo-absoluto:96.40:98.60", "conservadorismo-autoritario:96.40:98.60", "nazismo-esoterico:96.30:98.30", "reacionarismo:95.90:97.90" ],
     "bottomIdeology" : [ "agorismo:20.80:0.00" ],
     "personalities" : [ "stepan-bandera:96.60:99.50", "heinrich-himmler:96.50:99.30", "gottfried-feder:95.60:98.60", "giovanni-gentile:95.80:98.80", "hideki-tojo:94.60:97.40", "mussolini:95.30:98.00", "kita-ikki:93.60:96.20", "hitler:92.30:95.00" ],
     "personalityDims" : [ "political:heinrich-himmler:96.50", "social:yukio-mishima:92.00", "economic:hideki-tojo:94.60" ],
@@ -72056,7 +72056,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:singapura-de-lee-kuan-yew" : {
@@ -72104,7 +72104,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:estado-wa" : {
@@ -72152,7 +72152,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:prospera" : {
@@ -72242,7 +72242,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "country:transnistria" : {
@@ -72332,7 +72332,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "country:eua-dakota-do-sul" : {
@@ -72428,7 +72428,7 @@
       "second" : "Intervenção:Nacionalista",
       "matching" : 11,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Tecnocrático", "Socialismo Bolivariano" ]
+      "examples" : [ "Leninismo", "Progressismo Tecnocrático", "Chavismo" ]
     }
   },
   "country:eua-de-clinton" : {
@@ -72572,7 +72572,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:suica-republica-liberal" : {
@@ -72668,7 +72668,7 @@
   "country:mexico-de-porfirio-diaz" : {
     "v" : "17.00,14.40,83.50,59.40,39.40,65.10,28.40,40.40,37.50,72.30,14.30,68.70",
     "religion" : null,
-    "ideologies" : [ "tecnocracia-liberal:90.40:99.70", "autoritarismo-modernizador:89.40:99.30", "capitalismo-dinastico:88.50:99.00", "neocameralismo:88.10:97.90" ],
+    "ideologies" : [ "tecnocracia-liberal:90.40:99.70", "autoritarismo-modernizador:89.40:99.30", "capitalismo-dinastico:88.50:99.00", "socialismo-denguista:88.10:97.90" ],
     "bottomIdeology" : [ "anarco-naturalismo:37.00:0.00" ],
     "personalities" : [ "julio-argentino-roca:93.50:99.90", "porfirio-diaz:93.40:99.80", "lee-kuan-yew:93.10:99.70", "zhu-rongji:92.00:99.60", "goh-keng-swee:91.90:99.50", "to-lam:91.20:99.20", "jack-ma:91.40:99.30", "alberto-fujimori:89.90:99.10" ],
     "personalityDims" : [ "political:porfirio-diaz:93.40", "social:confucio:87.60", "economic:lee-kuan-yew:93.10" ],
@@ -72710,7 +72710,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "country:confederacao-germanica" : {
@@ -73028,7 +73028,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:al-qaeda" : {
@@ -73292,7 +73292,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:partido-da-social-democracia-brasileira" : {
@@ -73466,7 +73466,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "party:partido-socialismo-e-liberdade" : {
@@ -73700,7 +73700,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:partido-socialista-dos-trabalhadores-unificado" : {
@@ -73796,7 +73796,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:movimento-dos-trabalhadores-rurais-sem-terra" : {
@@ -73844,7 +73844,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:partido-comunista-brasileiro-era-vargas" : {
@@ -73892,7 +73892,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "party:partido-trabalhista-brasileiro-era-vargas" : {
@@ -74072,7 +74072,7 @@
       "second" : "Imigração:Assimilação",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Libertarianismo Nacional" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Libertarianismo Nacional" ]
     }
   },
   "party:partido-justicialista" : {
@@ -74210,7 +74210,7 @@
   "party:partido-socialista-unido-da-venezuela" : {
     "v" : "9.20,44.80,82.60,31.90,54.50,72.90,96.00,94.90,84.80,51.20,39.50,54.60",
     "religion" : null,
-    "ideologies" : [ "socialismo-anticolonial:96.10:99.70", "socialismo-africano:95.80:99.30", "socialismo-agrario:92.90:98.60", "socialismo-bolivariano:92.90:98.60" ],
+    "ideologies" : [ "socialismo-anticolonial:96.10:99.70", "socialismo-africano:95.80:99.30", "socialismo-bolivariano:92.90:98.60", "socialismo-agrario:92.90:98.60" ],
     "bottomIdeology" : [ "feminismo-libertario:34.90:0.00" ],
     "personalities" : [ "tomas-borge:98.20:99.90", "lazaro-cardenas:95.80:99.80", "hugo-chavez:95.20:99.70", "luis-carlos-prestes:94.90:99.60", "kwame-nkrumah:94.00:99.30", "nicolas-maduro:94.00:99.30", "palmiro-togliatti:92.70:99.20", "alvaro-cunhal:92.50:99.10" ],
     "personalityDims" : [ "political:lazaro-cardenas:95.80", "social:luis-carlos-prestes:94.90", "economic:hugo-chavez:95.20" ],
@@ -74252,7 +74252,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "party:partido-libertario-eua" : {
@@ -74480,7 +74480,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:nuevas-ideas" : {
@@ -74612,7 +74612,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "party:partido-comunista-dos-eua" : {
@@ -74660,7 +74660,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:partido-conservador-do-canada" : {
@@ -75128,7 +75128,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "party:fdp" : {
@@ -75266,7 +75266,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:renaissance-franca" : {
@@ -75410,7 +75410,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:partido-trabalhista-reino-unido" : {
@@ -75920,7 +75920,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Anarcoconservadorismo" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Anarcoconservadorismo" ]
     }
   },
   "party:sinn-fein" : {
@@ -75968,13 +75968,13 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:syriza" : {
     "v" : "26.00,88.20,30.60,22.40,24.00,64.90,81.00,79.30,58.60,81.00,81.20,45.20",
     "religion" : null,
-    "ideologies" : [ "social-democracia:97.50:99.70", "socialismo-democratico:97.10:99.30", "eurocomunismo:97.00:99.00", "socialismo-brasileiro:96.20:98.30" ],
+    "ideologies" : [ "social-democracia:97.50:99.70", "socialismo-democratico:97.10:99.30", "eurocomunismo:97.00:99.00", "socialismo-luxemburguista:96.20:98.30" ],
     "bottomIdeology" : [ "neoliberalismo-autoritario:29.50:0.00" ],
     "personalities" : [ "socrates-brasileiro:98.70:99.90", "jean-luc-melenchon:97.50:99.30", "allende:97.50:99.30", "ernesto-laclau:97.50:99.30", "bernie-sanders:98.20:99.80", "guilherme-boulos:97.70:99.70", "gustavo-petro:97.20:98.80", "slavoj-zizek:96.80:98.40" ],
     "personalityDims" : [ "political:allende:97.50", "social:ernesto-laclau:97.50", "economic:gustavo-petro:97.20" ],
@@ -76016,7 +76016,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:fratelli-ditalia" : {
@@ -76196,7 +76196,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:dinastia-qing" : {
@@ -76784,7 +76784,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:casa-de-bourbon-espanha" : {
@@ -76832,7 +76832,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "party:nucleo-nacional" : {
@@ -77186,7 +77186,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:casa-de-liechtenstein" : {
@@ -77234,7 +77234,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "party:ordem-teutonica" : {
@@ -77516,7 +77516,7 @@
   "party:jacobinos" : {
     "v" : "6.80,37.60,86.20,67.60,87.40,15.00,71.50,86.50,87.10,76.20,37.10,71.30",
     "religion" : null,
-    "ideologies" : [ "modernismo-reacionario:95.50:99.30", "futurismo:93.20:99.00", "comunismo-maoista:92.90:98.30", "comunismo-nacional:92.90:98.30" ],
+    "ideologies" : [ "modernismo-reacionario:95.50:99.30", "futurismo:93.20:99.00", "comunismo-nacional:92.90:98.30", "comunismo-maoista:92.90:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:28.80:0.00" ],
     "personalities" : [ "ramiro-ledesma-ramos:98.00:99.90", "slobodan-milosevic:96.80:99.80", "mao-zedong:95.80:99.70", "floriano-peixoto:95.40:99.60", "fidel-castro:95.10:99.50", "gamal-abdel-nasser:94.80:99.30", "giovanni-gentile:94.50:99.20", "hafez-al-assad:94.40:99.10" ],
     "personalityDims" : [ "political:slobodan-milosevic:96.80", "social:sergei-korolev:94.10", "economic:mao-zedong:95.80" ],
@@ -77558,7 +77558,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "party:partido-nacional-fascista" : {
@@ -77780,7 +77780,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:exercito-branco" : {
@@ -77960,7 +77960,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "party:uniao-socialista-arabe" : {
@@ -78176,7 +78176,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "party:casa-de-romanov" : {
@@ -78968,7 +78968,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:les-republicains" : {
@@ -79160,7 +79160,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:bolcheviques" : {
@@ -79208,7 +79208,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "party:mencheviques" : {
@@ -79304,7 +79304,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "party:rhodesian-front" : {
@@ -79712,7 +79712,7 @@
       "second" : "Imigração:Multicultura",
       "matching" : 20,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
+      "examples" : [ "Leninismo", "Progressismo Autoritário", "Ecoautoritarismo" ]
     }
   },
   "party:uniao-brasil" : {
@@ -79808,7 +79808,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:dpk-coreia" : {
@@ -80078,7 +80078,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:inc-india" : {
@@ -80306,7 +80306,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:partido-liberal-imperio" : {
@@ -80444,7 +80444,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:partido-radical-franca" : {
@@ -80492,7 +80492,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:spd-weimar" : {
@@ -80540,7 +80540,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:pnl-chile" : {
@@ -80684,7 +80684,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "party:casa-de-alaouite" : {
@@ -80912,7 +80912,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:plaid-cymru" : {
@@ -81104,7 +81104,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:fremskrittspartiet" : {
@@ -81200,7 +81200,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "party:moderaterna" : {
@@ -81338,7 +81338,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Socialismo Titoísta" ]
+      "examples" : [ "Ecoautoritarismo", "Comunismo Agrário", "Titoísmo" ]
     }
   },
   "party:pri" : {
@@ -81482,7 +81482,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "party:psd-historico" : {
@@ -81674,7 +81674,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "party:partido-verde-reino-unido" : {
@@ -82298,7 +82298,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "party:progressief-nederland" : {
@@ -82346,7 +82346,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:cda" : {
@@ -82628,7 +82628,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "party:partido-do-movimento-nacionalista" : {
@@ -83318,7 +83318,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 25,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:russia-do-futuro" : {
@@ -83684,7 +83684,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:partido-tudeh" : {
@@ -83960,7 +83960,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:nahdlatul-ulama" : {
@@ -84236,7 +84236,7 @@
       "second" : "Representação:Democracia",
       "matching" : 55,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Neoconservadorismo", "Conservadorismo Nacional" ]
+      "examples" : [ "Luxemburguismo", "Neoconservadorismo", "Conservadorismo Nacional" ]
     }
   },
   "party:partido-democrata-turquia" : {
@@ -84596,7 +84596,7 @@
       "second" : "Imigração:Assimilação",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Libertarianismo Nacional" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Libertarianismo Nacional" ]
     }
   },
   "party:aam-aadmi-party" : {
@@ -84950,7 +84950,7 @@
       "second" : "Religião:Irreligioso",
       "matching" : 36,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Socialismo Pol-Potista" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Pol-Potismo" ]
     }
   },
   "party:partido-libertario-russia" : {
@@ -85226,7 +85226,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:partido-whig-eua" : {
@@ -85274,7 +85274,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "party:nop-polonia" : {
@@ -85706,7 +85706,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "party:partido-verde-ecologista-do-mexico" : {
@@ -85838,7 +85838,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 35,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
     }
   },
   "party:panteras-negras" : {
@@ -86336,7 +86336,7 @@
       "second" : "Diplomacia:Militarista",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Marxismo-Leninismo", "Socialismo Cristão", "Objetivismo" ]
+      "examples" : [ "Leninismo", "Socialismo Cristão", "Objetivismo" ]
     }
   },
   "random:9" : {
@@ -86600,7 +86600,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "random:15" : {
@@ -86780,7 +86780,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "random:19" : {
@@ -87044,7 +87044,7 @@
       "second" : "Controle:Planejamento",
       "matching" : 33,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Ambientalismo", "Anarcocomunismo" ]
+      "examples" : [ "Luxemburguismo", "Ambientalismo", "Anarcocomunismo" ]
     }
   },
   "random:25" : {
@@ -87092,7 +87092,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 4,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Juche", "Pacifismo Militar", "Socialismo Marxista" ]
+      "examples" : [ "Jucheismo", "Pacifismo Militar", "Marxismo" ]
     }
   },
   "random:26" : {
@@ -87182,7 +87182,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "random:28" : {
@@ -87230,7 +87230,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "random:29" : {
@@ -87560,7 +87560,7 @@
       "second" : "Imigração:Assimilação",
       "matching" : 14,
       "catalogSize" : 288,
-      "examples" : [ "Paleolibertarianismo", "Libertarianismo Hoppeano", "Libertarianismo Nacional" ]
+      "examples" : [ "Paleolibertarianismo", "Hoppeanismo", "Libertarianismo Nacional" ]
     }
   },
   "random:36" : {
@@ -87650,7 +87650,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 4,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Juche", "Pacifismo Militar", "Socialismo Marxista" ]
+      "examples" : [ "Jucheismo", "Pacifismo Militar", "Marxismo" ]
     }
   },
   "random:38" : {
@@ -87698,7 +87698,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "random:39" : {
@@ -87746,7 +87746,7 @@
       "second" : "Moral:Progressista",
       "matching" : 6,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Lassalliano", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
     }
   },
   "random:40" : {
@@ -87884,7 +87884,7 @@
       "second" : "Poder:Segurança",
       "matching" : 12,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Socialismo Titoísta" ]
+      "examples" : [ "Socialismo Cristão", "Monarquismo Federalista", "Titoísmo" ]
     }
   },
   "random:43" : {
@@ -87980,7 +87980,7 @@
       "second" : "Diplomacia:Pacifista",
       "matching" : 17,
       "catalogSize" : 288,
-      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Libertarianismo Hoppeano" ]
+      "examples" : [ "Ordoliberalismo", "Paleolibertarianismo", "Hoppeanismo" ]
     }
   },
   "random:45" : {
@@ -88160,7 +88160,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 4,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Juche", "Pacifismo Militar", "Socialismo Marxista" ]
+      "examples" : [ "Jucheismo", "Pacifismo Militar", "Marxismo" ]
     }
   },
   "random:49" : {
@@ -88250,7 +88250,7 @@
       "second" : "Poder:Liberdade",
       "matching" : 16,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Luxemburguista", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
     }
   },
   "random:51" : {
@@ -88298,7 +88298,7 @@
       "second" : "Moral:Tradicionalista",
       "matching" : 29,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Stalinista", "Comunismo Nacional", "Aceleracionismo de Direita" ]
+      "examples" : [ "Stalinismo", "Comunismo Nacional", "Aceleracionismo de Direita" ]
     }
   },
   "random:52" : {
@@ -88634,7 +88634,7 @@
       "second" : "Intervenção:Não intervencionista",
       "matching" : 4,
       "catalogSize" : 288,
-      "examples" : [ "Socialismo Juche", "Pacifismo Militar", "Socialismo Marxista" ]
+      "examples" : [ "Jucheismo", "Pacifismo Militar", "Marxismo" ]
     }
   },
   "random:59" : {

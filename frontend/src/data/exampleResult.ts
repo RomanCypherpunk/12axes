@@ -12,7 +12,7 @@ const pt: ExampleResult[] = [
   {
     ideology: {
       ideologyId: 'socialismo-marxista',
-      name: 'Socialismo Marxista',
+      name: 'Marxismo',
       category: 'Esquerda Radical',
       description: 'Doutrina original de Marx, que analisa a história como luta de classes e prevê a superação do capitalismo pela revolução do proletariado, com abolição da propriedade privada dos meios de produção e forte crítica à religião.',
       longDescription: 'Doutrina original de Marx, que analisa a história como luta de classes e prevê a superação do capitalismo pela revolução do proletariado, com abolição da propriedade privada dos meios de produção e forte crítica à religião.',
@@ -390,7 +390,7 @@ const pt: ExampleResult[] = [
   {
     ideology: {
       ideologyId: 'nacionalismo-varguista',
-      name: 'Nacionalismo Varguista',
+      name: 'Varguismo',
       category: 'Terceira Posição',
       description: 'Doutrina de Getúlio Vargas no Estado Novo que une nacionalismo econômico, Estado centralizado, sindicatos atrelados ao governo, CLT e estatais como Petrobras e CSN, contra as oligarquias e o liberalismo.',
       longDescription: 'Doutrina de Getúlio Vargas no Estado Novo que une nacionalismo econômico, Estado centralizado, sindicatos atrelados ao governo, CLT e estatais como Petrobras e CSN, contra as oligarquias e o liberalismo.',
@@ -519,7 +519,7 @@ const en: ExampleResult[] = [
   {
     ideology: {
       ideologyId: 'socialismo-marxista',
-      name: 'Marxist Socialism',
+      name: 'Marxism',
       category: 'Radical Left',
       description: 'Marx\'s original doctrine, analyzing history as class struggle and predicting capitalism\'s overcoming through proletarian revolution, with abolition of private ownership of the means of production and strong criticism of religion.',
       longDescription: 'Marx\'s original doctrine, analyzing history as class struggle and predicting capitalism\'s overcoming through proletarian revolution, with abolition of private ownership of the means of production and strong criticism of religion.',
@@ -1278,7 +1278,7 @@ const es: ExampleResult[] = [
   {
     ideology: {
       ideologyId: 'nacionalismo-franquista',
-      name: 'Nacionalismo Franquista',
+      name: 'Franquismo',
       category: 'Extrema derecha',
       description: 'Doctrina de Francisco Franco en España (1939–1975): nacionalcatolicismo, Estado unitario bajo el Caudillo, partido único (FET y de las JONS), Ejército e Iglesia como pilares, anticomunismo, autarquía inicial y después tecnocracia del Opus Dei.',
       longDescription: 'Doctrina de Francisco Franco en España (1939–1975): nacionalcatolicismo, Estado unitario bajo el Caudillo, partido único (FET y de las JONS), Ejército e Iglesia como pilares, anticomunismo, autarquía inicial y después tecnocracia del Opus Dei.',

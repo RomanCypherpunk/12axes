@@ -1,28 +1,28 @@
 [
   {
     "id": "marxismo-leninismo",
-    "name": "Marxismo-leninismo",
+    "name": "Leninismo",
     "description": "Rama revolucionaria del marxismo que defiende la toma del poder por un partido de vanguardia y la dictadura del proletariado, con economía planificada y colectivización; fue el fundamento de los regímenes comunistas del siglo XX.",
     "phrase": "Quiero una sociedad gobernada por un partido de vanguardia, con dictadura del proletariado y una economía planificada y colectivizada.",
     "category": "Izquierda radical"
   },
   {
     "id": "socialismo-stalinista",
-    "name": "Socialismo estalinista",
+    "name": "Estalinismo",
     "description": "Modelo soviético consolidado por Stalin, marcado por la industrialización acelerada, la colectivización agrícola, una rígida planificación central, un liderazgo personalista y la represión política masiva.",
     "phrase": "Quiero una sociedad bajo un líder fuerte y un partido único, con colectivización agraria, planes quinquenales e industrialización forzada.",
     "category": "Izquierda radical"
   },
   {
     "id": "comunismo-maoista",
-    "name": "Comunismo maoísta",
+    "name": "Maoísmo",
     "description": "Adaptación china del marxismo por Mao, centrada en el campesinado como fuerza revolucionaria, la guerra popular prolongada, la movilización permanente de las masas y la revolución cultural contra la burocracia del partido.",
     "phrase": "Quiero una sociedad movilizada en una guerra popular prolongada liderada por el campesinado, con revolución cultural permanente contra la burocracia.",
     "category": "Izquierda radical"
   },
   {
     "id": "socialismo-luxemburguista",
-    "name": "Socialismo luxemburguista",
+    "name": "Luxemburguismo",
     "description": "Marxismo democrático inspirado en Rosa Luxemburgo, que une revolución y libertad, valora la espontaneidad de las masas y la huelga general, y critica tanto el reformismo como el centralismo autoritario de los partidos de vanguardia.",
     "phrase": "Quiero una sociedad impulsada por la espontaneidad de las masas y la huelga general, revolucionaria y libre, sin vanguardias autoritarias ni reformismo.",
     "category": "Izquierda"
@@ -36,21 +36,21 @@
   },
   {
     "id": "socialismo-juche",
-    "name": "Socialismo juche",
+    "name": "Jucheísmo",
     "description": "Doctrina norcoreana formulada por Kim Il-sung que combina socialismo de Estado, autosuficiencia nacional, partido único, liderazgo supremo, militarización y rechazo de la dependencia externa, y subordina la economía y la sociedad a la soberanía del régimen.",
     "phrase": "Quiero una sociedad autosuficiente y militarizada, guiada por el Juche bajo partido único y liderazgo supremo, sin dependencia del exterior.",
     "category": "Izquierda radical"
   },
   {
     "id": "socialismo-pol-potista",
-    "name": "Socialismo de Pol Pot",
+    "name": "Polpotismo",
     "description": "Comunismo agrario radical de los jemeres rojos, que vació las ciudades, abolió el dinero y los mercados e impuso por la fuerza una sociedad campesina igualitaria, causando uno de los mayores genocidios del siglo XX en Camboya.",
     "phrase": "Quiero una sociedad campesina igualitaria, sin ciudades, dinero ni mercados, reconstruida por la fuerza bajo la Angkar revolucionaria.",
     "category": "Izquierda radical"
   },
   {
     "id": "socialismo-denguista",
-    "name": "Socialismo dengista",
+    "name": "Denguismo",
     "description": "Reforma pragmática iniciada por Deng Xiaoping que introdujo mercados, propiedad privada y apertura económica bajo el control absoluto del Partido Comunista, y formó el modelo de socialismo con características chinas.",
     "phrase": "Quiero un socialismo pragmático, que abra los mercados y la propiedad privada para enriquecer al país, bajo el control absoluto del Partido Comunista.",
     "category": "Izquierda radical"
@@ -85,7 +85,7 @@
   },
   {
     "id": "socialismo-strasserista",
-    "name": "Socialismo strasserista",
+    "name": "Strasserismo",
     "description": "Ala anticapitalista del nacionalsocialismo, vinculada a Gregor Strasser, que defendía un socialismo nacionalista de masas, la nacionalización y la revolución social dentro del movimiento, aplastada después por Hitler.",
     "phrase": "Quiero una revolución social nacionalista de masas dentro del movimiento, que nacionalice la economía contra el capital y el viejo orden.",
     "category": "Tercera posición"
@@ -113,7 +113,7 @@
   },
   {
     "id": "integralismo-brasileiro",
-    "name": "Integralismo brasileño",
+    "name": "Integralismo",
     "description": "Movimiento nacionalista autoritario surgido en el Brasil de los años 1930, cristiano y corporativista, con el lema Dios, Patria y Familia, una estética de masas y oposición al liberalismo y al comunismo.",
     "phrase": "Quiero una patria bajo Dios, Patria y Familia, con un Estado fuerte y liderazgo nacional, opuesta al liberalismo y al comunismo.",
     "category": "Tercera posición"
@@ -148,7 +148,7 @@
   },
   {
     "id": "monarquismo-absoluto",
-    "name": "Monarquismo absoluto",
+    "name": "Absolutismo",
     "description": "Defensa de una monarquía con poder ilimitado concentrado en el soberano, legitimada por la tradición o el derecho divino, sin constitución ni parlamento que restrinjan la autoridad del rey sobre el Estado y la sociedad.",
     "phrase": "Quiero un reino unitario gobernado por un soberano de derecho divino, sin parlamento ni constitución que limiten la autoridad de la corona.",
     "category": "Extrema derecha"
@@ -498,7 +498,7 @@
   },
   {
     "id": "libertarianismo-hoppeano",
-    "name": "Libertarismo hoppeano",
+    "name": "Hoppeanismo",
     "description": "Corriente ligada a Hans-Hermann Hoppe que une anarcocapitalismo, propiedad privada absoluta y crítica de la democracia, y defiende órdenes sociales basados en el contrato, la asociación voluntaria y la autoridad privada.",
     "phrase": "Quiero un orden de propiedad privada absoluta, regido por contratos y por comunidades que fijen sus propias reglas, sin democracia y sin Estado.",
     "category": "Libertario"
@@ -708,7 +708,7 @@
   },
   {
     "id": "socialismo-bolivariano",
-    "name": "Socialismo bolivariano",
+    "name": "Chavismo",
     "description": "Proyecto latinoamericano que combina nacionalismo popular, antiimperialismo, redistribución social y un fuerte liderazgo presidencial, y usa el Estado y los recursos estratégicos para promover la soberanía y la inclusión popular.",
     "phrase": "Quiero una patria soberana bajo un fuerte liderazgo presidencial, que use recursos estratégicos nacionalizados para la redistribución y la inclusión popular.",
     "category": "Izquierda radical"
@@ -729,7 +729,7 @@
   },
   {
     "id": "socialismo-titoista",
-    "name": "Socialismo titoísta",
+    "name": "Titoísmo",
     "description": "Variante del socialismo desarrollada en la Yugoslavia de Tito, que combina partido único y culto al líder con autogestión obrera de las empresas, descentralización federal, apertura al mercado y no alineamiento entre los bloques de la Guerra Fría.",
     "phrase": "Quiero una federación de sóviets autogestionados por los trabajadores, con partido único, no alineamiento y apertura controlada al mercado.",
     "category": "Izquierda radical"
@@ -918,7 +918,7 @@
   },
   {
     "id": "liberalismo-jacobino",
-    "name": "Liberalismo jacobino",
+    "name": "Jacobinismo",
     "description": "Corriente que ve el Estado unitario y centralizado como garante de la libertad individual: la ley uniforme, el laicismo y la ciudadanía única desmantelan los privilegios locales, clericales y corporativos que oprimirían al individuo sin un poder nacional fuerte.",
     "phrase": "Quiero una república unitaria de leyes uniformes y laicas, que desmantele los privilegios locales y clericales en nombre del ciudadano.",
     "category": "Centro"
@@ -953,7 +953,7 @@
   },
   {
     "id": "socialismo-lassalliano",
-    "name": "Socialismo lassalleano",
+    "name": "Lassalleanismo",
     "description": "Corriente socialista que busca emancipar a los trabajadores a través del propio Estado nacional, con sufragio universal, cooperativas de productores financiadas con dinero público y un rechazo explícito de la vía revolucionaria.",
     "phrase": "Quiero emancipar al trabajador mediante el sufragio universal y cooperativas financiadas por el propio Estado nacional, sin la vía revolucionaria.",
     "category": "Izquierda"
@@ -974,7 +974,7 @@
   },
   {
     "id": "aristocratismo-nietzschiano",
-    "name": "Aristocratismo nietzscheano",
+    "name": "Nietzscheanismo",
     "description": "Corriente nietzscheana que rechaza la moral igualitaria como resentimiento del rebaño y defiende una jerarquía de valores, la creación aristocrática de sentido y la afirmación trágica de la vida tras la muerte de Dios.",
     "phrase": "Quiero afirmar la vida más allá de la moral del rebaño, creando una jerarquía aristocrática de valores tras la muerte de Dios.",
     "category": "Derecha"
@@ -1002,7 +1002,7 @@
   },
   {
     "id": "republicanismo-kantiano",
-    "name": "Republicanismo kantiano",
+    "name": "Kantismo",
     "description": "Filosofía política de Kant, que funda la legitimidad del Estado en la autonomía de la razón y el Estado de derecho, y defiende un republicanismo representativo moderado y una federación de estados libres como camino hacia la paz perpetua.",
     "phrase": "Quiero una república fundada en la autonomía de la razón y el Estado de derecho, con estados libres unidos en una federación por la paz perpetua.",
     "category": "Centro"
@@ -1016,7 +1016,7 @@
   },
   {
     "id": "socialismo-marxista",
-    "name": "Socialismo marxista",
+    "name": "Marxismo",
     "description": "Doctrina original de Marx, que analiza la historia como lucha de clases y predice la superación del capitalismo mediante la revolución proletaria, con abolición de la propiedad privada de los medios de producción y fuerte crítica de la religión.",
     "phrase": "Quiero la revolución proletaria, que abola la propiedad privada de los medios de producción y supere la religión como opio del pueblo.",
     "category": "Izquierda radical"
@@ -1058,7 +1058,7 @@
   },
   {
     "id": "trabalhismo-de-direita",
-    "name": "Nacionalismo peronista",
+    "name": "Peronismo",
     "description": "Doctrina justicialista de Juan y Eva Perón que une soberanía política, independencia económica y justicia social, con sindicatos de la CGT, nacionalizaciones, industrialización protegida, catolicismo social y un líder carismático por encima de los partidos.",
     "phrase": "Quiero trabajadores organizados en sindicatos fuertes, con salarios dignos e industria nacional protegida, bajo un liderazgo firme, la fe y la familia.",
     "category": "Tercera posición"
@@ -1156,7 +1156,7 @@
   },
   {
     "id": "conservadorismo-reaganista",
-    "name": "Conservadurismo reaganista",
+    "name": "Reaganismo",
     "description": "Corriente conservadora estadounidense asociada a Ronald Reagan. Combina impuestos más bajos y un menor papel económico del gobierno federal con libre empresa, valores religiosos tradicionales, anticomunismo y fortaleza militar.",
     "phrase": "Quiero familias y comunidades libres bajo un gobierno federal más pequeño, impuestos bajos, empresas fuertes y una defensa firme frente a los adversarios extranjeros.",
     "category": "Derecha"
@@ -1198,7 +1198,7 @@
   },
   {
     "id": "liberalismo-keynesiano",
-    "name": "Liberalismo keynesiano",
+    "name": "Keynesianismo",
     "description": "Corriente inspirada en John Maynard Keynes que acepta los mercados y la democracia liberal, pero encarga al Estado gestionar la demanda, con gasto público anticíclico, pleno empleo como meta y economía mixta.",
     "phrase": "Quiero una democracia liberal con economía mixta, donde el Estado gaste contra las recesiones y busque el pleno empleo sin ser dueño de la industria.",
     "category": "Centro"
@@ -1212,7 +1212,7 @@
   },
   {
     "id": "nacionalismo-varguista",
-    "name": "Nacionalismo varguista",
+    "name": "Varguismo",
     "description": "Doctrina del Estado Novo de Getúlio Vargas que une nacionalismo económico, Estado centralizado, sindicatos vinculados al Estado, legislación laboral y empresas estatales como Petrobras, contra las oligarquías regionales y el liberalismo.",
     "phrase": "Quiero una nación unida bajo un Estado fuerte, con leyes laborales que protejan al trabajador, industria y petróleo nacionales y ninguna oligarquía regional.",
     "category": "Tercera posición"
@@ -1233,7 +1233,7 @@
   },
   {
     "id": "anarquismo-kropotkiniano",
-    "name": "Anarquismo kropotkiniano",
+    "name": "Kropotkinismo",
     "description": "Corriente de Piotr Kropotkin que ve el apoyo mutuo como una ley de la naturaleza y propone comunas federadas, integración de agricultura e industria, ciencia al servicio de todos y una ética de solidaridad sin Estado.",
     "phrase": "Quiero comunas libres federadas por el apoyo mutuo, que unan campo y fábrica, con todo compartido según la necesidad y ningún Estado.",
     "category": "Anarquista"
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "socialismo-baathista",
-    "name": "Socialismo baazista",
+    "name": "Baazismo",
     "description": "Corriente árabe de socialismo de Estado que combina nacionalismo panárabe, partido de vanguardia, planificación, reforma agraria y control de sectores estratégicos, y defiende la unidad árabe, el laicismo y la independencia frente al imperialismo.",
     "phrase": "Quiero la nación árabe unida por un partido revolucionario, con socialismo de Estado, reforma agraria, laicismo e independencia frente al imperialismo.",
     "category": "Tercera posición"
@@ -1359,7 +1359,7 @@
   },
   {
     "id": "nacionalismo-kemalista",
-    "name": "Nacionalismo kemalista",
+    "name": "Kemalismo",
     "description": "Doctrina de Mustafa Kemal Atatürk que fundó la Turquía moderna sobre seis flechas: republicanismo, nacionalismo, populismo, estatismo, laicismo y reformismo, e impuso desde arriba la occidentalización y el control estatal de la religión.",
     "phrase": "Quiero una república turca laica y moderna, con la religión bajo control del Estado, una identidad nacional única y una industria construida por el Estado.",
     "category": "Tercera posición"
@@ -1401,7 +1401,7 @@
   },
   {
     "id": "tradicionalismo-carlista",
-    "name": "Tradicionalismo carlista",
+    "name": "Carlismo",
     "description": "Corriente española de tradicionalismo contrarrevolucionario, nacida en las guerras carlistas del siglo XIX bajo el lema Dios, Patria, Fueros y Rey, que defiende una monarquía católica legitimista, la unidad religiosa, los fueros regionales y una sociedad orgánica frente al liberalismo.",
     "phrase": "Quiero una España católica bajo el rey legítimo, con fueros regionales, cortes estamentales y gremios, contra el liberalismo y el centralismo.",
     "category": "Extrema derecha"
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "socialismo-blanquista",
-    "name": "Socialismo blanquista",
+    "name": "Blanquismo",
     "description": "Doctrina de Auguste Blanqui según la cual una minoría revolucionaria conspirativa debe tomar el poder y gobernar mediante una dictadura provisional que expropie a la burguesía, con ateísmo militante y desconfianza hacia las elecciones y la acción espontánea de las masas.",
     "phrase": "Quiero una minoría insurreccional que tome París, imponga una dictadura provisional contra la burguesía y la Iglesia, y entregue la riqueza al pueblo.",
     "category": "Izquierda radical"
@@ -1541,7 +1541,7 @@
   },
   {
     "id": "republicanismo-maquiavelico",
-    "name": "Republicanismo maquiaveliano",
+    "name": "Maquiavelismo",
     "description": "Corriente republicana inspirada en los Discursos sobre la primera década de Tito Livio de Maquiavelo. Defiende la libertad cívica mediante leyes, participación popular y conflicto regulado entre grupos sociales, y admite medidas excepcionales para preservar la república.",
     "phrase": "Quiero proteger la libertad republicana mediante leyes y participación popular, frenar el dominio de las élites y preservar la independencia colectiva.",
     "category": "Centro"
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "nacionalismo-gaullista",
-    "name": "Nacionalismo gaullista",
+    "name": "Gaullismo",
     "description": "Doctrina de Charles de Gaulle que une grandeza nacional, independencia frente a los bloques, disuasión nuclear propia, presidencialismo fuerte con plebiscitos y dirigismo económico con participación de los trabajadores.",
     "phrase": "Quiero una nación grande e independiente de los bloques, con presidente fuerte, plebiscitos, fuerza nuclear propia y una economía dirigida por el Estado.",
     "category": "Centro"
@@ -1779,7 +1779,7 @@
   },
   {
     "id": "comunismo-tan-malakista",
-    "name": "Comunismo tan malakista",
+    "name": "Tan Malakismo",
     "description": "Comunismo nacional del indonesio Tan Malaka: marxismo y materialismo racional (Madilog) al servicio de la independencia total y de una república de obreros y campesinos, sin tutela de Moscú, con alianza táctica con el islam anticolonial.",
     "phrase": "Quiero una república obrera y campesina 100% independiente del imperialismo y de Moscú, con materialismo contra la superstición y alianza con el islam anticolonial.",
     "category": "Izquierda radical"
@@ -1800,7 +1800,7 @@
   },
   {
     "id": "nacionalismo-putinista",
-    "name": "Nacionalismo putinista",
+    "name": "Putinismo",
     "description": "Corriente ligada a Vladímir Putin que une poder centralizado y oposición contenida, capitalismo dirigido por el Estado, valores tradicionales con la Iglesia ortodoxa, soberanía frente a Occidente e influencia sobre el antiguo espacio imperial.",
     "phrase": "Quiero un Estado-civilización fuerte bajo un solo líder, fiel a la tradición ortodoxa, con capitalismo dirigido por el Estado y soberanía frente a Occidente.",
     "category": "Extrema derecha"
@@ -1814,7 +1814,7 @@
   },
   {
     "id": "socialismo-fabiano",
-    "name": "Socialismo fabiano",
+    "name": "Fabianismo",
     "description": "Corriente británica de la Sociedad Fabiana (1884), de Sidney y Beatrice Webb y Bernard Shaw: socialismo gradual sin revolución, mediante reformas, propiedad pública, bienestar y administración experta. Influyó en el Partido Laborista.",
     "phrase": "Quiero una sociedad instruida que llegue al socialismo sin revolución, por las urnas, con reformas graduales, expertos y propiedad pública.",
     "category": "Izquierda"
@@ -1835,7 +1835,7 @@
   },
   {
     "id": "nacionalismo-metaxista",
-    "name": "Nacionalismo metaxista",
+    "name": "Metaxismo",
     "description": "Ideología nacionalista y autoritaria del Régimen del 4 de Agosto de Grecia (1936–1941), que proclamaba una Tercera Civilización Helénica que unía la Antigüedad y Bizancio. Anticomunista y antiliberal, subordinaba el individuo a la nación, con apoyo de la monarquía, el ejército, la Iglesia y la juventud EON.",
     "phrase": "Quiero una nación ortodoxa y disciplinada bajo rey y ejército, sin partidos ni huelgas, con un Estado paternalista y autárquico y la juventud movilizada.",
     "category": "Tercera posición"
@@ -1870,14 +1870,14 @@
   },
   {
     "id": "nacionalismo-franquista",
-    "name": "Nacionalismo Franquista",
+    "name": "Franquismo",
     "description": "Doctrina de Francisco Franco en España (1939–1975): nacionalcatolicismo, Estado unitario bajo el Caudillo, partido único (FET y de las JONS), Ejército e Iglesia como pilares, anticomunismo, autarquía inicial y después tecnocracia del Opus Dei.",
     "phrase": "Quiero una España una y católica bajo el Caudillo, con Ejército e Iglesia como pilares, partido único, sindicato vertical y fin de los nacionalismos regionales.",
     "category": "Extrema derecha"
   },
   {
     "id": "nacionalismo-salazarista",
-    "name": "Nacionalismo Salazarista",
+    "name": "Salazarismo",
     "description": "Doctrina de António de Oliveira Salazar en el Estado Novo portugués (1933–1974): Estado corporativo, católico y autoritario, partido único, policía política PIDE, imperio colonial, ruralismo, cuentas equilibradas y el lema Dios, Patria y Familia.",
     "phrase": "Quiero un Estado Novo corporativo y católico, con jefe discreto, partido único, policía política, imperio colonial y cuentas públicas en orden.",
     "category": "Extrema derecha"
@@ -1933,7 +1933,7 @@
   },
   {
     "id": "nacionalismo-hindu",
-    "name": "Nacionalismo hindú",
+    "name": "Hindutva",
     "description": "Corriente del Hindutva, formulada por Savarkar y Golwalkar, que define la nación india por la cultura hindú y defiende unidad nacional, Estado fuerte, defensa firme, valores tradicionales, límites a las conversiones y autosuficiencia económica.",
     "phrase": "Quiero una India unida por la civilización hindú, fuerte en defensa, firme en el orden y fiel a sus tradiciones.",
     "category": "Derecha"

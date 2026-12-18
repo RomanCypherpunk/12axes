@@ -1,28 +1,28 @@
 [
   {
     "id": "marxismo-leninismo",
-    "name": "Marxismus–Leninismus",
+    "name": "Leninismus",
     "description": "Revolutionärer Zweig des Marxismus, der die Machtergreifung durch eine Avantgardepartei und die Diktatur des Proletariats mit Planwirtschaft und Kollektivierung vertritt und die Grundlage der kommunistischen Regime des 20. Jahrhunderts bildete.",
     "phrase": "Ich will eine Gesellschaft, die von einer Avantgardepartei regiert wird, mit der Diktatur des Proletariats und einer geplanten, kollektivierten Wirtschaft.",
     "category": "Radikale Linke"
   },
   {
     "id": "socialismo-stalinista",
-    "name": "Stalinistischer Sozialismus",
+    "name": "Stalinismus",
     "description": "Von Stalin gefestigtes sowjetisches Modell, geprägt von beschleunigter Industrialisierung, landwirtschaftlicher Kollektivierung, starrer zentraler Planung, personalisierter Führung und massenhafter politischer Repression.",
     "phrase": "Ich will eine Gesellschaft unter einem starken Führer und einer einzigen Partei, mit Kollektivierung der Landwirtschaft, Fünfjahresplänen und erzwungener Industrialisierung.",
     "category": "Radikale Linke"
   },
   {
     "id": "comunismo-maoista",
-    "name": "Maoistischer Kommunismus",
+    "name": "Maoismus",
     "description": "Maos chinesische Anpassung des Marxismus, die die Bauernschaft als revolutionäre Kraft, den langwierigen Volkskrieg, ständige Massenmobilisierung und die Kulturrevolution gegen die Parteibürokratie in den Mittelpunkt stellt.",
     "phrase": "Ich will eine Gesellschaft, die im langwierigen Volkskrieg unter Führung der Bauernschaft mobilisiert ist, mit ständiger Kulturrevolution gegen die Bürokratie.",
     "category": "Radikale Linke"
   },
   {
     "id": "socialismo-luxemburguista",
-    "name": "Luxemburgistischer Sozialismus",
+    "name": "Luxemburgismus",
     "description": "Demokratischer Marxismus im Geiste Rosa Luxemburgs, der Revolution und Freiheit verbindet, die Spontaneität der Massen und den Generalstreik schätzt und sowohl den Reformismus als auch den autoritären Zentralismus von Avantgardeparteien kritisiert.",
     "phrase": "Ich will eine Gesellschaft, die von der Spontaneität der Massen und dem Generalstreik bewegt wird, revolutionär und frei, ohne autoritäre Avantgarden und ohne Reformismus.",
     "category": "Linke"
@@ -36,21 +36,21 @@
   },
   {
     "id": "socialismo-juche",
-    "name": "Juche-Sozialismus",
+    "name": "Juche-Ideologie",
     "description": "Nordkoreanische Doktrin von Kim Il-sung: Staatssozialismus, nationale Selbstständigkeit, Einparteienherrschaft, oberste Führung, Militarisierung und Ablehnung äußerer Abhängigkeit, mit Unterordnung von Wirtschaft und Gesellschaft unter die Souveränität des Regimes.",
     "phrase": "Ich will eine selbstständige, militarisierte Gesellschaft, geführt von Juche unter Einparteienherrschaft und oberster Führung, ohne Abhängigkeit vom Ausland.",
     "category": "Radikale Linke"
   },
   {
     "id": "socialismo-pol-potista",
-    "name": "Pol-Pot-Sozialismus",
+    "name": "Pol-Potismus",
     "description": "Radikaler Agrarkommunismus der Roten Khmer, der Städte entleerte, Geld und Märkte abschaffte und mit Gewalt eine egalitäre Bauerngesellschaft erzwang. Er verursachte in Kambodscha einen der größten Völkermorde des 20. Jahrhunderts.",
     "phrase": "Ich will eine egalitäre Bauerngesellschaft ohne Städte, Geld und Märkte, mit Gewalt neu aufgebaut unter der revolutionären Angkar.",
     "category": "Radikale Linke"
   },
   {
     "id": "socialismo-denguista",
-    "name": "Dengistischer Sozialismus",
+    "name": "Dengismus",
     "description": "Pragmatische Reform unter Deng Xiaoping, die Märkte, Privateigentum und wirtschaftliche Öffnung unter der absoluten Kontrolle der Kommunistischen Partei einführte und das Modell des Sozialismus chinesischer Prägung begründete.",
     "phrase": "Ich will einen pragmatischen Sozialismus, der Märkte und Privateigentum öffnet, um das Land zu bereichern, unter der absoluten Kontrolle der Kommunistischen Partei.",
     "category": "Radikale Linke"
@@ -85,7 +85,7 @@
   },
   {
     "id": "socialismo-strasserista",
-    "name": "Strasser-Sozialismus",
+    "name": "Strasserismus",
     "description": "Antikapitalistischer Flügel des Nationalsozialismus um Gregor Strasser, der einen nationalistischen Massensozialismus, Verstaatlichungen und eine soziale Revolution innerhalb der Bewegung betonte und später von Hitler zerschlagen wurde.",
     "phrase": "Ich will eine nationalistische soziale Massenrevolution innerhalb der Bewegung, die die Wirtschaft gegen das Kapital und die alte Ordnung verstaatlicht.",
     "category": "Dritte Position"
@@ -113,7 +113,7 @@
   },
   {
     "id": "integralismo-brasileiro",
-    "name": "Brasilianischer Integralismus",
+    "name": "Integralismus",
     "description": "Autoritär-nationalistische Bewegung, die in den 1930er Jahren in Brasilien entstand: christlich und korporatistisch, mit dem Leitspruch Gott, Vaterland und Familie, einer Massenästhetik und der Gegnerschaft zu Liberalismus und Kommunismus.",
     "phrase": "Ich will ein Vaterland unter Gott, Vaterland und Familie, mit starkem Staat und nationaler Führung, gegen Liberalismus und Kommunismus.",
     "category": "Dritte Position"
@@ -148,7 +148,7 @@
   },
   {
     "id": "monarquismo-absoluto",
-    "name": "Absoluter Monarchismus",
+    "name": "Absolutismus",
     "description": "Verteidigung der Monarchie mit unbegrenzter, im Herrscher gebündelter Macht, durch Tradition oder Gottesgnadentum legitimiert, ohne Verfassung oder Parlament, die die Autorität des Königs über Staat und Gesellschaft beschränken.",
     "phrase": "Ich will ein zentralistisches Reich unter einem Herrscher von Gottes Gnaden, ohne Parlament oder Verfassung, die die Macht der Krone begrenzen.",
     "category": "Extreme Rechte"
@@ -498,7 +498,7 @@
   },
   {
     "id": "libertarianismo-hoppeano",
-    "name": "Hoppeanischer Libertarismus",
+    "name": "Hoppeanismus",
     "description": "Mit Hans-Hermann Hoppe verbundene Strömung, die Anarchokapitalismus, absolutes Privateigentum und Demokratiekritik vereint und gesellschaftliche Ordnungen auf Grundlage von Vertrag, freiwilligem Zusammenschluss und privater Autorität verteidigt.",
     "phrase": "Ich will eine Ordnung absoluten Privateigentums, geregelt durch Verträge und durch Gemeinschaften, die ihre eigenen Regeln setzen, ohne Demokratie und ohne Staat.",
     "category": "Libertär"
@@ -708,7 +708,7 @@
   },
   {
     "id": "socialismo-bolivariano",
-    "name": "Bolivarischer Sozialismus",
+    "name": "Chavismus",
     "description": "Lateinamerikanisches Projekt, das Volksnationalismus, Antiimperialismus, soziale Umverteilung und starke präsidiale Führung verbindet und Staat und strategische Ressourcen nutzt, um Souveränität und Einbindung des Volkes zu fördern.",
     "phrase": "Ich will ein souveränes Vaterland unter starker präsidialer Führung, das verstaatlichte strategische Ressourcen für Umverteilung und Einbindung des Volkes nutzt.",
     "category": "Radikale Linke"
@@ -729,7 +729,7 @@
   },
   {
     "id": "socialismo-titoista",
-    "name": "Titoistischer Sozialismus",
+    "name": "Titoismus",
     "description": "Im Jugoslawien Titos entwickelte Spielart des Sozialismus: Einparteienherrschaft und Führerkult, verbunden mit Arbeiterselbstverwaltung der Betriebe, föderaler Dezentralisierung, Marktöffnung und Blockfreiheit zwischen den Blöcken des Kalten Krieges.",
     "phrase": "Ich will eine Föderation von Räten, von Arbeitern selbstverwaltet, mit einer einzigen Partei, Blockfreiheit und kontrollierter Marktöffnung.",
     "category": "Radikale Linke"
@@ -918,7 +918,7 @@
   },
   {
     "id": "liberalismo-jacobino",
-    "name": "Jakobinischer Liberalismus",
+    "name": "Jakobinismus",
     "description": "Strömung, die im zentralistischen Einheitsstaat den Garanten individueller Freiheit sieht: einheitliches Recht, Säkularismus und eine einzige Staatsbürgerschaft beseitigen lokale, klerikale und korporative Privilegien, die das Individuum ohne starke nationale Macht unterdrücken würden.",
     "phrase": "Ich will eine zentralistische Republik einheitlicher, säkularer Gesetze, die im Namen des Bürgers lokale und klerikale Privilegien beseitigt.",
     "category": "Mitte"
@@ -953,7 +953,7 @@
   },
   {
     "id": "socialismo-lassalliano",
-    "name": "Lassalleanischer Sozialismus",
+    "name": "Lassalleanismus",
     "description": "Sozialistische Strömung, die die Arbeiter durch den Nationalstaat selbst emanzipieren will, mit allgemeinem Wahlrecht, mit öffentlichen Mitteln finanzierten Produktivgenossenschaften und ausdrücklicher Ablehnung des revolutionären Wegs.",
     "phrase": "Ich will den Arbeiter durch das allgemeine Wahlrecht und Genossenschaften emanzipieren, die der Nationalstaat selbst finanziert, ohne den revolutionären Weg.",
     "category": "Linke"
@@ -974,7 +974,7 @@
   },
   {
     "id": "aristocratismo-nietzschiano",
-    "name": "Nietzscheanischer Aristokratismus",
+    "name": "Nietzscheanismus",
     "description": "Nietzscheanische Strömung, die die egalitäre Moral als Herdenressentiment ablehnt und eine Hierarchie der Werte, die aristokratische Sinnstiftung und die tragische Bejahung des Lebens nach dem Tod Gottes verteidigt.",
     "phrase": "Ich will das Leben jenseits der Herdenmoral bejahen und nach dem Tod Gottes eine aristokratische Hierarchie der Werte schaffen.",
     "category": "Rechte"
@@ -1002,7 +1002,7 @@
   },
   {
     "id": "republicanismo-kantiano",
-    "name": "Kantischer Republikanismus",
+    "name": "Kantianismus",
     "description": "Politische Philosophie Kants: Sie gründet die Legitimität des Staates auf die Autonomie der Vernunft und den Rechtsstaat und verteidigt einen gemäßigten repräsentativen Republikanismus und einen Bund freier Staaten als Weg zum ewigen Frieden.",
     "phrase": "Ich will eine Republik, gegründet auf die Autonomie der Vernunft und den Rechtsstaat, mit freien Staaten, die sich für den ewigen Frieden zu einem Bund vereinen.",
     "category": "Mitte"
@@ -1016,7 +1016,7 @@
   },
   {
     "id": "socialismo-marxista",
-    "name": "Marxistischer Sozialismus",
+    "name": "Marxismus",
     "description": "Ursprüngliche Lehre von Marx: Geschichte als Klassenkampf analysieren und die Überwindung des Kapitalismus durch die proletarische Revolution vorhersagen, mit Abschaffung des Privateigentums an den Produktionsmitteln und scharfer Religionskritik.",
     "phrase": "Ich will die proletarische Revolution, die das Privateigentum an den Produktionsmitteln abschafft und die Religion als Opium des Volkes überwindet.",
     "category": "Radikale Linke"
@@ -1058,7 +1058,7 @@
   },
   {
     "id": "trabalhismo-de-direita",
-    "name": "Peronistischer Nationalismus",
+    "name": "Peronismus",
     "description": "Justizialistische Doktrin von Juan und Eva Perón, die politische Souveränität, wirtschaftliche Unabhängigkeit und soziale Gerechtigkeit vereint, mit CGT-Gewerkschaften, Verstaatlichungen, geschützter Industrialisierung, sozialem Katholizismus und einem charismatischen Führer über den Parteien.",
     "phrase": "Ich will organisierte Arbeiter in starken Gewerkschaften, mit anständigen Löhnen und geschützter nationaler Industrie, unter fester Führung, Glauben und Familie.",
     "category": "Dritte Position"
@@ -1156,7 +1156,7 @@
   },
   {
     "id": "conservadorismo-reaganista",
-    "name": "Reaganistischer Konservatismus",
+    "name": "Reaganismus",
     "description": "Amerikanische konservative Strömung, die mit Ronald Reagan verbunden ist. Sie vereint niedrigere Steuern und eine kleinere wirtschaftliche Rolle des Bundes mit freiem Unternehmertum, traditionellen religiösen Werten, Antikommunismus und militärischer Stärke.",
     "phrase": "Ich will freie Familien und Gemeinschaften unter einer kleineren Bundesregierung, niedrige Steuern, starke Unternehmen und eine feste Verteidigung gegen äußere Gegner.",
     "category": "Rechte"
@@ -1198,7 +1198,7 @@
   },
   {
     "id": "liberalismo-keynesiano",
-    "name": "Keynesianischer Liberalismus",
+    "name": "Keynesianismus",
     "description": "Von John Maynard Keynes inspirierte Strömung, die Märkte und liberale Demokratie akzeptiert, dem Staat aber die Steuerung der Nachfrage überträgt: antizyklische Staatsausgaben, Vollbeschäftigung als Ziel und eine gemischte Wirtschaft.",
     "phrase": "Ich will eine liberale Demokratie mit gemischter Wirtschaft, in der der Staat gegen Abschwünge Geld ausgibt und Vollbeschäftigung anstrebt, ohne Industrie zu besitzen.",
     "category": "Mitte"
@@ -1212,7 +1212,7 @@
   },
   {
     "id": "nacionalismo-varguista",
-    "name": "Varguistischer Nationalismus",
+    "name": "Varguismus",
     "description": "Doktrin des Estado Novo von Getúlio Vargas: Wirtschaftsnationalismus, zentralisierter Staat, staatsnahe Gewerkschaften, Arbeitsrecht und Staatsbetriebe wie Petrobras, gegen die regionalen Oligarchien und den Liberalismus.",
     "phrase": "Ich will eine Nation, geeint unter einem starken Staat, mit Arbeitsgesetzen zum Schutz der Arbeiter, nationaler Industrie und eigenem Öl und ohne regionale Oligarchie.",
     "category": "Dritte Position"
@@ -1233,7 +1233,7 @@
   },
   {
     "id": "anarquismo-kropotkiniano",
-    "name": "Kropotkinscher Anarchismus",
+    "name": "Kropotkinismus",
     "description": "Strömung von Peter Kropotkin, die gegenseitige Hilfe als Naturgesetz begreift und föderierte Kommunen, die Verbindung von Landwirtschaft und Industrie, eine Wissenschaft im Dienst aller und eine Ethik der Solidarität ohne Staat vorschlägt.",
     "phrase": "Ich will freie Kommunen, durch gegenseitige Hilfe föderiert, die Feld und Fabrik verbinden, in denen alles nach Bedarf geteilt wird und es überhaupt keinen Staat gibt.",
     "category": "Anarchistisch"
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "socialismo-baathista",
-    "name": "Baathistischer Sozialismus",
+    "name": "Baathismus",
     "description": "Arabische Strömung des Staatssozialismus, die panarabischen Nationalismus, eine Avantgardepartei, Planung, Bodenreform und Kontrolle strategischer Sektoren verbindet und für arabische Einheit, Säkularismus und Unabhängigkeit vom Imperialismus eintritt.",
     "phrase": "Ich will die arabische Nation, geeint durch eine revolutionäre Partei, mit Staatssozialismus, Bodenreform, Säkularismus und Unabhängigkeit vom Imperialismus.",
     "category": "Dritte Position"
@@ -1359,7 +1359,7 @@
   },
   {
     "id": "nacionalismo-kemalista",
-    "name": "Kemalistischer Nationalismus",
+    "name": "Kemalismus",
     "description": "Doktrin von Mustafa Kemal Atatürk, die die moderne Türkei auf sechs Pfeiler gründete: Republikanismus, Nationalismus, Populismus, Etatismus, Laizismus und Reformismus, und von oben Verwestlichung und staatliche Kontrolle der Religion durchsetzte.",
     "phrase": "Ich will eine säkulare, moderne türkische Republik mit staatlich kontrollierter Religion, einer nationalen Identität und vom Staat aufgebauter Industrie.",
     "category": "Dritte Position"
@@ -1401,7 +1401,7 @@
   },
   {
     "id": "tradicionalismo-carlista",
-    "name": "Karlistischer Traditionalismus",
+    "name": "Karlismus",
     "description": "Spanische gegenrevolutionäre Strömung, entstanden in den Karlistenkriegen des 19. Jahrhunderts unter dem Motto Gott, Vaterland, Fueros und König. Sie tritt für eine legitimistische katholische Monarchie, religiöse Einheit, regionale Fueros und eine organische Gesellschaft gegen den Liberalismus ein.",
     "phrase": "Ich will ein katholisches Spanien unter dem rechtmäßigen König, mit regionalen Fueros, ständischen Cortes und Zünften, gegen Liberalismus und Zentralismus.",
     "category": "Extreme Rechte"
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "socialismo-blanquista",
-    "name": "Blanquistischer Sozialismus",
+    "name": "Blanquismus",
     "description": "Auguste Blanquis Doktrin, wonach eine konspirative revolutionäre Minderheit die Macht ergreifen und durch eine provisorische Diktatur herrschen soll, die das Bürgertum enteignet, mit militantem Atheismus und Misstrauen gegenüber Wahlen und spontanen Massenaktionen.",
     "phrase": "Ich will eine aufständische Minderheit, die Paris stürmt, eine provisorische Diktatur gegen Bürgertum und Kirche errichtet und den Reichtum dem Volk übergibt.",
     "category": "Radikale Linke"
@@ -1541,7 +1541,7 @@
   },
   {
     "id": "republicanismo-maquiavelico",
-    "name": "Machiavellistischer Republikanismus",
+    "name": "Machiavellismus",
     "description": "Republikanische Strömung, inspiriert von Machiavellis Discorsi über Livius. Sie verteidigt die bürgerliche Freiheit durch Gesetze, Volksbeteiligung und geregelten Konflikt zwischen gesellschaftlichen Gruppen und erlaubt Ausnahmemaßnahmen zum Erhalt der Republik.",
     "phrase": "Ich will die republikanische Freiheit durch Gesetze und Volksbeteiligung schützen, die Herrschaft der Eliten zügeln und die kollektive Unabhängigkeit bewahren.",
     "category": "Mitte"
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "nacionalismo-gaullista",
-    "name": "Gaullistischer Nationalismus",
+    "name": "Gaullismus",
     "description": "Doktrin Charles de Gaulles, die nationale Größe, Unabhängigkeit von den Blöcken, eine eigene nukleare Abschreckung, eine starke Präsidentschaft mit Plebisziten und staatliche Lenkung der Wirtschaft mit Arbeiterbeteiligung verbindet.",
     "phrase": "Ich will eine große, von den Blöcken unabhängige Nation mit starkem Präsidenten, Plebisziten, eigener Atomstreitmacht und einer vom Staat gelenkten Wirtschaft.",
     "category": "Mitte"
@@ -1779,7 +1779,7 @@
   },
   {
     "id": "comunismo-tan-malakista",
-    "name": "Tan-Malakistischer Kommunismus",
+    "name": "Tan-Malakaismus",
     "description": "Nationaler Kommunismus des Indonesiers Tan Malaka: Marxismus und rationaler Materialismus (Madilog) im Dienst völliger Unabhängigkeit und einer Republik der Arbeiter und Bauern, frei von Moskaus Bevormundung, mit taktischem Bündnis mit dem antikolonialen Islam.",
     "phrase": "Ich will eine Arbeiter- und Bauernrepublik, völlig unabhängig von Imperialismus und Moskau, mit Materialismus gegen Aberglauben und Bündnis mit antikolonialem Islam.",
     "category": "Radikale Linke"
@@ -1800,7 +1800,7 @@
   },
   {
     "id": "nacionalismo-putinista",
-    "name": "Putinistischer Nationalismus",
+    "name": "Putinismus",
     "description": "Mit Wladimir Putin verbundene Strömung, die zentralisierte Macht und eingedämmte Opposition, staatlich gelenkten Kapitalismus, traditionelle Werte mit der orthodoxen Kirche, Souveränität gegenüber dem Westen und Einfluss auf den früheren imperialen Raum verbindet.",
     "phrase": "Ich will einen starken Zivilisationsstaat unter einem Führer, der orthodoxen Tradition treu, mit staatlich gelenktem Kapitalismus und Souveränität gegenüber dem Westen.",
     "category": "Extreme Rechte"
@@ -1814,7 +1814,7 @@
   },
   {
     "id": "socialismo-fabiano",
-    "name": "Fabianischer Sozialismus",
+    "name": "Fabianismus",
     "description": "Britische Strömung der Fabian Society (1884) um Sidney und Beatrice Webb und Bernard Shaw: schrittweiser Sozialismus ohne Revolution durch Reformen, öffentliches Eigentum, Wohlfahrt und fachkundige Verwaltung. Sie prägte die Labour Party.",
     "phrase": "Ich will eine gebildete Gesellschaft, die ohne Revolution zum Sozialismus gelangt: per Wahl, schrittweise Reformen, Fachleute und Gemeineigentum.",
     "category": "Linke"
@@ -1835,7 +1835,7 @@
   },
   {
     "id": "nacionalismo-metaxista",
-    "name": "Metaxistischer Nationalismus",
+    "name": "Metaxismus",
     "description": "Nationalistische autoritäre Ideologie des griechischen Regimes des 4. August (1936–1941), die eine Dritte Hellenische Zivilisation ausrief, welche Antike und Byzanz verband. Antikommunistisch und antiliberal, ordnete sie das Individuum der Nation unter, gestützt auf Monarchie, Armee, Kirche und die Jugend EON.",
     "phrase": "Ich will eine disziplinierte orthodoxe Nation unter König und Armee, ohne Parteien und Streiks, mit einem paternalistischen, autarken Staat und einer mobilisierten Jugend.",
     "category": "Dritte Position"
@@ -1870,14 +1870,14 @@
   },
   {
     "id": "nacionalismo-franquista",
-    "name": "Franquistischer Nationalismus",
+    "name": "Franquismus",
     "description": "Doktrin Francisco Francos in Spanien (1939–1975): Nationalkatholizismus, Einheitsstaat unter dem Caudillo, Einheitspartei (FET y de las JONS), Armee und Kirche als Säulen, Antikommunismus, anfängliche Autarkie und später die Technokratie des Opus Dei.",
     "phrase": "Ich will ein einiges katholisches Spanien unter dem Caudillo, mit Armee und Kirche als Säulen, Einheitspartei, vertikaler Gewerkschaft und ohne regionale Nationalismen.",
     "category": "Extreme Rechte"
   },
   {
     "id": "nacionalismo-salazarista",
-    "name": "Salazaristischer Nationalismus",
+    "name": "Salazarismus",
     "description": "Doktrin António de Oliveira Salazars im portugiesischen Estado Novo (1933–1974): korporativer, katholischer und autoritärer Staat, Einheitspartei, Geheimpolizei PIDE, Kolonialreich, Ruralismus, ausgeglichene Haushalte und das Motto Gott, Vaterland und Familie.",
     "phrase": "Ich will einen korporativen katholischen Estado Novo mit unauffälligem Regierungschef, Einheitspartei, Geheimpolizei, Kolonialreich und geordneten Staatsfinanzen.",
     "category": "Extreme Rechte"
@@ -1933,7 +1933,7 @@
   },
   {
     "id": "nacionalismo-hindu",
-    "name": "Hindu-Nationalismus",
+    "name": "Hindutva",
     "description": "Hindutva-Strömung, geprägt von Savarkar und Golwalkar, die die indische Nation über die Hindu-Kultur definiert und nationale Einheit, starken Staat, entschlossene Verteidigung, traditionelle Werte, Grenzen für Konversionen und wirtschaftliche Eigenständigkeit vertritt.",
     "phrase": "Ich will ein Indien, geeint durch die Hindu-Zivilisation, wehrhaft, auf Ordnung bedacht und seinen Traditionen treu.",
     "category": "Rechte"

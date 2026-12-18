@@ -80,7 +80,7 @@ describe('WikiProfilePage', () => {
   });
 
   it('ideologia: a bússola usa a categoria da própria ideologia e o país mais próximo inclui os históricos', () => {
-    // O Tradicionalismo Carlista (Extrema Direita) tem como ideologia mais próxima uma de outra categoria (Terceira Posição).
+    // O Carlismo (Extrema Direita) tem como ideologia mais próxima uma de outra categoria (Terceira Posição).
     const ideology = catalogs.ideologies.find((i) => i.id === 'tradicionalismo-carlista')!;
     const result = buildProfileResult({ catalog: 'ideology', id: ideology.id }, catalogs);
     expect(result.topMatch.category).not.toBe(ideology.category);
