@@ -5361,5 +5361,58 @@
     "regions": [
       "latam"
     ]
+  },
+  {
+    "id": "partido-liberal-colombia",
+    "name": "Partido Liberal Colombiano",
+    "category": "Partido",
+    "description": "Partido histórico fundado em 1848, de centro e social-liberal, um dos dois partidos tradicionais da Colômbia. Governou com Alfonso López Pumarejo, César Gaviria e Ernesto Samper, defendendo mercado com política social, laicidade e direitos civis.",
+    "logoPath": "/parties/logos/partido-liberal-colombia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Partido_Liberal_Colombiano_Registradur%C3%ADa.png",
+    "logoNote": "Símbolo de Partido Liberal Colombiano via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "colombia",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "partido-conservador-colombia",
+    "name": "Partido Conservador Colombiano",
+    "category": "Partido",
+    "description": "Partido histórico fundado em 1849, de centro-direita e tradição católica, rival histórico do Partido Liberal. Governou com Laureano Gómez e Andrés Pastrana, defendendo ordem, propriedade, valores tradicionais, economia de mercado e a unidade nacional.",
+    "logoPath": "/parties/logos/partido-conservador-colombia.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Partido_Conservador_Colombiano_Registradur%C3%ADa.png",
+    "logoNote": "Símbolo de Partido Conservador Colombiano via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "colombia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "cambio-radical",
+    "name": "Cambio Radical (CR)",
+    "category": "Partido",
+    "description": "Partido criado em 1998 por dissidentes liberais, de centro-direita e liberal-conservador. Liderado por Germán Vargas Lleras, vice-presidente de Santos, apoiou os governos de Santos e Duque, defendendo mercado, segurança, obras de infraestrutura e combate à corrupção.",
+    "logoPath": "/parties/logos/cambio-radical.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Cambio_Radical_logo.svg",
+    "logoNote": "Símbolo de Cambio Radical (CR) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "colombia",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   }
 ]

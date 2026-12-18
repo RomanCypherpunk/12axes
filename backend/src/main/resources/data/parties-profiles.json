@@ -5030,5 +5030,56 @@
       "moral": 34.5,
       "tecnologia": 72.0
     }
+  },
+  {
+    "partyId": "partido-liberal-colombia",
+    "vector": {
+      "estrutura": 33.5,
+      "representacao": 86.7,
+      "poder": 39.2,
+      "imigracao": 36.6,
+      "diplomacia": 38.5,
+      "intervencao": 49.3,
+      "economia": 51.9,
+      "controle": 53.7,
+      "comercio": 37.5,
+      "religiao": 66.6,
+      "moral": 60.9,
+      "tecnologia": 58.6
+    }
+  },
+  {
+    "partyId": "partido-conservador-colombia",
+    "vector": {
+      "estrutura": 26.7,
+      "representacao": 78.0,
+      "poder": 58.5,
+      "imigracao": 58.2,
+      "diplomacia": 46.4,
+      "intervencao": 49.3,
+      "economia": 40.7,
+      "controle": 37.7,
+      "comercio": 42.0,
+      "religiao": 16.8,
+      "moral": 22.0,
+      "tecnologia": 55.0
+    }
+  },
+  {
+    "partyId": "cambio-radical",
+    "vector": {
+      "estrutura": 35.8,
+      "representacao": 79.4,
+      "poder": 50.4,
+      "imigracao": 44.5,
+      "diplomacia": 46.8,
+      "intervencao": 56.4,
+      "economia": 40.7,
+      "controle": 41.1,
+      "comercio": 37.5,
+      "religiao": 52.7,
+      "moral": 45.6,
+      "tecnologia": 68.6
+    }
   }
 ]
