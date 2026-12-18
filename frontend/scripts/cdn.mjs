@@ -26,7 +26,7 @@ const IMAGE_FALLBACK = `document.addEventListener('error',function(e){var t=e.ta
  */
 export function cdnifyShareImage(html) {
   if (!CDN) return html;
-  return html.replaceAll(`${SITE}/logo.png`, `${CDN}/logo.png`);
+  return html.replace(new RegExp(`${SITE.replace(/[.]/g, '\\.')}/(logo\\.png|og/[a-z]+\\.png)`, 'g'), `${CDN}/$1`);
 }
 
 /** Reescreve o HTML de uma página gerada para buscar imagens, CSS e imagens de compartilhamento na CDN. */
@@ -36,7 +36,7 @@ export function cdnifyHtml(html) {
     // Imagens de public/ citadas por caminho absoluto no site (src, data-*, strings dos scripts da página).
     .replace(new RegExp(`(["'])/((?:${ASSET_DIRS})/[^"'\\s]+)`, 'g'), `$1${CDN}/$2`)
     // og:image, twitter:image e "image" do JSON-LD, que levam o endereço completo do site.
-    .replace(new RegExp(`${SITE.replace(/[.]/g, '\\.')}/((?:logo\\.png|(?:${ASSET_DIRS})/[^"'\\s<\\\\]+))`, 'g'), `${CDN}/$1`)
+    .replace(new RegExp(`${SITE.replace(/[.]/g, '\\.')}/((?:logo\\.png|og/[a-z]+\\.png|(?:${ASSET_DIRS})/[^"'\\s<\\\\]+))`, 'g'), `${CDN}/$1`)
     // CSS das páginas de catálogo (ideologies.css, profile.css...), com volta ao próprio site se a CDN falhar.
     .replace(
       /<link rel="stylesheet" href="\/([A-Za-z0-9_-]+\.css)"/g,

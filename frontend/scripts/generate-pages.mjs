@@ -407,9 +407,9 @@ function homeVariant(index, locale, c) {
       property="og:description"
       content="${attr(c.ogDescription)}"
     />
-    <meta property="og:image" content="https://12axes.vercel.app/logo.png" />
-    <meta property="og:image:width" content="512" />
-    <meta property="og:image:height" content="512" />
+    <meta property="og:image" content="https://12axes.vercel.app/og/${locale}.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
     <meta property="og:image:alt" content="${attr(c.ogImageAlt)}" />
 
     `;
@@ -421,7 +421,7 @@ function homeVariant(index, locale, c) {
       name="twitter:description"
       content="${attr(c.twitterDescription)}"
     />
-    <meta name="twitter:image" content="https://12axes.vercel.app/logo.png" />
+    <meta name="twitter:image" content="https://12axes.vercel.app/og/${locale}.png" />
 
     `;
 
@@ -439,7 +439,7 @@ function homeVariant(index, locale, c) {
     copyrightYear: 2026,
     copyrightHolder: { '@type': 'Organization', name: '12 Axes', url: 'https://12axes.vercel.app/' },
     license: 'https://github.com/RomanCypherpunk/12axes/blob/main/LICENSE',
-    image: 'https://12axes.vercel.app/logo.png',
+    image: `https://12axes.vercel.app/og/${locale}.png`,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     keywords: c.keywords,
     featureList: c.featureList,
