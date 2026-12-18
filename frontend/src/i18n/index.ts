@@ -438,9 +438,12 @@ export interface Strings {
   resultsNavBooks: string;
   resultsNavIdeologies: string;
   resultsNavCompass: string;
+  resultsNavValues: string;
   resultsNavSpectra: string;
   spectraTitle: string;
   spectraClosest: (ideology: string) => string;
+  valuesSectionTitle: string;
+  valuesNeutralTag: string;
   valueInfoAria: (name: string) => string;
   compassTitle: string;
   compassAuthoritarian: string;
@@ -616,6 +619,7 @@ export interface Strings {
   shareElectionsTitle: string;
   shareElectionsMessage: (candidate: string, party: string, percent: number) => string;
   sharePartiesCta: string;
+  shareCompassCta: string;
   shareMapCta: string;
   shareMapFilePrefix: string;
   shareMapTitle: string;
@@ -643,12 +647,16 @@ export interface Strings {
   shareLivingMessage: (country: string, percent: number) => string;
   shareNearbyPersonalities: string;
   shareNearbyParties: string;
+  shareValuesCompass: string;
   sharePersonalitiesFilePrefix: string;
   sharePersonalitiesTitle: string;
   sharePersonalitiesMessage: (name: string, percent: number) => string;
   sharePartiesFilePrefix: string;
   sharePartiesTitle: string;
   sharePartiesMessage: (name: string, percent: number) => string;
+  shareCompassFilePrefix: string;
+  shareCompassTitle: string;
+  shareCompassMessage: (ideology: string) => string;
   shareMessage: (
     ideology: string,
     ideologyPct: number,

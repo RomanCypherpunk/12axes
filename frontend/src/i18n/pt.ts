@@ -576,9 +576,12 @@ export const pt: Strings = {
   resultsNavParties: 'Partidos',
   resultsNavIdeologies: 'Ideologias',
   resultsNavCompass: 'Bússola',
+  resultsNavValues: 'Valores',
   resultsNavSpectra: 'Espectros',
   spectraTitle: 'Espectros políticos',
   spectraClosest: (ideology) => `Ideologia mais próxima: ${ideology}`,
+  valuesSectionTitle: 'Seus valores',
+  valuesNeutralTag: 'Posição equilibrada',
   valueInfoAria: (name) => `Ver detalhes de ${name}`,
   compassTitle: 'Bússola política',
   compassAuthoritarian: 'Autoridade',
@@ -850,6 +853,7 @@ export const pt: Strings = {
   shareElectionsTitle: 'O candidato mais próximo do meu perfil | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% de compatibilidade comigo. Faça o teste e descubra o seu: 12axes.vercel.app`,
   sharePartiesCta: 'Compartilhar partidos',
+  shareCompassCta: 'Compartilhar valores e bússola',
   shareMapCta: 'Compartilhar mapa',
   shareMapFilePrefix: '12axes-mapa',
   shareMapTitle: 'Meu mapa de compatibilidade | 12axes.vercel.app',
@@ -886,6 +890,7 @@ export const pt: Strings = {
     `👉 Faça o teste e descubra os seus:\nhttps://12axes.vercel.app/`,
   shareNearbyPersonalities: 'PERSONALIDADES PRÓXIMAS',
   shareNearbyParties: 'PARTIDOS PRÓXIMOS',
+  shareValuesCompass: 'VALORES E BÚSSOLA',
   sharePersonalitiesFilePrefix: '12axes-personalidades',
   sharePersonalitiesTitle: 'As personalidades mais próximas do meu perfil | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -899,6 +904,12 @@ export const pt: Strings = {
     `Veja os partidos mais próximos do meu perfil político no Quiz Político 12 Axes!\n\n` +
     `🏛️ Partido atual mais compatível:\n` +
     `${name} - ${percent}% de compatibilidade\n\n` +
+    `👉 Faça o teste e descubra os seus:\nhttps://12axes.vercel.app/`,
+  shareCompassFilePrefix: '12axes-bussola',
+  shareCompassTitle: 'Meus valores e minha bússola política | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `Veja meus valores e minha bússola política no Quiz Político 12 Axes!\n\n` +
+    `💡 Minha ideologia:\n${ideology}\n\n` +
     `👉 Faça o teste e descubra os seus:\nhttps://12axes.vercel.app/`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Descobri meu perfil ideológico no Quiz Político 12 Axes!\n\n` +

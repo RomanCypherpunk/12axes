@@ -1,0 +1,1349 @@
+[
+  {
+    "id": "politicos",
+    "label": "Representação",
+    "values": [
+      {
+        "id": "teocracia",
+        "name": "Teocracia",
+        "description": "Governo conduzido por líderes religiosos ou por leis religiosas.",
+        "profile": {
+          "representacao": 23,
+          "religiao": 2
+        }
+      },
+      {
+        "id": "monarquismo-absoluto",
+        "name": "Absolutismo",
+        "description": "Poder total nas mãos de um único governante, rei ou ditador, sem eleições, limites constitucionais nem contrapesos.",
+        "profile": {
+          "representacao": 10,
+          "poder": 84
+        }
+      },
+      {
+        "id": "fascismo",
+        "name": "Fascismo",
+        "description": "Estado forte e partido único, com a nação acima do indivíduo e controle da economia e da sociedade.",
+        "profile": {
+          "representacao": 13,
+          "poder": 90,
+          "imigracao": 91,
+          "comercio": 89
+        }
+      },
+      {
+        "id": "autocracia",
+        "name": "Autocracia",
+        "description": "Poder concentrado em uma pessoa ou grupo, sem eleições livres nem limites institucionais.",
+        "profile": {
+          "representacao": 13,
+          "poder": 78
+        }
+      },
+      {
+        "id": "anarquismo",
+        "name": "Anarquismo",
+        "description": "Sociedade organizada sem governo central, por acordos voluntários e autogestão.",
+        "profile": {
+          "representacao": 92,
+          "estrutura": 89,
+          "poder": 8
+        }
+      },
+      {
+        "id": "anarcocapitalismo",
+        "name": "Anarcocapitalismo",
+        "description": "Sociedade sem Estado, em que segurança, justiça e todos os serviços são oferecidos por contratos e pela propriedade privada.",
+        "profile": {
+          "representacao": 77,
+          "estrutura": 96,
+          "poder": 2,
+          "controle": 5
+        }
+      },
+      {
+        "id": "partocracia",
+        "name": "Partocracia",
+        "description": "Governo de um partido único ou dominante, que controla o Estado e a sociedade.",
+        "profile": {
+          "representacao": 20,
+          "poder": 88,
+          "controle": 89
+        }
+      },
+      {
+        "id": "democracia",
+        "name": "Democracia Representativa",
+        "description": "Governo escolhido por eleições livres, com direitos garantidos e limites ao poder.",
+        "profile": {
+          "representacao": 71,
+          "economia": 47,
+          "estrutura": 40
+        }
+      },
+      {
+        "id": "democracia-direta",
+        "name": "Democracia direta",
+        "description": "Decisões importantes tomadas diretamente pelos cidadãos, por plebiscitos e referendos, com o poder descentralizado.",
+        "profile": {
+          "representacao": 90,
+          "estrutura": 83
+        }
+      },
+      {
+        "id": "conselhos",
+        "name": "Comunismo de Conselhos",
+        "description": "Decisões tomadas por conselhos de trabalhadores e comunidades, eleitos de baixo para cima.",
+        "profile": {
+          "estrutura": 73,
+          "representacao": 88,
+          "economia": 88
+        }
+      },
+      {
+        "id": "minarquismo",
+        "name": "Minarquismo",
+        "description": "Poder público reduzido ao mínimo: segurança, justiça e defesa, e mais nada.",
+        "profile": {
+          "representacao": 76,
+          "poder": 5,
+          "controle": 5
+        }
+      },
+      {
+        "id": "tecnocracia",
+        "name": "Tecnocracia",
+        "description": "Decisões conduzidas por especialistas e pelo conhecimento técnico, mais do que por disputas políticas.",
+        "profile": {
+          "representacao": 29,
+          "controle": 57,
+          "tecnologia": 70
+        }
+      },
+      {
+        "id": "stratocracia",
+        "name": "Estratocracia",
+        "description": "Governo conduzido pelos militares, com o comando das forças armadas exercendo o poder do Estado.",
+        "profile": {
+          "representacao": 13,
+          "poder": 86,
+          "diplomacia": 87
+        }
+      },
+      {
+        "id": "aristocracia",
+        "name": "Aristocracia",
+        "description": "Governo de uma elite escolhida por nascimento, tradição ou mérito reconhecido.",
+        "profile": {
+          "representacao": 36,
+          "moral": 22,
+          "poder": 59
+        }
+      },
+      {
+        "id": "anarco-monarquismo",
+        "name": "Anarco-monarquismo",
+        "description": "Sem Estado moderno: comunidades livres sob a autoridade simbólica ou voluntária de um rei, enraizada na tradição.",
+        "profile": {
+          "representacao": 42,
+          "poder": 13
+        }
+      },
+      {
+        "id": "neocameralismo",
+        "name": "Neocameralismo",
+        "description": "O território administrado como uma empresa, com uma direção que responde a acionistas.",
+        "profile": {
+          "representacao": 12,
+          "economia": 19,
+          "tecnologia": 85
+        }
+      },
+      {
+        "id": "neutralidade-politica",
+        "name": "Neutralidade política",
+        "description": "Posições variadas, sem uma inclinação clara sobre quem deve governar nem sobre quanta voz o povo deve ter.",
+        "profile": {
+          "representacao": 50
+        },
+        "neutral": true
+      }
+    ],
+    "axes": [
+      "representacao"
+    ]
+  },
+  {
+    "id": "territorial",
+    "label": "Estrutura",
+    "axes": [
+      "estrutura"
+    ],
+    "values": [
+      {
+        "id": "hipercentralismo",
+        "name": "Hipercentralismo",
+        "description": "Todo o poder concentrado no governo central, sem autonomia para regiões ou cidades.",
+        "profile": {
+          "estrutura": 5
+        }
+      },
+      {
+        "id": "centralismo",
+        "name": "Centralismo",
+        "description": "Um governo central forte decide o essencial, com regiões e cidades subordinadas a ele.",
+        "profile": {
+          "estrutura": 18
+        }
+      },
+      {
+        "id": "unitarismo",
+        "name": "Unitarismo",
+        "description": "Um Estado unitário, em que o centro decide o principal e delega a administração e parte das escolhas a regiões e cidades.",
+        "profile": {
+          "estrutura": 34
+        }
+      },
+      {
+        "id": "regionalismo",
+        "name": "Regionalismo",
+        "description": "Autonomia para as regiões, dentro de um Estado que ainda mantém um centro comum.",
+        "profile": {
+          "estrutura": 50
+        },
+        "neutral": true
+      },
+      {
+        "id": "federalismo",
+        "name": "Federalismo",
+        "description": "Poder dividido entre um governo central e regiões com autonomia própria.",
+        "profile": {
+          "estrutura": 70
+        }
+      },
+      {
+        "id": "confederalismo",
+        "name": "Confederalismo",
+        "description": "Regiões ou povos soberanos que se unem por um pacto, com um centro fraco.",
+        "profile": {
+          "estrutura": 82
+        }
+      },
+      {
+        "id": "municipalismo",
+        "name": "Municipalismo",
+        "description": "Forte descentralização: as decisões políticas mais importantes ficam nas cidades e comunidades locais, que se articulam entre si.",
+        "profile": {
+          "estrutura": 91
+        }
+      },
+      {
+        "id": "comunalismo",
+        "name": "Comunalismo",
+        "description": "Comunidades locais que se governam por conta própria, com a economia e as decisões em comum, sem um Estado central.",
+        "profile": {
+          "estrutura": 93,
+          "economia": 85
+        }
+      },
+      {
+        "id": "patchwork",
+        "name": "Patchwork",
+        "description": "Uma colcha de cidades e comunidades soberanas, em geral de gestão privada, cada uma com suas próprias regras.",
+        "profile": {
+          "estrutura": 97,
+          "economia": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "controle-social",
+    "label": "Controle",
+    "axes": [
+      "poder"
+    ],
+    "values": [
+      {
+        "id": "libertarianismo",
+        "name": "Libertarianismo",
+        "description": "O Estado fica fora da vida privada: poucas leis, pouca vigilância e ampla liberdade individual.",
+        "profile": {
+          "poder": 5
+        }
+      },
+      {
+        "id": "liberalismo-social-civil",
+        "name": "Liberalismo social",
+        "description": "Liberdades civis protegidas por lei, com o Estado garantindo direitos e limitando abusos de poder.",
+        "profile": {
+          "poder": 34
+        }
+      },
+      {
+        "id": "legalismo",
+        "name": "Legalismo",
+        "description": "Liberdade e ordem dentro da lei: direitos garantidos e regras aplicadas, sem um Estado ausente nem vigilante.",
+        "profile": {
+          "poder": 50
+        },
+        "neutral": true
+      },
+      {
+        "id": "paternalismo",
+        "name": "Paternalismo",
+        "description": "O Estado protege e orienta os cidadãos, com amparo econômico e defesa dos costumes, mesmo contra as escolhas deles.",
+        "profile": {
+          "poder": 62,
+          "economia": 64,
+          "moral": 30
+        }
+      },
+      {
+        "id": "moralismo",
+        "name": "Moralismo",
+        "description": "A lei impõe os costumes e a moral, em geral de base religiosa, e pune o que os contraria.",
+        "profile": {
+          "poder": 79,
+          "religiao": 4
+        }
+      },
+      {
+        "id": "securitismo",
+        "name": "Securitismo",
+        "description": "Segurança e ordem acima de tudo: mais policiamento, vigilância e punição, dentro das instituições.",
+        "profile": {
+          "poder": 69,
+          "moral": 33,
+          "representacao": 56
+        }
+      },
+      {
+        "id": "regimentalismo",
+        "name": "Regimentalismo",
+        "description": "Sociedade disciplinada e hierarquizada, com obediência, ordem e comando firme e pouca participação.",
+        "profile": {
+          "poder": 80,
+          "representacao": 14
+        }
+      },
+      {
+        "id": "totalismo",
+        "name": "Totalismo",
+        "description": "O Estado controla todas as esferas da vida, da economia à vida privada, sem espaço para dissidência.",
+        "profile": {
+          "poder": 93,
+          "controle": 87
+        }
+      }
+    ]
+  },
+  {
+    "id": "externa",
+    "label": "Geopolítica",
+    "axes": [
+      "diplomacia",
+      "intervencao"
+    ],
+    "values": [
+      {
+        "id": "isolacionismo",
+        "name": "Isolacionismo",
+        "description": "Manter o país afastado de alianças e conflitos externos, voltado para si mesmo e com fronteiras mais fechadas.",
+        "profile": {
+          "diplomacia": 45,
+          "intervencao": 66,
+          "imigracao": 76
+        }
+      },
+      {
+        "id": "nao-intervencionismo",
+        "name": "Não intervencionismo",
+        "description": "Não interferir em assuntos de outros países, evitando guerras e envolvimentos fora das próprias fronteiras.",
+        "profile": {
+          "diplomacia": 29,
+          "intervencao": 72,
+          "moral": 34
+        }
+      },
+      {
+        "id": "realismo-politico",
+        "name": "Realpolitik",
+        "description": "As relações entre países são guiadas por interesse e poder, não por ideais.",
+        "profile": {
+          "diplomacia": 50,
+          "intervencao": 50
+        },
+        "neutral": true
+      },
+      {
+        "id": "imperialismo",
+        "name": "Imperialismo",
+        "description": "Expandir a influência ou o controle do país sobre outros territórios e povos, pela força e pela política.",
+        "profile": {
+          "diplomacia": 89,
+          "intervencao": 13,
+          "moral": 28
+        }
+      },
+      {
+        "id": "intervencionismo",
+        "name": "Intervencionismo",
+        "description": "Intervir no exterior, política ou militarmente, para defender interesses ou valores do país.",
+        "profile": {
+          "diplomacia": 72,
+          "intervencao": 24,
+          "imigracao": 56
+        }
+      },
+      {
+        "id": "globalismo",
+        "name": "Globalismo",
+        "description": "Cooperação por meio de organizações globais, como a ONU, com decisões e regras comuns entre os países.",
+        "profile": {
+          "diplomacia": 28,
+          "intervencao": 55,
+          "economia": 52
+        }
+      },
+      {
+        "id": "neutralidade-armada",
+        "name": "Neutralidade armada",
+        "description": "Ficar fora das guerras alheias, mantendo forças armadas fortes para defender o próprio território.",
+        "profile": {
+          "diplomacia": 41,
+          "intervencao": 68,
+          "comercio": 38
+        }
+      },
+      {
+        "id": "internacionalismo",
+        "name": "Internacionalismo",
+        "description": "Cooperação entre países por meio de organismos e acordos comuns, com comércio aberto.",
+        "profile": {
+          "diplomacia": 9,
+          "intervencao": 55,
+          "comercio": 21,
+          "religiao": 80
+        }
+      },
+      {
+        "id": "pacifismo",
+        "name": "Pacifismo",
+        "description": "Recusa a guerra e a força militar como meio, priorizando a paz e a negociação.",
+        "profile": {
+          "diplomacia": 10,
+          "intervencao": 77
+        }
+      },
+      {
+        "id": "nacionalismo",
+        "name": "Nacionalismo",
+        "description": "Prioridade aos interesses e à soberania da própria nação, inclusive no comércio com o exterior.",
+        "profile": {
+          "diplomacia": 65,
+          "intervencao": 38,
+          "comercio": 72,
+          "imigracao": 73
+        }
+      },
+      {
+        "id": "messianismo",
+        "name": "Messianismo",
+        "description": "Uma missão religiosa ou histórica do país, que justifica expandir sua fé, seus valores ou seu destino.",
+        "profile": {
+          "diplomacia": 83,
+          "intervencao": 18,
+          "religiao": 6,
+          "moral": 11
+        }
+      },
+      {
+        "id": "colonialismo",
+        "name": "Colonialismo",
+        "description": "Ocupar e governar territórios no exterior, povoando-os com colonos e tratando os povos locais como subordinados.",
+        "profile": {
+          "diplomacia": 89,
+          "intervencao": 11,
+          "religiao": 1,
+          "imigracao": 87
+        }
+      }
+    ]
+  },
+  {
+    "id": "nacao",
+    "label": "Nação",
+    "values": [
+      {
+        "id": "cosmopolitismo",
+        "name": "Cosmopolitismo",
+        "description": "Vê a humanidade como uma só comunidade, com fronteiras abertas e livre circulação de pessoas.",
+        "profile": {
+          "imigracao": 11,
+          "diplomacia": 6
+        }
+      },
+      {
+        "id": "nacionalismo-civico",
+        "name": "Nacionalismo cívico",
+        "description": "A nação é a comunidade de cidadãos que aceitam as mesmas leis e instituições, seja qual for a origem.",
+        "profile": {
+          "imigracao": 39,
+          "moral": 76
+        }
+      },
+      {
+        "id": "nacionalismo-cultural",
+        "name": "Nacionalismo cultural",
+        "description": "A nação é a sua cultura, língua e costumes, que devem ser preservados e adotados por quem chega.",
+        "profile": {
+          "imigracao": 72,
+          "moral": 20,
+          "religiao": 23
+        }
+      },
+      {
+        "id": "nacionalismo-religioso",
+        "name": "Nacionalismo religioso",
+        "description": "A identidade da nação vem da sua fé, e o Estado deve defendê-la e promovê-la.",
+        "profile": {
+          "religiao": 1,
+          "moral": 10
+        }
+      },
+      {
+        "id": "nacionalismo-etnico",
+        "name": "Nacionalismo Étnico",
+        "description": "A nação é definida por origem e ascendência comuns, e a imigração deve ser fortemente restrita.",
+        "profile": {
+          "imigracao": 95,
+          "moral": 7
+        }
+      },
+      {
+        "id": "pan-islamismo",
+        "name": "Pan-islamismo",
+        "description": "A comunidade muçulmana como uma só nação, unida sob a fé acima das fronteiras entre os países.",
+        "profile": {
+          "moral": 5,
+          "religiao": 5,
+          "intervencao": 31
+        },
+        "religions": [
+          "sunni",
+          "shia",
+          "only"
+        ]
+      },
+      {
+        "id": "tribalismo",
+        "name": "Tribalismo",
+        "description": "A lealdade vai ao clã, à tribo ou à comunidade de origem, que vem antes do Estado e da nação.",
+        "profile": {
+          "tecnologia": 35,
+          "estrutura": 69
+        }
+      },
+      {
+        "id": "individualismo",
+        "name": "Individualismo",
+        "description": "O indivíduo vem antes da nação e do grupo, com autonomia e liberdade para fazer as próprias escolhas.",
+        "profile": {
+          "poder": 6,
+          "intervencao": 78
+        }
+      },
+      {
+        "id": "comunitarismo",
+        "name": "Comunitarismo",
+        "description": "Valores e vínculos de comunidades locais, como família, bairro e tradição, dão sentido à vida em sociedade.",
+        "profile": {
+          "representacao": 84,
+          "estrutura": 65
+        }
+      },
+      {
+        "id": "multiculturalismo",
+        "name": "Multiculturalismo",
+        "description": "Valoriza a convivência de várias culturas no mesmo país, cada uma mantendo suas tradições.",
+        "profile": {
+          "imigracao": 31,
+          "moral": 75
+        }
+      },
+      {
+        "id": "nacionalismo-regional",
+        "name": "Nacionalismo regional",
+        "description": "A identidade da região, com língua, história e autonomia próprias, vem antes da identidade do Estado.",
+        "profile": {
+          "moral": 65,
+          "estrutura": 87
+        }
+      },
+      {
+        "id": "patriotismo",
+        "name": "Patriotismo",
+        "description": "Amor e lealdade ao próprio país, às suas instituições e símbolos, sem base étnica ou religiosa.",
+        "profile": {
+          "representacao": 63,
+          "imigracao": 75,
+          "moral": 34
+        }
+      },
+      {
+        "id": "nacionalismo-anticolonial",
+        "name": "Nacionalismo anticolonial",
+        "description": "A nação se afirma contra o domínio estrangeiro: libertação, soberania e desenvolvimento próprio.",
+        "profile": {
+          "imigracao": 28,
+          "economia": 87,
+          "intervencao": 56
+        }
+      },
+      {
+        "id": "nacionalismo-modernizador",
+        "name": "Nacionalismo modernizador",
+        "description": "A nação se afirma pela modernização, com Estado forte, indústria própria e avanço técnico, para se igualar às potências ou superá-las.",
+        "profile": {
+          "economia": 75,
+          "comercio": 69,
+          "tecnologia": 79,
+          "imigracao": 60
+        }
+      },
+      {
+        "id": "socialismo",
+        "name": "Internacionalismo proletário",
+        "description": "A solidariedade de classe vem antes da nação: o que une os trabalhadores é o trabalho e a igualdade, não a fronteira.",
+        "profile": {
+          "economia": 84,
+          "imigracao": 22,
+          "diplomacia": 30
+        }
+      },
+      {
+        "id": "socialismo-de-estado",
+        "name": "Nacionalismo operário",
+        "description": "A nação é a classe trabalhadora: um Estado forte e centralizado a serviço dos trabalhadores, que controla a economia e conduz a sociedade.",
+        "profile": {
+          "economia": 87,
+          "estrutura": 9,
+          "poder": 90,
+          "imigracao": 45
+        }
+      }
+    ]
+  },
+  {
+    "id": "economicos",
+    "label": "Economia",
+    "axes": [
+      "economia",
+      "controle",
+      "comercio"
+    ],
+    "values": [
+      {
+        "id": "socialismo-estatal",
+        "name": "Socialismo de Estado",
+        "description": "O Estado possui e planeja a economia inteira, com controle central da produção, dos preços e do comércio.",
+        "profile": {
+          "economia": 93,
+          "controle": 93,
+          "comercio": 84
+        }
+      },
+      {
+        "id": "socialismo-de-mercado",
+        "name": "Socialismo de Mercado",
+        "description": "Empresas de propriedade pública ou coletiva competindo em um mercado, com planejamento geral e preços em boa parte livres.",
+        "profile": {
+          "economia": 78,
+          "controle": 70,
+          "comercio": 61
+        }
+      },
+      {
+        "id": "capitalismo-de-estado",
+        "name": "Capitalismo de Estado",
+        "description": "Mercado e lucro sob comando do Estado, que planeja, controla setores estratégicos e convive com a empresa privada.",
+        "profile": {
+          "economia": 54,
+          "controle": 64,
+          "comercio": 42
+        }
+      },
+      {
+        "id": "socialismo-classico",
+        "name": "Socialismo",
+        "description": "Propriedade social dos meios de produção e igualdade econômica, com planejamento e redistribuição.",
+        "profile": {
+          "economia": 90,
+          "controle": 85,
+          "comercio": 62
+        }
+      },
+      {
+        "id": "social-democracia",
+        "name": "Social-democracia",
+        "description": "Economia de mercado com forte rede de proteção social, serviços públicos amplos e redistribuição de renda.",
+        "profile": {
+          "economia": 65,
+          "controle": 70,
+          "comercio": 51,
+          "representacao": 79
+        }
+      },
+      {
+        "id": "social-distributismo",
+        "name": "Social-distributismo",
+        "description": "Propriedade amplamente distribuída entre famílias e cooperativas, com um Estado que garante direitos e proteção social.",
+        "profile": {
+          "economia": 74,
+          "controle": 68,
+          "comercio": 76,
+          "religiao": 20
+        }
+      },
+      {
+        "id": "distributismo",
+        "name": "Distributismo",
+        "description": "Propriedade amplamente distribuída entre famílias e pequenos produtores, em vez de concentrada em grandes empresas ou em um centro único.",
+        "profile": {
+          "economia": 61,
+          "controle": 50,
+          "comercio": 74,
+          "religiao": 25
+        }
+      },
+      {
+        "id": "distributismo-de-mercado",
+        "name": "Distributismo de Mercado",
+        "description": "Propriedade amplamente distribuída entre famílias e pequenos produtores, dentro de um mercado livre e local.",
+        "profile": {
+          "economia": 51,
+          "controle": 54,
+          "comercio": 74,
+          "religiao": 30
+        }
+      },
+      {
+        "id": "mutualismo",
+        "name": "Mutualismo",
+        "description": "Mercado livre com a propriedade nas mãos de quem trabalha: troca entre pequenos produtores e cooperativas, crédito mútuo e pouco Estado.",
+        "profile": {
+          "economia": 58,
+          "controle": 26,
+          "comercio": 40
+        }
+      },
+      {
+        "id": "cameralismo",
+        "name": "Cameralismo",
+        "description": "O Estado administra a economia como uma grande casa: finanças públicas, fomento da produção e burocracia eficiente.",
+        "profile": {
+          "economia": 62,
+          "controle": 86,
+          "comercio": 82,
+          "representacao": 13
+        }
+      },
+      {
+        "id": "sindicalismo",
+        "name": "Sindicalismo",
+        "description": "A economia organizada por sindicatos e organizações de trabalhadores, que gerem a produção e negociam em nome de cada setor.",
+        "profile": {
+          "economia": 92,
+          "controle": 82,
+          "comercio": 66
+        }
+      },
+      {
+        "id": "corporativismo",
+        "name": "Corporativismo",
+        "description": "Setores econômicos organizados em corporações de patrões e trabalhadores que negociam e coordenam a produção nacional.",
+        "profile": {
+          "economia": 54,
+          "controle": 75,
+          "comercio": 83,
+          "representacao": 17
+        }
+      },
+      {
+        "id": "terceira-via",
+        "name": "Terceira via",
+        "description": "Meio-termo entre capitalismo e socialismo: mercado com políticas sociais, sem o extremo de nenhum dos lados.",
+        "profile": {
+          "economia": 49,
+          "controle": 39,
+          "comercio": 28
+        }
+      },
+      {
+        "id": "liberalismo-keynesiano",
+        "name": "Liberalismo Keynesiano",
+        "description": "Mercado livre com o Estado atuando para estabilizar a economia e sustentar o emprego e a demanda.",
+        "profile": {
+          "economia": 61,
+          "controle": 68,
+          "comercio": 39
+        }
+      },
+      {
+        "id": "liberalismo-austriaco",
+        "name": "Liberalismo Austríaco",
+        "description": "Preços e escolhas individuais livres, com propriedade privada forte e o mínimo de interferência na economia.",
+        "profile": {
+          "economia": 4,
+          "controle": 4,
+          "comercio": 4
+        }
+      },
+      {
+        "id": "liberalismo-classico",
+        "name": "Liberalismo Clássico",
+        "description": "Livre mercado, propriedade privada e livre-comércio, com o Estado voltado a garantir as leis, os contratos e a segurança.",
+        "profile": {
+          "economia": 18,
+          "controle": 12,
+          "comercio": 14
+        }
+      },
+      {
+        "id": "liberalismo-social",
+        "name": "Liberalismo Social",
+        "description": "Mercado como base da economia, com serviços essenciais garantidos a todos e regras para reduzir desigualdades.",
+        "profile": {
+          "economia": 60,
+          "controle": 56,
+          "comercio": 40
+        }
+      },
+      {
+        "id": "liberalismo",
+        "name": "Liberalismo",
+        "description": "Propriedade privada e livre concorrência como base da economia, com regras claras e intervenção limitada.",
+        "profile": {
+          "economia": 36,
+          "controle": 27,
+          "comercio": 17
+        }
+      },
+      {
+        "id": "nacional-liberalismo",
+        "name": "Nacional-liberalismo",
+        "description": "Mercado livre e pouco Estado na economia do país, com uma abertura ao exterior dosada pelo interesse nacional.",
+        "profile": {
+          "economia": 19,
+          "controle": 24,
+          "comercio": 26
+        }
+      },
+      {
+        "id": "ordoliberalismo",
+        "name": "Ordoliberalismo",
+        "description": "Mercado livre dentro de regras firmes que garantem a concorrência e impedem monopólios.",
+        "profile": {
+          "economia": 42,
+          "controle": 35,
+          "comercio": 25
+        }
+      },
+      {
+        "id": "desenvolvimentismo",
+        "name": "Desenvolvimentismo",
+        "description": "Investimento e planejamento públicos para industrializar o país, protegendo a indústria nacional enquanto ela cresce.",
+        "profile": {
+          "economia": 66,
+          "controle": 76,
+          "comercio": 66
+        }
+      },
+      {
+        "id": "liberal-desenvolvimentismo",
+        "name": "Liberal-desenvolvimentismo",
+        "description": "Mercado e iniciativa privada como motor do crescimento, com apoio pontual do poder público à indústria e à infraestrutura.",
+        "profile": {
+          "economia": 31,
+          "controle": 50,
+          "comercio": 28
+        }
+      },
+      {
+        "id": "liberalismo-pragmatico",
+        "name": "Liberalismo pragmático",
+        "description": "Mercado como base da economia, com regras e ajustes práticos conforme a situação e abertura comercial moderada.",
+        "profile": {
+          "economia": 42,
+          "controle": 40,
+          "comercio": 28
+        }
+      },
+      {
+        "id": "feudalismo",
+        "name": "Feudalismo",
+        "description": "Economia local e hierárquica, baseada na terra e em vínculos de servidão e proteção entre senhores e camponeses.",
+        "profile": {
+          "economia": 28,
+          "controle": 31,
+          "comercio": 83,
+          "estrutura": 90,
+          "tecnologia": 18
+        }
+      },
+      {
+        "id": "pragmatismo",
+        "name": "Pragmatismo",
+        "description": "Sem preferência firme entre propriedade pública e privada, planejamento e mercado, proteção e abertura: avalia caso a caso.",
+        "neutral": true,
+        "profile": {
+          "economia": 50,
+          "controle": 50,
+          "comercio": 50
+        }
+      },
+      {
+        "id": "socialismo-internacionalista",
+        "name": "Socialismo internacionalista",
+        "description": "Economia pública e planejada, com cooperação e comércio abertos entre os povos, acima das fronteiras nacionais.",
+        "profile": {
+          "economia": 83,
+          "controle": 74,
+          "comercio": 31
+        }
+      },
+      {
+        "id": "protecionismo",
+        "name": "Protecionismo",
+        "description": "Capitalismo protecionista: propriedade e mercado privados, com tarifas e barreiras para proteger a produção nacional.",
+        "profile": {
+          "economia": 29,
+          "controle": 37,
+          "comercio": 78
+        }
+      },
+      {
+        "id": "mercantilismo",
+        "name": "Mercantilismo",
+        "description": "O Estado dirige a iniciativa privada para enriquecer a nação: exportar muito e importar pouco, com tarifas, monopólios e controle da produção.",
+        "profile": {
+          "economia": 36,
+          "controle": 62,
+          "comercio": 76
+        }
+      },
+      {
+        "id": "nacionalismo-economico",
+        "name": "Nacionalismo",
+        "description": "A economia a serviço da nação: o Estado dirige o desenvolvimento, protege a produção nacional e prioriza os interesses do país.",
+        "profile": {
+          "economia": 50,
+          "controle": 61,
+          "comercio": 78
+        }
+      },
+      {
+        "id": "trabalhismo",
+        "name": "Trabalhismo",
+        "description": "O trabalho no centro da economia: direitos trabalhistas, sindicatos fortes e um Estado que protege o trabalhador.",
+        "profile": {
+          "economia": 71,
+          "controle": 76,
+          "comercio": 78
+        }
+      }
+    ]
+  },
+  {
+    "id": "sociedade",
+    "label": "Sociedade",
+    "values": [
+      {
+        "id": "progressismo",
+        "name": "Progressismo",
+        "description": "Apoia mudanças nos costumes e a ampliação dos direitos individuais, com religião e vida pública separadas.",
+        "profile": {
+          "moral": 82,
+          "religiao": 76,
+          "imigracao": 22,
+          "economia": 76
+        }
+      },
+      {
+        "id": "progressismo-social",
+        "name": "Progressismo social",
+        "description": "Mudança cultural com justiça social: ampliar direitos e liberdades com redistribuição e proteção aos vulneráveis.",
+        "profile": {
+          "moral": 86,
+          "religiao": 80,
+          "imigracao": 20,
+          "economia": 73
+        }
+      },
+      {
+        "id": "liberalismo-conservador",
+        "name": "Liberalismo conservador",
+        "description": "Mercado livre aliado a costumes e valores tradicionais, com prudência nas mudanças sociais.",
+        "profile": {
+          "moral": 24,
+          "religiao": 23,
+          "imigracao": 62,
+          "economia": 18
+        }
+      },
+      {
+        "id": "conservadorismo-liberal",
+        "name": "Conservadorismo liberal",
+        "description": "Preservar as tradições dentro de instituições liberais: reformas graduais, direitos garantidos e governo limitado.",
+        "profile": {
+          "moral": 32,
+          "religiao": 42,
+          "imigracao": 59,
+          "poder": 55
+        }
+      },
+      {
+        "id": "conservadorismo-progressista",
+        "name": "Conservadorismo progressista",
+        "description": "Valores tradicionais com reformas sociais: o Estado ampara as famílias e os mais fracos sem romper com os costumes.",
+        "profile": {
+          "moral": 40,
+          "religiao": 34,
+          "imigracao": 51,
+          "controle": 64
+        }
+      },
+      {
+        "id": "conservadorismo",
+        "name": "Conservadorismo",
+        "description": "Prudência e respeito à tradição, à família e às instituições, com mudanças lentas e cautela com a imigração.",
+        "profile": {
+          "moral": 20,
+          "religiao": 27,
+          "imigracao": 66,
+          "representacao": 57
+        }
+      },
+      {
+        "id": "conservadorismo-tradicionalista",
+        "name": "Conservadorismo tradicionalista",
+        "description": "Os costumes herdados, a fé e a vida comunitária valem mais que o progresso material e a modernização.",
+        "profile": {
+          "moral": 19,
+          "religiao": 20,
+          "imigracao": 64,
+          "tecnologia": 25
+        }
+      },
+      {
+        "id": "reacionarismo",
+        "name": "Reacionarismo",
+        "description": "Reverter as mudanças modernas e restaurar a ordem social, os costumes e a hierarquia do passado.",
+        "profile": {
+          "moral": 10,
+          "religiao": 8,
+          "imigracao": 83,
+          "poder": 68,
+          "tecnologia": 27
+        }
+      },
+      {
+        "id": "paleoconservadorismo",
+        "name": "Paleoconservadorismo",
+        "description": "Tradição, soberania nacional e imigração restrita, contra o intervencionismo e o globalismo.",
+        "profile": {
+          "moral": 11,
+          "religiao": 21,
+          "imigracao": 79
+        }
+      },
+      {
+        "id": "neorreacionarismo",
+        "name": "Neorreacionarismo",
+        "description": "Crítica à democracia moderna e retorno da hierarquia, aliados à alta tecnologia e à fragmentação do poder.",
+        "profile": {
+          "representacao": 14,
+          "imigracao": 79,
+          "moral": 35,
+          "tecnologia": 89,
+          "economia": 19
+        }
+      },
+      {
+        "id": "tradicionalismo-religioso",
+        "name": "Tradicionalismo religioso",
+        "description": "Defende que a fé e as tradições herdadas sustentam a sociedade e devem orientar costumes e leis.",
+        "profile": {
+          "moral": 8,
+          "religiao": 2,
+          "imigracao": 74
+        }
+      },
+      {
+        "id": "modernismo-reacionario",
+        "name": "Modernismo reacionário",
+        "description": "Tecnologia e modernização a serviço de uma ordem hierárquica e antiliberal, com identidade nacional forte.",
+        "profile": {
+          "moral": 15,
+          "religiao": 45,
+          "imigracao": 86,
+          "tecnologia": 82
+        }
+      },
+      {
+        "id": "secularismo",
+        "name": "Secularismo",
+        "description": "Razão, ciência e direitos humanos como base da vida pública, com a religião separada do Estado.",
+        "profile": {
+          "moral": 50,
+          "religiao": 92,
+          "imigracao": 35
+        }
+      },
+      {
+        "id": "ateismo-moderado",
+        "name": "Ateísmo moderado",
+        "description": "Sem fé religiosa, mas sem cruzada contra ela: costumes sem posição extrema e a religião tratada como assunto privado.",
+        "profile": {
+          "moral": 50,
+          "religiao": 95,
+          "imigracao": 55
+        }
+      },
+      {
+        "id": "ateismo-tradicionalista",
+        "name": "Ateísmo tradicionalista",
+        "description": "Sem fé religiosa, mas apegado à tradição, à família e à ordem como base da vida em comum, sem fundamento em Deus.",
+        "profile": {
+          "moral": 25,
+          "religiao": 95,
+          "imigracao": 60
+        }
+      },
+      {
+        "id": "conservadorismo-secular",
+        "name": "Conservadorismo secular",
+        "description": "Tradição, ordem e identidade nacional defendidas sem fundamento religioso.",
+        "profile": {
+          "moral": 27,
+          "religiao": 72,
+          "imigracao": 65
+        }
+      },
+      {
+        "id": "tradicionalismo-universalista",
+        "name": "Tradicionalismo universalista",
+        "description": "Fé e costumes tradicionais abertos a todos os povos, com acolhimento a quem chega de fora.",
+        "profile": {
+          "moral": 22,
+          "religiao": 10,
+          "imigracao": 25
+        }
+      },
+      {
+        "id": "progressismo-assimilacionista",
+        "name": "Progressismo assimilacionista",
+        "description": "Costumes progressistas e Estado laico, com a exigência de que quem chega adote os valores do país.",
+        "profile": {
+          "moral": 70,
+          "religiao": 82,
+          "imigracao": 75
+        }
+      },
+      {
+        "id": "progressismo-religioso",
+        "name": "Progressismo religioso",
+        "description": "Fé que inspira justiça social, direitos e acolhimento, e reformas nos costumes.",
+        "profile": {
+          "moral": 74,
+          "religiao": 28,
+          "imigracao": 18
+        }
+      },
+      {
+        "id": "iluminismo",
+        "name": "Iluminismo",
+        "description": "Razão, ciência, tolerância e progresso contra o dogma e o absolutismo, com direitos e liberdades individuais.",
+        "profile": {
+          "moral": 60,
+          "religiao": 73,
+          "imigracao": 45,
+          "poder": 28,
+          "representacao": 63,
+          "economia": 40
+        }
+      },
+      {
+        "id": "objetivismo",
+        "name": "Objetivismo",
+        "description": "A razão e o interesse próprio guiam a vida, e só um capitalismo livre respeita os direitos do indivíduo.",
+        "profile": {
+          "moral": 67,
+          "religiao": 88,
+          "imigracao": 35,
+          "poder": 14,
+          "economia": 8
+        }
+      },
+      {
+        "id": "nietzschianismo",
+        "name": "Nietzschianismo",
+        "description": "Afirmar a vida e criar os próprios valores, superando a moral de rebanho em favor de indivíduos excepcionais.",
+        "profile": {
+          "moral": 41,
+          "religiao": 71,
+          "imigracao": 29,
+          "representacao": 16
+        }
+      },
+      {
+        "id": "marxismo",
+        "name": "Marxismo",
+        "description": "A cultura, os costumes e as instituições refletem relações de poder, e emancipar a sociedade exige transformá-las junto com a economia.",
+        "profile": {
+          "moral": 74,
+          "religiao": 88,
+          "imigracao": 21,
+          "economia": 89
+        }
+      },
+      {
+        "id": "moderado",
+        "name": "Moderado",
+        "description": "Sem inclinação firme entre tradição e mudança nos costumes, nem entre religião e secularismo.",
+        "neutral": true,
+        "profile": {
+          "moral": 50,
+          "religiao": 50,
+          "imigracao": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "tecnologicos",
+    "label": "Tecnologia",
+    "axes": [
+      "tecnologia"
+    ],
+    "values": [
+      {
+        "id": "primitivismo",
+        "name": "Primitivismo",
+        "description": "Rejeita a tecnologia industrial e moderna, defendendo uma vida próxima da natureza e em pequena escala.",
+        "profile": {
+          "tecnologia": 0
+        }
+      },
+      {
+        "id": "ambientalismo",
+        "name": "Ambientalismo",
+        "description": "Aceita a tecnologia desde que limitada pela proteção do meio ambiente.",
+        "profile": {
+          "tecnologia": 18,
+          "moral": 81
+        }
+      },
+      {
+        "id": "agrarianismo",
+        "name": "Agrarianismo",
+        "description": "A vida no campo e a agricultura como base da sociedade, com a terra nas mãos de quem trabalha nela.",
+        "profile": {
+          "tecnologia": 15,
+          "moral": 35
+        }
+      },
+      {
+        "id": "neutralidade-tecnologica",
+        "name": "Neutralidade",
+        "description": "Sem posição forte sobre tecnologia e natureza: avalia cada caso, sem rejeitar nem celebrar a técnica.",
+        "profile": {
+          "tecnologia": 50
+        },
+        "neutral": true
+      },
+      {
+        "id": "industrialismo-nacional",
+        "name": "Industrialismo nacional",
+        "description": "A indústria a serviço da nação: proteger a produção nacional e usar o poder do Estado para industrializar o país.",
+        "profile": {
+          "tecnologia": 68,
+          "comercio": 77
+        }
+      },
+      {
+        "id": "industrialismo-capitalista",
+        "name": "Industrialismo capitalista",
+        "description": "Indústria e progresso técnico movidos pela iniciativa e pelo capital privado, com mercado livre.",
+        "profile": {
+          "tecnologia": 64,
+          "economia": 28
+        }
+      },
+      {
+        "id": "industrialismo-socialista",
+        "name": "Industrialismo socialista",
+        "description": "Industrialização e progresso técnico conduzidos pelo Estado e pela propriedade pública, a serviço da coletividade.",
+        "profile": {
+          "tecnologia": 70,
+          "economia": 88
+        }
+      },
+      {
+        "id": "industrialismo",
+        "name": "Industrialismo",
+        "description": "Indústria e progresso técnico como motor do país, combinando Estado e iniciativa privada conforme o que funcionar.",
+        "profile": {
+          "tecnologia": 70,
+          "economia": 52
+        }
+      },
+      {
+        "id": "modernismo",
+        "name": "Modernismo",
+        "description": "Fé no progresso técnico e científico como motor de uma sociedade mais justa, moderna e racional.",
+        "profile": {
+          "tecnologia": 60,
+          "moral": 67
+        }
+      },
+      {
+        "id": "tecnocapitalismo",
+        "name": "Tecnocapitalismo",
+        "description": "A inovação e as grandes empresas de tecnologia movem o progresso, com mercado livre e pouca regulação.",
+        "profile": {
+          "tecnologia": 71,
+          "economia": 29
+        }
+      },
+      {
+        "id": "aceleracionismo",
+        "name": "Aceleracionismo",
+        "description": "Acelerar o avanço tecnológico e as mudanças que ele traz ao máximo, sem freios, como caminho para transformar a sociedade.",
+        "profile": {
+          "tecnologia": 98
+        }
+      },
+      {
+        "id": "cybercomunismo",
+        "name": "Cybercomunismo",
+        "description": "Tecnologia e automação a serviço de uma economia planejada e comum, com abundância para todos.",
+        "profile": {
+          "tecnologia": 90,
+          "economia": 87
+        }
+      },
+      {
+        "id": "transhumanismo",
+        "name": "Transhumanismo",
+        "description": "Superar os limites do corpo e da mente humana com ciência e tecnologia, como a extensão da vida e a fusão com máquinas.",
+        "profile": {
+          "tecnologia": 91,
+          "moral": 74
+        }
+      }
+    ]
+  }
+]

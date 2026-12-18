@@ -574,9 +574,12 @@ export const hi: Strings = {
   resultsNavParties: 'दल',
   resultsNavIdeologies: 'विचारधाराएँ',
   resultsNavCompass: 'कंपास',
+  resultsNavValues: 'मूल्य',
   resultsNavSpectra: 'स्पेक्ट्रम',
   spectraTitle: 'राजनीतिक स्पेक्ट्रम',
   spectraClosest: (ideology) => `सबसे क़रीबी विचारधारा: ${ideology}`,
+  valuesSectionTitle: 'आपके मूल्य',
+  valuesNeutralTag: 'संतुलित रुख़',
   valueInfoAria: (name) => `${name} का ब्योरा`,
   compassTitle: 'राजनीतिक कंपास',
   compassAuthoritarian: 'सत्ता',
@@ -848,6 +851,7 @@ export const hi: Strings = {
   shareElectionsTitle: 'मेरी प्रोफ़ाइल के सबसे क़रीबी उम्मीदवार | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: मुझसे ${percent}% मेल। टेस्ट दें और अपना जानें: 12axes.vercel.app`,
   sharePartiesCta: 'पार्टियाँ साझा करें',
+  shareCompassCta: 'मूल्य और कंपास साझा करें',
   shareMapCta: 'नक़्शा साझा करें',
   shareMapFilePrefix: '12axes-map',
   shareMapTitle: 'मेरा अनुकूलता नक़्शा | 12axes.vercel.app',
@@ -884,6 +888,7 @@ export const hi: Strings = {
     `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
   shareNearbyPersonalities: 'क़रीबी व्यक्तित्व',
   shareNearbyParties: 'क़रीबी दल',
+  shareValuesCompass: 'मूल्य और कंपास',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'मेरी प्रोफ़ाइल के सबसे क़रीबी व्यक्तित्व | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -897,6 +902,12 @@ export const hi: Strings = {
     `12 Axes राजनीतिक टेस्ट पर मेरी प्रोफ़ाइल के सबसे क़रीबी दल देखें!\n\n` +
     `🏛️ सबसे अनुकूल मौजूदा दल:\n` +
     `${name} - ${percent}% अनुकूलता\n\n` +
+    `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
+  shareCompassFilePrefix: '12axes-compass',
+  shareCompassTitle: 'मेरे मूल्य और राजनीतिक कंपास | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `12 Axes राजनीतिक टेस्ट पर मेरे मूल्य और राजनीतिक कंपास देखें!\n\n` +
+    `💡 मेरी विचारधारा:\n${ideology}\n\n` +
     `👉 टेस्ट दें और अपना जानें:\nhttps://12axes.vercel.app/hi`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `12 Axes राजनीतिक टेस्ट पर मेरी वैचारिक प्रोफ़ाइल!\n\n` +

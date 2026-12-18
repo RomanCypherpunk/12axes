@@ -5,13 +5,14 @@ import { PoleIcon } from '../AxisIcon';
 import { SHARE_BUTTON_ICONS, type FilledShareIcon } from './shareButtonIcons';
 
 /** Os cartões de compartilhamento que uma seção da página pode gerar. */
-export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'archetype' | 'government' | 'areas' | 'timeline' | 'living' | 'map' | 'spectra';
+export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'compass' | 'archetype' | 'government' | 'areas' | 'timeline' | 'living' | 'map' | 'spectra';
 
 const LABELS: Record<ShareKind, () => string> = {
   countries: () => t.shareCountriesCta,
   personalities: () => t.sharePersonalitiesCta,
   parties: () => t.sharePartiesCta,
   elections: () => t.shareElectionsCta,
+  compass: () => t.shareCompassCta,
   archetype: () => ARCHETYPE_LABELS[LANG].share,
   government: () => t.shareGovernmentCta,
   areas: () => t.shareAreasCta,
@@ -38,6 +39,12 @@ function ShareIcon({ kind }: { kind: ShareKind }) {
   }
   return (
     <svg className="e-arr" viewBox="0 0 24 24" aria-hidden="true">
+      {kind === 'compass' && (
+        <>
+          <circle cx="12" cy="12" r="9" />
+          <path d="m15.5 8.5-2 5-5 2 2-5z" />
+        </>
+      )}
       {kind === 'areas' && (
         <>
           <circle cx="12" cy="12" r="9" />

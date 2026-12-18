@@ -598,9 +598,12 @@ export const ru: Strings = {
   resultsNavParties: 'Партии',
   resultsNavIdeologies: 'Идеологии',
   resultsNavCompass: 'Компас',
+  resultsNavValues: 'Ценности',
   resultsNavSpectra: 'Спектры',
   spectraTitle: 'Политические спектры',
   spectraClosest: (ideology) => `Ближайшая идеология: ${ideology}`,
+  valuesSectionTitle: 'Ваши ценности',
+  valuesNeutralTag: 'Сбалансированная позиция',
   valueInfoAria: (name) => `Подробнее о ценности «${name}»`,
   compassTitle: 'Политический компас',
   compassAuthoritarian: 'Власть',
@@ -872,6 +875,7 @@ export const ru: Strings = {
   shareElectionsTitle: 'Кандидат, ближайший к моему профилю | 12axes.vercel.app',
   shareElectionsMessage: (candidate, party, percent) => `${candidate}${party ? `, ${party}` : ''}: ${percent}% совпадения со мной. Пройдите тест и узнайте своего: 12axes.vercel.app`,
   sharePartiesCta: 'Поделиться партиями',
+  shareCompassCta: 'Поделиться ценностями и компасом',
   shareMapCta: 'Поделиться картой',
   shareMapFilePrefix: '12axes-karta',
   shareMapTitle: 'Моя карта совместимости | 12axes.vercel.app',
@@ -908,6 +912,7 @@ export const ru: Strings = {
     `👉 Пройдите тест и узнайте свои:\nhttps://12axes.vercel.app/ru`,
   shareNearbyPersonalities: 'БЛИЖАЙШИЕ ЛИЧНОСТИ',
   shareNearbyParties: 'БЛИЖАЙШИЕ ПАРТИИ',
+  shareValuesCompass: 'ЦЕННОСТИ И КОМПАС',
   sharePersonalitiesFilePrefix: '12axes-personalities',
   sharePersonalitiesTitle: 'Личности, ближайшие к моему профилю | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>
@@ -921,6 +926,12 @@ export const ru: Strings = {
     `Посмотрите партии, ближайшие к моему политическому профилю, в политическом тесте 12 Axes!\n\n` +
     `🏛️ Наиболее совместимая современная партия:\n` +
     `${name} — совместимость ${percent}%\n\n` +
+    `👉 Пройдите тест и узнайте свою:\nhttps://12axes.vercel.app/ru`,
+  shareCompassFilePrefix: '12axes-compass',
+  shareCompassTitle: 'Мои ценности и мой политический компас | 12axes.vercel.app',
+  shareCompassMessage: (ideology) =>
+    `Посмотрите мои ценности и мой политический компас в политическом тесте 12 Axes!\n\n` +
+    `💡 Моя идеология:\n${ideology}\n\n` +
     `👉 Пройдите тест и узнайте свою:\nhttps://12axes.vercel.app/ru`,
   shareMessage: (ideology, ideologyPct, country, countryPct, personality, personalityPct) =>
     `Я узнал(а) свой идеологический профиль в политическом тесте 12 Axes!\n\n` +
