@@ -29,6 +29,8 @@ import { ArchetypeSection } from '../results/ArchetypeSection';
 import { PoliticalValuesSection } from '../results/PoliticalValuesSection';
 import { ResultsHero } from '../results/ResultsHero';
 import { findArchetypes } from '../../utils/archetype';
+import { findIdealCountry } from '../../utils/idealCountry';
+import { IdealCountrySection } from '../results/IdealCountrySection';
 import { SpectraSection } from '../results/SpectraSection';
 import { computeCompass } from '../../utils/politicalCompass';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
@@ -81,6 +83,7 @@ interface ResultsScreenProps {
 const SHARE_EVENTS: Record<ShareKind, string> = {
   compass: 'button_click_share_compass',
   archetype: 'button_click_share_archetype',
+  idealCountry: 'button_click_share_idealCountry',
   personalities: 'button_click_share_personalities',
   countries: 'button_click_share_countries',
   map: 'button_click_share_map',
@@ -131,6 +134,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   const compass = computeCompass(axisResults);
   const politicalValues = result.politicalValues ?? [];
   const archetypes = findArchetypes(axisResults);
+  // Só em português por enquanto: os textos dos países ideais ainda não foram traduzidos.
+  const idealCountry = findIdealCountry(axisResults);
   const [printingPdf, setPrintingPdf] = useState(false);
   // Eleição mostrada na seção "Eleições" (o seletor de país ao lado do compartilhar escolhe qual).
   const [electionIndex, setElectionIndex] = useState(0);
@@ -156,6 +161,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       else if (kind === 'elections') await (await import('../../utils/electionsShareCard')).exportElectionsShare(result, shownElection, sharedReligion);
       else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(result, axes, sharedReligion);
       else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(result, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
+      else if (kind === 'idealCountry') await (await import('../../utils/idealCountryShareCard')).exportIdealCountryShare(result, sharedReligion);
       else if (kind === 'spectra') await (await import('../../utils/spectraShareCard')).exportSpectraShare(result, sharedReligion);
       else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(result, mapRegion.current, sharedReligion);
       else if (shownReport) {
@@ -417,6 +423,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             footer={shareButton('map')}
           />
 
+          {idealCountry && <IdealCountrySection country={idealCountry} footer={shareButton('idealCountry')} tint={resolveIdeologyColor(top.category, top.ideologyId).base} />}
+
           <BooksSection books={result.bookRecommendations} />
 
           {showParties && (
@@ -511,7 +519,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         </div>
 
         <aside className="e-side" aria-label={t.resultsSummaryAria}>
-          <ResultsNav hasElections={(result.elections?.length ?? 0) > 0} premium={hasPremium} premiumTarget={SALES_OPEN ? 'relatorio-completo' : null} hasBooks={(result.bookRecommendations?.length ?? 0) > 0} hasCompass={compass !== null} hasParties={showParties} hasValues={politicalValues.length > 0} hasArchetype={archetypes !== null} />
+          <ResultsNav hasElections={(result.elections?.length ?? 0) > 0} premium={hasPremium} premiumTarget={SALES_OPEN ? 'relatorio-completo' : null} hasBooks={(result.bookRecommendations?.length ?? 0) > 0} hasCompass={compass !== null} hasParties={showParties} hasValues={politicalValues.length > 0} hasArchetype={archetypes !== null} hasIdealCountry={idealCountry !== null} />
         </aside>
       </div>
       {printingPdf && pdfMap !== undefined && pdfButtonAction(SALES_OPEN, hasPremium) === 'print' &&

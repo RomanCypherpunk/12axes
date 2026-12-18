@@ -977,7 +977,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
 
 type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
-  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'panel' | 'flagunder' | 'logofit' | 'tint' | 'qr';
+  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'phototop' | 'panel' | 'flagunder' | 'artunder' | 'logofit' | 'tint' | 'qr';
 
 interface ShareImageSlot {
   kind: ShareImageKind;
@@ -1047,6 +1047,16 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
     } else if (slot.kind === 'flagunder') {
       const picture = images[index];
       if (picture) drawFlagCover(ctx, picture, slot.rect);
+    } else if (slot.kind === 'artunder') {
+      // Arte de ponta a ponta numa caixa de cantos redondos, embaixo do DOM: o título e o degradê sobre ela são do cartão.
+      const picture = images[index];
+      if (picture) {
+        ctx.save();
+        roundedRectPath(ctx, slot.rect, slot.rect.width >= SHARE_WIDTH ? 0 : 36);
+        ctx.clip();
+        drawCover(ctx, picture, slot.rect, 0.5);
+        ctx.restore();
+      }
     } else if (slot.kind === 'tint') {
       // Fica embaixo do DOM: o texto do cartão é desenhado por cima do degradê.
       drawTintCard(ctx, slot.rect, slot.tint ?? base);
@@ -1066,7 +1076,7 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       return;
     }
     const image = images[index];
-    if (!image || slot.kind === 'portrait' || slot.kind === 'phototop' || slot.kind === 'panel' || slot.kind === 'flagunder' || slot.kind === 'tint') {
+    if (!image || slot.kind === 'portrait' || slot.kind === 'phototop' || slot.kind === 'panel' || slot.kind === 'flagunder' || slot.kind === 'artunder' || slot.kind === 'tint') {
       return;
     }
     ctx.save();

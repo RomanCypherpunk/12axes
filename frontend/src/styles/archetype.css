@@ -8,6 +8,25 @@
 .e-arch-art h3{position:absolute;left:28px;right:16px;bottom:22px;z-index:1;margin:0;color:#fff;font-family:var(--font-display,'Sora',sans-serif);font-size:clamp(26px,4.4cqw,42px);letter-spacing:-.04em;line-height:1.08;text-wrap:balance}
 .e-arch-body{display:flex;flex-direction:column;justify-content:center;padding:32px 36px 28px 16px;min-width:0}
 .e-arch-desc{margin:0 0 22px;font-size:16px;line-height:1.6;color:rgba(255,255,255,.92)}
+/* País ideal: no computador o nome fica na coluna do texto, que começa no topo; no celular o nome vai sobre a arte e o texto atrás do "+". */
+.e-ideal-body-title{display:none}
+.e-ideal-card .e-arch-desc{margin:0}
+/* O botão de compartilhar: dentro do cartão no computador (largura toda) e embaixo dele no celular, na cor do cartão. */
+.e-ideal-share-in{display:none}
+.e-ideal-share-out{--cat:var(--arch)}
+@container (min-width:721px){
+  .e-ideal-card .e-arch-body{justify-content:center;padding:clamp(28px,4cqw,44px) clamp(28px,4cqw,44px) clamp(24px,3.4cqw,36px) 20px}
+  .e-ideal-share-in{display:block;margin-top:clamp(18px,2.4cqw,26px);--cat:color-mix(in srgb,var(--arch) 78%,#fff)}
+  .e-ideal-share-in .e-sec-share-foot{margin:0;align-items:stretch}
+  .e-ideal-share-in .e-btn.e-btn-share{width:100%;justify-content:center}
+  .e-ideal-share-out{display:none}
+  .e-ideal-card .e-arch-art::after,.e-ideal-art-title{display:none}
+  .e-ideal-card .e-ideal-body-title{display:block;margin:0 0 clamp(12px,1.8cqw,20px);padding-bottom:clamp(12px,1.8cqw,20px);border-bottom:1px solid rgba(255,255,255,.22);color:#fff;font-family:var(--font-display,'Sora',sans-serif);font-size:clamp(22px,3.2cqw,34px);letter-spacing:-.04em;line-height:1.1;text-wrap:balance}
+}
+@container (max-width:720px){
+  .e-ideal-card .e-arch-art h3{left:26px;right:26px;bottom:14px}
+  .e-ideal-card .e-arch-body{padding:22px 26px 30px}
+}
 .e-arch-eyebrow{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8)}
 .e-arch-body h4{margin:0 0 8px;font-size:13px;font-weight:600;color:#fff}
 .e-arch-body ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 14px;padding:0}

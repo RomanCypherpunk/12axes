@@ -1,11 +1,12 @@
 import type { KeyboardEvent, MouseEvent, ReactNode } from 'react';
 import { ARCHETYPE_LABELS } from '../../data/archetypes';
+import { IDEAL_COUNTRY_LABELS } from '../../data/idealCountryTexts';
 import { LANG, t } from '../../i18n';
 import { PoleIcon } from '../AxisIcon';
 import { SHARE_BUTTON_ICONS, type FilledShareIcon } from './shareButtonIcons';
 
 /** Os cartões de compartilhamento que uma seção da página pode gerar. */
-export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'compass' | 'archetype' | 'government' | 'areas' | 'timeline' | 'living' | 'map' | 'spectra';
+export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'compass' | 'archetype' | 'idealCountry' | 'government' | 'areas' | 'timeline' | 'living' | 'map' | 'spectra';
 
 const LABELS: Record<ShareKind, () => string> = {
   countries: () => t.shareCountriesCta,
@@ -14,6 +15,7 @@ const LABELS: Record<ShareKind, () => string> = {
   elections: () => t.shareElectionsCta,
   compass: () => t.shareCompassCta,
   archetype: () => ARCHETYPE_LABELS[LANG].share,
+  idealCountry: () => IDEAL_COUNTRY_LABELS[LANG].share,
   government: () => t.shareGovernmentCta,
   areas: () => t.shareAreasCta,
   timeline: () => t.shareTimelineCta,
@@ -28,7 +30,7 @@ function ShareIcon({ kind }: { kind: ShareKind }) {
     return <PoleIcon axisId="comercio" side="left" className="e-arr" />;
   }
   // O candidato das eleições usa a mesma urna dos partidos.
-  const filled = (SHARE_BUTTON_ICONS as Partial<Record<ShareKind, FilledShareIcon>>)[kind === 'elections' ? 'parties' : kind];
+  const filled = (SHARE_BUTTON_ICONS as Partial<Record<ShareKind, FilledShareIcon>>)[kind === 'elections' ? 'parties' : kind === 'idealCountry' ? 'map' : kind];
   if (filled) {
     return (
       // `.e-arr` desenha só o contorno: o preenchimento vem por cima, no estilo.

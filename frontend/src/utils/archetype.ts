@@ -3,7 +3,7 @@ import type { AxisResult } from '../types/quiz';
 import { compatibility } from '../wiki/engine/score';
 
 /** Ordem dos eixos nos centros de data/archetypes.ts. */
-const AXES = ['estrutura', 'representacao', 'poder', 'imigracao', 'diplomacia', 'intervencao', 'economia', 'controle', 'comercio', 'religiao', 'moral', 'tecnologia'];
+export const AXES = ['estrutura', 'representacao', 'poder', 'imigracao', 'diplomacia', 'intervencao', 'economia', 'controle', 'comercio', 'religiao', 'moral', 'tecnologia'];
 
 /** O arquétipo do centro político: decidido por distância, porque a compatibilidade favorece quem tem posições marcadas. */
 const CENTRIST = 'conciliador';
