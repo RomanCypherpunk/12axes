@@ -5308,5 +5308,58 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "partido-socialista-chile",
+    "name": "Partido Socialista de Chile (PS)",
+    "category": "Partido",
+    "description": "Partido de Salvador Allende, fundado em 1933, marxista e depois social-democrata. Integrou a Unidade Popular (1970–73), foi central na Concertación e elegeu Ricardo Lagos e Michelle Bachelet, defendendo direitos sociais e um Estado forte.",
+    "logoPath": "/parties/logos/partido-socialista-chile.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Socialist_Party_of_Chile.svg",
+    "logoNote": "Símbolo de Partido Socialista de Chile (PS) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "chile",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "pdc-chile",
+    "name": "Partido Democrata Cristão (PDC)",
+    "category": "Partido",
+    "description": "Partido de centro fundado em 1957, de inspiração cristã e social. Governou com Eduardo Frei Montalva (1964–70) e liderou a Concertación com Aylwin e Frei Ruiz-Tagle, defendendo reformas graduais, justiça social, economia social de mercado e democracia.",
+    "logoPath": "/parties/logos/pdc-chile.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_Christian_Democrat_Party_of_Chile.svg",
+    "logoNote": "Símbolo de Partido Democrata Cristão (PDC) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "chile",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "renovacion-nacional",
+    "name": "Renovação Nacional (RN)",
+    "category": "Partido",
+    "description": "Partido de centro-direita criado em 1987, herdeiro da direita que apoiou o regime de Pinochet e depois aceitou a democracia. Elegeu Sebastián Piñera (2010–14, 2018–22) e defende livre mercado, ordem pública, valores tradicionais e democracia liberal.",
+    "logoPath": "/parties/logos/renovacion-nacional.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Renovaci%C3%B3n_Nacional_logo_2023.png",
+    "logoNote": "Símbolo de Renovação Nacional (RN) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "chile",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
   }
 ]

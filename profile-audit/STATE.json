@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-18T11:52:28Z",
+  "lastUpdated": "2026-12-18T12:09:28Z",
   "personality": {
     "totalProfiles": 921,
     "pending": [],
@@ -1625,7 +1625,7 @@
   },
   "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 293,
+    "totalProfiles": 296,
     "pending": [],
     "done": [
       "nsdap",
@@ -1920,7 +1920,10 @@
       "tisza",
       "mi-hazank",
       "mszp",
-      "jobbik-era-radical"
+      "jobbik-era-radical",
+      "partido-socialista-chile",
+      "pdc-chile",
+      "renovacion-nacional"
     ]
   }
 }
