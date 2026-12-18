@@ -4177,5 +4177,16 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "socialismo-bukharinista",
+    "name": "Bukharinismo",
+    "category": "Esquerda",
+    "description": "Vertente bolchevique que defende a NEP: socialismo gradual, com mercado e aliança com os camponeses, indústria sustentada pela agricultura e rejeição da coletivização forçada e da planificação rígida do stalinismo.",
+    "phrase": "Quero construir o socialismo aos poucos, com mercado, cooperativas e aliança com os camponeses, sem coletivização forçada nem terror.",
+    "countryId": "uniao-sovietica-urss",
+    "personalityId": "nikolai-bukharin",
+    "religions": [],
+    "regions": []
   }
 ]

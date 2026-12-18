@@ -15604,5 +15604,56 @@
       "moral": 17.7,
       "tecnologia": 63.5
     }
+  },
+  {
+    "personalityId": "aleksandr-bogdanov",
+    "vector": {
+      "estrutura": 35.8,
+      "representacao": 77.4,
+      "poder": 33.6,
+      "imigracao": 23.6,
+      "diplomacia": 33.5,
+      "intervencao": 69.1,
+      "economia": 84.0,
+      "controle": 80.4,
+      "comercio": 69.5,
+      "religiao": 89.8,
+      "moral": 71.1,
+      "tecnologia": 77.0
+    }
+  },
+  {
+    "personalityId": "anatoli-lunacharsky",
+    "vector": {
+      "estrutura": 27.0,
+      "representacao": 48.5,
+      "poder": 56.2,
+      "imigracao": 24.7,
+      "diplomacia": 39.1,
+      "intervencao": 65.0,
+      "economia": 88.2,
+      "controle": 83.8,
+      "comercio": 65.0,
+      "religiao": 75.0,
+      "moral": 65.5,
+      "tecnologia": 70.2
+    }
+  },
+  {
+    "personalityId": "nikolai-bukharin",
+    "vector": {
+      "estrutura": 28.0,
+      "representacao": 40.9,
+      "poder": 66.9,
+      "imigracao": 28.1,
+      "diplomacia": 52.8,
+      "intervencao": 41.0,
+      "economia": 80.4,
+      "controle": 73.6,
+      "comercio": 66.1,
+      "religiao": 93.9,
+      "moral": 60.2,
+      "tecnologia": 77.7
+    }
   }
 ]

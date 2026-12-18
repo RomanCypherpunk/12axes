@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-18T11:30:26Z",
+  "lastUpdated": "2026-12-18T11:52:28Z",
   "personality": {
-    "totalProfiles": 918,
+    "totalProfiles": 921,
     "pending": [],
     "done": [
       "lenin",
@@ -922,14 +922,17 @@
       "gilles-deleuze",
       "eduardo-bolsonaro",
       "ricardo-almeida",
-      "yan-xishan"
+      "yan-xishan",
+      "aleksandr-bogdanov",
+      "anatoli-lunacharsky",
+      "nikolai-bukharin"
     ],
     "lastUpdated": "2026-12-17T15:44:20Z",
-    "audited": 509,
+    "audited": 512,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 325,
+    "totalProfiles": 326,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1220,7 +1223,8 @@
       "social-democracia-securitaria",
       "socialismo-marcial",
       "social-democracia-federalista",
-      "nacionalismo-federalista"
+      "nacionalismo-federalista",
+      "socialismo-bukharinista"
     ]
   },
   "country": {
