@@ -2014,5 +2014,40 @@
     "description": "Regional verwurzelter Nationalismus, der dezentrale Macht will und eine Sezession nicht ausschließt: eigener Kulturstolz und Identität, politische Selbstverwaltung und Entwicklungswirtschaft mit Industrie, Kredit und Schutz für die eigene Nation.",
     "phrase": "Ich will, dass mein Land sich selbst regiert, Kultur und Industrie schützt und notfalls eigene Wege gehen darf.",
     "category": "Mitte"
+  },
+  {
+    "id": "bolsonarismo",
+    "name": "Bolsonarismus",
+    "description": "Bewegung um Jair Bolsonaro, die Sozialkonservatismus, christliche Werte, Waffenrechte, harte Kriminalitätsbekämpfung, Antilinkspolitik und Wirtschaftsliberalismus verbindet, mit Rhetorik gegen das politische Establishment und die Presse.",
+    "phrase": "Ich will Gott, Vaterland und Familie, Waffen für Bürger, hartes Durchgreifen gegen Kriminalität, niedrigere Steuern und einen schlankeren Staat und die Linke fern der Macht.",
+    "category": "Rechte"
+  },
+  {
+    "id": "missionarismo",
+    "name": "Missionarismus",
+    "description": "Liberale Reformströmung der Bewegung MBL und der Partei Missão: für freie Märkte, Privatisierung, den Abbau von Privilegien der Beamten und der Justiz, den Kampf gegen Korruption und eine Erneuerung der Politik durch eine neue, online geprägte Generation.",
+    "phrase": "Ich will einen schlankeren Staat ohne Privilegien, mit Privatisierung, freien Märkten, Kampf gegen Korruption und einer neuen Generation, die die Politik online erneuert.",
+    "category": "Rechte"
+  },
+  {
+    "id": "trumpismo",
+    "name": "Trumpismus",
+    "description": "Bewegung um Donald Trump, die „America First“-Nationalismus, Zölle und Protektionismus, geschlossene Grenzen und Abschiebungen sowie Misstrauen gegenüber globalen Institutionen und dem Establishment mit einer christlichen, sozialkonservativen Basis verbindet.",
+    "phrase": "Ich will Amerika zuerst, mit geschlossener Grenze und Abschiebungen, Zöllen zum Schutz der Arbeiter, christlichen Werten und einem gestürzten Establishment.",
+    "category": "Rechte"
+  },
+  {
+    "id": "macronismo",
+    "name": "Macronismus",
+    "description": "Reformistische Mitte von Emmanuel Macron und Renaissance, die Wirtschaftsliberalismus sowie Arbeitsmarkt- und Rentenreformen mit europäischer Integration, grünem Wandel und einem Pragmatismus jenseits von Links und Rechts verbindet.",
+    "phrase": "Ich will eine reformorientierte Mitte, die die Wirtschaft modernisiert, das Arbeitsrecht lockert und Europa eint, ohne an Links oder Rechts gebunden zu sein.",
+    "category": "Mitte"
+  },
+  {
+    "id": "jeffersonismo",
+    "name": "Jeffersonianismus",
+    "description": "Lehre von Thomas Jefferson, die eine Republik der Kleinbauern, eine begrenzte Bundesregierung, Rechte der Bundesstaaten, individuelle Freiheiten, die Trennung von Kirche und Staat sowie Misstrauen gegenüber Banken und konzentrierter Macht verteidigt.",
+    "phrase": "Ich will eine Republik freier Kleinbauern mit begrenzter Zentralregierung, starken Bundesstaaten, Gewissensfreiheit und Misstrauen gegenüber Banken und Privilegien.",
+    "category": "Libertär"
   }
 ]

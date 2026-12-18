@@ -2014,5 +2014,40 @@
     "description": "Nationalisme à base régionale qui veut un pouvoir décentralisé et n’exclut pas la sécession : fierté et identité culturelle propres, autonomie politique et développementisme économique, avec industrie, crédit et protection au service de la nation.",
     "phrase": "Je veux que ma terre se gouverne elle-même, protège sa culture et son industrie et puisse suivre sa propre voie s’il le faut.",
     "category": "Centre"
+  },
+  {
+    "id": "bolsonarismo",
+    "name": "Bolsonarisme",
+    "description": "Mouvement lié à Jair Bolsonaro, qui allie conservatisme social, valeurs chrétiennes, droit aux armes, fermeté contre la criminalité, antigauchisme et libéralisme économique, avec une rhétorique contre l’establishment politique et la presse.",
+    "phrase": "Je veux Dieu, la patrie et la famille, des armes pour les citoyens, une police ferme contre le crime, moins d’impôts et un État plus petit, et la gauche tenue à l’écart du pouvoir.",
+    "category": "Droite"
+  },
+  {
+    "id": "missionarismo",
+    "name": "Missionarisme",
+    "description": "Courant libéral réformiste du mouvement MBL et du parti Missão, qui défend le libre marché, les privatisations, la réduction des privilèges des fonctionnaires et de la justice, la lutte contre la corruption et le renouvellement de la politique par une nouvelle génération connectée.",
+    "phrase": "Je veux un État plus petit et sans privilèges, avec des privatisations, un libre marché, la lutte contre la corruption et une nouvelle génération qui renouvelle la politique en ligne.",
+    "category": "Droite"
+  },
+  {
+    "id": "trumpismo",
+    "name": "Trumpisme",
+    "description": "Mouvement lié à Donald Trump, qui combine nationalisme « America First », droits de douane et protectionnisme, frontière fermée et expulsions, méfiance envers les institutions mondiales et l’establishment, sur une base chrétienne et socialement conservatrice.",
+    "phrase": "Je veux l’Amérique d’abord, avec une frontière fermée et des expulsions, des droits de douane qui protègent le travailleur, des valeurs chrétiennes et l’establishment renversé.",
+    "category": "Droite"
+  },
+  {
+    "id": "macronismo",
+    "name": "Macronisme",
+    "description": "Centrisme réformiste d’Emmanuel Macron et de Renaissance, qui allie libéralisme économique et réformes du travail et des retraites à l’intégration européenne, à la transition écologique et à un pragmatisme au-dessus du clivage gauche-droite.",
+    "phrase": "Je veux un centre réformateur qui modernise l’économie, assouplit le droit du travail et unit l’Europe, sans être attaché à la gauche ni à la droite.",
+    "category": "Centre"
+  },
+  {
+    "id": "jeffersonismo",
+    "name": "Jeffersonisme",
+    "description": "Doctrine de Thomas Jefferson, qui défend une république de petits agriculteurs, un gouvernement fédéral limité, les droits des États, les libertés individuelles, la séparation de l’Église et de l’État et la méfiance envers les banques et le pouvoir concentré.",
+    "phrase": "Je veux une république de petits agriculteurs libres, avec un gouvernement central limité, des États forts, la liberté de conscience et de la méfiance envers les banques et les privilèges.",
+    "category": "Libertarien"
   }
 ]

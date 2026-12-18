@@ -4101,5 +4101,81 @@
     "personalityId": "leonel-brizola",
     "religions": [],
     "regions": []
+  },
+  {
+    "id": "bolsonarismo",
+    "name": "Bolsonarismo",
+    "category": "Direita",
+    "description": "Movimento ligado a Jair Bolsonaro que une conservadorismo nos costumes, valores cristãos, defesa do porte de armas e de segurança pública linha-dura, antipetismo e liberalismo econômico, com discurso contra o establishment político e a imprensa.",
+    "phrase": "Quero Deus, pátria e família, armas para o cidadão, polícia dura contra o crime, menos impostos e menos Estado, e a esquerda longe do poder.",
+    "vector": null,
+    "countryId": "brasil",
+    "personalityId": "jair-bolsonaro",
+    "religions": [
+      "catholic",
+      "protestant"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "missionarismo",
+    "name": "Missionarismo",
+    "category": "Direita",
+    "description": "Corrente liberal e reformista do MBL e do Partido Missão, que defende livre mercado, privatizações, corte de privilégios do funcionalismo e do Judiciário, combate à corrupção e renovação política por uma nova geração ativa nas redes.",
+    "phrase": "Quero um Estado menor e sem privilégios, com privatizações, livre mercado, combate à corrupção e uma nova geração renovando a política pelas redes.",
+    "vector": null,
+    "countryId": "brasil",
+    "personalityId": "renan-santos",
+    "religions": [],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "trumpismo",
+    "name": "Trumpismo",
+    "category": "Direita",
+    "description": "Movimento ligado a Donald Trump que combina nacionalismo America First, tarifas e protecionismo, fronteira fechada e deportações, desconfiança de instituições globais e do establishment, com base cristã e conservadora nos costumes.",
+    "phrase": "Quero a América primeiro, com fronteira fechada e deportações, tarifas protegendo o trabalhador, valores cristãos e o establishment derrubado.",
+    "vector": null,
+    "countryId": "estados-unidos",
+    "personalityId": "donald-trump",
+    "religions": [
+      "catholic",
+      "protestant"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "macronismo",
+    "name": "Macronismo",
+    "category": "Centro",
+    "description": "Centrismo reformista de Emmanuel Macron e do Renaissance, que une liberalismo econômico e reformas trabalhistas e previdenciárias a integração europeia, transição ecológica e pragmatismo acima da divisão entre esquerda e direita.",
+    "phrase": "Quero um centro reformista que modernize a economia, flexibilize o trabalho e una a Europa, sem ficar preso à esquerda ou à direita.",
+    "vector": null,
+    "countryId": "franca",
+    "personalityId": "macron",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "jeffersonismo",
+    "name": "Jeffersonismo",
+    "category": "Libertário",
+    "description": "Doutrina de Thomas Jefferson que defende uma república de pequenos agricultores, governo federal limitado, poder dos estados, liberdades individuais, separação entre Igreja e Estado e desconfiança de bancos e do poder concentrado.",
+    "phrase": "Quero uma república de pequenos agricultores livres, com governo central limitado, estados fortes, liberdade de consciência e desconfiança de bancos e privilégios.",
+    "vector": null,
+    "countryId": "eua-independencia",
+    "personalityId": "thomas-jefferson",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   }
 ]

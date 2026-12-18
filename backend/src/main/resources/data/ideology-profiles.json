@@ -4894,5 +4894,90 @@
       "moral": 44.8,
       "tecnologia": 59.3
     }
+  },
+  {
+    "ideologyId": "bolsonarismo",
+    "vector": {
+      "estrutura": 41.6,
+      "representacao": 63.4,
+      "poder": 46.2,
+      "imigracao": 69.9,
+      "diplomacia": 64.0,
+      "intervencao": 35.0,
+      "economia": 24.8,
+      "controle": 24.8,
+      "comercio": 40.6,
+      "religiao": 12.0,
+      "moral": 8.6,
+      "tecnologia": 60.5
+    }
+  },
+  {
+    "ideologyId": "missionarismo",
+    "vector": {
+      "estrutura": 27.9,
+      "representacao": 71.8,
+      "poder": 51.0,
+      "imigracao": 48.8,
+      "diplomacia": 58.6,
+      "intervencao": 29.7,
+      "economia": 31.6,
+      "controle": 34.0,
+      "comercio": 37.6,
+      "religiao": 69.1,
+      "moral": 42.1,
+      "tecnologia": 79.3
+    }
+  },
+  {
+    "ideologyId": "trumpismo",
+    "vector": {
+      "estrutura": 43.9,
+      "representacao": 57.4,
+      "poder": 57.6,
+      "imigracao": 83.9,
+      "diplomacia": 74.6,
+      "intervencao": 35.0,
+      "economia": 30.3,
+      "controle": 38.4,
+      "comercio": 82.2,
+      "religiao": 14.2,
+      "moral": 12.5,
+      "tecnologia": 64.7
+    }
+  },
+  {
+    "ideologyId": "macronismo",
+    "vector": {
+      "estrutura": 23.1,
+      "representacao": 71.8,
+      "poder": 62.8,
+      "imigracao": 51.6,
+      "diplomacia": 57.1,
+      "intervencao": 30.2,
+      "economia": 42.5,
+      "controle": 44.2,
+      "comercio": 46.6,
+      "religiao": 73.8,
+      "moral": 66.0,
+      "tecnologia": 60.8
+    }
+  },
+  {
+    "ideologyId": "jeffersonismo",
+    "vector": {
+      "estrutura": 93.8,
+      "representacao": 71.2,
+      "poder": 16.2,
+      "imigracao": 70.0,
+      "diplomacia": 28.7,
+      "intervencao": 73.8,
+      "economia": 31.2,
+      "controle": 20.0,
+      "comercio": 25.0,
+      "religiao": 78.0,
+      "moral": 41.3,
+      "tecnologia": 36.2
+    }
   }
 ]

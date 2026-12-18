@@ -2020,5 +2020,40 @@
     "category": "Center",
     "description": "A regionally rooted nationalism that wants decentralised power and does not rule out secession: cultural pride and identity, political self-government and developmental economics, with industry, credit and protection serving its own nation.",
     "phrase": "I want my land ruling itself, with its own culture and industry protected, and the right to go its own way if it must."
+  },
+  {
+    "id": "bolsonarismo",
+    "name": "Bolsonarism",
+    "category": "Right",
+    "description": "Movement tied to Jair Bolsonaro that joins social conservatism, Christian values, gun rights, tough-on-crime policing, anti-left politics and economic liberalism, with rhetoric against the political establishment and the press.",
+    "phrase": "I want God, country and family, guns for citizens, tough policing against crime, lower taxes and a smaller state, and the left kept out of power."
+  },
+  {
+    "id": "missionarismo",
+    "name": "Missionarism",
+    "category": "Right",
+    "description": "Liberal reformist current of the MBL movement and the Missão party, which defends free markets, privatisation, cutting the privileges of civil servants and the judiciary, fighting corruption and renewing politics through a new, online-driven generation.",
+    "phrase": "I want a smaller state without privileges, with privatisation, free markets, a fight against corruption and a new generation renewing politics online."
+  },
+  {
+    "id": "trumpismo",
+    "name": "Trumpism",
+    "category": "Right",
+    "description": "Movement tied to Donald Trump that combines America First nationalism, tariffs and protectionism, a closed border and deportations, distrust of global institutions and the establishment, with a Christian, socially conservative base.",
+    "phrase": "I want America first, with a closed border and deportations, tariffs protecting the worker, Christian values and the establishment torn down."
+  },
+  {
+    "id": "macronismo",
+    "name": "Macronism",
+    "category": "Center",
+    "description": "Reformist centrism of Emmanuel Macron and Renaissance, which joins economic liberalism and labour and pension reforms to European integration, the green transition and a pragmatism that rises above the left-right divide.",
+    "phrase": "I want a reformist centre that modernises the economy, loosens labour rules and unites Europe, without being tied to left or right."
+  },
+  {
+    "id": "jeffersonismo",
+    "name": "Jeffersonianism",
+    "category": "Libertarian",
+    "description": "Doctrine of Thomas Jefferson that defends a republic of small farmers, limited federal government, states' rights, individual liberties, separation of church and state and distrust of banks and concentrated power.",
+    "phrase": "I want a republic of free small farmers, with limited central government, strong states, freedom of conscience and distrust of banks and privilege."
   }
 ]
