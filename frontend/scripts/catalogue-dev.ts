@@ -36,19 +36,20 @@ export function catalogueDevPlugin({ only }: { only?: string[] } = {}): Plugin {
         const catalogue = /^\/(?:en\/|es\/|de\/|it\/|ru\/|fr\/|zh\/|hi\/)?(?:ideologies|personalities|countries|parties|books|values|livros|report|terms|privacy|refund)(?:\/[a-z0-9-]+)?(?:\.html)?$/.test(path);
         const stylesheet = /^\/(?:ideologies|personalities|countries|parties|profile|books|policy|wiki-shell)\.css$/.test(path);
         const treeData = /^\/tree-data\/(?:pt|en|es|de|it|ru|fr|zh|hi)-(?:ideologies|personalities|countries|parties)\.json$/.test(path);
-        if (!catalogue && !stylesheet && !treeData) return next();
+        const searchIndex = /^\/search-index\/(?:pt|en|es|de|it|ru|fr|zh|hi)\.json$/.test(path);
+        if (!catalogue && !stylesheet && !treeData && !searchIndex) return next();
 
         try {
-          const locale = /^\/(en|es|de|it|ru|fr|zh|hi)(?:\/|$)/.exec(path)?.[1] ?? 'pt';
+          const locale = /^\/search-index\/(\w+)\.json$/.exec(path)?.[1] ?? /^\/(en|es|de|it|ru|fr|zh|hi)(?:\/|$)/.exec(path)?.[1] ?? 'pt';
           if (!generations.has(locale)) {
             generations.set(locale, run(process.execPath, [STRIP_TYPES, join(scripts, 'generate-pages.mjs'), '--catalogue-only', `--locales=${locale}`, ...(only ? [`--only=${only.join(',')}`] : [])]));
           }
           await generations.get(locale);
-          const file = stylesheet || treeData || path.endsWith('.html') ? path : `${path}.html`;
+          const file = stylesheet || treeData || searchIndex || path.endsWith('.html') ? path : `${path}.html`;
           const content = await readFile(join(output, file));
-          res.setHeader('Content-Type', stylesheet ? 'text/css; charset=utf-8' : treeData ? 'application/json; charset=utf-8' : 'text/html; charset=utf-8');
+          res.setHeader('Content-Type', stylesheet ? 'text/css; charset=utf-8' : treeData || searchIndex ? 'application/json; charset=utf-8' : 'text/html; charset=utf-8');
           res.setHeader('Cache-Control', 'no-cache');
-          const body = stylesheet || treeData ? content : await server.transformIndexHtml(path, content.toString());
+          const body = stylesheet || treeData || searchIndex ? content : await server.transformIndexHtml(path, content.toString());
           res.end(req.method === 'HEAD' ? undefined : body);
         } catch (error) {
           if ((error as NodeJS.ErrnoException).code === 'ENOENT') {

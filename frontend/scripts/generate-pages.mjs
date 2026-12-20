@@ -11,6 +11,7 @@ import { IDEOLOGIES_CSS } from './ideologies-index.mjs';
 import { yearText } from './year-text.mjs';
 import { SITE_HEADER_CSS } from './site-header.mjs';
 import { writeTreeData } from './tree-data.mjs';
+import { writeSearchIndex } from './site-search.mjs';
 import { personalitiesIndexPage, PERSONALITIES_CSS } from './personalities-index.mjs';
 import { PROFILE_CSS } from './personality-page.mjs';
 import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, wikiArchetypesPage, wikiValuesIndexPage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
@@ -588,6 +589,8 @@ async function renderLocale(locale, WIKI_ASSETS) {
   // Cada página é gravada assim que fica pronta: juntar as de um idioma inteiro antes estourava a memória da thread.
   const written = [];
   const write = (page) => written.push(writePage(L.s.prefix, page));
+  // Índice da busca do cabeçalho dos perfis (todos os catálogos, nomes no idioma da página).
+  writeSearchIndex(DIST, locale, wikiCatalogs);
   buildIndexes(L).forEach(write);
   policyPages(L, { site: SITE, gaSnippet: GOOGLE_ANALYTICS_SNIPPET, escapeHtml }).forEach(write);
   // Listas e perfis: componentes da página de resultados (scripts/wiki-ssr.mjs, src/wiki).

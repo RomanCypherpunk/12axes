@@ -9,6 +9,7 @@ import { IDEOLOGIES_CSS } from './ideologies-index.mjs';
 import { AREA_LABELS, AREA_ORDER, catalogHead } from './personalities-index.mjs';
 import { STR as IDEOLOGY_STR } from './ideology-page.mjs';
 import { SITE_HEADER_CSS, siteHeader } from './site-header.mjs';
+import { SITE_SEARCH_SCRIPT } from './site-search.mjs';
 import { resolveIdeologyColor, SPECTRUM_ORDER } from '../src/utils/ideologyColors.ts';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -72,7 +73,7 @@ export function wikiAssets(dist, dev) {
 const UNUSED_PROPS = /^(image|flag|logo)(SourceName|SourceUrl|Note)$|^flagKind$/;
 const json = (value) => JSON.stringify(value, (key, item) => (UNUSED_PROPS.test(key) ? undefined : item)).replace(/</g, '\\u003c');
 
-function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, gaSnippet, escapeHtml, body, props, assets, webView, current }) {
+function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, gaSnippet, escapeHtml, body, props, assets, webView, current, search = false }) {
   const head = catalogHead(L, { site, basePath, title, description, ogType, ogImage, css: '/wiki-shell.css', jsonLd, gaSnippet, escapeHtml }).replace(
     '</head>',
     `<script>try{if(localStorage.getItem('12axes:quiz-theme')==='dark')document.documentElement.setAttribute('data-quiz-theme','dark')}catch(e){}</script>
@@ -86,9 +87,10 @@ function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, 
 <html lang="${L.s.htmlLang}">
   ${head}
   <body>
-${siteHeader({ L, basePath, current, webView, themeToggle: true })}
+${siteHeader({ L, basePath, current, webView, themeToggle: true, search })}
 <div id="wiki-root">${body}</div>
 <script type="application/json" id="wiki-props">${json(props)}</script>
+${search ? `<script>${SITE_SEARCH_SCRIPT}</script>` : ''}
 <footer class="foot"><div class="wrap"><a class="logo" href="${home}"><b>12</b><span>axes</span></a><p>12axes.vercel.app</p></div></footer>
   </body>
 </html>`;
@@ -205,7 +207,8 @@ export function wikiProfilePage(server, catalogs, L, kind, item, ctx) {
     props,
     assets,
     webView: `/tree/${path}?id=${item.id}`,
-    current: path
+    current: path,
+    search: true
   });
   return { basePath, html };
 }

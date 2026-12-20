@@ -2,6 +2,7 @@
 // home; a teia (src/tree/TreePage.tsx) usa as mesmas classes `sh-*`.
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { searchBox } from './site-search.mjs';
 
 export const SITE_HEADER_CSS = readFileSync(fileURLToPath(new URL('./site-header.css', import.meta.url)), 'utf8');
 
@@ -48,8 +49,9 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  * @param {string} o.basePath caminho da página sem prefixo de idioma (ex.: /ideologies/anarquismo)
  * @param {string} [o.current] books | archetype | ideologies | personalities | countries | parties
  * @param {string} [o.webView] caminho da teia sem prefixo (ex.: /tree/ideologies?id=anarquismo)
+ * @param {boolean} [o.search] caixa de busca nos perfis de todos os catálogos (páginas de perfil da wiki)
  */
-export function siteHeader({ L, basePath, current, webView, themeToggle = false }) {
+export function siteHeader({ L, basePath, current, webView, themeToggle = false, search = false }) {
   const prefix = L.s.prefix;
   const home = prefix || '/';
   const links = [
@@ -75,6 +77,7 @@ export function siteHeader({ L, basePath, current, webView, themeToggle = false 
   const theme = themeToggle ? `<button class="sh-theme" type="button" data-theme-toggle aria-label="${esc(THEME_LABEL[L.locale] ?? THEME_LABEL.en)}" title="${esc(THEME_LABEL[L.locale] ?? THEME_LABEL.en)}">${THEME_ICONS}</button>` : '';
   return `<header class="sh"><div class="sh-wrap">
   <a class="sh-logo" href="${home}" aria-label="12 axes"><b>12</b><span>axes</span></a>
+  ${search ? searchBox(L) : ''}
   <nav class="sh-links" aria-label="${esc(L.s.navCatalog)}">${links}</nav>
   <div class="sh-actions">${theme ? `<div class="sh-prefs">${langLinks}${theme}</div>` : langLinks}${web}<a class="sh-btn sh-btn-primary sh-start" href="${home}">${esc(L.s.navStart)} ${ARROW}</a><details class="sh-menu"><summary aria-label="${esc(L.s.navCatalog)}">${BURGER}<span>Menu</span></summary><div class="sh-menu-list">${links}<a class="sh-btn sh-btn-primary" href="${home}">${esc(L.s.navStart)} ${ARROW}</a></div></details></div>
 </div></header>`;
