@@ -70,6 +70,7 @@ export const de: DeepPartial<Strings> = {
   regionHelp: "Wähle die Region, damit das Ergebnis nur Persönlichkeiten, Parteien und Länder von dort zeigt, etwa Politiker aus deinem Land. Europa umfasst Russland und Nordamerika; Asien umfasst den Nahen Osten und Ozeanien. Ideologien anderer Orte (wie der Peronismus oder der chinesische Sozialismus) fallen ebenfalls weg. Mit Die ganze Welt siehst du den ganzen Katalog, auch Afrika.",
   regionNames: { latam: "Nur Lateinamerika", europe: "Nur Nordamerika und Europa", asia: "Nur Asien und Ozeanien", global: "Die ganze Welt" },
   religionLabel: 'Religion',
+  religionFilterToggle: 'Religionsfilter',
   religionQuestion: 'Gehörst du einer Religion an? Wir nutzen das nur, um deine Empfehlungen anzupassen.',
   religionNone: 'Keine Religion, agnostisch oder atheistisch',
   religionNames: {

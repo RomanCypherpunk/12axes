@@ -168,6 +168,7 @@ export interface Strings {
   regionHelp: string;
   regionNames: Record<'latam' | 'europe' | 'asia' | 'global', string>;
   religionLabel: string;
+  religionFilterToggle: string;
   religionQuestion: string;
   religionNone: string;
   religionNames: Record<'christianity' | 'judaism' | 'islam' | 'buddhism' | 'hinduism' | 'other', string>;

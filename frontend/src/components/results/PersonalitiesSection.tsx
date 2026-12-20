@@ -1,3 +1,4 @@
+import { ReligionFilterToggle } from './ReligionFilterToggle';
 import { useState, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisResult, DimensionMatch, PersonalityMatch, ProfileDimension } from '../../types/quiz';
@@ -108,6 +109,7 @@ export function PersonalitiesSection({ top, contrast, dimensions, distant, axes,
 
       <FarList title={t.personalitiesDistantTitle} items={personalityFarItems(distant)} />
       {footer}
+      <ReligionFilterToggle />
       {info && <PersonalityInfoSheet match={info} onClose={() => setInfo(null)} />}
     </section>
   );

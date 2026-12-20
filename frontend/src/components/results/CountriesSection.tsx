@@ -1,3 +1,4 @@
+import { ReligionFilterToggle } from './ReligionFilterToggle';
 import { useEffect, useState, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisResult, CountryDimensionMatch, CountryGroup, CountryMatch, ProfileDimension } from '../../types/quiz';
@@ -104,6 +105,7 @@ export function CountriesSection({ current, historical, dimensions, groups, dist
 
       <FarList title={t.countriesDistantTitle} items={countryFarItems(distant)} />
       {footer}
+      <ReligionFilterToggle />
       {info && <CountryInfoSheet match={info} onClose={() => setInfo(null)} />}
     </section>
   );

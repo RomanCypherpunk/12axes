@@ -1,3 +1,4 @@
+import { ReligionFilterToggle } from './ReligionFilterToggle';
 import { useContext, useState } from 'react';
 import { t } from '../../i18n';
 import { LockIcon, UnlockIcon } from './LockIcon';
@@ -104,6 +105,7 @@ export function AreasSection({ generalMatches, areaMatches, axes, results, areaL
       </ol>
       )}
       {info &&<PersonalityInfoSheet match={info} onClose={() => setInfo(null)} />}
+      <ReligionFilterToggle />
     </section>
   );
 }

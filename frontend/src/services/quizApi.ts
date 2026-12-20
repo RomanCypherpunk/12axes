@@ -1,3 +1,4 @@
+import { activeReligion } from '../utils/religionFilter';
 import { LANG, t } from '../i18n';
 import type {
   ArchetypeQuestion,
@@ -82,7 +83,7 @@ export function submitResults(
   archetype: Record<string, string> = {},
   religion: string | null = null
 ): Promise<QuizResult> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<QuizResult>(`/api/results?lang=${LANG}${religionParam}${regionParam()}`, {
     method: 'POST',
     body: JSON.stringify({ variant, answers, archetype })
@@ -96,7 +97,7 @@ export function submitResults(
 const SHARED_RESULT_VERSION = 32;
 
 export function fetchSharedResult(leftPercents: number[], religion: string | null = null): Promise<QuizResult> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<QuizResult>(`/api/results/by-axes?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}${regionParam()}&rv=${SHARED_RESULT_VERSION}`);
 }
 
@@ -118,7 +119,7 @@ export interface CountryScore {
 const COUNTRIES_MAP_VERSION = 18;
 
 export function fetchCountriesMap(leftPercents: number[], religion: string | null = null): Promise<CountryScore[]> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<CountryScore[]>(`/api/results/countries-map?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}${regionParam()}&rv=${COUNTRIES_MAP_VERSION}`);
 }
 
@@ -130,7 +131,7 @@ export interface SpectrumScore {
 }
 
 export function fetchSpectra(leftPercents: number[], religion: string | null = null): Promise<SpectrumScore[]> {
-  const religionParam = religion ? `&religion=${encodeURIComponent(religion)}` : '';
+  const religionParam = activeReligion(religion) ? `&religion=${encodeURIComponent(religion!)}` : '';
   return request<SpectrumScore[]>(`/api/results/spectra?v=${leftPercents.join(',')}&lang=${LANG}${religionParam}${regionParam()}`);
 }
 

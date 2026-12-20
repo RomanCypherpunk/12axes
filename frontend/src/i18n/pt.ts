@@ -70,6 +70,7 @@ export const pt: Strings = {
   regionHelp: "Escolha a região para o resultado mostrar só personalidades, partidos e países dela, como políticos do seu país. A Europa inclui a Rússia e a América do Norte; a Ásia inclui o Oriente Médio e a Oceania. Ideologias de outros lugares (como o peronismo ou o socialismo chinês) também ficam de fora. Em Mundo todo, você vê todo o catálogo, inclusive a África.",
   regionNames: { latam: "Apenas América Latina", europe: "Apenas América do Norte e Europa", asia: "Apenas Ásia e Oceania", global: "Mundo todo" },
   religionLabel: 'Religião',
+  religionFilterToggle: 'Filtro de religião',
   religionQuestion: 'Você segue alguma religião? Usamos isso só para ajustar as recomendações.',
   religionNone: 'Sem religião, agnóstico ou ateu',
   religionNames: {

@@ -1,3 +1,4 @@
+import { ReligionFilterToggle } from './ReligionFilterToggle';
 import { useState, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisResult, PartyDimensionMatch, PartyMatch, ProfileDimension } from '../../types/quiz';
@@ -140,6 +141,7 @@ export function PartiesSection({
 
       <FarList title={t.partiesDistantTitle} items={partyFarItems(distant)} />
       {footer}
+      <ReligionFilterToggle />
       {info && <PartyInfoSheet match={info} onClose={() => setInfo(null)} />}
     </section>
   );

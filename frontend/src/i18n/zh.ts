@@ -69,6 +69,7 @@ export const zh: Strings = {
   regionHelp: "选择地区，结果只会显示该地区的人物、政党和国家，例如你所在国家的政治人物。欧洲包括俄罗斯和北美；亚洲包括中东和大洋洲。其他地方特有的意识形态（如庇隆主义或中国特色社会主义）也不会出现。选择“全世界”可查看完整目录，包括非洲。",
   regionNames: { latam: "仅拉丁美洲", europe: "仅北美和欧洲", asia: "仅亚洲和大洋洲", global: "全世界" },
   religionLabel: '宗教',
+  religionFilterToggle: '宗教筛选',
   religionQuestion: '你信仰某种宗教吗？此信息只用于调整给你的推荐。',
   religionNone: '无宗教信仰、不可知论或无神论',
   religionNames: {
