@@ -298,3 +298,7 @@ html[data-quiz-theme="dark"] a.e-wiki-tinted :is(.e-dim,strong){color:#F4F1E8}
   .e-whero-photo.is-country{width:220px}
   .e-whero-photo.is-party{width:140px}
 }
+
+/* Limpar todos os filtros da lista de uma vez. */
+.e-wiki-clear{margin-left:12px;padding:4px 12px;border:1px solid var(--linha);border-radius:999px;background:var(--painel,#FAF8F2);color:var(--tinta);font:inherit;font-size:13px;cursor:pointer}
+.e-wiki-clear:hover,.e-wiki-clear:focus-visible{border-color:var(--floresta)}
