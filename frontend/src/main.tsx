@@ -28,30 +28,25 @@ import './styles/results.css';
 import './styles/editorial.css';
 import './styles/motion.css';
 
-// Se uma tela carregada sob demanda não chega da CDN (a CDN e a hospedagem do HTML fora de sincronia depois de um deploy), a
-// página recarrega uma vez servindo /assets pelo próprio site, em vez de ficar na tela de erro.
-window.addEventListener('vite:preloadError', (event) => {
-  try {
-    if (!(window as { __ASSET_BASE?: string }).__ASSET_BASE || sessionStorage.getItem('cdn-down')) return;
-    sessionStorage.setItem('cdn-down', '1');
-    event.preventDefault();
-    window.location.reload();
-  } catch {
-    // sem sessionStorage: segue o erro normal
-  }
-});
-
-// Depois de um deploy, uma aba aberta pede blocos com hash antigo que não existem mais.
-// Recarrega uma vez para pegar a versão nova; a trava evita laço se o bloco estiver mesmo quebrado.
+// Uma tela carregada sob demanda pode não chegar: aba aberta antes de um deploy (o bloco antigo não existe mais) ou CDN e
+// hospedagem do HTML fora de sincronia. A página recarrega uma vez, servindo /assets pelo próprio site se a falha foi na CDN.
+// Antes, baixa de novo os arquivos JS ignorando o cache: o Cloudflare Pages responde um arquivo que falta com o HTML da
+// página e cache de um ano, e sem isso o recarregamento leria a mesma cópia ruim.
 window.addEventListener('vite:preloadError', (event) => {
   const KEY = 'chunk-reload-at';
   try {
-    const last = Number(window.sessionStorage.getItem(KEY) ?? 0);
-    if (Date.now() - last > 10_000) {
-      event.preventDefault();
-      window.sessionStorage.setItem(KEY, String(Date.now()));
-      window.location.reload();
-    }
+    const cdnFailed = Boolean((window as { __ASSET_BASE?: string }).__ASSET_BASE) && !sessionStorage.getItem('cdn-down');
+    // A trava evita laço se o bloco estiver mesmo quebrado.
+    if (!cdnFailed && Date.now() - Number(sessionStorage.getItem(KEY) ?? 0) <= 10_000) return;
+    if (cdnFailed) sessionStorage.setItem('cdn-down', '1');
+    sessionStorage.setItem(KEY, String(Date.now()));
+    event.preventDefault();
+    const failed = /https?:\/\/\S+\.js/.exec(String(event.payload?.message))?.[0];
+    const loaded = performance.getEntriesByType('resource').map((entry) => entry.name);
+    const scripts = new Set([...loaded, failed ?? ''].filter((url) => url.includes('/assets/') && url.endsWith('.js')));
+    const refresh = Promise.allSettled([...scripts].map((url) => fetch(url, { cache: 'reload' })));
+    // Sem rede o pedido pode demorar: recarrega de qualquer jeito depois de 4 segundos.
+    void Promise.race([refresh, new Promise((resolve) => window.setTimeout(resolve, 4000))]).then(() => window.location.reload());
   } catch {
     // sessionStorage indisponível: deixa o erro seguir o fluxo normal.
   }
