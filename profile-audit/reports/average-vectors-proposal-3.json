@@ -1,0 +1,750 @@
+{
+ "map": {
+  "estoicismo": [
+   [
+    "personality",
+    "epicteto"
+   ],
+   [
+    "personality",
+    "seneca"
+   ],
+   [
+    "personality",
+    "marco-aurelio"
+   ]
+  ],
+  "malthusianismo": [
+   [
+    "personality",
+    "thomas-malthus"
+   ]
+  ],
+  "socratismo": [
+   [
+    "personality",
+    "socrates"
+   ]
+  ],
+  "conservadorismo-reaganista": [
+   [
+    "personality",
+    "ronald-reagan"
+   ],
+   [
+    "country",
+    "eua-de-reagan"
+   ]
+  ],
+  "neotomismo": [
+   [
+    "personality",
+    "tomas-de-aquino"
+   ],
+   [
+    "personality",
+    "aristoteles"
+   ],
+   [
+    "personality",
+    "agostinho-de-hipona"
+   ]
+  ],
+  "bonapartismo": [
+   [
+    "personality",
+    "napoleao-bonaparte"
+   ],
+   [
+    "personality",
+    "napoleao-iii"
+   ],
+   [
+    "country",
+    "imperio-napoleonico"
+   ],
+   [
+    "party",
+    "casa-de-bonaparte"
+   ]
+  ],
+  "tradicionalismo-carlista": [
+   [
+    "personality",
+    "carlos-v"
+   ],
+   [
+    "country",
+    "sacro-imperio-romano-germanico"
+   ],
+   [
+    "personality",
+    "carlos-magno"
+   ],
+   [
+    "country",
+    "coroa-de-aragao"
+   ],
+   [
+    "country",
+    "espanha-habsburgos"
+   ],
+   [
+    "country",
+    "vice-reino-da-nova-espanha"
+   ]
+  ],
+  "colonialismo": [
+   [
+    "personality",
+    "cristovao-colombo"
+   ],
+   [
+    "country",
+    "imperio-portugues"
+   ],
+   [
+    "country",
+    "espanha-habsburgos"
+   ],
+   [
+    "country",
+    "vice-reino-da-nova-espanha"
+   ],
+   [
+    "country",
+    "imperio-do-japao"
+   ],
+   [
+    "country",
+    "africa-do-sul-do-apartheid"
+   ],
+   [
+    "personality",
+    "imperador-meiji"
+   ],
+   [
+    "personality",
+    "hideki-tojo"
+   ]
+  ],
+  "nacionalismo-franquista": [
+   [
+    "personality",
+    "francisco-franco"
+   ],
+   [
+    "country",
+    "espanha-franquista"
+   ]
+  ],
+  "nacionalismo-salazarista": [
+   [
+    "personality",
+    "salazar"
+   ],
+   [
+    "country",
+    "portugal-estado-novo"
+   ]
+  ],
+  "nacionalismo-putinista": [
+   [
+    "personality",
+    "dmitry-medvedev"
+   ],
+   [
+    "personality",
+    "putin"
+   ],
+   [
+    "country",
+    "russia"
+   ]
+  ],
+  "reacionarismo": [
+   [
+    "personality",
+    "joseph-de-maistre"
+   ],
+   [
+    "personality",
+    "julius-evola"
+   ],
+   [
+    "personality",
+    "rene-guenon"
+   ]
+  ],
+  "socialismo-baathista": [
+   [
+    "personality",
+    "bashar-al-assad"
+   ],
+   [
+    "personality",
+    "hafez-al-assad"
+   ],
+   [
+    "party",
+    "baath-siriano"
+   ],
+   [
+    "country",
+    "siria-de-assad"
+   ]
+  ],
+  "cesarismo": [
+   [
+    "personality",
+    "julio-cesar"
+   ],
+   [
+    "personality",
+    "nero"
+   ],
+   [
+    "personality",
+    "cesar-augusto"
+   ],
+   [
+    "country",
+    "roma-republicana"
+   ],
+   [
+    "country",
+    "imperio-romano"
+   ],
+   [
+    "personality",
+    "alexandre-o-grande"
+   ],
+   [
+    "country",
+    "imperio-macedonico"
+   ],
+   [
+    "country",
+    "imperio-russo-czarista"
+   ],
+   [
+    "country",
+    "imperio-bizantino"
+   ],
+   [
+    "personality",
+    "marco-aurelio"
+   ],
+   [
+    "personality",
+    "justiniano-i"
+   ]
+  ],
+  "falangismo": [
+   [
+    "country",
+    "espanha-primo-de-rivera"
+   ],
+   [
+    "personality",
+    "jose-antonio-primo-de-rivera"
+   ],
+   [
+    "personality",
+    "miguel-primo-de-rivera"
+   ],
+   [
+    "party",
+    "falange-espanola-de-las-jons"
+   ],
+   [
+    "party",
+    "falange-espanola"
+   ]
+  ],
+  "nacionalismo-kemalista": [
+   [
+    "personality",
+    "ataturk"
+   ],
+   [
+    "country",
+    "turquia-de-ataturk"
+   ],
+   [
+    "party",
+    "chp-kemalista"
+   ]
+  ],
+  "legionarismo": [
+   [
+    "personality",
+    "corneliu-zelea-codreanu"
+   ],
+   [
+    "country",
+    "romenia-legionaria"
+   ],
+   [
+    "party",
+    "guarda-de-ferro"
+   ]
+  ],
+  "nacionalismo-metaxista": [
+   [
+    "personality",
+    "ioannis-metaxas"
+   ],
+   [
+    "personality",
+    "georgios-papadopoulos"
+   ]
+  ],
+  "nacional-bolchevismo": [
+   [
+    "personality",
+    "ramiro-ledesma-ramos"
+   ],
+   [
+    "personality",
+    "franco-freda"
+   ],
+   [
+    "personality",
+    "ernst-niekisch"
+   ],
+   [
+    "personality",
+    "aleksandr-dugin"
+   ]
+  ],
+  "trabalhismo-de-direita": [
+   [
+    "personality",
+    "peron"
+   ],
+   [
+    "country",
+    "argentina-peronista"
+   ]
+  ],
+  "positivismo": [
+   [
+    "personality",
+    "comte"
+   ]
+  ],
+  "nacionalismo-varguista": [
+   [
+    "personality",
+    "getulio-vargas"
+   ],
+   [
+    "party",
+    "partido-trabalhista-brasileiro-era-vargas"
+   ],
+   [
+    "country",
+    "brasil-era-vargas"
+   ]
+  ],
+  "agorismo": [
+   [
+    "personality",
+    "konkin"
+   ],
+   [
+    "personality",
+    "lysander-spooner"
+   ],
+   [
+    "personality",
+    "satoshi-nakamoto"
+   ]
+  ],
+  "libertarianismo-hoppeano": [
+   [
+    "personality",
+    "hoppe"
+   ]
+  ],
+  "anarquismo-kropotkiniano": [
+   [
+    "personality",
+    "kropotkin"
+   ]
+  ],
+  "mutualismo-proudhoniano": [
+   [
+    "personality",
+    "proudhon"
+   ]
+  ]
+ },
+ "new": {
+  "estoicismo": {
+   "estrutura": 25.4,
+   "representacao": 35.9,
+   "poder": 47.3,
+   "imigracao": 36.8,
+   "diplomacia": 36.4,
+   "intervencao": 36.6,
+   "economia": 50.5,
+   "controle": 56.8,
+   "comercio": 37.3,
+   "religiao": 37.6,
+   "moral": 40.7,
+   "tecnologia": 38.7
+  },
+  "malthusianismo": {
+   "estrutura": 27.1,
+   "representacao": 63.2,
+   "poder": 59.1,
+   "imigracao": 71.9,
+   "diplomacia": 46.9,
+   "intervencao": 50.7,
+   "economia": 22.2,
+   "controle": 27.1,
+   "comercio": 69.9,
+   "religiao": 10.3,
+   "moral": 9.9,
+   "tecnologia": 46.4
+  },
+  "socratismo": {
+   "estrutura": 26.2,
+   "representacao": 41.2,
+   "poder": 58.8,
+   "imigracao": 66.2,
+   "diplomacia": 35.0,
+   "intervencao": 63.7,
+   "economia": 48.8,
+   "controle": 70.0,
+   "comercio": 70.0,
+   "religiao": 45.0,
+   "moral": 31.2,
+   "tecnologia": 36.2
+  },
+  "conservadorismo-reaganista": {
+   "estrutura": 71.3,
+   "representacao": 73.9,
+   "poder": 57.6,
+   "imigracao": 55.8,
+   "diplomacia": 74.7,
+   "intervencao": 15.7,
+   "economia": 17.4,
+   "controle": 20.3,
+   "comercio": 31.6,
+   "religiao": 18.1,
+   "moral": 16.2,
+   "tecnologia": 70.7
+  },
+  "neotomismo": {
+   "estrutura": 41.2,
+   "representacao": 32.5,
+   "poder": 69.2,
+   "imigracao": 56.7,
+   "diplomacia": 42.1,
+   "intervencao": 52.5,
+   "economia": 54.1,
+   "controle": 59.2,
+   "comercio": 54.1,
+   "religiao": 15.0,
+   "moral": 17.1,
+   "tecnologia": 38.3
+  },
+  "bonapartismo": {
+   "estrutura": 5.8,
+   "representacao": 13.1,
+   "poder": 86.8,
+   "imigracao": 67.7,
+   "diplomacia": 89.9,
+   "intervencao": 11.0,
+   "economia": 41.9,
+   "controle": 63.4,
+   "comercio": 63.8,
+   "religiao": 39.8,
+   "moral": 25.1,
+   "tecnologia": 72.1
+  },
+  "tradicionalismo-carlista": {
+   "estrutura": 54.1,
+   "representacao": 17.4,
+   "poder": 80.5,
+   "imigracao": 73.0,
+   "diplomacia": 75.2,
+   "intervencao": 22.1,
+   "economia": 49.4,
+   "controle": 65.9,
+   "comercio": 72.9,
+   "religiao": 2.9,
+   "moral": 9.4,
+   "tecnologia": 46.6
+  },
+  "colonialismo": {
+   "estrutura": 14.3,
+   "representacao": 14.8,
+   "poder": 84.7,
+   "imigracao": 84.5,
+   "diplomacia": 82.1,
+   "intervencao": 15.2,
+   "economia": 44.0,
+   "controle": 73.2,
+   "comercio": 78.5,
+   "religiao": 7.2,
+   "moral": 14.2,
+   "tecnologia": 61.8
+  },
+  "nacionalismo-franquista": {
+   "estrutura": 5.7,
+   "representacao": 3.8,
+   "poder": 90.7,
+   "imigracao": 88.8,
+   "diplomacia": 80.9,
+   "intervencao": 40.0,
+   "economia": 37.5,
+   "controle": 73.8,
+   "comercio": 83.1,
+   "religiao": 1.2,
+   "moral": 3.8,
+   "tecnologia": 38.6
+  },
+  "nacionalismo-salazarista": {
+   "estrutura": 7.5,
+   "representacao": 3.8,
+   "poder": 87.3,
+   "imigracao": 79.9,
+   "diplomacia": 64.2,
+   "intervencao": 35.4,
+   "economia": 50.2,
+   "controle": 69.6,
+   "comercio": 83.0,
+   "religiao": 3.8,
+   "moral": 5.0,
+   "tecnologia": 27.5
+  },
+  "nacionalismo-putinista": {
+   "estrutura": 11.7,
+   "representacao": 14.1,
+   "poder": 90.3,
+   "imigracao": 85.4,
+   "diplomacia": 89.4,
+   "intervencao": 14.7,
+   "economia": 56.0,
+   "controle": 73.1,
+   "comercio": 82.9,
+   "religiao": 19.6,
+   "moral": 14.2,
+   "tecnologia": 65.0
+  },
+  "reacionarismo": {
+   "estrutura": 48.3,
+   "representacao": 16.9,
+   "poder": 68.8,
+   "imigracao": 73.1,
+   "diplomacia": 62.6,
+   "intervencao": 43.1,
+   "economia": 44.8,
+   "controle": 60.0,
+   "comercio": 69.3,
+   "religiao": 11.1,
+   "moral": 15.4,
+   "tecnologia": 23.7
+  },
+  "socialismo-baathista": {
+   "estrutura": 8.3,
+   "representacao": 13.5,
+   "poder": 93.9,
+   "imigracao": 72.4,
+   "diplomacia": 80.8,
+   "intervencao": 18.0,
+   "economia": 70.0,
+   "controle": 80.8,
+   "comercio": 71.4,
+   "religiao": 60.8,
+   "moral": 25.3,
+   "tecnologia": 56.7
+  },
+  "cesarismo": {
+   "estrutura": 17.7,
+   "representacao": 15.6,
+   "poder": 78.5,
+   "imigracao": 52.7,
+   "diplomacia": 72.9,
+   "intervencao": 16.8,
+   "economia": 45.9,
+   "controle": 64.6,
+   "comercio": 50.6,
+   "religiao": 19.3,
+   "moral": 28.5,
+   "tecnologia": 51.5
+  },
+  "falangismo": {
+   "estrutura": 10.6,
+   "representacao": 18.4,
+   "poder": 83.0,
+   "imigracao": 81.7,
+   "diplomacia": 78.1,
+   "intervencao": 28.3,
+   "economia": 70.9,
+   "controle": 83.2,
+   "comercio": 89.8,
+   "religiao": 11.3,
+   "moral": 10.6,
+   "tecnologia": 53.5
+  },
+  "nacionalismo-kemalista": {
+   "estrutura": 6.3,
+   "representacao": 24.3,
+   "poder": 82.0,
+   "imigracao": 85.9,
+   "diplomacia": 57.1,
+   "intervencao": 54.9,
+   "economia": 61.7,
+   "controle": 78.5,
+   "comercio": 83.0,
+   "religiao": 88.9,
+   "moral": 50.9,
+   "tecnologia": 70.4
+  },
+  "legionarismo": {
+   "estrutura": 17.9,
+   "representacao": 17.0,
+   "poder": 84.2,
+   "imigracao": 95.1,
+   "diplomacia": 84.6,
+   "intervencao": 24.5,
+   "economia": 67.4,
+   "controle": 75.9,
+   "comercio": 84.6,
+   "religiao": 2.5,
+   "moral": 9.7,
+   "tecnologia": 22.0
+  },
+  "nacionalismo-metaxista": {
+   "estrutura": 8.8,
+   "representacao": 16.4,
+   "poder": 91.3,
+   "imigracao": 85.3,
+   "diplomacia": 79.5,
+   "intervencao": 22.6,
+   "economia": 52.6,
+   "controle": 78.6,
+   "comercio": 74.0,
+   "religiao": 7.8,
+   "moral": 5.8,
+   "tecnologia": 64.2
+  },
+  "nacional-bolchevismo": {
+   "estrutura": 16.0,
+   "representacao": 21.6,
+   "poder": 76.3,
+   "imigracao": 80.8,
+   "diplomacia": 84.3,
+   "intervencao": 26.2,
+   "economia": 81.1,
+   "controle": 84.4,
+   "comercio": 87.3,
+   "religiao": 51.8,
+   "moral": 24.9,
+   "tecnologia": 43.9
+  },
+  "trabalhismo-de-direita": {
+   "estrutura": 18.8,
+   "representacao": 40.0,
+   "poder": 80.0,
+   "imigracao": 65.0,
+   "diplomacia": 57.5,
+   "intervencao": 45.0,
+   "economia": 85.0,
+   "controle": 93.8,
+   "comercio": 77.5,
+   "religiao": 32.5,
+   "moral": 24.4,
+   "tecnologia": 62.5
+  },
+  "positivismo": {
+   "estrutura": 8.8,
+   "representacao": 25.0,
+   "poder": 78.8,
+   "imigracao": 46.2,
+   "diplomacia": 38.8,
+   "intervencao": 52.5,
+   "economia": 78.8,
+   "controle": 70.0,
+   "comercio": 60.0,
+   "religiao": 88.8,
+   "moral": 65.0,
+   "tecnologia": 80.0
+  },
+  "nacionalismo-varguista": {
+   "estrutura": 15.1,
+   "representacao": 32.3,
+   "poder": 76.7,
+   "imigracao": 75.1,
+   "diplomacia": 55.8,
+   "intervencao": 42.9,
+   "economia": 67.3,
+   "controle": 82.0,
+   "comercio": 79.1,
+   "religiao": 38.4,
+   "moral": 23.1,
+   "tecnologia": 65.5
+  },
+  "agorismo": {
+   "estrutura": 92.2,
+   "representacao": 81.2,
+   "poder": 3.7,
+   "imigracao": 20.4,
+   "diplomacia": 11.7,
+   "intervencao": 87.5,
+   "economia": 13.3,
+   "controle": 5.4,
+   "comercio": 12.1,
+   "religiao": 83.4,
+   "moral": 72.5,
+   "tecnologia": 69.6
+  },
+  "libertarianismo-hoppeano": {
+   "estrutura": 92.5,
+   "representacao": 42.5,
+   "poder": 6.3,
+   "imigracao": 80.0,
+   "diplomacia": 20.0,
+   "intervencao": 72.5,
+   "economia": 2.5,
+   "controle": 3.8,
+   "comercio": 16.3,
+   "religiao": 55.0,
+   "moral": 27.5,
+   "tecnologia": 62.5
+  },
+  "anarquismo-kropotkiniano": {
+   "estrutura": 90.0,
+   "representacao": 78.8,
+   "poder": 3.8,
+   "imigracao": 12.5,
+   "diplomacia": 15.3,
+   "intervencao": 90.0,
+   "economia": 78.8,
+   "controle": 70.0,
+   "comercio": 36.8,
+   "religiao": 88.8,
+   "moral": 81.3,
+   "tecnologia": 67.5
+  },
+  "mutualismo-proudhoniano": {
+   "estrutura": 96.2,
+   "representacao": 82.5,
+   "poder": 13.8,
+   "imigracao": 68.8,
+   "diplomacia": 17.5,
+   "intervencao": 81.2,
+   "economia": 72.5,
+   "controle": 40.0,
+   "comercio": 70.0,
+   "religiao": 80.0,
+   "moral": 17.5,
+   "tecnologia": 50.0
+  }
+ }
+}

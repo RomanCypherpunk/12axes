@@ -125,28 +125,28 @@
     }
   },
   "intervencao": {
-    "personaBrief": "O juche e ferozmente soberanista e hostil a ingerencia externa, mas nao pacifista: aceita dureza e pressao quando o interesse nacional e a seguranca do regime estao em jogo. Tambem desconfia de aliancas permanentes e estruturas supranacionais.",
+    "personaBrief": "O Juche faz da soberania e da autossuficiência o princípio supremo: rejeita toda ingerência externa e todo alinhamento imposto, mas afirma o interesse nacional e a defesa militar do regime acima de tratados e de organismos controlados por potências. Na política externa isso resulta em nacionalismo assertivo defensivo, com independência diante de blocos, hostilidade a bases estrangeiras e à tutela da ONU, e sem vocação declarada de hegemonia sobre vizinhos.",
     "answers": {
-      "intervencao_01": "CT",
-      "intervencao_14": "C",
-      "intervencao_20": "CT",
-      "intervencao_19": "CT",
-      "intervencao_08": "C",
+      "intervencao_01": "C",
+      "intervencao_14": "D",
+      "intervencao_20": "C",
+      "intervencao_19": "C",
+      "intervencao_08": "D",
       "intervencao_13": "CT",
-      "intervencao_12": "C",
-      "intervencao_04": "CT",
+      "intervencao_12": "D",
+      "intervencao_04": "D",
       "intervencao_18": "CT",
       "intervencao_11": "CT",
       "intervencao_05": "C",
       "intervencao_02": "C",
-      "intervencao_10": "C",
-      "intervencao_09": "DT",
+      "intervencao_10": "D",
+      "intervencao_09": "D",
       "intervencao_16": "CT",
       "intervencao_06": "C",
-      "intervencao_03": "CT",
+      "intervencao_03": "N",
       "intervencao_07": "C",
-      "intervencao_17": "CT",
-      "intervencao_15": "C"
+      "intervencao_17": "C",
+      "intervencao_21": "C"
     }
   },
   "economia": {
@@ -298,5 +298,16 @@
       "tecnologia_14": "D",
       "tecnologia_11": "C"
     }
+  },
+  "archetype": {
+    "economia": "economia-3-1",
+    "comercio": "comercio-4",
+    "estrutura": "estrutura-3-5",
+    "representacao": "representacao-5-1",
+    "controle-social": "controle-social-4-3",
+    "sociedade": "sociedade-5-5",
+    "nacao": "nacao-3-4",
+    "geopolitica": "geopolitica-3-5",
+    "tecnologia": "tecnologia-3-2"
   }
 }

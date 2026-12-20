@@ -80,8 +80,8 @@ describe('WikiProfilePage', () => {
   });
 
   it('ideologia: a bússola usa a categoria da própria ideologia e o país mais próximo inclui os históricos', () => {
-    // O Carlismo (Extrema Direita) tem como ideologia mais próxima uma de outra categoria (Terceira Posição).
-    const ideology = catalogs.ideologies.find((i) => i.id === 'tradicionalismo-carlista')!;
+    // O Integralismo Brasileiro (Terceira Posição) tem como ideologia mais próxima uma de outra categoria (Extrema Direita, o Salazarismo).
+    const ideology = catalogs.ideologies.find((i) => i.id === 'integralismo-brasileiro')!;
     const result = buildProfileResult({ catalog: 'ideology', id: ideology.id }, catalogs);
     expect(result.topMatch.category).not.toBe(ideology.category);
     // E o país mais próximo de todos é um histórico, na frente do melhor país atual.

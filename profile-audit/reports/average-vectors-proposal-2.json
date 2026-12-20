@@ -1,0 +1,286 @@
+{
+ "map": {
+  "socialismo-bukharinista": [
+   [
+    "personality",
+    "nikolai-bukharin"
+   ]
+  ],
+  "castilhismo": [
+   [
+    "personality",
+    "julio-de-castilhos"
+   ]
+  ],
+  "socialismo-lassalliano": [
+   [
+    "personality",
+    "ferdinand-lassalle"
+   ]
+  ],
+  "quilombismo": [
+   [
+    "personality",
+    "zumbi-dos-palmares"
+   ]
+  ],
+  "distributismo": [
+   [
+    "personality",
+    "gk-chesterton"
+   ]
+  ],
+  "nacionalismo-gaullista": [
+   [
+    "personality",
+    "charles-de-gaulle"
+   ],
+   [
+    "country",
+    "franca-de-gaulle"
+   ]
+  ],
+  "georgismo": [
+   [
+    "personality",
+    "henry-george"
+   ]
+  ],
+  "iluminismo": [
+   [
+    "personality",
+    "john-locke"
+   ],
+   [
+    "personality",
+    "voltaire"
+   ],
+   [
+    "personality",
+    "montesquieu"
+   ]
+  ],
+  "liberalismo-jacobino": [
+   [
+    "personality",
+    "maximilien-robespierre"
+   ],
+   [
+    "personality",
+    "georges-danton"
+   ]
+  ],
+  "republicanismo-kantiano": [
+   [
+    "personality",
+    "immanuel-kant"
+   ]
+  ],
+  "liberalismo-keynesiano": [
+   [
+    "personality",
+    "keynes"
+   ]
+  ],
+  "liberalismo-new-deal": [
+   [
+    "country",
+    "eua-new-deal"
+   ],
+   [
+    "personality",
+    "franklin-roosevelt"
+   ]
+  ],
+  "republicanismo-maquiavelico": [
+   [
+    "personality",
+    "maquiavel"
+   ]
+  ]
+ },
+ "new": {
+  "socialismo-bukharinista": {
+   "estrutura": 28.0,
+   "representacao": 40.9,
+   "poder": 66.9,
+   "imigracao": 28.1,
+   "diplomacia": 52.8,
+   "intervencao": 41.0,
+   "economia": 80.4,
+   "controle": 73.6,
+   "comercio": 66.1,
+   "religiao": 93.9,
+   "moral": 60.2,
+   "tecnologia": 77.7
+  },
+  "castilhismo": {
+   "estrutura": 68.7,
+   "representacao": 21.0,
+   "poder": 73.1,
+   "imigracao": 49.5,
+   "diplomacia": 42.6,
+   "intervencao": 66.9,
+   "economia": 57.9,
+   "controle": 75.4,
+   "comercio": 70.9,
+   "religiao": 87.2,
+   "moral": 15.5,
+   "tecnologia": 73.7
+  },
+  "socialismo-lassalliano": {
+   "estrutura": 13.8,
+   "representacao": 63.7,
+   "poder": 28.7,
+   "imigracao": 63.7,
+   "diplomacia": 67.5,
+   "intervencao": 36.3,
+   "economia": 90.0,
+   "controle": 85.0,
+   "comercio": 70.0,
+   "religiao": 85.0,
+   "moral": 70.0,
+   "tecnologia": 73.8
+  },
+  "quilombismo": {
+   "estrutura": 85.0,
+   "representacao": 62.5,
+   "poder": 31.2,
+   "imigracao": 25.0,
+   "diplomacia": 72.5,
+   "intervencao": 45.0,
+   "economia": 76.2,
+   "controle": 65.0,
+   "comercio": 65.0,
+   "religiao": 36.2,
+   "moral": 47.5,
+   "tecnologia": 38.8
+  },
+  "distributismo": {
+   "estrutura": 73.8,
+   "representacao": 80.0,
+   "poder": 36.3,
+   "imigracao": 70.0,
+   "diplomacia": 35.0,
+   "intervencao": 68.8,
+   "economia": 61.3,
+   "controle": 48.8,
+   "comercio": 76.3,
+   "religiao": 8.8,
+   "moral": 18.8,
+   "tecnologia": 26.3
+  },
+  "nacionalismo-gaullista": {
+   "estrutura": 16.3,
+   "representacao": 55.5,
+   "poder": 74.1,
+   "imigracao": 75.8,
+   "diplomacia": 69.0,
+   "intervencao": 34.0,
+   "economia": 60.6,
+   "controle": 76.9,
+   "comercio": 72.0,
+   "religiao": 45.2,
+   "moral": 21.6,
+   "tecnologia": 62.6
+  },
+  "georgismo": {
+   "estrutura": 61.3,
+   "representacao": 85.0,
+   "poder": 30.0,
+   "imigracao": 23.8,
+   "diplomacia": 22.5,
+   "intervencao": 75.0,
+   "economia": 35.0,
+   "controle": 33.8,
+   "comercio": 13.8,
+   "religiao": 36.3,
+   "moral": 32.5,
+   "tecnologia": 57.5
+  },
+  "iluminismo": {
+   "estrutura": 38.8,
+   "representacao": 66.5,
+   "poder": 29.2,
+   "imigracao": 44.8,
+   "diplomacia": 35.4,
+   "intervencao": 63.3,
+   "economia": 32.9,
+   "controle": 30.8,
+   "comercio": 35.8,
+   "religiao": 55.8,
+   "moral": 48.3,
+   "tecnologia": 56.3
+  },
+  "liberalismo-jacobino": {
+   "estrutura": 22.4,
+   "representacao": 59.6,
+   "poder": 56.9,
+   "imigracao": 52.5,
+   "diplomacia": 66.8,
+   "intervencao": 36.0,
+   "economia": 60.3,
+   "controle": 67.6,
+   "comercio": 68.2,
+   "religiao": 62.0,
+   "moral": 46.6,
+   "tecnologia": 48.8
+  },
+  "republicanismo-kantiano": {
+   "estrutura": 26.2,
+   "representacao": 48.8,
+   "poder": 40.0,
+   "imigracao": 33.8,
+   "diplomacia": 23.8,
+   "intervencao": 78.8,
+   "economia": 35.0,
+   "controle": 31.2,
+   "comercio": 26.2,
+   "religiao": 70.0,
+   "moral": 33.8,
+   "tecnologia": 53.8
+  },
+  "liberalismo-keynesiano": {
+   "estrutura": 37.5,
+   "representacao": 68.8,
+   "poder": 31.2,
+   "imigracao": 30.0,
+   "diplomacia": 17.5,
+   "intervencao": 63.7,
+   "economia": 57.5,
+   "controle": 63.7,
+   "comercio": 51.2,
+   "religiao": 83.8,
+   "moral": 57.5,
+   "tecnologia": 62.5
+  },
+  "liberalismo-new-deal": {
+   "estrutura": 34.5,
+   "representacao": 70.2,
+   "poder": 68.2,
+   "imigracao": 62.9,
+   "diplomacia": 59.0,
+   "intervencao": 37.2,
+   "economia": 65.9,
+   "controle": 79.8,
+   "comercio": 59.0,
+   "religiao": 39.1,
+   "moral": 26.1,
+   "tecnologia": 65.2
+  },
+  "republicanismo-maquiavelico": {
+   "estrutura": 49.8,
+   "representacao": 75.1,
+   "poder": 52.0,
+   "imigracao": 72.1,
+   "diplomacia": 66.0,
+   "intervencao": 25.7,
+   "economia": 49.6,
+   "controle": 68.8,
+   "comercio": 71.0,
+   "religiao": 51.5,
+   "moral": 44.0,
+   "tecnologia": 74.9
+  }
+ }
+}

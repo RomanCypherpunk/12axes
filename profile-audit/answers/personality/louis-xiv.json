@@ -75,27 +75,27 @@
     }
   },
   "imigracao": {
-    "personaBrief": "Luís XIV não conhecia política migratória nem multiculturalismo modernos; sua França era o patrimônio dinástico do rei, não uma nação étnica, e ele não tinha posição sobre fronteiras ou etnia como categoria política. O que ele exigia era uniformidade RELIGIOSA dentro do reino — a Revogação do Édito de Nantes (1685) expulsou os huguenotes por heresia, não por origem estrangeira, e essa lógica confessional só se projeta nas perguntas que tratam de unidade cultural/religiosa interna, não nas que tratam de fronteiras, etnia ou nacionalidade.",
+    "personaBrief": "Rei absolutista de 'um rei, uma fé, uma lei', Luís XIV revogou o Édito de Nantes e impôs o francês e a uniformidade religiosa, exigindo plena assimilação ao reino e rejeitando enclaves culturais ou pluralismo.",
     "answers": {
-      "imigracao_09": "N",
-      "imigracao_10": "N",
-      "imigracao_06": "D",
-      "imigracao_19": "D",
+      "imigracao_09": "C",
+      "imigracao_10": "D",
+      "imigracao_22": "D",
+      "imigracao_19": "CT",
       "imigracao_04": "D",
-      "imigracao_15": "D",
-      "imigracao_07": "C",
-      "imigracao_20": "D",
-      "imigracao_17": "D",
+      "imigracao_15": "C",
+      "imigracao_07": "CT",
+      "imigracao_20": "DT",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "D",
+      "imigracao_23": "C",
       "imigracao_08": "D",
-      "imigracao_02": "D",
-      "imigracao_18": "D",
-      "imigracao_05": "D",
-      "imigracao_03": "D",
-      "imigracao_01": "D",
-      "imigracao_14": "N",
-      "imigracao_16": "D",
+      "imigracao_02": "DT",
+      "imigracao_18": "DT",
+      "imigracao_05": "C",
+      "imigracao_21": "C",
+      "imigracao_01": "CT",
+      "imigracao_14": "D",
+      "imigracao_16": "DT",
       "imigracao_12": "N"
     }
   },
@@ -175,28 +175,28 @@
     }
   },
   "controle": {
-    "personaBrief": "O colbertismo foi um dirigismo fiscal-régio incomumente sistemático para a época: manufaturas reais subvencionadas, tarifas protecionistas, monopólios de comércio e controle cambial a serviço do tesouro do rei — mais desenvolvido que o dirigismo rudimentar de outros monarcas pré-modernos, ainda que distante de um Banco Central ou planejamento macroeconômico moderno.",
+    "personaBrief": "Com Colbert, Luís XIV praticou mercantilismo dirigido pelo Estado: manufaturas reais, companhias privilegiadas, tarifas protecionistas, regulação de guildas e controle da moeda, sem qualquer noção de livre mercado ou banco central independente.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "N",
       "controle_20": "DT",
-      "controle_19": "C",
-      "controle_14": "D",
+      "controle_19": "N",
+      "controle_14": "DT",
       "controle_07": "CT",
-      "controle_04": "D",
-      "controle_02": "D",
+      "controle_04": "DT",
+      "controle_02": "DT",
       "controle_17": "CT",
       "controle_16": "D",
-      "controle_10": "C",
+      "controle_21": "D",
       "controle_06": "D",
       "controle_08": "N",
-      "controle_13": "D",
-      "controle_01": "C",
+      "controle_13": "C",
+      "controle_01": "CT",
+      "controle_11": "CT",
+      "controle_22": "D",
       "controle_15": "C",
-      "controle_03": "C",
-      "controle_12": "N",
+      "controle_12": "DT",
       "controle_18": "DT",
-      "controle_09": "CT",
-      "controle_11": "CT"
+      "controle_09": "C"
     }
   },
   "comercio": {
@@ -298,5 +298,16 @@
       "tecnologia_14": "D",
       "tecnologia_11": "C"
     }
+  },
+  "archetype": {
+    "economia": "economia-4-4",
+    "comercio": "comercio-5",
+    "estrutura": "estrutura-3-5",
+    "representacao": "representacao-5-4",
+    "controle-social": "controle-social-4-3",
+    "sociedade": "sociedade-4-1",
+    "nacao": "nacao-3-3",
+    "geopolitica": "geopolitica-4-4",
+    "tecnologia": "tecnologia-3-2"
   }
 }

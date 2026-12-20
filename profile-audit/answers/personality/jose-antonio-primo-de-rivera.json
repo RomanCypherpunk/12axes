@@ -150,27 +150,27 @@
     }
   },
   "economia": {
-    "personaBrief": "Primo de Rivera pregava uma 'terceira via' entre capitalismo e marxismo: defendia a propriedade privada e a iniciativa individual como base da nação, mas exigia que servissem a uma função social, reservando ao Estado apenas a nacionalização do crédito bancário e a expropriação de latifúndios improdutivos.",
+    "personaBrief": "Como fundador da Falange e teórico do nacional-sindicalismo, José Antonio rejeitava tanto o capitalismo liberal quanto o marxismo: defendia nacionalizar o crédito bancário, reforma agrária e a organização da produção em sindicatos verticais sob o Estado, preservando a propriedade como função social.",
     "answers": {
-      "economia_05": "DT",
+      "economia_05": "D",
       "economia_06": "D",
       "economia_07": "C",
       "economia_13": "C",
-      "economia_03": "D",
+      "economia_03": "C",
       "economia_14": "N",
-      "economia_19": "N",
-      "economia_16": "D",
-      "economia_17": "N",
-      "economia_12": "N",
-      "economia_04": "C",
-      "economia_11": "DT",
-      "economia_18": "C",
+      "economia_19": "C",
+      "economia_16": "DT",
+      "economia_17": "CT",
+      "economia_12": "D",
+      "economia_04": "D",
+      "economia_11": "C",
+      "economia_18": "D",
       "economia_15": "C",
-      "economia_20": "C",
-      "economia_01": "D",
-      "economia_10": "D",
-      "economia_09": "D",
-      "economia_02": "C",
+      "economia_20": "D",
+      "economia_01": "C",
+      "economia_10": "DT",
+      "economia_09": "C",
+      "economia_02": "D",
       "economia_08": "C"
     }
   },
@@ -298,5 +298,16 @@
       "tecnologia_14": "C",
       "tecnologia_11": "N"
     }
+  },
+  "archetype": {
+    "economia": "economia-4-1",
+    "comercio": "comercio-4",
+    "estrutura": "estrutura-3-2",
+    "representacao": "representacao-3-4",
+    "controle-social": "controle-social-4-1",
+    "sociedade": "sociedade-4-3",
+    "nacao": "nacao-3-4",
+    "geopolitica": "geopolitica-4-2",
+    "tecnologia": "tecnologia-3-2"
   }
 }

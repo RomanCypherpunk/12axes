@@ -1,0 +1,322 @@
+{
+ "map": {
+  "socialismo-blanquista": [
+   [
+    "personality",
+    "auguste-blanqui"
+   ]
+  ],
+  "socialismo-bolivariano": [
+   [
+    "personality",
+    "hugo-chavez"
+   ],
+   [
+    "personality",
+    "nicolas-maduro"
+   ],
+   [
+    "country",
+    "venezuela-de-chavez"
+   ],
+   [
+    "country",
+    "venezuela"
+   ],
+   [
+    "party",
+    "partido-socialista-unido-da-venezuela"
+   ]
+  ],
+  "socialismo-denguista": [
+   [
+    "personality",
+    "deng-xiaoping"
+   ],
+   [
+    "country",
+    "china-de-deng-xiaoping"
+   ]
+  ],
+  "socialismo-juche": [
+   [
+    "personality",
+    "kim-il-sung"
+   ],
+   [
+    "personality",
+    "kim-jong-un"
+   ],
+   [
+    "country",
+    "coreia-do-norte"
+   ],
+   [
+    "country",
+    "coreia-do-norte-de-kim-il-sung"
+   ]
+  ],
+  "marxismo-leninismo": [
+   [
+    "personality",
+    "lenin"
+   ]
+  ],
+  "comunismo-maoista": [
+   [
+    "personality",
+    "mao-zedong"
+   ],
+   [
+    "country",
+    "china-maoista"
+   ]
+  ],
+  "socialismo-marxista": [
+   [
+    "personality",
+    "karl-marx"
+   ],
+   [
+    "personality",
+    "friedrich-engels"
+   ]
+  ],
+  "socialismo-pol-potista": [
+   [
+    "personality",
+    "pol-pot"
+   ],
+   [
+    "country",
+    "camboja-do-khmer-vermelho-pol-pot"
+   ]
+  ],
+  "socialismo-chines": [
+   [
+    "personality",
+    "jiang-zemin"
+   ],
+   [
+    "country",
+    "china"
+   ],
+   [
+    "country",
+    "shenzhen"
+   ],
+   [
+    "personality",
+    "xi-jinping"
+   ],
+   [
+    "personality",
+    "deng-xiaoping"
+   ],
+   [
+    "personality",
+    "wang-huning"
+   ],
+   [
+    "personality",
+    "zhou-enlai"
+   ]
+  ],
+  "socialismo-stalinista": [
+   [
+    "personality",
+    "stalin"
+   ],
+   [
+    "country",
+    "uniao-sovietica-urss"
+   ]
+  ],
+  "comunismo-tan-malakista": [
+   [
+    "personality",
+    "tan-malaka"
+   ]
+  ],
+  "socialismo-titoista": [
+   [
+    "country",
+    "iugoslavia-socialista"
+   ],
+   [
+    "personality",
+    "tito"
+   ]
+  ]
+ },
+ "new": {
+  "socialismo-blanquista": {
+   "estrutura": 19.9,
+   "representacao": 44.3,
+   "poder": 46.0,
+   "imigracao": 41.4,
+   "diplomacia": 80.2,
+   "intervencao": 38.8,
+   "economia": 87.7,
+   "controle": 77.0,
+   "comercio": 66.9,
+   "religiao": 98.8,
+   "moral": 61.0,
+   "tecnologia": 77.2
+  },
+  "socialismo-bolivariano": {
+   "estrutura": 16.8,
+   "representacao": 40.5,
+   "poder": 77.6,
+   "imigracao": 39.0,
+   "diplomacia": 57.8,
+   "intervencao": 56.6,
+   "economia": 91.3,
+   "controle": 89.7,
+   "comercio": 78.7,
+   "religiao": 43.6,
+   "moral": 45.0,
+   "tecnologia": 49.4
+  },
+  "socialismo-denguista": {
+   "estrutura": 33.9,
+   "representacao": 16.1,
+   "poder": 86.9,
+   "imigracao": 68.7,
+   "diplomacia": 57.2,
+   "intervencao": 52.9,
+   "economia": 56.5,
+   "controle": 65.9,
+   "comercio": 48.9,
+   "religiao": 83.3,
+   "moral": 38.3,
+   "tecnologia": 74.5
+  },
+  "socialismo-juche": {
+   "estrutura": 7.0,
+   "representacao": 8.9,
+   "poder": 94.5,
+   "imigracao": 88.9,
+   "diplomacia": 85.5,
+   "intervencao": 36.1,
+   "economia": 86.6,
+   "controle": 89.8,
+   "comercio": 93.1,
+   "religiao": 87.7,
+   "moral": 26.8,
+   "tecnologia": 69.2
+  },
+  "marxismo-leninismo": {
+   "estrutura": 16.2,
+   "representacao": 22.5,
+   "poder": 83.8,
+   "imigracao": 20.0,
+   "diplomacia": 66.2,
+   "intervencao": 26.2,
+   "economia": 88.8,
+   "controle": 88.8,
+   "comercio": 78.8,
+   "religiao": 96.2,
+   "moral": 53.8,
+   "tecnologia": 71.2
+  },
+  "comunismo-maoista": {
+   "estrutura": 11.3,
+   "representacao": 22.5,
+   "poder": 93.2,
+   "imigracao": 57.5,
+   "diplomacia": 80.0,
+   "intervencao": 36.0,
+   "economia": 91.9,
+   "controle": 95.6,
+   "comercio": 86.9,
+   "religiao": 93.8,
+   "moral": 45.0,
+   "tecnologia": 66.9
+  },
+  "socialismo-marxista": {
+   "estrutura": 26.9,
+   "representacao": 63.1,
+   "poder": 51.2,
+   "imigracao": 20.6,
+   "diplomacia": 44.4,
+   "intervencao": 72.5,
+   "economia": 86.9,
+   "controle": 78.8,
+   "comercio": 38.1,
+   "religiao": 93.2,
+   "moral": 74.3,
+   "tecnologia": 68.2
+  },
+  "socialismo-pol-potista": {
+   "estrutura": 1.2,
+   "representacao": 8.2,
+   "poder": 98.2,
+   "imigracao": 96.2,
+   "diplomacia": 85.0,
+   "intervencao": 43.8,
+   "economia": 91.2,
+   "controle": 88.1,
+   "comercio": 97.5,
+   "religiao": 94.4,
+   "moral": 33.1,
+   "tecnologia": 9.4
+  },
+  "socialismo-chines": {
+   "estrutura": 16.2,
+   "representacao": 14.2,
+   "poder": 91.5,
+   "imigracao": 71.6,
+   "diplomacia": 62.2,
+   "intervencao": 40.8,
+   "economia": 67.1,
+   "controle": 78.5,
+   "comercio": 53.9,
+   "religiao": 85.7,
+   "moral": 34.4,
+   "tecnologia": 75.5
+  },
+  "socialismo-stalinista": {
+   "estrutura": 1.9,
+   "representacao": 11.8,
+   "poder": 96.9,
+   "imigracao": 57.5,
+   "diplomacia": 81.2,
+   "intervencao": 18.1,
+   "economia": 95.7,
+   "controle": 98.8,
+   "comercio": 87.5,
+   "religiao": 97.5,
+   "moral": 35.6,
+   "tecnologia": 74.3
+  },
+  "comunismo-tan-malakista": {
+   "estrutura": 24.8,
+   "representacao": 72.1,
+   "poder": 42.0,
+   "imigracao": 28.3,
+   "diplomacia": 61.7,
+   "intervencao": 55.0,
+   "economia": 90.1,
+   "controle": 87.7,
+   "comercio": 82.4,
+   "religiao": 78.6,
+   "moral": 44.3,
+   "tecnologia": 70.1
+  },
+  "socialismo-titoista": {
+   "estrutura": 78.0,
+   "representacao": 27.5,
+   "poder": 82.5,
+   "imigracao": 27.5,
+   "diplomacia": 52.5,
+   "intervencao": 66.2,
+   "economia": 78.8,
+   "controle": 68.8,
+   "comercio": 55.0,
+   "religiao": 82.5,
+   "moral": 47.5,
+   "tecnologia": 72.5
+  }
+ }
+}
