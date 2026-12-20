@@ -9,6 +9,7 @@ export const IT = {
     prefix: '/it',
     home: 'Home',
     navBooks: 'Libri',
+    navValues: 'Valori',
     navArchetypes: 'Archetipi',
     navIdeologies: 'Ideologie',
     navCountries: 'Paesi',

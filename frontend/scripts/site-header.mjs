@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 export const SITE_HEADER_CSS = readFileSync(fileURLToPath(new URL('./site-header.css', import.meta.url)), 'utf8');
 
-const BURGER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+const BURGER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>';
 const CARET = '<svg class="sh-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
 const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
 // Bandeiras do seletor de idioma (Brasil, EUA, Espanha, Alemanha, Itália, Rússia, França); o mesmo desenho vive em src/components/editorial/SiteNav.tsx.
@@ -54,6 +54,7 @@ export function siteHeader({ L, basePath, current, webView, themeToggle = false 
   const home = prefix || '/';
   const links = [
     ['books', L.s.navBooks],
+    ['values', L.s.navValues],
     ['archetype', L.s.navArchetypes],
     ['ideologies', L.s.navIdeologies],
     ['personalities', L.s.navPersonalities],
@@ -74,7 +75,7 @@ export function siteHeader({ L, basePath, current, webView, themeToggle = false 
   const theme = themeToggle ? `<button class="sh-theme" type="button" data-theme-toggle aria-label="${esc(THEME_LABEL[L.locale] ?? THEME_LABEL.en)}" title="${esc(THEME_LABEL[L.locale] ?? THEME_LABEL.en)}">${THEME_ICONS}</button>` : '';
   return `<header class="sh"><div class="sh-wrap">
   <a class="sh-logo" href="${home}" aria-label="12 axes"><b>12</b><span>axes</span></a>
-  <nav class="sh-links" aria-label="${esc(L.s.navCatalog)}">${links}${theme ? '' : langLinks}</nav>
-  <div class="sh-actions">${theme ? `<div class="sh-prefs">${langLinks}${theme}</div>` : ''}${web}<a class="sh-btn sh-btn-primary sh-start" href="${home}">${esc(L.s.navStart)} ${ARROW}</a><details class="sh-menu"><summary aria-label="${esc(L.s.navCatalog)}">${BURGER}</summary><div class="sh-menu-list">${links}<a class="sh-btn sh-btn-primary" href="${home}">${esc(L.s.navStart)} ${ARROW}</a></div></details></div>
+  <nav class="sh-links" aria-label="${esc(L.s.navCatalog)}">${links}</nav>
+  <div class="sh-actions">${theme ? `<div class="sh-prefs">${langLinks}${theme}</div>` : langLinks}${web}<a class="sh-btn sh-btn-primary sh-start" href="${home}">${esc(L.s.navStart)} ${ARROW}</a><details class="sh-menu"><summary aria-label="${esc(L.s.navCatalog)}">${BURGER}<span>Menu</span></summary><div class="sh-menu-list">${links}<a class="sh-btn sh-btn-primary" href="${home}">${esc(L.s.navStart)} ${ARROW}</a></div></details></div>
 </div></header>`;
 }

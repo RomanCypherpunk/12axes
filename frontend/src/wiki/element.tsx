@@ -4,7 +4,8 @@ import type { Axis, QuizResult } from '../types/quiz';
 import type { Religion } from '../utils/religion';
 import type { Lang } from './engine/result.ts';
 import type { WikiFilterAxis, WikiFilterSection } from './WikiFilter';
-import { applyPerspective, WIKI_FILTER_TEXT, WIKI_LIST_TEXT, WIKI_TEXT, WIKI_ARCHETYPES_TEXT, type WikiKind } from './strings';
+import { applyPerspective, WIKI_FILTER_TEXT, WIKI_LIST_TEXT, WIKI_TEXT, WIKI_ARCHETYPES_TEXT, WIKI_VALUES_TEXT, type WikiKind } from './strings';
+import { WikiValuesIndex, type WikiValueItem } from './WikiValuesIndex';
 import { WikiCatalogIndex, type WikiListItem } from './WikiCatalogIndex';
 import { WikiArchetypesIndex } from './WikiArchetypesIndex';
 import { ARCHETYPES } from '../data/archetypes';
@@ -35,12 +36,23 @@ export interface ArchetypesProps {
   lang: Lang;
 }
 
-export type WikiProps = ProfileProps | IndexProps | ArchetypesProps;
+export interface ValuesProps {
+  kind: 'values';
+  lang: Lang;
+  items: WikiValueItem[];
+  groups: { id: string; label: string; count: number }[];
+  axes?: WikiFilterAxis[];
+}
+
+export type WikiProps = ProfileProps | IndexProps | ArchetypesProps | ValuesProps;
 
 export function wikiElement(props: WikiProps) {
   const text = WIKI_TEXT[props.lang];
   if (props.kind === 'index') {
     return <WikiCatalogIndex items={props.items} groups={props.groups} groupColors={props.groupColors} text={text} list={WIKI_LIST_TEXT[props.lang][props.catalog]} axes={props.axes} sections={props.sections} filterText={WIKI_FILTER_TEXT[props.lang]} />;
+  }
+  if (props.kind === 'values') {
+    return <WikiValuesIndex items={props.items} groups={props.groups} text={text} list={WIKI_VALUES_TEXT[props.lang]} axes={props.axes} filterText={WIKI_FILTER_TEXT[props.lang]} />;
   }
   if (props.kind === 'archetypes') {
     const { title, lead } = WIKI_ARCHETYPES_TEXT[props.lang];

@@ -9,6 +9,7 @@ export const RU = {
     prefix: '/ru',
     home: 'Главная',
     navBooks: 'Книги',
+    navValues: 'Ценности',
     navArchetypes: 'Архетипы',
     navIdeologies: 'Идеологии',
     navCountries: 'Страны',

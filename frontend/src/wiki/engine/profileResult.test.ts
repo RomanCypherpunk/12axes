@@ -17,6 +17,13 @@ describe('buildProfileResult', () => {
     expect(b.topMatch.name).toBe(en.ideologies.find((i) => i.id === a.topMatch.ideologyId)!.name);
   });
 
+  it('oito valores, com texto no idioma pedido', () => {
+    const r = buildProfileResult({ catalog: 'personality', id: 'donald-trump' }, de);
+    expect(r.politicalValues).toHaveLength(8);
+    const first = r.politicalValues![0];
+    expect(first.name).toBe(de.valueText!.get(first.valueId)?.name || de.valueEnglish.get(first.valueId)!.name);
+  });
+
   it('eixos iguais ao vetor do perfil', () => {
     const r = buildProfileResult({ catalog: 'personality', id: 'donald-trump' }, pt);
     const vector = pt.vectors.personality.get('donald-trump')!;

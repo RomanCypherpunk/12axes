@@ -85,7 +85,6 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .e-nav-links.e-open .e-lang-menu{left:0;right:auto}
 @media (prefers-reduced-motion:reduce){.e-lang-caret{transition:none}}
 .e-menu-btn{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
-.e-menu-btn span{display:block;width:22px;height:2px;background:var(--tinta);margin:5px auto;border-radius:2px}
 @media (max-width:1260px){.e-menu-btn{display:block}}
 
 /* hero */
@@ -2098,12 +2097,6 @@ html[data-quiz-theme="dark"] :is(.e-logoimg,.e-match .e-logobig,.e-ppl-logo-lg,.
 /* "Reiniciar quiz": contornado como no claro */
 html[data-quiz-theme="dark"] .e-nav .e-nav-actions .e-btn-primary{background:#121513;color:#F4F1E8;border-color:#2E7D5F}
 html[data-quiz-theme="dark"] .e-nav .e-nav-actions .e-btn-primary:hover:not(:disabled){background:rgba(46,125,95,.18)}
-.e-nav-prefs{display:flex;align-items:center;gap:2px;padding:2px;border:1.5px solid #D2CEC2;border-radius:999px}
-.e-nav-prefs .e-lang>summary{height:36px;border-color:transparent}
-.e-nav-prefs .theme-toggle{width:36px;height:36px;border-color:transparent;color:#6F736E}
-html[data-quiz-theme="dark"] .e-nav-prefs{border-color:#3A403B}
-html[data-quiz-theme="dark"] .e-nav-prefs .e-lang>summary{border-color:transparent}
-html[data-quiz-theme="dark"] .e-nav-prefs .theme-toggle{border-color:transparent;color:#B5B3A8}
 html[data-quiz-theme="dark"] .e-share-stage{background:linear-gradient(165deg,#1E2420 0%,#171B18 55%,#101311 100%)}
 html[data-quiz-theme="dark"] .e-share-stage::before{background:radial-gradient(60% 70% at 50% 30%,rgba(255,255,255,.07),rgba(255,255,255,0) 70%)}
 html[data-quiz-theme="dark"] .e-share-stage::after{background:radial-gradient(closest-side,rgba(0,0,0,.6),rgba(0,0,0,0))}
@@ -2219,3 +2212,17 @@ html[data-quiz-theme="dark"] .ed .e-btn.e-btn-share{--cat:var(--cat-base,var(--i
 .e-religion-filter-track::after { content: ''; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: #fff; transition: transform 0.2s; }
 .e-religion-filter [aria-checked='true'] .e-religion-filter-track { background: var(--cat-base, var(--cat, #2b2b2b)); }
 .e-religion-filter [aria-checked='true'] .e-religion-filter-track::after { transform: translateX(12px); }
+
+/* Menu em gaveta lateral, em qualquer largura: as páginas ficam fora da barra. */
+.e-nav-right{display:flex;align-items:center;gap:20px}
+.e-nav-right .e-nav-actions .e-pref-group{gap:10px;padding:3px 6px}
+@media (max-width:720px){.e-nav-right{gap:12px}.e-nav-right .e-nav-actions .e-pref-group{gap:6px;padding:2px 4px}}
+.ed.e-nav .e-nav-links{display:flex;visibility:hidden;position:absolute;top:0;right:0;left:auto;width:min(320px,86vw);height:100vh;height:100dvh;overflow-y:auto;flex-direction:column;align-items:stretch;gap:2px;padding:14px 16px 24px;background:var(--papel);border:0;border-left:1px solid var(--borda);font-size:17px;transform:translateX(100%);transition:transform .22s ease,visibility .22s;z-index:40}
+.ed.e-nav .e-nav-links.e-open{visibility:visible;transform:none;box-shadow:0 0 0 100vmax rgba(16,16,16,.45)}
+.ed.e-nav .e-nav-links a{width:auto;padding:12px 14px;border-radius:10px;color:var(--tinta);font-weight:600}
+.ed.e-nav .e-nav-links a:hover,.ed.e-nav .e-nav-links a[aria-current]{background:color-mix(in srgb,var(--tinta) 8%,transparent)}
+.e-nav-close{align-self:flex-end;width:40px;height:40px;flex:none;border:1px solid var(--borda);border-radius:10px;background:none;color:var(--tinta);font-size:16px;cursor:pointer}
+.ed.e-nav .e-menu-btn{display:inline-flex;align-items:center;gap:8px;width:auto;height:42px;padding:0 14px;border:1.5px solid #D2CEC2;border-radius:12px;color:var(--tinta);font:inherit;font-size:14px;font-weight:600}
+.e-menu-btn svg{width:20px;height:20px;flex:none}
+.ed.e-nav.is-tinted .e-menu-btn{color:#fff;border-color:rgba(255,255,255,.55)}
+@media (prefers-reduced-motion:reduce){.ed.e-nav .e-nav-links{transition:none}}

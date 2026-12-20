@@ -74,3 +74,16 @@ html[data-quiz-theme="dark"] .sh .sh-prefs .sh-lang>summary,html[data-quiz-theme
 .sh.is-tinted .sh-prefs{border-color:rgba(255,255,255,.35)}
 .sh.is-tinted .sh-prefs .sh-lang>summary,.sh.is-tinted .sh-prefs .sh-theme{border-color:transparent}
 .sh.is-tinted .sh-btn{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+
+/* Menu em gaveta lateral, em qualquer largura: as páginas ficam fora da barra. */
+.sh:has(.sh-menu) .sh-links{display:none}
+.sh .sh-menu{display:block}
+.sh .sh-menu>summary{display:inline-flex;align-items:center;gap:8px;width:auto;height:42px;padding:0 14px;border:1.5px solid #D2CEC2;border-radius:12px;font-size:14px;font-weight:600}
+.sh .sh-menu>summary svg{width:20px;height:20px;fill:currentColor;stroke:none}
+.sh .sh-menu[open]>summary{position:fixed;top:14px;right:16px;z-index:61;background:#FFFDF8}
+.sh .sh-menu-list{position:absolute;position:fixed;top:0;right:0;width:min(320px,86vw);height:100vh;height:100dvh;max-height:none;gap:2px;padding:68px 16px 24px;border-width:0 0 0 1px;border-radius:0;box-shadow:0 0 0 100vmax rgba(16,16,16,.45);font-size:17px}
+.sh .sh-menu-list>a:not(.sh-btn){font-weight:600}
+html[data-quiz-theme="dark"] .sh .sh-menu-list,html[data-quiz-theme="dark"] .sh .sh-menu[open]>summary{background:#181C19;border-color:#2D332F}
+html[data-quiz-theme="dark"] .sh .sh-menu>summary,html[data-quiz-theme="dark"] .sh .sh-menu-list>a:not(.sh-btn){color:#ECE8DC}
+html[data-quiz-theme="dark"] .sh .sh-menu-list>a[aria-current]{background:#252B27}
+.sh.is-tinted .sh-menu[open]>summary{color:#101010;background:#FFFDF8}

@@ -15,6 +15,7 @@ import { axisDimensions, bottomOf, IDEOLOGY_TOP, PERSONALITY_TOP, COUNTRY_TOP, P
 import { rankOutliers, strongestTension, type AxisText } from './outliers.ts';
 import { normalizeReligion } from './religion.ts';
 import { round1, type Vector } from './score.ts';
+import { resolveValues, type ValueCategory, type ValueText } from './values.ts';
 
 export type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh' | 'hi';
 
@@ -44,7 +45,10 @@ export interface WikiCatalogs {
   vectors: { ideology: Map<string, Vector>; personality: Map<string, Vector>; country: Map<string, Vector>; party: Map<string, Vector> };
   /** Ids na ordem de ideology-profiles.json (AxisOutlierService e AxisTensionService iteram nessa ordem). */
   ideologyProfileOrder: string[];
+  valueCategories: ValueCategory[];
   /** Textos dos valores no idioma (null em pt) e em inglês (o reserva do backend). */
+  valueText: ValueText | null;
+  valueEnglish: ValueText;
 }
 
 /** Percentis que o backend também devolve, guardados à parte só para o teste de paridade. */
@@ -315,6 +319,7 @@ export function computeResult(vector: Vector, rawReligion: string | null, catalo
       match: partyMatch(ranked, vectors.party)
     })),
     bottomPartyMatches: bottomOf(parties).map((ranked) => partyMatch(ranked, vectors.party)),
+    politicalValues: resolveValues(catalogs.valueCategories, user, religion, catalogs.valueText, catalogs.valueEnglish),
     elections: []
   };
 }

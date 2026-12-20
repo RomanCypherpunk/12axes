@@ -8,6 +8,7 @@ export function CatalogLinks({ current, showCompare = true }: { current?: 'compa
   return (
     <>
       <a href={`${prefix}/books`}>{t.navBooks}</a>
+      <a href={`${prefix}/values`}>{t.navValues}</a>
       <a href={`${prefix}/archetype`}>{t.navArchetypes}</a>
       <a href={`${prefix}/ideologies`}>{t.navIdeologies}</a>
       <a href={`${prefix}/personalities`}>{t.navPersonalities}</a>
@@ -86,10 +87,27 @@ export function LangToggle() {
   );
 }
 
-/** Menu principal: em linha no desktop e, no celular, aberto pelo MenuButton; qualquer clique nele o fecha. */
+/** Menu principal: gaveta lateral aberta pelo MenuButton; um clique nela ou fora dela, ou Esc, a fecha. */
 export function NavLinks({ open, onClose, children }: { open: boolean; onClose: () => void; children: ReactNode }) {
+  const ref = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (event: Event) => {
+      const target = event.target as Element;
+      if (event instanceof KeyboardEvent ? event.key === 'Escape' : !ref.current?.contains(target) && !target.closest?.('.e-menu-btn')) onClose();
+    };
+    document.addEventListener('click', close);
+    document.addEventListener('keydown', close);
+    return () => {
+      document.removeEventListener('click', close);
+      document.removeEventListener('keydown', close);
+    };
+  }, [open, onClose]);
   return (
-    <nav className={open ? 'e-nav-links e-open' : 'e-nav-links'} aria-label={t.mainNavAria} onClick={onClose}>
+    <nav ref={ref} className={open ? 'e-nav-links e-open' : 'e-nav-links'} aria-label={t.mainNavAria} onClick={onClose}>
+      <button type="button" className="e-nav-close" aria-label={t.menuAria}>
+        ✕
+      </button>
       {children}
     </nav>
   );
@@ -98,9 +116,10 @@ export function NavLinks({ open, onClose, children }: { open: boolean; onClose: 
 export function MenuButton({ open, onToggle }: { open: boolean; onToggle: () => void }) {
   return (
     <button className="e-menu-btn" type="button" aria-label={t.menuAria} aria-expanded={open} onClick={onToggle}>
-      <span />
-      <span />
-      <span />
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" />
+      </svg>
+      Menu
     </button>
   );
 }

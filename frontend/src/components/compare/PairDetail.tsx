@@ -12,6 +12,7 @@ import type { CompareShareData } from '../../utils/compareShareCard';
 import type { NavSection } from './ComparePage';
 import { CountriesPair, PartiesPair, PersonalitiesPair, type NearbyPeople } from './ComparePeopleNearby';
 import { CompareArchetypes } from './CompareArchetypes';
+import { CompareSharedValues, ComparePeopleValues } from './ComparePeopleValues';
 import { findArchetypes } from '../../utils/archetype';
 
 export type Names = string[];
@@ -132,7 +133,7 @@ export function usePairShare(loaded: Loaded | null, profiles: CompareProfiles | 
 
 // Países, personalidades e partidos lado a lado (as duas pessoas ao mesmo tempo), depois os arquétipos: o de cada um.
 export function buildDetail(
-  { results }: Loaded,
+  { results, common }: Loaded,
   { profiles }: CompareProfiles,
   names: Names,
   people: PersonResult[]
@@ -145,11 +146,25 @@ export function buildDetail(
   });
   const hasArchetypes = archetypes.length === 2;
 
+  const hasValues = results.some((result) => (result.politicalValues?.length ?? 0) > 0);
+  const first = results[0].politicalValues ?? [];
+  const second = results[1].politicalValues ?? [];
+  const shared = first.filter((value) => second.some((other) => other.categoryId === value.categoryId && other.valueId === value.valueId));
+  const sharedReligion = people[0].religion === people[1].religion ? people[0].religion : null;
   const nearby = (
     <>
       <CountriesPair id="cmp-paises" title={t.comparePageCountriesTitle} people={nearbyPeople} />
       <PersonalitiesPair id="cmp-personalidades" title={t.peoplePersonalitiesTitle} people={nearbyPeople} />
       {showParties && <PartiesPair id="cmp-partidos" title={t.comparePagePartiesTitle} people={nearbyPeople} />}
+      <ComparePeopleValues
+        id="cmp-valores"
+        title={t.peopleValuesTitle}
+        people={[
+          { name: names[0], result: results[0], religion: people[0].religion },
+          { name: names[1], result: results[1], religion: people[1].religion }
+        ]}
+      />
+      <CompareSharedValues id="cmp-valores-comuns" title={t.peopleSharedValuesTitle} values={shared} category={common.category} religion={sharedReligion} />
       {hasArchetypes && <CompareArchetypes id="cmp-arquetipos" title={t.peopleArchetypesTitle} entries={archetypes} />}
     </>
   );
@@ -158,6 +173,8 @@ export function buildDetail(
     { id: 'cmp-paises', label: () => t.comparePageNavCountries },
     { id: 'cmp-personalidades', label: () => t.peopleNavPersonalities },
     ...(showParties ? [{ id: 'cmp-partidos', label: () => t.comparePageNavParties }] : []),
+    ...(hasValues ? [{ id: 'cmp-valores', label: () => t.peopleNavValues }] : []),
+    ...(shared.length > 0 ? [{ id: 'cmp-valores-comuns', label: () => t.peopleNavSharedValues }] : []),
     ...(hasArchetypes ? [{ id: 'cmp-arquetipos', label: () => t.peopleArchetypesTitle }] : [])
   ];
   return { nearby, nav };

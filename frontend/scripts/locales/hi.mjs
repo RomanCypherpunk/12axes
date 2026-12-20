@@ -14,6 +14,7 @@ export const HI = {
     prefix: '/hi',
     home: 'होम',
     navBooks: 'किताबें',
+    navValues: 'मूल्य',
     navArchetypes: 'आर्केटाइप',
     navIdeologies: 'विचारधाराएँ',
     navCountries: 'देश',

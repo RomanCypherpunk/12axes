@@ -10,6 +10,7 @@ export const ZH = {
     prefix: '/zh',
     home: '首页',
     navBooks: '书籍',
+    navValues: '价值观',
     navArchetypes: '原型',
     navIdeologies: '意识形态',
     navCountries: '国家',

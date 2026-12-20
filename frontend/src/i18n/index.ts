@@ -151,6 +151,11 @@ export interface Strings {
   navFaq: string;
   navBooks: string;
   navArchetypes: string;
+  navValues: string;
+  peopleValuesTitle: string;
+  peopleSharedValuesTitle: string;
+  peopleNavValues: string;
+  peopleNavSharedValues: string;
   navIdeologies: string;
   navPersonalities: string;
   navCountries: string;

@@ -13,7 +13,7 @@ import { SITE_HEADER_CSS } from './site-header.mjs';
 import { writeTreeData } from './tree-data.mjs';
 import { personalitiesIndexPage, PERSONALITIES_CSS } from './personalities-index.mjs';
 import { PROFILE_CSS } from './personality-page.mjs';
-import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, wikiArchetypesPage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
+import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, wikiArchetypesPage, wikiValuesIndexPage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
 import { COUNTRY_PAGE_CSS } from './country-page.mjs';
 import { COUNTRIES_CSS } from './countries-index.mjs';
 import { booksIndexPage, BOOKS_CSS } from './books-index.mjs';
@@ -89,6 +89,7 @@ const STR = {
     home: 'Início',
     navBooks: 'Livros',
     navArchetypes: 'Arquétipos',
+    navValues: 'Valores',
     navIdeologies: 'Ideologias',
     navCountries: 'Países',
     navCompare: 'Comparar',
@@ -140,6 +141,7 @@ const STR = {
     home: 'Home',
     navBooks: 'Books',
     navArchetypes: 'Archetypes',
+    navValues: 'Values',
     navIdeologies: 'Ideologies',
     navCountries: 'Countries',
     navCompare: 'Compare',
@@ -503,6 +505,7 @@ function seoHomeContent(locale) {
   const prefix = L.prefix;
   const nav = [
     ['books', L.navBooks],
+    ['values', L.navValues],
     ['archetype', L.navArchetypes],
     ['ideologies', L.navIdeologies],
     ['personalities', L.navPersonalities],
@@ -588,6 +591,7 @@ async function renderLocale(locale, WIKI_ASSETS) {
   buildIndexes(L).forEach(write);
   policyPages(L, { site: SITE, gaSnippet: GOOGLE_ANALYTICS_SNIPPET, escapeHtml }).forEach(write);
   // Listas e perfis: componentes da página de resultados (scripts/wiki-ssr.mjs, src/wiki).
+  write(wikiValuesIndexPage(wikiServer, wikiCatalogs, L, wikiCtx));
   write(wikiArchetypesPage(wikiServer, L, wikiCtx));
   write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'ideology', { ...wikiCtx, title: L.s.ideologiesIndexTitle(L.ideologies.length), description: L.s.ideologiesIndexDesc(L.ideologies.length) }));
   write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'country', { ...wikiCtx, title: L.s.countriesIndexTitle(L.countries.length), description: L.s.countriesIndexDesc(L.countries.length) }));

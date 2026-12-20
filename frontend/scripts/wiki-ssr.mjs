@@ -355,6 +355,47 @@ function listOf(kind, L, catalogs, server) {
   return { items, groups };
 }
 
+/** Valores políticos no idioma da página (texto vazio ou ausente cai no inglês, como o backend), por categoria. */
+function valuesList(L, catalogs) {
+  const pick = (id, field, fallback) =>
+    L.locale === 'pt' ? fallback : catalogs.valueText?.get(id)?.[field] || catalogs.valueEnglish.get(id)?.[field] || fallback;
+  const collator = new Intl.Collator(L.s.htmlLang);
+  const groups = [];
+  const items = [];
+  for (const category of catalogs.valueCategories) {
+    const label = pick(category.id, 'label', category.label);
+    groups.push({ id: category.id, label, count: category.values.length });
+    const values = category.values
+      .map((value) => ({
+        id: value.id,
+        name: pick(value.id, 'name', value.name),
+        description: pick(value.id, 'description', value.description),
+        neutral: Boolean(value.neutral),
+        categoryId: category.id,
+        poles: polesOf(value.profile, catalogs),
+        categoryLabel: label
+      }))
+      .sort((x, y) => collator.compare(x.name, y.name));
+    items.push(...values);
+  }
+  return { items, groups };
+}
+
+/** Página /values: todos os valores políticos, no mesmo layout das listas da wiki. */
+export function wikiValuesIndexPage(server, catalogs, L, ctx) {
+  const { site, gaSnippet, escapeHtml, assets } = ctx;
+  const prefix = L.s.prefix;
+  const text = server.WIKI_VALUES_TEXT[L.locale];
+  const { items, groups } = valuesList(L, catalogs);
+  const title = text.pageTitle(items.length, groups.length);
+  const description = text.pageDescription(items.length, groups.length);
+  const props = { kind: 'values', lang: L.locale, items, groups, axes: filterAxes(catalogs) };
+  const basePath = '/values';
+  const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: L.s.htmlLang, url: `${site}${prefix}${basePath}`, numberOfItems: items.length }];
+  const html = page(L, { site, basePath, title, description, ogType: 'website', ogImage: '/logo.png', jsonLd, gaSnippet, escapeHtml, body: server.renderWiki(props), props, assets, current: 'values' });
+  return { basePath, html };
+}
+
 /** Página /archetype: os arquétipos em blocos. */
 export function wikiArchetypesPage(server, L, ctx) {
   const { site, gaSnippet, escapeHtml, assets } = ctx;
