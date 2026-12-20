@@ -1,10 +1,11 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-18T17:57:30Z",
+  "lastUpdated": "2026-12-20T17:43:14Z",
   "personality": {
-    "totalProfiles": 921,
+    "totalProfiles": 922,
     "pending": [],
     "done": [
+      "imperador-jimmu",
       "lenin",
       "stalin",
       "mao-zedong",
@@ -1228,7 +1229,7 @@
     ]
   },
   "country": {
-    "totalProfiles": 390,
+    "totalProfiles": 391,
     "pending": [],
     "done": [
       "brasil",
@@ -1620,7 +1621,8 @@
       "suica-republica-liberal",
       "argentina-republica-liberal",
       "mexico-de-porfirio-diaz",
-      "confederacao-germanica"
+      "confederacao-germanica",
+      "reino-de-goryeo"
     ]
   },
   "totalProfiles": 1211,

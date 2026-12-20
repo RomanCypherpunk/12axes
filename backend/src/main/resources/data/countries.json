@@ -6525,5 +6525,25 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "reino-de-goryeo",
+    "name": "Reino de Goryeo",
+    "category": "Monarquia budista centralizada",
+    "description": "Goryeo unificou a península coreana e lhe deu o nome. Monarquia de Kaesong com burocracia por exames e clãs aristocráticos, teve o budismo como fé do Estado, viveu sob regime militar dos Choe e resistiu a khitans e mongóis.",
+    "flagPath": "/countries/flags/reino-de-goryeo.png",
+    "historical": true,
+    "period": "918–1392",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_flag_of_Goryeo_(Bong-gi).svg",
+    "flagNote": "Bandeira real da fênix (Bong-gi) de Goryeo, com os recortes da borda preenchidos.",
+    "religions": [
+      "buddhism"
+    ],
+    "regions": [
+      "asia"
+    ]
   }
 ]

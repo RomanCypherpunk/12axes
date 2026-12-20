@@ -1320,7 +1320,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 
 /* Etiqueta com o primeiro nome na trilha dos eixos; "Vocês" quando as duas pessoas ficam juntas. */
 .e-cp-pin.e-cp-tag{width:auto;height:auto;padding:3px 12px;border-radius:999px;background:var(--pc);color:#fff;font:700 12.5px/1.4 var(--font-display);white-space:nowrap;box-shadow:0 0 0 2px var(--superficie),0 3px 8px rgba(16,16,16,.25)}
-.e-cp-pin.e-cp-tag.is-both{background:var(--tinta)}
+.e-cp-pin.e-cp-tag.is-both{background:var(--tinta);color:var(--papel)}
 
 /* Compare com outra pessoa: texto à esquerda e, à direita, um cartão com nome, link (com colar) e o botão. */
 .e-ppl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:22px 40px;align-items:center}
