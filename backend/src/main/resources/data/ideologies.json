@@ -4188,5 +4188,18 @@
     "personalityId": "nikolai-bukharin",
     "religions": [],
     "regions": []
+  },
+  {
+    "id": "kogosianismo",
+    "name": "Kogosianismo",
+    "category": "Libertário",
+    "description": "Corrente também chamada de Ontoarquia, baseada nas ideias do filósofo e youtuber brasileiro Paulo Kogos. Une anarcocapitalismo e moral católica tradicional: defende livre mercado, propriedade privada e abolição do Estado, com uma ordem neofeudal guiada moralmente pela Igreja.",
+    "phrase": "Quero uma ordem neofeudal sob a moral católica, sem Estado, com propriedade privada, comércio livre e a Igreja à frente.",
+    "countryId": "brasil",
+    "personalityId": "paulo-kogos",
+    "religions": [
+      "catholic"
+    ],
+    "regions": ["latam"]
   }
 ]

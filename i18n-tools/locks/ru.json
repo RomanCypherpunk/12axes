@@ -2,8 +2,8 @@
   "axes": {
     "estrutura": {
       "label": "ca800d4ccd52",
-      "leftPole": "f93a073a20a2",
-      "rightPole": "923e62879237"
+      "leftPole": "1f6202ccbc69",
+      "rightPole": "77311f573726"
     },
     "representacao": {
       "label": "a64e98f55da1",
@@ -12,7 +12,7 @@
     },
     "poder": {
       "label": "9d1f98befbd0",
-      "leftPole": "4992a53f162b",
+      "leftPole": "b79db59935ba",
       "rightPole": "29c1f331159b"
     },
     "imigracao": {
@@ -22,13 +22,13 @@
     },
     "diplomacia": {
       "label": "03f60d87e608",
-      "leftPole": "ad1fa38eb901",
-      "rightPole": "6de4f34b458e"
+      "leftPole": "474c54ff24b2",
+      "rightPole": "3250c7983a25"
     },
     "intervencao": {
       "label": "1b6cc2b9b43e",
-      "leftPole": "8442688326de",
-      "rightPole": "e3e4dbb51209"
+      "leftPole": "19f8b5c47bf6",
+      "rightPole": "1b6cc2b9b43e"
     },
     "economia": {
       "label": "0a4b2a9d347a",
@@ -37,28 +37,28 @@
     },
     "controle": {
       "label": "141c0dd9a6c8",
-      "leftPole": "3f906846b6e2",
+      "leftPole": "e44f40722480",
       "rightPole": "6155a1df9d0a"
     },
     "comercio": {
       "label": "c3f3c4e123e5",
       "leftPole": "09992b1ef37c",
-      "rightPole": "ecca653b8a11"
+      "rightPole": "6c1435028a7f"
     },
     "religiao": {
       "label": "5360efd9f084",
-      "leftPole": "f0feb11b3170",
+      "leftPole": "1da0bb060a46",
       "rightPole": "d00ded5c2ac3"
     },
     "moral": {
       "label": "dbee5d5c58c3",
-      "leftPole": "84c5ac6c7060",
-      "rightPole": "84847b39785f"
+      "leftPole": "c6c3fb514ee6",
+      "rightPole": "0a62f8244e40"
     },
     "tecnologia": {
       "label": "901121d0d733",
       "leftPole": "901121d0d733",
-      "rightPole": "6a2c449b3d34"
+      "rightPole": "f567316a50de"
     }
   },
   "questions": {
@@ -2607,7 +2607,7 @@
       "disagree": "b43072a237b6",
       "agreeExample": "a8b7358591d4",
       "disagreeExample": "219957410971",
-      "note": "b63978a452f8"
+      "note": "6716d0111db1"
     },
     "tecnologia_02": {
       "agree": "6c948fb236ec",
@@ -5265,6 +5265,11 @@
       "name": "6457feadc3d6",
       "description": "b9726d9362e7",
       "phrase": "9c2953945c7c"
+    },
+    "kogosianismo": {
+      "name": "0e9db7ac8ee8",
+      "description": "ea3ccfe4de8a",
+      "phrase": "f14860437c23"
     }
   },
   "countries": {
