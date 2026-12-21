@@ -298,7 +298,11 @@ class PoliticalValuesServiceTest {
         assertThat(society(Map.of()).neutral()).isTrue();
         assertThat(society(Map.of("moral", 8.0, "religiao", 2.0, "imigracao", 74.0, "poder", 81.0, "representacao", 26.0)).valueId())
                 .isEqualTo("tradicionalismo-religioso");
-        assertThat(society(Map.of("moral", 11.0, "religiao", 21.0, "imigracao", 79.0)).valueId()).isEqualTo("paleoconservadorismo");
+        assertThat(society(Map.of("moral", 11.0, "religiao", 21.0, "imigracao", 79.0, "estrutura", 75.0, "intervencao", 70.0)).valueId())
+                .isEqualTo("paleoconservadorismo");
+        // Issue #682: centralista e intervencionista (estrutura e intervencao baixas) nao e paleoconservador.
+        assertThat(society(Map.of("moral", 11.0, "religiao", 21.0, "imigracao", 79.0, "estrutura", 5.0, "intervencao", 15.0)).valueId())
+                .isNotEqualTo("paleoconservadorismo");
         assertThat(society(Map.of("moral", 24.0, "religiao", 23.0, "imigracao", 62.0, "economia", 18.0)).valueId())
                 .isEqualTo("liberalismo-conservador");
         assertThat(society(Map.of("moral", 50.0, "religiao", 92.0, "imigracao", 35.0)).valueId()).isEqualTo("secularismo");
