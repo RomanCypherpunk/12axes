@@ -54,6 +54,7 @@ export const it: DeepPartial<Strings> = {
   navBooks: 'Libri',
   navArchetypes: 'Archetipi',
   navIdealCountry: 'Paese ideale',
+  headerSearchPlaceholder: 'Cerca profili…',
   navValues: 'Valori',
   peopleValuesTitle: 'Valori',
   peopleSharedValuesTitle: 'Valori condivisi',

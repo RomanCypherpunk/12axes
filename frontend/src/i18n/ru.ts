@@ -65,6 +65,7 @@ export const ru: Strings = {
   navBooks: 'Книги',
   navArchetypes: 'Архетипы',
   navIdealCountry: 'Идеальная страна',
+  headerSearchPlaceholder: 'Поиск профилей…',
   navValues: 'Ценности',
   peopleValuesTitle: 'Ценности',
   peopleSharedValuesTitle: 'Общие ценности',

@@ -53,6 +53,7 @@ export const zh: Strings = {
   navBooks: '书籍',
   navArchetypes: '原型',
   navIdealCountry: '理想国家',
+  headerSearchPlaceholder: '搜索档案…',
   navValues: '价值观',
   peopleValuesTitle: '价值观',
   peopleSharedValuesTitle: '共同价值观',

@@ -152,6 +152,7 @@ export interface Strings {
   navBooks: string;
   navArchetypes: string;
   navIdealCountry: string;
+  headerSearchPlaceholder: string;
   navValues: string;
   peopleValuesTitle: string;
   peopleSharedValuesTitle: string;

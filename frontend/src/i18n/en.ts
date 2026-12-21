@@ -54,6 +54,7 @@ export const en: Strings = {
   navBooks: 'Books',
   navArchetypes: 'Archetypes',
   navIdealCountry: 'Ideal country',
+  headerSearchPlaceholder: 'Search profiles…',
   navValues: 'Values',
   peopleValuesTitle: 'Values',
   peopleSharedValuesTitle: 'Shared values',

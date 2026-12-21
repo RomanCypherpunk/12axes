@@ -14,6 +14,7 @@ import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
 import { ArrowIcon, Logo, SiteFooter } from './components/editorial/primitives';
 import { CatalogLinks, MenuButton, NavLinks } from './components/editorial/SiteNav';
+import { HeaderSearch } from './components/editorial/HeaderSearch';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { useQuizTheme } from './hooks/useQuizTheme';
 import { QuizThemeToggle } from './components/QuizThemeToggle';
@@ -1252,14 +1253,21 @@ function MainApp() {
             </div>
           )}
           {screen === 'results' && (
-            <div className="e-nav-actions">
-              <div className="e-pref-group">
-                <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => void changeResultPrefs({ region })} onReligion={(value) => void changeResultPrefs({ religion: value })} />
-                <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+            <div className="e-nav-right e-nav-results">
+              <HeaderSearch />
+              <div className="e-nav-actions">
+                <div className="e-pref-group">
+                  <PrefsBar region={headerRegion} religion={headerReligion} onRegion={(region) => void changeResultPrefs({ region })} onReligion={(value) => void changeResultPrefs({ religion: value })} />
+                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+                </div>
+                <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
+                  {t.redoQuiz} <ArrowIcon />
+                </button>
               </div>
-              <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
-                {t.redoQuiz} <ArrowIcon />
-              </button>
+              <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
+                <CatalogLinks />
+              </NavLinks>
+              <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
             </div>
           )}
         </div>

@@ -53,6 +53,7 @@ export const hi: Strings = {
   navBooks: 'किताबें',
   navArchetypes: 'आर्केटाइप',
   navIdealCountry: 'आदर्श देश',
+  headerSearchPlaceholder: 'प्रोफ़ाइल खोजें…',
   navValues: 'मूल्य',
   peopleValuesTitle: 'मूल्य',
   peopleSharedValuesTitle: 'साझा मूल्य',

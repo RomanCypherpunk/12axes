@@ -54,6 +54,7 @@ export const pt: Strings = {
   navBooks: 'Livros',
   navArchetypes: 'Arquétipos',
   navIdealCountry: 'País ideal',
+  headerSearchPlaceholder: 'Buscar perfis…',
   navValues: 'Valores',
   peopleValuesTitle: 'Valores',
   peopleSharedValuesTitle: 'Valores em comum',
