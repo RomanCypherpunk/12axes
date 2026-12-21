@@ -572,6 +572,7 @@ export const de: DeepPartial<Strings> = {
   resultsNavAxes: '12 Achsen',
   resultsNavSignature: 'Unterschied',
   resultsNavCountries: 'Länder',
+  resultsNavConflicts: 'Konflikte',
   resultsNavMap: 'Karte',
   mapTitle: 'Übereinstimmungskarte',
   mapRegions: { world: 'Welt', 'south-america': 'Südamerika', 'north-america': 'Nordamerika', europe: 'Europa', asia: 'Asien', 'middle-east': 'Naher Osten', africa: 'Afrika', oceania: 'Ozeanien' },

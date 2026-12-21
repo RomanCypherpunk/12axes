@@ -245,6 +245,17 @@ export interface AxisTension {
 
 export type ProfileDimension = 'political' | 'social' | 'economic';
 
+export interface ConflictSide {
+  id: string;
+  compatibility: number;
+}
+
+export interface ConflictResult {
+  id: string;
+  left: ConflictSide;
+  right: ConflictSide;
+}
+
 export interface DimensionMatch {
   dimension: ProfileDimension;
   match: PersonalityMatch;
@@ -303,6 +314,8 @@ export interface QuizResult {
   bottomPartyMatches?: PartyMatch[];
   /** Um valor político nomeado por categoria, derivado só dos eixos. */
   politicalValues?: PoliticalValue[];
+  /** Compatibilidade com os dois lados de cada conflito geopolítico. */
+  conflicts?: ConflictResult[];
   /** Eleições ativas para o idioma, com os candidatos do mais ao menos compatível; vazio quando não há nenhuma. */
   elections?: ElectionResult[];
 }

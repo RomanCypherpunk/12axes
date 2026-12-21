@@ -436,6 +436,7 @@ export const zh: Strings = {
   resultsNavAxes: '12条轴',
   resultsNavSignature: '独特之处',
   resultsNavCountries: '国家',
+  resultsNavConflicts: '冲突',
   resultsNavMap: '地图',
   mapTitle: '匹配度地图',
   mapRegions: { world: '世界', 'south-america': '南美洲', 'north-america': '北美洲', europe: '欧洲', asia: '亚洲', 'middle-east': '中东', africa: '非洲', oceania: '大洋洲' },

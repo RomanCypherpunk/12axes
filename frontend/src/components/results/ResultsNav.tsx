@@ -13,6 +13,7 @@ const SECTIONS = [
   { id: 'personalidades', label: () => t.resultsNavPersonalities },
   { id: 'areas', label: () => t.resultsNavAreas },
   { id: 'paises', label: () => t.resultsNavCountries },
+  { id: 'conflitos', label: () => t.resultsNavConflicts },
   { id: 'mapa', label: () => t.resultsNavMap },
   { id: 'pais-ideal', label: idealCountryNavLabel },
   { id: 'livros', label: () => t.resultsNavBooks },
@@ -41,7 +42,7 @@ const COMPARE_SECTIONS = [
 // As gavetas do menu: cada uma reúne as seções vizinhas da página. O que é do relatório e da comparação tem a sua.
 const GROUPS: { label: () => string; ids: string[] }[] = [
   { label: () => t.resultsNavProfileGroup, ids: ['eixos-resultado', 'assinatura', 'bussola', 'valores', 'arquetipo'] },
-  { label: () => t.resultsNavMatchGroup, ids: ['personalidades', 'areas', 'paises', 'mapa', 'pais-ideal', 'livros'] },
+  { label: () => t.resultsNavMatchGroup, ids: ['personalidades', 'areas', 'paises', 'conflitos', 'mapa', 'pais-ideal', 'livros'] },
   { label: () => t.resultsNavPartyGroup, ids: ['partidos', 'eleicoes', 'espectros', 'ideologias'] },
   { label: () => t.resultsNavPremiumGroup, ids: PREMIUM_SECTIONS.map(({ id }) => id) },
   { label: () => t.resultsNavCompareGroup, ids: COMPARE_SECTIONS.map(({ id }) => id) }
@@ -56,6 +57,7 @@ interface ResultsNavProps {
   hasValues?: boolean;
   hasArchetype?: boolean;
   hasIdealCountry?: boolean;
+  hasConflicts?: boolean;
   /** Com acesso ao relatório pago: lista as seis seções dele (11 a 15) no lugar do item único. */
   premium?: boolean;
   /** Sem acesso: id do convite à compra. O item "Análise completa" aparece apagado (com um cadeado) e leva até ele; null o esconde. */
@@ -66,11 +68,11 @@ interface ResultsNavProps {
 
 type NavItem = { id: string; label: () => string };
 
-export function ResultsNav({ hasElections = false, hasBooks = true, hasCompass = true, hasParties = true, hasValues = true, hasArchetype = false, hasIdealCountry = false, premium = false, premiumTarget = null, only }: ResultsNavProps) {
+export function ResultsNav({ hasElections = false, hasBooks = true, hasCompass = true, hasParties = true, hasValues = true, hasArchetype = false, hasIdealCountry = false, hasConflicts = false, premium = false, premiumTarget = null, only }: ResultsNavProps) {
   const base: NavItem[] = only
     ? only.flatMap((id) => SECTIONS.filter((section) => section.id === id))
     : SECTIONS.filter(
-    ({ id }) => (id !== 'eleicoes' || hasElections) && (id !== 'livros' || hasBooks) && (id !== 'bussola' || hasCompass) && (id !== 'partidos' || hasParties) && (id !== 'valores' || hasValues) && (id !== 'arquetipo' || hasArchetype) && (id !== 'pais-ideal' || hasIdealCountry)
+    ({ id }) => (id !== 'eleicoes' || hasElections) && (id !== 'livros' || hasBooks) && (id !== 'bussola' || hasCompass) && (id !== 'partidos' || hasParties) && (id !== 'valores' || hasValues) && (id !== 'arquetipo' || hasArchetype) && (id !== 'pais-ideal' || hasIdealCountry) && (id !== 'conflitos' || hasConflicts)
   );
   const locked: NavItem[] = !premium && premiumTarget !== null ? [{ id: premiumTarget, label: () => t.resultsNavReport }] : [];
   const compare: NavItem[] = only ? [] : COMPARE_SECTIONS;

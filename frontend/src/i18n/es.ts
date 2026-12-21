@@ -560,6 +560,7 @@ export const es: DeepPartial<Strings> = {
   resultsNavAxes: '12 ejes',
   resultsNavSignature: 'Distinción',
   resultsNavCountries: 'Países',
+  resultsNavConflicts: 'Conflictos',
   resultsNavMap: 'Mapa',
   mapTitle: 'Mapa de compatibilidad',
   mapRegions: { world: 'Mundo', 'south-america': 'América del Sur', 'north-america': 'América del Norte', europe: 'Europa', asia: 'Asia', 'middle-east': 'Oriente Medio', africa: 'África', oceania: 'Oceanía' },

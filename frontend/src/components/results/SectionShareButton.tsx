@@ -1,5 +1,6 @@
 import type { KeyboardEvent, MouseEvent, ReactNode } from 'react';
 import { ARCHETYPE_LABELS } from '../../data/archetypes';
+import { CONFLICT_TEXTS } from '../../data/conflictTexts';
 import { FULL_SHARE_LABELS } from '../../data/fullShareLabels';
 import { IDEAL_COUNTRY_LABELS } from '../../data/idealCountryTexts';
 import { LANG, t } from '../../i18n';
@@ -8,7 +9,7 @@ import { ShareImageIcon } from '../editorial/primitives';
 import { SHARE_BUTTON_ICONS, type FilledShareIcon } from './shareButtonIcons';
 
 /** Os cartões de compartilhamento que uma seção da página pode gerar. */
-export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'compass' | 'archetype' | 'idealCountry' | 'government' | 'areas' | 'timeline' | 'living' | 'map' | 'spectra' | 'full';
+export type ShareKind = 'countries' | 'personalities' | 'parties' | 'elections' | 'compass' | 'archetype' | 'idealCountry' | 'government' | 'areas' | 'timeline' | 'living' | 'map' | 'spectra' | 'full' | 'conflicts';
 
 const LABELS: Record<ShareKind, () => string> = {
   countries: () => t.shareCountriesCta,
@@ -24,13 +25,14 @@ const LABELS: Record<ShareKind, () => string> = {
   living: () => t.shareLivingCta,
   map: () => t.shareMapCta,
   spectra: () => t.shareSpectraCta,
-  full: () => FULL_SHARE_LABELS[LANG].share
+  full: () => FULL_SHARE_LABELS[LANG].share,
+  conflicts: () => CONFLICT_TEXTS[LANG].share
 };
 
 // Os ícones: países usa a bandeira do polo "Protecionismo"; os de `SHARE_BUTTON_ICONS` são preenchidos; o resto é de traço.
 function ShareIcon({ kind }: { kind: ShareKind }) {
   // O cartão completo usa o ícone do botão "Salvar ou compartilhar" do topo da página.
-  if (kind === 'full') {
+  if (kind === 'full' || kind === 'conflicts') {
     return <ShareImageIcon />;
   }
   if (kind === 'countries') {

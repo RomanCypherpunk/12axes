@@ -572,6 +572,7 @@ export const it: DeepPartial<Strings> = {
   resultsNavAxes: '12 assi',
   resultsNavSignature: 'Distinzione',
   resultsNavCountries: 'Paesi',
+  resultsNavConflicts: 'Conflitti',
   resultsNavMap: 'Mappa',
   mapTitle: 'Mappa di compatibilità',
   mapRegions: { world: 'Mondo', 'south-america': 'Sud America', 'north-america': 'Nord America', europe: 'Europa', asia: 'Asia', 'middle-east': 'Medio Oriente', africa: 'Africa', oceania: 'Oceania' },

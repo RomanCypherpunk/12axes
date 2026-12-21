@@ -559,6 +559,7 @@ export const hi: Strings = {
   resultsNavAxes: '12 अक्ष',
   resultsNavSignature: 'पहचान',
   resultsNavCountries: 'देश',
+  resultsNavConflicts: 'संघर्ष',
   resultsNavMap: 'नक़्शा',
   mapTitle: 'अनुकूलता का नक़्शा',
   mapRegions: { world: 'दुनिया', 'south-america': 'दक्षिण अमेरिका', 'north-america': 'उत्तर अमेरिका', europe: 'यूरोप', asia: 'एशिया', 'middle-east': 'पश्चिम एशिया', africa: 'अफ़्रीका', oceania: 'ओशिनिया' },

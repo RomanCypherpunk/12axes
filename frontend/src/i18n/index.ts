@@ -423,6 +423,7 @@ export interface Strings {
   resultsNavAxes: string;
   resultsNavSignature: string;
   resultsNavCountries: string;
+  resultsNavConflicts: string;
   resultsNavMap: string;
   mapTitle: string;
   mapRegions: Record<'world' | 'south-america' | 'north-america' | 'europe' | 'asia' | 'middle-east' | 'africa' | 'oceania', string>;

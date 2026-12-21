@@ -421,6 +421,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .e-axes-list{display:grid;grid-template-columns:1fr 1fr;gap:22px 48px;margin-top:28px}
 .e-axis-row{min-width:0}
 @media (min-width:821px){.e-axis-row{order:var(--rank)}}
+@media (min-width:821px){#conflitos .e-axes-list{grid-auto-flow:column;grid-template-rows:repeat(3,auto)}}
 .e-axis-row-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .e-axis-row-head h3{font-size:17px;letter-spacing:-.025em}
 .e-axis-value{font-size:13.5px;font-weight:600;color:var(--ac);white-space:nowrap}
@@ -2209,3 +2210,7 @@ html[data-quiz-theme="dark"] .e-near-tile-logo{background:#E4E1D6}
 html[data-quiz-theme="dark"] .ed .e-btn.e-btn-share{--cat:var(--cat-base,var(--i-anarquismo))}
 /* Celular: a prévia do cartão completo sai da caixa flutuante e fica direto na página, só com a sombra da imagem. */
 @media (max-width:720px){html .e-share-stage.e-share-wide{padding:0;background:none;border-radius:0;overflow:visible}html .e-share-stage.e-share-wide::before{display:none}.e-share-wide .e-share-wide-card{margin-top:16px}.e-share-wide-foot{margin:6px 0 14px}}
+/* Conflitos geopolíticos: as linhas dos eixos, com bandeiras redondas no lugar dos ícones (sobrepostas quando há várias). */
+.e-conf-flags{display:inline-flex;flex:none}
+.e-conf-flags svg{width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 1.5px var(--superficie,#fff),0 1px 3px rgba(0,0,0,.28)}
+.e-conf-flags svg+svg{margin-left:-6px}

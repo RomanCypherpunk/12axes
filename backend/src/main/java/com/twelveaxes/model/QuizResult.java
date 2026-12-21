@@ -32,6 +32,7 @@ import java.util.List;
  * @param partyDimensionMatches partido mais compativel em cada dimensao (politica, social, economica)
  * @param bottomPartyMatches os 3 menos compativeis, do menos ao mais distante
  * @param politicalValues um valor politico nomeado por categoria, derivado so dos eixos
+ * @param conflicts compatibilidade com os dois lados de cada conflito geopolitico
  * @param elections eleicoes ativas para o idioma, com os candidatos ranqueados; lista vazia quando nao ha nenhuma
  */
 public record QuizResult(
@@ -62,6 +63,7 @@ public record QuizResult(
         List<PartyDimensionMatch> partyDimensionMatches,
         List<PartyMatch> bottomPartyMatches,
         List<PoliticalValue> politicalValues,
-        List<ElectionResult> elections
+        List<ElectionResult> elections,
+        List<ConflictResult> conflicts
 ) {
 }
