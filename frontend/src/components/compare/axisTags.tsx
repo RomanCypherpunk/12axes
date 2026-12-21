@@ -16,7 +16,7 @@ const clampTag = (percent: number): number => Math.max(5, Math.min(95, percent))
 /** Valor de um perfil no eixo (% do polo esquerdo); 50 quando o vetor não traz o eixo. */
 export const valueOf = (profile: CompareProfile, axisId: string): number => profile.vector[axisId] ?? 50;
 
-/** "62% Federal" para quem pende a um polo; "Equilibrado" perto do centro. */
+/** "62% Descentralização" para quem pende a um polo; "Equilibrado" perto do centro. */
 export function reading(axis: Axis, value: number): string {
   if (Math.abs(value - 50) < BALANCED_DISTANCE) return `${t.comparePageBalanced} (${Math.round(value)}% ${axis.leftPole})`;
   return value > 50 ? `${Math.round(value)}% ${axis.leftPole}` : `${Math.round(100 - value)}% ${axis.rightPole}`;

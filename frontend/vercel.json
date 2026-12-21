@@ -4,10 +4,6 @@
   "framework": "vite",
   "cleanUrls": true,
   "trailingSlash": false,
-  "redirects": [
-    { "source": "/values", "destination": "/archetype", "permanent": true },
-    { "source": "/:lang(en|es|de|it|ru|fr|zh|hi)/values", "destination": "/:lang/archetype", "permanent": true }
-  ],
   "rewrites": [{ "source": "/((?!assets/)[^.]*)", "destination": "/" }],
   "headers": [
     {

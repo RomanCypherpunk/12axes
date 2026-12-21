@@ -53,6 +53,11 @@ export const en: Strings = {
   navFaq: 'FAQ',
   navBooks: 'Books',
   navArchetypes: 'Archetypes',
+  navValues: 'Values',
+  peopleValuesTitle: 'Values',
+  peopleSharedValuesTitle: 'Shared values',
+  peopleNavValues: 'Values',
+  peopleNavSharedValues: 'In common',
   navIdeologies: 'Ideologies',
   navPersonalities: 'Personalities',
   navCountries: 'Countries',
@@ -70,6 +75,7 @@ export const en: Strings = {
   regionHelp: "Pick the region so the result only shows personalities, parties and countries from it, like politicians from your country. Europe includes Russia and North America; Asia includes the Middle East and Oceania. Ideologies tied to other places (such as Peronism or Chinese socialism) are left out too. With The whole world, you see the whole catalog, including Africa.",
   regionNames: { latam: "Latin America only", europe: "North America and Europe only", asia: "Asia and Oceania only", global: "The whole world" },
   religionLabel: 'Religion',
+  religionFilterToggle: 'Religion filter',
   religionQuestion: 'Do you follow a religion? We only use this to tailor your recommendations.',
   religionNone: 'No religion, agnostic or atheist',
   religionNames: {
@@ -162,7 +168,7 @@ export const en: Strings = {
       comercio: { left: 'support for protecting national industry', right: 'support for opening up to international trade' },
       religiao: { left: 'a preference for separating religion from politics', right: 'support for more religion in public life' },
       moral: { left: 'progressive social values', right: 'traditional social values' },
-      tecnologia: { left: 'trust in technology and industry', right: 'a preference for more natural, biological solutions' }
+      tecnologia: { left: 'trust in technology and industry', right: 'a preference for more natural solutions' }
     }
   },
   compareEyebrow: 'Comparative analysis',
@@ -318,21 +324,21 @@ export const en: Strings = {
     moral:
       'Evaluates cultural progressivism, civil rights, and social change in contrast with tradition, family, customs, and moral conservatism.',
     tecnologia:
-      'Measures enthusiasm for technology, AI, genetic engineering, and technical development against biological, environmental, and preservationist caution.'
+      'Measures enthusiasm for technology, AI, genetic engineering, and technical development against environmental, and preservationist caution.'
   },
   homeAxes: {
-    estrutura: { label: 'Structure', leftPole: 'Federal', rightPole: 'Unitary' },
+    estrutura: { label: 'Structure', leftPole: 'Decentralization', rightPole: 'Centralization' },
     representacao: { label: 'Representation', leftPole: 'Democracy', rightPole: 'Autocracy' },
-    poder: { label: 'Power', leftPole: 'Security', rightPole: 'Liberty' },
+    poder: { label: 'Power', leftPole: 'Order', rightPole: 'Liberty' },
     imigracao: { label: 'Immigration', leftPole: 'Assimilation', rightPole: 'Multiculturalism' },
-    diplomacia: { label: 'Diplomacy', leftPole: 'Militarist', rightPole: 'Pacifist' },
-    intervencao: { label: 'Intervention', leftPole: 'Non-interventionist', rightPole: 'Nationalist' },
+    diplomacia: { label: 'Diplomacy', leftPole: 'Militarism', rightPole: 'Pacifism' },
+    intervencao: { label: 'Intervention', leftPole: 'Non-intervention', rightPole: 'Intervention' },
     economia: { label: 'Economy', leftPole: 'Public', rightPole: 'Private' },
-    controle: { label: 'Control', leftPole: 'Planning', rightPole: 'Free market' },
-    comercio: { label: 'Trade', leftPole: 'Protectionism', rightPole: 'Globalism' },
-    religiao: { label: 'Religion', leftPole: 'Irreligious', rightPole: 'Religious' },
-    moral: { label: 'Morality', leftPole: 'Progressive', rightPole: 'Traditionalist' },
-    tecnologia: { label: 'Technology', leftPole: 'Technology', rightPole: 'Biology' }
+    controle: { label: 'Control', leftPole: 'Regulation', rightPole: 'Free market' },
+    comercio: { label: 'Trade', leftPole: 'Protectionism', rightPole: 'Free trade' },
+    religiao: { label: 'Religion', leftPole: 'Secular', rightPole: 'Religious' },
+    moral: { label: 'Morality', leftPole: 'Progressivism', rightPole: 'Traditionalism' },
+    tecnologia: { label: 'Technology', leftPole: 'Technology', rightPole: 'Nature' }
   },
   spectrumItems: [
     {
@@ -449,7 +455,7 @@ export const en: Strings = {
     },
     {
       question: 'Does 12 Axes have a political compass?',
-      answer: 'Yes. At the end of the result there is a two-axis political compass, left × right and authority × liberty, with a progressive × traditionalist bar. It summarizes your 12 axes visually, but it does not replace the full analysis.'
+      answer: 'Yes. At the end of the result there is a two-axis political compass, left × right and authority × liberty, with a progressivism × traditionalism bar. It summarizes your 12 axes visually, but it does not replace the full analysis.'
     },
     {
       question: 'How do I find my compatible political ideology?',
@@ -600,8 +606,8 @@ export const en: Strings = {
   compassLibertarian: 'Liberty',
   compassLeft: 'Left',
   compassRight: 'Right',
-  compassProgressive: 'Progressive',
-  compassTraditionalist: 'Traditionalist',
+  compassProgressive: 'Progressivism',
+  compassTraditionalist: 'Traditionalism',
   compassQuadrants: {
     authLeft: 'Authoritarian left',
     authRight: 'Authoritarian right',

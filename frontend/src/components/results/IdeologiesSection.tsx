@@ -1,3 +1,4 @@
+import { ReligionFilterToggle } from './ReligionFilterToggle';
 import { useContext, useState, type CSSProperties } from 'react';
 import { t } from '../../i18n';
 import type { IdeologyMatch } from '../../types/quiz';
@@ -69,6 +70,7 @@ export function IdeologiesSection({ others, distant }: IdeologiesSectionProps) {
         <More name={distant.name} text={distant.longDescription || distant.description} />
       </div>
       )}
+      <ReligionFilterToggle />
     </section>
   );
 }

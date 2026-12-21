@@ -5414,5 +5414,24 @@
     "regions": [
       "latam"
     ]
+  },
+  {
+    "id": "acao-imperial-patrianovista-brasileira",
+    "name": "Ação Imperial Patrianovista Brasileira (AIPB)",
+    "category": "Movimento",
+    "description": "Movimento monarquista católico fundado em São Paulo em 1928 por Arlindo Veiga dos Santos. Defendia um Império Orgânico corporativista e municipalista, Estado confessional e milícia desarmada anticomunista, contra a república e os partidos, até ser banido em 1937.",
+    "logoPath": "/parties/logos/acao-imperial-patrianovista-brasileira.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Brasão_da_Ação_Imperial_Patrianovista_Brasileira.png",
+    "logoNote": "Símbolo oficial de Ação Imperial Patrianovista Brasileira (AIPB) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "brasil-era-vargas",
+    "historical": true,
+    "period": "1928–1937",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "latam"
+    ]
   }
 ]

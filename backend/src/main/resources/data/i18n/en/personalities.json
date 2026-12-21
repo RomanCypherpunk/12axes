@@ -1004,7 +1004,7 @@
   {
     "id": "benjamin-netanyahu",
     "name": "Benjamin Netanyahu",
-    "role": "Prime Minister of Israel",
+    "role": "Former Prime Minister of Israel",
     "description": "An Israeli politician, Netanyahu became a central figure of Israel's nationalist, security-focused right, uniting economic liberalism, conservative Zionism, and a hard line against regional adversaries."
   },
   {
@@ -1783,7 +1783,7 @@
     "id": "warren-buffett",
     "name": "Warren Buffett",
     "role": "Berkshire Hathaway investor",
-    "description": "The investor behind Berkshire Hathaway, Buffett popularised value investing, argues for higher taxes on the very rich and pledged to give away nearly his whole fortune, criticising the inequality the system produces."
+    "description": "The investor who led Berkshire Hathaway, Buffett popularised value investing, argued for higher taxes on the very rich and pledged to give away nearly his whole fortune, criticising the inequality the system produces."
   },
   {
     "id": "jeff-bezos",
@@ -2217,9 +2217,9 @@
   {
     "id": "santiago-pena",
     "name": "Santiago Peña",
-    "role": "President of Paraguay",
+    "role": "Former President of Paraguay",
     "lifespan": "1978–",
-    "description": "Former IMF economist and president of Paraguay for the Colorado Party since 2023, backed by Cartes. He keeps taxes low, ties with Taiwan and alignment with Trump and Israel. In November 2026 he announced his resignation, amid the Ueno Bank scandal and an impeachment trial."
+    "description": "Former IMF economist who was president of Paraguay for the Colorado Party from 2023 to 2026, backed by Cartes. He kept taxes low, ties with Taiwan and alignment with Trump and Israel. In November 2026 he left office amid the Ueno Bank scandal and an impeachment trial."
   },
   {
     "id": "gavin-newsom",
@@ -4602,9 +4602,9 @@
   {
     "id": "pedro-alliana",
     "name": "Pedro Alliana",
-    "role": "Vice President of Paraguay",
+    "role": "President of Paraguay",
     "lifespan": "1974–",
-    "description": "Colorado Party politician and vice president of Paraguay since 2023. He was governor of Ñeembucú, deputy, Chamber president and party president (until 2023). A Horacio Cartes ally, he is the 2028 presidential hopeful and tipped to succeed Peña."
+    "description": "Colorado Party politician and president of Paraguay since November 2026, after the departure of Peña, whose vice president he was. He was governor of Ñeembucú, deputy, Chamber president and party president (until 2023). A Horacio Cartes ally, he is the 2028 presidential hopeful and aims to win the office in his own right."
   },
   {
     "id": "ernst-thalmann",
@@ -4701,8 +4701,8 @@
     "id": "jurgen-habermas",
     "name": "Jürgen Habermas",
     "role": "Communicative action theorist",
-    "lifespan": "1929–",
-    "description": "German philosopher and sociologist of the Frankfurt School, author of The Theory of Communicative Action. He champions the public sphere, deliberative democracy and constitutional patriotism; he backs European integration and criticizes neoliberalism."
+    "lifespan": "1929–2026",
+    "description": "German philosopher and sociologist of the Frankfurt School, author of The Theory of Communicative Action. He championed the public sphere, deliberative democracy and constitutional patriotism; he backed European integration and criticized neoliberalism."
   },
   {
     "id": "joseph-ratzinger",
@@ -5028,7 +5028,7 @@
   {
     "id": "peter-dutton",
     "name": "Peter Dutton",
-    "role": "Australian Liberal leader",
+    "role": "Former Australian Liberal leader",
     "lifespan": "1970–",
     "description": "Former police officer who led the Liberal Party of Australia from 2022 to 2025, a hardline conservative on borders, security and China; he backed nuclear power, opposed the Indigenous Voice and lost his own seat in 2025."
   },
@@ -5957,5 +5957,12 @@
     "name": "Nikolai Bukharin",
     "role": "Bolshevik theorist of the NEP",
     "description": "Bolshevik leader, Pravda editor and Comintern chairman. He defended the NEP and the alliance with the peasantry against Stalin's forced industrialization, and was convicted in the Moscow Trials and executed in 1938."
+  },
+  {
+    "id": "imperador-jimmu",
+    "name": "Emperor Jimmu",
+    "role": "Legendary Emperor of Japan",
+    "lifespan": "711–585 BC",
+    "description": "The first legendary emperor of Japan according to the Kojiki and Nihon Shoki, Jimmu, a descendant of the sun goddess Amaterasu, is said to have conquered Yamato by force of arms and founded the imperial line, a central myth of State Shinto and Japanese nationalism."
   }
 ]

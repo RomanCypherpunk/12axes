@@ -40,18 +40,18 @@ The model is inspired by the original [12 Axes test](https://politicaltests.gith
 
 | Axis | Pole A | Pole B |
 |------|--------|--------|
-| Structure | Federal | Unitary |
+| Structure | Decentralization | Centralization |
 | Representation | Democracy | Autocracy |
-| Power | Security | Liberty |
+| Power | Order | Liberty |
 | Immigration | Assimilation | Multiculturalism |
-| Diplomacy | Militarist | Pacifist |
-| Intervention | Non-interventionist | Nationalist |
+| Diplomacy | Militarism | Pacifism |
+| Intervention | Non-intervention | Intervention |
 | Economy | Public | Private |
-| Control | Planning | Free market |
-| Trade | Protectionism | Globalism |
-| Religion | Irreligious | Religious |
-| Morality | Progressive | Traditionalist |
-| Technology | Technology | Biology |
+| Control | Regulation | Free market |
+| Trade | Protectionism | Free trade |
+| Religion | Secular | Religious |
+| Morality | Progressivism | Traditionalism |
+| Technology | Technology | Nature |
 
 ### Political spectra
 

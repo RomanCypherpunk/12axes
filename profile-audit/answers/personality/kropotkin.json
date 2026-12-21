@@ -1,0 +1,88 @@
+{
+  "diplomacia": {
+    "personaBrief": "Kropotkin, anarcocomunista que via Estados e exércitos permanentes como instrumentos de dominação, defendia apoio mútuo e solidariedade entre povos, rejeitando militarismo, conquista e guerra interestatal, ainda que aceitasse a violência revolucionária popular (e, em 1914, apoiou a Entente contra a Alemanha).",
+    "answers": {
+      "diplomacia_02": "C",
+      "diplomacia_21": "C",
+      "diplomacia_15": "DT",
+      "diplomacia_19": "DT",
+      "diplomacia_11": "DT",
+      "diplomacia_05": "DT",
+      "diplomacia_22": "D",
+      "diplomacia_10": "CT",
+      "diplomacia_17": "DT",
+      "diplomacia_03": "DT",
+      "diplomacia_07": "DT",
+      "diplomacia_06": "C",
+      "diplomacia_14": "C",
+      "diplomacia_20": "N",
+      "diplomacia_16": "C",
+      "diplomacia_01": "DT",
+      "diplomacia_04": "C",
+      "diplomacia_13": "D",
+      "diplomacia_09": "DT",
+      "diplomacia_18": "CT"
+    }
+  },
+  "tecnologia": {
+    "personaBrief": "Cientista e geógrafo, Kropotkin era entusiasta da ciência, da maquinaria e da agricultura intensiva (Campos, Fábricas e Oficinas), vendo a tecnologia como meio de reduzir o trabalho penoso e integrar indústria e campo de forma descentralizada, sem rejeitar a civilização industrial.",
+    "answers": {
+      "tecnologia_01": "C",
+      "tecnologia_13": "D",
+      "tecnologia_19": "C",
+      "tecnologia_12": "N",
+      "tecnologia_23": "D",
+      "tecnologia_22": "N",
+      "tecnologia_05": "C",
+      "tecnologia_04": "D",
+      "tecnologia_16": "D",
+      "tecnologia_21": "C",
+      "tecnologia_08": "D",
+      "tecnologia_03": "C",
+      "tecnologia_15": "C",
+      "tecnologia_20": "D",
+      "tecnologia_06": "N",
+      "tecnologia_09": "C",
+      "tecnologia_17": "C",
+      "tecnologia_02": "D",
+      "tecnologia_14": "N",
+      "tecnologia_11": "C"
+    }
+  },
+  "comercio": {
+    "personaBrief": "Internacionalista que rejeitava fronteiras e capitalismo, Kropotkin queria produção local e autossuficiência regional integradas por livre intercâmbio solidário, não por mercado, tarifas ou nacionalismo econômico, e criticava a divisão internacional do trabalho imposta pelo capital.",
+    "answers": {
+      "comercio_13": "D",
+      "comercio_22": "DT",
+      "comercio_23": "C",
+      "comercio_20": "C",
+      "comercio_15": "D",
+      "comercio_19": "D",
+      "comercio_04": "N",
+      "comercio_17": "D",
+      "comercio_07": "D",
+      "comercio_02": "C",
+      "comercio_03": "D",
+      "comercio_10": "C",
+      "comercio_16": "C",
+      "comercio_09": "D",
+      "comercio_05": "D",
+      "comercio_11": "C",
+      "comercio_21": "N",
+      "comercio_18": "D",
+      "comercio_08": "N",
+      "comercio_14": "D"
+    }
+  },
+  "archetype": {
+    "economia": "economia-3-5",
+    "comercio": "comercio-1",
+    "estrutura": "estrutura-1-3",
+    "representacao": "representacao-1-1",
+    "controle-social": "controle-social-1-1",
+    "sociedade": "sociedade-2-2",
+    "nacao": "nacao-1-2",
+    "geopolitica": "geopolitica-2-1",
+    "tecnologia": "tecnologia-3-2"
+  }
+}

@@ -2,8 +2,8 @@
   {
     "id": "estrutura",
     "label": "结构",
-    "leftPole": "联邦制",
-    "rightPole": "单一制"
+    "leftPole": "分权",
+    "rightPole": "集权"
   },
   {
     "id": "representacao",
@@ -14,7 +14,7 @@
   {
     "id": "poder",
     "label": "权力",
-    "leftPole": "安全",
+    "leftPole": "秩序",
     "rightPole": "自由"
   },
   {
@@ -32,8 +32,8 @@
   {
     "id": "intervencao",
     "label": "干预",
-    "leftPole": "不干涉主义",
-    "rightPole": "民族主义"
+    "leftPole": "不干预",
+    "rightPole": "干预"
   },
   {
     "id": "economia",
@@ -44,14 +44,14 @@
   {
     "id": "controle",
     "label": "管控",
-    "leftPole": "计划",
+    "leftPole": "监管",
     "rightPole": "自由市场"
   },
   {
     "id": "comercio",
     "label": "贸易",
     "leftPole": "保护主义",
-    "rightPole": "全球主义"
+    "rightPole": "自由贸易"
   },
   {
     "id": "religiao",
@@ -62,13 +62,13 @@
   {
     "id": "moral",
     "label": "道德",
-    "leftPole": "进步",
-    "rightPole": "传统"
+    "leftPole": "进步主义",
+    "rightPole": "传统主义"
   },
   {
     "id": "tecnologia",
     "label": "科技",
     "leftPole": "技术",
-    "rightPole": "生物"
+    "rightPole": "自然"
   }
 ]

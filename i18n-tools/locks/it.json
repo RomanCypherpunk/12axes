@@ -6827,6 +6827,10 @@
     "confederacao-germanica": {
       "name": "e37ce8b3f74a",
       "description": "71dca07278b4"
+    },
+    "reino-de-goryeo": {
+      "name": "1e81f9efc5bf",
+      "description": "2a5ad501aa55"
     }
   },
   "parties": {
@@ -8025,6 +8029,10 @@
     "cambio-radical": {
       "name": "403ac3e3e7c4",
       "description": "c3385c60310f"
+    },
+    "acao-imperial-patrianovista-brasileira": {
+      "name": "c21f63292b5e",
+      "description": "2c2186e94e85"
     }
   },
   "personalities": {
@@ -8860,7 +8868,7 @@
     },
     "benjamin-netanyahu": {
       "name": "e894ae488d8b",
-      "role": "7f5a09ceb354",
+      "role": "7d9f82042a6f",
       "description": "d153db848b81"
     },
     "augusto-pinochet": {
@@ -9501,7 +9509,7 @@
     "warren-buffett": {
       "name": "be04f28fb530",
       "role": "30b6255c617c",
-      "description": "02ae0477efb7"
+      "description": "2deb34c55821"
     },
     "jeff-bezos": {
       "name": "6ab307f62b45",
@@ -9870,9 +9878,9 @@
     },
     "santiago-pena": {
       "name": "84f59dbffc07",
-      "role": "27311db544c3",
+      "role": "c31e834336fd",
       "lifespan": "0ebc793293eb",
-      "description": "41afad838022"
+      "description": "8f32ff52884e"
     },
     "gavin-newsom": {
       "name": "3c0bb8d27e09",
@@ -11845,9 +11853,9 @@
     },
     "pedro-alliana": {
       "name": "903061121a3a",
-      "role": "78865c21b635",
+      "role": "27311db544c3",
       "lifespan": "62d85419937b",
-      "description": "b9856864411d"
+      "description": "64b0af761bed"
     },
     "ernst-thalmann": {
       "name": "407bd2e3facd",
@@ -11918,8 +11926,8 @@
     "jurgen-habermas": {
       "name": "e4274ad46f75",
       "role": "c5640e08a1df",
-      "lifespan": "e862787a42a6",
-      "description": "fb16369c5b48"
+      "lifespan": "08113805b05b",
+      "description": "20db17b7bac6"
     },
     "joseph-ratzinger": {
       "name": "111514b4645e",
@@ -12244,7 +12252,7 @@
     },
     "peter-dutton": {
       "name": "907282b418ca",
-      "role": "7576bb6d40de",
+      "role": "2035349090a1",
       "lifespan": "b369a1ba8081",
       "description": "7de356971faf"
     },
@@ -13008,7 +13016,7 @@
     "eduardo-bolsonaro": {
       "name": "5e6d53fd4588",
       "role": "0936b961d70b",
-      "description": "f63dc6e54bea"
+      "description": "bc9924d769a0"
     },
     "ricardo-almeida": {
       "name": "1eb602dfc2c6",
@@ -13034,6 +13042,12 @@
       "name": "1f2fbdd4ab9f",
       "role": "0f2fad5435e1",
       "description": "30af674b911e"
+    },
+    "imperador-jimmu": {
+      "name": "f64d0d18d219",
+      "role": "089cb85dd3b7",
+      "lifespan": "3b2961c14674",
+      "description": "628d9f8ce18b"
     }
   }
 }

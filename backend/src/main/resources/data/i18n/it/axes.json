@@ -2,8 +2,8 @@
   {
     "id": "estrutura",
     "label": "Struttura",
-    "leftPole": "Federale",
-    "rightPole": "Unitario"
+    "leftPole": "Decentramento",
+    "rightPole": "Accentramento"
   },
   {
     "id": "representacao",
@@ -14,7 +14,7 @@
   {
     "id": "poder",
     "label": "Potere",
-    "leftPole": "Sicurezza",
+    "leftPole": "Ordine",
     "rightPole": "Libertà"
   },
   {
@@ -26,14 +26,14 @@
   {
     "id": "diplomacia",
     "label": "Diplomazia",
-    "leftPole": "Militarista",
-    "rightPole": "Pacifista"
+    "leftPole": "Militarismo",
+    "rightPole": "Pacifismo"
   },
   {
     "id": "intervencao",
     "label": "Intervento",
-    "leftPole": "Non interventista",
-    "rightPole": "Nazionalista"
+    "leftPole": "Non intervento",
+    "rightPole": "Intervento"
   },
   {
     "id": "economia",
@@ -44,31 +44,31 @@
   {
     "id": "controle",
     "label": "Controllo",
-    "leftPole": "Pianificazione",
+    "leftPole": "Regolazione",
     "rightPole": "Libero mercato"
   },
   {
     "id": "comercio",
     "label": "Commercio",
     "leftPole": "Protezionismo",
-    "rightPole": "Globalismo"
+    "rightPole": "Libero scambio"
   },
   {
     "id": "religiao",
     "label": "Religione",
-    "leftPole": "Irreligioso",
+    "leftPole": "Laico",
     "rightPole": "Religioso"
   },
   {
     "id": "moral",
     "label": "Morale",
-    "leftPole": "Progressista",
-    "rightPole": "Tradizionalista"
+    "leftPole": "Progressismo",
+    "rightPole": "Tradizionalismo"
   },
   {
     "id": "tecnologia",
     "label": "Tecnologia",
     "leftPole": "Tecnologia",
-    "rightPole": "Biologia"
+    "rightPole": "Natura"
   }
 ]

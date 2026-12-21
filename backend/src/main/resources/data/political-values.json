@@ -469,6 +469,30 @@
           "religiao": 1,
           "imigracao": 87
         }
+      },
+      {
+        "id": "atlantismo",
+        "name": "Atlantismo",
+        "description": "Aliança estratégica entre EUA e Europa na OTAN, com poder militar ocidental e livre mercado para defender a democracia liberal.",
+        "profile": {
+          "diplomacia": 76,
+          "intervencao": 28,
+          "comercio": 35,
+          "representacao": 72
+        }
+      },
+      {
+        "id": "eurasianismo",
+        "name": "Eurasianismo",
+        "description": "Bloco continental da Eurásia liderado por Moscou, com tradição e comando estratégico comum, contra a hegemonia dos EUA e do Ocidente.",
+        "profile": {
+          "diplomacia": 76,
+          "intervencao": 20,
+          "representacao": 32,
+          "religiao": 11,
+          "moral": 21,
+          "estrutura": 60
+        }
       }
     ]
   },
@@ -953,6 +977,17 @@
           "controle": 76,
           "comercio": 78
         }
+      },
+      {
+        "id": "georgismo",
+        "name": "Georgismo",
+        "description": "A terra e os recursos naturais pertencem a todos: imposto único sobre o valor da terra e livre comércio, sem tributar o trabalho.",
+        "profile": {
+          "economia": 35,
+          "controle": 34,
+          "comercio": 14,
+          "representacao": 85
+        }
       }
     ]
   },
@@ -1056,7 +1091,9 @@
         "profile": {
           "moral": 11,
           "religiao": 21,
-          "imigracao": 79
+          "imigracao": 79,
+          "estrutura": 75,
+          "intervencao": 70
         }
       },
       {

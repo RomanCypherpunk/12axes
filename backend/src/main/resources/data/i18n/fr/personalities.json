@@ -1004,7 +1004,7 @@
   {
     "id": "benjamin-netanyahu",
     "name": "Benjamin Netanyahou",
-    "role": "Premier ministre d’Israël",
+    "role": "Ex-Premier ministre d'Israël",
     "description": "Homme politique israélien, Netanyahou est devenu une figure centrale de la droite nationaliste et sécuritaire d’Israël, unissant libéralisme économique, sionisme conservateur et ligne dure envers les adversaires régionaux."
   },
   {
@@ -1783,7 +1783,7 @@
     "id": "warren-buffett",
     "name": "Warren Buffett",
     "role": "Investisseur de Berkshire",
-    "description": "L’investisseur derrière Berkshire Hathaway, Buffett a popularisé l’investissement de valeur, plaide pour des impôts plus élevés sur les très riches et s’est engagé à donner la quasi-totalité de sa fortune, critiquant les inégalités que produit le système."
+    "description": "L'investisseur qui a dirigé Berkshire Hathaway : Buffett a popularisé l'investissement dans la valeur, défendait des impôts plus élevés pour les très riches et a promis de donner presque toute sa fortune, critiquant l'inégalité que produit le système lui-même."
   },
   {
     "id": "jeff-bezos",
@@ -2217,9 +2217,9 @@
   {
     "id": "santiago-pena",
     "name": "Santiago Peña",
-    "role": "Président du Paraguay",
+    "role": "Ancien président du Paraguay",
     "lifespan": "1978–",
-    "description": "Ancien économiste du FMI et président du Paraguay pour le Parti Colorado depuis 2023, soutenu par Cartes. Il maintient des impôts bas, des liens avec Taïwan et un alignement sur Trump et Israël. En novembre 2026, il a annoncé sa démission, au milieu du scandale de la banque Ueno et d’une procédure de destitution."
+    "description": "Économiste passé par le FMI, président du Paraguay pour le Parti Colorado de 2023 à 2026, parrainé par Cartes. Il a maintenu des impôts bas, les liens avec Taïwan et l'alignement sur Trump et Israël. En novembre 2026, il a quitté ses fonctions en plein scandale Ueno Bank et procédure de destitution."
   },
   {
     "id": "gavin-newsom",
@@ -4571,9 +4571,9 @@
   {
     "id": "pedro-alliana",
     "name": "Pedro Alliana",
-    "role": "Vice-président du Paraguay",
+    "role": "Président du Paraguay",
     "lifespan": "1974–",
-    "description": "Homme politique du Parti Colorado et vice-président du Paraguay depuis 2023. Il fut gouverneur de Ñeembucú, député, président de la Chambre et président du parti (jusqu’en 2023). Allié d’Horacio Cartes, il est le prétendant à la présidentielle de 2028 et pressenti pour succéder à Peña."
+    "description": "Homme politique du Parti Colorado et président du Paraguay depuis novembre 2026, après le départ de Peña, dont il était le vice-président. Il a été gouverneur de Ñeembucú, député, président de la Chambre et du parti (jusqu'en 2023). Allié d'Horacio Cartes, il est précandidat à la présidentielle de 2028."
   },
   {
     "id": "ernst-thalmann",
@@ -4670,8 +4670,8 @@
     "id": "jurgen-habermas",
     "name": "Jürgen Habermas",
     "role": "Théoricien de l’espace public",
-    "lifespan": "1929–",
-    "description": "Philosophe et sociologue allemand de l’école de Francfort, auteur de la Théorie de l’agir communicationnel. Il défend l’espace public, la démocratie délibérative et le patriotisme constitutionnel ; il soutient l’intégration européenne et critique le néolibéralisme."
+    "lifespan": "1929–2026",
+    "description": "Philosophe et sociologue allemand de l'École de Francfort, auteur de la Théorie de l'agir communicationnel. Il a défendu l'espace public, la démocratie délibérative et le patriotisme constitutionnel, soutenu l'intégration européenne et critiqué le néolibéralisme."
   },
   {
     "id": "joseph-ratzinger",
@@ -4997,7 +4997,7 @@
   {
     "id": "peter-dutton",
     "name": "Peter Dutton",
-    "role": "Chef libéral australien",
+    "role": "Ex-chef libéral australien",
     "lifespan": "1970–",
     "description": "Ancien policier et chef du Parti libéral australien de 2022 à 2025, conservateur intransigeant sur les frontières, la sécurité et la Chine ; favorable au nucléaire, opposé à la Voix autochtone, il perdit son siège en 2025."
   },
@@ -5895,7 +5895,7 @@
     "id": "eduardo-bolsonaro",
     "name": "Eduardo Bolsonaro",
     "role": "Ex-député, fils de Bolsonaro",
-    "description": "Ex-député de São Paulo, fils de Jair Bolsonaro, aux États-Unis depuis 2025, il a réclamé des sanctions américaines contre le Brésil ; il a perdu son siège pour absences et a été condamné pour coercition. Il défend les armes, les valeurs chrétiennes, Israël et Trump."
+    "description": "Ex-député de São Paulo et fils de Jair Bolsonaro, installé aux États-Unis depuis 2025, il a réclamé des sanctions américaines contre le Brésil ; il a perdu son siège pour absences. Libéral en économie et « antiglobaliste », il défend les armes, les valeurs chrétiennes, Israël et Trump."
   },
   {
     "id": "ricardo-almeida",
@@ -5926,5 +5926,12 @@
     "name": "Nikolai Bukharin",
     "role": "Théoricien de la NEP",
     "description": "Dirigeant bolchevique, rédacteur en chef de la Pravda et président du Komintern. Il défendit la NEP et l’alliance avec la paysannerie contre l’industrialisation forcée de Staline, fut condamné lors des procès de Moscou et exécuté en 1938."
+  },
+  {
+    "id": "imperador-jimmu",
+    "name": "Empereur Jimmu",
+    "role": "Empereur légendaire du Japon",
+    "lifespan": "711–585 av. J.-C.",
+    "description": "Premier empereur légendaire du Japon selon le Kojiki et le Nihon Shoki, Jimmu, descendant de la déesse du soleil Amaterasu, aurait conquis le Yamato par les armes et fondé la lignée impériale, mythe central du shintoïsme d’État et du nationalisme japonais."
   }
 ]

@@ -2909,7 +2909,7 @@
   {
     "id": "benjamin-netanyahu",
     "name": "Benjamin Netanyahu",
-    "role": "Primeiro-ministro de Israel",
+    "role": "Ex-primeiro-ministro de Israel",
     "category": "politico",
     "lifespan": "1949–",
     "description": "Político israelense, Netanyahu tornou-se figura central da direita nacionalista e securitária de Israel, unindo liberalismo econômico, sionismo conservador e linha dura contra adversários regionais.",
@@ -4984,8 +4984,8 @@
     "name": "Warren Buffett",
     "role": "Investidor da Berkshire",
     "category": "empresario",
-    "lifespan": "1930–",
-    "description": "Investidor à frente da Berkshire Hathaway, Buffett popularizou o value investing, defende impostos mais altos sobre os muito ricos e prometeu doar quase toda a fortuna, criticando a desigualdade que o próprio sistema produz.",
+    "lifespan": "1930–2026",
+    "description": "Investidor que comandou a Berkshire Hathaway, Buffett popularizou o value investing, defendia impostos mais altos sobre os muito ricos e prometeu doar quase toda a fortuna, criticando a desigualdade que o próprio sistema produz.",
     "imagePath": "/personalities/portraits/warren-buffett.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Warren_Buffett",
@@ -6079,10 +6079,10 @@
   {
     "id": "santiago-pena",
     "name": "Santiago Peña",
-    "role": "Presidente do Paraguai",
+    "role": "Ex-presidente do Paraguai",
     "category": "politico",
     "lifespan": "1978–",
-    "description": "Economista ex-FMI e presidente do Paraguai pelo Partido Colorado desde 2023, apadrinhado por Cartes. Mantém impostos baixos, laços com Taiwan e alinhamento com Trump e Israel. Em novembro de 2026 anunciou renúncia, em meio ao escândalo do Ueno Bank e a um juízo político.",
+    "description": "Economista ex-FMI que presidiu o Paraguai pelo Partido Colorado de 2023 a 2026, apadrinhado por Cartes. Manteve impostos baixos, laços com Taiwan e alinhamento com Trump e Israel. Em novembro de 2026 deixou o cargo em meio ao escândalo do Ueno Bank e a um juízo político.",
     "imagePath": "/personalities/portraits/santiago-pena.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Reuni%C3%A3o_com_Senhor_Santiago_Pe%C3%B1a,_Presidente_Eleito_do_Paraguai_(cropped).jpg",
@@ -12192,10 +12192,10 @@
   {
     "id": "pedro-alliana",
     "name": "Pedro Alliana",
-    "role": "Vice-presidente do Paraguai",
+    "role": "Presidente do Paraguai",
     "category": "politico",
     "lifespan": "1974–",
-    "description": "Político do Partido Colorado e vice-presidente do Paraguai desde 2023. Foi governador de Ñeembucú, deputado, presidente da Câmara e do partido (até 2023). Aliado de Horacio Cartes, é pré-candidato a presidente em 2028 e apontado como sucessor de Peña.",
+    "description": "Político do Partido Colorado e presidente do Paraguai desde novembro de 2026, após a saída de Peña, de quem era vice. Foi governador de Ñeembucú, deputado, presidente da Câmara e do partido (até 2023). Aliado de Horacio Cartes, é pré-candidato a presidente em 2028.",
     "imagePath": "/personalities/portraits/pedro-alliana.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:08.16_副總統特使團出席巴拉共和國新任總統貝尼亞就職典禮及相關慶祝活動_(cropped).jpg",
@@ -12426,8 +12426,8 @@
     "name": "Jürgen Habermas",
     "role": "Teórico da ação comunicativa",
     "category": "filosofo",
-    "lifespan": "1929–",
-    "description": "Filósofo e sociólogo alemão da Escola de Frankfurt, autor de Teoria do Agir Comunicativo. Defende a esfera pública, a democracia deliberativa e o patriotismo constitucional; apoia a integração europeia e critica o neoliberalismo.",
+    "lifespan": "1929–2026",
+    "description": "Filósofo e sociólogo alemão da Escola de Frankfurt, autor de Teoria do Agir Comunicativo. Defendia a esfera pública, a democracia deliberativa e o patriotismo constitucional; apoiava a integração europeia e criticava o neoliberalismo.",
     "imagePath": "/personalities/portraits/jurgen-habermas.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
     "imageSourceUrl": "https://en.wikipedia.org/wiki/Jürgen_Habermas",
@@ -12610,7 +12610,7 @@
     "name": "Franco Freda",
     "role": "Teórico do nazimaoismo",
     "category": "teorico",
-    "lifespan": "1941–",
+    "lifespan": "1941–2026",
     "description": "Editor neonazista italiano, propôs em 1969 unir as extremas contra o Estado burguês. Condenado por associação subversiva e incitação racial; absolvido em Piazza Fontana, mas a Cassação o apontou depois como responsável.",
     "imagePath": "/personalities/portraits/franco-freda.jpg",
     "imageSourceName": "Wikimedia Commons / Wikipédia",
@@ -13312,7 +13312,7 @@
   {
     "id": "peter-dutton",
     "name": "Peter Dutton",
-    "role": "Líder liberal australiano",
+    "role": "Ex-líder liberal australiano",
     "category": "politico",
     "lifespan": "1970–",
     "description": "Ex-policial e líder do Partido Liberal da Austrália de 2022 a 2025, conservador duro em fronteiras, segurança e China; defendeu usinas nucleares e se opôs à Voz Indígena, perdendo o próprio assento em 2025.",
@@ -15694,6 +15694,25 @@
     "religions": [],
     "regions": [
       "europe"
+    ]
+  },
+  {
+    "id": "imperador-jimmu",
+    "name": "Imperador Jimmu",
+    "role": "Imperador lendário do Japão",
+    "category": "politico",
+    "lifespan": "711–585 a.C.",
+    "description": "Primeiro imperador lendário do Japão segundo o Kojiki e o Nihon Shoki, Jimmu, descendente da deusa solar Amaterasu, teria conquistado Yamato pelas armas e fundado a linhagem imperial, mito central do xintoísmo estatal e do nacionalismo japonês.",
+    "imagePath": "/personalities/portraits/imperador-jimmu.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://pt.wikipedia.org/wiki/Imperador_Jimmu",
+    "imageNote": "Retrato de Imperador Jimmu via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "other",
+      "only"
+    ],
+    "regions": [
+      "asia"
     ]
   }
 ]

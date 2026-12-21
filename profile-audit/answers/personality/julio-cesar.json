@@ -75,28 +75,28 @@
     }
   },
   "imigracao": {
-    "personaBrief": "César expandiu a cidadania romana a aliados e provinciais leais como instrumento político, mas conquistou e escravizou povos gauleses e germânicos tratados como culturalmente inferiores, dentro de uma lógica imperial de romanização, não de pluralismo moderno.",
+    "personaBrief": "César ampliou a cidadania romana a gauleses transpadanos, provinciais e Senado, mas dentro de um projeto de romanização (latim, leis e costumes romanos) e com clientelismo cívico voltado aos cidadãos; foi pragmático e inclusivo, não multiculturalista nem fechado.",
     "answers": {
-      "imigracao_09": "C",
-      "imigracao_10": "D",
-      "imigracao_06": "D",
+      "imigracao_09": "D",
+      "imigracao_10": "C",
+      "imigracao_22": "C",
       "imigracao_19": "D",
-      "imigracao_04": "D",
+      "imigracao_04": "C",
       "imigracao_15": "C",
       "imigracao_07": "C",
-      "imigracao_20": "DT",
+      "imigracao_20": "D",
       "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "CT",
-      "imigracao_08": "D",
-      "imigracao_02": "D",
-      "imigracao_18": "DT",
-      "imigracao_05": "C",
-      "imigracao_03": "C",
-      "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_23": "C",
+      "imigracao_08": "C",
+      "imigracao_02": "C",
+      "imigracao_18": "D",
+      "imigracao_05": "D",
+      "imigracao_21": "D",
+      "imigracao_01": "C",
+      "imigracao_14": "C",
       "imigracao_16": "D",
-      "imigracao_12": "D"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
@@ -200,28 +200,28 @@
     }
   },
   "comercio": {
-    "personaBrief": "César expandiu o domínio econômico romano por conquista, integrando a Gália ao comércio e tributação de Roma, mas privilegiava sempre o interesse e a supremacia romana sobre qualquer noção de livre comércio entre iguais.",
+    "personaBrief": "César reconstruiu Corinto e Cartago como entrepostos, ampliou o comércio mediterrâneo e a integração provincial, mas usou leis suntuárias, favoreceu mão de obra livre italiana e controlou o abastecimento de grãos pelo Estado.",
     "answers": {
       "comercio_13": "C",
-      "comercio_06": "D",
-      "comercio_12": "N",
-      "comercio_20": "D",
+      "comercio_22": "D",
+      "comercio_23": "D",
+      "comercio_20": "C",
       "comercio_15": "C",
       "comercio_19": "C",
-      "comercio_04": "D",
+      "comercio_04": "C",
       "comercio_17": "C",
       "comercio_07": "C",
       "comercio_02": "D",
-      "comercio_11": "C",
       "comercio_03": "C",
-      "comercio_10": "N",
-      "comercio_16": "N",
+      "comercio_10": "C",
+      "comercio_16": "D",
       "comercio_09": "C",
       "comercio_05": "D",
-      "comercio_01": "C",
+      "comercio_11": "C",
+      "comercio_21": "C",
       "comercio_18": "C",
       "comercio_08": "D",
-      "comercio_14": "D"
+      "comercio_14": "C"
     }
   },
   "religiao": {
@@ -275,28 +275,39 @@
     }
   },
   "tecnologia": {
-    "personaBrief": "César reformou o calendário e promoveu obras públicas de engenharia militar como pontes e cercos monumentais, sinal de pragmatismo técnico romano — mas viveu numa sociedade agrária pré-industrial, sem qualquer noção de biotecnologia, transumanismo ou automação.",
+    "personaBrief": "César foi um construtor e engenheiro pragmático: pontes sobre o Reno, obras públicas, drenagem de pântanos, reforma do calendário juliano e urbanismo monumental em Roma, sempre a favor da inovação prática e sem escrúpulos ecológicos modernos.",
     "answers": {
       "tecnologia_01": "C",
       "tecnologia_13": "C",
       "tecnologia_19": "C",
       "tecnologia_12": "D",
-      "tecnologia_18": "D",
-      "tecnologia_10": "N",
+      "tecnologia_23": "D",
+      "tecnologia_22": "D",
       "tecnologia_05": "C",
       "tecnologia_04": "D",
       "tecnologia_16": "D",
-      "tecnologia_07": "C",
+      "tecnologia_21": "C",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
-      "tecnologia_15": "N",
-      "tecnologia_14": "N",
+      "tecnologia_15": "C",
+      "tecnologia_20": "D",
       "tecnologia_06": "D",
       "tecnologia_09": "C",
-      "tecnologia_17": "N",
+      "tecnologia_17": "C",
       "tecnologia_02": "D",
-      "tecnologia_20": "D",
-      "tecnologia_11": "N"
+      "tecnologia_14": "D",
+      "tecnologia_11": "C"
     }
+  },
+  "archetype": {
+    "economia": "economia-4-3",
+    "comercio": "comercio-4",
+    "estrutura": "estrutura-3-5",
+    "representacao": "representacao-5-2",
+    "controle-social": "controle-social-4-1",
+    "sociedade": "sociedade-3-5",
+    "nacao": "nacao-2-5",
+    "geopolitica": "geopolitica-4-4",
+    "tecnologia": "tecnologia-3-2"
   }
 }

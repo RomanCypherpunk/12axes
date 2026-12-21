@@ -53,6 +53,11 @@ export const it: DeepPartial<Strings> = {
   navFaq: 'FAQ',
   navBooks: 'Libri',
   navArchetypes: 'Archetipi',
+  navValues: 'Valori',
+  peopleValuesTitle: 'Valori',
+  peopleSharedValuesTitle: 'Valori condivisi',
+  peopleNavValues: 'Valori',
+  peopleNavSharedValues: 'In comune',
   navIdeologies: 'Ideologie',
   navPersonalities: 'Personalità',
   navCountries: 'Paesi',
@@ -70,6 +75,7 @@ export const it: DeepPartial<Strings> = {
   regionHelp: "Scegli la regione perché il risultato mostri solo personalità, partiti e paesi di lì, come i politici del tuo paese. L'Europa include la Russia e il Nord America; l'Asia include il Medio Oriente e l'Oceania. Anche le ideologie di altri luoghi (come il peronismo o il socialismo cinese) restano fuori. Con Tutto il mondo vedi tutto il catalogo, Africa compresa.",
   regionNames: { latam: "Solo America Latina", europe: "Solo Nord America ed Europa", asia: "Solo Asia e Oceania", global: "Tutto il mondo" },
   religionLabel: 'Religione',
+  religionFilterToggle: 'Filtro religione',
   religionQuestion: 'Appartieni a una religione? Lo usiamo solo per adattare i tuoi consigli.',
   religionNone: 'Nessuna religione, agnostico o ateo',
   religionNames: {
@@ -162,7 +168,7 @@ export const it: DeepPartial<Strings> = {
       comercio: { left: "sostegno alla protezione dell'industria nazionale", right: "sostegno all'apertura al commercio internazionale" },
       religiao: { left: 'una preferenza per la separazione tra religione e politica', right: 'sostegno a più religione nella vita pubblica' },
       moral: { left: 'valori sociali progressisti', right: 'valori sociali tradizionali' },
-      tecnologia: { left: "fiducia nella tecnologia e nell'industria", right: 'una preferenza per soluzioni più naturali e biologiche' }
+      tecnologia: { left: "fiducia nella tecnologia e nell'industria", right: 'una preferenza per soluzioni più naturali' }
     }
   },
   compareEyebrow: 'Analisi comparativa',
@@ -318,21 +324,21 @@ export const it: DeepPartial<Strings> = {
     moral:
       'Valuta progressismo culturale, diritti civili e cambiamento sociale in contrasto con tradizione, famiglia, costumi e conservatorismo morale.',
     tecnologia:
-      "Misura l'entusiasmo per tecnologia, IA, ingegneria genetica e sviluppo tecnico rispetto alla cautela biologica, ambientale e conservazionista."
+      "Misura l'entusiasmo per tecnologia, IA, ingegneria genetica e sviluppo tecnico rispetto alla cautela ambientale e conservazionista."
   },
   homeAxes: {
-    estrutura: { label: 'Struttura', leftPole: 'Federale', rightPole: 'Unitario' },
+    estrutura: { label: 'Struttura', leftPole: 'Decentramento', rightPole: 'Accentramento' },
     representacao: { label: 'Rappresentanza', leftPole: 'Democrazia', rightPole: 'Autocrazia' },
-    poder: { label: 'Potere', leftPole: 'Sicurezza', rightPole: 'Libertà' },
+    poder: { label: 'Potere', leftPole: 'Ordine', rightPole: 'Libertà' },
     imigracao: { label: 'Immigrazione', leftPole: 'Assimilazione', rightPole: 'Multiculturalismo' },
-    diplomacia: { label: 'Diplomazia', leftPole: 'Militarista', rightPole: 'Pacifista' },
-    intervencao: { label: 'Intervento', leftPole: 'Non interventista', rightPole: 'Nazionalista' },
+    diplomacia: { label: 'Diplomazia', leftPole: 'Militarismo', rightPole: 'Pacifismo' },
+    intervencao: { label: 'Intervento', leftPole: 'Non intervento', rightPole: 'Intervento' },
     economia: { label: 'Economia', leftPole: 'Pubblico', rightPole: 'Privato' },
-    controle: { label: 'Controllo', leftPole: 'Pianificazione', rightPole: 'Libero mercato' },
-    comercio: { label: 'Commercio', leftPole: 'Protezionismo', rightPole: 'Globalismo' },
-    religiao: { label: 'Religione', leftPole: 'Irreligioso', rightPole: 'Religioso' },
-    moral: { label: 'Morale', leftPole: 'Progressista', rightPole: 'Tradizionalista' },
-    tecnologia: { label: 'Tecnologia', leftPole: 'Tecnologia', rightPole: 'Biologia' }
+    controle: { label: 'Controllo', leftPole: 'Regolazione', rightPole: 'Libero mercato' },
+    comercio: { label: 'Commercio', leftPole: 'Protezionismo', rightPole: 'Libero scambio' },
+    religiao: { label: 'Religione', leftPole: 'Laico', rightPole: 'Religioso' },
+    moral: { label: 'Morale', leftPole: 'Progressismo', rightPole: 'Tradizionalismo' },
+    tecnologia: { label: 'Tecnologia', leftPole: 'Tecnologia', rightPole: 'Natura' }
   },
   spectrumItems: [
     {
@@ -449,7 +455,7 @@ export const it: DeepPartial<Strings> = {
     },
     {
       question: 'Ha una bussola politica?',
-      answer: "Sì. Alla fine del risultato c'è una bussola politica a due assi, sinistra × destra e autorità × libertà, con una barra progressista × tradizionalista. Riassume visivamente i tuoi 12 assi, ma non sostituisce l'analisi completa."
+      answer: "Sì. Alla fine del risultato c'è una bussola politica a due assi, sinistra × destra e autorità × libertà, con una barra progressismo × tradizionalismo. Riassume visivamente i tuoi 12 assi, ma non sostituisce l'analisi completa."
     },
     {
       question: 'Come trovo la mia ideologia politica compatibile?',
@@ -600,8 +606,8 @@ export const it: DeepPartial<Strings> = {
   compassLibertarian: 'Libertà',
   compassLeft: 'Sinistra',
   compassRight: 'Destra',
-  compassProgressive: 'Progressista',
-  compassTraditionalist: 'Tradizionalista',
+  compassProgressive: 'Progressismo',
+  compassTraditionalist: 'Tradizionalismo',
   compassQuadrants: {
     authLeft: 'Sinistra autoritaria',
     authRight: 'Destra autoritaria',

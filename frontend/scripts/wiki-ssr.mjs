@@ -9,6 +9,7 @@ import { IDEOLOGIES_CSS } from './ideologies-index.mjs';
 import { AREA_LABELS, AREA_ORDER, catalogHead } from './personalities-index.mjs';
 import { STR as IDEOLOGY_STR } from './ideology-page.mjs';
 import { SITE_HEADER_CSS, siteHeader } from './site-header.mjs';
+import { SITE_SEARCH_SCRIPT } from './site-search.mjs';
 import { resolveIdeologyColor, SPECTRUM_ORDER } from '../src/utils/ideologyColors.ts';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -72,7 +73,7 @@ export function wikiAssets(dist, dev) {
 const UNUSED_PROPS = /^(image|flag|logo)(SourceName|SourceUrl|Note)$|^flagKind$/;
 const json = (value) => JSON.stringify(value, (key, item) => (UNUSED_PROPS.test(key) ? undefined : item)).replace(/</g, '\\u003c');
 
-function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, gaSnippet, escapeHtml, body, props, assets, webView, current }) {
+function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, gaSnippet, escapeHtml, body, props, assets, webView, current, search = false }) {
   const head = catalogHead(L, { site, basePath, title, description, ogType, ogImage, css: '/wiki-shell.css', jsonLd, gaSnippet, escapeHtml }).replace(
     '</head>',
     `<script>try{if(localStorage.getItem('12axes:quiz-theme')==='dark')document.documentElement.setAttribute('data-quiz-theme','dark')}catch(e){}</script>
@@ -86,9 +87,10 @@ function page(L, { site, basePath, title, description, ogType, ogImage, jsonLd, 
 <html lang="${L.s.htmlLang}">
   ${head}
   <body>
-${siteHeader({ L, basePath, current, webView, themeToggle: true })}
+${siteHeader({ L, basePath, current, webView, themeToggle: true, search })}
 <div id="wiki-root">${body}</div>
 <script type="application/json" id="wiki-props">${json(props)}</script>
+${search ? `<script>${SITE_SEARCH_SCRIPT}</script>` : ''}
 <footer class="foot"><div class="wrap"><a class="logo" href="${home}"><b>12</b><span>axes</span></a><p>12axes.vercel.app</p></div></footer>
   </body>
 </html>`;
@@ -205,7 +207,8 @@ export function wikiProfilePage(server, catalogs, L, kind, item, ctx) {
     props,
     assets,
     webView: `/tree/${path}?id=${item.id}`,
-    current: path
+    current: path,
+    search: true
   });
   return { basePath, html };
 }
@@ -353,6 +356,47 @@ function listOf(kind, L, catalogs, server) {
   }));
   const groups = types.map(([id, label]) => ({ id, label, count: items.filter((i) => i.group === id).length })).filter((g) => g.count > 0);
   return { items, groups };
+}
+
+/** Valores políticos no idioma da página (texto vazio ou ausente cai no inglês, como o backend), por categoria. */
+function valuesList(L, catalogs) {
+  const pick = (id, field, fallback) =>
+    L.locale === 'pt' ? fallback : catalogs.valueText?.get(id)?.[field] || catalogs.valueEnglish.get(id)?.[field] || fallback;
+  const collator = new Intl.Collator(L.s.htmlLang);
+  const groups = [];
+  const items = [];
+  for (const category of catalogs.valueCategories) {
+    const label = pick(category.id, 'label', category.label);
+    groups.push({ id: category.id, label, count: category.values.length });
+    const values = category.values
+      .map((value) => ({
+        id: value.id,
+        name: pick(value.id, 'name', value.name),
+        description: pick(value.id, 'description', value.description),
+        neutral: Boolean(value.neutral),
+        categoryId: category.id,
+        poles: polesOf(value.profile, catalogs),
+        categoryLabel: label
+      }))
+      .sort((x, y) => collator.compare(x.name, y.name));
+    items.push(...values);
+  }
+  return { items, groups };
+}
+
+/** Página /values: todos os valores políticos, no mesmo layout das listas da wiki. */
+export function wikiValuesIndexPage(server, catalogs, L, ctx) {
+  const { site, gaSnippet, escapeHtml, assets } = ctx;
+  const prefix = L.s.prefix;
+  const text = server.WIKI_VALUES_TEXT[L.locale];
+  const { items, groups } = valuesList(L, catalogs);
+  const title = text.pageTitle(items.length, groups.length);
+  const description = text.pageDescription(items.length, groups.length);
+  const props = { kind: 'values', lang: L.locale, items, groups, axes: filterAxes(catalogs) };
+  const basePath = '/values';
+  const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: L.s.htmlLang, url: `${site}${prefix}${basePath}`, numberOfItems: items.length }];
+  const html = page(L, { site, basePath, title, description, ogType: 'website', ogImage: '/logo.png', jsonLd, gaSnippet, escapeHtml, body: server.renderWiki(props), props, assets, current: 'values' });
+  return { basePath, html };
 }
 
 /** Página /archetype: os arquétipos em blocos. */

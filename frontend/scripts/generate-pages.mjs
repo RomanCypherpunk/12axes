@@ -11,9 +11,10 @@ import { IDEOLOGIES_CSS } from './ideologies-index.mjs';
 import { yearText } from './year-text.mjs';
 import { SITE_HEADER_CSS } from './site-header.mjs';
 import { writeTreeData } from './tree-data.mjs';
+import { writeSearchIndex } from './site-search.mjs';
 import { personalitiesIndexPage, PERSONALITIES_CSS } from './personalities-index.mjs';
 import { PROFILE_CSS } from './personality-page.mjs';
-import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, wikiArchetypesPage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
+import { buildWikiServer, loadWikiServer, wikiAssets, wikiIndexPage, wikiProfilePage, wikiArchetypesPage, wikiValuesIndexPage, WIKI_SHELL_CSS } from './wiki-ssr.mjs';
 import { COUNTRY_PAGE_CSS } from './country-page.mjs';
 import { COUNTRIES_CSS } from './countries-index.mjs';
 import { booksIndexPage, BOOKS_CSS } from './books-index.mjs';
@@ -89,6 +90,7 @@ const STR = {
     home: 'Início',
     navBooks: 'Livros',
     navArchetypes: 'Arquétipos',
+    navValues: 'Valores',
     navIdeologies: 'Ideologias',
     navCountries: 'Países',
     navCompare: 'Comparar',
@@ -140,6 +142,7 @@ const STR = {
     home: 'Home',
     navBooks: 'Books',
     navArchetypes: 'Archetypes',
+    navValues: 'Values',
     navIdeologies: 'Ideologies',
     navCountries: 'Countries',
     navCompare: 'Compare',
@@ -357,7 +360,7 @@ const HOME_EN = {
       ['Does the test collect data?', 'The test is anonymous and requires no sign-up. Answers are used to calculate the result at quiz time, without asking for your name, email, or personal identification.'],
       ['Can I take it on my phone?', 'Yes. The interface was designed for mobile and desktop, so you can take the political test in your smartphone browser.'],
       ['What is 12 Axes?', '12 Axes is a free political test that measures your position across 12 axes (state structure, representation, liberties, immigration, diplomacy, intervention, economy, economic control, trade, religion, morals and technology) and shows your compatible political ideology, country and political figure.'],
-      ['Does 12 Axes have a political compass?', 'Yes. At the end of the result there is a two-axis political compass, socialism × capitalism and authority × liberty, with a progressive × traditionalist bar. It summarizes your 12 axes visually, but it does not replace the full analysis.'],
+      ['Does 12 Axes have a political compass?', 'Yes. At the end of the result there is a two-axis political compass, socialism × capitalism and authority × liberty, with a progressivism × traditionalism bar. It summarizes your 12 axes visually, but it does not replace the full analysis.'],
       ['How do I find my compatible political ideology?', 'Take the political quiz, with 36, 60 or 240 questions. The result shows the ideologies most compatible with your answers, with the compatibility percentage and the position of each one across the 12 axes.'],
       ['Can I find out which country or political figure matches me?', 'Yes. Besides ideology, the result compares your profile with current countries, historical regimes and political figures, showing the most compatible and the furthest from you.'],
       ['How many questions does the political quiz have?', 'There are three versions: quick, with 36 questions, full, with 60, and extreme, with 240. All cover the same 12 axes; the more questions, the more precise the result tends to be.']
@@ -503,6 +506,7 @@ function seoHomeContent(locale) {
   const prefix = L.prefix;
   const nav = [
     ['books', L.navBooks],
+    ['values', L.navValues],
     ['archetype', L.navArchetypes],
     ['ideologies', L.navIdeologies],
     ['personalities', L.navPersonalities],
@@ -585,9 +589,12 @@ async function renderLocale(locale, WIKI_ASSETS) {
   // Cada página é gravada assim que fica pronta: juntar as de um idioma inteiro antes estourava a memória da thread.
   const written = [];
   const write = (page) => written.push(writePage(L.s.prefix, page));
+  // Índice da busca do cabeçalho dos perfis (todos os catálogos, nomes no idioma da página).
+  writeSearchIndex(DIST, locale, wikiCatalogs);
   buildIndexes(L).forEach(write);
   policyPages(L, { site: SITE, gaSnippet: GOOGLE_ANALYTICS_SNIPPET, escapeHtml }).forEach(write);
   // Listas e perfis: componentes da página de resultados (scripts/wiki-ssr.mjs, src/wiki).
+  write(wikiValuesIndexPage(wikiServer, wikiCatalogs, L, wikiCtx));
   write(wikiArchetypesPage(wikiServer, L, wikiCtx));
   write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'ideology', { ...wikiCtx, title: L.s.ideologiesIndexTitle(L.ideologies.length), description: L.s.ideologiesIndexDesc(L.ideologies.length) }));
   write(wikiIndexPage(wikiServer, wikiCatalogs, L, 'country', { ...wikiCtx, title: L.s.countriesIndexTitle(L.countries.length), description: L.s.countriesIndexDesc(L.countries.length) }));

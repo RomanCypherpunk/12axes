@@ -53,6 +53,11 @@ export const pt: Strings = {
   navFaq: 'FAQ',
   navBooks: 'Livros',
   navArchetypes: 'Arquétipos',
+  navValues: 'Valores',
+  peopleValuesTitle: 'Valores',
+  peopleSharedValuesTitle: 'Valores em comum',
+  peopleNavValues: 'Valores',
+  peopleNavSharedValues: 'Em comum',
   navIdeologies: 'Ideologias',
   navPersonalities: 'Personalidades',
   navCountries: 'Países',
@@ -70,6 +75,7 @@ export const pt: Strings = {
   regionHelp: "Escolha a região para o resultado mostrar só personalidades, partidos e países dela, como políticos do seu país. A Europa inclui a Rússia e a América do Norte; a Ásia inclui o Oriente Médio e a Oceania. Ideologias de outros lugares (como o peronismo ou o socialismo chinês) também ficam de fora. Em Mundo todo, você vê todo o catálogo, inclusive a África.",
   regionNames: { latam: "Apenas América Latina", europe: "Apenas América do Norte e Europa", asia: "Apenas Ásia e Oceania", global: "Mundo todo" },
   religionLabel: 'Religião',
+  religionFilterToggle: 'Filtro de religião',
   religionQuestion: 'Você segue alguma religião? Usamos isso só para ajustar as recomendações.',
   religionNone: 'Sem religião, agnóstico ou ateu',
   religionNames: {
@@ -162,7 +168,7 @@ export const pt: Strings = {
       comercio: { left: 'defesa da proteção à indústria nacional', right: 'defesa da abertura ao comércio internacional' },
       religiao: { left: 'preferência por separar religião e política', right: 'defesa de mais religião na vida pública' },
       moral: { left: 'valores sociais progressistas', right: 'valores sociais tradicionais' },
-      tecnologia: { left: 'confiança na tecnologia e na indústria', right: 'preferência por soluções mais naturais e biológicas' }
+      tecnologia: { left: 'confiança na tecnologia e na indústria', right: 'preferência por soluções mais naturais' }
     }
   },
   compareEyebrow: 'Análise comparativa',
@@ -320,7 +326,7 @@ export const pt: Strings = {
     moral:
       'Avalia progressismo cultural, direitos civis e mudanças sociais em contraste com tradição, família, costumes e conservadorismo moral.',
     tecnologia:
-      'Mede entusiasmo por tecnologia, IA, engenharia genética e desenvolvimento técnico contra cautela biológica, ambiental e preservacionista.'
+      'Mede entusiasmo por tecnologia, IA, engenharia genética e desenvolvimento técnico contra cautela ambiental e preservacionista.'
   },
   homeAxes: {},
   spectrumItems: [
@@ -438,7 +444,7 @@ export const pt: Strings = {
     },
     {
       question: 'O 12 Axes tem bússola política (political compass)?',
-      answer: 'Sim. No fim do resultado há uma bússola política em dois eixos, esquerda × direita e autoridade × liberdade, com uma barra progressista × tradicionalista. Ela resume seus 12 eixos de forma visual, mas não substitui a análise completa.'
+      answer: 'Sim. No fim do resultado há uma bússola política em dois eixos, esquerda × direita e autoridade × liberdade, com uma barra de progressismo × tradicionalismo. Ela resume seus 12 eixos de forma visual, mas não substitui a análise completa.'
     },
     {
       question: 'Como descobrir minha ideologia política compatível?',
@@ -589,8 +595,8 @@ export const pt: Strings = {
   compassLibertarian: 'Liberdade',
   compassLeft: 'Esquerda',
   compassRight: 'Direita',
-  compassProgressive: 'Progressista',
-  compassTraditionalist: 'Tradicionalista',
+  compassProgressive: 'Progressismo',
+  compassTraditionalist: 'Tradicionalismo',
   compassQuadrants: {
     authLeft: 'Esquerda autoritária',
     authRight: 'Direita autoritária',

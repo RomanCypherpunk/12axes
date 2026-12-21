@@ -29,7 +29,7 @@ const MODEL = compassModel as CompassModel;
  *
  * - posição (direita e autoritário): soma ponderada dos 12 eixos com pesos por quadrante (ver `compassModelPosition`);
  * - economia e planejamento (cartão "Economicamente"): `economia` e `controle`;
- * - tradicionalista (a barra): `moral` (esq. Progressista), invertido.
+ * - tradicionalista (a barra): `moral` (esq. Progressismo), invertido.
  *
  * Devolve null se algum dos 12 eixos faltar no resultado (ex.: resultado compartilhado antigo).
  */

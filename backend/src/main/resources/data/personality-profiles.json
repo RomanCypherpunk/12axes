@@ -53,18 +53,18 @@
   {
     "personalityId": "trotsky",
     "vector": {
-      "estrutura": 31.2,
-      "representacao": 48.8,
-      "poder": 73.8,
-      "imigracao": 21.2,
-      "diplomacia": 78.8,
-      "intervencao": 52.5,
-      "economia": 93.8,
-      "controle": 93.8,
-      "comercio": 70.0,
-      "religiao": 95.0,
-      "moral": 73.8,
-      "tecnologia": 86.2
+      "estrutura": 39.5,
+      "representacao": 67.9,
+      "poder": 60.0,
+      "imigracao": 16.8,
+      "diplomacia": 65.3,
+      "intervencao": 40.0,
+      "economia": 92.3,
+      "controle": 86.1,
+      "comercio": 61.6,
+      "religiao": 94.4,
+      "moral": 72.3,
+      "tecnologia": 82.2
     }
   },
   {
@@ -89,14 +89,14 @@
     "vector": {
       "estrutura": 12.5,
       "representacao": 12.5,
-      "poder": 81.2,
+      "poder": 97.0,
       "imigracao": 87.5,
       "diplomacia": 81.2,
-      "intervencao": 16.2,
+      "intervencao": 36.0,
       "economia": 83.8,
-      "controle": 80.0,
-      "comercio": 68.8,
-      "religiao": 53.8,
+      "controle": 88.4,
+      "comercio": 94.1,
+      "religiao": 84.8,
       "moral": 37.5,
       "tecnologia": 60.0
     }
@@ -314,7 +314,7 @@
       "imigracao": 81.2,
       "diplomacia": 80.0,
       "intervencao": 22.5,
-      "economia": 42.5,
+      "economia": 70.9,
       "controle": 72.5,
       "comercio": 81.2,
       "religiao": 8.8,
@@ -464,11 +464,11 @@
       "estrutura": 5.0,
       "representacao": 3.8,
       "poder": 88.8,
-      "imigracao": 52.5,
+      "imigracao": 82.3,
       "diplomacia": 76.2,
       "intervencao": 12.5,
       "economia": 50.0,
-      "controle": 72.5,
+      "controle": 81.3,
       "comercio": 80.0,
       "religiao": 1.2,
       "moral": 8.8,
@@ -1230,14 +1230,14 @@
       "representacao": 78.8,
       "poder": 3.8,
       "imigracao": 12.5,
-      "diplomacia": 7.5,
+      "diplomacia": 15.3,
       "intervencao": 90,
       "economia": 78.8,
       "controle": 70,
-      "comercio": 56.3,
+      "comercio": 36.8,
       "religiao": 88.8,
       "moral": 81.3,
-      "tecnologia": 41.3
+      "tecnologia": 67.5
     }
   },
   {
@@ -3218,15 +3218,15 @@
       "estrutura": 13.8,
       "representacao": 23.8,
       "poder": 76.2,
-      "imigracao": 75.0,
+      "imigracao": 46.8,
       "diplomacia": 82.5,
       "intervencao": 13.8,
       "economia": 35.0,
       "controle": 60.0,
-      "comercio": 66.2,
+      "comercio": 60.5,
       "religiao": 31.2,
       "moral": 37.5,
-      "tecnologia": 68.8
+      "tecnologia": 74.3
     }
   },
   {
@@ -5714,10 +5714,10 @@
   {
     "personalityId": "voltaire",
     "vector": {
-      "estrutura": 22.5,
-      "representacao": 25.0,
+      "estrutura": 23.3,
+      "representacao": 53.2,
       "poder": 27.5,
-      "imigracao": 68.8,
+      "imigracao": 34.3,
       "diplomacia": 26.2,
       "intervencao": 72.5,
       "economia": 30.0,
@@ -6803,8 +6803,8 @@
     "personalityId": "auguste-blanqui",
     "vector": {
       "estrutura": 19.9,
-      "representacao": 41.2,
-      "poder": 32.6,
+      "representacao": 44.3,
+      "poder": 46.0,
       "imigracao": 41.4,
       "diplomacia": 80.2,
       "intervencao": 38.8,
@@ -15654,6 +15654,23 @@
       "religiao": 93.9,
       "moral": 60.2,
       "tecnologia": 77.7
+    }
+  },
+  {
+    "personalityId": "imperador-jimmu",
+    "vector": {
+      "estrutura": 56.8,
+      "representacao": 6.7,
+      "poder": 61.2,
+      "imigracao": 67.0,
+      "diplomacia": 93.3,
+      "intervencao": 15.0,
+      "economia": 59.0,
+      "controle": 44.5,
+      "comercio": 63.3,
+      "religiao": 2.1,
+      "moral": 20.8,
+      "tecnologia": 19.3
     }
   }
 ]

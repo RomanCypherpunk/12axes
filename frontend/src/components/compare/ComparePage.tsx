@@ -15,7 +15,8 @@ import {
 } from '../../utils/compareUrl';
 import { compassPoints } from '../../utils/politicalCompass';
 import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
-import { CatalogLinks, LangToggle, MenuButton, NavLinks } from '../editorial/SiteNav';
+import { CatalogLinks, MenuButton, NavLinks } from '../editorial/SiteNav';
+import { PrefsBar } from '../editorial/PrefsBar';
 import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { CompassChart, SocialStrip, compassOutlines, socialStripCells } from '../results/PoliticalCompassSection';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
@@ -174,14 +175,20 @@ export function ComparePage() {
       <header className="ed e-nav e-cmpp-nav">
         <div className="e-wrap">
           <Logo href={home} />
+          <div className="e-nav-right">
+          <div className="e-nav-actions">
+            <div className="e-pref-group">
+              <PrefsBar languageOnly region={null} religion={null} onRegion={() => {}} onReligion={() => {}} />
+            </div>
+          </div>
           <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
             <CatalogLinks current="compare" />
-            <LangToggle />
           </NavLinks>
           <a className="e-btn e-btn-primary e-btn-sm" href={home}>
             {t.navTakeTest} <ArrowIcon />
           </a>
           <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
+          </div>
         </div>
       </header>
 

@@ -151,6 +151,11 @@ export interface Strings {
   navFaq: string;
   navBooks: string;
   navArchetypes: string;
+  navValues: string;
+  peopleValuesTitle: string;
+  peopleSharedValuesTitle: string;
+  peopleNavValues: string;
+  peopleNavSharedValues: string;
   navIdeologies: string;
   navPersonalities: string;
   navCountries: string;
@@ -168,6 +173,7 @@ export interface Strings {
   regionHelp: string;
   regionNames: Record<'latam' | 'europe' | 'asia' | 'global', string>;
   religionLabel: string;
+  religionFilterToggle: string;
   religionQuestion: string;
   religionNone: string;
   religionNames: Record<'christianity' | 'judaism' | 'islam' | 'buddhism' | 'hinduism' | 'other', string>;

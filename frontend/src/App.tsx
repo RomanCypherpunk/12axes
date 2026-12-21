@@ -13,7 +13,7 @@ import { AnswerModeToggle } from './components/AnswerModeToggle';
 import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
 import { ArrowIcon, Logo, SiteFooter } from './components/editorial/primitives';
-import { CatalogLinks, LangToggle, MenuButton, NavLinks } from './components/editorial/SiteNav';
+import { CatalogLinks, MenuButton, NavLinks } from './components/editorial/SiteNav';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { useQuizTheme } from './hooks/useQuizTheme';
 import { QuizThemeToggle } from './components/QuizThemeToggle';
@@ -36,6 +36,8 @@ import {
 import { InfoSheet } from './components/results/InfoSheet';
 import { RELIGION_ICONS, RELIGION_QUESTION_ICON } from './data/religionIcons';
 import { getRegion, REGION_FLAGS, REGION_OPTION_IDS, REGION_STEP_ID, REGIONS, regionFromChoices, regionParam, setRegion, type Region } from './utils/region';
+import { ReligionFilterContext } from './components/results/ReligionFilterToggle';
+import { isReligionFilterOn, setReligionFilterOn } from './utils/religionFilter';
 import { PrefsBar, type RegionPref, type ReligionPref } from './components/editorial/PrefsBar';
 
 type Screen = 'home' | 'variant' | 'quiz' | 'archetype' | 'results';
@@ -361,6 +363,8 @@ function MainApp() {
   const [isLoading, setIsLoading] = useState(FULL_MODE || SHARED_RESULT_VALUES !== null);
   const [isSharedView, setIsSharedView] = useState(false);
   const [religion, setReligion] = useState<Religion | null>(SHARED_RELIGION);
+  const [religionFilterOn, setReligionFilterState] = useState(isReligionFilterOn);
+  const [isTogglingFilter, setIsTogglingFilter] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isAdvancing, setIsAdvancing] = useState(false);
   // Toggle do desktop; no mobile fica escondido e sempre ligado.
@@ -994,6 +998,25 @@ function MainApp() {
     }
   }
 
+  // Liga ou desliga o filtro de religião no resultado todo: recalcula os rankings sem mudar a religião escolhida.
+  async function toggleReligionFilter() {
+    if (!result) {
+      return;
+    }
+    const nextOn = !religionFilterOn;
+    setIsTogglingFilter(true);
+    setReligionFilterOn(nextOn);
+    try {
+      setResult(await fetchSharedResult(result.axes.map((axis) => axis.leftPercent), religion));
+      setReligionFilterState(nextOn);
+    } catch (err) {
+      setReligionFilterOn(!nextOn);
+      setError(err instanceof Error ? err.message : t.errCalc);
+    } finally {
+      setIsTogglingFilter(false);
+    }
+  }
+
   // Simulação livre: carrega os resultados de uma combinação de eixos escolhida na mão (mesmos 12 valores do link /r?v=).
   async function simulateAxes(leftPercents: Record<string, number>) {
     if (!result) {
@@ -1192,19 +1215,23 @@ function MainApp() {
           <Logo onClick={goHome} />
           {screen === 'home' && (
             <>
+              <div className="e-nav-right">
+              <div className="e-nav-actions">
+                <div className="e-pref-group">
+                  <PrefsBar languageOnly region={null} religion={null} onRegion={() => {}} onReligion={() => {}} />
+                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+                </div>
+              </div>
               <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
                 <a href="#como-funciona">{t.navHow}</a>
                 <a href="#guia-eixos">{t.navAxes}</a>
                 <CatalogLinks showCompare={false} />
-                <div className="e-nav-prefs">
-                  <LangToggle />
-                  <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
-                </div>
               </NavLinks>
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={openVariantChooser}>
                 {t.navStart} <ArrowIcon />
               </button>
               <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
+              </div>
             </>
           )}
           {screen === 'variant' && (
@@ -1461,21 +1488,23 @@ function MainApp() {
 
       {screen === 'results' && result && (quiz || isSharedView) && (
         <Suspense fallback={<QuizSkeleton message={t.loadingAnalysis} />}>
-          <ResultsScreen
-            key={`${religion ?? 'none'}|${getRegion() ?? 'global'}`}
-            result={result}
-            quiz={quiz}
-            axes={homeAxes}
-            axisResults={resultByAxis}
-            isSharing={isSharing}
-            error={error}
-            onShare={() => void downloadResultsPng()}
-            religion={religion}
-            onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
-            onSimulate={simulateAxes}
-            premiumAnswers={editableAnswers}
-            continueQuiz={continueProps()}
-          />
+          <ReligionFilterContext.Provider value={religion ? { on: religionFilterOn, busy: isTogglingFilter, onToggle: () => void toggleReligionFilter() } : null}>
+            <ResultsScreen
+              key={`${religion ?? 'none'}|${religionFilterOn}|${getRegion() ?? 'global'}`}
+              result={result}
+              quiz={quiz}
+              axes={homeAxes}
+              axisResults={resultByAxis}
+              isSharing={isSharing}
+              error={error}
+              onShare={() => void downloadResultsPng()}
+              religion={religion}
+              onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
+              onSimulate={simulateAxes}
+              premiumAnswers={editableAnswers}
+              continueQuiz={continueProps()}
+            />
+          </ReligionFilterContext.Provider>
         </Suspense>
       )}
 

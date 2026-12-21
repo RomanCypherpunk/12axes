@@ -2,8 +2,8 @@
   {
     "id": "estrutura",
     "label": "संरचना",
-    "leftPole": "संघीय",
-    "rightPole": "एकात्मक"
+    "leftPole": "विकेंद्रीकरण",
+    "rightPole": "केंद्रीकरण"
   },
   {
     "id": "representacao",
@@ -14,7 +14,7 @@
   {
     "id": "poder",
     "label": "सत्ता",
-    "leftPole": "सुरक्षा",
+    "leftPole": "व्यवस्था",
     "rightPole": "स्वतंत्रता"
   },
   {
@@ -26,14 +26,14 @@
   {
     "id": "diplomacia",
     "label": "कूटनीति",
-    "leftPole": "सैन्यवादी",
-    "rightPole": "शांतिवादी"
+    "leftPole": "सैन्यवाद",
+    "rightPole": "शांतिवाद"
   },
   {
     "id": "intervencao",
     "label": "हस्तक्षेप",
-    "leftPole": "अहस्तक्षेपवादी",
-    "rightPole": "राष्ट्रवादी"
+    "leftPole": "अहस्तक्षेप",
+    "rightPole": "हस्तक्षेप"
   },
   {
     "id": "economia",
@@ -44,31 +44,31 @@
   {
     "id": "controle",
     "label": "नियंत्रण",
-    "leftPole": "नियोजन",
+    "leftPole": "विनियमन",
     "rightPole": "मुक्त बाज़ार"
   },
   {
     "id": "comercio",
     "label": "व्यापार",
     "leftPole": "संरक्षणवाद",
-    "rightPole": "वैश्वीकरण"
+    "rightPole": "मुक्त व्यापार"
   },
   {
     "id": "religiao",
     "label": "धर्म",
-    "leftPole": "ग़ैर-धार्मिक",
+    "leftPole": "धर्मनिरपेक्ष",
     "rightPole": "धार्मिक"
   },
   {
     "id": "moral",
     "label": "नैतिकता",
-    "leftPole": "प्रगतिशील",
-    "rightPole": "परंपरावादी"
+    "leftPole": "प्रगतिवाद",
+    "rightPole": "परंपरावाद"
   },
   {
     "id": "tecnologia",
     "label": "प्रौद्योगिकी",
     "leftPole": "तकनीक",
-    "rightPole": "जैविकी"
+    "rightPole": "प्रकृति"
   }
 ]

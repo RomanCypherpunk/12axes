@@ -13,6 +13,7 @@ import { PoliticalCompassSection } from '../components/results/PoliticalCompassS
 import { ArchetypeSection } from '../components/results/ArchetypeSection';
 import { ARCHETYPE_LABELS, describeInThird } from '../data/archetypes';
 import { findArchetypes } from '../utils/archetype';
+import { PoliticalValuesSection } from '../components/results/PoliticalValuesSection';
 import { ResultsNav } from '../components/results/ResultsNav';
 import { SignatureSection } from '../components/results/SignatureSection';
 import { SpectraSection } from '../components/results/SpectraSection';
@@ -76,7 +77,7 @@ export interface WikiProfileProps {
 // Ordem das seções pedida pelo autor (spec da reforma da wiki).
 const PROFILE_PATH: Record<ProfileKind, string> = { country: 'countries', personality: 'personalities', party: 'parties', ideology: 'ideologies' };
 
-export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'bussola', 'arquetipo', 'personalidades', 'areas', 'paises', 'partidos', 'espectros', 'ideologias'];
+export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'bussola', 'valores', 'arquetipo', 'personalidades', 'areas', 'paises', 'partidos', 'espectros', 'ideologias'];
 
 /** `external`: o card leva a outro perfil, aberto em outra aba. */
 function NearCard({ href, label, name, visual, tint, external }: { href: string; label: string; name: string; visual?: ReactNode; tint?: CSSProperties; external?: boolean }) {
@@ -252,6 +253,8 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
           {compass && (
             <PoliticalCompassSection position={compass} category={spectrumCategory} ideologyId={spectrumIdeologyId} moralAxis={axes.find((axis) => axis.id === 'moral')} face={compassFace(subject)} />
           )}
+
+          <PoliticalValuesSection values={result.politicalValues ?? []} category={spectrumCategory} ideologyId={spectrumIdeologyId} religion={religion} />
 
           {archetypes && (
             <ArchetypeSection
