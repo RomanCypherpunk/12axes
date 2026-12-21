@@ -11,6 +11,7 @@ export const RU = {
     navBooks: 'Книги',
     navValues: 'Ценности',
     navArchetypes: 'Архетипы',
+    navIdealCountry: 'Идеальная страна',
     navIdeologies: 'Идеологии',
     navCountries: 'Страны',
     navCompare: 'Сравнить',

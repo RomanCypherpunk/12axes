@@ -13,6 +13,9 @@ import { PoliticalCompassSection } from '../components/results/PoliticalCompassS
 import { ArchetypeSection } from '../components/results/ArchetypeSection';
 import { ARCHETYPE_LABELS, describeInThird } from '../data/archetypes';
 import { findArchetypes } from '../utils/archetype';
+import { IdealCountrySection } from '../components/results/IdealCountrySection';
+import { describeIdealCountryInThird, IDEAL_COUNTRY_LABELS, localizeIdealCountry } from '../data/idealCountryTexts';
+import { findIdealCountry } from '../utils/idealCountry';
 import { PoliticalValuesSection } from '../components/results/PoliticalValuesSection';
 import { ResultsNav } from '../components/results/ResultsNav';
 import { SignatureSection } from '../components/results/SignatureSection';
@@ -77,7 +80,7 @@ export interface WikiProfileProps {
 // Ordem das seções pedida pelo autor (spec da reforma da wiki).
 const PROFILE_PATH: Record<ProfileKind, string> = { country: 'countries', personality: 'personalities', party: 'parties', ideology: 'ideologies' };
 
-export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'bussola', 'valores', 'arquetipo', 'personalidades', 'areas', 'paises', 'partidos', 'espectros', 'ideologias'];
+export const WIKI_SECTIONS = ['eixos-resultado', 'assinatura', 'bussola', 'valores', 'arquetipo', 'personalidades', 'areas', 'paises', 'pais-ideal', 'partidos', 'espectros', 'ideologias'];
 
 /** `external`: o card leva a outro perfil, aberto em outra aba. */
 function NearCard({ href, label, name, visual, tint, external }: { href: string; label: string; name: string; visual?: ReactNode; tint?: CSSProperties; external?: boolean }) {
@@ -149,6 +152,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
   const vector = Object.fromEntries(result.axes.map((axis) => [axis.axisId, axis.leftPercent]));
   const compass = compassFromVector(vector);
   const archetypes = findArchetypes(results);
+  const idealCountry = findIdealCountry(results);
   const closest = result.topPersonalityMatch;
   // O país do cabeçalho: atual ou histórico, o que combinar mais; sem subregiões.
   const country = nearestCountry(result);
@@ -280,6 +284,14 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
             results={results}
           />
 
+          {idealCountry && (
+            <IdealCountrySection
+              country={idealCountry}
+              title={IDEAL_COUNTRY_LABELS[LANG].approx}
+              description={describeIdealCountryInThird(localizeIdealCountry(idealCountry, LANG), LANG, subject.name)}
+            />
+          )}
+
           {(result.topPartyMatches?.length ?? 0) > 0 && (
             <PartiesSection
               current={result.topPartyMatch}
@@ -308,7 +320,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
         </div>
 
         <aside className="e-side" aria-label={t.navOnThisPage}>
-          <ResultsNav hasArchetype={archetypes !== null} only={WIKI_SECTIONS.filter((id) => id !== 'partidos' || (result.topPartyMatches?.length ?? 0) > 0)} />
+          <ResultsNav hasArchetype={archetypes !== null} only={WIKI_SECTIONS.filter((id) => (id !== 'partidos' || (result.topPartyMatches?.length ?? 0) > 0) && (id !== 'pais-ideal' || idealCountry !== null))} />
         </aside>
       </div>
     </main>

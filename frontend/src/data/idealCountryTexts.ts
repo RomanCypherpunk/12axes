@@ -10,18 +10,20 @@ export interface IdealCountryLabels {
   nav: string;
   /** Texto do botão de compartilhar. */
   share: string;
+  /** Título da seção nas páginas da wiki, onde o país é uma estimativa a partir do perfil. */
+  approx: string;
 }
 
 export const IDEAL_COUNTRY_LABELS: Record<Lang, IdealCountryLabels> = {
-  pt: { title: 'Seu país ideal', nav: 'País ideal', share: 'Compartilhar país ideal' },
-  en: { title: 'Your ideal country', nav: 'Ideal country', share: 'Share ideal country' },
-  es: { title: 'Tu país ideal', nav: 'País ideal', share: 'Compartir país ideal' },
-  de: { title: 'Dein Idealland', nav: 'Idealland', share: 'Idealland teilen' },
-  fr: { title: 'Ton pays idéal', nav: 'Pays idéal', share: 'Partager le pays idéal' },
-  it: { title: 'Il tuo paese ideale', nav: 'Paese ideale', share: 'Condividi paese ideale' },
-  ru: { title: 'Ваша идеальная страна', nav: 'Идеальная страна', share: 'Поделиться идеальной страной' },
-  zh: { title: '你的理想国家', nav: '理想国家', share: '分享理想国家' },
-  hi: { title: 'आपका आदर्श देश', nav: 'आदर्श देश', share: 'आदर्श देश साझा करें' }
+  pt: { title: 'Seu país ideal', nav: 'País ideal', share: 'Compartilhar país ideal', approx: 'País ideal aproximado' },
+  en: { title: 'Your ideal country', nav: 'Ideal country', share: 'Share ideal country', approx: 'Approximate ideal country' },
+  es: { title: 'Tu país ideal', nav: 'País ideal', share: 'Compartir país ideal', approx: 'País ideal aproximado' },
+  de: { title: 'Dein Idealland', nav: 'Idealland', share: 'Idealland teilen', approx: 'Ungefähres Idealland' },
+  fr: { title: 'Ton pays idéal', nav: 'Pays idéal', share: 'Partager le pays idéal', approx: 'Pays idéal approximatif' },
+  it: { title: 'Il tuo paese ideale', nav: 'Paese ideale', share: 'Condividi paese ideale', approx: 'Paese ideale approssimativo' },
+  ru: { title: 'Ваша идеальная страна', nav: 'Идеальная страна', share: 'Поделиться идеальной страной', approx: 'Приблизительная идеальная страна' },
+  zh: { title: '你的理想国家', nav: '理想国家', share: '分享理想国家', approx: '近似理想国家' },
+  hi: { title: 'आपका आदर्श देश', nav: 'आदर्श देश', share: 'आदर्श देश साझा करें', approx: 'अनुमानित आदर्श देश' }
 };
 
 /** Ordem de IDEAL_COUNTRIES: nome e fim da frase de cada país. */
@@ -247,3 +249,23 @@ export function localizeIdealCountry(country: IdealCountry, lang: Lang): IdealCo
   const text = translatedIdealCountry(lang, IDEAL_COUNTRIES.findIndex((item) => item.id === country.id));
   return text ? { ...country, ...text } : country;
 }
+
+/** O começo da descrição em segunda pessoa e como ele fica em terceira (`{name}` é o perfil). */
+const THIRD: Record<Lang, [string, string]> = {
+  pt: ['Suas ideias descrevem', 'As ideias de {name} descrevem'],
+  en: ['Your ideas describe', '{name}’s ideas describe'],
+  es: ['Tus ideas describen', 'Las ideas de {name} describen'],
+  de: ['Deine Ideen beschreiben', 'Die Ideen von {name} beschreiben'],
+  fr: ['Tes idées décrivent', 'Les idées de {name} décrivent'],
+  it: ['Le tue idee descrivono', 'Le idee di {name} descrivono'],
+  ru: ['Ваши идеи описывают', 'Идеи {name} описывают'],
+  zh: ['你的想法描绘出', '{name}的想法描绘出'],
+  hi: ['आपके विचार', '{name} के विचार']
+};
+
+/** A descrição do país ideal falando do perfil (nas páginas da wiki), e não de quem fez o teste. */
+export function describeIdealCountryInThird(country: IdealCountry, lang: Lang, name: string): string {
+  const [you, third] = THIRD[lang];
+  return country.description.replace(you, () => third.replace('{name}', () => name));
+}
+

@@ -11,6 +11,7 @@ export const IT = {
     navBooks: 'Libri',
     navValues: 'Valori',
     navArchetypes: 'Archetipi',
+    navIdealCountry: 'Paese ideale',
     navIdeologies: 'Ideologie',
     navCountries: 'Paesi',
     navCompare: 'Confronta',

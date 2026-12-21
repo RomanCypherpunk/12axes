@@ -4,11 +4,13 @@ import type { Axis, QuizResult } from '../types/quiz';
 import type { Religion } from '../utils/religion';
 import type { Lang } from './engine/result.ts';
 import type { WikiFilterAxis, WikiFilterSection } from './WikiFilter';
-import { applyPerspective, WIKI_FILTER_TEXT, WIKI_LIST_TEXT, WIKI_TEXT, WIKI_ARCHETYPES_TEXT, WIKI_VALUES_TEXT, type WikiKind } from './strings';
+import { applyPerspective, WIKI_FILTER_TEXT, WIKI_LIST_TEXT, WIKI_TEXT, WIKI_ARCHETYPES_TEXT, WIKI_IDEAL_COUNTRIES_TEXT, WIKI_VALUES_TEXT, type WikiKind } from './strings';
 import { WikiValuesIndex, type WikiValueItem } from './WikiValuesIndex';
 import { WikiCatalogIndex, type WikiListItem } from './WikiCatalogIndex';
 import { WikiArchetypesIndex } from './WikiArchetypesIndex';
+import { WikiIdealCountriesIndex } from './WikiIdealCountriesIndex';
 import { ARCHETYPES } from '../data/archetypes';
+import { IDEAL_COUNTRIES } from '../data/idealCountries';
 import { WikiProfilePage, type WikiSubject } from './WikiProfilePage';
 
 export interface ProfileProps {
@@ -36,6 +38,11 @@ export interface ArchetypesProps {
   lang: Lang;
 }
 
+export interface IdealCountriesProps {
+  kind: 'ideal-countries';
+  lang: Lang;
+}
+
 export interface ValuesProps {
   kind: 'values';
   lang: Lang;
@@ -44,7 +51,7 @@ export interface ValuesProps {
   axes?: WikiFilterAxis[];
 }
 
-export type WikiProps = ProfileProps | IndexProps | ArchetypesProps | ValuesProps;
+export type WikiProps = ProfileProps | IndexProps | ArchetypesProps | IdealCountriesProps | ValuesProps;
 
 export function wikiElement(props: WikiProps) {
   const text = WIKI_TEXT[props.lang];
@@ -57,6 +64,10 @@ export function wikiElement(props: WikiProps) {
   if (props.kind === 'archetypes') {
     const { title, lead } = WIKI_ARCHETYPES_TEXT[props.lang];
     return <WikiArchetypesIndex lang={props.lang} title={title} lead={lead.replace('{n}', String(ARCHETYPES.length))} />;
+  }
+  if (props.kind === 'ideal-countries') {
+    const { title, lead } = WIKI_IDEAL_COUNTRIES_TEXT[props.lang];
+    return <WikiIdealCountriesIndex lang={props.lang} title={title} lead={lead.replace('{n}', String(IDEAL_COUNTRIES.length))} />;
   }
   applyPerspective(t, props.lang, props.subject.name, props.subject.kind);
   return <WikiProfilePage subject={props.subject} result={props.result} axes={props.axes} religion={props.religion} text={text} />;

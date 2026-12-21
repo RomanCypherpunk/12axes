@@ -36,5 +36,5 @@ export function archetypeOptions(locale: keyof (typeof ARCHETYPES)[number]): { i
 /** Os nomes das eras da linha do tempo, no idioma deste módulo: a lista de países usa as mesmas. */
 export const eraNames = () => P.timelineEraNames;
 
-export { WIKI_FILTER_TEXT, WIKI_ARCHETYPES_TEXT, WIKI_VALUES_TEXT } from './strings';
+export { WIKI_FILTER_TEXT, WIKI_ARCHETYPES_TEXT, WIKI_IDEAL_COUNTRIES_TEXT, WIKI_VALUES_TEXT } from './strings';
 export { buildProfileResult, loadCatalogs };

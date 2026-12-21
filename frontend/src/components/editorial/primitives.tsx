@@ -47,6 +47,7 @@ export function SiteFooter() {
     { label: t.navIdeologies, href: `${base}/ideologies` },
     { label: t.navBooks, href: `${base}/books` },
     { label: t.navArchetypes, href: `${base}/archetype` },
+    { label: t.navIdealCountry, href: `${base}/ideal-country` },
     ...(PARTIES_ENABLED ? [{ label: t.navParties, href: `${base}/parties` }] : []),
     { label: t.navCountries, href: `${base}/countries` },
   ];

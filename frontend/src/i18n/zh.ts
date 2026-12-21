@@ -52,6 +52,7 @@ export const zh: Strings = {
   navFaq: '常见问题',
   navBooks: '书籍',
   navArchetypes: '原型',
+  navIdealCountry: '理想国家',
   navValues: '价值观',
   peopleValuesTitle: '价值观',
   peopleSharedValuesTitle: '共同价值观',

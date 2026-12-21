@@ -53,6 +53,7 @@ export const en: Strings = {
   navFaq: 'FAQ',
   navBooks: 'Books',
   navArchetypes: 'Archetypes',
+  navIdealCountry: 'Ideal country',
   navValues: 'Values',
   peopleValuesTitle: 'Values',
   peopleSharedValuesTitle: 'Shared values',

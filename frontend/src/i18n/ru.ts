@@ -64,6 +64,7 @@ export const ru: Strings = {
   navFaq: 'Вопросы',
   navBooks: 'Книги',
   navArchetypes: 'Архетипы',
+  navIdealCountry: 'Идеальная страна',
   navValues: 'Ценности',
   peopleValuesTitle: 'Ценности',
   peopleSharedValuesTitle: 'Общие ценности',

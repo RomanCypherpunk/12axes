@@ -16,6 +16,7 @@ export const HI = {
     navBooks: 'किताबें',
     navValues: 'मूल्य',
     navArchetypes: 'आर्केटाइप',
+    navIdealCountry: 'आदर्श देश',
     navIdeologies: 'विचारधाराएँ',
     navCountries: 'देश',
     navCompare: 'तुलना',

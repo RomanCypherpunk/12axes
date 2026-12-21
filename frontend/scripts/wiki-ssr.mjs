@@ -415,6 +415,22 @@ export function wikiArchetypesPage(server, L, ctx) {
   return { basePath, html };
 }
 
+/** Página /ideal-country: os países ideais em blocos. */
+export function wikiIdealCountriesPage(server, L, ctx) {
+  const { site, gaSnippet, escapeHtml, assets } = ctx;
+  const prefix = L.s.prefix;
+  const text = server.WIKI_IDEAL_COUNTRIES_TEXT[L.locale];
+  const props = { kind: 'ideal-countries', lang: L.locale };
+  const body = server.renderWiki(props);
+  const count = (body.match(/aria-haspopup="dialog"/g) ?? []).length;
+  const title = text.pageTitle.replace('{n}', count);
+  const description = text.pageDescription.replace('{n}', count);
+  const basePath = '/ideal-country';
+  const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, inLanguage: L.s.htmlLang, url: `${site}${prefix}${basePath}`, numberOfItems: count }];
+  const html = page(L, { site, basePath, title, description, ogType: 'website', ogImage: '/logo.png', jsonLd, gaSnippet, escapeHtml, body, props, assets, current: 'ideal-country' });
+  return { basePath, html };
+}
+
 /** Lista de um catálogo (/personalities, /ideologies, /countries, /parties). */
 export function wikiIndexPage(server, catalogs, L, kind, ctx) {
   const { site, gaSnippet, escapeHtml, title, description, assets } = ctx;

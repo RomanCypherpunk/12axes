@@ -47,7 +47,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
  * @param {object} o
  * @param {object} o.L        contexto do idioma (L.s com os rótulos de navegação)
  * @param {string} o.basePath caminho da página sem prefixo de idioma (ex.: /ideologies/anarquismo)
- * @param {string} [o.current] books | archetype | ideologies | personalities | countries | parties
+ * @param {string} [o.current] books | archetype | ideal-country | ideologies | personalities | countries | parties
  * @param {string} [o.webView] caminho da teia sem prefixo (ex.: /tree/ideologies?id=anarquismo)
  * @param {boolean} [o.search] caixa de busca nos perfis de todos os catálogos (páginas de perfil da wiki)
  */
@@ -58,6 +58,7 @@ export function siteHeader({ L, basePath, current, webView, themeToggle = false,
     ['books', L.s.navBooks],
     ['values', L.s.navValues],
     ['archetype', L.s.navArchetypes],
+    ['ideal-country', L.s.navIdealCountry],
     ['ideologies', L.s.navIdeologies],
     ['personalities', L.s.navPersonalities],
     ['countries', L.s.navCountries],

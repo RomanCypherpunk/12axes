@@ -12,6 +12,7 @@ export const ZH = {
     navBooks: '书籍',
     navValues: '价值观',
     navArchetypes: '原型',
+    navIdealCountry: '理想国家',
     navIdeologies: '意识形态',
     navCountries: '国家',
     navCompare: '对比',
