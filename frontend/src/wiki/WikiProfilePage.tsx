@@ -287,6 +287,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
           {idealCountry && (
             <IdealCountrySection
               country={idealCountry}
+              tint={heroColor}
               title={IDEAL_COUNTRY_LABELS[LANG].approx}
               description={describeIdealCountryInThird(localizeIdealCountry(idealCountry, LANG), LANG, subject.name)}
             />

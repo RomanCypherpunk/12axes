@@ -15672,5 +15672,39 @@
       "moral": 20.8,
       "tecnologia": 19.3
     }
+  },
+  {
+    "personalityId": "pavel-pestel",
+    "vector": {
+      "estrutura": 4.2,
+      "representacao": 41.6,
+      "poder": 79.4,
+      "imigracao": 92.0,
+      "diplomacia": 74.5,
+      "intervencao": 21.6,
+      "economia": 72.7,
+      "controle": 77.0,
+      "comercio": 76.2,
+      "religiao": 46.4,
+      "moral": 25.5,
+      "tecnologia": 66.3
+    }
+  },
+  {
+    "personalityId": "alexander-kerensky",
+    "vector": {
+      "estrutura": 29.0,
+      "representacao": 86.7,
+      "poder": 36.3,
+      "imigracao": 37.7,
+      "diplomacia": 47.5,
+      "intervencao": 52.7,
+      "economia": 63.2,
+      "controle": 65.2,
+      "comercio": 51.1,
+      "religiao": 67.7,
+      "moral": 66.6,
+      "tecnologia": 65.4
+    }
   }
 ]
