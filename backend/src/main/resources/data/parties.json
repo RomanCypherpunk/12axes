@@ -5433,5 +5433,96 @@
     "regions": [
       "latam"
     ]
+  },
+  {
+    "id": "n-va",
+    "name": "Nova Aliança Flamenga (N-VA)",
+    "category": "Partido",
+    "description": "Partido nacionalista flamengo conservador-liberal, fundado em 2001 e o maior da Bélgica. Defende o confederalismo e, a longo prazo, a independência da Flandres, com economia de mercado, controle de gastos, imigração restritiva e integração cultural.",
+    "logoPath": "/parties/logos/n-va.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_the_New_Flemish_Alliance.svg",
+    "logoNote": "Símbolo oficial da N-VA via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "belgica",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "vlaams-belang",
+    "name": "Vlaams Belang",
+    "category": "Partido",
+    "description": "Partido flamengo de direita radical, sucessor do Vlaams Blok (condenado por racismo em 2004). Defende a independência da Flandres, o fim da imigração e do islã político, a lei e a ordem, valores tradicionais e o euroceticismo, isolado por um cordão sanitário.",
+    "logoPath": "/parties/logos/vlaams-belang.png",
+    "logoSourceName": "Wikipédia (en)",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Vlaams_Belang_logo.svg",
+    "logoNote": "Símbolo oficial do Vlaams Belang via Wikipédia (infobox), em formato quadrado 1:1.",
+    "countryId": "belgica",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "ps-belgica",
+    "name": "Partido Socialista (PS)",
+    "category": "Partido",
+    "description": "Partido social-democrata francófono, dominante na Valônia e em Bruxelas, ligado aos sindicatos. Defende o Estado de bem-estar, os serviços públicos, as pensões, a laicidade, a solidariedade federal entre regiões e a União Europeia, contra o nacionalismo flamengo.",
+    "logoPath": "/parties/logos/ps-belgica.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Socialist_Party_(Belgium)_logo.svg",
+    "logoNote": "Símbolo oficial do Partido Socialista belga via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "belgica",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "kdnp",
+    "name": "Partido Popular Democrata-Cristão (KDNP)",
+    "category": "Partido",
+    "description": "Partido democrata-cristão húngaro, refundado em 1989 e aliado de Fidesz nas coalizões de governo desde 2010. Defende a identidade cristã, a família tradicional, a proteção da vida, o ensino confessional e uma linha soberanista frente a Bruxelas.",
+    "logoPath": "/parties/logos/kdnp.png",
+    "logoSourceName": "Wikipédia (en)",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:KDNP_Hungary_logo.svg",
+    "logoNote": "Símbolo oficial do KDNP via Wikipédia (infobox), em formato quadrado 1:1.",
+    "countryId": "hungria",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic",
+      "protestant"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "psc-chile",
+    "name": "Partido Social Cristiano (PSC)",
+    "category": "Partido",
+    "description": "Partido cristão conservador chileno, formado em 2022 por ex-integrantes do Partido Conservador Cristiano, de base evangélica e católica. Aliado dos Republicanos de Kast, defendia a vida, a família, a liberdade religiosa, a economia de mercado e mão dura contra o crime.",
+    "logoPath": "/parties/logos/psc-chile.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logopartidosocialcristiano.png",
+    "logoNote": "Símbolo oficial do Partido Social Cristiano via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "chile",
+    "historical": true,
+    "period": "2022–2025",
+    "religions": [
+      "catholic",
+      "protestant"
+    ],
+    "regions": [
+      "latam"
+    ]
   }
 ]

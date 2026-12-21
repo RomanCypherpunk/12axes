@@ -1798,5 +1798,35 @@
     "name": "Acción Imperial Patrianovista Brasileña (AIPB)",
     "description": "Movimiento monárquico católico fundado en São Paulo en 1928 por Arlindo Veiga dos Santos. Defendía un Imperio Orgánico corporativista y municipalista, un Estado confesional y una milicia anticomunista desarmada, contra la república y los partidos, hasta ser prohibido en 1937.",
     "category": "Movimiento"
+  },
+  {
+    "id": "n-va",
+    "name": "Nueva Alianza Flamenca (N-VA)",
+    "description": "Partido nacionalista flamenco conservador-liberal fundado en 2001 y el mayor de Bélgica. Defiende el confederalismo y, a largo plazo, la independencia de Flandes, con economía de mercado, contención del gasto, inmigración restrictiva e integración cultural.",
+    "category": "Partido"
+  },
+  {
+    "id": "vlaams-belang",
+    "name": "Vlaams Belang",
+    "description": "Partido de extrema derecha flamenco, sucesor del Vlaams Blok (condenado por racismo en 2004). Defiende la independencia flamenca, el fin de la inmigración y del islam político, ley y orden, valores tradicionales y euroescepticismo; un cordón sanitario lo aparta del poder.",
+    "category": "Partido"
+  },
+  {
+    "id": "ps-belgica",
+    "name": "Partido Socialista (PS)",
+    "description": "Partido socialdemócrata francófono, dominante durante años en Valonia y Bruselas y ligado a los sindicatos. Defiende el Estado de bienestar, los servicios públicos, las pensiones, la laicidad, la solidaridad federal entre regiones y la UE, frente al nacionalismo flamenco.",
+    "category": "Partido"
+  },
+  {
+    "id": "kdnp",
+    "name": "Partido Popular Demócrata Cristiano (KDNP)",
+    "description": "Partido democristiano húngaro, refundado en 1989 y socio de Fidesz en las coaliciones de gobierno desde 2010. Defiende la identidad cristiana, la familia tradicional, la protección de la vida, la educación confesional y una línea soberanista frente a Bruselas.",
+    "category": "Partido"
+  },
+  {
+    "id": "psc-chile",
+    "name": "Partido Social Cristiano (PSC)",
+    "description": "Partido conservador cristiano chileno formado en 2022 por exmiembros del Partido Conservador Cristiano, con base evangélica y católica. Aliado de los Republicanos de Kast, defendió la vida, la familia, la libertad religiosa, el mercado y mano dura contra el crimen.",
+    "category": "Partido"
   }
 ]

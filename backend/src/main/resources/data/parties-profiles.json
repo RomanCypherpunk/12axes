@@ -5098,5 +5098,90 @@
       "moral": 9.5,
       "tecnologia": 27.8
     }
+  },
+  {
+    "partyId": "n-va",
+    "vector": {
+      "estrutura": 75.2,
+      "representacao": 80.7,
+      "poder": 53.0,
+      "imigracao": 81.1,
+      "diplomacia": 46.4,
+      "intervencao": 42.5,
+      "economia": 30.5,
+      "controle": 27.1,
+      "comercio": 25.0,
+      "religiao": 64.3,
+      "moral": 51.6,
+      "tecnologia": 67.7
+    }
+  },
+  {
+    "partyId": "vlaams-belang",
+    "vector": {
+      "estrutura": 79.2,
+      "representacao": 84.5,
+      "poder": 57.1,
+      "imigracao": 95.1,
+      "diplomacia": 54.1,
+      "intervencao": 59.4,
+      "economia": 36.0,
+      "controle": 32.7,
+      "comercio": 66.9,
+      "religiao": 54.3,
+      "moral": 24.4,
+      "tecnologia": 64.0
+    }
+  },
+  {
+    "partyId": "ps-belgica",
+    "vector": {
+      "estrutura": 31.2,
+      "representacao": 85.7,
+      "poder": 39.2,
+      "imigracao": 36.6,
+      "diplomacia": 29.8,
+      "intervencao": 54.1,
+      "economia": 75.7,
+      "controle": 80.4,
+      "comercio": 59.1,
+      "religiao": 80.2,
+      "moral": 75.7,
+      "tecnologia": 52.8
+    }
+  },
+  {
+    "partyId": "psc-chile",
+    "vector": {
+      "estrutura": 27.9,
+      "representacao": 82.5,
+      "poder": 62.3,
+      "imigracao": 79.8,
+      "diplomacia": 61.0,
+      "intervencao": 54.9,
+      "economia": 22.5,
+      "controle": 24.1,
+      "comercio": 34.1,
+      "religiao": 16.8,
+      "moral": 9.5,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "partyId": "kdnp",
+    "vector": {
+      "estrutura": 23.3,
+      "representacao": 51.0,
+      "poder": 71.4,
+      "imigracao": 86.9,
+      "diplomacia": 51.4,
+      "intervencao": 47.3,
+      "economia": 48.2,
+      "controle": 60.2,
+      "comercio": 70.0,
+      "religiao": 10.4,
+      "moral": 7.3,
+      "tecnologia": 47.1
+    }
   }
 ]

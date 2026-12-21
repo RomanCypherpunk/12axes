@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-21T21:00:00Z",
+  "lastUpdated": "2026-12-21T23:16:34Z",
   "personality": {
     "totalProfiles": 922,
     "pending": [],
@@ -1628,7 +1628,7 @@
   },
   "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 300,
+    "totalProfiles": 305,
     "pending": [],
     "done": [
       "nsdap",
@@ -1930,7 +1930,12 @@
       "partido-liberal-colombia",
       "partido-conservador-colombia",
       "cambio-radical",
-      "acao-imperial-patrianovista-brasileira"
+      "acao-imperial-patrianovista-brasileira",
+      "n-va",
+      "vlaams-belang",
+      "ps-belgica",
+      "psc-chile",
+      "kdnp"
     ]
   }
 }
