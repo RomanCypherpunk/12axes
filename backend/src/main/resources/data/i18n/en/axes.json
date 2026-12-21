@@ -1,14 +1,14 @@
 [
-  { "id": "estrutura", "label": "Structure", "leftPole": "Federal", "rightPole": "Unitary" },
+  { "id": "estrutura", "label": "Structure", "leftPole": "Decentralization", "rightPole": "Centralization" },
   { "id": "representacao", "label": "Representation", "leftPole": "Democracy", "rightPole": "Autocracy" },
-  { "id": "poder", "label": "Power", "leftPole": "Security", "rightPole": "Liberty" },
+  { "id": "poder", "label": "Power", "leftPole": "Order", "rightPole": "Liberty" },
   { "id": "imigracao", "label": "Immigration", "leftPole": "Assimilation", "rightPole": "Multiculturalism" },
-  { "id": "diplomacia", "label": "Diplomacy", "leftPole": "Militarist", "rightPole": "Pacifist" },
-  { "id": "intervencao", "label": "Intervention", "leftPole": "Non-interventionist", "rightPole": "Nationalist" },
+  { "id": "diplomacia", "label": "Diplomacy", "leftPole": "Militarism", "rightPole": "Pacifism" },
+  { "id": "intervencao", "label": "Intervention", "leftPole": "Non-intervention", "rightPole": "Intervention" },
   { "id": "economia", "label": "Economy", "leftPole": "Public", "rightPole": "Private" },
-  { "id": "controle", "label": "Control", "leftPole": "Planning", "rightPole": "Free market" },
-  { "id": "comercio", "label": "Trade", "leftPole": "Protectionism", "rightPole": "Globalism" },
-  { "id": "religiao", "label": "Religion", "leftPole": "Irreligious", "rightPole": "Religious" },
-  { "id": "moral", "label": "Morality", "leftPole": "Progressive", "rightPole": "Traditionalist" },
-  { "id": "tecnologia", "label": "Technology", "leftPole": "Technology", "rightPole": "Biology" }
+  { "id": "controle", "label": "Control", "leftPole": "Regulation", "rightPole": "Free market" },
+  { "id": "comercio", "label": "Trade", "leftPole": "Protectionism", "rightPole": "Free trade" },
+  { "id": "religiao", "label": "Religion", "leftPole": "Secular", "rightPole": "Religious" },
+  { "id": "moral", "label": "Morality", "leftPole": "Progressivism", "rightPole": "Traditionalism" },
+  { "id": "tecnologia", "label": "Technology", "leftPole": "Technology", "rightPole": "Nature" }
 ]

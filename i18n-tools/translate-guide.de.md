@@ -30,7 +30,7 @@ A fonte é sempre o **inglês** (já internacionalizado). Traduza para alemão p
 | liberal (economia/política) | liberal |
 | progressive / traditionalist | progressiv / traditionalistisch |
 | authoritarian | autoritär |
-| Federal / Unitary | föderal / zentralistisch |
+| Decentralization / Centralization | Dezentralismus / Zentralismus |
 | report (Full Report) | Bericht (Vollständiger Bericht) |
 | compass | Kompass |
 | web view | Netzansicht |

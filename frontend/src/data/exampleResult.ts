@@ -63,11 +63,11 @@ const pt: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Moral',
-        leftPole: 'Progressista',
-        rightPole: 'Tradicionalista',
+        leftPole: 'Progressismo',
+        rightPole: 'Tradicionalismo',
         leftPercent: 72,
         rightPercent: 28,
-        dominantPole: 'Progressista',
+        dominantPole: 'Progressismo',
         intensity: 'Forte'
       }
     ]
@@ -126,11 +126,11 @@ const pt: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Moral',
-        leftPole: 'Progressista',
-        rightPole: 'Tradicionalista',
+        leftPole: 'Progressismo',
+        rightPole: 'Tradicionalismo',
         leftPercent: 69,
         rightPercent: 31,
-        dominantPole: 'Progressista',
+        dominantPole: 'Progressismo',
         intensity: 'Inclinado'
       }
     ]
@@ -189,11 +189,11 @@ const pt: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Moral',
-        leftPole: 'Progressista',
-        rightPole: 'Tradicionalista',
+        leftPole: 'Progressismo',
+        rightPole: 'Tradicionalismo',
         leftPercent: 81,
         rightPercent: 19,
-        dominantPole: 'Progressista',
+        dominantPole: 'Progressismo',
         intensity: 'Forte'
       }
     ]
@@ -252,11 +252,11 @@ const pt: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Moral',
-        leftPole: 'Progressista',
-        rightPole: 'Tradicionalista',
+        leftPole: 'Progressismo',
+        rightPole: 'Tradicionalismo',
         leftPercent: 69,
         rightPercent: 31,
-        dominantPole: 'Progressista',
+        dominantPole: 'Progressismo',
         intensity: 'Inclinado'
       }
     ]
@@ -315,11 +315,11 @@ const pt: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Moral',
-        leftPole: 'Progressista',
-        rightPole: 'Tradicionalista',
+        leftPole: 'Progressismo',
+        rightPole: 'Tradicionalismo',
         leftPercent: 8,
         rightPercent: 92,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Muito forte'
       }
     ]
@@ -378,11 +378,11 @@ const pt: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Moral',
-        leftPole: 'Progressista',
-        rightPole: 'Tradicionalista',
+        leftPole: 'Progressismo',
+        rightPole: 'Tradicionalismo',
         leftPercent: 18,
         rightPercent: 82,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Forte'
       }
     ]
@@ -441,11 +441,11 @@ const pt: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Moral',
-        leftPole: 'Progressista',
-        rightPole: 'Tradicionalista',
+        leftPole: 'Progressismo',
+        rightPole: 'Tradicionalismo',
         leftPercent: 26,
         rightPercent: 74,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Forte'
       }
     ]
@@ -504,11 +504,11 @@ const pt: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Moral',
-        leftPole: 'Progressista',
-        rightPole: 'Tradicionalista',
+        leftPole: 'Progressismo',
+        rightPole: 'Tradicionalismo',
         leftPercent: 31,
         rightPercent: 69,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Inclinado'
       }
     ]
@@ -570,11 +570,11 @@ const en: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morality',
-        leftPole: 'Progressive',
-        rightPole: 'Traditionalist',
+        leftPole: 'Progressivism',
+        rightPole: 'Traditionalism',
         leftPercent: 72,
         rightPercent: 28,
-        dominantPole: 'Progressive',
+        dominantPole: 'Progressivism',
         intensity: 'Strong'
       }
     ]
@@ -633,11 +633,11 @@ const en: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morality',
-        leftPole: 'Progressive',
-        rightPole: 'Traditionalist',
+        leftPole: 'Progressivism',
+        rightPole: 'Traditionalism',
         leftPercent: 85,
         rightPercent: 15,
-        dominantPole: 'Progressive',
+        dominantPole: 'Progressivism',
         intensity: 'Strong'
       }
     ]
@@ -696,11 +696,11 @@ const en: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morality',
-        leftPole: 'Progressive',
-        rightPole: 'Traditionalist',
+        leftPole: 'Progressivism',
+        rightPole: 'Traditionalism',
         leftPercent: 56,
         rightPercent: 44,
-        dominantPole: 'Progressive',
+        dominantPole: 'Progressivism',
         intensity: 'Balanced'
       }
     ]
@@ -759,11 +759,11 @@ const en: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morality',
-        leftPole: 'Progressive',
-        rightPole: 'Traditionalist',
+        leftPole: 'Progressivism',
+        rightPole: 'Traditionalism',
         leftPercent: 21,
         rightPercent: 79,
-        dominantPole: 'Traditionalist',
+        dominantPole: 'Traditionalism',
         intensity: 'Strong'
       }
     ]
@@ -822,11 +822,11 @@ const en: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morality',
-        leftPole: 'Progressive',
-        rightPole: 'Traditionalist',
+        leftPole: 'Progressivism',
+        rightPole: 'Traditionalism',
         leftPercent: 11,
         rightPercent: 89,
-        dominantPole: 'Traditionalist',
+        dominantPole: 'Traditionalism',
         intensity: 'Very strong'
       }
     ]
@@ -885,11 +885,11 @@ const en: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morality',
-        leftPole: 'Progressive',
-        rightPole: 'Traditionalist',
+        leftPole: 'Progressivism',
+        rightPole: 'Traditionalism',
         leftPercent: 23,
         rightPercent: 77,
-        dominantPole: 'Traditionalist',
+        dominantPole: 'Traditionalism',
         intensity: 'Strong'
       }
     ]
@@ -948,11 +948,11 @@ const en: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morality',
-        leftPole: 'Progressive',
-        rightPole: 'Traditionalist',
+        leftPole: 'Progressivism',
+        rightPole: 'Traditionalism',
         leftPercent: 50,
         rightPercent: 50,
-        dominantPole: 'Progressive',
+        dominantPole: 'Progressivism',
         intensity: 'Balanced'
       }
     ]
@@ -1011,11 +1011,11 @@ const en: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morality',
-        leftPole: 'Progressive',
-        rightPole: 'Traditionalist',
+        leftPole: 'Progressivism',
+        rightPole: 'Traditionalism',
         leftPercent: 81,
         rightPercent: 19,
-        dominantPole: 'Progressive',
+        dominantPole: 'Progressivism',
         intensity: 'Strong'
       }
     ]
@@ -1078,7 +1078,7 @@ const es: ExampleResult[] = [
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
+        rightPole: 'Tradicionalismo',
         leftPercent: 50,
         rightPercent: 50,
         dominantPole: 'Progresista',
@@ -1141,7 +1141,7 @@ const es: ExampleResult[] = [
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
+        rightPole: 'Tradicionalismo',
         leftPercent: 84,
         rightPercent: 16,
         dominantPole: 'Progresista',
@@ -1204,10 +1204,10 @@ const es: ExampleResult[] = [
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
+        rightPole: 'Tradicionalismo',
         leftPercent: 26,
         rightPercent: 74,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Fuerte'
       }
     ]
@@ -1267,10 +1267,10 @@ const es: ExampleResult[] = [
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
+        rightPole: 'Tradicionalismo',
         leftPercent: 43,
         rightPercent: 57,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Equilibrado'
       }
     ]
@@ -1330,10 +1330,10 @@ const es: ExampleResult[] = [
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
+        rightPole: 'Tradicionalismo',
         leftPercent: 2,
         rightPercent: 98,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Muy fuerte'
       }
     ]
@@ -1393,10 +1393,10 @@ const es: ExampleResult[] = [
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
+        rightPole: 'Tradicionalismo',
         leftPercent: 15,
         rightPercent: 85,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Fuerte'
       }
     ]
@@ -1456,10 +1456,10 @@ const es: ExampleResult[] = [
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
+        rightPole: 'Tradicionalismo',
         leftPercent: 31,
         rightPercent: 69,
-        dominantPole: 'Tradicionalista',
+        dominantPole: 'Tradicionalismo',
         intensity: 'Inclinado'
       }
     ]
@@ -1519,7 +1519,7 @@ const es: ExampleResult[] = [
         axisId: 'moral',
         label: 'Moral',
         leftPole: 'Progresista',
-        rightPole: 'Tradicionalista',
+        rightPole: 'Tradicionalismo',
         leftPercent: 86,
         rightPercent: 14,
         dominantPole: 'Progresista',
@@ -2091,11 +2091,11 @@ const it: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morale',
-        leftPole: 'Progressista',
+        leftPole: 'Progressismo',
         rightPole: 'Tradizionalista',
         leftPercent: 70,
         rightPercent: 30,
-        dominantPole: 'Progressista',
+        dominantPole: 'Progressismo',
         intensity: 'Tendente'
       }
     ]
@@ -2154,11 +2154,11 @@ const it: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morale',
-        leftPole: 'Progressista',
+        leftPole: 'Progressismo',
         rightPole: 'Tradizionalista',
         leftPercent: 61,
         rightPercent: 39,
-        dominantPole: 'Progressista',
+        dominantPole: 'Progressismo',
         intensity: 'Tendente'
       }
     ]
@@ -2217,7 +2217,7 @@ const it: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morale',
-        leftPole: 'Progressista',
+        leftPole: 'Progressismo',
         rightPole: 'Tradizionalista',
         leftPercent: 26,
         rightPercent: 74,
@@ -2280,7 +2280,7 @@ const it: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morale',
-        leftPole: 'Progressista',
+        leftPole: 'Progressismo',
         rightPole: 'Tradizionalista',
         leftPercent: 23,
         rightPercent: 77,
@@ -2343,7 +2343,7 @@ const it: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morale',
-        leftPole: 'Progressista',
+        leftPole: 'Progressismo',
         rightPole: 'Tradizionalista',
         leftPercent: 25,
         rightPercent: 75,
@@ -2406,7 +2406,7 @@ const it: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morale',
-        leftPole: 'Progressista',
+        leftPole: 'Progressismo',
         rightPole: 'Tradizionalista',
         leftPercent: 23,
         rightPercent: 77,
@@ -2469,7 +2469,7 @@ const it: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morale',
-        leftPole: 'Progressista',
+        leftPole: 'Progressismo',
         rightPole: 'Tradizionalista',
         leftPercent: 31,
         rightPercent: 69,
@@ -2532,11 +2532,11 @@ const it: ExampleResult[] = [
       {
         axisId: 'moral',
         label: 'Morale',
-        leftPole: 'Progressista',
+        leftPole: 'Progressismo',
         rightPole: 'Tradizionalista',
         leftPercent: 84,
         rightPercent: 16,
-        dominantPole: 'Progressista',
+        dominantPole: 'Progressismo',
         intensity: 'Forte'
       }
     ]

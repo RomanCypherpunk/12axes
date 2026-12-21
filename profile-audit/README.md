@@ -68,18 +68,18 @@ Arquivo vivo do resto do repo que todos os catálogos compartilham:
 Use este bloco como trava anti-confusão antes de auditar qualquer perfil. A referência completa está em
 `backend/src/main/resources/data/axes-explained.md`; abaixo fica só o resumo operacional de 1 linha por eixo.
 
-- `estrutura` — Federal × Unitário: mede descentralização territorial/institucional vs. comando nacional uniforme. **Não mede democracia vs. autocracia.** Um perfil pode ser autocrático e ainda assim descentralizador/secessionista/federal.
+- `estrutura` — Descentralização × Centralização: mede descentralização territorial/institucional vs. comando nacional uniforme. **Não mede democracia vs. autocracia.** Um perfil pode ser autocrático e ainda assim descentralizador/secessionista/federal.
 - `representacao` — Democracia × Autocracia: mede confiança em eleições, participação, oposição, conselhos, anarquia/organização voluntária vs. liderança forte, tecnocracia, monarquia ou regimes autoritários. **Não mede centralização territorial.**
-- `poder` — Segurança × Liberdade: mede ordem, vigilância, punição e controle estatal vs. privacidade, autonomia civil e liberdades individuais.
+- `poder` — Ordem × Liberdade: mede ordem, vigilância, punição e controle estatal vs. privacidade, autonomia civil e liberdades individuais.
 - `imigracao` — Assimilação × Multicultura: mede preferência por assimilação cultural/identidade nacional vs. pluralismo cultural e abertura migratória.
-- `diplomacia` — Militarista × Pacifista: mede valorização de forças armadas, armamento e uso do poder militar vs. negociação, pacifismo e contenção bélica.
-- `intervencao` — Não intervencionista × Nacionalista: mede recusa de projeção externa e prudência geopolítica vs. afirmação agressiva de soberania e interesses nacionais.
+- `diplomacia` — Militarismo × Pacifismo: mede valorização de forças armadas, armamento e uso do poder militar vs. negociação, pacifismo e contenção bélica.
+- `intervencao` — Não intervenção × Intervenção: mede recusa de projeção externa e prudência geopolítica vs. afirmação agressiva de soberania e interesses nacionais.
 - `economia` — Público × Privado: mede propriedade pública/coletiva e serviços estatais vs. propriedade privada, privatização e protagonismo empresarial.
-- `controle` — Planejamento × Livre mercado: mede coordenação econômica planejada/regulada vs. mercado, competição e baixa interferência econômica.
-- `comercio` — Protecionismo × Globalismo: mede defesa da indústria/soberania produtiva nacional vs. livre comércio e integração econômica internacional.
-- `religiao` — Irreligioso × Religioso: mede secularismo/laicidade e crítica ao poder religioso vs. religião forte na vida privada e/ou no Estado.
-- `moral` — Progressista × Tradicionalista: mede progressismo cultural/direitos civis vs. tradição, costumes, família e conservadorismo moral.
-- `tecnologia` — Tecnologia × Biologia: mede entusiasmo por tecnologia, IA, industrialização e transhumanismo vs. cautela biológica, preservacionista, rural ou naturalista.
+- `controle` — Regulação × Livre mercado: mede coordenação econômica planejada/regulada vs. mercado, competição e baixa interferência econômica.
+- `comercio` — Protecionismo × Livre comércio: mede defesa da indústria/soberania produtiva nacional vs. livre comércio e integração econômica internacional.
+- `religiao` — Secular × Religioso: mede secularismo/laicidade e crítica ao poder religioso vs. religião forte na vida privada e/ou no Estado.
+- `moral` — Progressismo × Tradicionalismo: mede progressismo cultural/direitos civis vs. tradição, costumes, família e conservadorismo moral.
+- `tecnologia` — Tecnologia × Natureza: mede entusiasmo por tecnologia, IA, industrialização e transhumanismo vs. cautela biológica, preservacionista, rural ou naturalista.
 
 ## O processo, passo a passo
 

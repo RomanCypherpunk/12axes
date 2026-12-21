@@ -31,7 +31,7 @@ A fonte é sempre o **inglês** (já internacionalizado). Traduza para italiano 
 | liberal (economia/política) | liberale |
 | progressive / traditionalist | progressista / tradizionalista |
 | authoritarian | autoritario |
-| Federal / Unitary | federale / unitario |
+| Decentralization / Centralization | Decentramento / Accentramento |
 | report (Full Report) | rapporto (Rapporto completo) |
 | compass | bussola |
 | web view | vista a rete |

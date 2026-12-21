@@ -32,7 +32,7 @@
 | conservative | रूढ़िवादी |
 | progressive / traditionalist | प्रगतिशील / परंपरावादी |
 | authoritarian | अधिनायकवादी |
-| Federal / Unitary | संघीय / एकात्मक |
+| Decentralization / Centralization | विकेंद्रीकरण / केंद्रीकरण |
 | socialism / capitalism | समाजवाद / पूँजीवाद |
 | nationalism / populism | राष्ट्रवाद / लोकलुभावनवाद |
 | secular | धर्मनिरपेक्ष |

@@ -166,7 +166,7 @@ export const hi: Strings = {
       comercio: { left: 'देसी उद्योग के संरक्षण का समर्थन', right: 'अंतरराष्ट्रीय व्यापार के लिए खुलेपन का समर्थन' },
       religiao: { left: 'धर्म को राजनीति से अलग रखने की पसंद', right: 'सार्वजनिक जीवन में धर्म की अधिक भूमिका का समर्थन' },
       moral: { left: 'प्रगतिशील सामाजिक मूल्य', right: 'पारंपरिक सामाजिक मूल्य' },
-      tecnologia: { left: 'तकनीक और उद्योग पर भरोसा', right: 'अधिक प्राकृतिक, जैविक समाधानों की पसंद' }
+      tecnologia: { left: 'तकनीक और उद्योग पर भरोसा', right: 'अधिक प्राकृतिक समाधानों की पसंद' }
     }
   },
   compareEyebrow: 'तुलनात्मक विश्लेषण',
@@ -322,21 +322,21 @@ export const hi: Strings = {
     moral:
       'सांस्कृतिक प्रगतिवाद, नागरिक अधिकार और सामाजिक बदलाव को परंपरा, परिवार, रीति-रिवाज और नैतिक रूढ़िवाद के मुक़ाबले आँकता है।',
     tecnologia:
-      'तकनीक, AI, आनुवंशिक अभियांत्रिकी और तकनीकी विकास के प्रति उत्साह को जैविक, पर्यावरणीय और संरक्षणवादी सावधानी के मुक़ाबले नापता है।'
+      'तकनीक, AI, आनुवंशिक अभियांत्रिकी और तकनीकी विकास के प्रति उत्साह को पर्यावरणीय और संरक्षणवादी सावधानी के मुक़ाबले नापता है।'
   },
   homeAxes: {
-    estrutura: { label: 'संरचना', leftPole: 'संघीय', rightPole: 'एकात्मक' },
+    estrutura: { label: 'संरचना', leftPole: 'विकेंद्रीकरण', rightPole: 'केंद्रीकरण' },
     representacao: { label: 'प्रतिनिधित्व', leftPole: 'लोकतंत्र', rightPole: 'निरंकुशता' },
-    poder: { label: 'सत्ता', leftPole: 'सुरक्षा', rightPole: 'स्वतंत्रता' },
+    poder: { label: 'सत्ता', leftPole: 'व्यवस्था', rightPole: 'स्वतंत्रता' },
     imigracao: { label: 'आप्रवासन', leftPole: 'आत्मसातीकरण', rightPole: 'बहुसंस्कृति' },
-    diplomacia: { label: 'कूटनीति', leftPole: 'सैन्यवादी', rightPole: 'शांतिवादी' },
-    intervencao: { label: 'हस्तक्षेप', leftPole: 'अहस्तक्षेपवादी', rightPole: 'राष्ट्रवादी' },
+    diplomacia: { label: 'कूटनीति', leftPole: 'सैन्यवाद', rightPole: 'शांतिवाद' },
+    intervencao: { label: 'हस्तक्षेप', leftPole: 'अहस्तक्षेप', rightPole: 'हस्तक्षेप' },
     economia: { label: 'अर्थव्यवस्था', leftPole: 'सार्वजनिक', rightPole: 'निजी' },
-    controle: { label: 'नियंत्रण', leftPole: 'नियोजन', rightPole: 'मुक्त बाज़ार' },
-    comercio: { label: 'व्यापार', leftPole: 'संरक्षणवाद', rightPole: 'वैश्वीकरण' },
-    religiao: { label: 'धर्म', leftPole: 'ग़ैर-धार्मिक', rightPole: 'धार्मिक' },
-    moral: { label: 'नैतिकता', leftPole: 'प्रगतिशील', rightPole: 'परंपरावादी' },
-    tecnologia: { label: 'प्रौद्योगिकी', leftPole: 'तकनीक', rightPole: 'जैविकी' }
+    controle: { label: 'नियंत्रण', leftPole: 'विनियमन', rightPole: 'मुक्त बाज़ार' },
+    comercio: { label: 'व्यापार', leftPole: 'संरक्षणवाद', rightPole: 'मुक्त व्यापार' },
+    religiao: { label: 'धर्म', leftPole: 'धर्मनिरपेक्ष', rightPole: 'धार्मिक' },
+    moral: { label: 'नैतिकता', leftPole: 'प्रगतिवाद', rightPole: 'परंपरावाद' },
+    tecnologia: { label: 'प्रौद्योगिकी', leftPole: 'तकनीक', rightPole: 'प्रकृति' }
   },
   spectrumItems: [
     {
@@ -444,7 +444,7 @@ export const hi: Strings = {
     },
     {
       question: 'क्या 12 Axes में राजनीतिक कंपास है?',
-      answer: 'हाँ। नतीजे के अंत में दो अक्षों वाला राजनीतिक कंपास (वाम × दक्षिण और सत्ता × स्वतंत्रता) और प्रगतिशील × परंपरावादी पट्टी है। यह आपके 12 अक्षों का दृश्य सार है, पर पूरे विश्लेषण की जगह नहीं लेता।'
+      answer: 'हाँ। नतीजे के अंत में दो अक्षों वाला राजनीतिक कंपास (वाम × दक्षिण और सत्ता × स्वतंत्रता) और प्रगतिवाद × परंपरावाद पट्टी है। यह आपके 12 अक्षों का दृश्य सार है, पर पूरे विश्लेषण की जगह नहीं लेता।'
     },
     {
       question: 'अपनी मेल खाती राजनीतिक विचारधारा कैसे जानूँ?',
@@ -592,8 +592,8 @@ export const hi: Strings = {
   compassLibertarian: 'स्वतंत्रता',
   compassLeft: 'वाम',
   compassRight: 'दक्षिण',
-  compassProgressive: 'प्रगतिशील',
-  compassTraditionalist: 'परंपरावादी',
+  compassProgressive: 'प्रगतिवाद',
+  compassTraditionalist: 'परंपरावाद',
   compassQuadrants: {
     authLeft: 'अधिनायकवादी वाम',
     authRight: 'अधिनायकवादी दक्षिण',

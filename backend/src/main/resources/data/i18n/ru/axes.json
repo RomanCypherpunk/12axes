@@ -2,8 +2,8 @@
   {
     "id": "estrutura",
     "label": "Структура",
-    "leftPole": "Федерализм",
-    "rightPole": "Унитаризм"
+    "leftPole": "Децентрализация",
+    "rightPole": "Централизация"
   },
   {
     "id": "representacao",
@@ -14,7 +14,7 @@
   {
     "id": "poder",
     "label": "Власть",
-    "leftPole": "Безопасность",
+    "leftPole": "Порядок",
     "rightPole": "Свобода"
   },
   {
@@ -32,8 +32,8 @@
   {
     "id": "intervencao",
     "label": "Вмешательство",
-    "leftPole": "Нейтралитет",
-    "rightPole": "Национализм"
+    "leftPole": "Невмешательство",
+    "rightPole": "Вмешательство"
   },
   {
     "id": "economia",
@@ -44,14 +44,14 @@
   {
     "id": "controle",
     "label": "Контроль",
-    "leftPole": "Планирование",
+    "leftPole": "Регулирование",
     "rightPole": "Рынок"
   },
   {
     "id": "comercio",
     "label": "Торговля",
     "leftPole": "Протекционизм",
-    "rightPole": "Глобализм"
+    "rightPole": "Свободная торговля"
   },
   {
     "id": "religiao",
@@ -69,6 +69,6 @@
     "id": "tecnologia",
     "label": "Технологии",
     "leftPole": "Технологии",
-    "rightPole": "Биология"
+    "rightPole": "Природа"
   }
 ]

@@ -28,7 +28,7 @@ A fonte é sempre o **inglês** (já internacionalizado). Traduza para espanhol 
 | liberal (economia/política) | liberal |
 | progressive / traditionalist | progresista / tradicionalista |
 | authoritarian | autoritario |
-| Federal / Unitary | federal / unitario |
+| Decentralization / Centralization | Descentralización / Centralización |
 | report (Full Report) | informe (Informe completo) |
 | compass | brújula |
 | web view | vista de red |

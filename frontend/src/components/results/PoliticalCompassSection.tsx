@@ -87,7 +87,7 @@ interface PoliticalCompassSectionProps {
   category: string;
   /** Id da ideologia principal: as de conjunto próprio de cores (ideologyColors.ts) pintam a bússola com ele. */
   ideologyId?: string;
-  /** Eixo `moral` (Progressista × Tradicionalista): suas cores nas pontas pintam a barra, o "X" e o grifo. */
+  /** Eixo `moral` (Progressismo × Tradicionalismo): suas cores nas pontas pintam a barra, o "X" e o grifo. */
   moralAxis?: Axis;
   /** O que aparece embaixo da seção (o botão de compartilhar o cartão de valores e bússola). */
   footer?: ReactNode;

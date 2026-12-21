@@ -33,7 +33,7 @@ A fonte é sempre o **inglês** (já internacionalizado). Traduza para russo pad
 | liberal | либеральный |
 | progressive / traditionalist | прогрессивный / традиционалистский |
 | authoritarian | авторитарный |
-| Federal / Unitary | федеративный (федерализм) / унитарный (унитаризм) |
+| Decentralization / Centralization | Децентрализация / Централизация |
 | report (Full Report) | отчёт (Полный отчёт) |
 | compass | компас |
 | web view | сетевой вид |

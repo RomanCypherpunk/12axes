@@ -4,8 +4,8 @@ export const HOME_AXES: Axis[] = [
   {
     id: 'estrutura',
     label: 'Estrutura',
-    leftPole: 'Federal',
-    rightPole: 'Unitário',
+    leftPole: 'Descentralização',
+    rightPole: 'Centralização',
     leftColor: '#2F6DC0',
     rightColor: '#CF5A22'
   },
@@ -20,7 +20,7 @@ export const HOME_AXES: Axis[] = [
   {
     id: 'poder',
     label: 'Poder',
-    leftPole: 'Segurança',
+    leftPole: 'Ordem',
     rightPole: 'Liberdade',
     leftColor: '#3C5A80',
     rightColor: '#AD7A06'
@@ -36,16 +36,16 @@ export const HOME_AXES: Axis[] = [
   {
     id: 'diplomacia',
     label: 'Diplomacia',
-    leftPole: 'Militarista',
-    rightPole: 'Pacifista',
+    leftPole: 'Militarismo',
+    rightPole: 'Pacifismo',
     leftColor: '#6A8425',
     rightColor: '#2D86C8'
   },
   {
     id: 'intervencao',
     label: 'Intervenção',
-    leftPole: 'Não intervencionista',
-    rightPole: 'Nacionalista',
+    leftPole: 'Não intervenção',
+    rightPole: 'Intervenção',
     leftColor: '#3F8E5C',
     rightColor: '#B94A16'
   },
@@ -60,7 +60,7 @@ export const HOME_AXES: Axis[] = [
   {
     id: 'controle',
     label: 'Controle',
-    leftPole: 'Planejamento',
+    leftPole: 'Regulação',
     rightPole: 'Livre mercado',
     leftColor: '#8A3AA0',
     rightColor: '#1A8A56'
@@ -69,14 +69,14 @@ export const HOME_AXES: Axis[] = [
     id: 'comercio',
     label: 'Comércio',
     leftPole: 'Protecionismo',
-    rightPole: 'Globalismo',
+    rightPole: 'Livre comércio',
     leftColor: '#9C5E2A',
     rightColor: '#0E86B0'
   },
   {
     id: 'religiao',
     label: 'Religião',
-    leftPole: 'Irreligioso',
+    leftPole: 'Secular',
     rightPole: 'Religioso',
     leftColor: '#C65E0E',
     rightColor: '#3B50B5'
@@ -84,8 +84,8 @@ export const HOME_AXES: Axis[] = [
   {
     id: 'moral',
     label: 'Moral',
-    leftPole: 'Progressista',
-    rightPole: 'Tradicionalista',
+    leftPole: 'Progressismo',
+    rightPole: 'Tradicionalismo',
     leftColor: '#D23E84',
     rightColor: '#74502C'
   },
@@ -93,7 +93,7 @@ export const HOME_AXES: Axis[] = [
     id: 'tecnologia',
     label: 'Tecnologia',
     leftPole: 'Tecnologia',
-    rightPole: 'Biologia',
+    rightPole: 'Natureza',
     leftColor: '#5376B0',
     rightColor: '#4E9020'
   }

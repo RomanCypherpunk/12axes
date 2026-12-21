@@ -165,7 +165,7 @@ export const zh: Strings = {
       comercio: { left: '对保护本国工业的支持', right: '对向国际贸易开放的支持' },
       religiao: { left: '倾向于政教分离', right: '对宗教更多参与公共生活的支持' },
       moral: { left: '进步的社会价值观', right: '传统的社会价值观' },
-      tecnologia: { left: '对科技与工业的信赖', right: '倾向于更自然、生物性的解决办法' }
+      tecnologia: { left: '对科技与工业的信赖', right: '倾向于更自然的解决办法' }
     }
   },
   compareEyebrow: '对比分析',
@@ -308,21 +308,21 @@ export const zh: Strings = {
     comercio: '衡量保护主义、生产主权和扶持本国工业，与全球主义、自由贸易和国际经济一体化之间的取舍。',
     religiao: '比较世俗主义、政教分离和对宗教特权的批评，与信仰及宗教价值在公共领域的影响。',
     moral: '评估文化进步主义、公民权利和社会变革，与传统、家庭、习俗和道德保守主义之间的取舍。',
-    tecnologia: '衡量对科技、人工智能、基因工程和技术发展的热情，与出于生物、环境和保护考虑的谨慎。'
+    tecnologia: '衡量对科技、人工智能、基因工程和技术发展的热情，与出于环境和保护考虑的谨慎。'
   },
   homeAxes: {
-    estrutura: { label: '国家结构', leftPole: '联邦制', rightPole: '单一制' },
+    estrutura: { label: '国家结构', leftPole: '分权', rightPole: '集权' },
     representacao: { label: '代议方式', leftPole: '民主', rightPole: '专制' },
-    poder: { label: '权力', leftPole: '安全', rightPole: '自由' },
+    poder: { label: '权力', leftPole: '秩序', rightPole: '自由' },
     imigracao: { label: '移民', leftPole: '同化', rightPole: '多元文化' },
-    diplomacia: { label: '外交', leftPole: '军事主义', rightPole: '和平主义' },
-    intervencao: { label: '干预', leftPole: '不干预', rightPole: '民族主义' },
+    diplomacia: { label: '外交', leftPole: '军国主义', rightPole: '和平主义' },
+    intervencao: { label: '干预', leftPole: '不干预', rightPole: '干预' },
     economia: { label: '经济', leftPole: '公有', rightPole: '私有' },
-    controle: { label: '管制', leftPole: '计划经济', rightPole: '自由市场' },
-    comercio: { label: '贸易', leftPole: '保护主义', rightPole: '全球主义' },
+    controle: { label: '管制', leftPole: '监管', rightPole: '自由市场' },
+    comercio: { label: '贸易', leftPole: '保护主义', rightPole: '自由贸易' },
     religiao: { label: '宗教', leftPole: '世俗', rightPole: '宗教' },
     moral: { label: '道德', leftPole: '进步主义', rightPole: '传统主义' },
-    tecnologia: { label: '科技', leftPole: '科技', rightPole: '生物' }
+    tecnologia: { label: '科技', leftPole: '技术', rightPole: '自然' }
   },
   spectrumItems: [
     { id: 'left-radical', label: '激进左翼', tone: 'darkred', description: '革命的或极权的一党制共产主义，实行计划经济、高度中央集权和国家权力集中。' },
@@ -346,7 +346,7 @@ export const zh: Strings = {
     { question: '测试会收集数据吗？', answer: '测试是匿名的，无需注册。回答只用于在测试时计算结果，不会询问你的姓名、邮箱或身份信息。' },
     { question: '可以用手机做吗？', answer: '可以。界面同时为手机和电脑设计，用手机浏览器即可完成政治测试。' },
     { question: '什么是12 Axes？', answer: '12 Axes是一个免费政治测试，从12条轴（国家结构、代议方式、自由、移民、外交、干预、经济、经济管制、贸易、宗教、道德和科技）衡量你的立场，并给出与你匹配的意识形态、国家和政治人物。' },
-    { question: '12 Axes有政治坐标图吗？', answer: '有。结果末尾有一张双轴政治坐标图（左右 × 威权自由），外加一条进步 × 传统的指标条。它直观概括你的12条轴，但不能替代完整分析。' },
+    { question: '12 Axes有政治坐标图吗？', answer: '有。结果末尾有一张双轴政治坐标图（左右 × 威权自由），外加一条进步主义 × 传统主义的指标条。它直观概括你的12条轴，但不能替代完整分析。' },
     { question: '怎样找到与我匹配的意识形态？', answer: '做一次政治测试（36、60或240题）。结果会列出与你回答最匹配的意识形态、匹配百分比，以及它们各自在12条轴上的位置。' },
     { question: '能知道哪个国家或政治人物和我相配吗？', answer: '能。除了意识形态，结果还会把你的画像与现今国家、历史政权和政治人物比较，列出最匹配和离你最远的。' },
     { question: '政治测试有多少道题？', answer: '共三个版本：36题的快速版、60题的完整版和240题的极限版。三者覆盖同样的12条轴，题目越多，结果通常越精确。' }
@@ -469,8 +469,8 @@ export const zh: Strings = {
   compassLibertarian: '自由',
   compassLeft: '左',
   compassRight: '右',
-  compassProgressive: '进步',
-  compassTraditionalist: '传统',
+  compassProgressive: '进步主义',
+  compassTraditionalist: '传统主义',
   compassQuadrants: { authLeft: '威权左翼', authRight: '威权右翼', libLeft: '自由意志左翼', libRight: '自由意志右翼' },
   compassInfo: { aria: '查看你在坐标上的位置有何含义' },
   compassSpectrumLabels: {

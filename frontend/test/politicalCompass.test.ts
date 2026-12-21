@@ -101,12 +101,12 @@ describe('polos dos eixos usados na bússola', () => {
 
   it.each([
     ['economia', 'Público'],
-    ['controle', 'Planejamento'],
-    ['poder', 'Segurança'],
+    ['controle', 'Regulação'],
+    ['poder', 'Ordem'],
     ['representacao', 'Democracia'],
-    ['estrutura', 'Federal'],
-    ['moral', 'Progressista'],
-    ['religiao', 'Irreligioso'],
+    ['estrutura', 'Descentralização'],
+    ['moral', 'Progressismo'],
+    ['religiao', 'Secular'],
     ['imigracao', 'Assimilação'],
     ['comercio', 'Protecionismo']
   ])('%s tem %s como polo esquerdo', (id, expected) => {

@@ -19,8 +19,8 @@ A pontuação **é**, ela mesma, a porcentagem de compatibilidade com o **polo e
 
 **Exemplos:**
 
-- `Moral = 10` → 10% Progressista / **90% Tradicionalista** (em Moral, o polo esquerdo é Progressista e o direito é Tradicionalista).
-- `Intervenção = 90` → **90% Não intervencionista** / 10% Nacionalista — perfil pacifista e contrário ao expansionismo nacional.
+- `Moral = 10` → 10% Progressismo / **90% Tradicionalismo** (em Moral, o polo esquerdo é Progressismo e o direito é Tradicionalismo).
+- `Intervenção = 90` → **90% Não intervenção** / 10% Intervenção — perfil contrário a agir sobre outros países.
 
 ### 2. Direção e intensidade
 
@@ -37,19 +37,19 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 **Exemplos:**
 
-- `Moral = 5` → distância de 45 até o centro → **muito forte para o Tradicionalismo** (5% Progressista / 95% Tradicionalista).
+- `Moral = 5` → distância de 45 até o centro → **muito forte para o Tradicionalismo** (5% Progressismo / 95% Tradicionalismo).
 - `Economia = 60` → distância de 10 até o centro → **inclinado para o Público** (serviço público) — 60% Público / 40% Privado.
 
 > **Resumo prático:** a pontuação diz *quanto* (a % do polo esquerdo) e a distância até 50 diz *com que intensidade* (equilibrado → inclinado → forte → muito forte). Pontuação alta = polo esquerdo; pontuação baixa = polo direito.
 
 ---
 
-## 01. Estrutura — Federal × Unitário
+## 01. Estrutura — Descentralização × Centralização
 
 - **ID:** `estrutura`
 - **Rótulo (EN):** Structure
-- **Polo esquerdo:** Federal (`#2f80ed`) — EN: *Federal*
-- **Polo direito:** Unitário (`#f2994a`) — EN: *Unitary*
+- **Polo esquerdo:** Descentralização (`#2f80ed`) — EN: *Decentralization*
+- **Polo direito:** Centralização (`#f2994a`) — EN: *Centralization*
 
 **Descrição:** Mede se você prefere poder distribuído entre estados, municípios e comunidades locais ou um Estado nacional unitário com leis e comando mais uniformes.
 
@@ -72,11 +72,11 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 ---
 
-## 03. Poder — Segurança × Liberdade
+## 03. Poder — Ordem × Liberdade
 
 - **ID:** `poder`
 - **Rótulo (EN):** Power
-- **Polo esquerdo:** Segurança (`#4c6ef5`) — EN: *Security*
+- **Polo esquerdo:** Ordem (`#4c6ef5`) — EN: *Order*
 - **Polo direito:** Liberdade (`#ffd43b`) — EN: *Liberty*
 
 **Descrição:** Avalia o equilíbrio entre ordem, vigilância, punição e controle estatal versus privacidade, liberdade individual e autonomia civil.
@@ -100,12 +100,12 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 ---
 
-## 05. Diplomacia — Militarista × Pacifista
+## 05. Diplomacia — Militarismo × Pacifismo
 
 - **ID:** `diplomacia`
 - **Rótulo (EN):** Diplomacy
-- **Polo esquerdo:** Militarista (`#82c91e`) — EN: *Militarist*
-- **Polo direito:** Pacifista (`#f783ac`) — EN: *Pacifist*
+- **Polo esquerdo:** Militarismo (`#82c91e`) — EN: *Militarism*
+- **Polo direito:** Pacifismo (`#f783ac`) — EN: *Pacifism*
 
 **Descrição:** Analisa sua posição sobre Forças Armadas, armamento, dissuasão e intervenção militar em contraste com negociação, pacifismo e organismos internacionais.
 
@@ -113,16 +113,16 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 ---
 
-## 06. Intervenção — Não intervencionista × Nacionalista
+## 06. Intervenção — Não intervenção × Intervenção
 
 - **ID:** `intervencao`
 - **Rótulo (EN):** Intervention
-- **Polo esquerdo:** Não intervencionista (`#ffe066`) — EN: *Non-interventionist*
-- **Polo direito:** Nacionalista (`#c15f00`) — EN: *Nationalist*
+- **Polo esquerdo:** Não intervenção (`#ffe066`) — EN: *Non-intervention*
+- **Polo direito:** Intervenção (`#c15f00`) — EN: *Intervention*
 
 **Descrição:** Mede a inclinação entre não intervencionismo externo e soberania nacional mais assertiva, nacionalismo geopolítico e defesa ativa de interesses nacionais.
 
-**Como as questões operacionalizam o eixo:** neutralidade, recusa de mudar governos estrangeiros, rejeição a bases militares, alianças permanentes, sanções, embargos, missões no exterior e intervenção mesmo diante de genocídio compõem o polo não intervencionista. Pressão sobre outros países, liderança regional, proteção de empresas nacionais no exterior, primazia do interesse nacional sobre tratados, influência sobre vizinhos e uso da força para interesses próprios compõem o polo nacionalista. Um perfil pode ser militarista e não intervencionista, ou pacifista e internacionalista; por isso este eixo é separado de Diplomacia.
+**Como as questões operacionalizam o eixo:** neutralidade, recusa de mudar governos estrangeiros, rejeição a bases militares, alianças permanentes, sanções, embargos, missões no exterior e intervenção mesmo diante de genocídio compõem o polo da não intervenção. Pressão sobre outros países, liderança regional, proteção de empresas nacionais no exterior, primazia do interesse nacional sobre tratados, influência sobre vizinhos e uso da força para interesses próprios compõem o polo da intervenção. Um perfil pode ser militarista e não intervencionista, ou pacifista e internacionalista; por isso este eixo é separado de Diplomacia.
 
 ---
 
@@ -139,11 +139,11 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 ---
 
-## 08. Controle — Planejamento × Livre mercado
+## 08. Controle — Regulação × Livre mercado
 
 - **ID:** `controle`
 - **Rótulo (EN):** Control
-- **Polo esquerdo:** Planejamento (`#bf2600`) — EN: *Planning*
+- **Polo esquerdo:** Regulação (`#bf2600`) — EN: *Regulation*
 - **Polo direito:** Livre mercado (`#00897b`) — EN: *Free market*
 
 **Descrição:** Avalia planejamento estatal, regulação e política econômica ativa contra livre mercado, baixa interferência, autonomia monetária e competição.
@@ -154,40 +154,40 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 ---
 
-## 09. Comércio — Protecionismo × Globalismo
+## 09. Comércio — Protecionismo × Livre comércio
 
 - **ID:** `comercio`
 - **Rótulo (EN):** Trade
 - **Polo esquerdo:** Protecionismo (`#9c27b0`) — EN: *Protectionism*
-- **Polo direito:** Globalismo (`#03a9f4`) — EN: *Globalism*
+- **Polo direito:** Livre comércio (`#03a9f4`) — EN: *Free trade*
 
-**Descrição:** Mede protecionismo, soberania produtiva e defesa da indústria nacional contra globalismo, livre comércio e integração econômica internacional.
+**Descrição:** Mede protecionismo, soberania produtiva e defesa da indústria nacional contra livre comércio e integração econômica internacional.
 
-**Como as questões operacionalizam o eixo:** tarifas, limitação de importações, compras públicas nacionais, restrição a empresas estrangeiras em setores estratégicos, segurança alimentar, produção doméstica de remédios e chips e soberania econômica compõem o polo protecionista. Tarifas baixas, acordos de livre comércio, Mercosul e União Europeia, investimento estrangeiro, multinacionais, competição internacional e mercado global compõem o polo globalista. Este eixo é externo: não define, por si, se a economia interna é pública, privada, planejada ou livre.
+**Como as questões operacionalizam o eixo:** tarifas, limitação de importações, compras públicas nacionais, restrição a empresas estrangeiras em setores estratégicos, segurança alimentar, produção doméstica de remédios e chips e soberania econômica compõem o polo protecionista. Tarifas baixas, acordos de livre comércio, Mercosul e União Europeia, investimento estrangeiro, multinacionais, competição internacional e mercado global compõem o polo do livre comércio. Este eixo é externo: não define, por si, se a economia interna é pública, privada, planejada ou livre.
 
 ---
 
-## 10. Religião — Irreligioso × Religioso
+## 10. Religião — Secular × Religioso
 
 - **ID:** `religiao`
 - **Rótulo (EN):** Religion
-- **Polo esquerdo:** Irreligioso (`#ff9800`) — EN: *Irreligious*
+- **Polo esquerdo:** Secular (`#ff9800`) — EN: *Secular*
 - **Polo direito:** Religioso (`#00a6d6`) — EN: *Religious*
 
 **Descrição:** Compara laicidade, secularismo, ateísmo, separação entre religião e Estado e crítica a privilégios religiosos com influência pública da fé, estado confessional, teocracia e valores religiosos.
 
 > **Importante:** este eixo mede tanto a posição da pessoa em relação à religião em sua vida privada quanto no Estado.
 
-**Como as questões operacionalizam o eixo:** neutralidade religiosa das leis, impostos para igrejas, retirada de símbolos e feriados religiosos do Estado, primazia da ciência, crítica à doutrinação infantil e possibilidade de uma ética sem Deus compõem o polo irreligioso. Fé como fonte de sentido e moral, transmissão religiosa na família, símbolos e identidade religiosa oficiais, leis inspiradas pela maioria religiosa e primazia da lei divina compõem o polo religioso. Não se confunde automaticamente com Moral: uma pessoa pode ser religiosa e progressista, ou secular e tradicionalista.
+**Como as questões operacionalizam o eixo:** neutralidade religiosa das leis, impostos para igrejas, retirada de símbolos e feriados religiosos do Estado, primazia da ciência, crítica à doutrinação infantil e possibilidade de uma ética sem Deus compõem o polo secular. Fé como fonte de sentido e moral, transmissão religiosa na família, símbolos e identidade religiosa oficiais, leis inspiradas pela maioria religiosa e primazia da lei divina compõem o polo religioso. Não se confunde automaticamente com Moral: uma pessoa pode ser religiosa e progressista, ou secular e tradicionalista.
 
 ---
 
-## 11. Moral — Progressista × Tradicionalista
+## 11. Moral — Progressismo × Tradicionalismo
 
 - **ID:** `moral`
 - **Rótulo (EN):** Morality
-- **Polo esquerdo:** Progressista (`#9c27b0`) — EN: *Progressive*
-- **Polo direito:** Tradicionalista (`#8bc34a`) — EN: *Traditionalist*
+- **Polo esquerdo:** Progressismo (`#9c27b0`) — EN: *Progressivism*
+- **Polo direito:** Tradicionalismo (`#8bc34a`) — EN: *Traditionalism*
 
 **Descrição:** Avalia progressismo cultural, direitos civis e mudanças sociais em contraste com tradição, família, costumes e conservadorismo moral.
 
@@ -197,16 +197,16 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 ---
 
-## 12. Tecnologia — Tecnologia × Biologia
+## 12. Tecnologia — Tecnologia × Natureza
 
 - **ID:** `tecnologia`
 - **Rótulo (EN):** Technology
 - **Polo esquerdo:** Tecnologia (`#6aa6b0`) — EN: *Technology*
-- **Polo direito:** Biologia (`#f6ad55`) — EN: *Biology*
+- **Polo direito:** Natureza (`#f6ad55`) — EN: *Nature*
 
-**Descrição:** Mede entusiasmo por tecnologia, IA, energia nuclear, industrialização, urbanização, transhumanismo, eugenia, engenharia genética e desenvolvimento técnico contra cautela biológica, ambiental, rural e preservacionista.
+**Descrição:** Mede entusiasmo por tecnologia, IA, energia nuclear, industrialização, urbanização, transhumanismo, eugenia, engenharia genética e desenvolvimento técnico contra cautela ambiental, rural e preservacionista.
 
-**Como as questões operacionalizam o eixo:** IA e automação, energia nuclear, transgênicos, mineração tecnológica, exploração espacial, urbanização, edição genética, implantes cerebrais, carne cultivada e solução tecnológica para o clima compõem o polo tecnológico. Vida simples e rural, preservação de ecossistemas, precaução diante de agrotóxicos, mineração, engenharia genética, modificação corporal e expansão espacial, além da prioridade de reduzir consumo, compõem o polo biológico. O eixo descreve a relação com técnica, corpo e natureza; não equivale a ser economicamente liberal ou autoritário.
+**Como as questões operacionalizam o eixo:** IA e automação, energia nuclear, transgênicos, mineração tecnológica, exploração espacial, urbanização, edição genética, implantes cerebrais, carne cultivada e solução tecnológica para o clima compõem o polo tecnológico. Vida simples e rural, preservação de ecossistemas, precaução diante de agrotóxicos, mineração, engenharia genética, modificação corporal e expansão espacial, além da prioridade de reduzir consumo, compõem o polo da natureza. O eixo descreve a relação com técnica, corpo e natureza; não equivale a ser economicamente liberal ou autoritário.
 
 ---
 
@@ -214,18 +214,18 @@ A **intensidade** depende da **distância até o centro (50)** — ou seja, de q
 
 | # | Eixo | Polo esquerdo | Polo direito | ID |
 |---|------|---------------|--------------|-----|
-| 01 | Estrutura | Federal | Unitário | `estrutura` |
+| 01 | Estrutura | Descentralização | Centralização | `estrutura` |
 | 02 | Representação | Democracia | Autocracia | `representacao` |
-| 03 | Poder | Segurança | Liberdade | `poder` |
+| 03 | Poder | Ordem | Liberdade | `poder` |
 | 04 | Imigração | Assimilação | Multicultura | `imigracao` |
-| 05 | Diplomacia | Militarista | Pacifista | `diplomacia` |
-| 06 | Intervenção | Não intervencionista | Nacionalista | `intervencao` |
+| 05 | Diplomacia | Militarismo | Pacifismo | `diplomacia` |
+| 06 | Intervenção | Não intervenção | Intervenção | `intervencao` |
 | 07 | Economia | Público | Privado | `economia` |
-| 08 | Controle | Planejamento | Livre mercado | `controle` |
-| 09 | Comércio | Protecionismo | Globalismo | `comercio` |
-| 10 | Religião | Irreligioso | Religioso | `religiao` |
-| 11 | Moral | Progressista | Tradicionalista | `moral` |
-| 12 | Tecnologia | Tecnologia | Biologia | `tecnologia` |
+| 08 | Controle | Regulação | Livre mercado | `controle` |
+| 09 | Comércio | Protecionismo | Livre comércio | `comercio` |
+| 10 | Religião | Secular | Religioso | `religiao` |
+| 11 | Moral | Progressismo | Tradicionalismo | `moral` |
+| 12 | Tecnologia | Tecnologia | Natureza | `tecnologia` |
 
 ---
 

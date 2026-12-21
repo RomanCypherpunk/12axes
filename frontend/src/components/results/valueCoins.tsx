@@ -495,7 +495,7 @@ export const VALUE_COINS: Record<string, CoinStyle> = {
   aristocracia: { viewBox: '0 0 1025 1024', glyph: path(TEMPLE) },
   'neutralidade-politica': { viewBox: '0 0 640 640', glyph: path(SCALES) },
   teocracia: { viewBox: '0 0 768 1024', religious: true },
-  // Política externa. Nacionalismo usa a bandeira; Não intervencionismo usa o ícone do polo Não intervencionista do eixo Intervenção.
+  // Política externa. Nacionalismo usa a bandeira; Não intervencionismo usa o ícone do polo Não intervenção do eixo Intervenção.
   imperialismo: { viewBox: '0 0 1728 1792', glyph: path(IMPERIAL_STAR) },
   nacionalismo: { viewBox: '0 0 24 24', glyph: path(FLAG) },
   intervencionismo: { viewBox: '0 0 512 512', glyph: path(INTERVENTION) },

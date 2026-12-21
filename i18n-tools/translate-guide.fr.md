@@ -35,7 +35,7 @@ A fonte é sempre o **inglês** (já internacionalizado). Traduza para francês 
 | progressive / progressivism | progressiste / progressisme |
 | traditionalist | traditionaliste |
 | authoritarian | autoritaire |
-| Federal / Unitary | fédéral (fédéralisme) / unitaire (unitarisme) |
+| Decentralization / Centralization | Décentralisation / Centralisation |
 | report (Full Report) | rapport (Rapport complet) |
 | compass | boussole |
 | web view | vue en réseau |
@@ -51,12 +51,12 @@ A fonte é sempre o **inglês** (já internacionalizado). Traduza para francês 
 | Religion | Religion |
 | Morality | Morale |
 | Technology | Technologie |
-| Security / Liberty | Sécurité / Liberté |
-| Militarist / Pacifist | Militariste / Pacifiste |
-| Planning / Free market | Planification / Libre marché |
-| Protectionism / Globalism | Protectionnisme / Mondialisme |
-| Irreligious / Religious | Irréligieux / Religieux |
-| Progressive / Traditionalist | Progressiste / Traditionaliste |
+| Order / Liberty | Ordre / Liberté |
+| Militarism / Pacifism | Militarisme / Pacifisme |
+| Regulation / Free market | Régulation / Libre marché |
+| Protectionism / Free trade | Protectionnisme / Libre-échange |
+| Secular / Religious | Laïque / Religieux |
+| Progressivism / Traditionalism | Progressisme / Traditionalisme |
 
 ## Regras técnicas
 - Nunca altere ids, chaves, placeholders (`{name}`, `${n}`), tags HTML, URLs, números e anos.

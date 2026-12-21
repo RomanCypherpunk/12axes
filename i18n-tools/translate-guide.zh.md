@@ -31,18 +31,18 @@
 | progressive / progressivism | 进步派 / 进步主义 |
 | traditionalist | 传统主义 |
 | authoritarian | 威权 |
-| Federal / Unitary | 联邦制 / 单一制 |
+| Decentralization / Centralization | 分权 / 集权 |
 | Full Report | 完整报告 |
 | compass | 政治坐标 |
 | Structure / Representation / Power | 国家结构 / 代议方式 / 权力 |
 | Immigration / Diplomacy / Intervention | 移民 / 外交 / 干预 |
 | Economy / Control / Trade | 经济 / 管制 / 贸易 |
 | Religion / Morality / Technology | 宗教 / 道德 / 科技 |
-| Security / Liberty | 安全 / 自由 |
-| Militarist / Pacifist | 军事主义 / 和平主义 |
-| Planning / Free market | 计划经济 / 自由市场 |
-| Protectionism / Globalism | 保护主义 / 全球主义 |
-| Irreligious / Religious | 世俗 / 宗教 |
+| Order / Liberty | 秩序 / 自由 |
+| Militarism / Pacifism | 军国主义 / 和平主义 |
+| Regulation / Free market | 监管 / 自由市场 |
+| Protectionism / Free trade | 保护主义 / 自由贸易 |
+| Secular / Religious | 世俗 / 宗教 |
 
 ## 敏感话题
 中立、照英文原意直译：不弱化、不强化、不增删事实。台湾、西藏、香港、新疆、毛泽东时代、1989年等，一律按英文原文的表述和程度翻译；不使用任何一方的政治口号式措辞（例如不自行添加“伪”“匪”“分裂势力”之类字眼）。
