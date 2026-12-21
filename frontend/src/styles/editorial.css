@@ -1127,8 +1127,6 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
   .e-cp-pair{grid-template-columns:auto minmax(0,1fr);padding:14px 16px}
   .e-cp-pair-pct{grid-column:2;font-size:26px}
 }
-/* Aqui o "Começar" é um link; `.ed a{color:inherit}` apagaria o texto claro do botão. */
-.e-cmpp-nav a.e-btn-primary{color:var(--papel)}
 .e-cmpp .e-panel>h2{margin-bottom:18px}
 .e-cmpp .e-close{margin-top:0;padding-top:0;border-top:0}
 .e-cmpp-ring{display:inline-grid;border-radius:50%;box-shadow:0 0 0 3px var(--pc)}
@@ -2230,6 +2228,7 @@ html[data-quiz-theme="dark"] .ed .e-btn.e-btn-share{--cat:var(--cat-base,var(--i
 .ed.e-nav .e-menu-btn{display:inline-flex;align-items:center;gap:8px;width:auto;height:42px;padding:0 14px;border:1.5px solid #D2CEC2;border-radius:12px;color:var(--tinta);font:inherit;font-size:14px;font-weight:600}
 .e-menu-btn svg{width:20px;height:20px;flex:none}
 .ed.e-nav.is-tinted .e-menu-btn{color:#fff;border-color:rgba(255,255,255,.55)}
+@media (max-width:760px){.ed.e-nav .e-menu-btn{width:40px;height:40px;padding:0;border:0;justify-content:flex-end;margin-right:-6px}.ed.e-nav .e-menu-btn .e-menu-label{display:none}.e-menu-btn svg{width:26px;height:26px}}
 @media (prefers-reduced-motion:reduce){.ed.e-nav .e-nav-links{transition:none}}
 
 /* Busca de perfis do cabeçalho dos resultados (a mesma da wiki): a caixa ocupa o espaço que sobra entre a logo e os botões. */
@@ -2241,11 +2240,11 @@ html[data-quiz-theme="dark"] .ed .e-btn.e-btn-share{--cat:var(--cat-base,var(--i
 .e-hs-input:hover,.e-hs-input:focus{background:#FFFDF8}
 .e-hs-input:focus{border-color:#102E24}
 .e-hs-results{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:70;margin:0;padding:6px;list-style:none;max-height:min(70vh,440px);overflow:auto;border:1px solid #E2DDCF;border-radius:16px;background:#FFFDF8;box-shadow:0 16px 40px rgba(16,16,16,.16)}
-.e-hs-results a{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;padding:9px 12px;border-radius:10px;color:#101010;text-decoration:none}
+.e-hs-results a{display:flex;align-items:baseline;gap:10px;padding:9px 12px;border-radius:10px;color:#101010;text-decoration:none}
 .e-hs-results li:hover>a,.e-hs-results li.is-active>a{background:#F1EDE3}
-.e-hs-kind{flex:none;min-width:84px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6F736E}
+.e-hs-kind{flex:none;min-width:84px;white-space:nowrap;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6F736E}
 .e-hs-kind-ideology{color:#880912}.e-hs-kind-personality{color:#102E24}.e-hs-kind-country{color:#1F5C8A}.e-hs-kind-party{color:#7A5A12}
-.e-hs-name{font-size:14.5px;font-weight:600}
+.e-hs-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14.5px;font-weight:600}
 .e-hs-sub{font-size:12.5px;color:#6F736E}
 .e-hs-none{padding:12px;font-size:14px;color:#6F736E}
 html[data-quiz-theme="dark"] .e-hs-input{background:rgba(24,28,25,.7);border-color:#3A403B;color:#ECE8DC}
@@ -2261,12 +2260,15 @@ html[data-quiz-theme="dark"] .e-hs-kind,html[data-quiz-theme="dark"] .e-hs-sub,h
 .ed.e-nav.is-tinted .e-hs-input::placeholder{color:rgba(255,255,255,.75)}
 .ed.e-nav.is-tinted .e-hs-input:focus{background:rgba(255,255,255,.2);border-color:#fff}
 .ed.e-nav.is-tinted .e-hs-icon{stroke:rgba(255,255,255,.85)}
-/* Celular: a busca desce para uma linha só dela, como no cabeçalho da wiki. */
+/* Celular: sem busca no cabeçalho (só no desktop). */
 @media (max-width:760px){
-  .e-nav .e-wrap:has(.e-hs){height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;row-gap:8px}
-  .e-nav-results{display:contents}
-  .e-nav-results .e-nav-actions{margin-left:auto}
-  .e-nav-results .e-hs{order:3;flex:1 0 100%;max-width:none;margin:0}
-  .e-hs-kind{min-width:0}
-  .e-nav .e-wrap:has(.e-hs) .e-nav-links{top:0}
+  .e-nav .e-hs{display:none}
 }
+
+/* /compare: faixa no topo como nos resultados e nos perfis da wiki; a barra do topo veste a cor dela enquanto está atrás. */
+.e-cmpp-hero .e-wrap{display:block}
+.e-cmpp-lead{margin:16px 0 0;max-width:62ch;font-size:clamp(15px,1.5vw,18px);line-height:1.6;color:rgba(255,255,255,.9)}
+.e-cmpp-actions{display:flex;margin-top:28px}
+.e-cmpp-hero .e-cmpp-actions .e-btn{background:#fff;color:var(--floresta);border-color:#fff}
+.e-cmpp-hero .e-cmpp-actions .e-btn:hover{background:#F4F1E8}
+.e-cmpp-actions:empty{display:none}

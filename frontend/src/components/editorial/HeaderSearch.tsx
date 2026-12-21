@@ -95,9 +95,8 @@ export function HeaderSearch() {
           {options.map((item, index) => (
             <li key={`${item.type}-${item.id}`} role="option" aria-selected={index === active} className={index === active ? 'is-active' : undefined}>
               <a href={hrefOf(item)} target="_blank" rel="noopener" onClick={() => setOpen(false)}>
-                <span className={`e-hs-kind e-hs-kind-${item.type}`}>{t.compareTypeLabels[item.type]}</span>
+                <span className={`e-hs-kind e-hs-kind-${item.type}`}>{item.type === 'party' ? t.headerSearchParty : t.compareTypeLabels[item.type]}</span>
                 <span className="e-hs-name">{item.name}</span>
-                {item.caption && <span className="e-hs-sub">{item.caption}</span>}
               </a>
             </li>
           ))}

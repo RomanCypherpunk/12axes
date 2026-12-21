@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
+import { useQuizTheme } from '../../hooks/useQuizTheme';
+import { useTintedNav } from '../../hooks/useTintedNav';
 import { HOME_AXES } from '../../data/homeAxes';
 import { LANG, langPrefix, t } from '../../i18n';
 import { ApiError, fetchCompareCatalog, fetchCompareProfiles } from '../../services/quizApi';
@@ -17,6 +19,8 @@ import { compassPoints } from '../../utils/politicalCompass';
 import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
 import { CatalogLinks, MenuButton, NavLinks } from '../editorial/SiteNav';
 import { PrefsBar } from '../editorial/PrefsBar';
+import { HeaderSearch } from '../editorial/HeaderSearch';
+import { QuizThemeToggle } from '../QuizThemeToggle';
 import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { CompassChart, SocialStrip, compassOutlines, socialStripCells } from '../results/PoliticalCompassSection';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
@@ -27,6 +31,9 @@ import { buildDetail, usePairResults, usePairShare } from './PairDetail';
 import { SharePhoneStage } from '../results/SharePhoneStage';
 import type { PersonResult } from '../../utils/peopleCompare';
 import { colorOf, PROFILE_COLORS } from './profileColors';
+
+/** A faixa do topo: o verde da marca, já que a página mistura perfis de espectros diferentes. */
+const HERO_COLOR = '#17382C';
 
 const INITIAL = typeof window === 'undefined' ? { refs: [], religion: null } : parseCompareUrl(window.location.search);
 
@@ -53,6 +60,8 @@ export function ComparePage() {
   const [data, setData] = useState<{ key: string; profiles: CompareProfiles } | null>(null);
   const [status, setStatus] = useState<Status>('idle');
   const requestRef = useRef(0);
+  const hero = useTintedNav('.e-cmpp-nav', HERO_COLOR);
+  const quizTheme = useQuizTheme(true);
   const key = serializeCompareItems(refs);
 
   useEffect(() => {
@@ -175,31 +184,40 @@ export function ComparePage() {
       <header className="ed e-nav e-cmpp-nav">
         <div className="e-wrap">
           <Logo href={home} />
-          <div className="e-nav-right">
-          <div className="e-nav-actions">
-            <div className="e-pref-group">
-              <PrefsBar languageOnly region={null} religion={null} onRegion={() => {}} onReligion={() => {}} />
+          <div className="e-nav-right e-nav-results">
+            <HeaderSearch />
+            <div className="e-nav-actions">
+              <div className="e-pref-group">
+                <PrefsBar languageOnly region={null} religion={null} onRegion={() => {}} onReligion={() => {}} />
+                <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
+              </div>
+              <a className="e-btn e-btn-primary e-btn-sm" href={home}>
+                {t.navStart} <ArrowIcon />
+              </a>
             </div>
-          </div>
-          <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
-            <CatalogLinks current="compare" />
-          </NavLinks>
-          <a className="e-btn e-btn-primary e-btn-sm" href={home}>
-            {t.navTakeTest} <ArrowIcon />
-          </a>
-          <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
+            <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
+              <CatalogLinks current="compare" />
+            </NavLinks>
+            <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
           </div>
         </div>
       </header>
 
-      <main className="ed e-res e-cmpp" id="conteudo-principal" tabIndex={-1}>
+      <main className="ed e-res has-hero e-cmpp" id="conteudo-principal" tabIndex={-1}>
+        <header ref={hero} className="e-rhero e-cmpp-hero" style={{ '--hero': HERO_COLOR } as CSSProperties}>
+          <div className="e-wrap">
+            <div className="e-rhero-main">
+              <p className="e-rhero-eyebrow">
+                <span className="e-rhero-tag">{t.navCompare}</span>
+              </p>
+              <h1>{t.comparePageTitle}</h1>
+              <p className="e-cmpp-lead">{t.comparePageLead}</p>
+              {detail && <div className="e-cmpp-actions">{shareActions('e-actions e-ppl-share')}</div>}
+            </div>
+          </div>
+        </header>
         <div className="e-wrap e-res-grid">
           <div className="e-res-main">
-            <header className="e-res-head">
-              <h1>{t.comparePageTitle}</h1>
-              {detail && shareActions('e-actions e-ppl-share')}
-            </header>
-
             <section className="e-panel" id="cmp-perfis">
               <h2 ref={headingRef} tabIndex={-1}>
                 {t.comparePageProfilesTitle}

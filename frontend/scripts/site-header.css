@@ -116,8 +116,9 @@ html[data-quiz-theme="dark"] .sh .sh-search-kind,html[data-quiz-theme="dark"] .s
 .sh.is-tinted .sh-search-input:focus{background:rgba(255,255,255,.2);border-color:#fff}
 .sh.is-tinted .sh-search-icon{stroke:rgba(255,255,255,.85)}
 @media (max-width:760px){
-  .sh:has(.sh-search) .sh-wrap{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;row-gap:8px}
-  .sh:has(.sh-search) .sh-logo,.sh:has(.sh-search) .sh-actions{min-height:44px}
-  .sh .sh-search{order:3;flex:1 0 100%;max-width:none;margin:0}
-  .sh .sh-search-kind{min-width:0}
+  .sh .sh-search{display:none}
+  .sh .sh-menu>summary{width:40px;height:40px;padding:0;border:0;justify-content:flex-end;margin-right:-6px;background:transparent}
+  .sh .sh-menu>summary span{display:none}
+  .sh .sh-menu>summary svg{width:26px;height:26px}
+  .sh .sh-menu[open]>summary{justify-content:center;margin-right:0;border-radius:10px}
 }
