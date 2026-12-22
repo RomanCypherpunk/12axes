@@ -1,6 +1,6 @@
-import type { CSSProperties, ReactNode } from 'react';
+import { useState, type CSSProperties, type ReactNode } from 'react';
 import { CONFLICT_TEXTS, type ConflictId } from '../../data/conflictTexts';
-import { LANG } from '../../i18n';
+import { LANG, t } from '../../i18n';
 import type { ConflictResult } from '../../types/quiz';
 import { ConflictFlags, type ConflictFlagId } from './conflictFlags';
 
@@ -58,14 +58,15 @@ export interface ConflictRow {
 }
 
 /** As linhas na ordem da tela, já calculadas: servem à página e ao cartão de compartilhamento. */
-export function conflictRows(conflicts: ConflictResult[]): ConflictRow[] {
+/** `overrides` traz posições simuladas (0–100) por conflito; sem elas vale o resultado real. */
+export function conflictRows(conflicts: ConflictResult[], overrides: Record<string, number> = {}): ConflictRow[] {
   const texts = CONFLICT_TEXTS[LANG];
   return (Object.keys(SIDES) as ConflictId[]).flatMap((id) => {
     const conflict = conflicts.find((item) => item.id === id);
     if (!conflict) return [];
     const [name, leftName, rightName] = texts.conflicts[id];
     const [left, right] = SIDES[id];
-    const position = conflictPosition(conflict.left.compatibility, conflict.right.compatibility);
+    const position = overrides[id] ?? conflictPosition(conflict.left.compatibility, conflict.right.compatibility);
     const balanced = Math.abs(position - 50) < BALANCED_MARGIN;
     const rightWins = !balanced && position > 50;
     const leftWins = !balanced && !rightWins;
@@ -76,10 +77,22 @@ export function conflictRows(conflicts: ConflictResult[]): ConflictRow[] {
 }
 
 export function ConflictsSection({ conflicts, footer }: { conflicts: ConflictResult[]; footer?: ReactNode }) {
-  const rows = conflictRows(conflicts);
+  // Simulação só nesta sessão: nada é salvo, enviado ou usado no resultado real, e recarregar a página desfaz.
+  const [applied, setApplied] = useState<Record<string, number>>({});
+  const [draft, setDraft] = useState<Record<string, number> | null>(null);
+  const rows = conflictRows(conflicts, draft ?? applied);
   if (!rows.length) return null;
+
+  function startSimulation() {
+    const initial: Record<string, number> = {};
+    rows.forEach((row) => {
+      initial[row.id] = Math.round(row.position);
+    });
+    setDraft(initial);
+  }
+
   return (
-    <section className="e-panel" id="conflitos" data-reveal>
+    <section className={draft ? 'e-panel e-simulating' : 'e-panel'} id="conflitos" data-reveal>
       <h2 className="e-sec-title">{CONFLICT_TEXTS[LANG].title}</h2>
       <ul className="e-axes-list">
         {rows.map(({ id, name, leftName, rightName, left, right, position, leftWins, rightWins, accent, value }, index) => (
@@ -93,6 +106,18 @@ export function ConflictsSection({ conflicts, footer }: { conflicts: ConflictRes
               <i className="e-afill" style={{ left: `${Math.min(position, 50)}%`, width: `${Math.abs(position - 50)}%` }} />
               <span className="e-amid" />
               <span className="e-adot" style={{ left: `${position}%` }} />
+              {draft && (
+                <input
+                  className="e-asim"
+                  type="range"
+                  min={0}
+                  max={100}
+                  step={1}
+                  value={Math.round(position)}
+                  aria-label={name}
+                  onChange={(event) => setDraft((current) => (current ? { ...current, [id]: Number(event.target.value) } : current))}
+                />
+              )}
             </div>
             <div className="e-axis-poles">
               <div className={leftWins ? 'e-pole e-left e-win' : 'e-pole e-left'}>
@@ -107,6 +132,43 @@ export function ConflictsSection({ conflicts, footer }: { conflicts: ConflictRes
           </li>
         ))}
       </ul>
+      <div className="e-axes-edit">
+        {draft ? (
+          <>
+            <button
+              className="e-axes-edit-btn"
+              type="button"
+              onClick={() => {
+                setDraft(null);
+                setApplied({});
+              }}
+            >
+              {t.simulateCancel}
+            </button>
+            <button
+              className="e-axes-apply-btn"
+              type="button"
+              onClick={() => {
+                setApplied(draft);
+                setDraft(null);
+              }}
+            >
+              {t.simulateApply}
+            </button>
+          </>
+        ) : (
+          <button className="e-axes-edit-btn" type="button" onClick={startSimulation}>
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="4">
+                <path d="M18 31h20V5" />
+                <path d="M30 21H10v22m34-32l-6-6l-6 6" />
+                <path d="m16 37l-6 6l-6-6" />
+              </g>
+            </svg>
+            {t.simulateButton}
+          </button>
+        )}
+      </div>
       {footer}
     </section>
   );

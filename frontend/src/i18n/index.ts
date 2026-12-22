@@ -87,7 +87,9 @@ export function setLang(lang: Lang) {
   // (na comparação, mantendo os perfis escolhidos na query).
   const switched = langSwitchPath(url.pathname, lang);
   if (switched) url.pathname = switched;
-  window.location.href = url.toString();
+  // Atribuir a mesma URL com #âncora só navega até a âncora, sem recarregar: o idioma não mudaria até um F5.
+  if (url.toString() === window.location.href) window.location.reload();
+  else window.location.href = url.toString();
 }
 
 export interface QuizFormatStrings {
