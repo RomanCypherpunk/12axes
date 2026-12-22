@@ -157,6 +157,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   const [sharingKind, setSharingKind] = useState<ShareKind | null>(null);
   // Região aberta no mapa: é a que o cartão do mapa mostra.
   const mapRegion = useRef<MapRegion>('world');
+  // Posições simuladas na seção de conflitos: o cartão sai como a tela está.
+  const simulatedConflicts = useRef<Record<string, number>>({});
   const [shareError, setShareError] = useState<{ kind: ShareKind; message: string } | null>(null);
   const shareSection = async (kind: ShareKind) => {
     if (sharingKind) return;
@@ -173,7 +175,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(swappedResult, axes, sharedReligion);
       else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(swappedResult, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
       else if (kind === 'full') await (await import('../../utils/fullShareCard')).exportFullShare(swappedResult, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
-      else if (kind === 'conflicts') await (await import('../../utils/conflictsShareCard')).exportConflictsShare(swappedResult, sharedReligion);
+      else if (kind === 'conflicts') await (await import('../../utils/conflictsShareCard')).exportConflictsShare(swappedResult, sharedReligion, simulatedConflicts.current);
       else if (kind === 'idealCountry') await (await import('../../utils/idealCountryShareCard')).exportIdealCountryShare(swappedResult, sharedReligion);
       else if (kind === 'spectra') await (await import('../../utils/spectraShareCard')).exportSpectraShare(swappedResult, sharedReligion);
       else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(swappedResult, mapRegion.current, sharedReligion);
@@ -462,7 +464,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             footer={shareButton('countries')}
           />
 
-          <ConflictsSection conflicts={result.conflicts ?? []} footer={shareButton('conflicts')} />
+          <ConflictsSection conflicts={result.conflicts ?? []} footer={shareButton('conflicts')} onPositions={(positions) => { simulatedConflicts.current = positions; }} />
 
           <CountryMapSection
             results={result.axes}

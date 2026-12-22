@@ -123,8 +123,8 @@ async function loadFlagImages(rows: ConflictRow[]): Promise<Map<string, string>>
   return images;
 }
 
-export async function createConflictsSharePng(result: QuizResult, religion: Religion | null): Promise<string> {
-  const rows = conflictRows(result.conflicts ?? []);
+export async function createConflictsSharePng(result: QuizResult, religion: Religion | null, simulated: Record<string, number> = {}): Promise<string> {
+  const rows = conflictRows(result.conflicts ?? [], simulated);
   if (!rows.length) throw new Error('Resultado sem conflitos');
   const images = await loadFlagImages(rows);
   const color = resolveIdeologyColor(result.topMatch.category, result.topMatch.ideologyId);
@@ -132,8 +132,8 @@ export async function createConflictsSharePng(result: QuizResult, religion: Reli
 }
 
 /** Gera o PNG, baixa e abre a folha de compartilhamento do aparelho (quando existe). */
-export async function exportConflictsShare(result: QuizResult, religion: Religion | null): Promise<void> {
-  const dataUrl = await createConflictsSharePng(result, religion);
+export async function exportConflictsShare(result: QuizResult, religion: Religion | null, simulated: Record<string, number> = {}): Promise<void> {
+  const dataUrl = await createConflictsSharePng(result, religion, simulated);
   const { title } = CONFLICT_TEXTS[LANG];
   await downloadAndShare(dataUrl, { filePrefix: '12axes-conflitos', title: `${title} · 12axes.vercel.app`, text: title });
 }
