@@ -88,6 +88,16 @@ class TimelineTest {
     }
 
     @Test
+    void noEraIsEmptyWithRegionAndReligionFilters() {
+        for (String religion : List.of("@latam", "@asia", "@europe", "sunni@latam", "judaism@latam", "buddhism@latam", "hinduism@europe")) {
+            for (TimelineEra era : timeline(religion, true)) {
+                assertThat(era.highlights()).as("%s %s", religion, era.key()).hasSize(2);
+                assertThat(era.entries()).as("%s %s", religion, era.key()).isNotEmpty();
+            }
+        }
+    }
+
+    @Test
     void partiesCanBeLeftOut() {
         for (TimelineEra era : timeline(null, false)) {
             assertThat(era.entries()).as(era.key()).hasSize(4);

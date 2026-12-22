@@ -62,6 +62,80 @@ public class TimelineService {
 
     /** includeParties e falso quando os partidos estao escondidos no front (VITE_SHOW_PARTIES). */
     public List<TimelineEra> build(List<AxisResult> axisResults, String lang, String religion, boolean includeParties) {
+        List<TimelineCandidate> preferred = candidates(axisResults, lang, religion, includeParties);
+        // Filtros cada vez mais amplos para a era que ficaria vazia; so calculados se alguma precisar.
+        Map<String, List<TimelineCandidate>> wider = new HashMap<>();
+
+        return EraResolver.ERAS.stream()
+                .map(era -> {
+                    List<TimelineEntry> ranked = rank(preferred, era);
+                    // A compatibilidade da era vem so do filtro da pessoa: era preenchida por fora nunca vira a melhor.
+                    double compatibility = eraCompatibility(ranked);
+                    // A lista sempre tenta ter os dois: primeiro dentro do filtro (sem o teto por tipo), depois em filtros mais amplos.
+                    List<TimelineEntry> highlights = new ArrayList<>(pick(ranked, HIGHLIGHTS_PER_ERA, LIST_LIMITS));
+                    fill(highlights, ranked);
+                    for (String fallback : fallbacks(religion)) {
+                        if (highlights.size() >= HIGHLIGHTS_PER_ERA) {
+                            break;
+                        }
+                        List<TimelineEntry> pool = rank(wider.computeIfAbsent(String.valueOf(fallback),
+                                key -> candidates(axisResults, lang, fallback, includeParties)), era);
+                        if (ranked.isEmpty()) {
+                            ranked = pool;
+                        }
+                        fill(highlights, pool);
+                    }
+                    return new TimelineEra(
+                            era.key(),
+                            era.fromYear() == Integer.MIN_VALUE ? null : era.fromYear(),
+                            era.toYear(),
+                            compatibility,
+                            pick(ranked, PER_ERA, CARD_LIMITS),
+                            List.copyOf(highlights));
+                })
+                .toList();
+    }
+
+    private static void fill(List<TimelineEntry> highlights, List<TimelineEntry> pool) {
+        for (TimelineEntry entry : pool) {
+            if (highlights.size() >= HIGHLIGHTS_PER_ERA) {
+                return;
+            }
+            if (highlights.stream().noneMatch(taken -> taken.name().equals(entry.name()))) {
+                highlights.add(entry);
+            }
+        }
+    }
+
+    // Da preferencia mais proxima a mais ampla: so a regiao, so a religiao (mundo todo) e, por fim, sem filtro.
+    private static List<String> fallbacks(String preference) {
+        List<String> chain = new ArrayList<>();
+        if (preference == null) {
+            return chain;
+        }
+        String region = ReligionFilter.regionOf(preference);
+        if (region != null) {
+            chain.add("@" + region);
+            int at = preference.indexOf('@');
+            if (at > 0) {
+                chain.add(preference.substring(0, at));
+            }
+        }
+        chain.add(null);
+        return chain;
+    }
+
+    private static List<TimelineEntry> rank(List<TimelineCandidate> candidates, EraResolver.Era era) {
+        Comparator<TimelineEntry> byCompatibility =
+                Comparator.comparingDouble(TimelineEntry::compatibility).reversed().thenComparing(TimelineEntry::name);
+        return candidates.stream()
+                .filter(candidate -> EraResolver.eraOfYear(candidate.year()) == era)
+                .map(TimelineCandidate::entry)
+                .sorted(byCompatibility)
+                .toList();
+    }
+
+    private List<TimelineCandidate> candidates(List<AxisResult> axisResults, String lang, String religion, boolean includeParties) {
         List<TimelineCandidate> candidates = new ArrayList<>();
         for (PersonalityMatch match : personalityMatcherService.findAll(axisResults, lang, religion)) {
             candidates.add(new TimelineCandidate(
@@ -81,25 +155,7 @@ public class TimelineService {
             }
         }
 
-        Comparator<TimelineEntry> byCompatibility =
-                Comparator.comparingDouble(TimelineEntry::compatibility).reversed().thenComparing(TimelineEntry::name);
-
-        return EraResolver.ERAS.stream()
-                .map(era -> {
-                    List<TimelineEntry> ranked = candidates.stream()
-                            .filter(candidate -> EraResolver.eraOfYear(candidate.year()) == era)
-                            .map(TimelineCandidate::entry)
-                            .sorted(byCompatibility)
-                            .toList();
-                    return new TimelineEra(
-                            era.key(),
-                            era.fromYear() == Integer.MIN_VALUE ? null : era.fromYear(),
-                            era.toYear(),
-                            eraCompatibility(ranked),
-                            pick(ranked, PER_ERA, CARD_LIMITS),
-                            pick(ranked, HIGHLIGHTS_PER_ERA, LIST_LIMITS));
-                })
-                .toList();
+        return candidates;
     }
 
     // Media da compatibilidade dos ERA_AVERAGE_SIZE mais compativeis da era (sem os tetos por tipo).
