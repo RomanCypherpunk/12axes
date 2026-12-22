@@ -8,6 +8,9 @@ import { Ring, SafeImg } from '../../editorial/primitives';
 import { CountryInfoSheet, flagAlt } from '../CountriesSection';
 import { PartyInfoSheet } from '../PartiesSection';
 import { P } from './premiumText';
+import { SwapButton } from '../parts';
+import { ProfileSwapSheet, type SwapChoice } from '../ProfileSwapSheet';
+import { entryId, eraChoices, eraKey, type ProfileSwaps } from '../../../utils/profileSwaps';
 import { PersonalityInfoSheet } from '../PersonalitiesSection';
 
 interface TimelinePanelProps {
@@ -16,6 +19,15 @@ interface TimelinePanelProps {
   results: Map<string, AxisResult>;
   /** O que aparece embaixo da seção (o botão de compartilhar o cartão dela). */
   footer?: ReactNode;
+  /** Troca dos destaques de cada era (só na página). */
+  swap?: TimelineSwap;
+}
+
+export interface TimelineSwap {
+  /** As eras como o relatório veio, sem as trocas: é de onde saem as opções. */
+  original: TimelineEra[];
+  swaps: ProfileSwaps;
+  onSwap: (key: string, id: string | null) => void;
 }
 
 type Selected =
@@ -121,6 +133,18 @@ export function viewOf(entry: TimelineEntry): EntryView | null {
   return null;
 }
 
+function choiceOf(entry: TimelineEntry): SwapChoice | null {
+  const view = viewOf(entry);
+  if (!view) return null;
+  return {
+    id: entryId(entry),
+    visual: view.photo,
+    name: view.name,
+    caption: view.date,
+    compatibility: view.selected.match.compatibility
+  };
+}
+
 /** Compatibilidade da era (média dos 10 perfis mais compatíveis, calculada no backend). */
 export function eraCompatibility(era: TimelineEra): number {
   return Number.isFinite(era.compatibility) ? era.compatibility : 0;
@@ -144,8 +168,9 @@ export function eraHighlights(era: TimelineEra): TimelineEntry[] {
   return era.highlights;
 }
 
-export function TimelinePanel({ timeline, axes, results, footer }: TimelinePanelProps) {
+export function TimelinePanel({ timeline, axes, results, footer, swap }: TimelinePanelProps) {
   const [info, setInfo] = useState<Selected | null>(null);
+  const [swapping, setSwapping] = useState<{ era: TimelineEra['key']; slot: number } | null>(null);
   const best = bestTimelineEra(timeline);
   const bestCompatibility = best ? eraCompatibility(best) : 0;
 
@@ -161,7 +186,7 @@ export function TimelinePanel({ timeline, axes, results, footer }: TimelinePanel
               <p>{P.timelineRange(era.fromYear, era.toYear)}</p>
             </div>
             <ul className="e-tl-list">
-              {eraHighlights(era).map((entry) => {
+              {eraHighlights(era).map((entry, slot) => {
                 const view = viewOf(entry);
                 if (!view) return null;
                 return (
@@ -178,6 +203,13 @@ export function TimelinePanel({ timeline, axes, results, footer }: TimelinePanel
                         <small>{view.date}</small>
                       </span>
                     </button>
+                    {swap && (
+                      <SwapButton
+                        label={P.profileSwap.aria(view.name)}
+                        swapped={Boolean(swap.swaps[eraKey(era.key, slot)])}
+                        onOpen={() => setSwapping({ era: era.key, slot })}
+                      />
+                    )}
                   </li>
                 );
               })}
@@ -219,6 +251,31 @@ export function TimelinePanel({ timeline, axes, results, footer }: TimelinePanel
       )}
 
       {footer}
+
+      {swap && swapping && (() => {
+        const era = timeline.find((item) => item.key === swapping.era);
+        const original = swap.original.find((item) => item.key === swapping.era);
+        const entry = era?.highlights[swapping.slot];
+        if (!era || !original || !entry) return null;
+        const originalId = entryId(original.highlights[swapping.slot]);
+        const key = eraKey(era.key, swapping.slot);
+        const current = choiceOf(entry);
+        if (!current) return null;
+        return (
+          <ProfileSwapSheet
+            label={P.timelineEraNames[era.key]}
+            current={current}
+            options={eraChoices(original, era.highlights, swapping.slot).map(choiceOf).filter((item): item is SwapChoice => item !== null)}
+            swapped={Boolean(swap.swaps[key])}
+            originalId={originalId}
+            onPick={(id) => {
+              swap.onSwap(key, id === originalId ? null : id);
+              setSwapping(null);
+            }}
+            onClose={() => setSwapping(null)}
+          />
+        );
+      })()}
 
       {info?.type === 'personality' && (
         <PersonalityInfoSheet match={info.match} onClose={() => setInfo(null)} />

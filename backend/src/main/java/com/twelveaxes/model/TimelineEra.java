@@ -14,6 +14,7 @@ import java.util.List;
  *     topo para baixo; alimentam o cartao da epoca mais compativel
  * @param highlights os 2 perfis exibidos na lista da linha do tempo (ate 2 personalidades, 1 pais e
  *     1 partido), do topo para baixo
+ * @param alternatives os 3 seguintes mais compativeis da era, para trocar um dos destaques
  */
 public record TimelineEra(
         String key,
@@ -21,6 +22,7 @@ public record TimelineEra(
         Integer toYear,
         double compatibility,
         List<TimelineEntry> entries,
-        List<TimelineEntry> highlights
+        List<TimelineEntry> highlights,
+        List<TimelineEntry> alternatives
 ) {
 }

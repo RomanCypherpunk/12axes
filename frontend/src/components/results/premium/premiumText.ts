@@ -20,6 +20,15 @@ interface PremiumText {
   gapRank: (position: number) => string;
   governmentTitle: string;
   governmentRolesTitle: string;
+  profileSwap: {
+    aria: (name: string) => string;
+    title: (label: string) => string;
+    lead: string;
+    original: string;
+    none: string;
+  };
+  topPartiesTitle: string;
+  topPartiesNav: string;
   governmentSwap: {
     aria: (seat: string) => string;
     title: (seat: string) => string;
@@ -76,6 +85,15 @@ const pt: PremiumText = {
   gapRank: (position) => (position === 1 ? 'Maior diferença' : `${position}ª maior diferença`),
   governmentTitle: 'Seu governo ideal',
   governmentRolesTitle: 'O papel de cada um no seu governo',
+  profileSwap: {
+    aria: (name) => `Trocar ${name}`,
+    title: (label) => `Trocar: ${label}`,
+    lead: 'As outras 3 opções mais compatíveis com você. Seu resultado não muda.',
+    original: 'Sugestão original',
+    none: 'Não há outra opção com os filtros atuais.'
+  },
+  topPartiesTitle: '10 partidos mais compatíveis',
+  topPartiesNav: 'Partidos',
   governmentSwap: {
     aria: (seat) => `Trocar quem ocupa o cargo de ${seat}`,
     title: (seat) => `Trocar: ${seat}`,
@@ -163,6 +181,15 @@ const en: PremiumText = {
   gapRank: (position) => (position === 1 ? 'Biggest gap' : position === 2 ? '2nd biggest gap' : '3rd biggest gap'),
   governmentTitle: 'Your ideal government',
   governmentRolesTitle: 'Each member’s role in your government',
+  profileSwap: {
+    aria: (name) => `Swap ${name}`,
+    title: (label) => `Swap: ${label}`,
+    lead: 'The other 3 options closest to you. Your result does not change.',
+    original: 'Original suggestion',
+    none: 'There is no other option with the current filters.'
+  },
+  topPartiesTitle: '10 most compatible parties',
+  topPartiesNav: 'Parties',
   governmentSwap: {
     aria: (seat) => `Swap who holds the ${seat} seat`,
     title: (seat) => `Swap: ${seat}`,
@@ -250,6 +277,15 @@ const es: PremiumText = {
   gapRank: (position) => (position === 1 ? 'Mayor diferencia' : position === 2 ? '2.ª mayor diferencia' : '3.ª mayor diferencia'),
   governmentTitle: 'Tu gobierno ideal',
   governmentRolesTitle: 'El papel de cada uno en tu gobierno',
+  profileSwap: {
+    aria: (name) => `Cambiar ${name}`,
+    title: (label) => `Cambiar: ${label}`,
+    lead: 'Las otras 3 opciones más cercanas a ti. Tu resultado no cambia.',
+    original: 'Sugerencia original',
+    none: 'No hay otra opción con los filtros actuales.'
+  },
+  topPartiesTitle: '10 partidos más compatibles',
+  topPartiesNav: 'Partidos',
   governmentSwap: {
     aria: (seat) => `Cambiar quién ocupa el cargo de ${seat}`,
     title: (seat) => `Cambiar: ${seat}`,
@@ -337,6 +373,15 @@ const de: PremiumText = {
   gapRank: (position) => (position === 1 ? 'Größte Abweichung' : position === 2 ? '2. größte Abweichung' : '3. größte Abweichung'),
   governmentTitle: 'Deine ideale Regierung',
   governmentRolesTitle: 'Die Rolle jedes Mitglieds in deiner Regierung',
+  profileSwap: {
+    aria: (name) => `${name} austauschen`,
+    title: (label) => `Tauschen: ${label}`,
+    lead: 'Die 3 weiteren Optionen mit der höchsten Übereinstimmung. Dein Ergebnis bleibt unverändert.',
+    original: 'Ursprünglicher Vorschlag',
+    none: 'Mit den aktuellen Filtern gibt es keine andere Option.'
+  },
+  topPartiesTitle: 'Die 10 passendsten Parteien',
+  topPartiesNav: 'Parteien',
   governmentSwap: {
     aria: (seat) => `Besetzung ändern: ${seat}`,
     title: (seat) => `Tauschen: ${seat}`,
@@ -425,6 +470,15 @@ const it: PremiumText = {
   gapRank: (position) => (position === 1 ? 'Divario maggiore' : position === 2 ? '2° divario maggiore' : '3° divario maggiore'),
   governmentTitle: 'Il tuo governo ideale',
   governmentRolesTitle: 'Il ruolo di ogni membro nel tuo governo',
+  profileSwap: {
+    aria: (name) => `Cambia ${name}`,
+    title: (label) => `Scambia: ${label}`,
+    lead: 'Le altre 3 opzioni più vicine a te. Il tuo risultato non cambia.',
+    original: 'Suggerimento originale',
+    none: 'Non ci sono altre opzioni con i filtri attuali.'
+  },
+  topPartiesTitle: 'I 10 partiti più compatibili',
+  topPartiesNav: 'Partiti',
   governmentSwap: {
     aria: (seat) => `Cambia chi ricopre l'incarico di ${seat}`,
     title: (seat) => `Scambia: ${seat}`,
@@ -512,6 +566,15 @@ const ru: PremiumText = {
   gapRank: (position) => (position === 1 ? 'Наибольшее расхождение' : position === 2 ? '2-е по величине расхождение' : '3-е по величине расхождение'),
   governmentTitle: 'Ваше идеальное правительство',
   governmentRolesTitle: 'Роль каждого в вашем правительстве',
+  profileSwap: {
+    aria: (name) => `Заменить: ${name}`,
+    title: (label) => `Заменить: ${label}`,
+    lead: 'Ещё 3 варианта, наиболее совместимые с вами. Ваш результат не меняется.',
+    original: 'Исходная рекомендация',
+    none: 'С текущими фильтрами других вариантов нет.'
+  },
+  topPartiesTitle: '10 самых совместимых партий',
+  topPartiesNav: 'Партии',
   governmentSwap: {
     aria: (seat) => `Заменить того, кто занимает пост: ${seat}`,
     title: (seat) => `Заменить: ${seat}`,
@@ -599,6 +662,15 @@ const fr: PremiumText = {
   gapRank: (position) => (position === 1 ? 'Plus grand écart' : `${position}e plus grand écart`),
   governmentTitle: 'Votre gouvernement idéal',
   governmentRolesTitle: 'Le rôle de chacun dans votre gouvernement',
+  profileSwap: {
+    aria: (name) => `Changer ${name}`,
+    title: (label) => `Changer : ${label}`,
+    lead: 'Les 3 autres options les plus proches de vous. Votre résultat ne change pas.',
+    original: 'Suggestion d’origine',
+    none: 'Aucune autre option avec les filtres actuels.'
+  },
+  topPartiesTitle: 'Les 10 partis les plus compatibles',
+  topPartiesNav: 'Partis',
   governmentSwap: {
     aria: (seat) => `Changer qui occupe le poste de ${seat}`,
     title: (seat) => `Changer : ${seat}`,
@@ -686,6 +758,15 @@ const zh: PremiumText = {
   gapRank: (position) => (position === 1 ? '最大差距' : `第${position}大差距`),
   governmentTitle: '你的理想政府',
   governmentRolesTitle: '每个人在你政府中的角色',
+  profileSwap: {
+    aria: (name) => `更换${name}`,
+    title: (label) => `更换：${label}`,
+    lead: '另外 3 个与你最契合的选项。你的结果不会改变。',
+    original: '原始推荐',
+    none: '按当前筛选条件没有其他选项。'
+  },
+  topPartiesTitle: '最契合的 10 个政党',
+  topPartiesNav: '政党',
   governmentSwap: {
     aria: (seat) => `更换担任${seat}的人`,
     title: (seat) => `更换：${seat}`,
@@ -766,6 +847,15 @@ const hi: PremiumText = {
   gapRank: (position) => (position === 1 ? 'सबसे बड़ा अंतर' : position === 2 ? 'दूसरा सबसे बड़ा अंतर' : position === 3 ? 'तीसरा सबसे बड़ा अंतर' : `अंतर में स्थान ${position}`),
   governmentTitle: 'आपकी आदर्श सरकार',
   governmentRolesTitle: 'आपकी सरकार में किसकी क्या भूमिका',
+  profileSwap: {
+    aria: (name) => `${name} बदलें`,
+    title: (label) => `बदलें: ${label}`,
+    lead: 'आपके सबसे क़रीबी अन्य 3 विकल्प। आपका परिणाम नहीं बदलता।',
+    original: 'मूल सुझाव',
+    none: 'मौजूदा फ़िल्टर के साथ कोई दूसरा विकल्प नहीं है।'
+  },
+  topPartiesTitle: '10 सबसे अनुकूल पार्टियाँ',
+  topPartiesNav: 'पार्टियाँ',
   governmentSwap: {
     aria: (seat) => `${seat} पद का व्यक्ति बदलें`,
     title: (seat) => `बदलें: ${seat}`,

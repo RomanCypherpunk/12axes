@@ -4,7 +4,7 @@ import { t } from '../../i18n';
 import type { Axis, AxisResult, DimensionMatch, PersonalityMatch, ProfileDimension } from '../../types/quiz';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import { SafeImg } from '../editorial/primitives';
-import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from './parts';
+import { DimList, FarList, MatchHero, Tabs, withSwap, type DimensionSwap, type DimItem, type FarItem } from './parts';
 import { ProfileSheet } from './ProfileSheet';
 import { ArtCard } from './ArtCard';
 
@@ -22,6 +22,8 @@ interface PersonalitiesSectionProps {
   header?: ReactNode;
   /** O que aparece embaixo da seção (o botão de compartilhar o cartão dela). */
   footer?: ReactNode;
+  /** Relatório completo: troca do perfil de uma dimensão. */
+  dimensionSwap?: DimensionSwap;
 }
 
 export function Portrait({ match, className }: { match: PersonalityMatch; className: string }) {
@@ -70,7 +72,7 @@ export function personalityFarItems(distant: PersonalityMatch[]): FarItem[] {
   return distant.map((match) => ({ key: match.personalityId, name: match.name, caption: match.role }));
 }
 
-export function PersonalitiesSection({ top, contrast, dimensions, distant, axes, results, title, id, header, footer }: PersonalitiesSectionProps) {
+export function PersonalitiesSection({ top, contrast, dimensions, distant, axes, results, title, id, header, footer, dimensionSwap }: PersonalitiesSectionProps) {
   const [info, setInfo] = useState<PersonalityMatch | null>(null);
 
   const [tab, setTab] = useState<'top' | 'contrast'>('top');
@@ -105,7 +107,7 @@ export function PersonalitiesSection({ top, contrast, dimensions, distant, axes,
         profile={{ kind: 'personality', id: shown.personalityId }}
       />
 
-      <DimList items={personalityDimItems(dimensions, setInfo)} />
+      <DimList items={withSwap(personalityDimItems(dimensions, setInfo), dimensionSwap)} />
 
       <FarList title={t.personalitiesDistantTitle} items={personalityFarItems(distant)} />
       {footer}

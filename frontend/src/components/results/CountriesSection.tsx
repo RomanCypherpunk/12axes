@@ -7,7 +7,7 @@ import { splitName } from '../../utils/countryMapData';
 import { SafeImg } from '../editorial/primitives';
 import { ProfileSheet } from './ProfileSheet';
 import { COUNTRY_TAB_EVENT } from './countryTab';
-import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from './parts';
+import { DimList, FarList, MatchHero, Tabs, withSwap, type DimensionSwap, type DimItem, type FarItem } from './parts';
 
 interface CountriesSectionProps {
   axes: Axis[];
@@ -24,6 +24,8 @@ interface CountriesSectionProps {
   header?: ReactNode;
   /** O que aparece embaixo da seção (o botão de compartilhar o cartão dela); sem ele a seção fica como era (página de comparação entre pessoas). */
   footer?: ReactNode;
+  /** Relatório completo: troca do país de uma dimensão, na aba aberta. */
+  dimensionSwap?: (group: CountryGroup['group']) => DimensionSwap;
 }
 
 function caption(match: CountryMatch): string {
@@ -69,7 +71,7 @@ export function countryFarItems(distant: CountryMatch[]): FarItem[] {
   return distant.map((match) => ({ key: match.countryId, name: match.name, caption: caption(match) }));
 }
 
-export function CountriesSection({ current, historical, dimensions, groups, distant, axes, results, title, id, header, footer }: CountriesSectionProps) {
+export function CountriesSection({ current, historical, dimensions, groups, distant, axes, results, title, id, header, footer, dimensionSwap }: CountriesSectionProps) {
   const [tab, setTab] = useState<CountryGroup['group']>('current');
   useEffect(() => {
     const show = (event: Event) => setTab((event as CustomEvent<CountryGroup['group']>).detail);
@@ -101,7 +103,7 @@ export function CountriesSection({ current, historical, dimensions, groups, dist
 
       <CountryHero key={shown.countryId} match={shown} />
 
-      <DimList items={countryDimItems(group?.dimensions ?? dimensions, setInfo)} />
+      <DimList items={withSwap(countryDimItems(group?.dimensions ?? dimensions, setInfo), group && dimensionSwap?.(group.group))} />
 
       <FarList title={t.countriesDistantTitle} items={countryFarItems(distant)} />
       {footer}

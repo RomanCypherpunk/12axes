@@ -1,3 +1,4 @@
+import type { ProfileDimension } from '../../types/quiz';
 import { createContext, useContext, type CSSProperties, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import { CountUpValue } from './CountUpValue';
@@ -77,6 +78,36 @@ export function MatchHero({ visual, compatibility, name, title, titleSub, tags, 
   );
 }
 
+export function SwapIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path
+        fill="currentColor"
+        d="M14.293 2.293a1 1 0 0 1 1.414 0l4 4a1 1 0 0 1 0 1.414l-4 4a1 1 0 0 1-1.414-1.414L16.586 8H5a1 1 0 0 1 0-2h11.586l-2.293-2.293a1 1 0 0 1 0-1.414m-4.586 10a1 1 0 0 1 0 1.414L7.414 16H19a1 1 0 1 1 0 2H7.414l2.293 2.293a1 1 0 0 1-1.414 1.414l-4-4a1 1 0 0 1 0-1.414l4-4a1 1 0 0 1 1.414 0"
+      />
+    </svg>
+  );
+}
+
+/** Botão redondo de troca; não deixa o clique (nem o Enter) abrir a ficha do cartão em volta. */
+export function SwapButton({ label, swapped, onOpen }: { label: string; swapped: boolean; onOpen: () => void }) {
+  return (
+    <button
+      type="button"
+      className={swapped ? 'e-swap is-swapped' : 'e-swap'}
+      aria-label={label}
+      title={label}
+      onKeyDown={(event) => event.stopPropagation()}
+      onClick={(event) => {
+        event.stopPropagation();
+        onOpen();
+      }}
+    >
+      <SwapIcon />
+    </button>
+  );
+}
+
 export interface DimItem {
   key: string;
   visual: ReactNode;
@@ -90,6 +121,8 @@ export interface DimItem {
   onInfo?: () => void;
   /** Perfil da linha: na wiki ela vira link para a página dele. */
   profile?: ProfileRef;
+  /** Relatório completo: botão para trocar o perfil desta linha. */
+  swap?: { label: string; swapped: boolean; onOpen: () => void };
 }
 
 interface DimRowProps {
@@ -130,6 +163,13 @@ export function DimRow({ open, link, visual, label, name, nameSub, note, childre
   );
 }
 
+/** Como trocar o perfil de cada dimensão: o que o botão de uma linha faz. */
+export type DimensionSwap = (dimension: ProfileDimension) => DimItem['swap'];
+
+export function withSwap(items: DimItem[], swap: DimensionSwap | null | undefined): DimItem[] {
+  return swap ? items.map((item) => ({ ...item, swap: swap(item.key as ProfileDimension) })) : items;
+}
+
 export function DimList({ items, hideTitle = false, hideValue = false }: { items: DimItem[]; hideTitle?: boolean; hideValue?: boolean }) {
   const hrefOf = useContext(ProfileLinks);
   if (items.length === 0) {
@@ -150,6 +190,7 @@ export function DimList({ items, hideTitle = false, hideValue = false }: { items
             nameSub={item.sub}
           >
             {hideValue ? null : <CountUpValue value={item.compatibility} decimals={0} />}
+            {item.swap && <SwapButton {...item.swap} />}
           </DimRow>
         ))}
       </ul>

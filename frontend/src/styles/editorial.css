@@ -2281,3 +2281,15 @@ html[data-quiz-theme="dark"] .e-hs-kind,html[data-quiz-theme="dark"] .e-hs-sub,h
 .e-cmpp-hero .e-cmpp-actions .e-btn{background:#fff;color:var(--floresta);border-color:#fff}
 .e-cmpp-hero .e-cmpp-actions .e-btn:hover{background:#F4F1E8}
 .e-cmpp-actions:empty{display:none}
+
+/* Troca de perfil do relatório completo (por dimensão e linha do tempo). */
+.e-swap{display:inline-grid;place-items:center;flex:none;width:30px;height:30px;margin-left:10px;padding:0;border:1px solid var(--borda);border-radius:50%;background:var(--superficie);color:var(--tinta);cursor:pointer;vertical-align:middle;position:relative;z-index:2}
+.e-swap svg{width:56%;height:56%;transition:transform .2s ease-out}
+.e-swap:hover svg{transform:rotate(180deg)}
+.e-swap:focus-visible{outline:3px solid var(--carmim);outline-offset:2px}
+.e-swap.is-swapped{border-color:var(--carmim);color:var(--carmim)}
+.e-tl-list li:has(.e-swap){display:flex;align-items:center;gap:4px}
+.e-tl-list li:has(.e-swap) .e-tl-item{flex:1;min-width:0}
+.e-tl-list .e-swap{margin-left:0;width:26px;height:26px}
+.e-gov-swap-face.e-swap-logo,.e-rk-logo{object-fit:contain;background:#fff}
+#premium-partidos .e-rk-i b,#premium-partidos .e-rk-i small{white-space:normal}

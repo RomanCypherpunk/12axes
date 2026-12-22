@@ -6,7 +6,7 @@ import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { resolvePartyLogoSrc } from '../../utils/partyLogos';
 import { SafeImg } from '../editorial/primitives';
 import { ProfileSheet } from './ProfileSheet';
-import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from './parts';
+import { DimList, FarList, MatchHero, Tabs, withSwap, type DimensionSwap, type DimItem, type FarItem } from './parts';
 
 interface PartiesSectionProps {
   current?: PartyMatch | null;
@@ -22,6 +22,8 @@ interface PartiesSectionProps {
   header?: ReactNode;
   /** O que aparece embaixo da seção (o botão de compartilhar o cartão dela). */
   footer?: ReactNode;
+  /** Relatório completo: troca do partido de uma dimensão. */
+  dimensionSwap?: DimensionSwap;
 }
 
 // Tipo · período (se histórico) · país associado, abaixo do nome.
@@ -30,7 +32,7 @@ function tags(match: PartyMatch): string[] {
 }
 
 // Logo oficial quadrado 1:1 do partido/organização, sobre fundo claro para qualquer símbolo escuro.
-function Logo({ match, className }: { match: PartyMatch; className: string }) {
+export function Logo({ match, className }: { match: PartyMatch; className: string }) {
   return (
     <SafeImg
       className={className}
@@ -106,7 +108,8 @@ export function PartiesSection({
   title,
   id,
   header,
-  footer
+  footer,
+  dimensionSwap
 }: PartiesSectionProps) {
   const currentMatch = current ?? top.find((m) => !m.historical) ?? top[0] ?? null;
   const historicalMatch = historical ?? top.find((m) => m.historical) ?? null;
@@ -137,7 +140,7 @@ export function PartiesSection({
 
       <PartyHero key={shown.partyId} match={shown} />
 
-      <DimList items={partyDimItems(dimensions, setInfo)} />
+      <DimList items={withSwap(partyDimItems(dimensions, setInfo), dimensionSwap)} />
 
       <FarList title={t.partiesDistantTitle} items={partyFarItems(distant)} />
       {footer}

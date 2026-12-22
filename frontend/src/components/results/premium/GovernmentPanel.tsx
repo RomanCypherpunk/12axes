@@ -10,21 +10,11 @@ import { ProfileSheet } from '../ProfileSheet';
 import { GovernmentSwapSheet } from './GovernmentSwapSheet';
 import { SeatIcon } from './SeatIcon';
 import { P } from './premiumText';
+import { SwapIcon } from '../parts';
 
 export type SeatKey = GovernmentSeat['seatKey'];
 
 // O mesmo desenho do botão "Trocar" do quiz: duas setas opostas.
-function SwapIcon() {
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path
-        fill="currentColor"
-        d="M14.293 2.293a1 1 0 0 1 1.414 0l4 4a1 1 0 0 1 0 1.414l-4 4a1 1 0 0 1-1.414-1.414L16.586 8H5a1 1 0 0 1 0-2h11.586l-2.293-2.293a1 1 0 0 1 0-1.414m-4.586 10a1 1 0 0 1 0 1.414L7.414 16H19a1 1 0 1 1 0 2H7.414l2.293 2.293a1 1 0 0 1-1.414 1.414l-4-4a1 1 0 0 1 0-1.414l4-4a1 1 0 0 1 1.414 0"
-      />
-    </svg>
-  );
-}
-
 // O texto de cada cargo em cada espectro (72 por idioma) vem de um arquivo à parte, baixado só por quem abre o governo ideal.
 const ROLE_FILES: Record<string, () => Promise<{ default: RoleTexts }>> = {
   pt: () => import('./governmentRoles.pt.json'),

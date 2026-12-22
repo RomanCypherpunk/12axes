@@ -1,3 +1,4 @@
+import { P } from './premium/premiumText';
 import { useEffect, useRef, useState } from 'react';
 import { t } from '../../i18n';
 import { archetypeNavLabel } from './ArchetypeSection';
@@ -30,7 +31,8 @@ const PREMIUM_SECTIONS = [
   { id: 'premium-governo', label: () => t.resultsNavGovernment },
   { id: 'premium-areas-paises', label: () => t.resultsNavAreaCountries },
   { id: 'premium-linha-do-tempo', label: () => t.resultsNavTimeline },
-  { id: 'premium-paises', label: () => t.resultsNavLiving }
+  { id: 'premium-paises', label: () => t.resultsNavLiving },
+  { id: 'premium-partidos', label: () => P.topPartiesNav }
 ];
 
 // Fecha o menu: as duas seções de comparação, depois do relatório (ou do convite a ele).
@@ -76,7 +78,7 @@ export function ResultsNav({ hasElections = false, hasBooks = true, hasCompass =
   );
   const locked: NavItem[] = !premium && premiumTarget !== null ? [{ id: premiumTarget, label: () => t.resultsNavReport }] : [];
   const compare: NavItem[] = only ? [] : COMPARE_SECTIONS;
-  const sections: NavItem[] = [...base, ...(premium ? PREMIUM_SECTIONS : locked), ...compare];
+  const sections: NavItem[] = [...base, ...(premium ? PREMIUM_SECTIONS.filter(({ id }) => id !== 'premium-partidos' || hasParties) : locked), ...compare];
   const [active, setActive] = useState(SECTIONS[0].id);
   const navRef = useRef<HTMLElement>(null);
   const ids = sections.map(({ id }) => id);

@@ -1,3 +1,4 @@
+import { PARTIES_ENABLED, resolvePartyLogoSrc } from '../../utils/partyLogos';
 import { Fragment, type CSSProperties, type ReactNode } from 'react';
 import type { Axis, AxisResult, PremiumReport } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
@@ -57,6 +58,7 @@ export function PremiumPdfPages({ premium, axes, axisResults, topName, closing }
   const axisPages = Math.ceil(analysis.length / AXES_PER_PAGE);
   const bestEra = bestTimelineEra(premium.timeline);
   const topCountry = premium.topCountries[0];
+  const parties = PARTIES_ENABLED ? (premium.topParties ?? []) : [];
 
   const axisPage = (items: typeof analysis, part: number) => (
     <Page topName={topName} title={P.axisTitle} sub={`${part}/${axisPages}`}>
@@ -292,8 +294,30 @@ export function PremiumPdfPages({ premium, axes, axisResults, topName, closing }
             </li>
           ))}
         </ol>
-        <div className="rx-closing">{closing}</div>
+        {!parties.length && <div className="rx-closing">{closing}</div>}
       </Page>
+
+      {parties.length > 0 && (
+        <Page topName={topName} title={P.topPartiesTitle}>
+          <ol className="rank rx-rank">
+            {parties.map((match, index) => (
+              <li className="rk" key={match.partyId}>
+                <span className="rk-n">{String(index + 1).padStart(2, '0')}</span>
+                <Img className="av-f" src={resolvePartyLogoSrc(match.logoPath)} name={match.name} />
+                <div className="rk-i">
+                  <b>{match.name}</b>
+                  <small>{match.countryName}</small>
+                  <div className="bar">
+                    <i style={{ width: `${Math.max(0, Math.min(100, match.compatibility))}%` }} />
+                  </div>
+                </div>
+                <strong>{Math.round(match.compatibility)}%</strong>
+              </li>
+            ))}
+          </ol>
+          <div className="rx-closing">{closing}</div>
+        </Page>
+      )}
     </>
   );
 }

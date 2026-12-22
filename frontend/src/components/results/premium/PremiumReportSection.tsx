@@ -8,6 +8,7 @@ import type { SeatKey } from './GovernmentPanel';
 import { premiumPanels } from './PremiumPanels';
 import { SaveAccessLink } from './SaveAccessLink';
 import { P } from './premiumText';
+import { applyTimelineSwaps, type ProfileSwaps } from '../../../utils/profileSwaps';
 
 interface Props {
   /** Os 12 valores do resultado (% do polo esquerdo, na ordem dos eixos): é o que o relatório e o acesso identificam. */
@@ -31,12 +32,15 @@ interface Props {
   /** Quem o usuário achou na busca, para o cargo trocado por alguém fora das sugestões. */
   governmentPicks?: GovernmentPicks;
   onGovernmentSwap?: (seatKey: SeatKey, personalityId: string | null, found?: PersonalityMatch, others?: Record<string, string>) => void;
+  /** As trocas da linha do tempo e como trocar (ou voltar à sugestão, com null). */
+  profileSwaps?: ProfileSwaps;
+  onProfileSwap?: (key: string, id: string | null) => void;
 }
 
 type State = { status: 'loading' } | { status: 'error' } | { status: 'ready'; report: PremiumReport };
 
 /** Conteúdo do Relatório Completo: carrega do endpoint protegido e mostra as seções pagas. */
-export default function PremiumReportSection({ vector, answers, token, religion, axes, results, devOpen = false, onReport, onDenied, shareButton, governmentSwaps, governmentPicks, onGovernmentSwap }: Props) {
+export default function PremiumReportSection({ vector, answers, token, religion, axes, results, devOpen = false, onReport, onDenied, shareButton, governmentSwaps, governmentPicks, onGovernmentSwap, profileSwaps, onProfileSwap }: Props) {
   const [state, setState] = useState<State>({ status: 'loading' });
   const [attempt, setAttempt] = useState(0);
 
@@ -90,11 +94,12 @@ export default function PremiumReportSection({ vector, answers, token, religion,
     <>
       {devOpen && <p className="e-prem-dev">{P.devBadge}</p>}
       {premiumPanels(
-        governmentSwaps ? applyGovernmentSwaps(report, governmentSwaps, governmentPicks) : report,
+        applyTimelineSwaps(governmentSwaps ? applyGovernmentSwaps(report, governmentSwaps, governmentPicks) : report, profileSwaps ?? {}),
         axes,
         results,
         shareButton,
-        onGovernmentSwap && governmentSwaps ? { swaps: governmentSwaps, onSwap: onGovernmentSwap } : undefined
+        onGovernmentSwap && governmentSwaps ? { swaps: governmentSwaps, onSwap: onGovernmentSwap } : undefined,
+        onProfileSwap && profileSwaps ? { original: report.timeline, swaps: profileSwaps, onSwap: onProfileSwap } : undefined
       ).map(({ id, node }) => (
         <Fragment key={id}>{node}</Fragment>
       ))}

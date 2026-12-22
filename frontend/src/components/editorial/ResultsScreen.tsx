@@ -1,3 +1,8 @@
+import { applyDimensionSwaps, applyTimelineSwaps, loadProfileSwaps, saveProfileSwaps, type ProfileSwaps } from '../../utils/profileSwaps';
+import { dimensionSheet, type DimensionTarget } from '../results/dimensionSheet';
+import { ProfileSwapSheet } from '../results/ProfileSwapSheet';
+import { P } from '../results/premium/premiumText';
+import type { ProfileDimension } from '../../types/quiz';
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import { LANG, t } from '../../i18n';
@@ -159,23 +164,23 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     track(SHARE_EVENTS[kind]);
     try {
       const sharedReligion = religion ?? null;
-      if (kind === 'countries') await (await import('../../utils/countriesShareCard')).exportCountriesShare(result, sharedReligion);
-      else if (kind === 'personalities') await (await import('../../utils/personalitiesShareCard')).exportPersonalitiesShare(result, sharedReligion);
-      else if (kind === 'parties') await (await import('../../utils/partiesShareCard')).exportPartiesShare(result, sharedReligion);
-      else if (kind === 'elections') await (await import('../../utils/electionsShareCard')).exportElectionsShare(result, shownElection, sharedReligion);
-      else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(result, axes, sharedReligion);
-      else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(result, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
-      else if (kind === 'full') await (await import('../../utils/fullShareCard')).exportFullShare(result, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
-      else if (kind === 'conflicts') await (await import('../../utils/conflictsShareCard')).exportConflictsShare(result, sharedReligion);
-      else if (kind === 'idealCountry') await (await import('../../utils/idealCountryShareCard')).exportIdealCountryShare(result, sharedReligion);
-      else if (kind === 'spectra') await (await import('../../utils/spectraShareCard')).exportSpectraShare(result, sharedReligion);
-      else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(result, mapRegion.current, sharedReligion);
+      if (kind === 'countries') await (await import('../../utils/countriesShareCard')).exportCountriesShare(swappedResult, sharedReligion);
+      else if (kind === 'personalities') await (await import('../../utils/personalitiesShareCard')).exportPersonalitiesShare(swappedResult, sharedReligion);
+      else if (kind === 'parties') await (await import('../../utils/partiesShareCard')).exportPartiesShare(swappedResult, sharedReligion);
+      else if (kind === 'elections') await (await import('../../utils/electionsShareCard')).exportElectionsShare(swappedResult, shownElection, sharedReligion);
+      else if (kind === 'compass') await (await import('../../utils/compassShareCard')).exportCompassShare(swappedResult, axes, sharedReligion);
+      else if (kind === 'archetype') await (await import('../../utils/archetypeShareCard')).exportArchetypeShare(swappedResult, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
+      else if (kind === 'full') await (await import('../../utils/fullShareCard')).exportFullShare(swappedResult, quiz, axes, quiz?.variant ?? 'short', sharedReligion);
+      else if (kind === 'conflicts') await (await import('../../utils/conflictsShareCard')).exportConflictsShare(swappedResult, sharedReligion);
+      else if (kind === 'idealCountry') await (await import('../../utils/idealCountryShareCard')).exportIdealCountryShare(swappedResult, sharedReligion);
+      else if (kind === 'spectra') await (await import('../../utils/spectraShareCard')).exportSpectraShare(swappedResult, sharedReligion);
+      else if (kind === 'map') await (await import('../../utils/mapShareCard')).exportMapShare(swappedResult, mapRegion.current, sharedReligion);
       else if (shownReport) {
         // As seções do relatório pago usam o relatório que já está carregado na página, com as trocas do governo ideal que o usuário fez.
-        if (kind === 'government') await (await import('../../utils/governmentShareCard')).exportGovernmentShare(result, shownReport, sharedReligion);
-        else if (kind === 'areas') await (await import('../../utils/areasShareCard')).exportAreasShare(result, shownReport, sharedReligion);
-        else if (kind === 'timeline') await (await import('../../utils/timelineShareCard')).exportTimelineShare(result, shownReport, sharedReligion);
-        else await (await import('../../utils/livingShareCard')).exportLivingShare(result, shownReport, sharedReligion);
+        if (kind === 'government') await (await import('../../utils/governmentShareCard')).exportGovernmentShare(swappedResult, shownReport, sharedReligion);
+        else if (kind === 'areas') await (await import('../../utils/areasShareCard')).exportAreasShare(swappedResult, shownReport, sharedReligion);
+        else if (kind === 'timeline') await (await import('../../utils/timelineShareCard')).exportTimelineShare(swappedResult, shownReport, sharedReligion);
+        else await (await import('../../utils/livingShareCard')).exportLivingShare(swappedResult, shownReport, sharedReligion);
       }
     } catch {
       setShareError({ kind, message: t.errImage });
@@ -201,6 +206,22 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     track('result_view', { entry: quiz ? 'quiz' : 'link', category: top.category });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [vectorKey]);
+  // Trocas "por dimensão" e da linha do tempo, guardadas por resultado como as do governo.
+  const [profileSwaps, setProfileSwaps] = useState<ProfileSwaps>(() => loadProfileSwaps(vectorKey));
+  useEffect(() => setProfileSwaps(loadProfileSwaps(vectorKey)), [vectorKey]);
+  const swapProfile = useCallback(
+    (key: string, id: string | null) => {
+      setProfileSwaps((current) => {
+        const next = { ...current };
+        if (id) next[key] = id;
+        else delete next[key];
+        saveProfileSwaps(vectorKey, next);
+        return next;
+      });
+      track(id ? 'profile_swap' : 'profile_swap_reset', { slot: key });
+    },
+    [vectorKey]
+  );
   // O relatório pago, quando carregado: de lá vêm a aba "Área de atuação" e o ranking da planilha.
   const [premiumReport, setPremiumReport] = useState<PremiumReport | null>(null);
   // Quem o usuário pôs no lugar da sugestão em cada cargo do governo ideal: vale para a página, o PDF e o cartão, e fica guardado.
@@ -262,9 +283,25 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   const premiumToken = access.state.status === 'unlocked' ? access.state.token : null;
   const hasPremium = (PREMIUM_DEV_OPEN && !previewAsFree) || premiumToken !== null;
   const shownReport = useMemo(
-    () => (hasPremium && premiumReport ? applyGovernmentSwaps(premiumReport, governmentSwaps, governmentPicks) : null),
-    [hasPremium, premiumReport, governmentSwaps, governmentPicks]
+    () => (hasPremium && premiumReport ? applyTimelineSwaps(applyGovernmentSwaps(premiumReport, governmentSwaps, governmentPicks), profileSwaps) : null),
+    [hasPremium, premiumReport, governmentSwaps, governmentPicks, profileSwaps]
   );
+  // O resultado com as trocas "por dimensão" de quem tem o relatório (página, PDF e cartões).
+  const options = hasPremium ? premiumReport?.options : undefined;
+  const swappedResult = useMemo(() => (options ? applyDimensionSwaps(result, options, profileSwaps) : result), [result, options, profileSwaps]);
+  const [swapping, setSwapping] = useState<DimensionTarget | null>(null);
+  const dimensionSwap = (kind: DimensionTarget['kind'], group = 'current') =>
+    options &&
+    ((dimension: ProfileDimension) => {
+      const target: DimensionTarget = { kind, group, dimension };
+      const shown = dimensionSheet(target, swappedResult, result, options);
+      return shown ? {
+        label: P.profileSwap.aria(shown.current.name),
+        swapped: Boolean(profileSwaps[shown.key]),
+        onOpen: () => setSwapping(target)
+      } : undefined;
+    });
+  const sheet = swapping && options ? dimensionSheet(swapping, swappedResult, result, options) : null;
 
   // O PDF é do Relatório completo: sem acesso (e com a compra ligada), o botão abre o modal de compra em vez de imprimir.
   // Botão "Baixar em PDF" do e-mail (?pdf=1): com o relatório liberado e carregado, abre a impressão uma vez.
@@ -395,7 +432,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             footer={shareButton('personalities')}
             top={result.topPersonalityMatch}
             contrast={result.contrastPersonalityMatch}
-            dimensions={result.dimensionMatches}
+            dimensions={swappedResult.dimensionMatches}
+            dimensionSwap={dimensionSwap('personality')}
             distant={result.bottomPersonalityMatches}
             axes={axes}
             results={axisResults}
@@ -413,8 +451,9 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           <CountriesSection
             current={result.topCountryMatch}
             historical={result.topHistoricalCountryMatch}
-            dimensions={result.countryDimensionMatches}
-            groups={result.countryGroups}
+            dimensions={swappedResult.countryDimensionMatches}
+            groups={swappedResult.countryGroups}
+            dimensionSwap={options && ((group) => dimensionSwap('country', group)!)}
             distant={result.bottomCountryMatches}
             axes={axes}
             results={axisResults}
@@ -441,7 +480,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               current={result.topPartyMatch}
               historical={result.topHistoricalPartyMatch}
               top={result.topPartyMatches ?? []}
-              dimensions={result.partyDimensionMatches ?? []}
+              dimensions={swappedResult.partyDimensionMatches ?? []}
+              dimensionSwap={dimensionSwap('party')}
               distant={result.bottomPartyMatches ?? []}
               axes={axes}
               results={axisResults}
@@ -486,6 +526,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
                 governmentSwaps={governmentSwaps}
                 governmentPicks={governmentPicks}
                 onGovernmentSwap={swapGovernmentSeat}
+                profileSwaps={profileSwaps}
+                onProfileSwap={swapProfile}
               />
             </Suspense>
           ) : (
@@ -502,6 +544,21 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             </div>
           )}
 
+
+          {sheet && (
+            <ProfileSwapSheet
+              label={sheet.label}
+              current={sheet.current}
+              options={sheet.options}
+              swapped={Boolean(profileSwaps[sheet.key])}
+              originalId={sheet.originalId}
+              onPick={(id) => {
+                swapProfile(sheet.key, id === sheet.originalId ? null : id);
+                setSwapping(null);
+              }}
+              onClose={() => setSwapping(null)}
+            />
+          )}
 
           {celebrating && <UnlockCelebration name={top.name} category={top.category} token={premiumToken ?? (devCelebrate ? 'token-de-teste' : null)} onClose={() => setCelebrationClosed(true)} />}
 
@@ -536,7 +593,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         createPortal(
           <div className="rp-root" aria-hidden="true">
             <PdfReport
-              result={result}
+              result={swappedResult}
               axes={axes}
               axisResults={axisResults}
               answeredCount={quiz ? quiz.questions.length : null}

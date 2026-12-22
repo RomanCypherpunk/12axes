@@ -137,33 +137,58 @@ public class DimensionMatcherService {
             String lang,
             String religion,
             Set<String> excludedIds) {
+        List<Scored> scored = rank(dimension, categories, axisResults, lang, religion, excludedIds);
+        if (scored.isEmpty()) {
+            return null;
+        }
+        // O percentil compara a nota com as dos demais da mesma area de atuacao.
+        List<Double> allScores = scored.stream().map(Scored::score).toList();
+        Scored best = scored.getFirst();
+        return toMatch(best, profileMatchScorer.percentile(best.score(), allScores));
+    }
+
+    /** Os {@code limit} mais compativeis de cada dimensao, para o relatorio completo oferecer a troca. */
+    public Map<String, List<PersonalityMatch>> options(List<AxisResult> axisResults, String lang, String religion, int limit) {
+        Map<String, List<PersonalityMatch>> options = new java.util.LinkedHashMap<>();
+        Map<String, Set<String>> dimensions = new java.util.LinkedHashMap<>();
+        dimensions.put(POLITICAL, POLITICAL_CATEGORIES);
+        dimensions.put(SOCIAL, SOCIAL_CATEGORIES);
+        dimensions.put(ECONOMIC, ECONOMIC_CATEGORIES);
+        dimensions.forEach((dimension, categories) -> {
+            List<Scored> scored = rank(dimension, categories, axisResults, lang, religion, Set.of());
+            List<Double> allScores = scored.stream().map(Scored::score).toList();
+            options.put(dimension, scored.stream().limit(limit)
+                    .map(item -> toMatch(item, profileMatchScorer.percentile(item.score(), allScores)))
+                    .toList());
+        });
+        return options;
+    }
+
+    private List<Scored> rank(
+            String dimension,
+            Set<String> categories,
+            List<AxisResult> axisResults,
+            String lang,
+            String religion,
+            Set<String> excludedIds) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         List<Personality> personalities = dataService.getPersonalities(QuizDataService.normalizeLang(lang)).stream()
                 .filter(personality -> !excludedIds.contains(personality.id()))
                 .filter(personality -> categories.contains(personality.category()))
                 .filter(personality -> ReligionFilter.allows(personality.religions(), personality.regions(), religion))
                 .toList();
-        if (personalities.isEmpty()) {
-            return null;
-        }
-
         Comparator<Scored> order = MatchOrder.by(
                 Scored::score,
                 scored -> ReligionFilter.sharesReligion(scored.personality().religions(), religion),
                 scored -> scored.personality().category(),
                 scored -> scored.personality().name());
 
-        List<Scored> scored = personalities.stream()
+        return personalities.stream()
                 .map(personality -> new Scored(
                         personality,
                         profileMatchScorer.compatibility(userVector, targetVectorFor(personality))))
                 .sorted(order)
                 .toList();
-
-        // O percentil compara a nota com as dos demais da mesma area de atuacao.
-        List<Double> allScores = scored.stream().map(Scored::score).toList();
-        Scored best = scored.getFirst();
-        return toMatch(best, profileMatchScorer.percentile(best.score(), allScores));
     }
 
     private PersonalityMatch toMatch(Scored scored, double percentile) {

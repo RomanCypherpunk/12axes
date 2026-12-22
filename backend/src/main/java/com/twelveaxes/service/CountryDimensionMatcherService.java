@@ -91,21 +91,50 @@ public class CountryDimensionMatcherService {
             String religion,
             Set<String> excludedIds,
             Predicate<Country> pool) {
+        List<Scored> scored = rank(axisIds, axisWeights, axisResults, lang, religion, excludedIds, pool);
+        if (scored.isEmpty()) {
+            return null;
+        }
+        List<Double> allScores = scored.stream().map(Scored::score).toList();
+        Scored best = scored.getFirst();
+        return toMatch(best, profileMatchScorer.percentile(best.score(), allScores));
+    }
+
+    /** Os {@code limit} mais compativeis de cada dimensao, para o relatorio completo oferecer a troca. */
+    public Map<String, List<CountryMatch>> options(List<AxisResult> axisResults, String lang, String religion, int limit, Predicate<Country> pool) {
+        Map<String, List<CountryMatch>> options = new java.util.LinkedHashMap<>();
+        options.put(DimensionMatcherService.POLITICAL, top(rank(DimensionMatcherService.POLITICAL_AXES, null, axisResults, lang, religion, Set.of(), pool), limit));
+        options.put(DimensionMatcherService.SOCIAL, top(rank(DimensionMatcherService.SOCIAL_AXES, null, axisResults, lang, religion, Set.of(), pool), limit));
+        options.put(DimensionMatcherService.ECONOMIC, top(rank(DimensionMatcherService.ECONOMIC_AXES, DimensionMatcherService.economicWeights(), axisResults, lang, religion, Set.of(), pool), limit));
+        return options;
+    }
+
+    private List<CountryMatch> top(List<Scored> scored, int limit) {
+        List<Double> allScores = scored.stream().map(Scored::score).toList();
+        return scored.stream().limit(limit)
+                .map(item -> toMatch(item, profileMatchScorer.percentile(item.score(), allScores)))
+                .toList();
+    }
+
+    private List<Scored> rank(
+            List<String> axisIds,
+            Map<String, Double> axisWeights,
+            List<AxisResult> axisResults,
+            String lang,
+            String religion,
+            Set<String> excludedIds,
+            Predicate<Country> pool) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         List<Country> countries = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
                 .filter(country -> !excludedIds.contains(country.id()))
                 .filter(pool)
                 .filter(country -> ReligionFilter.allows(country.religions(), country.regions(), religion))
                 .toList();
-        if (countries.isEmpty()) {
-            return null;
-        }
-
         Comparator<Scored> order = MatchOrder.by(
                 Scored::score,
                 scored -> ReligionFilter.sharesReligion(scored.country().religions(), religion),
                 scored -> scored.country().name());
-        List<Scored> scored = countries.stream()
+        return countries.stream()
                 .map(country -> new Scored(
                         country,
                         axisWeights != null
@@ -113,10 +142,6 @@ public class CountryDimensionMatcherService {
                                 : profileMatchScorer.compatibility(userVector, targetVectorFor(country), axisIds)))
                 .sorted(order)
                 .toList();
-
-        List<Double> allScores = scored.stream().map(Scored::score).toList();
-        Scored best = scored.getFirst();
-        return toMatch(best, profileMatchScorer.percentile(best.score(), allScores));
     }
 
     private CountryMatch toMatch(Scored scored, double percentile) {

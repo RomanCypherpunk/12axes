@@ -3,6 +3,8 @@ package com.twelveaxes.service;
 import com.twelveaxes.model.AnswerImpact;
 import com.twelveaxes.model.AxisAnalysis;
 import com.twelveaxes.model.AxisResult;
+import com.twelveaxes.model.Country;
+import com.twelveaxes.model.ProfileOptions;
 import com.twelveaxes.model.CountryMatch;
 import com.twelveaxes.model.Disagreement;
 import com.twelveaxes.model.GovernmentSeat;
@@ -13,6 +15,8 @@ import com.twelveaxes.model.ReportPreview;
 import com.twelveaxes.model.ResultRequest;
 import com.twelveaxes.model.TimelineEra;
 import java.util.Comparator;
+import java.util.LinkedHashMap;
+import java.util.stream.Collectors;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -21,12 +25,19 @@ import org.springframework.stereotype.Service;
 @Service
 public class PremiumReportService {
     private static final int TOP_COUNTRIES = 10;
+    private static final int TOP_PARTIES = 10;
+    /** Folga sobre as 3 opcoes da tela, que descarta quem ja aparece na secao. */
+    private static final int DIMENSION_OPTIONS = 8;
+    private final DimensionMatcherService dimensionMatcherService;
+    private final CountryDimensionMatcherService countryDimensionMatcherService;
+    private final PartyDimensionMatcherService partyDimensionMatcherService;
     /** Quanto do texto de um eixo sai no convite: poucas palavras, e nunca mais que a metade do texto. */
     private static final int PREVIEW_CHARS = 56;
     /** Os cargos do governo ideal que o convite mostra: o resto fica atras do token. */
     private static final Set<String> PREVIEW_SEATS = Set.of("lider", "vice");
 
     private final ScoringService scoringService;
+    private final QuizDataService dataService;
     private final IdeologyMatcherService ideologyMatcherService;
     private final PersonalityMatcherService personalityMatcherService;
     private final CountryMatcherService countryMatcherService;
@@ -39,6 +50,7 @@ public class PremiumReportService {
 
     public PremiumReportService(
             ScoringService scoringService,
+            QuizDataService dataService,
             IdeologyMatcherService ideologyMatcherService,
             PersonalityMatcherService personalityMatcherService,
             CountryMatcherService countryMatcherService,
@@ -47,9 +59,16 @@ public class PremiumReportService {
             IdealGovernmentService idealGovernmentService,
             AxisAnalysisService axisAnalysisService,
             TimelineService timelineService,
-            AreaCountryMatcherService areaCountryMatcherService
+            AreaCountryMatcherService areaCountryMatcherService,
+            DimensionMatcherService dimensionMatcherService,
+            CountryDimensionMatcherService countryDimensionMatcherService,
+            PartyDimensionMatcherService partyDimensionMatcherService
     ) {
+        this.dimensionMatcherService = dimensionMatcherService;
+        this.countryDimensionMatcherService = countryDimensionMatcherService;
+        this.partyDimensionMatcherService = partyDimensionMatcherService;
         this.scoringService = scoringService;
+        this.dataService = dataService;
         this.ideologyMatcherService = ideologyMatcherService;
         this.personalityMatcherService = personalityMatcherService;
         this.countryMatcherService = countryMatcherService;
@@ -82,7 +101,9 @@ public class PremiumReportService {
                 idealGovernmentService.build(axes, lang, religion),
                 timelineService.build(axes, lang, religion, true),
                 ranking(axes, countries, lang, religion),
-                areaCountryMatcherService.findAll(axes, lang, religion)
+                areaCountryMatcherService.findAll(axes, lang, religion),
+                partyMatcherService.findAll(axes, lang, religion).stream().limit(TOP_PARTIES).toList(),
+                options(axes, lang, religion)
         );
     }
 
@@ -109,9 +130,27 @@ public class PremiumReportService {
         // Da primeira era so a lista (os 2 perfis): a compatibilidade e o cartao da epoca mais compativel ficam no relatorio.
         List<TimelineEra> timeline = timelineService.build(axes, lang, religion, true).stream()
                 .limit(1)
-                .map(era -> new TimelineEra(era.key(), era.fromYear(), era.toYear(), 0.0, List.of(), era.highlights()))
+                .map(era -> new TimelineEra(era.key(), era.fromYear(), era.toYear(), 0.0, List.of(), era.highlights(), List.of()))
                 .toList();
         return new ReportPreview(teaser, profiles, government, timeline);
+    }
+
+    private ProfileOptions options(List<AxisResult> axes, String lang, String religion) {
+        Set<String> regionIds = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
+                .filter(country -> country.region() && !country.historical())
+                .map(Country::id)
+                .collect(Collectors.toSet());
+        Map<String, Map<String, List<CountryMatch>>> countries = new LinkedHashMap<>();
+        countries.put("current", countryDimensionMatcherService.options(axes, lang, religion, DIMENSION_OPTIONS,
+                country -> !country.historical() && !regionIds.contains(country.id())));
+        countries.put("historical", countryDimensionMatcherService.options(axes, lang, religion, DIMENSION_OPTIONS,
+                Country::historical));
+        countries.put("region", countryDimensionMatcherService.options(axes, lang, religion, DIMENSION_OPTIONS,
+                country -> regionIds.contains(country.id())));
+        return new ProfileOptions(
+                dimensionMatcherService.options(axes, lang, religion, DIMENSION_OPTIONS),
+                countries,
+                partyDimensionMatcherService.options(axes, lang, religion, DIMENSION_OPTIONS));
     }
 
     // So o comeco, cortado numa palavra inteira; sem texto escrito (ou curto demais para ter um comeco) nao sai nada.

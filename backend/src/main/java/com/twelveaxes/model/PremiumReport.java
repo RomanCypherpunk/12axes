@@ -14,6 +14,8 @@ import java.util.List;
  * @param ranking ranking completo de compatibilidade com cada perfil do catalogo
  * @param countriesByArea o pais atual mais compativel em cada area (sistema politico, politica externa, organizacao territorial,
  *     sistema economico, sociedade e cultura, tecnologia e natureza)
+ * @param topParties os 10 partidos e organizacoes mais compativeis (atuais e historicos)
+ * @param options alternativas para trocar os perfis mostrados por dimensao
  */
 public record PremiumReport(
         List<AxisAnalysis> axisAnalysis,
@@ -23,6 +25,8 @@ public record PremiumReport(
         List<GovernmentSeat> idealGovernment,
         List<TimelineEra> timeline,
         PremiumRanking ranking,
-        List<AreaCountryMatch> countriesByArea
+        List<AreaCountryMatch> countriesByArea,
+        List<PartyMatch> topParties,
+        ProfileOptions options
 ) {
 }

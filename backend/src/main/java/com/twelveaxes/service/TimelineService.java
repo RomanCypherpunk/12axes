@@ -27,6 +27,9 @@ public class TimelineService {
 
     /** Perfis exibidos na lista da linha do tempo (highlights) e tetos por tipo. */
     static final int HIGHLIGHTS_PER_ERA = 2;
+
+    /** Quantas opcoes de troca cada era oferece. */
+    static final int ALTERNATIVES_PER_ERA = 3;
     static final Limits LIST_LIMITS = new Limits(2, 1, 1);
 
     /** Quantos perfis entram na media que define a compatibilidade da era. */
@@ -91,7 +94,12 @@ public class TimelineService {
                             era.toYear(),
                             compatibility,
                             pick(ranked, PER_ERA, CARD_LIMITS),
-                            List.copyOf(highlights));
+                            List.copyOf(highlights),
+                            // So os mais compativeis: e essa a trava de coerencia da troca.
+                            ranked.stream()
+                                    .filter(entry -> highlights.stream().noneMatch(taken -> taken.name().equals(entry.name())))
+                                    .limit(ALTERNATIVES_PER_ERA)
+                                    .toList());
                 })
                 .toList();
     }
