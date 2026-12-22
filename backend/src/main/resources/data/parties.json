@@ -5524,5 +5524,175 @@
     "regions": [
       "latam"
     ]
+  },
+  {
+    "id": "forcas-libanesas",
+    "name": "Forças Libanesas (LF)",
+    "category": "Partido",
+    "description": "Partido cristão maronita libanês, ex-milícia da guerra civil, liderado por Samir Geagea. Direita soberanista: coloca o Estado libanês acima das armas do Hezbollah e defende a economia de mercado e o alinhamento com o Ocidente e o Golfo.",
+    "logoPath": "/parties/logos/forcas-libanesas.png",
+    "logoSourceName": "Wikipédia (en)",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Lebanese_Forces_logo.png",
+    "logoNote": "Símbolo oficial das Forças Libanesas via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "libano",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "movimento-amal",
+    "name": "Movimento Amal",
+    "category": "Movimento",
+    "description": "Movimento xiita libanês fundado em 1974 por Musa al-Sadr e liderado por Nabih Berri, presidente do Parlamento desde 1992. Parceiro do Hezbollah na dupla xiita, defende a comunidade xiita no sistema confessional, com clientelismo e nacionalismo libanês.",
+    "logoPath": "/parties/logos/movimento-amal.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Amal_logo.svg",
+    "logoNote": "Símbolo oficial do Movimento Amal via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "libano",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "shia"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "psp-libano",
+    "name": "Partido Socialista Progressista (PSP)",
+    "category": "Partido",
+    "description": "Partido libanês fundado em 1949 por Kamal Jumblatt, com base na comunidade drusa do Monte Líbano e hoje liderado por Taymour Jumblatt. Nasceu socialista e arabista; defende a comunidade drusa, a coexistência confessional e uma economia mista, pró-Palestina.",
+    "logoPath": "/parties/logos/psp-libano.png",
+    "logoSourceName": "Wikipédia (en)",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:PSP_Lebanon_logo.png",
+    "logoNote": "Símbolo oficial do PSP via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "libano",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "other"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "movimento-patriotico-livre",
+    "name": "Movimento Patriótico Livre (MPL)",
+    "category": "Movimento",
+    "description": "Movimento nacionalista cristão libanês fundado por Michel Aoun e liderado por Gebran Bassil. Defende a soberania, os direitos dos cristãos no sistema confessional e o combate à corrupção; aliado do Hezbollah desde 2006, teve Aoun na presidência em 2016–2022.",
+    "logoPath": "/parties/logos/movimento-patriotico-livre.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Free_Patriotic_Movement_logo.png",
+    "logoNote": "Símbolo oficial do Movimento Patriótico Livre via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "libano",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "movimento-marada",
+    "name": "Movimento Marada",
+    "category": "Movimento",
+    "description": "Movimento cristão maronita de Zgharta, no norte do Líbano, liderado por Sleiman Frangieh Jr., herdeiro de uma dinastia política local. Aliado do Hezbollah e do regime de Bashar al-Assad, defende laços estreitos com a Síria e a presença cristã no Estado.",
+    "logoPath": "/parties/logos/movimento-marada.png",
+    "logoSourceName": "Wikipédia (en)",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Marada_Movement_logo.png",
+    "logoNote": "Símbolo oficial do Movimento Marada via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "libano",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "movimento-futuro",
+    "name": "Movimento Futuro",
+    "category": "Movimento",
+    "description": "Movimento sunita libanês criado por Rafic Hariri e liderado por Saad Hariri, pilar da Aliança 14 de Março. Defende a economia de mercado e a reconstrução, o Estado libanês e o alinhamento com a Arábia Saudita e o Ocidente, contra o Hezbollah. Suspenso desde 2022.",
+    "logoPath": "/parties/logos/movimento-futuro.png",
+    "logoSourceName": "Wikipédia (en)",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Future_Movement_(logo).gif",
+    "logoNote": "Símbolo oficial do Movimento Futuro via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "libano",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "sunni"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "sonho-georgiano",
+    "name": "Sonho Georgiano",
+    "category": "Partido",
+    "description": "Partido governante da Geórgia desde 2012, fundado pelo bilionário Bidzina Ivanishvili. Conservador em valores e próximo da Igreja Ortodoxa, aprovou a lei dos agentes estrangeiros e travou a adesão à UE, em meio a denúncias de recuo democrático.",
+    "logoPath": "/parties/logos/sonho-georgiano.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Georgian_Dream.svg",
+    "logoNote": "Símbolo oficial do Sonho Georgiano via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "georgia",
+    "historical": false,
+    "period": "",
+    "religions": [
+      "orthodox"
+    ],
+    "regions": [
+      "europe",
+      "asia"
+    ]
+  },
+  {
+    "id": "novo-azerbaijao",
+    "name": "Partido Novo Azerbaijão (YAP)",
+    "category": "Partido",
+    "description": "Partido governante do Azerbaijão desde 1993, fundado por Heydar Aliyev e liderado por seu filho Ilham Aliyev. Sustenta um regime autoritário de partido dominante, com nacionalismo azeri laico, Estado petrolífero e a retomada de Nagorno-Karabakh.",
+    "logoPath": "/parties/logos/novo-azerbaijao.png",
+    "logoSourceName": "Wikipédia (en)",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_New_Azerbaijan_Party.svg",
+    "logoNote": "Símbolo oficial do Partido Novo Azerbaijão via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "azerbaijao",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
+  },
+  {
+    "id": "arf-dashnak",
+    "name": "Federação Revolucionária Armênia (ARF)",
+    "category": "Partido",
+    "description": "Partido armênio fundado em 1890, também chamado Dashnaktsutyun, que une nacionalismo e socialismo. Forte na diáspora e com deputados no Parlamento libanês, defende o reconhecimento do genocídio, a causa nacional armênia e a defesa; é filiado à Internacional Socialista.",
+    "logoPath": "/parties/logos/arf-dashnak.png",
+    "logoSourceName": "Wikipédia (en)",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Armenian_Revolutionary_Federation.svg",
+    "logoNote": "Símbolo oficial da ARF via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "armenia",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe",
+      "asia"
+    ]
   }
 ]

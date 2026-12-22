@@ -1828,5 +1828,59 @@
     "name": "Parti social-chrétien (PSC)",
     "description": "Parti chrétien conservateur chilien formé en 2022 par d’anciens du Parti conservateur chrétien, à base évangélique et catholique. Allié des Républicains de Kast, il défendait la vie, la famille, la liberté religieuse, l’économie de marché et la fermeté face au crime.",
     "category": "Parti"
+  },
+  {
+    "id": "forcas-libanesas",
+    "name": "Forces libanaises (FL)",
+    "description": "Parti chrétien maronite libanais, milice de la guerre civile devenue parti, dirigé par Samir Geagea. Droite souverainiste : il place l’État libanais au-dessus des armes du Hezbollah et défend l’économie de marché et l’alignement sur l’Occident et le Golfe.",
+    "category": "Parti"
+  },
+  {
+    "id": "movimento-amal",
+    "name": "Mouvement Amal",
+    "description": "Mouvement chiite libanais fondé en 1974 par Moussa Sadr et dirigé par Nabih Berri, président du Parlement depuis 1992. Partenaire du Hezbollah dans le duo chiite, il défend la communauté chiite dans le système confessionnel, avec clientélisme et nationalisme libanais.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "psp-libano",
+    "name": "Parti socialiste progressiste (PSP)",
+    "description": "Parti libanais fondé en 1949 par Kamal Joumblatt, ancré chez les Druzes du Mont-Liban et dirigé par Taymour Joumblatt. Socialiste et arabiste à l’origine, il défend les Druzes, la coexistence confessionnelle et une économie mixte, et soutient la cause palestinienne.",
+    "category": "Parti"
+  },
+  {
+    "id": "movimento-patriotico-livre",
+    "name": "Courant patriotique libre (CPL)",
+    "description": "Mouvement nationaliste chrétien libanais fondé par Michel Aoun, dirigé par Gebran Bassil. Il défend la souveraineté, les droits chrétiens dans le système confessionnel et la lutte anticorruption ; allié du Hezbollah depuis 2006, il a tenu la présidence sous Aoun (2016–2022).",
+    "category": "Mouvement"
+  },
+  {
+    "id": "movimento-marada",
+    "name": "Mouvement Marada",
+    "description": "Mouvement chrétien maronite de Zgharta, dans le nord du Liban, dirigé par Sleiman Frangié fils, héritier d’une dynastie politique locale. Allié du Hezbollah et du régime de Bachar el-Assad, il défend des liens étroits avec la Syrie et une présence chrétienne dans l’État.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "movimento-futuro",
+    "name": "Courant du futur",
+    "description": "Mouvement sunnite libanais créé par Rafic Hariri et dirigé par Saad Hariri, pilier de l’Alliance du 14 Mars. Il défend l’économie de marché, la reconstruction, l’État libanais et l’alignement sur l’Arabie saoudite et l’Occident, contre le Hezbollah. Suspendu depuis 2022.",
+    "category": "Mouvement"
+  },
+  {
+    "id": "sonho-georgiano",
+    "name": "Rêve géorgien",
+    "description": "Parti au pouvoir en Géorgie depuis 2012, fondé par le milliardaire Bidzina Ivanichvili. Socialement conservateur et proche de l’Église orthodoxe, il a fait adopter la loi sur les agents étrangers et gelé l’adhésion à l’UE, sur fond d’accusations de recul démocratique.",
+    "category": "Parti"
+  },
+  {
+    "id": "novo-azerbaijao",
+    "name": "Parti du nouvel Azerbaïdjan (YAP)",
+    "description": "Parti au pouvoir en Azerbaïdjan depuis 1993, fondé par Heydar Aliyev et dirigé par son fils Ilham Aliyev. Il soutient un régime autoritaire à parti dominant, fondé sur un nationalisme azéri laïque, un État pétrolier et la reconquête du Haut-Karabakh.",
+    "category": "Parti"
+  },
+  {
+    "id": "arf-dashnak",
+    "name": "Fédération révolutionnaire arménienne (FRA)",
+    "description": "Parti arménien fondé en 1890, dit Dachnaktsoutioun, mêlant nationalisme et socialisme. Influent dans la diaspora et présent au Parlement libanais, il défend la reconnaissance du génocide, la cause nationale et la défense ; membre de l’Internationale socialiste.",
+    "category": "Parti"
   }
 ]
