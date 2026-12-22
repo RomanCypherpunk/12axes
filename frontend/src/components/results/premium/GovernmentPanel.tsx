@@ -223,6 +223,9 @@ export function GovernmentPanel({
         })}
       </ul>
 
+      {/* O botão de baixar fica logo abaixo da mesa (no celular, da grade). */}
+      {footer}
+
       {roles && user && (
         <div className="e-gov-roles">
           <h3>{P.governmentRolesTitle}</h3>
@@ -239,17 +242,20 @@ export function GovernmentPanel({
                     <p className="e-gov-rhead">
                       <strong>{P.seats[key]}</strong> · {seat.holder.name}
                     </p>
-                    <p>{role.intro}</p>
-                    {role.lines.map((line) => (
-                      <p key={line.axisId} className="e-gov-rline">
-                        {P.roleAxis[line.axisId]}{LANG === 'zh' ? '' : ' '}{line.text}
+                    <details className="e-axis-drawer">
+                      <summary>{P.axisDetails}</summary>
+                      <p>{role.intro}</p>
+                      {role.lines.map((line) => (
+                        <p key={line.axisId} className="e-gov-rline">
+                          {P.roleAxis[line.axisId]}{LANG === 'zh' ? '' : ' '}{line.text}
+                        </p>
+                      ))}
+                      <p className="e-gov-rwhy">
+                        {swaps[key]
+                          ? P.governmentWhySwapped(Math.round(seat.holder.compatibility))
+                          : P.governmentWhy(t.personalityCategories[seat.category as keyof typeof t.personalityCategories] ?? seat.category, Math.round(seat.holder.compatibility))}
                       </p>
-                    ))}
-                    <p className="e-gov-rwhy">
-                      {swaps[key]
-                        ? P.governmentWhySwapped(Math.round(seat.holder.compatibility))
-                        : P.governmentWhy(t.personalityCategories[seat.category as keyof typeof t.personalityCategories] ?? seat.category, Math.round(seat.holder.compatibility))}
-                    </p>
+                    </details>
                   </div>
                 </li>
               );
@@ -257,9 +263,6 @@ export function GovernmentPanel({
           </ol>
         </div>
       )}
-
-      {footer}
-
       {swapping && byKey.get(swapping) && onSwap && (
         <GovernmentSwapSheet
           seat={byKey.get(swapping) as GovernmentSeat}

@@ -164,22 +164,27 @@ export function AxisAnalysisPanel({ analysis, axes, results, disagreements, coun
 
           return (
             <AxisRowView key={item.axisId} item={item} axis={axis} result={results.get(item.axisId)} ctx={ctx}>
-              {item.text && (
-                <figure className="e-phrase">
-                  <blockquote>{item.text}</blockquote>
-                </figure>
-              )}
+              {(item.text || item.pros || item.cons) && (
+                <details className="e-axis-drawer">
+                  <summary>{P.axisDetails}</summary>
+                  {item.text && (
+                    <figure className="e-phrase">
+                      <blockquote>{item.text}</blockquote>
+                    </figure>
+                  )}
 
-              {item.pros && (
-                <figure className="e-phrase">
-                  <blockquote>{item.pros}</blockquote>
-                </figure>
-              )}
+                  {item.pros && (
+                    <figure className="e-phrase">
+                      <blockquote>{item.pros}</blockquote>
+                    </figure>
+                  )}
 
-              {item.cons && (
-                <figure className="e-phrase">
-                  <blockquote>{item.cons}</blockquote>
-                </figure>
+                  {item.cons && (
+                    <figure className="e-phrase">
+                      <blockquote>{item.cons}</blockquote>
+                    </figure>
+                  )}
+                </details>
               )}
             </AxisRowView>
           );

@@ -10,6 +10,8 @@ interface PremiumText {
   retry: string;
   historical: string;
   axisTitle: string;
+  /** O botão da gaveta com o texto de cada eixo. */
+  axisDetails: string;
   positions: { you: string; ideology: string; personality: string; country: string };
   levelLabels: Record<AxisAnalysis['level'], string>;
   disagreeTitle: string;
@@ -65,6 +67,7 @@ const pt: PremiumText = {
   retry: 'Tentar de novo',
   historical: 'histórico',
   axisTitle: 'Análise completa, eixo a eixo',
+  axisDetails: 'Ver detalhes',
   positions: { you: 'Você', ideology: 'Ideologia', personality: 'Personalidade', country: 'País' },
   levelLabels: { equilibrado: 'Equilibrado', inclinado: 'Inclinado', forte: 'Forte', muito_forte: 'Muito forte' },
   disagreeTitle: 'Onde você mais discorda',
@@ -151,6 +154,7 @@ const en: PremiumText = {
   retry: 'Try again',
   historical: 'historical',
   axisTitle: 'Full analysis, axis by axis',
+  axisDetails: 'See details',
   positions: { you: 'You', ideology: 'Ideology', personality: 'Figure', country: 'Country' },
   levelLabels: { equilibrado: 'Balanced', inclinado: 'Leaning', forte: 'Strong', muito_forte: 'Very strong' },
   disagreeTitle: 'Where you disagree most',
@@ -237,6 +241,7 @@ const es: PremiumText = {
   retry: 'Intentar de nuevo',
   historical: 'histórico',
   axisTitle: 'Análisis completo, eje por eje',
+  axisDetails: 'Ver detalles',
   positions: { you: 'Tú', ideology: 'Ideología', personality: 'Personalidad', country: 'País' },
   levelLabels: { equilibrado: 'Equilibrado', inclinado: 'Inclinado', forte: 'Fuerte', muito_forte: 'Muy fuerte' },
   disagreeTitle: 'Donde más discrepas',
@@ -323,6 +328,7 @@ const de: PremiumText = {
   retry: 'Erneut versuchen',
   historical: 'historisch',
   axisTitle: 'Vollständige Analyse, Achse für Achse',
+  axisDetails: 'Details anzeigen',
   positions: { you: 'Du', ideology: 'Ideologie', personality: 'Persönlichkeit', country: 'Land' },
   levelLabels: { equilibrado: 'Ausgeglichen', inclinado: 'Tendenz', forte: 'Stark', muito_forte: 'Sehr stark' },
   disagreeTitle: 'Wo du am meisten abweichst',
@@ -410,6 +416,7 @@ const it: PremiumText = {
   retry: 'Riprova',
   historical: 'storico',
   axisTitle: 'Analisi completa, asse per asse',
+  axisDetails: 'Vedi dettagli',
   positions: { you: 'Tu', ideology: 'Ideologia', personality: 'Figura', country: 'Paese' },
   levelLabels: { equilibrado: 'Equilibrato', inclinado: 'Tendente', forte: 'Forte', muito_forte: 'Molto forte' },
   disagreeTitle: 'Dove sei più in disaccordo',
@@ -496,6 +503,7 @@ const ru: PremiumText = {
   retry: 'Попробовать снова',
   historical: 'историческая',
   axisTitle: 'Полный анализ, ось за осью',
+  axisDetails: 'Подробнее',
   positions: { you: 'Вы', ideology: 'Идеология', personality: 'Фигура', country: 'Страна' },
   levelLabels: { equilibrado: 'Сбалансированно', inclinado: 'Умеренно', forte: 'Сильно', muito_forte: 'Очень сильно' },
   disagreeTitle: 'Где вы расходитесь сильнее всего',
@@ -582,6 +590,7 @@ const fr: PremiumText = {
   retry: 'Réessayer',
   historical: 'historique',
   axisTitle: 'Analyse complète, axe par axe',
+  axisDetails: 'Voir les détails',
   positions: { you: 'Vous', ideology: 'Idéologie', personality: 'Figure', country: 'Pays' },
   levelLabels: { equilibrado: 'Équilibré', inclinado: 'Tendance', forte: 'Fort', muito_forte: 'Très fort' },
   disagreeTitle: 'Là où vous êtes le plus en désaccord',
@@ -668,6 +677,7 @@ const zh: PremiumText = {
   retry: '重试',
   historical: '历史',
   axisTitle: '逐轴完整分析',
+  axisDetails: '查看详情',
   positions: { you: '你', ideology: '意识形态', personality: '人物', country: '国家' },
   levelLabels: { equilibrado: '均衡', inclinado: '偏向', forte: '明显', muito_forte: '非常明显' },
   disagreeTitle: '你分歧最大之处',
@@ -747,6 +757,7 @@ const hi: PremiumText = {
   retry: 'फिर कोशिश करें',
   historical: 'ऐतिहासिक',
   axisTitle: 'अक्ष-दर-अक्ष पूरा विश्लेषण',
+  axisDetails: 'विवरण देखें',
   positions: { you: 'आप', ideology: 'विचारधारा', personality: 'व्यक्तित्व', country: 'देश' },
   levelLabels: { equilibrado: 'संतुलित', inclinado: 'झुकाव', forte: 'प्रबल', muito_forte: 'बहुत प्रबल' },
   disagreeTitle: 'जहाँ आपकी सबसे ज़्यादा असहमति है',

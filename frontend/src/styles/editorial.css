@@ -1512,6 +1512,13 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-prem-track.is-fade-right::before{right:0;border-radius:0 10px 10px 0}
 .e-prem-track.is-fade-left::before{left:0;border-radius:10px 0 0 10px}
 .e-prem-axis .e-axis-poles{margin-top:4px}
+.ed .e-axis-drawer,.e-axis-drawer{border:0}
+.e-axis-drawer summary{display:flex;align-items:center;justify-content:center;gap:8px;width:max-content;margin:14px auto 0;padding:6px 14px;border:1px solid var(--borda);border-radius:999px;font:500 14px var(--font-body);color:var(--texto-suave);cursor:pointer;list-style:none;user-select:none}
+.e-axis-drawer summary::-webkit-details-marker{display:none}
+.e-axis-drawer summary::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.e-axis-drawer[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.e-axis-drawer summary:hover{color:var(--tinta)}
+.e-axis-drawer summary:focus-visible{outline:3px solid var(--carmim);outline-offset:2px}
 .e-prem-axis .e-phrase{margin-top:16px}
 .e-prem-axis .e-phrase{grid-template-columns:1fr}
 .e-prem-axis .e-phrase blockquote{font-size:15.5px;line-height:1.6;letter-spacing:-.01em;color:var(--texto-suave)}
@@ -1890,6 +1897,8 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-gov-roles li p{margin:0 0 6px;font-size:15.5px;line-height:1.6;color:var(--texto-suave)}
 .e-gov-roles li .e-gov-rhead{color:var(--tinta);font-size:15px}
 .e-gov-roles li .e-gov-rwhy{font-size:13.5px;opacity:.85}
+.e-gov-roles .e-axis-drawer summary{margin:4px 0 0}
+.e-gov-roles .e-axis-drawer[open] summary{margin-bottom:10px}
 @media (max-width:560px){.e-gov-roles li{grid-template-columns:44px minmax(0,1fr);gap:12px}.e-gov-roles .e-gov-rface{width:44px;height:44px}}
 /* Governo ideal: trocar quem ocupa o cargo. O botão fica na borda do retrato, no mesmo ponto da mesa. */
 .e-gov-swap{position:absolute;left:calc(var(--x) * .1% + 2.6cqw);top:calc(var(--y) * .14706% + 2.6cqw);transform:translate(-50%,-50%);z-index:3;display:grid;place-items:center;width:clamp(26px,4.2cqw,34px);height:clamp(26px,4.2cqw,34px);padding:0;border:2px solid var(--superficie);border-radius:50%;background:var(--cat);color:#fff;cursor:pointer;box-shadow:0 2px 8px -2px rgba(16,16,16,.35);transition:transform .18s,box-shadow .18s}
