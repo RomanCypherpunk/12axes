@@ -191,9 +191,11 @@ interface SafeImgProps {
   alt: string;
   className: string;
   fallback: ReactNode;
+  /** Imagem principal da página: carrega já, sem esperar a rolagem. */
+  eager?: boolean;
 }
 
-export function SafeImg({ src, alt, className, fallback }: SafeImgProps) {
+export function SafeImg({ src, alt, className, fallback, eager = false }: SafeImgProps) {
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
   if (!src || failedSrc === src) {
     return (
@@ -213,7 +215,8 @@ export function SafeImg({ src, alt, className, fallback }: SafeImgProps) {
       className={className}
       src={src}
       alt={alt}
-      loading="lazy"
+      loading={eager ? 'eager' : 'lazy'}
+      fetchPriority={eager ? 'high' : undefined}
       onError={(event) => {
         if (localAssetUrl(src) !== src && event.currentTarget.getAttribute('src') === src) {
           retryLocalAsset(event);

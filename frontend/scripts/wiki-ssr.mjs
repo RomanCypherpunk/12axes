@@ -175,6 +175,9 @@ export function wikiProfilePage(server, catalogs, L, kind, item, ctx) {
   const result = server.buildProfileResult({ catalog: kind, id: item.id }, catalogs);
   const props = { kind: 'profile', lang: L.locale, subject, result, axes: catalogs.axes, religion: server.iconReligion(item.religions) };
   const description = truncate(item.description ?? '');
+  // A foto do cabeçalho (retrato, bandeira ou logo) é declarada como a imagem principal: sem isso o Google pode escolher outra
+  // imagem da página, como a arte do arquétipo.
+  const picture = subject.image?.src ? new URL(subject.image.src, site).href : null;
   const jsonLd = [
     {
       '@context': 'https://schema.org',
@@ -188,7 +191,8 @@ export function wikiProfilePage(server, catalogs, L, kind, item, ctx) {
     {
       '@context': 'https://schema.org',
       '@type': kind === 'personality' ? 'ProfilePage' : 'WebPage',
-      mainEntity: { '@type': SCHEMA[kind], name: item.name, description },
+      mainEntity: { '@type': SCHEMA[kind], name: item.name, description, ...(picture && { image: picture }) },
+      ...(picture && { primaryImageOfPage: { '@type': 'ImageObject', contentUrl: picture, url: picture } }),
       inLanguage: L.s.htmlLang,
       url: `${site}${prefix}${basePath}`
     }

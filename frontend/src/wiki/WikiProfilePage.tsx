@@ -212,7 +212,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
         <div className="e-wrap">
           {subject.image && (
             <figure className={`e-whero-photo is-${subject.kind}`}>
-              <SafeImg className="e-whero-img" src={subject.image.src} alt={subject.image.alt} fallback={personalityInitials(subject.name)} />
+              <SafeImg eager className="e-whero-img" src={subject.image.src} alt={subject.image.alt} fallback={personalityInitials(subject.name)} />
               {subject.image.credit && (
                 <figcaption>
                   {subject.image.creditUrl ? (

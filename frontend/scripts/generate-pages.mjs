@@ -680,7 +680,7 @@ async function main() {
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls}\n</urlset>\n`
   );
 
-  writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\n# As artes de arquétipo e de país ideal ilustram várias páginas: fora da busca de imagens, para a foto do perfil ser a escolhida.\nUser-agent: Googlebot-Image\nAllow: /\nDisallow: /archetypes/\nDisallow: /ideal-countries/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
   console.log(`Geradas ${allPaths.length} páginas (${LOCALES.join(', ')}) + sitemap.xml + robots.txt + ideologies.css + personalities.css + profile.css + countries.css + parties.css + books.css + ${treeFiles} arquivos de tree-data em dist/`);
 }
