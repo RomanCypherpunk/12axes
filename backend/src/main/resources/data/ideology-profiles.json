@@ -172,18 +172,18 @@
   {
     "ideologyId": "nacional-bolchevismo",
     "vector": {
-      "estrutura": 16.0,
+      "estrutura": 7.9,
       "representacao": 21.6,
       "poder": 76.3,
       "imigracao": 80.8,
-      "diplomacia": 84.3,
-      "intervencao": 26.2,
-      "economia": 81.1,
-      "controle": 84.4,
-      "comercio": 87.3,
+      "diplomacia": 91.3,
+      "intervencao": 16.8,
+      "economia": 90.5,
+      "controle": 88.4,
+      "comercio": 89.5,
       "religiao": 51.8,
       "moral": 24.9,
-      "tecnologia": 43.9
+      "tecnologia": 64.8
     }
   },
   {
@@ -5012,6 +5012,23 @@
       "religiao": 5.7,
       "moral": 8.7,
       "tecnologia": 63.5
+    }
+  },
+  {
+    "ideologyId": "nazimaoismo",
+    "vector": {
+      "estrutura": 23.0,
+      "representacao": 15.5,
+      "poder": 73.4,
+      "imigracao": 81.8,
+      "diplomacia": 83.8,
+      "intervencao": 44.2,
+      "economia": 89.2,
+      "controle": 86.4,
+      "comercio": 93.4,
+      "religiao": 52.5,
+      "moral": 24.8,
+      "tecnologia": 30.0
     }
   }
 ]

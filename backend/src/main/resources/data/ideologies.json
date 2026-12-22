@@ -4201,5 +4201,18 @@
       "catholic"
     ],
     "regions": ["latam"]
+  },
+  {
+    "id": "nazimaoismo",
+    "name": "Nazimaoísmo",
+    "category": "Terceira Posição",
+    "description": "Corrente italiana do fim dos anos 1960, ligada a Franco Freda, que une o tradicionalismo de Evola à tática maoísta contra o Estado burguês: propõe um Estado popular orgânico, sem propriedade privada, e combate os EUA e o sionismo.",
+    "phrase": "Quero um Estado popular orgânico, sem propriedade privada, erguido pela luta armada contra a burguesia, os EUA e o sionismo.",
+    "countryId": "italia",
+    "personalityId": "franco-freda",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   }
 ]

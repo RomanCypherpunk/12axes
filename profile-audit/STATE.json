@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-22T00:38:01Z",
+  "lastUpdated": "2026-12-22T20:26:24Z",
   "personality": {
     "totalProfiles": 925,
     "pending": [],
@@ -931,12 +931,12 @@
       "alexander-kerensky",
       "anibal-barca"
     ],
-    "lastUpdated": "2026-12-17T15:44:20Z",
+    "lastUpdated": "2026-12-22T20:17:19Z",
     "audited": 512,
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 327,
+    "totalProfiles": 328,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1229,7 +1229,8 @@
       "social-democracia-federalista",
       "nacionalismo-federalista",
       "socialismo-bukharinista",
-      "kogosianismo"
+      "kogosianismo",
+      "nazimaoismo"
     ]
   },
   "country": {
