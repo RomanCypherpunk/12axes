@@ -2344,5 +2344,47 @@
     "name": "Royaume de Goryeo",
     "description": "Goryeo unifia la péninsule coréenne et donna son nom à la Corée. Monarchie de Kaesong, avec examens mandarinaux et clans aristocratiques, elle fit du bouddhisme la foi d’État, connut le régime militaire des Choe et résista aux Khitans et Mongols.",
     "category": "Monarchie bouddhiste centralisée"
+  },
+  {
+    "id": "china-tang",
+    "name": "Chine des Tang",
+    "description": "Empire de Chang’an qui a réunifié la Chine : aristocratie et bureaucratie d’examens, système des champs égaux, bouddhisme florissant, commerce de la route de la soie, armées en expansion et rébellion d’An Lushan en 755, qui affaiblit la dynastie.",
+    "category": "Empire dynastique cosmopolite"
+  },
+  {
+    "id": "china-song",
+    "name": "Chine des Song",
+    "description": "Dynastie de villes et d’examens : gouvernement civil de lettrés néoconfucéens, papier-monnaie, commerce maritime, poudre à canon et imprimerie, armée faible face aux Liao, aux Jin et aux Mongols. Réformes de Wang Anshi et chute devant Kubilaï.",
+    "category": "Empire dynastique marchand de lettrés-fonctionnaires"
+  },
+  {
+    "id": "silla-unificada",
+    "name": "Silla unifié",
+    "description": "Silla a unifié l’essentiel de la péninsule en 668 avec l’appui des Tang : monarchie de Gyeongju avec un système de rangs héréditaires (golpum), bouddhisme comme foi d’État, temples comme Bulguksa, et déclin par les révoltes des seigneurs locaux.",
+    "category": "Monarchie bouddhique aristocratique"
+  },
+  {
+    "id": "goguryeo",
+    "name": "Goguryeo",
+    "description": "Royaume guerrier du nord de la péninsule et de la Mandchourie, avec Pyongyang pour capitale, une aristocratie militaire et des forteresses. Il a repoussé les invasions des Sui, soumis ses voisins et est tombé en 668 face à Silla et à la Chine des Tang.",
+    "category": "Royaume militariste du Nord"
+  },
+  {
+    "id": "imperio-inca",
+    "name": "Empire inca",
+    "description": "Tawantinsuyu : empire gouverné depuis Cuzco par le Sapa Inca, fils du Soleil, avec une économie redistributive sans marchés ni monnaie, un travail obligatoire (mit’a), des routes et des quipus, jusqu’à la conquête de Pizarro.",
+    "category": "Empire théocratique andin"
+  },
+  {
+    "id": "imperio-asteca",
+    "name": "Empire aztèque",
+    "description": "Triple Alliance de Tenochtitlan, Texcoco et Tlacopan : empire tributaire de cités vassales, société de nobles, de guerriers et de paysans, religion du sacrifice humain, marché de Tlatelolco, et chute devant Cortés en 1521.",
+    "category": "Empire théocratique mésoaméricain"
+  },
+  {
+    "id": "cartago",
+    "name": "Carthage",
+    "description": "Cité phénicienne d’Afrique du Nord : république oligarchique avec des suffètes et un sénat de marchands, empire commercial et naval méditerranéen, armée de mercenaires, guerres puniques contre Rome et destruction en 146 av. J.-C.",
+    "category": "République marchande maritime"
   }
 ]

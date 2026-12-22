@@ -131,9 +131,15 @@ class IdeologyCountryMappingTest {
                     assertThat(country.flagPath()).matches(".+\\.(gif|png|jpg|jpeg|webp)$");
                     assertThat(country.description()).isNotBlank();
                     if (country.historical()) {
-                        assertThat(country.flagSourceName()).isEqualTo("Wikimedia Commons");
-                        assertThat(country.flagSourceUrl()).startsWith("https://commons.wikimedia.org/wiki/");
                         assertThat(country.flagKind()).isNotBlank();
+                        if ("Wikimedia Commons".equals(country.flagSourceName())) {
+                            assertThat(country.flagSourceUrl()).startsWith("https://commons.wikimedia.org/wiki/");
+                        } else {
+                            // Bandeira fornecida de outra fonte (reconstrução moderna): exige URL e a nota explicando a origem.
+                            assertThat(country.flagSourceName()).isNotBlank();
+                            assertThat(country.flagSourceUrl()).startsWith("http");
+                            assertThat(country.flagNote()).isNotBlank();
+                        }
                     }
                 });
     }

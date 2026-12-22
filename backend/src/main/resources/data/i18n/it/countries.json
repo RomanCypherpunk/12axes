@@ -2344,5 +2344,47 @@
     "name": "Regno di Goryeo",
     "description": "Goryeo unificò la penisola coreana e diede il nome alla Corea. Monarchia di Kaesong con burocrazia per esami e clan aristocratici, fece del buddhismo la fede di Stato, visse sotto il regime militare dei Choe e resistette a kitai e mongoli.",
     "category": "Monarchia buddhista centralizzata"
+  },
+  {
+    "id": "china-tang",
+    "name": "Cina Tang",
+    "description": "Impero di Chang'an che riunificò la Cina: aristocrazia e burocrazia degli esami, sistema agrario dei campi equi, buddhismo fiorente, commerci sulla Via della Seta, eserciti in espansione e la rivolta di An Lushan del 755 che indebolì la dinastia.",
+    "category": "Impero dinastico cosmopolita"
+  },
+  {
+    "id": "china-song",
+    "name": "Cina Song",
+    "description": "Dinastia di città ed esami: governo civile di letterati neoconfuciani, carta moneta, commercio marittimo, polvere da sparo e stampa, e un esercito debole contro Liao, Jin e Mongoli. Le riforme di Wang Anshi e la caduta davanti a Kublai.",
+    "category": "Impero dinastico mercantile di letterati-funzionari"
+  },
+  {
+    "id": "silla-unificada",
+    "name": "Silla Unificata",
+    "description": "Silla unificò gran parte della penisola nel 668 con l'appoggio dei Tang: monarchia di Gyeongju con un sistema di ranghi di sangue (golpum), buddhismo come fede di Stato, templi come Bulguksa e declino per le rivolte dei signori locali.",
+    "category": "Monarchia buddhista aristocratica"
+  },
+  {
+    "id": "goguryeo",
+    "name": "Goguryeo",
+    "description": "Regno guerriero della penisola settentrionale e della Manciuria, con capitale a Pyongyang, aristocrazia militare e fortezze. Respinse le invasioni dei Sui, sottomise i vicini e cadde nel 668 davanti a Silla e alla Cina Tang.",
+    "category": "Regno militarista settentrionale"
+  },
+  {
+    "id": "imperio-inca",
+    "name": "Impero Inca",
+    "description": "Tawantinsuyu: impero governato da Cusco dal Sapa Inca, figlio del Sole, con un'economia redistributiva priva di mercati e denaro, lavoro obbligatorio (mit'a), strade e quipu, fino alla conquista di Pizarro.",
+    "category": "Impero teocratico andino"
+  },
+  {
+    "id": "imperio-asteca",
+    "name": "Impero Azteco",
+    "description": "Triplice Alleanza di Tenochtitlan, Texcoco e Tlacopan: impero tributario di città vassalle, società di nobili, guerrieri e contadini, religione dei sacrifici umani, mercato di Tlatelolco e caduta davanti a Cortés nel 1521.",
+    "category": "Impero teocratico mesoamericano"
+  },
+  {
+    "id": "cartago",
+    "name": "Cartagine",
+    "description": "Città fenicia del Nordafrica: repubblica oligarchica con suffeti e un senato di mercanti, impero commerciale e navale nel Mediterraneo, esercito di mercenari, guerre puniche contro Roma e distruzione nel 146 a.C.",
+    "category": "Repubblica marittima mercantile"
   }
 ]

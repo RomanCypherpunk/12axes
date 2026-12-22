@@ -6836,6 +6836,34 @@
     "reino-de-goryeo": {
       "name": "1e81f9efc5bf",
       "description": "2a5ad501aa55"
+    },
+    "china-tang": {
+      "name": "76c93d9df48c",
+      "description": "e92d8325c1a1"
+    },
+    "china-song": {
+      "name": "8611fd120895",
+      "description": "e3482b37683f"
+    },
+    "silla-unificada": {
+      "name": "bf020a07008c",
+      "description": "d3ee760b856e"
+    },
+    "goguryeo": {
+      "name": "fe1fbb4f7f98",
+      "description": "8a6e4cfd289e"
+    },
+    "imperio-inca": {
+      "name": "9b0b0af40d85",
+      "description": "8d2bc5a98e63"
+    },
+    "imperio-asteca": {
+      "name": "f68478f47134",
+      "description": "c40ebb51a489"
+    },
+    "cartago": {
+      "name": "ee7bda4aac38",
+      "description": "ebf85260e240"
     }
   },
   "parties": {
@@ -13085,6 +13113,12 @@
       "role": "c28eddef422d",
       "lifespan": "bd202f63dad5",
       "description": "1eedb3f41c9b"
+    },
+    "anibal-barca": {
+      "name": "78dadf16eb9a",
+      "role": "6a03874cab4c",
+      "lifespan": "cc2fbfc8fd98",
+      "description": "8279f0ce31d0"
     }
   }
 }

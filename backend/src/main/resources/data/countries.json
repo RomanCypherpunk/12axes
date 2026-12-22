@@ -6545,5 +6545,152 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "china-tang",
+    "name": "China Dinastia Tang",
+    "category": "Império dinástico cosmopolita",
+    "description": "Império de Chang'an que reunificou a China: aristocracia e burocracia de exames, campos iguais, budismo florescente, rotas da Seda, exércitos em expansão e a rebelião de An Lushan, em 755, que enfraqueceu a dinastia.",
+    "flagPath": "/countries/flags/china-tang.png",
+    "historical": true,
+    "period": "618–907",
+    "vector": null,
+    "flagKind": "historical-symbol",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Tang_Dynasty_(China).svg",
+    "flagNote": "Bandeira ilustrativa moderna com o caractere Tang (a dinastia não tinha bandeira nacional).",
+    "religions": [
+      "buddhism",
+      "other"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "china-song",
+    "name": "China Dinastia Song",
+    "category": "Império dinástico mercantil e letrado",
+    "description": "Dinastia das cidades e dos exames: governo civil de letrados neoconfucianos, papel-moeda, comércio marítimo, pólvora e imprensa, e exército fraco diante de Liao, Jin e mongóis. Reformas de Wang Anshi e queda para Kublai.",
+    "flagPath": "/countries/flags/china-song.png",
+    "historical": true,
+    "period": "960–1279",
+    "vector": null,
+    "flagKind": "historical-symbol",
+    "flagSourceName": "Country Flags Wiki (Fandom)",
+    "flagSourceUrl": "https://country-flags.fandom.com/wiki/Song_Dynasty_(China)",
+    "flagNote": "Bandeira ilustrativa moderna com o caractere Song (a dinastia não tinha bandeira nacional); imagem fornecida pelo mantenedor.",
+    "religions": [
+      "buddhism",
+      "other"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "silla-unificada",
+    "name": "Silla Unificada",
+    "category": "Monarquia budista aristocrática",
+    "description": "Silla unificou a maior parte da península em 668 com o apoio Tang: monarquia de Gyeongju e sistema de linhagens (golpum), budismo como fé de Estado, templos como Bulguksa e declínio por revoltas de senhores locais.",
+    "flagPath": "/countries/flags/silla-unificada.png",
+    "historical": true,
+    "period": "668–935",
+    "vector": null,
+    "flagKind": "historical-banner",
+    "flagSourceName": "Pax Historia",
+    "flagSourceUrl": "https://assets.paxhistoria.co/image/military-banner-of-silla/v1/image.png",
+    "flagNote": "Estandarte militar de Silla em reconstrução moderna (imagem fornecida pelo mantenedor); o reino não tinha bandeira nacional.",
+    "religions": [
+      "buddhism"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "goguryeo",
+    "name": "Goguryeo",
+    "category": "Reino militarista do norte",
+    "description": "Reino guerreiro do norte da península e da Manchúria, com capital em Pyongyang, aristocracia militar e fortalezas. Venceu as invasões Sui, submeteu vizinhos e caiu em 668 diante de Silla e da China Tang.",
+    "flagPath": "/countries/flags/goguryeo.png",
+    "historical": true,
+    "period": "37 a.C.–668 d.C.",
+    "vector": null,
+    "flagKind": "conjectural-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Fictional_flag_of_Goguryeo.svg",
+    "flagNote": "Bandeira fictícia moderna de Goguryeo, marcada no Commons como especulativa; usada só como referência visual.",
+    "religions": [
+      "buddhism",
+      "other"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "imperio-inca",
+    "name": "Império Inca",
+    "category": "Império teocrático andino",
+    "description": "Tawantinsuyu: império de Cusco governado pelo Sapa Inca, filho do Sol, com economia redistributiva sem mercado nem moeda, trabalho obrigatório (mit'a), estradas e quipus, até a conquista de Pizarro.",
+    "flagPath": "/countries/flags/imperio-inca.png",
+    "historical": true,
+    "period": "c. 1438–1533",
+    "vector": null,
+    "flagKind": "modern-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Cusco_(2021).svg",
+    "flagNote": "Bandeira atual de Cusco, a antiga capital inca, usada como símbolo visual por escolha do mantenedor; o Império Inca não tinha bandeira nacional.",
+    "religions": [
+      "other",
+      "only"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "imperio-asteca",
+    "name": "Império Asteca",
+    "category": "Império teocrático mesoamericano",
+    "description": "Tríplice Aliança de Tenochtitlan, Texcoco e Tlacopan: império tributário de cidades vassalas, sociedade de nobres, guerreiros e camponeses, religião de sacrifícios humanos, mercado de Tlatelolco e queda diante de Cortés em 1521.",
+    "flagPath": "/countries/flags/imperio-asteca.png",
+    "historical": true,
+    "period": "1428–1521",
+    "vector": null,
+    "flagKind": "conjectural-flag",
+    "flagSourceName": "Reddit (i.redd.it)",
+    "flagSourceUrl": "https://i.redd.it/9dm8pol4bqlz.png",
+    "flagNote": "Bandeira conjectural moderna, criada por fã e fornecida pelo mantenedor; o Império Asteca não tinha bandeira nacional.",
+    "religions": [
+      "other",
+      "only"
+    ],
+    "regions": [
+      "latam"
+    ]
+  },
+  {
+    "id": "cartago",
+    "name": "Cartago",
+    "category": "República mercantil e marítima",
+    "description": "Cidade fenícia do Norte da África: república oligárquica com sufetas e senado de mercadores, império comercial e naval do Mediterrâneo, exército de mercenários, guerras púnicas contra Roma e destruição em 146 a.C.",
+    "flagPath": "/countries/flags/cartago.png",
+    "historical": true,
+    "period": "c. 814–146 a.C.",
+    "vector": null,
+    "flagKind": "conjectural-flag",
+    "flagSourceName": "Google Imagens (miniatura fornecida pelo mantenedor)",
+    "flagSourceUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYzIPbDGqGf9nZN-IJt-VRqImHAz8ADfOjOeBZ5Hv3EA&s=10",
+    "flagNote": "Bandeira conjectural moderna com o símbolo de Tanit, fornecida pelo mantenedor; origem exata não verificada e Cartago não tinha bandeira nacional.",
+    "religions": [
+      "other",
+      "only"
+    ],
+    "regions": [
+      "global",
+      "europe"
+    ]
   }
 ]
