@@ -51,6 +51,7 @@
     ],
     "left": {
       "id": "multipolar",
+      "countries": ["russia", "china", "ira", "coreia-do-norte", "venezuela", "cuba", "bielorrussia", "egito-atual", "palestina"],
       "vector": {
         "estrutura": 15.8,
         "representacao": 25.0,
@@ -68,6 +69,7 @@
     },
     "right": {
       "id": "ocidente",
+      "countries": ["reino-unido", "estados-unidos", "israel", "ucrania", "uniao-europeia", "alemanha", "franca", "espanha", "italia", "canada"],
       "vector": {
         "estrutura": 55.5,
         "representacao": 80.5,
@@ -221,8 +223,10 @@
       "intervencao",
       "comercio"
     ],
+    "bestCountry": true,
     "left": {
       "id": "aliados",
+      "countries": ["uniao-sovietica-urss", "reino-unido-de-churchill", "eua-new-deal"],
       "vector": {
         "estrutura": 37.3,
         "representacao": 71.2,
@@ -240,6 +244,7 @@
     },
     "right": {
       "id": "eixo",
+      "countries": ["italia-fascista-mussolini", "republica-social-italiana", "alemanha-nazista-terceiro-reich", "imperio-do-japao"],
       "vector": {
         "estrutura": 4.8,
         "representacao": 5.6,
