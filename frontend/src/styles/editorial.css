@@ -2203,7 +2203,7 @@ html[data-quiz-theme="dark"] .ed .e-btn.e-btn-share{--cat:var(--cat-base,var(--i
 @media (max-width:720px){html .e-share-stage.e-share-wide{padding:0;background:none;border-radius:0;overflow:visible}html .e-share-stage.e-share-wide::before{display:none}.e-share-wide .e-share-wide-card{margin-top:16px}.e-share-wide-foot{margin:6px 0 14px}}
 /* Conflitos geopolíticos: as linhas dos eixos, com bandeiras redondas no lugar dos ícones (sobrepostas quando há várias). */
 .e-conf-flags{display:inline-flex;flex:none}
-.e-conf-flags svg{width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 1.5px var(--superficie,#fff),0 1px 3px rgba(0,0,0,.28)}
+.e-conf-flags svg{width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 0 0 1.5px #fff,0 1px 3px rgba(0,0,0,.28)}
 .e-conf-flags svg+svg{margin-left:-6px}
 
 /* Filtro de religião: interruptor pequeno no canto inferior direito das seções de compatibilidade. */
