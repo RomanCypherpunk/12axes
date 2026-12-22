@@ -31,6 +31,7 @@ export const hi: Strings = {
   editAnswersButton: 'जवाब बदलें',
   simulateButton: 'खुलकर सिमुलेट करें',
   simulateApply: 'लागू करें',
+  simulateRevert: 'बदलाव वापस लें',
   simulateCancel: 'रद्द करें',
   editAnswersTitle: 'जवाब बदलें',
   editAnswersGroupsAria: 'अक्ष',

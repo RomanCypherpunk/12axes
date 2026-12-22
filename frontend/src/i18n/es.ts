@@ -32,6 +32,7 @@ export const es: DeepPartial<Strings> = {
   editAnswersButton: 'Editar respuestas',
   simulateButton: 'Simular libremente',
   simulateApply: 'Aplicar',
+  simulateRevert: 'Revertir cambios',
   simulateCancel: 'Cancelar',
   editAnswersTitle: 'Editar respuestas',
   editAnswersGroupsAria: 'Ejes',

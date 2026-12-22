@@ -132,6 +132,7 @@ export interface Strings {
   editAnswersButton: string;
   simulateButton: string;
   simulateApply: string;
+  simulateRevert: string;
   simulateCancel: string;
   editAnswersTitle: string;
   editAnswersGroupsAria: string;

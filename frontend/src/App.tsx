@@ -124,6 +124,9 @@ const SHARED_RELIGION: Religion | null =
     ? parseReligion(new URLSearchParams(window.location.search).get('religion') ?? new URLSearchParams(window.location.search).get('r'))
     : null;
 
+/** Os 12 eixos de um resultado numa chave: diz se o resultado na tela ainda é o simulado. */
+const axesKey = (result: QuizResult) => result.axes.map((axis) => Math.round(axis.leftPercent)).join(',');
+
 function sharedResultUrl(result: QuizResult, religion: Religion | null = null): string {
   const query = result.axes
     .map((axis, index) => `${AXIS_URL_KEYS[index] ?? `x${index}`}=${axis.leftPercent}`)
@@ -361,6 +364,7 @@ function MainApp() {
   const [screen, setScreen] = useState<Screen>('home');
   const [selectedVariant, setSelectedVariant] = useState<QuizVariant>(INITIAL_VARIANT);
   const [result, setResult] = useState<QuizResult | null>(null);
+  const [simulation, setSimulation] = useState<{ result: QuizResult; url: string; religion: Religion | null; simulatedKey: string } | null>(null);
   const [isLoading, setIsLoading] = useState(FULL_MODE || SHARED_RESULT_VALUES !== null);
   const [isSharedView, setIsSharedView] = useState(false);
   const [religion, setReligion] = useState<Religion | null>(SHARED_RELIGION);
@@ -1025,8 +1029,30 @@ function MainApp() {
     }
     try {
       const next = await fetchSharedResult(result.axes.map((axis) => leftPercents[axis.axisId] ?? axis.leftPercent), religion);
+      // Guarda o resultado real só na primeira simulação: as seguintes partem de um já simulado.
+      const original = simulation && axesKey(result) === simulation.simulatedKey ? simulation : { result, url: window.location.href, religion };
+      setSimulation({ result: original.result, url: original.url, religion: original.religion, simulatedKey: axesKey(next) });
       setResult(next);
       window.history.replaceState(null, '', sharedResultUrl(next, religion));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : t.errCalc);
+    }
+  }
+
+  // Volta ao resultado de antes das simulações. Se a religião mudou nesse meio tempo, os mesmos eixos são recalculados com ela.
+  async function revertSimulation() {
+    if (!simulation) {
+      return;
+    }
+    try {
+      const sameReligion = simulation.religion === religion;
+      const original = sameReligion
+        ? simulation.result
+        : await fetchSharedResult(simulation.result.axes.map((axis) => axis.leftPercent), religion);
+      setResult(original);
+      setSimulation(null);
+      window.history.replaceState(null, '', sameReligion ? simulation.url : sharedResultUrl(original, religion));
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (err) {
       setError(err instanceof Error ? err.message : t.errCalc);
@@ -1216,7 +1242,8 @@ function MainApp() {
           <Logo onClick={goHome} />
           {screen === 'home' && (
             <>
-              <div className="e-nav-right">
+              <div className="e-nav-right e-nav-results">
+              <HeaderSearch />
               <div className="e-nav-actions">
                 <div className="e-pref-group">
                   <PrefsBar languageOnly region={null} religion={null} onRegion={() => {}} onReligion={() => {}} />
@@ -1509,6 +1536,7 @@ function MainApp() {
               religion={religion}
               onEditAnswers={editableAnswers ? () => void openEditAnswers() : undefined}
               onSimulate={simulateAxes}
+              onRevertSimulation={simulation && result && axesKey(result) === simulation.simulatedKey ? () => void revertSimulation() : undefined}
               premiumAnswers={editableAnswers}
               continueQuiz={continueProps()}
             />

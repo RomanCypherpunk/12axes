@@ -31,6 +31,7 @@ interface AxesSectionProps {
   onEditAnswers?: () => void;
   /** Simulação livre: recebe o % do polo esquerdo de cada eixo e carrega os resultados dessa combinação. */
   onSimulate?: (leftPercents: Record<string, number>) => void | Promise<void>;
+  onRevert?: () => void;
 }
 
 // Mesmo resultado com o ponto movido: só o que a linha do eixo mostra (polo dominante e porcentagens).
@@ -44,7 +45,7 @@ function withLeftPercent(result: AxisResult, left: number): AxisResult {
   };
 }
 
-export function AxesSection({ axes, results, religion, onEditAnswers, onSimulate }: AxesSectionProps) {
+export function AxesSection({ axes, results, religion, onEditAnswers, onSimulate, onRevert }: AxesSectionProps) {
   const [draft, setDraft] = useState<Record<string, number> | null>(null);
   const [applying, setApplying] = useState(false);
 
@@ -118,6 +119,11 @@ export function AxesSection({ axes, results, religion, onEditAnswers, onSimulate
             </>
           ) : (
             <>
+              {onRevert && (
+                <button className="e-axes-apply-btn" type="button" onClick={onRevert}>
+                  {t.simulateRevert}
+                </button>
+              )}
               {onSimulate && (
                 <button className="e-axes-edit-btn" type="button" onClick={startSimulation}>
                   <svg viewBox="0 0 48 48" aria-hidden="true">

@@ -80,6 +80,8 @@ interface ResultsScreenProps {
   onEditAnswers?: () => void;
   /** Simulação livre dos eixos: carrega os resultados da combinação escolhida. */
   onSimulate?: (leftPercents: Record<string, number>) => void | Promise<void>;
+  /** Só existe enquanto o resultado na tela é uma simulação dos eixos. */
+  onRevertSimulation?: () => void;
   /** Respostas deste resultado, quando este navegador as tem: o relatório pago usa para mostrar o que mais pesou em cada eixo. */
   premiumAnswers?: SavedAnswers | null;
   /** Só no resultado da própria pessoa em versão menor que a de 240: continuar o quiz de onde ele está. */
@@ -105,7 +107,7 @@ const SHARE_EVENTS: Record<ShareKind, string> = {
   conflicts: 'button_click_share_conflicts'
 };
 
-export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, premiumAnswers, continueQuiz }: ResultsScreenProps) {
+export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, onSimulate, onRevertSimulation, premiumAnswers, continueQuiz }: ResultsScreenProps) {
   const top = result.topMatch;
   const PAYWALL_ENABLED = useMemo(
     () =>
@@ -411,7 +413,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           {actions}
           {error && <p className="inline-error" role="alert">{error}</p>}
 
-          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} onSimulate={onSimulate} />
+          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} onSimulate={onSimulate} onRevert={onRevertSimulation} />
 
           <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
 
@@ -598,6 +600,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               axisResults={axisResults}
               answeredCount={quiz ? quiz.questions.length : null}
               religion={religion}
+              values={politicalValues}
+              idealCountry={idealCountry}
               premium={hasPremium ? shownReport : null}
               mapRegions={pdfMap}
               spectra={pdfSpectra}

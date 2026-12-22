@@ -157,6 +157,12 @@ export function ConflictsSection({ conflicts, footer }: { conflicts: ConflictRes
             </button>
           </>
         ) : (
+          <>
+          {Object.keys(applied).length > 0 && (
+            <button className="e-axes-apply-btn" type="button" onClick={() => setApplied({})}>
+              {t.simulateRevert}
+            </button>
+          )}
           <button className="e-axes-edit-btn" type="button" onClick={startSimulation}>
             <svg viewBox="0 0 48 48" aria-hidden="true">
               <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="4">
@@ -167,6 +173,7 @@ export function ConflictsSection({ conflicts, footer }: { conflicts: ConflictRes
             </svg>
             {t.simulateButton}
           </button>
+          </>
         )}
       </div>
       {footer}

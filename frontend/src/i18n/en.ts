@@ -32,6 +32,7 @@ export const en: Strings = {
   editAnswersButton: 'Edit answers',
   simulateButton: 'Simulate freely',
   simulateApply: 'Apply',
+  simulateRevert: 'Revert changes',
   simulateCancel: 'Cancel',
   editAnswersTitle: 'Edit answers',
   editAnswersGroupsAria: 'Axes',

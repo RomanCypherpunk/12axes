@@ -7,9 +7,11 @@ import type {
   AxisTension,
   CountryDimensionMatch,
   CountryMatch,
+  ConflictResult,
   ElectionResult,
   PartyDimensionMatch,
   PartyMatch,
+  PoliticalValue,
   PremiumReport,
   QuizResult
 } from '../../types/quiz';
@@ -20,6 +22,14 @@ import { catStyle, localCatStyle, resolveIdeologyColor } from '../../utils/ideol
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import type { Religion } from '../../utils/religion';
 import { PoleIcon } from '../AxisIcon';
+import { CONFLICT_TEXTS } from '../../data/conflictTexts';
+import type { IdealCountry } from '../../data/idealCountries';
+import { localizeIdealCountry } from '../../data/idealCountryTexts';
+import { TINT_BY_SPECTRUM, tintFilter } from '../../utils/colorTint';
+import { ConflictFlags } from '../results/conflictFlags';
+import { conflictRows } from '../results/ConflictsSection';
+import { IDEAL_COUNTRY_TITLE } from '../results/IdealCountrySection';
+import { ValueCoin } from '../results/ValueCoin';
 import { P } from '../results/premium/premiumText';
 import { Img, Logo, PageHeader, Ring, SectionHead } from './pdfParts';
 import { PremiumPdfPages } from './PremiumPdfPages';
@@ -46,6 +56,8 @@ interface PdfReportProps {
   axisResults: Map<string, AxisResult>;
   answeredCount: number | null;
   religion?: Religion | null;
+  values?: PoliticalValue[];
+  idealCountry?: IdealCountry | null;
   /** O Relatório completo, só para quem tem acesso: entra no PDF depois das seções grátis. */
   premium?: PremiumReport | null;
   /** As regiões do mapa de compatibilidade, já carregadas; sem elas a seção não entra. */
@@ -57,7 +69,7 @@ interface PdfReportProps {
  * Relatório completo para impressão/PDF (design em docs/nova-identidade/12axes-relatorio.html).
  * Só aparece em @media print; a paginação fica a cargo do navegador, com a capa numa página própria.
  */
-export function PdfReport({ result, axes, axisResults, answeredCount, religion, premium = null, mapRegions = null, spectra = null }: PdfReportProps) {
+export function PdfReport({ result, axes, axisResults, answeredCount, religion, values = [], idealCountry = null, premium = null, mapRegions = null, spectra = null }: PdfReportProps) {
   const top = result.topMatch;
   const books = result.bookRecommendations ?? [];
   const others = result.matches.slice(1, 4);
@@ -67,16 +79,22 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
   const hasBooks = books.length > 0;
   const archetypes = findArchetypes(axisResults);
   const elections = (result.elections ?? []).filter((election) => election.candidates.length > 0);
+  const conflicts = conflictRows(result.conflicts ?? ([] as ConflictResult[]));
+  const ideal = idealCountry ? localizeIdealCountry(idealCountry, LANG) : null;
+  const idealTint = resolveIdeologyColor(top.category, top.ideologyId).base;
   // A mesma ordem da página de resultados.
   const sections = [
     t.axesSectionTitle,
     t.signatureTitle,
     ...(compass ? [t.compassTitle] : []),
+    ...(values.length > 0 ? [t.valuesSectionTitle] : []),
     ...(archetypes ? [ARCHETYPE_LABELS[LANG].title] : []),
     t.personalitiesSectionTitle,
     ...(result.personalityMatches.length > 0 ? [t.areasGeneralTitle] : []),
     t.countriesSectionTitle,
     ...(mapRegions?.length ? [t.mapTitle] : []),
+    ...(conflicts.length > 0 ? [CONFLICT_TEXTS[LANG].title] : []),
+    ...(idealCountry ? [IDEAL_COUNTRY_TITLE] : []),
     ...(hasBooks ? [t.booksTitle] : []),
     ...(showParties ? [t.partiesSectionTitle] : []),
     ...(elections.length > 0 ? [t.electionsClosestLabel] : []),
@@ -204,6 +222,21 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
             </section>
           )}
 
+          {values.length > 0 && (
+            <section className="rp-sec">
+              <SectionHead title={t.valuesSectionTitle} />
+              <ul className="vals">
+                {values.map((value) => (
+                  <li key={value.categoryId}>
+                    <ValueCoin valueId={value.valueId} name={value.name} size={38} religion={religion} />
+                    <span className="dim">{value.categoryLabel}</span>
+                    <b>{value.name}</b>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {archetypes && (
             <section className="rp-sec">
               <SectionHead title={ARCHETYPE_LABELS[LANG].title} />
@@ -288,6 +321,57 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
         {/* PÁGINAS 4b: Mapa de compatibilidade, as regiões duas por página */}
         {mapRegions && mapRegions.length > 0 && (
           <CountryMapPages regions={mapRegions} color={resolveIdeologyColor(top.category, top.ideologyId)} topName={top.name} />
+        )}
+
+        {/* Conflitos geopolíticos e país ideal */}
+        {(conflicts.length > 0 || ideal) && (
+          <div className="rp-page">
+            <PageHeader topName={top.name} />
+
+            {conflicts.length > 0 && (
+              <section className="rp-sec">
+                <SectionHead title={CONFLICT_TEXTS[LANG].title} />
+                <ul className="confl">
+                  {conflicts.map((row) => (
+                    <li key={row.id} style={{ '--ac': row.accent } as CSSProperties}>
+                      <div className="confl-head">
+                        <b>{row.name}</b>
+                        <strong>{row.value}</strong>
+                      </div>
+                      <div className="confl-track">
+                        <i style={{ left: `${Math.min(row.position, 50)}%`, width: `${Math.abs(row.position - 50)}%` }} />
+                        <em />
+                        <span style={{ left: `${row.position}%` }} />
+                      </div>
+                      <div className="confl-poles">
+                        <div>
+                          <ConflictFlags flags={row.left.flags} />
+                          <small>{row.leftName}</small>
+                        </div>
+                        <div>
+                          <small>{row.rightName}</small>
+                          <ConflictFlags flags={row.right.flags} />
+                        </div>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {ideal && (
+              <section className="rp-sec">
+                <SectionHead title={IDEAL_COUNTRY_TITLE} />
+                <article className="ideal">
+                  <img src={`/ideal-countries/${ideal.id}.jpg`} alt="" style={TINT_BY_SPECTRUM ? { filter: tintFilter(ideal.hue, idealTint) } : undefined} />
+                  <div>
+                    <h3>{ideal.name}</h3>
+                    <p>{ideal.description}</p>
+                  </div>
+                </article>
+              </section>
+            )}
+          </div>
         )}
 
         {/* PÁGINA 5: Livros recomendados e Partidos (Atual + Dimensões + Distantes + Histórico) */}

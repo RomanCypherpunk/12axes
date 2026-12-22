@@ -43,6 +43,7 @@ export const ru: Strings = {
   editAnswersButton: 'Изменить ответы',
   simulateButton: 'Свободная симуляция',
   simulateApply: 'Применить',
+  simulateRevert: 'Отменить изменения',
   simulateCancel: 'Отмена',
   editAnswersTitle: 'Изменить ответы',
   editAnswersGroupsAria: 'Оси',

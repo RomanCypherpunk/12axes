@@ -31,6 +31,7 @@ export const zh: Strings = {
   editAnswersButton: '修改回答',
   simulateButton: '自由模拟',
   simulateApply: '应用',
+  simulateRevert: '还原更改',
   simulateCancel: '取消',
   editAnswersTitle: '修改回答',
   editAnswersGroupsAria: '坐标轴',

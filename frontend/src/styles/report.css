@@ -277,8 +277,8 @@
 .rp .rx-roles p{margin:0 0 1mm;font-size:9.6px;line-height:1.5;color:#3f3e3a}
 .rp .rx-roles .rx-roles-h{font-size:10.4px;color:#1b1b19}
 
-.rp .rx-dis{display:grid;gap:5mm}
-.rp .rx-dis-card{border-radius:16px;padding:5mm 6mm 5.5mm;background:var(--cat-bg);color:var(--cat)}
+.rp .rx-dis{display:grid;gap:4mm}
+.rp .rx-dis-card{border-radius:16px;padding:4mm 6mm 4.5mm;background:var(--cat-bg);color:var(--cat)}
 .rp .rx-dis-card header{display:flex;align-items:center;gap:4.5mm;margin-bottom:4mm}
 .rp .rx-dis-card header .ts{background:var(--cat);color:var(--papel)}
 .rp .rx-dis-card h3{font-size:17px;line-height:1.15;margin-top:1.6mm}
@@ -459,3 +459,30 @@
 .rp .e-spectra-slice path,.rp .e-spectra-list :is(i,u,em){-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .rp .e-spectra-list span{color:var(--suave)}
 .rp .e-spectra-list li{padding:1.4mm 2mm}
+
+/* valores políticos */
+.rp .vals{display:grid;grid-template-columns:repeat(4,1fr);gap:2.5mm}
+.rp .vals li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1mm;padding:3mm 2mm;border:1px solid var(--borda);border-radius:11px;background:var(--sup)}
+.rp .vals svg{stroke:none}
+.rp .vals .dim{font-size:7px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--suave)}
+.rp .vals b{font-size:10px;line-height:1.3}
+/* conflitos geopolíticos */
+.rp .confl{display:grid;gap:2.5mm}
+.rp .confl li{padding:2.6mm 4mm;border:1px solid var(--borda);border-radius:11px;background:var(--sup)}
+.rp .confl-head{display:flex;justify-content:space-between;gap:4mm;font-size:10.5px}
+.rp .confl-head strong{color:var(--ac)}
+.rp .confl-track{position:relative;height:5px;margin:2.4mm 0;border-radius:99px;background:var(--neutro)}
+.rp .confl-track i{position:absolute;top:0;bottom:0;background:var(--ac)}
+.rp .confl-track em{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--suave)}
+.rp .confl-track span{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;border:2px solid var(--ac);background:var(--sup)}
+.rp .confl-poles,.rp .confl-poles div{display:flex;align-items:center;gap:2mm}
+.rp .confl-poles{justify-content:space-between;font-size:8.5px;color:var(--suave)}
+/* país ideal */
+.rp .ideal{display:grid;grid-template-columns:52mm 1fr;gap:6mm;align-items:center;padding:4mm;border:1px solid var(--borda);border-radius:13px;background:var(--sup)}
+.rp .ideal img{display:block;width:52mm;height:52mm;object-fit:cover;border-radius:9px}
+.rp .ideal h3{font-size:19px;margin-bottom:2mm}
+.rp .ideal p{font-size:10px;line-height:1.6}
+/* número dos livros 2 e 3 legível (a cor da borda sumia no papel) */
+.rp .bk .bk-n{color:var(--suave)}.rp .bk.top .bk-n{color:var(--cat)}
+/* o reset de margens acima tirava o centro do gráfico de espectros do lugar */
+.rp .e-spectra-center{margin:auto}
