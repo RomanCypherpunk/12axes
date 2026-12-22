@@ -144,8 +144,9 @@ public class PersonalityMatcherService {
 
         Comparator<PersonalityCandidate> order = MatchOrder.by(
                 PersonalityCandidate::compatibility,
-                candidate -> ReligionFilter.sharesReligion(candidate.personality().religions(), religion),
                 candidate -> candidate.personality().category(),
+                candidate -> ReligionFilter.sharesRegion(candidate.personality().regions(), religion),
+                candidate -> ReligionFilter.sharesReligion(candidate.personality().religions(), religion),
                 candidate -> candidate.personality().name());
 
         List<PersonalityCandidate> candidates = dataService.getPersonalities(QuizDataService.normalizeLang(lang)).stream()

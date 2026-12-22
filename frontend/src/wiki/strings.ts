@@ -373,6 +373,11 @@ export interface WikiText {
   compare: string;
   /** Só aparece para quem já fez o teste neste navegador. */
   compareYou: string;
+  /** A seção do cartão de compartilhamento (só nas personalidades), o rótulo dele e o título da caixa dos eixos. */
+  cardSection: string;
+  cardLabel: string;
+  cardAxes: string;
+  cardIdeology: string;
   ctaTitle: string;
   ctaText: (name: string) => string;
   ctaButton: string;
@@ -383,54 +388,90 @@ export interface WikiText {
 
 export const WIKI_TEXT: Record<WikiLang, WikiText> = {
   pt: {
+    cardSection: 'Cartão de personalidade',
+    cardLabel: 'Personalidade',
+    cardIdeology: 'Ideologia aproximada',
+    cardAxes: '12 eixos',
     nearestSpectrum: 'Espectro mais próximo', nearestIdeology: 'Ideologia mais próxima', nearestPerson: 'Personalidade mais próxima',
     nearestCountry: 'País mais próximo', compare: 'Comparar com outro perfil', compareYou: 'Comparar com seu resultado', ctaTitle: 'E você, com quem se parece?',
     ctaText: (n) => `Responda ao quiz e veja sua compatibilidade com ${n}, ideologias, países e personalidades nos 12 eixos.`,
     ctaButton: 'Fazer o teste', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar mais'
   },
   en: {
+    cardSection: 'Personality card',
+    cardLabel: 'Personality',
+    cardIdeology: 'Approximate ideology',
+    cardAxes: '12 axes',
     nearestSpectrum: 'Closest spectrum', nearestIdeology: 'Closest ideology', nearestPerson: 'Closest figure',
     nearestCountry: 'Closest country', compare: 'Compare with another profile', compareYou: 'Compare with your result', ctaTitle: 'And you, who are you like?',
     ctaText: (n) => `Take the quiz and see how you match ${n}, ideologies, countries and figures on the 12 axes.`,
     ctaButton: 'Take the test', all: 'All', showing: (s, t) => `Showing ${s} of ${t}`, more: 'Show more'
   },
   es: {
+    cardSection: 'Tarjeta de personalidad',
+    cardLabel: 'Personalidad',
+    cardIdeology: 'Ideología aproximada',
+    cardAxes: '12 ejes',
     nearestSpectrum: 'Espectro más cercano', nearestIdeology: 'Ideología más cercana', nearestPerson: 'Personalidad más cercana',
     nearestCountry: 'País más cercano', compare: 'Comparar con otro perfil', compareYou: 'Comparar con tu resultado', ctaTitle: 'Y tú, ¿a quién te pareces?',
     ctaText: (n) => `Responde el test y ve tu compatibilidad con ${n}, ideologías, países y personalidades en los 12 ejes.`,
     ctaButton: 'Hacer el test', all: 'Todos', showing: (s, t) => `Mostrando ${s} de ${t}`, more: 'Mostrar más'
   },
   de: {
+    cardSection: 'Persönlichkeitskarte',
+    cardLabel: 'Persönlichkeit',
+    cardIdeology: 'Ungefähre Ideologie',
+    cardAxes: '12 Achsen',
     nearestSpectrum: 'Nächstes Spektrum', nearestIdeology: 'Nächste Ideologie', nearestPerson: 'Nächste Persönlichkeit',
     nearestCountry: 'Nächstes Land', compare: 'Mit anderem Profil vergleichen', compareYou: 'Mit deinem Ergebnis vergleichen', ctaTitle: 'Und wem ähnelst du?',
     ctaText: (n) => `Mach das Quiz und sieh deine Übereinstimmung mit ${n}, Ideologien, Ländern und Persönlichkeiten auf den 12 Achsen.`,
     ctaButton: 'Zum Test', all: 'Alle', showing: (s, t) => `${s} von ${t}`, more: 'Mehr anzeigen'
   },
   it: {
+    cardSection: 'Scheda della personalità',
+    cardLabel: 'Personalità',
+    cardIdeology: 'Ideologia approssimativa',
+    cardAxes: '12 assi',
     nearestSpectrum: 'Spettro più vicino', nearestIdeology: 'Ideologia più vicina', nearestPerson: 'Personalità più vicina',
     nearestCountry: 'Paese più vicino', compare: 'Confronta con un altro profilo', compareYou: 'Confronta con il tuo risultato', ctaTitle: 'E tu, a chi somigli?',
     ctaText: (n) => `Fai il quiz e scopri la tua compatibilità con ${n}, ideologie, paesi e personalità sui 12 assi.`,
     ctaButton: 'Fai il test', all: 'Tutti', showing: (s, t) => `${s} di ${t}`, more: 'Mostra altri'
   },
   fr: {
+    cardSection: 'Carte de la personnalité',
+    cardLabel: 'Personnalité',
+    cardIdeology: 'Idéologie approximative',
+    cardAxes: '12 axes',
     nearestSpectrum: 'Spectre le plus proche', nearestIdeology: 'Idéologie la plus proche', nearestPerson: 'Personnalité la plus proche',
     nearestCountry: 'Pays le plus proche', compare: 'Comparer avec un autre profil', compareYou: 'Comparer avec votre résultat', ctaTitle: 'Et vous, à qui ressemblez-vous ?',
     ctaText: (n) => `Répondez au quiz et voyez votre compatibilité avec ${n}, des idéologies, des pays et des personnalités sur les 12 axes.`,
     ctaButton: 'Faire le test', all: 'Tous', showing: (s, t) => `${s} sur ${t}`, more: 'Afficher plus'
   },
   ru: {
+    cardSection: 'Карточка личности',
+    cardLabel: 'Личность',
+    cardIdeology: 'Примерная идеология',
+    cardAxes: '12 осей',
     nearestSpectrum: 'Ближайший спектр', nearestIdeology: 'Ближайшая идеология', nearestPerson: 'Ближайшая личность',
     nearestCountry: 'Ближайшая страна', compare: 'Сравнить с другим профилем', compareYou: 'Сравнить с вашим результатом', ctaTitle: 'А на кого похожи вы?',
     ctaText: (n) => `Пройдите тест и узнайте свою совместимость: ${n}, идеологии, страны и личности по 12 осям.`,
     ctaButton: 'Пройти тест', all: 'Все', showing: (s, t) => `Показано ${s} из ${t}`, more: 'Показать ещё'
   },
   zh: {
+    cardSection: '人物卡片',
+    cardLabel: '人物',
+    cardIdeology: '近似意识形态',
+    cardAxes: '12 个坐标轴',
     nearestSpectrum: '最接近的光谱', nearestIdeology: '最接近的意识形态', nearestPerson: '最接近的人物',
     nearestCountry: '最接近的国家', compare: '与其他档案对比', compareYou: '与你的结果对比', ctaTitle: '那你和谁相像？',
     ctaText: (n) => `做个测试，看看你在12条轴上与${n}以及各种意识形态、国家和人物的匹配度。`,
     ctaButton: '开始测试', all: '全部', showing: (s, t) => `显示${s} / ${t}`, more: '显示更多'
   },
   hi: {
+    cardSection: 'व्यक्तित्व कार्ड',
+    cardLabel: 'व्यक्तित्व',
+    cardIdeology: 'अनुमानित विचारधारा',
+    cardAxes: '12 अक्ष',
     nearestSpectrum: 'सबसे क़रीबी स्पेक्ट्रम', nearestIdeology: 'सबसे क़रीबी विचारधारा', nearestPerson: 'सबसे क़रीबी व्यक्तित्व',
     nearestCountry: 'सबसे क़रीबी देश', compare: 'किसी अन्य प्रोफ़ाइल से तुलना करें', compareYou: 'अपने नतीजे से तुलना करें', ctaTitle: 'और आप किससे मिलते हैं?',
     ctaText: (n) => `प्रश्नोत्तरी दें और 12 अक्षों पर ${n}, विचारधाराओं, देशों और व्यक्तित्वों से अपनी अनुकूलता देखें।`,

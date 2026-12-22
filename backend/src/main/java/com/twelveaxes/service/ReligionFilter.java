@@ -158,6 +158,12 @@ public final class ReligionFilter {
         return regions.contains(region);
     }
 
+    /** O perfil e da regiao escolhida (usada so para desempatar a ordem). Sem regiao escolhida, ou sem marcacao, nunca. */
+    public static boolean sharesRegion(List<String> regions, String preference) {
+        String region = regionOf(preference);
+        return region != null && regions != null && regions.contains(region);
+    }
+
     /** Filtro de religiao e de regiao juntos, para personalidades, partidos, ideologias e paises. */
     public static boolean allows(List<String> religions, List<String> regions, String preference) {
         return regionAllows(regions, preference) && allows(religions, preference);

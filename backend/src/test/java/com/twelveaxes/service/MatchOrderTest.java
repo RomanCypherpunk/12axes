@@ -53,4 +53,26 @@ class MatchOrderTest {
         assertThat(ReligionFilter.sharesReligion(List.of("protestant"), "christianity")).isTrue();
         assertThat(ReligionFilter.sharesReligion(List.of("sunni"), "catholic,sunni")).isTrue();
     }
+
+    @Test
+    void personalitiesTieBreakByReligionThenCategoryThenRegion() {
+        record Person(String name, String category, List<String> religions, List<String> regions) {
+        }
+        String preference = "catholic@latam";
+        List<String> order = Stream.of(
+                        new Person("Economista da regiao e da religiao", "economista", List.of("catholic"), List.of("latam")),
+                        new Person("Politico so da religiao", "politico", List.of("catholic"), List.of("europe")),
+                        new Person("Politico so da regiao", "politico", List.of("protestant"), List.of("latam")),
+                        new Person("Politico dos dois", "politico", List.of("catholic"), List.of("latam")))
+                .sorted(MatchOrder.by(
+                        person -> 90.0,
+                        Person::category,
+                        person -> ReligionFilter.sharesRegion(person.regions(), preference),
+                        person -> ReligionFilter.sharesReligion(person.religions(), preference),
+                        Person::name))
+                .map(Person::name)
+                .toList();
+        assertThat(order).containsExactly(
+                "Politico dos dois", "Politico so da religiao", "Economista da regiao e da religiao", "Politico so da regiao");
+    }
 }

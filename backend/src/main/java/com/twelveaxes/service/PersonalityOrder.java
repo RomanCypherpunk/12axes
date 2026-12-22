@@ -15,7 +15,7 @@ final class PersonalityOrder {
     }
 
     static <T> Comparator<T> by(ToDoubleFunction<T> score, Function<T, String> category, Function<T, String> name) {
-        return MatchOrder.by(score, item -> false, category, name);
+        return MatchOrder.by(score, category, item -> false, item -> false, name);
     }
 
     static int priority(String category) {

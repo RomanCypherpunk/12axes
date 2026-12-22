@@ -179,8 +179,9 @@ public class DimensionMatcherService {
                 .toList();
         Comparator<Scored> order = MatchOrder.by(
                 Scored::score,
-                scored -> ReligionFilter.sharesReligion(scored.personality().religions(), religion),
                 scored -> scored.personality().category(),
+                scored -> ReligionFilter.sharesRegion(scored.personality().regions(), religion),
+                scored -> ReligionFilter.sharesReligion(scored.personality().religions(), religion),
                 scored -> scored.personality().name());
 
         return personalities.stream()

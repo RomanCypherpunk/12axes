@@ -65,12 +65,18 @@ export const rankingOrder =
     Number(!sharesReligion(a.item.religions, religion)) - Number(!sharesReligion(b.item.religions, religion)) ||
     byScoreThenName(a, b);
 
+// Perfil de uma das regiões dadas ("global" não conta). Na wiki, as do próprio perfil da página.
+const sharesRegion = (item: { regions?: string[] }, regions: string[]): boolean =>
+  (item.regions ?? []).some((region) => region !== 'global' && regions.includes(region));
+
+/** MatchOrder das personalidades: porcentagem, religião, área de atuação e região. */
 export const personalityOrder =
-  <T extends CatalogItem & { category?: string }>(religion: string | null) =>
+  <T extends CatalogItem & { category?: string; regions?: string[] }>(religion: string | null, regions: string[] = []) =>
   (a: Ranked<T>, b: Ranked<T>): number =>
     shownPercent(b.compatibility) - shownPercent(a.compatibility) ||
     Number(!sharesReligion(a.item.religions, religion)) - Number(!sharesReligion(b.item.religions, religion)) ||
     priorityOf(a.item.category ?? '') - priorityOf(b.item.category ?? '') ||
+    Number(!sharesRegion(a.item, regions)) - Number(!sharesRegion(b.item, regions)) ||
     byScoreThenName(a, b);
 
 /** Ranking completo de um catálogo, como computeRanking de cada *MatcherService. */
@@ -116,7 +122,8 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
   vectors: Map<string, Vector>,
   religion: string | null,
   excludeIds: string[],
-  specs: DimensionSpec[]
+  specs: DimensionSpec[],
+  regions: string[] = []
 ): { dimension: Dimension; ranked: Ranked<T> }[] {
   const excluded = new Set(excludeIds);
   const out: { dimension: Dimension; ranked: Ranked<T> }[] = [];
@@ -129,7 +136,7 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
     const scored = pool
       .map((item) => ({ item, compatibility: spec.weights ? weightedCompatibility(user, vectorOf(vectors, item.id), spec.weights) : compatibility(user, vectorOf(vectors, item.id), spec.axes), percentile: 0 }))
       // Só as dimensões de personalidade filtram por área de atuação.
-      .sort(spec.categories ? personalityOrder(religion) : rankingOrder(religion));
+      .sort(spec.categories ? personalityOrder(religion, regions) : rankingOrder(religion));
     const all = scored.map((entry) => entry.compatibility);
     const best = scored[0];
     out.push({ dimension: spec.dimension, ranked: { item: best.item, compatibility: round1(best.compatibility), percentile: percentile(best.compatibility, all) } });
@@ -139,10 +146,10 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
 }
 
 /** DimensionMatcherService.findAll: personalidades por área, nos 12 eixos. */
-export function personalityDimensions<T extends CatalogItem & { category?: string }>(
-  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeIds: string[]
+export function personalityDimensions<T extends CatalogItem & { category?: string; regions?: string[] }>(
+  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeIds: string[], regions: string[] = []
 ) {
-  return dimensionMatches(user, items, vectors, religion, excludeIds, PERSONALITY_DIMENSIONS);
+  return dimensionMatches(user, items, vectors, religion, excludeIds, PERSONALITY_DIMENSIONS, regions);
 }
 
 /** CountryDimensionMatcherService / PartyDimensionMatcherService.findAll: por grupo de eixos. */

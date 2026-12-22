@@ -20,13 +20,14 @@ const LIST: Record<WikiCatalog, 'personalities' | 'ideologies' | 'countries' | '
 };
 
 export function buildProfileResult(subject: { catalog: WikiCatalog; id: string }, catalogs: WikiCatalogs): QuizResult {
-  const list = catalogs[LIST[subject.catalog]] as { id: string; name: string; religions?: string[] }[];
+  const list = catalogs[LIST[subject.catalog]] as { id: string; name: string; religions?: string[]; regions?: string[] }[];
   const item = list.find((entry) => entry.id === subject.id);
   const vector = catalogs.vectors[subject.catalog].get(subject.id);
   if (!item || !vector) throw new Error(`perfil inexistente na wiki: ${subject.catalog}/${subject.id}`);
   const others = list.filter((entry) => entry.id !== subject.id);
   const withoutSelf = { ...catalogs, [LIST[subject.catalog]]: others } as WikiCatalogs;
-  const result = computeResult(vector, profileReligion(item.religions), withoutSelf);
+  // A região do perfil não filtra nada: só desempata as personalidades (depois da religião e da área de atuação).
+  const result = computeResult(vector, profileReligion(item.religions), withoutSelf, item.regions);
 
   const peers = others
     .map((entry) => ({ name: entry.name, vector: catalogs.vectors[subject.catalog].get(entry.id) }))

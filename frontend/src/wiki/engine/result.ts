@@ -22,7 +22,7 @@ export type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh' | 'hi';
 export interface IdeologyItem { id: string; name: string; category: string; description: string; phrase?: string; religions?: string[] }
 export interface PersonalityItem {
   id: string; name: string; role: string; category: string; lifespan: string; description: string;
-  imagePath: string; imageSourceName?: string; imageSourceUrl?: string; imageNote?: string; religions?: string[];
+  imagePath: string; imageSourceName?: string; imageSourceUrl?: string; imageNote?: string; religions?: string[]; regions?: string[];
 }
 export interface CountryItem {
   id: string; name: string; category: string; description: string; flagPath: string; flagKind?: string;
@@ -235,7 +235,9 @@ function partyMatch(ranked: Ranked<PartyItem>, vectors: Map<string, Vector>): Wi
 }
 
 /** O QuizResult de /api/results/by-axes para este vetor e religião (livros e eleições ficam vazios). */
-export function computeResult(vector: Vector, rawReligion: string | null, catalogs: WikiCatalogs): QuizResult {
+export function computeResult(
+  vector: Vector, rawReligion: string | null, catalogs: WikiCatalogs, tieRegions: string[] = []
+): QuizResult {
   const religion = normalizeReligion(rawReligion);
   const axes = axisResults(vector, catalogs);
   const user: Vector = Object.fromEntries(axes.map((axis) => [axis.axisId, axis.leftPercent]));
@@ -245,7 +247,7 @@ export function computeResult(vector: Vector, rawReligion: string | null, catalo
   if (ideologies.length === 0) throw new Error('Nenhuma ideologia disponivel para matching');
   const matches = ideologies.slice(0, IDEOLOGY_TOP).map((ranked) => ideologyMatch(ranked, lang));
 
-  const people = rankCatalog(user, catalogs.personalities, vectors.personality, religion, personalityOrder(religion));
+  const people = rankCatalog(user, catalogs.personalities, vectors.personality, religion, personalityOrder(religion, tieRegions));
   const personalityMatches = people.slice(0, PERSONALITY_TOP).map((ranked) => personalityMatch(ranked, vectors.personality));
   const topPersonality = personalityMatches[0];
 
@@ -290,6 +292,8 @@ export function computeResult(vector: Vector, rawReligion: string | null, catalo
     bottomIdeologyMatch: ideologyMatch(ideologies[ideologies.length - 1], lang),
     topCountryMatch: countryMatch(topCountry, vectors.country),
     topCountryMatches: countries.slice(0, COUNTRY_TOP).map((ranked) => countryMatch(ranked, vectors.country)),
+    // Os três países do cartão de compartilhamento, sem regiões atuais (como o backend).
+    cardCountryMatches: countries.filter((ranked) => groupOf(ranked.item) !== 'region').slice(0, 3).map((ranked) => countryMatch(ranked, vectors.country)),
     topHistoricalCountryMatch: countryMatch(topHistoricalCountry, vectors.country),
     countryDimensionMatches: axisDimensions(user, catalogs.countries, vectors.country, religion, [topCountry.item.id, topHistoricalCountry.item.id]).map(
       ({ dimension, ranked }) => ({ dimension, match: countryMatch(ranked, vectors.country) })
@@ -299,7 +303,7 @@ export function computeResult(vector: Vector, rawReligion: string | null, catalo
     topPersonalityMatch: topPersonality,
     contrastPersonalityMatch: contrast ? personalityMatch(contrast, vectors.personality) : null,
     personalityMatches,
-    dimensionMatches: personalityDimensions(user, catalogs.personalities, vectors.personality, religion, featuredIds).map(
+    dimensionMatches: personalityDimensions(user, catalogs.personalities, vectors.personality, religion, featuredIds, tieRegions).map(
       ({ dimension, ranked }) => ({ dimension, match: personalityMatch(ranked, vectors.personality) })
     ),
     bottomPersonalityMatches: bottomOf(people).map((ranked) => personalityMatch(ranked, vectors.personality)),

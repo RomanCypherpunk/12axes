@@ -7,6 +7,7 @@ import { AxesSection } from '../components/results/AxesSection';
 import { CountriesSection } from '../components/results/CountriesSection';
 import { IdeologiesSection } from '../components/results/IdeologiesSection';
 import { PartiesSection } from '../components/results/PartiesSection';
+import { PersonalityCardSection } from './PersonalityCardSection';
 import { ProfileLinks, type ProfileKind, type ProfileRef } from '../components/results/parts';
 import { PersonalitiesSection } from '../components/results/PersonalitiesSection';
 import { PoliticalCompassSection } from '../components/results/PoliticalCompassSection';
@@ -308,6 +309,23 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
           <SpectraSection vector={axes.map((axis) => vector[axis.id] ?? 50)} religion={null} />
 
           <IdeologiesSection others={result.matches.slice(0, 3)} />
+
+          {subject.kind === 'personality' && subject.image && (
+            <PersonalityCardSection
+              title={text.cardSection}
+              data={{
+                name: subject.name,
+                role: subject.tags[0]?.label ?? '',
+                imagePath: subject.image.src,
+                path: `${p}/personalities/${subject.id}`,
+                label: text.cardLabel,
+                ideologyLabel: text.cardIdeology,
+                axesTitle: text.cardAxes,
+                result,
+                axes
+              }}
+            />
+          )}
 
           <section className="e-wiki-cta">
             <div>
