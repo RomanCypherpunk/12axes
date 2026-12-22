@@ -2,6 +2,7 @@
 // abas, fichas e o índice "Nesta página" funcionarem como nos resultados. O idioma vem de window.__WIKI_LANG, definido
 // na página antes deste script.
 import { hydrateRoot } from 'react-dom/client';
+import '../fonts';
 import '../styles/tokens.css';
 import '../styles/editorial.css';
 import '../styles/wiki.css';
