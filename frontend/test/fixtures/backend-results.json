@@ -316,7 +316,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "moral",
@@ -682,7 +682,7 @@
   "personality:gregor-strasser" : {
     "v" : "18.70,25.70,77.90,94.40,86.20,23.30,73.30,88.50,88.70,23.60,6.50,53.60",
     "religion" : "catholic,protestant",
-    "ideologies" : [ "falangismo:97.70:99.30", "conservadorismo-autoritario:97.60:99.00", "neofascismo:96.70:98.00", "monarquismo-absoluto:96.00:97.60" ],
+    "ideologies" : [ "falangismo:97.70:99.30", "conservadorismo-autoritario:97.60:99.00", "neofascismo:96.70:98.00", "neonazismo:95.70:97.60" ],
     "bottomIdeology" : [ "feminismo-libertario:21.70:0.00" ],
     "personalities" : [ "gregor-strasser:100.00:99.90", "stepan-bandera:99.00:99.80", "gottfried-feder:97.80:99.70", "gustavo-barroso:97.60:99.50", "jose-antonio-primo-de-rivera:97.20:99.40", "leon-degrell:97.10:99.20", "carlos-x-gustavo:97.00:99.00", "miguel-primo-de-rivera:96.80:98.80" ],
     "personalityDims" : [ "political:stepan-bandera:99.00", "social:thomas-carlyle:89.70", "economic:jose-antonio-primo-de-rivera:97.20" ],
@@ -804,7 +804,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "61.10"
+      "abovePercent" : "60.80"
     },
     "tension" : null
   },
@@ -854,7 +854,7 @@
   "personality:jose-antonio-primo-de-rivera" : {
     "v" : "16.20,21.20,78.80,81.20,80.00,22.50,70.90,72.50,81.20,8.80,15.00,48.80",
     "religion" : "catholic",
-    "ideologies" : [ "falangismo:98.80:99.70", "integralismo-brasileiro:98.40:99.30", "conservadorismo-autoritario:97.50:98.60", "monarquismo-absoluto:96.30:97.00" ],
+    "ideologies" : [ "falangismo:98.80:99.70", "integralismo-brasileiro:98.40:99.30", "conservadorismo-autoritario:97.50:98.60", "corporativismo:96.20:96.60" ],
     "bottomIdeology" : [ "feminismo-libertario:21.80:0.00" ],
     "personalities" : [ "jose-antonio-primo-de-rivera:100.00:99.90", "plinio-salgado:98.40:99.70", "stepan-bandera:98.10:99.50", "miguel-primo-de-rivera:98.00:99.20", "jozef-tiso:97.70:99.00", "gustavo-barroso:98.20:99.60", "gregor-strasser:97.20:98.60", "dom-manuel-i:96.90:98.30" ],
     "personalityDims" : [ "political:plinio-salgado:98.40", "social:charles-coughlin:90.70", "economic:stepan-bandera:98.10" ],
@@ -880,7 +880,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "controle",
@@ -923,7 +923,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -933,7 +933,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.40"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -989,7 +989,7 @@
   "personality:putin" : {
     "v" : "11.20,11.20,91.20,88.80,85.00,20.00,57.50,71.20,80.00,18.80,20.00,62.50",
     "religion" : "orthodox",
-    "ideologies" : [ "nacionalismo-putinista:99.40:99.70", "conservadorismo-autoritario:98.30:99.00", "monarquismo-absoluto:97.60:98.60", "nacionalismo-metaxista:97.30:98.30" ],
+    "ideologies" : [ "nacionalismo-putinista:99.40:99.70", "conservadorismo-autoritario:98.30:99.00", "monarquismo-absoluto:97.40:98.60", "nacionalismo-metaxista:97.30:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:23.90:0.00" ],
     "personalities" : [ "putin:100.00:99.90", "dmitry-medvedev:98.20:99.60", "ioannis-metaxas:97.30:98.50", "constantino-o-grande:96.70:97.90", "giovanni-gentile:96.90:98.40", "georgios-papadopoulos:96.30:97.30", "aleksandr-dugin:95.90:96.80", "mussolini:96.30:97.30" ],
     "personalityDims" : [ "political:dmitry-medvedev:98.20", "social:zakhar-prilepin:93.10", "economic:constantino-o-grande:96.70" ],
@@ -1173,7 +1173,7 @@
   "personality:hendrik-verwoerd" : {
     "v" : "16.30,21.30,89.00,92.50,66.30,15.00,31.30,78.00,70.00,5.00,5.00,51.20",
     "religion" : "protestant",
-    "ideologies" : [ "conservadorismo-autoritario:97.30:99.70", "integralismo-brasileiro:96.20:99.30", "monarquismo-absoluto:95.80:99.00", "colonialismo:94.00:97.00" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.30:99.70", "integralismo-brasileiro:96.20:99.30", "monarquismo-absoluto:96.10:99.00", "colonialismo:94.00:97.00" ],
     "bottomIdeology" : [ "tecno-anarquismo:24.20:0.00" ],
     "personalities" : [ "hendrik-verwoerd:100.00:99.90", "chiang-kai-shek:96.80:99.60", "gustavo-ii-adolfo:96.40:99.10", "henrique-viii:95.80:98.50", "cristiano-iv:94.60:97.50", "guilherme-ii-da-alemanha:94.10:96.30", "carlos-i-inglaterra:93.50:95.90", "carlos-x-gustavo:92.70:94.90" ],
     "personalityDims" : [ "political:chiang-kai-shek:96.80", "social:thomas-carlyle:86.90", "economic:gustavo-ii-adolfo:96.40" ],
@@ -1271,7 +1271,7 @@
   "personality:louis-xiv" : {
     "v" : "5.00,3.80,88.80,82.30,76.20,12.50,50.00,81.30,80.00,1.20,8.80,60.00",
     "religion" : "catholic",
-    "ideologies" : [ "monarquismo-absoluto:99.50:99.70", "conservadorismo-autoritario:98.00:99.30", "falangismo:97.30:98.30", "nacionalismo-franquista:96.50:98.00" ],
+    "ideologies" : [ "monarquismo-absoluto:98.40:99.70", "conservadorismo-autoritario:98.00:99.30", "falangismo:97.30:98.30", "nacionalismo-franquista:96.50:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:25.50:0.00" ],
     "personalities" : [ "louis-xiv:100.00:99.90", "henrique-viii:98.20:99.80", "leon-degrell:97.80:99.60", "constantino-o-grande:97.50:99.40", "emilio-medici:97.40:99.00", "ante-pavelic:97.10:98.60", "cristovao-colombo:97.10:98.60", "dom-manuel-i:97.00:98.50" ],
     "personalityDims" : [ "political:henrique-viii:98.20", "social:nick-fuentes:87.50", "economic:leon-degrell:97.80" ],
@@ -1297,7 +1297,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -1340,7 +1340,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "controle",
@@ -1745,7 +1745,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.90"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -1788,7 +1788,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "controle",
@@ -2156,7 +2156,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "economia",
@@ -2215,7 +2215,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "67.90"
+      "abovePercent" : "68.20"
     },
     "tension" : {
       "first" : "Controle:Regulação",
@@ -2761,7 +2761,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.70"
+      "abovePercent" : "56.10"
     },
     "tension" : {
       "first" : "Imigração:Multicultura",
@@ -6257,7 +6257,7 @@
   "personality:mohammed-bin-salman" : {
     "v" : "7.50,5.00,88.80,80.00,83.80,13.80,33.80,65.00,52.50,20.00,12.50,78.80",
     "religion" : "sunni",
-    "ideologies" : [ "imperialismo:95.90:99.00", "bonapartismo:96.30:99.70", "capitalismo-autoritario:96.00:99.30", "monarquismo-absoluto:93.90:98.00" ],
+    "ideologies" : [ "imperialismo:95.90:99.00", "bonapartismo:96.30:99.70", "capitalismo-autoritario:96.00:99.30", "monarquismo-absoluto:94.80:98.30" ],
     "bottomIdeology" : [ "anarco-naturalismo:24.90:0.00" ],
     "personalities" : [ "mohammed-bin-salman:100.00:99.90", "suharto:96.20:99.10", "recep-tayyip-erdogan:96.10:99.00", "napoleao-bonaparte:94.00:97.60", "park-chung-hee:93.50:97.30", "giovanni-gentile:92.50:96.90", "sergei-melikov:92.10:96.20", "saladino:91.50:95.80" ],
     "personalityDims" : [ "political:recep-tayyip-erdogan:96.10", "social:oswald-spengler:85.10", "economic:napoleao-bonaparte:94.00" ],
@@ -6283,7 +6283,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.00"
+      "abovePercent" : "98.60"
     },
     "common" : {
       "axisId" : "controle",
@@ -7182,7 +7182,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "80.70"
+      "abovePercent" : "81.10"
     },
     "tension" : {
       "first" : "Poder:Liberdade",
@@ -7477,7 +7477,7 @@
   "personality:emilio-medici" : {
     "v" : "6.20,11.20,94.00,76.20,83.80,20.00,40.00,77.50,72.50,18.80,17.50,71.20",
     "religion" : "catholic",
-    "ideologies" : [ "conservadorismo-autoritario:97.60:99.30", "monarquismo-absoluto:97.30:99.00", "imperialismo:96.90:98.60", "falangismo:96.10:97.60" ],
+    "ideologies" : [ "monarquismo-absoluto:98.10:99.30", "conservadorismo-autoritario:97.60:99.00", "imperialismo:96.90:98.60", "falangismo:96.10:97.60" ],
     "bottomIdeology" : [ "anarco-naturalismo:25.80:0.00" ],
     "personalities" : [ "emilio-medici:100.00:99.90", "henrique-viii:98.50:99.80", "constantino-o-grande:98.10:99.50", "leon-degrell:97.60:99.10", "louis-xiv:97.40:98.80", "cristovao-colombo:96.60:98.20", "dom-manuel-i:96.20:97.60", "ferdinand-marcos:96.10:97.30" ],
     "personalityDims" : [ "political:henrique-viii:98.50", "social:oswald-spengler:87.20", "economic:constantino-o-grande:98.10" ],
@@ -7661,7 +7661,7 @@
   "personality:francisco-franco" : {
     "v" : "3.80,3.80,93.80,87.50,83.80,37.50,41.20,75.00,85.00,1.20,2.50,31.20",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-franquista:99.30:99.70", "nacionalismo-salazarista:97.10:99.30", "monarquismo-absoluto:96.00:98.60", "integralismo-brasileiro:95.80:98.30" ],
+    "ideologies" : [ "nacionalismo-franquista:99.30:99.70", "nacionalismo-salazarista:97.10:99.30", "integralismo-brasileiro:95.80:98.60", "monarquismo-absoluto:95.20:98.00" ],
     "bottomIdeology" : [ "tecno-anarquismo:23.00:0.00" ],
     "personalities" : [ "francisco-franco:100.00:99.90", "salazar:95.80:99.60", "plinio-salgado:95.80:99.60", "louis-xiv:95.60:99.50", "carl-schmitt:95.30:99.40", "gustavo-barroso:95.10:99.10", "jozef-tiso:94.10:98.80", "filipe-ii-da-espanha:93.90:98.70" ],
     "personalityDims" : [ "political:salazar:95.80", "social:papa-pio-ix:90.80", "economic:plinio-salgado:95.80" ],
@@ -7687,7 +7687,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "controle",
@@ -7697,7 +7697,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "69.90"
+      "abovePercent" : "70.30"
     },
     "tension" : null
   },
@@ -7943,7 +7943,7 @@
   "personality:recep-tayyip-erdogan" : {
     "v" : "15.00,28.70,85.00,77.50,81.20,15.00,41.20,75.00,68.80,8.80,10.00,62.50",
     "religion" : "sunni",
-    "ideologies" : [ "conservadorismo-autoritario:97.80:99.70", "imperialismo:97.50:99.30", "monarquismo-absoluto:96.00:98.00", "pan-islamismo:94.70:96.60" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.80:99.70", "imperialismo:97.50:99.30", "monarquismo-absoluto:96.20:98.00", "pan-islamismo:94.70:96.60" ],
     "bottomIdeology" : [ "feminismo-libertario:25.80:0.00" ],
     "personalities" : [ "recep-tayyip-erdogan:100.00:99.90", "sergei-melikov:96.20:97.50", "mohammed-bin-salman:96.10:97.30", "suharto:95.90:97.10", "alparslan-turkes:95.50:96.40", "ramzan-kadyrov:94.70:95.60", "sayyid-qutb:94.40:95.40", "saladino:93.20:93.80" ],
     "personalityDims" : [ "political:sergei-melikov:96.20", "social:raphael-machado:89.30", "economic:mohammed-bin-salman:96.10" ],
@@ -7969,7 +7969,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -8816,7 +8816,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -9570,7 +9570,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "83.40"
+      "abovePercent" : "83.80"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -9672,7 +9672,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "57.10"
+      "abovePercent" : "56.80"
     },
     "tension" : null
   },
@@ -10220,7 +10220,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "economia",
@@ -10292,7 +10292,7 @@
   "personality:dom-manuel-i" : {
     "v" : "7.50,6.20,68.80,76.20,81.20,18.80,52.50,86.20,71.20,0.00,21.30,58.80",
     "religion" : "catholic",
-    "ideologies" : [ "monarquismo-absoluto:97.50:99.30", "falangismo:97.50:99.30", "conservadorismo-autoritario:96.70:99.00", "integralismo-brasileiro:96.00:98.60" ],
+    "ideologies" : [ "falangismo:97.50:99.70", "conservadorismo-autoritario:96.70:99.30", "monarquismo-absoluto:96.40:99.00", "integralismo-brasileiro:96.00:98.60" ],
     "bottomIdeology" : [ "feminismo-libertario:24.70:0.00" ],
     "personalities" : [ "dom-manuel-i:100.00:99.90", "louis-xiv:97.00:99.50", "miguel-primo-de-rivera:97.00:99.50", "jose-antonio-primo-de-rivera:96.90:99.20", "constantino-o-grande:96.70:99.00", "leon-degrell:96.40:98.80", "emilio-medici:96.20:98.50", "henrique-viii:96.00:98.30" ],
     "personalityDims" : [ "political:louis-xiv:97.00", "social:raphael-machado:91.10", "economic:miguel-primo-de-rivera:97.00" ],
@@ -10361,7 +10361,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.00"
+      "abovePercent" : "98.60"
     },
     "common" : {
       "axisId" : "controle",
@@ -10420,7 +10420,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.70"
+      "abovePercent" : "56.10"
     },
     "tension" : {
       "first" : "Poder:Ordem",
@@ -10690,7 +10690,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "57.10"
+      "abovePercent" : "56.80"
     },
     "tension" : null
   },
@@ -10826,7 +10826,7 @@
   "personality:chiang-kai-shek" : {
     "v" : "10.00,12.50,87.50,80.00,82.50,23.80,38.80,71.20,71.20,23.80,12.50,55.00",
     "religion" : "protestant",
-    "ideologies" : [ "imperialismo:97.70:99.70", "integralismo-brasileiro:97.50:99.30", "conservadorismo-autoritario:96.70:98.30", "bonapartismo:96.70:98.30" ],
+    "ideologies" : [ "imperialismo:97.70:99.70", "integralismo-brasileiro:97.50:99.30", "monarquismo-absoluto:97.10:98.60", "conservadorismo-autoritario:96.70:98.00" ],
     "bottomIdeology" : [ "tecno-anarquismo:24.50:0.00" ],
     "personalities" : [ "chiang-kai-shek:100.00:99.90", "henrique-viii:97.00:99.00", "hendrik-verwoerd:96.80:98.80", "gustavo-ii-adolfo:96.60:98.50", "cristiano-iv:95.90:97.20", "park-chung-hee:95.80:97.10", "giovanni-gentile:95.60:96.80", "carlos-x-gustavo:95.10:96.10" ],
     "personalityDims" : [ "political:henrique-viii:97.00", "social:hegel:91.00", "economic:hendrik-verwoerd:96.80" ],
@@ -10987,7 +10987,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.90"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "comercio",
@@ -11085,7 +11085,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "comercio",
@@ -11193,7 +11193,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.70"
+      "abovePercent" : "56.10"
     },
     "tension" : {
       "first" : "Imigração:Multicultura",
@@ -11471,7 +11471,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.90"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -12076,7 +12076,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.70"
+      "abovePercent" : "56.10"
     },
     "tension" : {
       "first" : "Estrutura:Centralização",
@@ -12138,7 +12138,7 @@
   "personality:saddam-hussein" : {
     "v" : "10.40,17.40,89.80,78.10,93.30,24.50,80.40,85.00,81.20,33.70,19.00,74.90",
     "religion" : "sunni",
-    "ideologies" : [ "fascismo:95.50:98.30", "monarquismo-absoluto:94.70:97.30", "conservadorismo-autoritario:94.60:97.00", "socialismo-baathista:94.50:96.60" ],
+    "ideologies" : [ "fascismo:95.50:98.30", "conservadorismo-autoritario:94.60:97.30", "socialismo-baathista:94.50:97.00", "nacional-bolchevismo:94.80:97.60" ],
     "bottomIdeology" : [ "feminismo-libertario:24.20:0.00" ],
     "personalities" : [ "saddam-hussein:100.00:99.90", "qin-shi-huang:97.40:99.60", "mussolini:97.20:99.40", "giovanni-gentile:96.50:98.80", "ramiro-ledesma-ramos:96.00:98.50", "alparslan-turkes:94.80:97.80", "bashar-al-assad:94.60:97.70", "vladimir-zhirinovsky:94.50:97.60" ],
     "personalityDims" : [ "political:qin-shi-huang:97.40", "social:raphael-machado:90.20", "economic:mussolini:97.20" ],
@@ -12303,7 +12303,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "63.50"
+      "abovePercent" : "63.20"
     },
     "tension" : null
   },
@@ -12520,7 +12520,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "77.40"
+      "abovePercent" : "77.70"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -12790,7 +12790,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "controle",
@@ -13133,7 +13133,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "controle",
@@ -13893,7 +13893,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -14040,7 +14040,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.90"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "comercio",
@@ -15485,7 +15485,7 @@
   "personality:cristovao-colombo" : {
     "v" : "23.50,17.40,77.90,89.60,81.40,13.80,29.20,76.70,76.40,1.00,7.70,68.90",
     "religion" : "catholic",
-    "ideologies" : [ "colonialismo:97.50:99.70", "conservadorismo-autoritario:96.90:99.30", "monarquismo-absoluto:96.60:99.00", "imperialismo:94.60:98.00" ],
+    "ideologies" : [ "colonialismo:97.50:99.70", "monarquismo-absoluto:96.90:99.00", "conservadorismo-autoritario:96.90:99.00", "imperialismo:94.60:98.00" ],
     "bottomIdeology" : [ "tecno-anarquismo:26.20:0.00" ],
     "personalities" : [ "cristovao-colombo:100.00:99.90", "henrique-viii:98.10:99.80", "leon-degrell:97.50:99.60", "louis-xiv:97.10:99.20", "emilio-medici:96.60:99.00", "constantino-o-grande:95.60:98.60", "dom-manuel-i:95.30:98.30", "ante-pavelic:95.00:97.90" ],
     "personalityDims" : [ "political:henrique-viii:98.10", "social:joseph-de-maistre:87.90", "economic:leon-degrell:97.50" ],
@@ -16424,7 +16424,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -17828,7 +17828,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -18196,7 +18196,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "economia",
@@ -18213,7 +18213,7 @@
   "personality:imperador-meiji" : {
     "v" : "6.60,19.80,87.60,76.50,89.80,13.80,37.50,51.70,70.50,10.50,26.80,83.20",
     "religion" : "other",
-    "ideologies" : [ "imperialismo:97.60:99.70", "bonapartismo:95.80:99.00", "colonialismo:95.20:98.60", "conservadorismo-autoritario:93.80:98.30" ],
+    "ideologies" : [ "imperialismo:97.60:99.70", "bonapartismo:95.80:99.00", "colonialismo:95.20:98.60", "monarquismo-absoluto:94.70:98.30" ],
     "bottomIdeology" : [ "anarcossindicalismo:24.80:0.00" ],
     "personalities" : [ "imperador-meiji:100.00:99.90", "napoleao-bonaparte:94.90:98.80", "hideki-tojo:93.70:97.70", "julio-cesar:93.00:97.20", "vladimir-zhirinovsky:92.60:96.90", "guillaume-faye:92.10:96.40", "giovanni-gentile:91.60:96.20", "hitler:91.00:95.50" ],
     "personalityDims" : [ "political:napoleao-bonaparte:94.90", "social:yukio-mishima:85.60", "economic:hideki-tojo:93.70" ],
@@ -18325,7 +18325,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "100.00"
+      "abovePercent" : "99.70"
     },
     "common" : {
       "axisId" : "moral",
@@ -19219,7 +19219,7 @@
   "personality:gustavo-ii-adolfo" : {
     "v" : "20.90,21.00,78.10,69.40,86.20,11.40,45.90,82.60,71.70,2.10,8.90,64.10",
     "religion" : "protestant",
-    "ideologies" : [ "conservadorismo-autoritario:97.50:99.70", "monarquismo-absoluto:96.50:98.60", "integralismo-brasileiro:96.20:98.30", "imperialismo:96.10:98.00" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.50:99.70", "monarquismo-absoluto:96.80:99.00", "integralismo-brasileiro:96.20:98.30", "imperialismo:96.10:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:25.50:0.00" ],
     "personalities" : [ "gustavo-ii-adolfo:100.00:99.90", "henrique-viii:97.20:99.10", "cristiano-iv:97.00:98.80", "carlos-x-gustavo:96.90:98.70", "chiang-kai-shek:96.60:98.40", "hendrik-verwoerd:96.40:98.30", "guilherme-ii-da-alemanha:96.00:97.60", "carlos-i-inglaterra:95.90:97.30" ],
     "personalityDims" : [ "political:henrique-viii:97.20", "social:raphael-machado:90.90", "economic:cristiano-iv:97.00" ],
@@ -19262,7 +19262,7 @@
   "personality:carlos-x-gustavo" : {
     "v" : "15.10,12.60,81.40,74.10,94.50,9.00,62.50,81.40,86.00,17.60,12.50,64.10",
     "religion" : "protestant",
-    "ideologies" : [ "monarquismo-absoluto:98.00:99.30", "conservadorismo-autoritario:97.70:99.00", "imperialismo:94.90:96.30", "nacional-socialismo:94.90:96.30" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.70:99.30", "monarquismo-absoluto:97.20:98.30", "imperialismo:94.90:96.30", "nacional-socialismo:94.90:96.30" ],
     "bottomIdeology" : [ "feminismo-libertario:24.20:0.00" ],
     "personalities" : [ "carlos-x-gustavo:100.00:99.90", "guilherme-ii-da-alemanha:98.20:99.50", "gregor-strasser:97.00:98.30", "henrique-viii:97.00:98.30", "gustavo-ii-adolfo:96.90:98.20", "gottfried-feder:96.70:98.10", "mussolini:97.00:98.30", "qin-shi-huang:95.80:97.10" ],
     "personalityDims" : [ "political:guilherme-ii-da-alemanha:98.20", "social:hegel:89.20", "economic:gregor-strasser:97.00" ],
@@ -19305,7 +19305,7 @@
   "personality:henrique-viii" : {
     "v" : "10.40,9.00,86.20,75.30,92.10,10.20,32.80,77.90,76.40,12.90,12.50,64.10",
     "religion" : "catholic,protestant",
-    "ideologies" : [ "monarquismo-absoluto:97.90:99.70", "colonialismo:97.00:99.00", "conservadorismo-autoritario:96.90:98.60", "imperialismo:96.40:98.30" ],
+    "ideologies" : [ "monarquismo-absoluto:98.30:99.70", "colonialismo:97.00:99.00", "conservadorismo-autoritario:96.90:98.60", "imperialismo:96.40:98.30" ],
     "bottomIdeology" : [ "tecno-anarquismo:26.00:0.00" ],
     "personalities" : [ "henrique-viii:100.00:99.90", "emilio-medici:98.50:99.80", "constantino-o-grande:98.20:99.50", "louis-xiv:98.20:99.50", "cristovao-colombo:98.10:99.40", "leon-degrell:97.40:99.10", "gustavo-ii-adolfo:97.20:99.00", "guilherme-ii-da-alemanha:97.10:98.90" ],
     "personalityDims" : [ "political:emilio-medici:98.50", "social:hegel:87.60", "economic:constantino-o-grande:98.20" ],
@@ -19354,7 +19354,7 @@
   "personality:guilherme-ii-da-alemanha" : {
     "v" : "19.70,9.00,84.00,92.00,92.10,11.40,57.80,75.50,78.80,11.70,7.70,72.50",
     "religion" : "protestant",
-    "ideologies" : [ "monarquismo-absoluto:97.60:99.30", "conservadorismo-autoritario:97.20:99.00", "nacional-socialismo:95.90:97.60", "colonialismo:95.40:97.30" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.20:99.30", "monarquismo-absoluto:96.30:98.30", "nacional-socialismo:95.90:97.60", "colonialismo:95.40:97.30" ],
     "bottomIdeology" : [ "feminismo-libertario:25.10:0.00" ],
     "personalities" : [ "guilherme-ii-da-alemanha:100.00:99.90", "carlos-x-gustavo:98.20:99.40", "henrique-viii:97.10:99.00", "gottfried-feder:96.60:98.60", "gregor-strasser:96.10:98.20", "gustavo-ii-adolfo:96.00:98.10", "hitler:95.90:97.80", "mussolini:96.10:98.20" ],
     "personalityDims" : [ "political:carlos-x-gustavo:98.20", "social:raphael-machado:89.00", "economic:henrique-viii:97.10" ],
@@ -19397,7 +19397,7 @@
   "personality:constantino-o-grande" : {
     "v" : "14.00,4.30,91.00,63.40,92.10,5.50,50.60,80.20,70.50,8.10,13.70,65.30",
     "religion" : "catholic,orthodox",
-    "ideologies" : [ "nacionalismo-putinista:97.70:99.70", "monarquismo-absoluto:97.10:99.30", "conservadorismo-autoritario:96.60:98.60", "falangismo:95.90:98.30" ],
+    "ideologies" : [ "monarquismo-absoluto:98.00:99.70", "nacionalismo-putinista:97.70:99.30", "conservadorismo-autoritario:96.60:98.60", "falangismo:95.90:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:25.80:0.00" ],
     "personalities" : [ "constantino-o-grande:100.00:99.90", "henrique-viii:98.20:99.80", "emilio-medici:98.10:99.60", "louis-xiv:97.50:99.40", "dmitry-medvedev:97.40:99.10", "leon-degrell:97.40:99.10", "dom-manuel-i:96.70:98.70", "putin:96.70:98.70" ],
     "personalityDims" : [ "political:henrique-viii:98.20", "social:zakhar-prilepin:90.60", "economic:emilio-medici:98.10" ],
@@ -19423,7 +19423,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -19808,7 +19808,7 @@
   "personality:carlos-i-inglaterra" : {
     "v" : "37.80,11.40,87.40,58.70,71.90,25.70,36.30,76.70,66.90,3.30,14.90,59.50",
     "religion" : "protestant",
-    "ideologies" : [ "reacionarismo:95.60:99.00", "integralismo-brasileiro:94.20:98.30", "cesarismo:94.20:98.30", "corporativismo:93.30:97.60" ],
+    "ideologies" : [ "reacionarismo:95.60:99.00", "integralismo-brasileiro:94.20:98.30", "monarquismo-absoluto:94.10:98.00", "cesarismo:94.20:98.30" ],
     "bottomIdeology" : [ "tecno-anarquismo:24.80:0.00" ],
     "personalities" : [ "carlos-i-inglaterra:100.00:99.90", "cristiano-iv:97.00:99.60", "gustavo-ii-adolfo:95.90:99.20", "chiang-kai-shek:94.70:97.90", "hendrik-verwoerd:93.50:96.40", "henrique-viii:93.20:96.00", "daniel-ortega:92.90:95.80", "bismarck:91.20:93.50" ],
     "personalityDims" : [ "political:cristiano-iv:97.00", "social:raphael-machado:89.90", "economic:gustavo-ii-adolfo:95.90" ],
@@ -20305,7 +20305,7 @@
   "personality:francisco-i-da-austria" : {
     "v" : "22.30,3.10,89.80,57.50,68.30,9.00,45.90,69.50,78.80,8.10,7.70,36.90",
     "religion" : "catholic",
-    "ideologies" : [ "integralismo-brasileiro:97.40:99.70", "nacionalismo-salazarista:95.90:99.30", "falangismo:94.50:98.60", "monarquismo-absoluto:93.90:98.30" ],
+    "ideologies" : [ "integralismo-brasileiro:97.40:99.70", "monarquismo-absoluto:96.30:99.30", "nacionalismo-salazarista:95.90:99.00", "falangismo:94.50:98.30" ],
     "bottomIdeology" : [ "tecno-comunismo:23.00:0.00" ],
     "personalities" : [ "francisco-i-da-austria:100.00:99.90", "plinio-salgado:97.40:99.80", "filipe-ii-da-espanha:96.60:99.70", "justiniano-i:96.20:99.60", "salazar:95.50:99.10", "dom-joao-iv-portugal:95.50:99.10", "carl-schmitt:95.90:99.50", "jose-antonio-primo-de-rivera:95.00:98.60" ],
     "personalityDims" : [ "political:plinio-salgado:97.40", "social:joseph-de-maistre:93.00", "economic:filipe-ii-da-espanha:96.60" ],
@@ -20331,7 +20331,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "100.00"
+      "abovePercent" : "99.70"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -20846,7 +20846,7 @@
       "dominantPole" : "Intervenção",
       "balanced" : false,
       "abovePole" : "Intervenção",
-      "abovePercent" : "93.60"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "representacao",
@@ -21182,7 +21182,7 @@
   "personality:leon-degrell" : {
     "v" : "21.10,17.40,88.60,90.80,91.00,15.00,54.30,79.00,75.60,8.10,11.30,64.10",
     "religion" : "catholic",
-    "ideologies" : [ "conservadorismo-autoritario:98.80:99.30", "monarquismo-absoluto:97.70:98.60", "falangismo:97.40:98.30", "integralismo-brasileiro:95.50:97.60" ],
+    "ideologies" : [ "conservadorismo-autoritario:98.80:99.30", "falangismo:97.40:98.60", "monarquismo-absoluto:97.20:98.30", "integralismo-brasileiro:95.50:97.60" ],
     "bottomIdeology" : [ "feminismo-libertario:25.10:0.00" ],
     "personalities" : [ "leon-degrell:100.00:99.90", "louis-xiv:97.80:99.10", "emilio-medici:97.60:99.00", "ante-pavelic:97.50:98.80", "cristovao-colombo:97.50:98.80", "constantino-o-grande:97.40:98.30", "henrique-viii:97.40:98.30", "gregor-strasser:97.10:98.20" ],
     "personalityDims" : [ "political:louis-xiv:97.80", "social:raphael-machado:90.60", "economic:emilio-medici:97.60" ],
@@ -21208,7 +21208,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.60"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "economia",
@@ -21251,7 +21251,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "economia",
@@ -22156,7 +22156,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.40"
+      "abovePercent" : "55.10"
     },
     "tension" : {
       "first" : "Representação:Democracia",
@@ -23715,7 +23715,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.60"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "comercio",
@@ -24028,7 +24028,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -25370,7 +25370,7 @@
     "v" : "55.70,89.40,34.10,16.40,21.70,66.00,68.70,59.20,31.80,82.10,75.20,63.10",
     "religion" : "hinduism",
     "ideologies" : [ "socialismo-liberal:97.50:99.70", "internacionalismo:97.20:99.30", "liberalismo-social:95.90:99.00", "tecnoprogressismo:95.30:98.60" ],
-    "bottomIdeology" : [ "monarquismo-absoluto:32.40:2.40" ],
+    "bottomIdeology" : [ "monarquismo-absoluto:31.60:2.00" ],
     "personalities" : [ "amartya-sen:100.00:99.90", "jose-luis-rodriguez-zapatero:98.80:99.80", "thomas-paine:98.40:99.70", "peter-singer:97.60:99.40", "stephen-hawking:97.70:99.50", "glenn-greenwald:97.50:99.20", "robert-owen:97.90:99.60", "rosselli:96.70:99.00" ],
     "personalityDims" : [ "political:jose-luis-rodriguez-zapatero:98.80", "social:peter-singer:97.60", "economic:robert-owen:97.90" ],
     "bottomPersonalities" : [ "pol-pot:34.30:1.50", "qin-shi-huang:35.10:2.30", "mussolini:35.40:2.90" ],
@@ -25781,7 +25781,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.60"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "economia",
@@ -26557,7 +26557,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "54.70"
+      "abovePercent" : "55.10"
     },
     "tension" : {
       "first" : "Controle:Regulação",
@@ -27182,7 +27182,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "61.10"
+      "abovePercent" : "60.80"
     },
     "tension" : {
       "first" : "Controle:Livre mercado",
@@ -27515,7 +27515,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "moral",
@@ -28618,7 +28618,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.60"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -29021,7 +29021,7 @@
   "personality:dmitry-medvedev" : {
     "v" : "12.80,17.40,91.00,83.70,96.90,9.00,51.80,73.10,83.60,22.40,8.90,68.90",
     "religion" : "orthodox",
-    "ideologies" : [ "nacionalismo-putinista:99.40:99.70", "conservadorismo-autoritario:97.70:99.30", "monarquismo-absoluto:97.40:99.00", "nacionalismo-metaxista:96.70:98.30" ],
+    "ideologies" : [ "nacionalismo-putinista:99.40:99.70", "conservadorismo-autoritario:97.70:99.30", "monarquismo-absoluto:97.30:99.00", "nacionalismo-metaxista:96.70:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:25.50:0.00" ],
     "personalities" : [ "dmitry-medvedev:100.00:99.90", "putin:98.20:99.20", "constantino-o-grande:97.40:98.90", "ioannis-metaxas:96.70:98.40", "mussolini:97.20:98.80", "giovanni-gentile:96.40:97.70", "aleksandr-dugin:95.10:96.40", "zakhar-prilepin:94.50:96.10" ],
     "personalityDims" : [ "political:putin:98.20", "social:zakhar-prilepin:94.50", "economic:ioannis-metaxas:96.70" ],
@@ -29057,7 +29057,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.40"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -29438,7 +29438,7 @@
   "personality:miguel-primo-de-rivera" : {
     "v" : "11.60,19.80,80.20,75.30,70.70,28.10,60.20,83.80,91.10,15.20,12.50,64.10",
     "religion" : "catholic",
-    "ideologies" : [ "falangismo:99.20:99.70", "conservadorismo-autoritario:97.80:99.00", "monarquismo-absoluto:97.10:98.60", "integralismo-brasileiro:96.50:98.00" ],
+    "ideologies" : [ "falangismo:99.20:99.70", "conservadorismo-autoritario:97.80:99.00", "monarquismo-absoluto:96.50:98.00", "integralismo-brasileiro:96.50:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:23.60:0.00" ],
     "personalities" : [ "miguel-primo-de-rivera:100.00:99.90", "jose-antonio-primo-de-rivera:98.00:99.60", "dom-manuel-i:97.00:99.10", "gregor-strasser:96.80:98.90", "stepan-bandera:96.80:98.90", "plinio-salgado:96.50:98.40", "roman-dmowski:96.50:98.40", "gustavo-barroso:97.00:99.10" ],
     "personalityDims" : [ "political:jose-antonio-primo-de-rivera:98.00", "social:charles-coughlin:90.90", "economic:dom-manuel-i:97.00" ],
@@ -29720,7 +29720,7 @@
   "personality:heinrich-himmler" : {
     "v" : "2.00,4.30,87.40,97.10,96.90,4.30,59.00,85.00,96.70,31.30,15.50,36.90",
     "religion" : "other",
-    "ideologies" : [ "nazismo-esoterico:99.40:99.70", "fascismo:96.40:99.30", "nacional-socialismo:95.40:99.00", "monarquismo-absoluto:94.50:98.00" ],
+    "ideologies" : [ "nazismo-esoterico:99.40:99.70", "fascismo:96.40:99.30", "nacional-socialismo:95.40:99.00", "fascismo-japones:94.40:98.00" ],
     "bottomIdeology" : [ "tecno-neoliberalismo:22.30:0.00" ],
     "personalities" : [ "heinrich-himmler:100.00:99.90", "gottfried-feder:96.40:99.70", "mussolini:96.30:99.60", "hitler:95.40:99.50", "hideki-tojo:94.90:99.20", "stepan-bandera:94.00:98.70", "kita-ikki:93.50:98.50", "giovanni-gentile:94.40:99.00" ],
     "personalityDims" : [ "political:gottfried-feder:96.40", "social:yukio-mishima:89.20", "economic:mussolini:96.30" ],
@@ -29746,7 +29746,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "economia",
@@ -31518,7 +31518,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "87.20"
+      "abovePercent" : "87.50"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -31561,7 +31561,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "87.20"
+      "abovePercent" : "87.50"
     },
     "common" : {
       "axisId" : "poder",
@@ -32577,7 +32577,7 @@
   "personality:jorge-rafael-videla" : {
     "v" : "14.00,11.40,93.30,78.90,88.60,24.50,29.10,44.40,29.10,3.30,5.30,64.10",
     "religion" : "catholic",
-    "ideologies" : [ "neoliberalismo-autoritario:94.00:99.70", "capitalismo-autoritario:92.50:99.30", "capitalismo-dinastico:89.70:99.00", "colonialismo:89.10:98.30" ],
+    "ideologies" : [ "neoliberalismo-autoritario:94.00:99.70", "capitalismo-autoritario:92.50:99.30", "capitalismo-dinastico:89.70:99.00", "monarquismo-absoluto:89.30:98.60" ],
     "bottomIdeology" : [ "anarco-naturalismo:24.50:0.00" ],
     "personalities" : [ "jorge-rafael-videla:100.00:99.90", "augusto-pinochet:97.00:99.80", "castelo-branco:93.00:99.60", "filipe-ii-da-espanha:91.60:99.10", "emilio-medici:91.30:98.90", "napoleao-iii:90.90:98.60", "ferdinand-marcos:90.80:98.30", "jose-antonio-kast:90.80:98.30" ],
     "personalityDims" : [ "political:augusto-pinochet:97.00", "social:joseph-de-maistre:88.60", "economic:castelo-branco:93.00" ],
@@ -32987,7 +32987,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "54.70"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -33986,7 +33986,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "69.90"
+      "abovePercent" : "70.30"
     },
     "tension" : {
       "first" : "Controle:Regulação",
@@ -34900,7 +34900,7 @@
   "personality:ioannis-metaxas" : {
     "v" : "9.20,24.50,88.60,83.70,75.50,29.30,62.50,86.20,88.30,6.90,6.50,64.10",
     "religion" : "orthodox",
-    "ideologies" : [ "nacionalismo-metaxista:100.00:99.70", "conservadorismo-autoritario:99.00:99.30", "monarquismo-absoluto:98.10:98.60", "nacionalismo-putinista:97.50:98.30" ],
+    "ideologies" : [ "nacionalismo-metaxista:100.00:99.70", "conservadorismo-autoritario:99.00:99.30", "nacionalismo-putinista:97.50:98.60", "monarquismo-absoluto:96.50:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:23.20:0.00" ],
     "personalities" : [ "ioannis-metaxas:100.00:99.90", "putin:97.30:99.20", "dmitry-medvedev:96.70:98.70", "aleksandr-dugin:95.80:97.50", "georgios-papadopoulos:95.30:97.00", "constantino-o-grande:95.20:96.90", "corneliu-zelea-codreanu:93.70:95.80", "lukashenko:93.60:95.50" ],
     "personalityDims" : [ "political:dmitry-medvedev:96.70", "social:zakhar-prilepin:93.90", "economic:georgios-papadopoulos:95.30" ],
@@ -34926,7 +34926,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -35084,7 +35084,7 @@
   "personality:georgios-papadopoulos" : {
     "v" : "12.20,12.70,90.80,78.60,69.00,33.60,45.40,68.80,65.80,10.40,6.20,63.50",
     "religion" : "orthodox",
-    "ideologies" : [ "integralismo-brasileiro:96.30:99.70", "conservadorismo-autoritario:96.00:99.30", "monarquismo-absoluto:95.50:98.30", "nacionalismo-putinista:95.40:98.00" ],
+    "ideologies" : [ "integralismo-brasileiro:96.30:99.70", "conservadorismo-autoritario:96.00:99.30", "monarquismo-absoluto:95.90:98.60", "nacionalismo-putinista:95.40:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:24.60:0.00" ],
     "personalities" : [ "georgios-papadopoulos:100.00:99.90", "putin:96.30:98.60", "boris-iii:95.40:96.80", "ioannis-metaxas:95.30:96.60", "justiniano-i:95.00:96.30", "nicolau-ii:95.00:96.30", "lukashenko:94.60:95.60", "constantino-o-grande:94.50:95.40" ],
     "personalityDims" : [ "political:boris-iii:95.40", "social:raphael-machado:89.40", "economic:ioannis-metaxas:95.30" ],
@@ -35268,7 +35268,7 @@
   "personality:ante-pavelic" : {
     "v" : "9.30,9.70,85.80,97.60,92.80,7.40,57.60,86.90,84.80,12.50,8.10,66.60",
     "religion" : "catholic",
-    "ideologies" : [ "nacional-socialismo:97.40:99.30", "monarquismo-absoluto:97.30:99.00", "conservadorismo-autoritario:96.60:98.30", "colonialismo:95.50:97.00" ],
+    "ideologies" : [ "nacional-socialismo:97.40:99.30", "conservadorismo-autoritario:96.60:98.60", "colonialismo:95.50:97.30", "fascismo:95.80:97.60" ],
     "bottomIdeology" : [ "feminismo-libertario:25.50:0.00" ],
     "personalities" : [ "ante-pavelic:100.00:99.90", "leon-degrell:97.50:99.60", "hitler:97.40:99.40", "louis-xiv:97.10:99.10", "gottfried-feder:96.80:98.90", "henrique-viii:95.90:98.40", "gregor-strasser:95.80:98.30", "mussolini:96.30:98.60" ],
     "personalityDims" : [ "political:leon-degrell:97.50", "social:raphael-machado:87.40", "economic:hitler:97.40" ],
@@ -35311,7 +35311,7 @@
   "personality:kita-ikki" : {
     "v" : "13.00,16.20,79.50,78.80,93.60,6.60,87.60,87.40,81.00,24.40,23.50,63.00",
     "religion" : "buddhism,other",
-    "ideologies" : [ "monarquismo-absoluto:94.60:98.30", "nacional-bolchevismo:94.70:98.60", "fascismo:94.50:98.00", "fascismo-japones:94.40:97.30" ],
+    "ideologies" : [ "nacional-bolchevismo:94.70:98.60", "fascismo:94.50:98.30", "fascismo-japones:94.40:97.60", "conservadorismo-autoritario:94.00:97.00" ],
     "bottomIdeology" : [ "feminismo-libertario:24.10:0.00" ],
     "personalities" : [ "kita-ikki:100.00:99.90", "gottfried-feder:97.10:99.50", "mussolini:97.20:99.60", "hideki-tojo:96.10:99.10", "stepan-bandera:96.00:99.00", "qin-shi-huang:96.30:99.20", "giovanni-gentile:95.20:98.20", "ramiro-ledesma-ramos:94.50:97.70" ],
     "personalityDims" : [ "political:gottfried-feder:97.10", "social:raphael-machado:91.40", "economic:mussolini:97.20" ],
@@ -35354,7 +35354,7 @@
   "personality:hideki-tojo" : {
     "v" : "8.30,13.00,90.50,84.50,93.50,10.10,52.20,86.40,87.10,20.80,18.80,71.40",
     "religion" : "buddhism,other",
-    "ideologies" : [ "monarquismo-absoluto:97.70:99.30", "nacional-socialismo:97.40:99.00", "conservadorismo-autoritario:97.10:98.60", "fascismo-japones:97.00:98.00" ],
+    "ideologies" : [ "nacional-socialismo:97.40:99.30", "conservadorismo-autoritario:97.10:99.00", "fascismo-japones:97.00:98.30", "monarquismo-absoluto:96.80:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:26.10:0.00" ],
     "personalities" : [ "hideki-tojo:100.00:99.90", "mussolini:98.40:99.50", "hitler:97.40:98.50", "gottfried-feder:97.40:98.50", "qin-shi-huang:97.40:98.50", "giovanni-gentile:96.50:97.90", "kita-ikki:96.10:97.80", "stepan-bandera:95.30:97.20" ],
     "personalityDims" : [ "political:mussolini:98.40", "social:raphael-machado:87.70", "economic:hitler:97.40" ],
@@ -35390,7 +35390,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.10"
+      "abovePercent" : "54.70"
     },
     "tension" : null
   },
@@ -35433,7 +35433,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.10"
+      "abovePercent" : "54.70"
     },
     "tension" : null
   },
@@ -35907,7 +35907,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "73.30"
+      "abovePercent" : "73.60"
     },
     "common" : {
       "axisId" : "religiao",
@@ -36101,7 +36101,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "54.70"
+      "abovePercent" : "55.10"
     },
     "tension" : {
       "first" : "Representação:Democracia",
@@ -37090,7 +37090,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "comercio",
@@ -37291,7 +37291,7 @@
   "personality:ali-khamenei" : {
     "v" : "8.70,30.10,86.50,73.90,75.00,21.70,55.50,74.80,79.40,1.50,11.20,58.50",
     "religion" : "shia",
-    "ideologies" : [ "conservadorismo-autoritario:98.30:99.30", "teocratismo-islamico:96.90:98.30", "monarquismo-absoluto:96.50:98.00", "corporativismo:95.70:97.30" ],
+    "ideologies" : [ "conservadorismo-autoritario:98.30:99.30", "teocratismo-islamico:96.90:98.30", "monarquismo-absoluto:96.00:97.60", "corporativismo:95.70:97.30" ],
     "bottomIdeology" : [ "feminismo-libertario:23.80:0.00" ],
     "personalities" : [ "ali-khamenei:100.00:99.90", "abdul-malik-al-houthi:97.00:98.70", "khomeini:95.70:97.10", "mahmoud-ahmadinejad:94.30:94.90", "vladimir-zhirinovsky:92.20:92.40", "giovanni-gentile:92.00:92.20", "raphael-machado:92.20:92.40", "mussolini:91.00:90.70" ],
     "personalityDims" : [ "political:mahmoud-ahmadinejad:94.30", "social:khomeini:95.70", "economic:vladimir-zhirinovsky:92.20" ],
@@ -37805,7 +37805,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "54.70"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -38065,7 +38065,7 @@
       "dominantPole" : "Intervenção",
       "balanced" : false,
       "abovePole" : "Intervenção",
-      "abovePercent" : "92.60"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -38308,7 +38308,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.10"
+      "abovePercent" : "54.70"
     },
     "tension" : null
   },
@@ -38672,7 +38672,7 @@
       "dominantPole" : "Ordem",
       "balanced" : false,
       "abovePole" : "Ordem",
-      "abovePercent" : "89.20"
+      "abovePercent" : "88.90"
     },
     "common" : {
       "axisId" : "comercio",
@@ -39205,7 +39205,7 @@
       "dominantPole" : "Militarismo",
       "balanced" : false,
       "abovePole" : "Militarismo",
-      "abovePercent" : "88.20"
+      "abovePercent" : "88.50"
     },
     "common" : {
       "axisId" : "moral",
@@ -39363,7 +39363,7 @@
   "personality:ms-golwalkar" : {
     "v" : "11.90,42.40,76.00,89.30,86.90,27.60,45.80,68.60,90.00,8.60,10.00,33.40",
     "religion" : "hinduism",
-    "ideologies" : [ "conservadorismo-autoritario:96.00:98.60", "populismo-de-direita:94.60:97.30", "nacionalismo-hindu:93.20:95.90", "monarquismo-absoluto:92.70:94.90" ],
+    "ideologies" : [ "conservadorismo-autoritario:96.00:98.60", "populismo-de-direita:94.60:97.30", "nacionalismo-hindu:93.20:95.90", "corporativismo:92.70:95.30" ],
     "bottomIdeology" : [ "tecno-comunismo:23.00:0.00" ],
     "personalities" : [ "ms-golwalkar:100.00:99.90", "yogi-adityanath:93.60:97.00", "saigo-takamori:92.60:95.40", "chanakya:91.40:93.80", "martin-heidegger:90.60:93.00", "raphael-machado:91.40:93.80", "vladimir-zhirinovsky:89.00:90.30", "eric-zemmour:88.90:89.80" ],
     "personalityDims" : [ "political:saigo-takamori:92.60", "social:martin-heidegger:90.60", "economic:vladimir-zhirinovsky:89.00" ],
@@ -39389,7 +39389,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.60"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "controle",
@@ -39561,7 +39561,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "89.90"
+      "abovePercent" : "90.20"
     },
     "common" : {
       "axisId" : "comercio",
@@ -41431,7 +41431,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "poder",
@@ -41842,7 +41842,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.90"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "representacao",
@@ -43912,14 +43912,14 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "61.10"
+      "abovePercent" : "60.80"
     },
     "tension" : null
   },
   "ideology:falangismo" : {
     "v" : "12.30,17.10,81.30,78.10,76.60,26.60,65.00,80.80,87.80,8.70,11.70,57.40",
     "religion" : "catholic",
-    "ideologies" : [ "falangismo:100.00:99.70", "conservadorismo-autoritario:98.60:99.00", "monarquismo-absoluto:98.00:98.60", "integralismo-brasileiro:97.40:97.60" ],
+    "ideologies" : [ "falangismo:100.00:99.70", "conservadorismo-autoritario:98.60:99.00", "integralismo-brasileiro:97.40:98.00", "monarquismo-absoluto:96.90:97.60" ],
     "bottomIdeology" : [ "feminismo-libertario:22.60:0.00" ],
     "personalities" : [ "miguel-primo-de-rivera:99.20:99.90", "jose-antonio-primo-de-rivera:98.80:99.70", "gustavo-barroso:98.50:99.60", "stepan-bandera:98.10:99.20", "gregor-strasser:97.70:99.10", "dom-manuel-i:97.50:98.80", "leon-degrell:97.40:98.60", "plinio-salgado:97.40:98.60" ],
     "personalityDims" : [ "political:jose-antonio-primo-de-rivera:98.80", "social:charles-coughlin:90.70", "economic:stepan-bandera:98.10" ],
@@ -43945,7 +43945,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.20"
+      "abovePercent" : "91.60"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -43988,7 +43988,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -43998,7 +43998,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.40"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -44193,45 +44193,45 @@
     }
   },
   "ideology:monarquismo-absoluto" : {
-    "v" : "1.20,6.20,81.50,82.50,81.20,18.80,52.50,83.80,83.80,6.20,7.50,57.50",
+    "v" : "11.00,2.50,88.30,70.90,80.00,17.00,41.10,72.90,89.50,9.90,9.90,58.40",
     "religion" : "catholic,protestant,orthodox,judaism,sunni,shia,buddhism,hinduism,other",
-    "ideologies" : [ "monarquismo-absoluto:100.00:99.70", "conservadorismo-autoritario:98.40:99.30", "nacionalismo-metaxista:98.10:99.00", "falangismo:98.00:98.60" ],
-    "bottomIdeology" : [ "feminismo-libertario:24.20:0.00" ],
-    "personalities" : [ "louis-xiv:99.50:99.90", "ioannis-metaxas:98.10:99.80", "carlos-x-gustavo:98.00:99.70", "henrique-viii:97.90:99.60", "hideki-tojo:97.70:99.40", "leon-degrell:97.70:99.40", "guilherme-ii-da-alemanha:97.60:99.10", "putin:97.60:99.10" ],
-    "personalityDims" : [ "political:ioannis-metaxas:98.10", "social:ali-khamenei:96.50", "economic:carlos-x-gustavo:98.00" ],
-    "bottomPersonalities" : [ "ezra-heywood:24.10:0.00", "satoshi-nakamoto:25.90:0.10", "john-mcafee:25.90:0.10" ],
-    "personalityContrast" : [ "putin:97.60:99.10" ],
-    "countryGroups" : [ "current:russia:political:mianmar:97.20|social:ira:96.70|economic:bielorrussia:93.70", "historical:espanha-primo-de-rivera:political:imperio-do-japao:98.80|social:vice-reino-da-nova-espanha:98.30|economic:nova-franca:98.40", "region:caxemira:political:daguestao:94.50|social:tchetchenia:97.90|economic:tibete-china:84.80" ],
-    "countryTop" : [ "russia:98.50:99.20" ],
-    "countryHistorical" : [ "espanha-primo-de-rivera:99.10:99.70" ],
-    "countries" : [ "espanha-primo-de-rivera:99.10:99.70", "imperio-do-japao:98.80:99.50", "russia:98.50:99.20" ],
-    "countryDims" : [ "political:imperio-do-japao:98.80", "social:mianmar:98.30", "economic:nova-franca:98.40" ],
-    "bottomCountries" : [ "eua-oregon:29.30:0.00", "prospera:29.90:0.30", "suica:30.60:0.50" ],
-    "partyTop" : [ "russia-unida:96.80:99.00" ],
-    "partyHistorical" : [ "casa-de-bourbon-franca:98.40:99.70" ],
-    "parties" : [ "casa-de-bourbon-franca:98.40:99.70", "partido-nacional-fascista:97.60:99.40", "russia-unida:96.80:99.00" ],
-    "partyDims" : [ "political:partido-nacional-fascista:97.60", "social:casa-de-habsburgo-espanha:98.00", "economic:estado-islamico:97.10" ],
-    "bottomParties" : [ "partido-libertario-eua:24.40:0.00", "yabloko:27.70:0.30", "partido-libertario-russia:27.80:0.60" ],
-    "values" : [ "politicos:monarquismo-absoluto", "territorial:hipercentralismo", "controle-social:moralismo", "externa:messianismo", "nacao:nacionalismo-religioso", "economicos:cameralismo", "sociedade:tradicionalismo-religioso", "tecnologicos:neutralidade-tecnologica:neutral" ],
+    "ideologies" : [ "monarquismo-absoluto:100.00:99.70", "nacionalismo-putinista:97.90:99.30", "conservadorismo-autoritario:97.60:99.00", "falangismo:96.90:98.60" ],
+    "bottomIdeology" : [ "tecno-comunismo:26.10:0.00" ],
+    "personalities" : [ "louis-xiv:98.40:99.90", "henrique-viii:98.30:99.80", "emilio-medici:98.10:99.70", "constantino-o-grande:98.00:99.60", "putin:97.40:99.50", "dmitry-medvedev:97.30:99.40", "carlos-x-gustavo:97.20:99.10", "leon-degrell:97.20:99.10" ],
+    "personalityDims" : [ "political:henrique-viii:98.30", "social:ali-khamenei:96.00", "economic:emilio-medici:98.10" ],
+    "bottomPersonalities" : [ "elisee-reclus:26.10:0.00", "ezra-heywood:26.60:0.10", "satoshi-nakamoto:27.70:0.20" ],
+    "personalityContrast" : [ "putin:97.40:99.50" ],
+    "countryGroups" : [ "current:russia:political:mianmar:96.40|social:brunei:94.60|economic:ira:94.00", "historical:imperio-do-japao:political:nova-franca:97.90|social:brasil-regime-militar:97.40|economic:espanha-habsburgos:98.30", "region:caxemira:political:daguestao:93.80|social:tchetchenia:95.60|economic:transnistria:82.20" ],
+    "countryTop" : [ "russia:98.20:99.50" ],
+    "countryHistorical" : [ "imperio-do-japao:98.80:99.70" ],
+    "countries" : [ "imperio-do-japao:98.80:99.70", "russia:98.20:99.50", "nova-franca:97.90:99.20" ],
+    "countryDims" : [ "political:nova-franca:97.90", "social:brasil-regime-militar:97.40", "economic:espanha-habsburgos:98.30" ],
+    "bottomCountries" : [ "eua-oregon:30.40:0.00", "pais-basco:31.00:0.30", "eua-california:31.10:0.50" ],
+    "partyTop" : [ "estado-islamico:97.30:98.70" ],
+    "partyHistorical" : [ "casa-de-bourbon-franca:97.70:99.70" ],
+    "parties" : [ "casa-de-bourbon-franca:97.70:99.70", "alianca-renovadora-nacional:97.60:99.40", "casa-de-tudor:97.30:98.70" ],
+    "partyDims" : [ "political:alianca-renovadora-nacional:97.60", "social:casa-de-habsburgo-espanha:97.50", "economic:russia-unida:97.60" ],
+    "bottomParties" : [ "partido-libertario-eua:26.30:0.00", "yabloko:28.80:0.30", "partido-pirata-alemanha:29.70:0.60" ],
+    "values" : [ "politicos:monarquismo-absoluto", "territorial:hipercentralismo", "controle-social:totalismo", "externa:messianismo", "nacao:nacionalismo-religioso", "economicos:corporativismo", "sociedade:tradicionalismo-religioso", "tecnologicos:industrialismo-capitalista" ],
     "unusual" : {
       "axisId" : "representacao",
-      "userPercent" : "6.20",
+      "userPercent" : "2.50",
       "catalogMedian" : "60.00",
-      "distanceFromMedian" : "53.80",
+      "distanceFromMedian" : "57.50",
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "97.60"
+      "abovePercent" : "99.70"
     },
     "common" : {
       "axisId" : "tecnologia",
-      "userPercent" : "57.50",
+      "userPercent" : "58.40",
       "catalogMedian" : "60.80",
-      "distanceFromMedian" : "3.30",
+      "distanceFromMedian" : "2.40",
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.70"
+      "abovePercent" : "54.70"
     },
     "tension" : null
   },
@@ -44264,7 +44264,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.90"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -44491,7 +44491,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.00"
+      "abovePercent" : "98.60"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -44626,7 +44626,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.90"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -45000,7 +45000,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "economia",
@@ -45685,7 +45685,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "75.70"
+      "abovePercent" : "76.00"
     },
     "tension" : {
       "first" : "Controle:Regulação",
@@ -47567,7 +47567,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "72.00"
+      "abovePercent" : "72.30"
     },
     "tension" : {
       "first" : "Poder:Ordem",
@@ -48305,7 +48305,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "poder",
@@ -48647,7 +48647,7 @@
   "ideology:imperialismo" : {
     "v" : "10.00,23.80,78.50,75.00,91.20,8.80,37.50,65.00,75.00,26.20,26.20,68.80",
     "religion" : "catholic,protestant,orthodox,judaism,sunni,shia,buddhism,hinduism,other",
-    "ideologies" : [ "imperialismo:100.00:99.70", "bonapartismo:98.20:99.30", "nacionalismo-putinista:96.50:99.00", "conservadorismo-autoritario:94.80:98.60" ],
+    "ideologies" : [ "imperialismo:100.00:99.70", "bonapartismo:98.20:99.30", "nacionalismo-putinista:96.50:99.00", "monarquismo-absoluto:95.10:98.60" ],
     "bottomIdeology" : [ "tecno-comunismo:26.10:0.00" ],
     "personalities" : [ "chiang-kai-shek:97.70:99.90", "imperador-meiji:97.60:99.80", "recep-tayyip-erdogan:97.50:99.70", "emilio-medici:96.90:99.50", "napoleao-bonaparte:96.90:99.50", "cristiano-iv:96.40:99.20", "henrique-viii:96.40:99.20", "dmitry-medvedev:96.30:99.10" ],
     "personalityDims" : [ "political:imperador-meiji:97.60", "social:ali-khamenei:95.30", "economic:emilio-medici:96.90" ],
@@ -50515,7 +50515,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "67.90"
+      "abovePercent" : "68.20"
     },
     "tension" : {
       "first" : "Controle:Regulação",
@@ -51259,7 +51259,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "78.40"
+      "abovePercent" : "78.70"
     },
     "common" : {
       "axisId" : "estrutura",
@@ -51545,7 +51545,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.10"
+      "abovePercent" : "55.40"
     },
     "tension" : null
   },
@@ -52455,7 +52455,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "economia",
@@ -52498,7 +52498,7 @@
       "dominantPole" : "Intervenção",
       "balanced" : false,
       "abovePole" : "Intervenção",
-      "abovePercent" : "92.20"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "poder",
@@ -52705,7 +52705,7 @@
   "ideology:teocratismo-islamico" : {
     "v" : "12.80,13.80,92.10,57.50,86.20,24.50,70.90,79.00,81.20,1.00,7.70,48.80",
     "religion" : "sunni,shia",
-    "ideologies" : [ "teocratismo-islamico:100.00:99.70", "conservadorismo-autoritario:96.60:98.60", "monarquismo-absoluto:96.20:98.00", "quarta-teoria-politica:95.80:97.60" ],
+    "ideologies" : [ "teocratismo-islamico:100.00:99.70", "conservadorismo-autoritario:96.60:98.60", "monarquismo-absoluto:95.90:98.00", "quarta-teoria-politica:95.80:97.60" ],
     "bottomIdeology" : [ "feminismo-libertario:22.30:0.00" ],
     "personalities" : [ "ali-khamenei:96.90:99.80", "abdul-malik-al-houthi:95.80:98.70", "khomeini:95.20:98.10", "recep-tayyip-erdogan:94.30:97.40", "saddam-hussein:93.90:96.90", "sayyid-qutb:94.20:97.10", "raphael-machado:93.50:96.30", "ramzan-kadyrov:93.30:95.70" ],
     "personalityDims" : [ "political:recep-tayyip-erdogan:94.30", "social:khomeini:95.20", "economic:saddam-hussein:93.90" ],
@@ -53332,7 +53332,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "98.30"
+      "abovePercent" : "98.00"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -53722,7 +53722,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.70"
+      "abovePercent" : "56.10"
     },
     "tension" : {
       "first" : "Imigração:Multicultura",
@@ -54213,7 +54213,7 @@
   "ideology:colonialismo" : {
     "v" : "9.00,16.20,84.00,87.20,88.60,11.40,24.40,67.10,83.60,1.00,6.50,80.80",
     "religion" : "catholic,protestant,other",
-    "ideologies" : [ "colonialismo:100.00:99.70", "monarquismo-absoluto:94.70:99.30", "conservadorismo-autoritario:94.40:98.60", "nacional-socialismo:94.20:98.30" ],
+    "ideologies" : [ "colonialismo:100.00:99.70", "monarquismo-absoluto:95.30:99.30", "conservadorismo-autoritario:94.40:98.60", "nacional-socialismo:94.20:98.30" ],
     "bottomIdeology" : [ "anarquismo:25.10:0.00" ],
     "personalities" : [ "cristovao-colombo:97.50:99.90", "henrique-viii:97.00:99.80", "ante-pavelic:95.50:99.50", "emilio-medici:95.50:99.50", "louis-xiv:95.50:99.50", "guilherme-ii-da-alemanha:95.40:99.20", "hideki-tojo:95.20:99.00", "imperador-meiji:95.20:99.00" ],
     "personalityDims" : [ "political:henrique-viii:97.00", "social:hegel:84.60", "economic:ante-pavelic:95.50" ],
@@ -54521,7 +54521,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "79.10"
+      "abovePercent" : "79.40"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -55018,7 +55018,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.60"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -55257,7 +55257,7 @@
       "dominantPole" : "Militarismo",
       "balanced" : false,
       "abovePole" : "Militarismo",
-      "abovePercent" : "86.50"
+      "abovePercent" : "86.80"
     },
     "common" : {
       "axisId" : "moral",
@@ -55274,7 +55274,7 @@
   "ideology:nacionalismo-putinista" : {
     "v" : "12.00,14.30,91.10,86.20,91.00,14.50,54.60,72.20,81.80,20.60,14.40,65.70",
     "religion" : "orthodox",
-    "ideologies" : [ "nacionalismo-putinista:100.00:99.70", "conservadorismo-autoritario:98.50:99.30", "monarquismo-absoluto:97.80:99.00", "nacionalismo-metaxista:97.50:98.30" ],
+    "ideologies" : [ "nacionalismo-putinista:100.00:99.70", "conservadorismo-autoritario:98.50:99.30", "monarquismo-absoluto:97.90:99.00", "nacionalismo-metaxista:97.50:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:24.80:0.00" ],
     "personalities" : [ "dmitry-medvedev:99.40:99.80", "putin:99.40:99.80", "constantino-o-grande:97.70:99.10", "ioannis-metaxas:97.50:98.90", "mussolini:97.00:98.20", "giovanni-gentile:96.90:97.90", "aleksandr-dugin:95.90:96.90", "georgios-papadopoulos:95.40:96.20" ],
     "personalityDims" : [ "political:putin:99.40", "social:zakhar-prilepin:94.10", "economic:ioannis-metaxas:97.50" ],
@@ -55507,7 +55507,7 @@
   "ideology:nacionalismo-metaxista" : {
     "v" : "9.20,24.50,88.60,83.70,75.50,29.30,62.50,86.20,88.30,6.90,6.50,64.10",
     "religion" : "orthodox",
-    "ideologies" : [ "nacionalismo-metaxista:100.00:99.70", "conservadorismo-autoritario:99.00:99.30", "monarquismo-absoluto:98.10:98.60", "nacionalismo-putinista:97.50:98.30" ],
+    "ideologies" : [ "nacionalismo-metaxista:100.00:99.70", "conservadorismo-autoritario:99.00:99.30", "nacionalismo-putinista:97.50:98.60", "monarquismo-absoluto:96.50:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:23.20:0.00" ],
     "personalities" : [ "ioannis-metaxas:100.00:99.90", "putin:97.30:99.20", "dmitry-medvedev:96.70:98.70", "aleksandr-dugin:95.80:97.50", "georgios-papadopoulos:95.30:97.00", "constantino-o-grande:95.20:96.90", "corneliu-zelea-codreanu:93.70:95.80", "lukashenko:93.60:95.50" ],
     "personalityDims" : [ "political:dmitry-medvedev:96.70", "social:zakhar-prilepin:93.90", "economic:georgios-papadopoulos:95.30" ],
@@ -55533,7 +55533,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -55679,7 +55679,7 @@
   "ideology:nazismo-esoterico" : {
     "v" : "9.50,6.70,89.00,96.50,99.40,8.90,62.20,87.00,95.70,19.30,19.50,34.70",
     "religion" : "other",
-    "ideologies" : [ "nazismo-esoterico:100.00:99.70", "fascismo-japones:94.80:98.00", "monarquismo-absoluto:94.70:97.60", "fascismo:94.80:98.00" ],
+    "ideologies" : [ "nazismo-esoterico:100.00:99.70", "fascismo-japones:94.80:98.00", "fascismo:94.80:98.00", "conservadorismo-autoritario:94.20:97.30" ],
     "bottomIdeology" : [ "tecno-neoliberalismo:22.00:0.00" ],
     "personalities" : [ "heinrich-himmler:99.40:99.90", "gottfried-feder:96.00:99.60", "hideki-tojo:94.80:99.10", "stepan-bandera:94.80:99.10", "mussolini:95.30:99.50", "hitler:94.10:98.60", "kita-ikki:93.90:98.20", "giovanni-gentile:93.20:97.50" ],
     "personalityDims" : [ "political:gottfried-feder:96.00", "social:yukio-mishima:90.50", "economic:hideki-tojo:94.80" ],
@@ -55722,7 +55722,7 @@
   "ideology:nacionalismo-franquista" : {
     "v" : "5.70,3.80,90.70,88.80,80.90,40.00,37.50,73.80,83.10,1.20,3.80,38.60",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-franquista:100.00:99.70", "nacionalismo-salazarista:97.50:99.30", "monarquismo-absoluto:96.90:99.00", "integralismo-brasileiro:96.20:98.60" ],
+    "ideologies" : [ "nacionalismo-franquista:100.00:99.70", "nacionalismo-salazarista:97.50:99.30", "monarquismo-absoluto:96.30:99.00", "integralismo-brasileiro:96.20:98.60" ],
     "bottomIdeology" : [ "tecno-anarquismo:23.20:0.00" ],
     "personalities" : [ "francisco-franco:99.30:99.90", "louis-xiv:96.50:99.80", "salazar:96.30:99.70", "plinio-salgado:96.20:99.60", "carl-schmitt:95.80:99.50", "henrique-viii:95.00:98.70", "roman-dmowski:95.00:98.70", "filipe-ii-da-espanha:94.80:98.60" ],
     "personalityDims" : [ "political:louis-xiv:96.50", "social:papa-pio-ix:91.60", "economic:salazar:96.30" ],
@@ -55748,7 +55748,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -55791,7 +55791,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "controle",
@@ -55808,7 +55808,7 @@
   "ideology:fascismo-japones" : {
     "v" : "8.30,7.10,91.70,94.10,95.90,5.30,63.40,91.80,96.90,11.00,13.60,75.00",
     "religion" : "buddhism,other",
-    "ideologies" : [ "fascismo-japones:100.00:99.70", "nacional-socialismo:96.10:99.30", "monarquismo-absoluto:95.00:98.60", "nazismo-esoterico:94.80:98.00" ],
+    "ideologies" : [ "fascismo-japones:100.00:99.70", "nacional-socialismo:96.10:99.30", "nazismo-esoterico:94.80:98.30", "fascismo:94.90:98.60" ],
     "bottomIdeology" : [ "liberalismo-classico:24.70:0.00" ],
     "personalities" : [ "hideki-tojo:97.00:99.70", "hitler:96.10:99.50", "gottfried-feder:95.50:99.10", "mussolini:95.40:99.00", "qin-shi-huang:94.50:98.70", "heinrich-himmler:94.40:98.40", "kita-ikki:94.40:98.40", "stepan-bandera:92.60:97.40" ],
     "personalityDims" : [ "political:hitler:96.10", "social:raphael-machado:85.10", "economic:mussolini:95.40" ],
@@ -57554,7 +57554,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.40"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -57788,7 +57788,7 @@
   "country:russia" : {
     "v" : "11.20,13.80,88.80,83.80,86.20,15.00,58.80,75.00,85.00,17.50,13.80,63.70",
     "religion" : "orthodox",
-    "ideologies" : [ "nacionalismo-putinista:99.70:99.70", "conservadorismo-autoritario:98.80:99.30", "monarquismo-absoluto:98.50:99.00", "nacionalismo-metaxista:98.40:98.60" ],
+    "ideologies" : [ "nacionalismo-putinista:99.70:99.70", "conservadorismo-autoritario:98.80:99.30", "nacionalismo-metaxista:98.40:99.00", "monarquismo-absoluto:98.20:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:24.40:0.00" ],
     "personalities" : [ "putin:99.30:99.90", "dmitry-medvedev:99.10:99.60", "ioannis-metaxas:98.40:99.20", "constantino-o-grande:97.70:98.90", "aleksandr-dugin:96.60:97.20", "mussolini:97.10:97.80", "giovanni-gentile:96.60:97.20", "georgios-papadopoulos:95.40:96.30" ],
     "personalityDims" : [ "political:dmitry-medvedev:99.10", "social:zakhar-prilepin:94.60", "economic:constantino-o-grande:97.70" ],
@@ -57857,7 +57857,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "79.10"
+      "abovePercent" : "79.40"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -58053,7 +58053,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.00"
+      "abovePercent" : "98.60"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -58063,7 +58063,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.70"
+      "abovePercent" : "56.10"
     },
     "tension" : {
       "first" : "Religião:Secular",
@@ -58266,7 +58266,7 @@
   "country:ira" : {
     "v" : "17.50,17.50,91.30,83.80,77.50,30.00,67.50,80.00,86.30,0.00,8.80,40.00",
     "religion" : "shia",
-    "ideologies" : [ "quarta-teoria-politica:98.50:99.30", "conservadorismo-autoritario:97.80:98.30", "teocratismo-islamico:97.40:97.60", "monarquismo-absoluto:97.10:97.30" ],
+    "ideologies" : [ "quarta-teoria-politica:98.50:99.30", "conservadorismo-autoritario:97.80:98.30", "teocratismo-islamico:97.40:97.60", "monarquismo-absoluto:95.60:96.30" ],
     "bottomIdeology" : [ "feminismo-libertario:21.10:0.00" ],
     "personalities" : [ "ali-khamenei:96.50:98.60", "abdul-malik-al-houthi:96.00:98.20", "khomeini:94.20:96.60", "raphael-machado:93.80:95.80", "mussolini:91.50:93.40", "giovanni-gentile:90.60:92.30", "platao:90.70:92.50", "mahmoud-ahmadinejad:89.70:91.60" ],
     "personalityDims" : [ "political:raphael-machado:93.80", "social:khomeini:94.20", "economic:mussolini:91.50" ],
@@ -58309,7 +58309,7 @@
   "country:arabia-saudita" : {
     "v" : "11.20,8.80,92.50,83.80,68.80,21.20,58.00,67.50,52.50,6.20,10.00,72.50",
     "religion" : "sunni",
-    "ideologies" : [ "conservadorismo-autoritario:94.90:99.00", "monarquismo-absoluto:94.60:98.60", "teocratismo-islamico:93.50:97.60", "imperialismo:93.30:97.30" ],
+    "ideologies" : [ "conservadorismo-autoritario:94.90:99.00", "monarquismo-absoluto:93.80:98.30", "teocratismo-islamico:93.50:97.60", "imperialismo:93.30:97.30" ],
     "bottomIdeology" : [ "feminismo-libertario:25.60:0.00" ],
     "personalities" : [ "mohammed-bin-salman:96.70:99.80", "recep-tayyip-erdogan:96.60:99.70", "suharto:96.00:98.90", "sergei-melikov:93.50:96.20", "abdulhamid-ii:92.70:95.50", "alparslan-turkes:92.60:95.10", "saladino:92.60:95.10", "ramzan-kadyrov:92.50:94.80" ],
     "personalityDims" : [ "political:recep-tayyip-erdogan:96.60", "social:averroes:87.00", "economic:sergei-melikov:93.50" ],
@@ -58493,7 +58493,7 @@
   "country:esparta" : {
     "v" : "13.80,15.00,85.00,98.80,94.00,22.50,65.00,78.80,96.20,15.00,27.50,35.00",
     "religion" : "other",
-    "ideologies" : [ "nazismo-esoterico:97.80:99.00", "conservadorismo-autoritario:95.60:98.30", "monarquismo-absoluto:95.50:98.00", "neofascismo:94.40:95.90" ],
+    "ideologies" : [ "nazismo-esoterico:97.80:99.00", "conservadorismo-autoritario:95.60:98.30", "neofascismo:94.40:96.30", "neonazismo:94.10:95.90" ],
     "bottomIdeology" : [ "feminismo-libertario:21.60:0.00" ],
     "personalities" : [ "stepan-bandera:96.90:99.80", "heinrich-himmler:96.80:99.60", "gottfried-feder:96.40:99.20", "hideki-tojo:94.80:98.30", "kita-ikki:94.70:98.10", "mussolini:95.00:98.50", "yukio-mishima:94.00:97.20", "giovanni-gentile:93.00:97.00" ],
     "personalityDims" : [ "political:heinrich-himmler:96.80", "social:yukio-mishima:94.00", "economic:hideki-tojo:94.80" ],
@@ -58562,7 +58562,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.00"
+      "abovePercent" : "98.60"
     },
     "common" : {
       "axisId" : "moral",
@@ -58903,14 +58903,14 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "61.10"
+      "abovePercent" : "60.80"
     },
     "tension" : null
   },
   "country:italia-fascista-mussolini" : {
     "v" : "7.50,10.00,91.20,95.00,97.50,15.00,51.20,77.50,93.80,16.20,5.00,73.80",
     "religion" : "catholic",
-    "ideologies" : [ "nacional-socialismo:98.50:99.70", "colonialismo:96.90:98.60", "monarquismo-absoluto:96.60:98.30", "conservadorismo-autoritario:96.10:97.60" ],
+    "ideologies" : [ "nacional-socialismo:98.50:99.70", "colonialismo:96.90:98.60", "conservadorismo-autoritario:96.10:98.00", "monarquismo-absoluto:95.50:97.30" ],
     "bottomIdeology" : [ "feminismo-libertario:26.30:0.00" ],
     "personalities" : [ "ante-pavelic:99.20:99.90", "hitler:98.50:99.80", "leon-degrell:96.70:99.40", "gottfried-feder:96.50:99.10", "henrique-viii:96.20:98.80", "louis-xiv:96.20:98.80", "emilio-medici:95.50:98.40", "mussolini:96.00:98.70" ],
     "personalityDims" : [ "political:hitler:98.50", "social:raphael-machado:85.70", "economic:leon-degrell:96.70" ],
@@ -58946,7 +58946,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.40"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -59278,7 +59278,7 @@
   "country:africa-do-sul-do-apartheid" : {
     "v" : "16.30,21.30,89.00,92.50,66.30,15.00,31.30,78.00,70.00,5.00,5.00,51.20",
     "religion" : "protestant",
-    "ideologies" : [ "conservadorismo-autoritario:97.30:99.70", "integralismo-brasileiro:96.20:99.30", "monarquismo-absoluto:95.80:99.00", "colonialismo:94.00:97.00" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.30:99.70", "integralismo-brasileiro:96.20:99.30", "monarquismo-absoluto:96.10:99.00", "colonialismo:94.00:97.00" ],
     "bottomIdeology" : [ "tecno-anarquismo:24.20:0.00" ],
     "personalities" : [ "hendrik-verwoerd:100.00:99.90", "chiang-kai-shek:96.80:99.60", "gustavo-ii-adolfo:96.40:99.10", "henrique-viii:95.80:98.50", "cristiano-iv:94.60:97.50", "guilherme-ii-da-alemanha:94.10:96.30", "carlos-i-inglaterra:93.50:95.90", "carlos-x-gustavo:92.70:94.90" ],
     "personalityDims" : [ "political:chiang-kai-shek:96.80", "social:thomas-carlyle:86.90", "economic:gustavo-ii-adolfo:96.40" ],
@@ -59560,7 +59560,7 @@
   "country:espanha-franquista" : {
     "v" : "7.50,3.80,87.50,90.00,78.00,42.50,33.80,72.50,81.20,1.20,5.00,46.00",
     "religion" : "catholic",
-    "ideologies" : [ "nacionalismo-franquista:99.30:99.70", "nacionalismo-salazarista:97.40:99.30", "monarquismo-absoluto:96.60:99.00", "conservadorismo-autoritario:96.30:98.60" ],
+    "ideologies" : [ "nacionalismo-franquista:99.30:99.70", "nacionalismo-salazarista:97.40:99.30", "monarquismo-absoluto:96.90:99.00", "conservadorismo-autoritario:96.30:98.60" ],
     "bottomIdeology" : [ "tecno-anarquismo:23.70:0.00" ],
     "personalities" : [ "francisco-franco:98.10:99.90", "salazar:96.40:99.80", "plinio-salgado:96.20:99.60", "louis-xiv:96.10:99.50", "roman-dmowski:96.00:99.10", "carl-schmitt:96.00:99.10", "cristovao-colombo:95.40:98.80", "filipe-ii-da-espanha:95.40:98.80" ],
     "personalityDims" : [ "political:salazar:96.40", "social:papa-pio-ix:92.00", "economic:plinio-salgado:96.20" ],
@@ -59586,7 +59586,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -59733,7 +59733,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "economia",
@@ -59743,7 +59743,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "57.10"
+      "abovePercent" : "56.80"
     },
     "tension" : null
   },
@@ -60663,7 +60663,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "55.40"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -60755,7 +60755,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "66.20"
+      "abovePercent" : "66.60"
     },
     "tension" : null
   },
@@ -61234,7 +61234,7 @@
   "country:japao-meiji" : {
     "v" : "12.50,21.20,81.20,81.20,77.50,16.20,35.00,62.50,70.00,20.00,21.20,65.00",
     "religion" : "buddhism,other",
-    "ideologies" : [ "imperialismo:98.70:99.70", "bonapartismo:97.40:99.30", "conservadorismo-autoritario:95.50:98.60", "capitalismo-autoritario:95.20:98.00" ],
+    "ideologies" : [ "imperialismo:98.70:99.70", "bonapartismo:97.40:99.30", "monarquismo-absoluto:95.70:98.60", "conservadorismo-autoritario:95.50:98.30" ],
     "bottomIdeology" : [ "tecno-anarquismo:25.40:0.00" ],
     "personalities" : [ "imperador-meiji:97.20:99.40", "guillaume-faye:94.90:97.00", "hideki-tojo:94.20:95.90", "park-chung-hee:94.40:96.30", "napoleao-bonaparte:94.10:95.60", "vladimir-zhirinovsky:93.80:95.50", "deodoro-da-fonseca:93.60:95.10", "giovanni-gentile:93.50:94.70" ],
     "personalityDims" : [ "political:guillaume-faye:94.90", "social:yukio-mishima:91.20", "economic:hideki-tojo:94.20" ],
@@ -62368,7 +62368,7 @@
   "country:espanha-habsburgos" : {
     "v" : "14.00,8.80,87.50,95.00,83.80,12.50,45.00,72.00,83.80,1.20,7.50,42.50",
     "religion" : "catholic",
-    "ideologies" : [ "monarquismo-absoluto:97.90:99.70", "nacionalismo-franquista:97.70:99.30", "conservadorismo-autoritario:97.50:98.60", "integralismo-brasileiro:96.70:98.00" ],
+    "ideologies" : [ "nacionalismo-franquista:97.70:99.70", "conservadorismo-autoritario:97.50:99.00", "monarquismo-absoluto:97.00:98.30", "integralismo-brasileiro:96.70:98.00" ],
     "bottomIdeology" : [ "tecno-comunismo:23.60:0.00" ],
     "personalities" : [ "louis-xiv:98.20:99.90", "francisco-franco:97.40:99.70", "leon-degrell:97.20:99.60", "henrique-viii:96.90:99.20", "plinio-salgado:96.70:99.00", "cristovao-colombo:96.60:98.90", "ante-pavelic:96.20:98.60", "jozef-tiso:95.80:98.40" ],
     "personalityDims" : [ "political:francisco-franco:97.40", "social:joseph-de-maistre:88.00", "economic:leon-degrell:97.20" ],
@@ -62411,7 +62411,7 @@
   "country:imperio-russo-czarista" : {
     "v" : "11.20,7.50,87.50,85.00,80.00,12.50,40.00,71.20,67.50,2.50,7.50,40.00",
     "religion" : "orthodox",
-    "ideologies" : [ "monarquismo-absoluto:97.20:99.30", "conservadorismo-autoritario:97.20:99.30", "integralismo-brasileiro:97.10:98.60", "quarta-teoria-politica:96.40:98.00" ],
+    "ideologies" : [ "monarquismo-absoluto:97.40:99.70", "conservadorismo-autoritario:97.20:99.30", "integralismo-brasileiro:97.10:98.60", "quarta-teoria-politica:96.40:98.00" ],
     "bottomIdeology" : [ "tecno-anarquismo:23.50:0.00" ],
     "personalities" : [ "constantino-o-grande:96.30:98.60", "putin:96.00:98.40", "aleksandr-dugin:96.40:98.90", "georgios-papadopoulos:95.40:97.60", "justiniano-i:95.40:97.60", "dimitrije-ljotic:95.20:97.50", "dmitry-medvedev:95.10:97.40", "nicolau-ii:94.70:96.90" ],
     "personalityDims" : [ "political:aleksandr-dugin:96.40", "social:dostoievski:91.50", "economic:georgios-papadopoulos:95.40" ],
@@ -62497,7 +62497,7 @@
   "country:imperio-portugues" : {
     "v" : "7.50,6.20,68.80,76.20,81.20,18.80,52.50,70.00,71.20,4.00,21.30,58.80",
     "religion" : "catholic",
-    "ideologies" : [ "falangismo:96.80:99.70", "monarquismo-absoluto:96.70:99.00", "integralismo-brasileiro:96.70:99.00", "imperialismo:96.60:98.60" ],
+    "ideologies" : [ "falangismo:96.80:99.70", "integralismo-brasileiro:96.70:99.30", "imperialismo:96.60:99.00", "monarquismo-absoluto:96.30:98.60" ],
     "bottomIdeology" : [ "feminismo-libertario:24.30:0.00" ],
     "personalities" : [ "dom-manuel-i:98.80:99.90", "jose-antonio-primo-de-rivera:97.30:99.70", "plinio-salgado:96.70:99.10", "carl-schmitt:96.60:98.90", "filipe-ii-da-espanha:96.40:98.60", "miguel-primo-de-rivera:96.40:98.60", "louis-xiv:96.30:98.50", "constantino-o-grande:96.10:98.40" ],
     "personalityDims" : [ "political:jose-antonio-primo-de-rivera:97.30", "social:raphael-machado:91.40", "economic:plinio-salgado:96.70" ],
@@ -62853,7 +62853,7 @@
   "country:brasil-regime-militar" : {
     "v" : "11.20,13.80,88.80,71.20,83.80,23.80,48.80,75.00,78.80,22.50,5.00,70.00",
     "religion" : "catholic",
-    "ideologies" : [ "falangismo:97.70:99.30", "conservadorismo-autoritario:97.40:99.00", "monarquismo-absoluto:97.00:98.60", "imperialismo:96.70:98.00" ],
+    "ideologies" : [ "monarquismo-absoluto:97.80:99.30", "falangismo:97.70:99.00", "conservadorismo-autoritario:97.40:98.60", "imperialismo:96.70:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:24.50:0.00" ],
     "personalities" : [ "emilio-medici:98.60:99.90", "miguel-primo-de-rivera:98.10:99.70", "constantino-o-grande:97.20:98.60", "henrique-viii:97.20:98.60", "leon-degrell:97.10:98.50", "louis-xiv:96.50:98.10", "giovanni-gentile:96.50:98.10", "dom-manuel-i:96.40:97.70" ],
     "personalityDims" : [ "political:miguel-primo-de-rivera:98.10", "social:raphael-machado:90.30", "economic:constantino-o-grande:97.20" ],
@@ -62889,7 +62889,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "59.10"
+      "abovePercent" : "58.80"
     },
     "tension" : null
   },
@@ -62994,7 +62994,7 @@
   "country:imperio-napoleonico" : {
     "v" : "3.80,3.80,91.20,68.80,97.50,3.80,42.80,67.50,75.00,37.50,22.20,73.80",
     "religion" : null,
-    "ideologies" : [ "bonapartismo:97.80:99.70", "nacionalismo-putinista:97.10:99.30", "imperialismo:97.00:99.00", "tecno-fascismo:95.00:98.60" ],
+    "ideologies" : [ "bonapartismo:97.80:99.70", "nacionalismo-putinista:97.10:99.30", "imperialismo:97.00:99.00", "monarquismo-absoluto:95.60:98.60" ],
     "bottomIdeology" : [ "anarco-naturalismo:26.90:0.00" ],
     "personalities" : [ "napoleao-bonaparte:98.70:99.90", "emilio-medici:97.70:99.80", "dmitry-medvedev:97.10:99.60", "mohammed-bin-salman:96.80:99.50", "henrique-viii:96.70:99.40", "constantino-o-grande:96.60:99.20", "giovanni-gentile:97.10:99.60", "hideki-tojo:96.30:99.00" ],
     "personalityDims" : [ "political:emilio-medici:97.70", "social:ali-khamenei:91.40", "economic:mohammed-bin-salman:96.80" ],
@@ -63020,7 +63020,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "controle",
@@ -64300,7 +64300,7 @@
   "country:iraque-baathista" : {
     "v" : "14.00,11.40,98.10,75.30,83.80,5.50,85.10,92.10,87.10,31.90,17.20,70.10",
     "religion" : "sunni,shia",
-    "ideologies" : [ "fascismo:96.40:99.70", "nacional-bolchevismo:95.70:99.30", "monarquismo-absoluto:93.40:97.30", "socialismo-baathista:93.10:96.30" ],
+    "ideologies" : [ "fascismo:96.40:99.70", "nacional-bolchevismo:95.70:99.30", "socialismo-baathista:93.10:96.60", "teocratismo-islamico:92.90:96.30" ],
     "bottomIdeology" : [ "feminismo-libertario:23.40:0.00" ],
     "personalities" : [ "saddam-hussein:97.50:99.60", "mussolini:97.70:99.80", "qin-shi-huang:97.60:99.70", "giovanni-gentile:95.20:98.90", "ramiro-ledesma-ramos:94.10:98.20", "gamal-abdel-nasser:93.40:97.50", "alparslan-turkes:92.20:97.10", "sergei-melikov:91.50:96.50" ],
     "personalityDims" : [ "political:mussolini:97.70", "social:ali-khamenei:91.00", "economic:qin-shi-huang:97.60" ],
@@ -64369,7 +64369,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.60"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "controle",
@@ -64386,7 +64386,7 @@
   "country:reino-de-castela" : {
     "v" : "53.00,15.00,84.00,77.70,76.70,4.30,41.10,67.10,72.90,3.30,7.70,51.20",
     "religion" : "catholic",
-    "ideologies" : [ "tradicionalismo-carlista:97.90:99.70", "reacionarismo:94.80:99.30", "integralismo-brasileiro:94.00:99.00", "imperialismo-federalista:91.90:98.00" ],
+    "ideologies" : [ "tradicionalismo-carlista:97.90:99.70", "reacionarismo:94.80:99.30", "integralismo-brasileiro:94.00:99.00", "monarquismo-absoluto:92.20:98.00" ],
     "bottomIdeology" : [ "tecno-comunismo:25.40:0.00" ],
     "personalities" : [ "carlos-v:98.40:99.90", "carlos-magno:97.70:99.80", "filipe-ii-da-espanha:96.60:99.60", "dom-joao-iv-portugal:95.00:99.20", "francisco-i-da-austria:94.90:99.00", "juan-manuel-de-rosas:94.70:98.70", "charles-maurras:94.70:98.70", "joseph-de-maistre:94.80:98.90" ],
     "personalityDims" : [ "political:carlos-magno:97.70", "social:joseph-de-maistre:94.80", "economic:filipe-ii-da-espanha:96.60" ],
@@ -64643,7 +64643,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.10"
+      "abovePercent" : "55.40"
     },
     "tension" : null
   },
@@ -64932,7 +64932,7 @@
   "country:mianmar" : {
     "v" : "8.00,7.90,94.50,92.00,85.00,44.80,54.20,74.30,82.40,4.50,7.70,61.80",
     "religion" : "buddhism",
-    "ideologies" : [ "conservadorismo-autoritario:97.30:99.30", "monarquismo-absoluto:97.20:98.60", "corporativismo:92.70:94.90", "fascismo-japones:91.90:93.90" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.30:99.30", "monarquismo-absoluto:96.40:98.00", "corporativismo:92.70:94.90", "fascismo-japones:91.90:93.90" ],
     "bottomIdeology" : [ "feminismo-libertario:25.70:0.00" ],
     "personalities" : [ "hideki-tojo:94.90:97.70", "mussolini:91.60:94.30", "kita-ikki:91.10:93.60", "park-chung-hee:90.90:93.40", "qin-shi-huang:90.50:92.30", "giovanni-gentile:91.40:94.10", "yukio-mishima:88.60:91.00", "ernesto-geisel:88.80:91.20" ],
     "personalityDims" : [ "political:mussolini:91.60", "social:yukio-mishima:88.60", "economic:park-chung-hee:90.90" ],
@@ -65522,7 +65522,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "100.00"
+      "abovePercent" : "99.70"
     },
     "common" : {
       "axisId" : "economia",
@@ -65814,7 +65814,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.10"
+      "abovePercent" : "55.40"
     },
     "tension" : {
       "first" : "Poder:Liberdade",
@@ -65968,7 +65968,7 @@
   "country:vice-reino-da-nova-espanha" : {
     "v" : "28.00,19.80,86.40,76.50,73.10,25.70,59.00,75.50,83.60,3.30,11.30,58.30",
     "religion" : "catholic",
-    "ideologies" : [ "falangismo:98.30:99.70", "integralismo-brasileiro:97.90:99.30", "conservadorismo-autoritario:97.30:99.00", "corporativismo:96.10:97.30" ],
+    "ideologies" : [ "falangismo:98.30:99.70", "integralismo-brasileiro:97.90:99.30", "conservadorismo-autoritario:97.30:99.00", "monarquismo-absoluto:96.10:97.00" ],
     "bottomIdeology" : [ "feminismo-libertario:23.10:0.00" ],
     "personalities" : [ "jose-antonio-primo-de-rivera:98.50:99.80", "miguel-primo-de-rivera:98.20:99.70", "plinio-salgado:97.90:99.60", "jozef-tiso:97.30:98.90", "leon-degrell:96.90:98.60", "roman-dmowski:96.60:98.40", "gustavo-barroso:96.90:98.60", "dom-manuel-i:96.40:98.20" ],
     "personalityDims" : [ "political:miguel-primo-de-rivera:98.20", "social:nick-fuentes:92.60", "economic:plinio-salgado:97.90" ],
@@ -66004,7 +66004,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "54.70"
+      "abovePercent" : "55.10"
     },
     "tension" : null
   },
@@ -66348,7 +66348,7 @@
   "country:imperio-sueco" : {
     "v" : "19.70,18.60,79.30,74.10,91.00,6.70,42.30,81.40,69.30,5.70,8.90,58.20",
     "religion" : "protestant",
-    "ideologies" : [ "conservadorismo-autoritario:97.70:99.70", "monarquismo-absoluto:96.70:99.00", "imperialismo:96.30:98.00", "integralismo-brasileiro:96.30:98.00" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.70:99.70", "monarquismo-absoluto:97.00:99.00", "imperialismo:96.30:98.00", "integralismo-brasileiro:96.30:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:25.70:0.00" ],
     "personalities" : [ "gustavo-ii-adolfo:99.40:99.90", "henrique-viii:98.00:99.60", "carlos-x-gustavo:97.00:98.80", "hendrik-verwoerd:97.00:98.80", "chiang-kai-shek:96.90:98.40", "guilherme-ii-da-alemanha:96.40:98.20", "cristiano-iv:96.30:97.90", "carlos-i-inglaterra:95.00:96.40" ],
     "personalityDims" : [ "political:henrique-viii:98.00", "social:raphael-machado:89.60", "economic:carlos-x-gustavo:97.00" ],
@@ -66384,7 +66384,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.10"
+      "abovePercent" : "55.40"
     },
     "tension" : null
   },
@@ -66417,7 +66417,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -66532,7 +66532,7 @@
   "country:imperio-austriaco" : {
     "v" : "15.10,5.50,89.80,55.10,70.70,11.40,42.30,62.40,74.00,5.70,8.90,40.50",
     "religion" : "catholic",
-    "ideologies" : [ "integralismo-brasileiro:97.20:99.70", "nacionalismo-salazarista:95.50:99.30", "falangismo:93.70:98.00", "monarquismo-absoluto:93.60:97.60" ],
+    "ideologies" : [ "integralismo-brasileiro:97.20:99.70", "monarquismo-absoluto:96.20:99.30", "nacionalismo-salazarista:95.50:99.00", "falangismo:93.70:97.60" ],
     "bottomIdeology" : [ "tecno-comunismo:22.20:0.00" ],
     "personalities" : [ "francisco-i-da-austria:99.40:99.90", "plinio-salgado:97.20:99.80", "filipe-ii-da-espanha:96.90:99.70", "justiniano-i:96.80:99.60", "dom-joao-iv-portugal:95.60:99.00", "carl-schmitt:95.80:99.40", "salazar:95.20:98.70", "constantino-o-grande:95.00:98.50" ],
     "personalityDims" : [ "political:plinio-salgado:97.20", "social:joseph-de-maistre:93.00", "economic:filipe-ii-da-espanha:96.90" ],
@@ -66558,7 +66558,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "98.30"
+      "abovePercent" : "98.00"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -66773,7 +66773,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "comercio",
@@ -66865,7 +66865,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -67513,7 +67513,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.10"
+      "abovePercent" : "55.40"
     },
     "tension" : {
       "first" : "Poder:Ordem",
@@ -69113,7 +69113,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "56.40"
+      "abovePercent" : "56.10"
     },
     "tension" : {
       "first" : "Estrutura:Descentralização",
@@ -69281,7 +69281,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.90"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -70530,7 +70530,7 @@
   "country:comunidade-da-inglaterra" : {
     "v" : "8.00,5.50,92.10,88.40,89.80,11.40,26.80,82.60,94.30,12.90,6.50,38.10",
     "religion" : "protestant",
-    "ideologies" : [ "monarquismo-absoluto:95.00:99.00", "conservadorismo-autoritario:94.20:98.60", "colonialismo:93.80:98.30", "integralismo-brasileiro:93.50:98.00" ],
+    "ideologies" : [ "monarquismo-absoluto:95.40:99.00", "conservadorismo-autoritario:94.20:98.60", "colonialismo:93.80:98.30", "integralismo-brasileiro:93.50:98.00" ],
     "bottomIdeology" : [ "anarquismo-egoista:22.70:0.00" ],
     "personalities" : [ "henrique-viii:95.50:99.70", "hendrik-verwoerd:94.00:99.20", "chiang-kai-shek:93.60:98.90", "hitler:93.40:98.60", "guilherme-ii-da-alemanha:92.70:98.10", "carlos-x-gustavo:92.40:97.80", "gustavo-ii-adolfo:91.70:97.40", "gottfried-feder:91.00:96.60" ],
     "personalityDims" : [ "political:hendrik-verwoerd:94.00", "social:oswald-spengler:85.40", "economic:chiang-kai-shek:93.60" ],
@@ -70556,7 +70556,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "98.30"
+      "abovePercent" : "98.00"
     },
     "common" : {
       "axisId" : "controle",
@@ -70566,7 +70566,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "83.80"
+      "abovePercent" : "84.10"
     },
     "tension" : {
       "first" : "Economia:Privado",
@@ -71615,7 +71615,7 @@
   "country:espanha-primo-de-rivera" : {
     "v" : "9.20,10.20,85.00,77.70,79.00,29.30,63.80,86.10,91.10,2.10,7.70,59.40",
     "religion" : "catholic",
-    "ideologies" : [ "monarquismo-absoluto:99.10:99.70", "falangismo:98.70:99.00", "conservadorismo-autoritario:98.10:98.60", "nacionalismo-franquista:95.90:97.30" ],
+    "ideologies" : [ "falangismo:98.70:99.30", "conservadorismo-autoritario:98.10:99.00", "monarquismo-absoluto:97.10:98.30", "nacionalismo-franquista:95.90:97.30" ],
     "bottomIdeology" : [ "feminismo-libertario:23.30:0.00" ],
     "personalities" : [ "louis-xiv:98.40:99.80", "miguel-primo-de-rivera:97.80:99.70", "leon-degrell:97.20:99.50", "jose-antonio-primo-de-rivera:96.90:99.00", "gregor-strasser:96.60:98.70", "gustavo-barroso:97.10:99.40", "dom-manuel-i:96.40:98.60", "ante-pavelic:96.20:98.20" ],
     "personalityDims" : [ "political:miguel-primo-de-rivera:97.80", "social:charles-coughlin:89.10", "economic:leon-degrell:97.20" ],
@@ -71658,7 +71658,7 @@
   "country:argentina-regime-militar" : {
     "v" : "12.80,7.90,93.30,83.70,89.80,12.60,29.20,51.70,50.20,6.90,3.00,67.70",
     "religion" : "catholic",
-    "ideologies" : [ "colonialismo:94.40:99.30", "imperialismo:93.90:99.00", "capitalismo-autoritario:93.60:98.60", "conservadorismo-autoritario:93.20:98.30" ],
+    "ideologies" : [ "colonialismo:94.40:99.30", "monarquismo-absoluto:94.00:99.00", "imperialismo:93.90:98.60", "capitalismo-autoritario:93.60:98.30" ],
     "bottomIdeology" : [ "anarco-naturalismo:26.00:0.00" ],
     "personalities" : [ "jorge-rafael-videla:98.40:99.80", "emilio-medici:96.00:99.60", "henrique-viii:95.90:99.50", "cristovao-colombo:95.50:99.40", "constantino-o-grande:95.10:99.00", "augusto-pinochet:94.80:98.60", "leon-degrell:94.80:98.60", "louis-xiv:93.90:98.20" ],
     "personalityDims" : [ "political:emilio-medici:96.00", "social:joseph-de-maistre:88.70", "economic:henrique-viii:95.90" ],
@@ -71966,7 +71966,7 @@
       "dominantPole" : "Ordem",
       "balanced" : false,
       "abovePole" : "Ordem",
-      "abovePercent" : "89.20"
+      "abovePercent" : "88.90"
     },
     "common" : {
       "axisId" : "moral",
@@ -72645,7 +72645,7 @@
   "country:tchetchenia" : {
     "v" : "52.00,15.00,95.70,89.60,89.80,6.70,57.80,80.20,74.00,4.50,5.30,65.30",
     "religion" : "sunni",
-    "ideologies" : [ "conservadorismo-autoritario:94.00:99.30", "quarta-teoria-politica:92.90:98.00", "teocratismo-islamico:92.10:97.30", "monarquismo-absoluto:92.00:97.00" ],
+    "ideologies" : [ "conservadorismo-autoritario:94.00:99.30", "quarta-teoria-politica:92.90:98.00", "monarquismo-absoluto:92.80:97.30", "teocratismo-islamico:92.10:97.00" ],
     "bottomIdeology" : [ "feminismo-libertario:25.70:0.00" ],
     "personalities" : [ "ramzan-kadyrov:94.30:98.90", "recep-tayyip-erdogan:93.40:98.50", "saddam-hussein:91.20:96.10", "sergei-melikov:91.00:95.70", "mussolini:90.70:95.20", "mohammed-bin-salman:90.30:94.80", "sayyid-qutb:89.60:94.30", "giovanni-gentile:89.70:94.40" ],
     "personalityDims" : [ "political:recep-tayyip-erdogan:93.40", "social:raphael-machado:89.30", "economic:sergei-melikov:91.00" ],
@@ -73013,7 +73013,7 @@
   "country:ira-sassanida" : {
     "v" : "24.40,9.00,80.50,56.30,79.00,11.40,55.50,73.00,64.90,5.70,8.90,53.60",
     "religion" : "other",
-    "ideologies" : [ "cesarismo:95.30:98.60", "corporativismo:94.20:97.60", "imperialismo:94.00:97.00", "reacionarismo:94.00:97.00" ],
+    "ideologies" : [ "cesarismo:95.30:98.60", "monarquismo-absoluto:95.00:97.60", "corporativismo:94.20:97.30", "imperialismo:94.00:96.60" ],
     "bottomIdeology" : [ "feminismo-libertario:23.60:0.00" ],
     "personalities" : [ "raphael-machado:93.20:95.20", "imperador-meiji:91.90:93.20", "hideki-tojo:91.70:92.50", "stepan-bandera:91.50:92.30", "julio-cesar:91.40:92.20", "kita-ikki:90.90:91.60", "guillaume-faye:90.70:91.50", "napoleao-bonaparte:90.90:91.60" ],
     "personalityDims" : [ "political:hideki-tojo:91.70", "social:yukio-mishima:90.10", "economic:stepan-bandera:91.50" ],
@@ -73082,7 +73082,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "98.30"
+      "abovePercent" : "98.00"
     },
     "common" : {
       "axisId" : "economia",
@@ -73254,7 +73254,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "98.30"
+      "abovePercent" : "98.00"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -73559,7 +73559,7 @@
   "country:reino-da-romenia" : {
     "v" : "9.50,21.70,80.90,87.00,72.80,19.30,47.00,63.90,87.70,14.60,8.80,54.70",
     "religion" : "orthodox",
-    "ideologies" : [ "integralismo-brasileiro:98.30:99.70", "conservadorismo-autoritario:97.70:99.30", "nacionalismo-putinista:96.90:98.60", "imperialismo:96.60:98.30" ],
+    "ideologies" : [ "integralismo-brasileiro:98.30:99.70", "conservadorismo-autoritario:97.70:99.30", "nacionalismo-putinista:96.90:98.60", "monarquismo-absoluto:96.80:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:24.20:0.00" ],
     "personalities" : [ "putin:97.40:99.00", "georgios-papadopoulos:97.20:98.90", "ioannis-metaxas:96.20:98.20", "dmitry-medvedev:95.80:97.40", "aleksandr-dugin:95.50:96.90", "nicolau-ii:95.20:96.40", "corneliu-zelea-codreanu:95.10:96.00", "boris-iii:94.90:95.50" ],
     "personalityDims" : [ "political:ioannis-metaxas:96.20", "social:dostoievski:91.40", "economic:dmitry-medvedev:95.80" ],
@@ -73651,7 +73651,7 @@
   "country:china-de-chiang-kai-shek" : {
     "v" : "10.00,12.50,87.50,80.00,82.50,23.80,38.80,71.20,71.20,23.80,12.50,55.00",
     "religion" : "other",
-    "ideologies" : [ "imperialismo:97.70:99.70", "conservadorismo-autoritario:96.70:98.30", "bonapartismo:96.70:98.30", "monarquismo-absoluto:96.20:98.00" ],
+    "ideologies" : [ "imperialismo:97.70:99.70", "monarquismo-absoluto:97.10:98.60", "conservadorismo-autoritario:96.70:98.00", "bonapartismo:96.70:98.00" ],
     "bottomIdeology" : [ "tecno-anarquismo:24.50:0.00" ],
     "personalities" : [ "park-chung-hee:95.80:97.10", "giovanni-gentile:95.60:96.80", "imperador-meiji:95.40:96.40", "hideki-tojo:95.30:96.30", "stepan-bandera:94.70:95.50", "napoleao-bonaparte:94.60:95.20", "guillaume-faye:93.80:94.20", "deodoro-da-fonseca:94.10:94.50" ],
     "personalityDims" : [ "political:giovanni-gentile:95.60", "social:yukio-mishima:92.10", "economic:imperador-meiji:95.40" ],
@@ -73694,7 +73694,7 @@
   "country:segunda-republica-polonesa" : {
     "v" : "11.90,14.20,83.40,82.10,76.10,21.70,62.70,77.10,79.40,19.60,14.00,64.20",
     "religion" : "catholic",
-    "ideologies" : [ "falangismo:99.10:99.70", "conservadorismo-autoritario:98.10:99.00", "monarquismo-absoluto:97.60:98.30", "integralismo-brasileiro:96.50:98.00" ],
+    "ideologies" : [ "falangismo:99.10:99.70", "conservadorismo-autoritario:98.10:99.00", "monarquismo-absoluto:96.80:98.30", "integralismo-brasileiro:96.50:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:23.40:0.00" ],
     "personalities" : [ "miguel-primo-de-rivera:99.00:99.80", "jose-antonio-primo-de-rivera:98.40:99.60", "stepan-bandera:98.00:99.40", "leon-degrell:97.80:99.10", "dom-manuel-i:97.60:98.90", "emilio-medici:97.30:98.70", "gregor-strasser:97.30:98.70", "louis-xiv:97.10:98.10" ],
     "personalityDims" : [ "political:jose-antonio-primo-de-rivera:98.40", "social:raphael-machado:92.90", "economic:stepan-bandera:98.00" ],
@@ -73865,14 +73865,14 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "63.50"
+      "abovePercent" : "63.20"
     },
     "tension" : null
   },
   "country:china-ming" : {
     "v" : "9.90,6.30,93.70,81.30,84.40,16.70,58.10,72.10,87.10,28.90,10.00,34.60",
     "religion" : "other",
-    "ideologies" : [ "monarquismo-absoluto:96.40:98.00", "conservadorismo-autoritario:96.40:98.00", "nazismo-esoterico:96.30:97.60", "neonazismo:95.20:95.90" ],
+    "ideologies" : [ "monarquismo-absoluto:96.60:98.60", "conservadorismo-autoritario:96.40:98.00", "nazismo-esoterico:96.30:97.60", "neonazismo:95.20:95.90" ],
     "bottomIdeology" : [ "feminismo-libertario:21.20:0.00" ],
     "personalities" : [ "stepan-bandera:96.60:99.50", "heinrich-himmler:96.50:99.40", "gottfried-feder:95.60:98.40", "giovanni-gentile:95.80:98.70", "hideki-tojo:94.60:97.40", "mussolini:95.30:97.90", "kita-ikki:93.60:96.30", "hitler:92.30:95.00" ],
     "personalityDims" : [ "political:heinrich-himmler:96.50", "social:yukio-mishima:92.00", "economic:hideki-tojo:94.60" ],
@@ -73964,7 +73964,7 @@
   "country:japao-yamato" : {
     "v" : "12.30,6.30,84.10,42.90,82.90,14.90,74.10,83.50,70.70,6.20,24.30,57.10",
     "religion" : "buddhism,other",
-    "ideologies" : [ "monarquismo-absoluto:92.80:98.60", "conservadorismo-autoritario:92.00:97.30", "cesarismo:91.80:97.00", "corporativismo:91.50:96.60" ],
+    "ideologies" : [ "monarquismo-absoluto:93.20:99.00", "conservadorismo-autoritario:92.00:97.30", "cesarismo:91.80:97.00", "corporativismo:91.50:96.60" ],
     "bottomIdeology" : [ "feminismo-libertario:25.90:0.00" ],
     "personalities" : [ "kita-ikki:93.50:98.40", "napoleao-bonaparte:91.50:96.40", "giovanni-gentile:92.00:97.10", "hideki-tojo:91.40:96.20", "stepan-bandera:90.90:95.60", "raphael-machado:91.20:95.80", "ibrahim-traore:91.00:95.70", "qin-shi-huang:90.70:95.10" ],
     "personalityDims" : [ "political:napoleao-bonaparte:91.50", "social:yukio-mishima:85.10", "economic:hideki-tojo:91.40" ],
@@ -74260,7 +74260,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "82.10"
+      "abovePercent" : "82.40"
     },
     "common" : {
       "axisId" : "controle",
@@ -74417,7 +74417,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.70"
+      "abovePercent" : "56.10"
     },
     "tension" : null
   },
@@ -75296,7 +75296,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "economia",
@@ -75382,7 +75382,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "89.90"
+      "abovePercent" : "90.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -75399,7 +75399,7 @@
   "country:goguryeo" : {
     "v" : "18.60,8.70,88.80,79.30,91.80,11.90,53.90,70.20,79.80,20.50,13.80,58.40",
     "religion" : "buddhism,other",
-    "ideologies" : [ "conservadorismo-autoritario:97.60:99.00", "monarquismo-absoluto:97.00:98.60", "imperialismo:96.80:98.30", "bonapartismo:95.50:96.60" ],
+    "ideologies" : [ "monarquismo-absoluto:97.80:99.30", "conservadorismo-autoritario:97.60:98.60", "imperialismo:96.80:98.30", "bonapartismo:95.50:96.60" ],
     "bottomIdeology" : [ "feminismo-libertario:24.40:0.00" ],
     "personalities" : [ "hideki-tojo:97.30:98.60", "stepan-bandera:97.20:98.30", "giovanni-gentile:97.30:98.60", "imperador-meiji:95.70:96.80", "gottfried-feder:95.50:96.50", "mussolini:95.90:97.10", "hitler:94.50:95.40", "kita-ikki:94.80:95.70" ],
     "personalityDims" : [ "political:stepan-bandera:97.20", "social:yukio-mishima:91.10", "economic:imperador-meiji:95.70" ],
@@ -75442,7 +75442,7 @@
   "country:imperio-inca" : {
     "v" : "12.10,2.80,94.50,91.40,91.80,2.70,88.20,87.20,97.50,2.60,8.80,19.60",
     "religion" : "other",
-    "ideologies" : [ "nazismo-esoterico:95.10:99.30", "fascismo-japones:91.10:98.30", "socialismo-strasserista:89.30:97.60", "monarquismo-absoluto:89.10:97.30" ],
+    "ideologies" : [ "nazismo-esoterico:95.10:99.30", "fascismo-japones:91.10:98.30", "socialismo-strasserista:89.30:97.60", "conservadorismo-autoritario:88.50:97.00" ],
     "bottomIdeology" : [ "neoliberalismo:17.00:0.00" ],
     "personalities" : [ "heinrich-himmler:93.50:99.90", "stepan-bandera:89.80:98.90", "gottfried-feder:90.10:99.40", "kita-ikki:89.50:98.70", "mussolini:88.10:98.10", "hideki-tojo:87.20:97.50", "raphael-machado:86.20:97.20", "hitler:85.10:96.10" ],
     "personalityDims" : [ "political:stepan-bandera:89.80", "social:yukio-mishima:84.50", "economic:mussolini:88.10" ],
@@ -75468,7 +75468,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "100.00"
+      "abovePercent" : "99.70"
     },
     "common" : {
       "axisId" : "estrutura",
@@ -75485,7 +75485,7 @@
   "country:imperio-asteca" : {
     "v" : "50.00,6.50,86.70,60.00,91.80,6.70,55.00,69.10,71.80,2.60,11.20,36.10",
     "religion" : "other",
-    "ideologies" : [ "reacionarismo:94.60:99.00", "cesarismo:90.30:95.90", "conservadorismo-autoritario:90.30:95.90", "imperialismo-federalista:90.00:95.30" ],
+    "ideologies" : [ "reacionarismo:94.60:99.00", "monarquismo-absoluto:91.60:97.30", "cesarismo:90.30:95.60", "conservadorismo-autoritario:90.30:95.60" ],
     "bottomIdeology" : [ "feminismo-libertario:23.70:0.00" ],
     "personalities" : [ "imperador-jimmu:94.80:99.20", "raphael-machado:92.30:97.00", "stepan-bandera:90.00:94.50", "julius-evola:89.80:94.10", "yukio-mishima:90.20:94.80", "hideki-tojo:87.60:91.40", "kita-ikki:87.70:91.50", "giovanni-gentile:87.50:91.10" ],
     "personalityDims" : [ "political:stepan-bandera:90.00", "social:yukio-mishima:90.20", "economic:hideki-tojo:87.60" ],
@@ -75853,7 +75853,7 @@
   "party:al-qaeda" : {
     "v" : "18.70,12.60,80.20,89.60,93.30,17.40,57.80,60.00,77.60,1.00,6.50,39.50",
     "religion" : "sunni",
-    "ideologies" : [ "quarta-teoria-politica:98.70:99.70", "conservadorismo-autoritario:97.20:98.60", "monarquismo-absoluto:96.00:97.60", "teocratismo-islamico:95.60:96.60" ],
+    "ideologies" : [ "quarta-teoria-politica:98.70:99.70", "conservadorismo-autoritario:97.20:98.60", "monarquismo-absoluto:95.80:97.60", "teocratismo-islamico:95.60:96.60" ],
     "bottomIdeology" : [ "feminismo-libertario:22.00:0.00" ],
     "personalities" : [ "osama-bin-laden:95.20:97.60", "recep-tayyip-erdogan:94.90:97.10", "sayyid-qutb:93.60:95.70", "ramzan-kadyrov:93.00:95.00", "alparslan-turkes:91.80:93.90", "sergei-melikov:91.50:93.50", "raphael-machado:91.60:93.70", "mohammed-bin-salman:91.40:93.30" ],
     "personalityDims" : [ "political:sayyid-qutb:93.60", "social:raphael-machado:91.60", "economic:ramzan-kadyrov:93.00" ],
@@ -75965,7 +75965,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -76779,7 +76779,7 @@
   "party:alianca-renovadora-nacional" : {
     "v" : "4.40,11.40,92.10,74.10,76.70,30.50,36.30,74.30,75.20,18.80,10.10,77.20",
     "religion" : "catholic",
-    "ideologies" : [ "conservadorismo-autoritario:96.50:99.30", "monarquismo-absoluto:96.40:99.00", "imperialismo:95.60:98.30", "falangismo:95.50:98.00" ],
+    "ideologies" : [ "monarquismo-absoluto:97.60:99.70", "conservadorismo-autoritario:96.50:99.00", "imperialismo:95.60:98.30", "falangismo:95.50:98.00" ],
     "bottomIdeology" : [ "anarco-naturalismo:25.60:0.00" ],
     "personalities" : [ "emilio-medici:99.30:99.90", "henrique-viii:97.20:99.50", "louis-xiv:96.50:99.00", "ferdinand-marcos:96.30:98.70", "constantino-o-grande:96.20:98.60", "cristovao-colombo:96.10:98.50", "leon-degrell:96.00:98.20", "miguel-primo-de-rivera:96.00:98.20" ],
     "personalityDims" : [ "political:henrique-viii:97.20", "social:nick-fuentes:87.50", "economic:louis-xiv:96.50" ],
@@ -76815,7 +76815,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "69.90"
+      "abovePercent" : "70.30"
     },
     "tension" : null
   },
@@ -77183,7 +77183,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "70.90"
+      "abovePercent" : "71.30"
     },
     "tension" : {
       "first" : "Poder:Liberdade",
@@ -78497,7 +78497,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "comercio",
@@ -78697,7 +78697,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "55.10"
+      "abovePercent" : "55.40"
     },
     "tension" : {
       "first" : "Representação:Democracia",
@@ -78955,7 +78955,7 @@
   "party:russia-unida" : {
     "v" : "3.20,17.40,92.10,84.90,89.80,5.50,48.20,67.10,81.20,11.70,5.30,78.40",
     "religion" : "orthodox",
-    "ideologies" : [ "nacionalismo-putinista:97.80:99.70", "monarquismo-absoluto:96.80:99.00", "conservadorismo-autoritario:96.60:98.60", "nacionalismo-metaxista:95.60:98.00" ],
+    "ideologies" : [ "nacionalismo-putinista:97.80:99.70", "conservadorismo-autoritario:96.60:99.00", "monarquismo-absoluto:96.40:98.60", "nacionalismo-metaxista:95.60:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:26.50:0.00" ],
     "personalities" : [ "dmitry-medvedev:98.40:99.90", "putin:96.70:98.90", "constantino-o-grande:96.30:98.70", "ioannis-metaxas:95.60:98.30", "mussolini:95.20:97.90", "georgios-papadopoulos:93.70:96.90", "zakhar-prilepin:93.70:96.90", "qin-shi-huang:94.10:97.30" ],
     "personalityDims" : [ "political:putin:96.70", "social:zakhar-prilepin:93.70", "economic:ioannis-metaxas:95.60" ],
@@ -79024,7 +79024,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "comercio",
@@ -79090,7 +79090,7 @@
   "party:dinastia-qing" : {
     "v" : "12.80,6.70,89.80,88.40,71.20,43.10,38.70,54.00,89.50,14.00,5.30,30.00",
     "religion" : "buddhism",
-    "ideologies" : [ "conservadorismo-autoritario:93.20:97.30", "monarquismo-absoluto:92.50:97.00", "corporativismo:91.60:95.90", "populismo-de-direita:90.70:94.30" ],
+    "ideologies" : [ "monarquismo-absoluto:94.10:98.30", "conservadorismo-autoritario:93.20:97.00", "corporativismo:91.60:95.90", "populismo-de-direita:90.70:94.30" ],
     "bottomIdeology" : [ "tecno-comunismo:21.30:0.00" ],
     "personalities" : [ "thubten-gyatso:93.70:97.60", "yukio-mishima:92.10:96.10", "martin-heidegger:91.90:95.90", "deodoro-da-fonseca:89.50:93.50", "platao:89.30:93.20", "hideki-tojo:87.80:90.80", "park-chung-hee:87.80:90.80", "giovanni-gentile:88.30:91.80" ],
     "personalityDims" : [ "political:deodoro-da-fonseca:89.50", "social:yukio-mishima:92.10", "economic:hideki-tojo:87.80" ],
@@ -79133,7 +79133,7 @@
   "party:casa-de-saud" : {
     "v" : "5.60,4.30,96.90,92.00,67.10,26.90,42.30,56.40,51.40,1.00,4.10,73.70",
     "religion" : "sunni",
-    "ideologies" : [ "conservadorismo-autoritario:93.30:99.30", "monarquismo-absoluto:93.10:99.00", "capitalismo-autoritario:92.50:98.00", "imperialismo:91.30:96.30" ],
+    "ideologies" : [ "conservadorismo-autoritario:93.30:99.30", "monarquismo-absoluto:93.20:99.00", "capitalismo-autoritario:92.50:98.00", "imperialismo:91.30:96.30" ],
     "bottomIdeology" : [ "anarco-naturalismo:26.60:0.00" ],
     "personalities" : [ "mohammed-bin-salman:97.30:99.90", "suharto:95.20:99.40", "recep-tayyip-erdogan:94.70:98.90", "abdulhamid-ii:91.70:96.90", "saladino:89.90:94.50", "sergei-melikov:89.70:94.20", "osama-bin-laden:89.60:93.90", "ramzan-kadyrov:89.20:93.50" ],
     "personalityDims" : [ "political:recep-tayyip-erdogan:94.70", "social:averroes:82.50", "economic:abdulhamid-ii:91.70" ],
@@ -79159,7 +79159,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "controle",
@@ -79225,7 +79225,7 @@
   "party:casa-de-bourbon-franca" : {
     "v" : "10.40,12.60,87.40,83.70,89.80,4.30,45.90,81.40,88.30,2.10,8.90,50.00",
     "religion" : "catholic",
-    "ideologies" : [ "monarquismo-absoluto:98.40:99.70", "conservadorismo-autoritario:97.90:99.30", "falangismo:96.10:97.60", "integralismo-brasileiro:96.00:97.30" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.90:99.70", "monarquismo-absoluto:97.70:99.30", "falangismo:96.10:97.60", "integralismo-brasileiro:96.00:97.30" ],
     "bottomIdeology" : [ "feminismo-libertario:25.50:0.00" ],
     "personalities" : [ "louis-xiv:98.60:99.90", "henrique-viii:98.10:99.80", "leon-degrell:97.70:99.60", "ante-pavelic:97.50:99.20", "cristovao-colombo:96.90:98.90", "constantino-o-grande:96.80:98.80", "emilio-medici:96.00:98.30", "plinio-salgado:96.00:98.30" ],
     "personalityDims" : [ "political:henrique-viii:98.10", "social:joseph-de-maistre:85.80", "economic:leon-degrell:97.70" ],
@@ -79261,14 +79261,14 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "62.80"
+      "abovePercent" : "62.50"
     },
     "tension" : null
   },
   "party:casa-de-hohenzollern" : {
     "v" : "25.60,18.60,78.10,83.70,86.20,18.60,44.70,56.40,81.20,12.90,7.70,65.30",
     "religion" : "protestant",
-    "ideologies" : [ "imperialismo:97.30:99.70", "integralismo-brasileiro:96.50:99.00", "conservadorismo-autoritario:96.10:98.60", "neofascismo:95.20:97.60" ],
+    "ideologies" : [ "imperialismo:97.30:99.70", "integralismo-brasileiro:96.50:99.00", "monarquismo-absoluto:96.20:98.60", "conservadorismo-autoritario:96.10:98.30" ],
     "bottomIdeology" : [ "tecno-comunismo:25.30:0.00" ],
     "personalities" : [ "chiang-kai-shek:97.60:99.80", "cristiano-iv:97.20:99.70", "gustavo-ii-adolfo:96.70:99.20", "guilherme-ii-da-alemanha:96.00:98.30", "henrique-viii:95.60:97.60", "hendrik-verwoerd:95.40:97.30", "carlos-x-gustavo:95.20:97.20", "carlos-i-inglaterra:94.40:96.00" ],
     "personalityDims" : [ "political:cristiano-iv:97.20", "social:hegel:91.50", "economic:gustavo-ii-adolfo:96.70" ],
@@ -79409,7 +79409,7 @@
   "party:casa-de-tudor" : {
     "v" : "9.00,17.40,87.60,86.20,81.40,17.40,32.80,63.60,70.50,8.00,8.70,54.60",
     "religion" : "protestant",
-    "ideologies" : [ "conservadorismo-autoritario:97.50:99.70", "integralismo-brasileiro:96.90:99.00", "monarquismo-absoluto:96.40:98.60", "imperialismo:96.30:98.30" ],
+    "ideologies" : [ "conservadorismo-autoritario:97.50:99.70", "monarquismo-absoluto:97.30:99.30", "integralismo-brasileiro:96.90:98.60", "imperialismo:96.30:98.30" ],
     "bottomIdeology" : [ "tecno-anarquismo:24.40:0.00" ],
     "personalities" : [ "hendrik-verwoerd:98.70:99.90", "chiang-kai-shek:98.30:99.70", "henrique-viii:97.50:99.40", "gustavo-ii-adolfo:97.10:99.00", "cristiano-iv:95.40:97.40", "guilherme-ii-da-alemanha:95.20:97.20", "carlos-x-gustavo:94.30:96.00", "carlos-i-inglaterra:93.70:95.10" ],
     "personalityDims" : [ "political:chiang-kai-shek:98.30", "social:hegel:88.40", "economic:henrique-viii:97.50" ],
@@ -79435,7 +79435,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "controle",
@@ -79458,7 +79458,7 @@
   "party:casa-de-stuart" : {
     "v" : "22.30,12.60,83.80,86.00,68.30,19.80,25.60,55.20,81.20,3.30,6.50,52.40",
     "religion" : "protestant,catholic",
-    "ideologies" : [ "integralismo-brasileiro:96.30:99.70", "nacionalismo-franquista:95.10:99.00", "nacionalismo-salazarista:95.10:99.00", "conservadorismo-autoritario:94.80:98.60" ],
+    "ideologies" : [ "monarquismo-absoluto:96.30:99.30", "integralismo-brasileiro:96.30:99.30", "nacionalismo-franquista:95.10:98.60", "nacionalismo-salazarista:95.10:98.60" ],
     "bottomIdeology" : [ "tecno-comunismo:22.60:0.00" ],
     "personalities" : [ "hendrik-verwoerd:97.50:99.90", "filipe-ii-da-espanha:96.70:99.80", "chiang-kai-shek:96.60:99.50", "cristovao-colombo:96.50:99.40", "plinio-salgado:96.30:99.00", "roman-dmowski:95.90:98.90", "carl-schmitt:96.40:99.10", "francisco-i-da-austria:95.40:98.70" ],
     "personalityDims" : [ "political:filipe-ii-da-espanha:96.70", "social:joseph-de-maistre:91.60", "economic:chiang-kai-shek:96.60" ],
@@ -79783,7 +79783,7 @@
   "party:falange-espanola" : {
     "v" : "5.60,7.90,92.10,84.90,92.10,12.60,74.50,89.70,93.50,11.70,7.70,45.20",
     "religion" : "catholic",
-    "ideologies" : [ "fascismo-clerical:97.70:99.30", "monarquismo-absoluto:96.20:98.60", "falangismo:95.50:97.60", "conservadorismo-autoritario:95.30:97.00" ],
+    "ideologies" : [ "fascismo-clerical:97.70:99.30", "falangismo:95.50:98.00", "conservadorismo-autoritario:95.30:97.30", "nacional-socialismo:93.70:95.90" ],
     "bottomIdeology" : [ "liberalismo-classico:22.40:0.00" ],
     "personalities" : [ "ante-pavelic:97.40:99.80", "gregor-strasser:95.70:99.10", "louis-xiv:95.50:98.90", "gottfried-feder:96.40:99.60", "stepan-bandera:95.40:98.80", "jose-antonio-primo-de-rivera:94.80:98.30", "leon-degrell:94.80:98.30", "gustavo-barroso:94.50:97.80" ],
     "personalityDims" : [ "political:gregor-strasser:95.70", "social:platao:85.30", "economic:louis-xiv:95.50" ],
@@ -80269,7 +80269,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "98.30"
+      "abovePercent" : "98.00"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -80482,7 +80482,7 @@
   "party:partido-nacional-fascista" : {
     "v" : "6.80,9.00,91.00,83.70,89.80,10.20,59.00,83.80,93.50,21.20,18.40,68.90",
     "religion" : "catholic",
-    "ideologies" : [ "monarquismo-absoluto:97.60:99.00", "nacional-socialismo:97.60:99.00", "fascismo:97.50:98.30", "conservadorismo-autoritario:96.70:98.00" ],
+    "ideologies" : [ "nacional-socialismo:97.60:99.30", "fascismo:97.50:98.60", "conservadorismo-autoritario:96.70:98.30", "monarquismo-absoluto:96.50:97.60" ],
     "bottomIdeology" : [ "feminismo-libertario:25.20:0.00" ],
     "personalities" : [ "mussolini:98.50:99.80", "ante-pavelic:98.40:99.60", "hitler:97.60:99.00", "gottfried-feder:98.00:99.10", "qin-shi-huang:98.00:99.10", "louis-xiv:97.30:98.80", "leon-degrell:97.00:98.70", "henrique-viii:96.50:98.30" ],
     "personalityDims" : [ "political:ante-pavelic:98.40", "social:raphael-machado:88.30", "economic:hitler:97.60" ],
@@ -80551,7 +80551,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "92.20"
+      "abovePercent" : "92.60"
     },
     "common" : {
       "axisId" : "comercio",
@@ -81114,7 +81114,7 @@
   "party:casa-de-romanov" : {
     "v" : "17.50,10.20,86.20,74.10,73.10,10.20,50.60,66.00,68.10,3.30,11.30,58.20",
     "religion" : "orthodox",
-    "ideologies" : [ "integralismo-brasileiro:97.30:99.70", "conservadorismo-autoritario:96.50:99.00", "nacionalismo-putinista:96.30:98.60", "imperialismo:96.10:98.30" ],
+    "ideologies" : [ "integralismo-brasileiro:97.30:99.70", "monarquismo-absoluto:96.80:99.30", "conservadorismo-autoritario:96.50:98.60", "nacionalismo-putinista:96.30:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:24.60:0.00" ],
     "personalities" : [ "georgios-papadopoulos:97.90:99.70", "constantino-o-grande:96.90:98.70", "putin:96.80:98.50", "justiniano-i:96.60:98.30", "dmitry-medvedev:95.10:96.20", "ioannis-metaxas:94.80:95.70", "vladimir-o-grande:94.80:95.70", "nicolau-ii:94.00:95.00" ],
     "personalityDims" : [ "political:constantino-o-grande:96.90", "social:dostoievski:91.50", "economic:justiniano-i:96.60" ],
@@ -81525,7 +81525,7 @@
   "party:rss" : {
     "v" : "18.70,40.00,77.90,89.60,85.00,24.50,59.00,70.70,90.70,8.10,17.20,32.10",
     "religion" : "hinduism",
-    "ideologies" : [ "conservadorismo-autoritario:96.00:98.30", "corporativismo:93.60:96.60", "populismo-de-direita:93.40:95.90", "monarquismo-absoluto:92.80:94.90" ],
+    "ideologies" : [ "conservadorismo-autoritario:96.00:98.30", "corporativismo:93.60:96.60", "populismo-de-direita:93.40:95.90", "nacionalismo-hindu:92.10:93.20" ],
     "bottomIdeology" : [ "feminismo-libertario:21.70:0.00" ],
     "personalities" : [ "ms-golwalkar:99.20:99.90", "raphael-machado:94.10:97.40", "yogi-adityanath:93.30:96.20", "chanakya:92.80:95.60", "saigo-takamori:93.10:95.80", "martin-heidegger:91.90:94.20", "pavel-pestel:90.50:92.10", "vladimir-zhirinovsky:89.90:91.00" ],
     "personalityDims" : [ "political:yogi-adityanath:93.30", "social:martin-heidegger:91.90", "economic:saigo-takamori:93.10" ],
@@ -81551,7 +81551,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.60"
+      "abovePercent" : "91.90"
     },
     "common" : {
       "axisId" : "economia",
@@ -81746,7 +81746,7 @@
   "party:taliba" : {
     "v" : "15.10,4.30,85.00,90.80,80.70,55.00,54.20,73.10,75.20,1.00,7.70,36.90",
     "religion" : "sunni",
-    "ideologies" : [ "quarta-teoria-politica:94.30:97.60", "conservadorismo-autoritario:94.00:97.30", "monarquismo-absoluto:93.70:96.30", "teocratismo-islamico:93.70:96.30" ],
+    "ideologies" : [ "quarta-teoria-politica:94.30:97.60", "conservadorismo-autoritario:94.00:97.30", "teocratismo-islamico:93.70:96.60", "monarquismo-absoluto:92.80:95.90" ],
     "bottomIdeology" : [ "feminismo-libertario:24.60:0.00" ],
     "personalities" : [ "platao:92.50:96.00", "abdulhamid-ii:92.30:95.90", "osama-bin-laden:91.50:95.10", "recep-tayyip-erdogan:91.50:95.10", "sayyid-qutb:91.10:94.90", "raphael-machado:90.90:94.60", "suharto:90.00:93.50", "martin-heidegger:89.90:93.20" ],
     "personalityDims" : [ "political:abdulhamid-ii:92.30", "social:raphael-machado:90.90", "economic:osama-bin-laden:91.50" ],
@@ -81772,7 +81772,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "99.30"
+      "abovePercent" : "99.00"
     },
     "common" : {
       "axisId" : "economia",
@@ -81825,7 +81825,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "70.60"
+      "abovePercent" : "70.90"
     },
     "tension" : null
   },
@@ -81901,7 +81901,7 @@
       "dominantPole" : "Autocracia",
       "balanced" : false,
       "abovePole" : "Autocracia",
-      "abovePercent" : "100.00"
+      "abovePercent" : "99.70"
     },
     "common" : {
       "axisId" : "economia",
@@ -82316,7 +82316,7 @@
   "party:casa-de-habsburgo-espanha" : {
     "v" : "59.20,12.60,86.20,83.70,77.90,7.90,42.30,75.50,72.90,3.30,7.70,50.00",
     "religion" : "catholic",
-    "ideologies" : [ "tradicionalismo-carlista:97.20:99.70", "reacionarismo:93.80:99.30", "integralismo-brasileiro:93.40:99.00", "conservadorismo-autoritario:91.40:98.00" ],
+    "ideologies" : [ "tradicionalismo-carlista:97.20:99.70", "reacionarismo:93.80:99.30", "integralismo-brasileiro:93.40:99.00", "monarquismo-absoluto:91.50:98.00" ],
     "bottomIdeology" : [ "tecno-anarquismo:26.90:0.00" ],
     "personalities" : [ "carlos-v:98.40:99.90", "carlos-magno:96.60:99.80", "charles-maurras:95.90:99.60", "filipe-ii-da-espanha:95.40:99.50", "jozef-tiso:94.20:99.10", "francisco-i-da-austria:94.00:99.00", "cristovao-colombo:93.80:98.80", "dom-joao-iv-portugal:93.70:98.60" ],
     "personalityDims" : [ "political:carlos-magno:96.60", "social:joseph-de-maistre:93.80", "economic:filipe-ii-da-espanha:95.40" ],
@@ -82457,7 +82457,7 @@
   "party:estado-islamico" : {
     "v" : "15.10,9.00,92.10,67.00,95.70,24.50,54.20,73.10,87.10,3.30,13.70,36.90",
     "religion" : "sunni",
-    "ideologies" : [ "teocratismo-islamico:98.20:99.70", "quarta-teoria-politica:97.50:99.00", "conservadorismo-autoritario:96.90:98.60", "monarquismo-absoluto:96.50:97.60" ],
+    "ideologies" : [ "teocratismo-islamico:98.20:99.70", "quarta-teoria-politica:97.50:99.00", "monarquismo-absoluto:97.30:98.60", "conservadorismo-autoritario:96.90:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:22.50:0.00" ],
     "personalities" : [ "recep-tayyip-erdogan:94.20:96.60", "ramzan-kadyrov:92.90:95.60", "sayyid-qutb:92.50:95.20", "saddam-hussein:91.80:94.10", "osama-bin-laden:91.60:93.80", "giovanni-gentile:92.10:94.40", "raphael-machado:92.10:94.40", "sergei-melikov:90.70:93.10" ],
     "personalityDims" : [ "political:ramzan-kadyrov:92.90", "social:raphael-machado:92.10", "economic:saddam-hussein:91.80" ],
@@ -82543,7 +82543,7 @@
   "party:taisei-yokusankai" : {
     "v" : "10.10,19.80,90.00,89.60,93.30,6.70,59.00,88.60,90.70,14.00,17.20,74.90",
     "religion" : "buddhism,other",
-    "ideologies" : [ "fascismo-japones:98.10:99.70", "nacional-socialismo:97.30:99.00", "monarquismo-absoluto:96.50:98.60", "conservadorismo-autoritario:96.40:98.00" ],
+    "ideologies" : [ "fascismo-japones:98.10:99.70", "nacional-socialismo:97.30:99.00", "conservadorismo-autoritario:96.40:98.30", "fascismo:96.40:98.30" ],
     "bottomIdeology" : [ "feminismo-libertario:26.00:0.00" ],
     "personalities" : [ "hideki-tojo:98.90:99.80", "hitler:97.30:99.40", "gottfried-feder:97.00:98.90", "mussolini:97.10:99.10", "kita-ikki:96.00:98.30", "qin-shi-huang:96.00:98.30", "heinrich-himmler:94.80:97.50", "stepan-bandera:94.60:97.40" ],
     "personalityDims" : [ "political:hitler:97.30", "social:raphael-machado:87.20", "economic:mussolini:97.10" ],
@@ -83946,7 +83946,7 @@
       "dominantPole" : "Regulação",
       "balanced" : false,
       "abovePole" : "Regulação",
-      "abovePercent" : "69.90"
+      "abovePercent" : "70.30"
     },
     "tension" : {
       "first" : "Estrutura:Descentralização",
@@ -85689,7 +85689,7 @@
       "dominantPole" : "Intervenção",
       "balanced" : false,
       "abovePole" : "Intervenção",
-      "abovePercent" : "93.60"
+      "abovePercent" : "93.20"
     },
     "common" : {
       "axisId" : "economia",
@@ -85824,7 +85824,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "90.20"
+      "abovePercent" : "90.50"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -87796,7 +87796,7 @@
       "dominantPole" : "Tecnologia",
       "balanced" : false,
       "abovePole" : "Natureza",
-      "abovePercent" : "54.70"
+      "abovePercent" : "55.10"
     },
     "tension" : {
       "first" : "Estrutura:Descentralização",
@@ -88878,7 +88878,7 @@
       "dominantPole" : "Militarismo",
       "balanced" : false,
       "abovePole" : "Militarismo",
-      "abovePercent" : "87.80"
+      "abovePercent" : "88.20"
     },
     "common" : {
       "axisId" : "estrutura",
@@ -89975,7 +89975,7 @@
       "dominantPole" : "Assimilação",
       "balanced" : false,
       "abovePole" : "Assimilação",
-      "abovePercent" : "83.80"
+      "abovePercent" : "84.10"
     },
     "common" : {
       "axisId" : "economia",
@@ -90257,7 +90257,7 @@
       "dominantPole" : "Protecionismo",
       "balanced" : false,
       "abovePole" : "Protecionismo",
-      "abovePercent" : "90.50"
+      "abovePercent" : "90.20"
     },
     "common" : {
       "axisId" : "representacao",
@@ -90580,7 +90580,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Privado",
-      "abovePercent" : "62.50"
+      "abovePercent" : "62.20"
     },
     "tension" : {
       "first" : "Religião:Religioso",
@@ -92158,7 +92158,7 @@
       "dominantPole" : "Religioso",
       "balanced" : false,
       "abovePole" : "Religioso",
-      "abovePercent" : "91.90"
+      "abovePercent" : "92.20"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -92942,7 +92942,7 @@
     "v" : "69.00,36.40,49.00,40.80,93.00,74.00,49.10,35.70,38.70,76.00,87.00,59.40",
     "religion" : "sunni",
     "ideologies" : [ "aristocratismo-nietzschiano:86.90:99.70", "autoritarismo-libertario:82.30:99.30", "neocameralismo:81.60:99.00", "vitalismo:79.60:98.60" ],
-    "bottomIdeology" : [ "socialismo-pol-potista:43.90:3.00" ],
+    "bottomIdeology" : [ "socialismo-pol-potista:43.90:2.70" ],
     "personalities" : [ "nietzsche:86.90:99.90", "curtis-yarvin:83.50:99.80", "eduardo-leite:80.70:99.40", "john-stuart-mill:81.30:99.70", "max-stirner:80.70:99.40", "hugh-macdiarmid:81.00:99.60", "jensen-huang:80.60:99.20", "robert-oppenheimer:79.80:99.00" ],
     "personalityDims" : [ "political:eduardo-leite:80.70", "social:john-stuart-mill:81.30", "economic:jensen-huang:80.60" ],
     "bottomPersonalities" : [ "pol-pot:41.30:0.20", "rousseau:43.20:1.20", "bob-marley:45.10:2.10" ],
