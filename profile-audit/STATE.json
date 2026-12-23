@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-12-23T16:11:34Z",
+  "lastUpdated": "2026-12-23T16:21:33Z",
   "personality": {
-    "totalProfiles": 926,
+    "totalProfiles": 927,
     "pending": [],
     "done": [
       "imperador-jimmu",
@@ -930,7 +930,8 @@
       "pavel-pestel",
       "alexander-kerensky",
       "anibal-barca",
-      "markus-allard"
+      "markus-allard",
+      "zianon-pazniak"
     ],
     "lastUpdated": "2026-12-22T20:17:19Z",
     "audited": 512,
@@ -1640,7 +1641,7 @@
   },
   "totalProfiles": 1211,
   "party": {
-    "totalProfiles": 315,
+    "totalProfiles": 317,
     "pending": [],
     "done": [
       "nsdap",
@@ -1957,7 +1958,9 @@
       "sonho-georgiano",
       "novo-azerbaijao",
       "arf-dashnak",
-      "orebropartiet"
+      "orebropartiet",
+      "frente-popular-bielorrussa",
+      "belaya-rus"
     ]
   }
 }

@@ -5711,5 +5711,39 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "frente-popular-bielorrussa",
+    "name": "Frente Popular Bielorrussa (BNF)",
+    "category": "Movimento",
+    "description": "Movimento nacional-democrático liderado por Zianon Pazniak, surgido em 1989. Defendeu a independência da URSS, a democratização, o renascimento da língua e da cultura bielorrussas e o anticomunismo.",
+    "logoPath": "/parties/logos/frente-popular-bielorrussa.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Belarusian_Popular_Front_(1993).svg",
+    "logoNote": "Símbolo oficial de Frente Popular Bielorrussa (BNF) via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "bielorrussia",
+    "historical": true,
+    "period": "1989–1993",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "belaya-rus",
+    "name": "Belaya Rus",
+    "category": "Partido",
+    "description": "Partido governista criado em 2023 a partir de uma associação de 2007. Apoia Lukashenko, com nacionalismo de Estado, conservadorismo de esquerda, proximidade com a Rússia e pan-eslavismo.",
+    "logoPath": "/parties/logos/belaya-rus.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://en.wikipedia.org/wiki/File:Logo_of_the_Belaya_Rus_party.svg",
+    "logoNote": "Símbolo oficial de Belaya Rus via Wikipédia, em formato quadrado 1:1.",
+    "countryId": "bielorrussia",
+    "historical": false,
+    "period": "",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
   }
 ]

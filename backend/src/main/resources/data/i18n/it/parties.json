@@ -1888,5 +1888,17 @@
     "name": "Partito di Örebro (ÖP)",
     "description": "Partito populista guidato da Markus Allard, nato nel 2014 da una scissione a sinistra. Unisce remigrazione, frontiere chiuse e assimilazione a un welfare ampliato, come il dentista gratuito, e attacca gli stipendi dei politici e la burocrazia.",
     "category": "Partito"
+  },
+  {
+    "id": "frente-popular-bielorrussa",
+    "name": "Fronte Popolare Bielorusso (BPF)",
+    "description": "Movimento nazional-democratico guidato da Zianon Pazniak, fondato nel 1989. Si batté per l'indipendenza dall'URSS, la democratizzazione, la rinascita della lingua e della cultura bielorusse e l'anticomunismo.",
+    "category": "Movimento"
+  },
+  {
+    "id": "belaya-rus",
+    "name": "Belaja Rus",
+    "description": "Partito di governo creato nel 2023 da un'associazione del 2007. Sostiene Lukashenko, con nazionalismo di Stato, conservatorismo di sinistra, stretti legami con la Russia e panslavismo.",
+    "category": "Partito"
   }
 ]
