@@ -144,7 +144,7 @@
     "v" : "39.50,67.90,60.00,16.80,65.30,40.00,92.30,86.10,61.60,94.40,72.30,82.20",
     "religion" : null,
     "ideologies" : [ "comunismo:97.00:99.70", "socialismo-bukharinista:94.10:99.30", "socialismo-blanquista:93.50:99.00", "comunismo-tan-malakista:92.50:98.60" ],
-    "bottomIdeology" : [ "anarcoconservadorismo:29.10:0.00" ],
+    "bottomIdeology" : [ "anarco-monarquismo:29.10:0.00" ],
     "personalities" : [ "trotsky:100.00:99.90", "grigory-zinoviev:94.50:99.80", "ernst-thalmann:94.30:99.70", "auguste-blanqui:93.50:99.20", "nikolai-bukharin:94.10:99.50", "elias-jabbour:94.20:99.60", "bhagat-singh:94.00:99.40", "carlos-marighella:92.80:99.10" ],
     "personalityDims" : [ "political:grigory-zinoviev:94.50", "social:bhagat-singh:94.00", "economic:ernst-thalmann:94.30" ],
     "bottomPersonalities" : [ "ron-paul:34.50:0.00", "hoppe:35.70:0.10", "paulo-kogos:36.10:0.20" ],
@@ -1995,7 +1995,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:montesquieu" : {
@@ -2633,7 +2633,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 13,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo Secular" ]
     }
   },
   "personality:hayek" : {
@@ -6006,7 +6006,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:xi-jinping" : {
@@ -7238,7 +7238,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:jeremy-corbyn" : {
@@ -7294,7 +7294,7 @@
     "v" : "42.60,84.70,60.30,40.20,43.80,51.40,61.30,85.00,66.90,51.20,53.80,59.40",
     "religion" : null,
     "ideologies" : [ "trabalhismo:95.50:99.70", "social-desenvolvimentismo:94.50:99.30", "nacionalismo-de-esquerda:94.00:99.00", "nacional-desenvolvimentismo:93.30:98.60" ],
-    "bottomIdeology" : [ "anarcoconservadorismo:39.50:0.00" ],
+    "bottomIdeology" : [ "anarco-monarquismo:39.50:0.00" ],
     "personalities" : [ "ciro-gomes:100.00:99.90", "jose-serra:96.30:99.70", "rodrigo-loconte:96.40:99.80", "juscelino-kubitschek:95.00:99.60", "aldo-rebelo:94.90:99.50", "francois-mitterrand:94.20:99.40", "itamar-franco:94.10:99.20", "jean-paul-marat:94.00:99.10" ],
     "personalityDims" : [ "political:jose-serra:96.30", "social:rodrigo-loconte:96.40", "economic:aldo-rebelo:94.90" ],
     "bottomPersonalities" : [ "paulo-kogos:37.40:0.00", "hoppe:41.50:0.10", "augusto-pinochet:43.00:0.20" ],
@@ -7379,7 +7379,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:michel-temer" : {
@@ -7790,7 +7790,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 13,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo Secular" ]
     }
   },
   "personality:augusto-pinochet" : {
@@ -8974,7 +8974,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:aristoteles" : {
@@ -11102,7 +11102,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:ted-kaczynski" : {
@@ -11770,7 +11770,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:marco-rubio" : {
@@ -11819,7 +11819,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:nicolas-maduro" : {
@@ -13530,7 +13530,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:mark-zuckerberg" : {
@@ -13671,7 +13671,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:jensen-huang" : {
@@ -13812,7 +13812,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:jose-dirceu" : {
@@ -13910,7 +13910,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:nikolas-ferreira" : {
@@ -13959,7 +13959,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:celso-furtado" : {
@@ -14155,7 +14155,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:bresser-pereira" : {
@@ -14731,7 +14731,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:geraldo-alckmin" : {
@@ -15013,7 +15013,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 13,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo Secular" ]
     }
   },
   "personality:luis-carlos-prestes" : {
@@ -15626,7 +15626,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:voltaire" : {
@@ -16257,7 +16257,7 @@
   "personality:thomas-edison" : {
     "v" : "62.50,57.50,51.20,60.00,43.80,48.80,28.70,37.50,57.50,86.20,28.70,85.00",
     "religion" : null,
-    "ideologies" : [ "missionarismo:89.00:99.70", "conservadorismo-secular:88.20:99.30", "capitalismo:87.10:99.00", "tecnocracia-de-direita:86.70:98.30" ],
+    "ideologies" : [ "missionarismo:89.00:99.70", "conservadorismo-secular:88.20:99.30", "capitalismo:87.10:99.00", "tecnolibertarianismo:86.70:98.30" ],
     "bottomIdeology" : [ "nazismo-esoterico:40.00:0.30" ],
     "personalities" : [ "thomas-edison:100.00:99.90", "elon-musk:93.00:99.80", "benjamin-franklin:91.10:99.70", "james-monroe:90.80:99.60", "campos-sales:89.90:99.50", "benito-juarez:89.70:99.40", "pierre-poilievre:87.70:98.90", "james-madison:87.60:98.80" ],
     "personalityDims" : [ "political:benjamin-franklin:91.10", "social:arthur-do-val:88.30", "economic:james-monroe:90.80" ],
@@ -16686,7 +16686,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:gavin-newsom" : {
@@ -22966,7 +22966,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:henry-clay-frick" : {
@@ -24517,7 +24517,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 13,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo Secular" ]
     }
   },
   "personality:conde-de-cavour" : {
@@ -25933,7 +25933,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:paulo-kogos" : {
@@ -26270,7 +26270,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:campos-sales" : {
@@ -26956,7 +26956,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:andrew-jackson" : {
@@ -27005,7 +27005,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:ferdinand-marcos" : {
@@ -27189,7 +27189,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:lao-tse" : {
@@ -27238,7 +27238,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:mozi" : {
@@ -27581,7 +27581,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 2,
       "catalogSize" : 296,
-      "examples" : [ "Anarco-Naturalismo", "Mutualismo Proudhoniano" ]
+      "examples" : [ "Anarconaturismo", "Mutualismo Proudhoniano" ]
     }
   },
   "personality:gerrard-winstanley" : {
@@ -28206,7 +28206,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:sv3rige" : {
@@ -28255,7 +28255,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:raphael-machado" : {
@@ -28347,7 +28347,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:johannes-kaiser" : {
@@ -29665,7 +29665,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:rand-paul" : {
@@ -29904,7 +29904,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:john-a-macdonald" : {
@@ -30339,7 +30339,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:osama-bin-laden" : {
@@ -30388,7 +30388,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:jose-maria-eymael" : {
@@ -30885,7 +30885,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:james-talarico" : {
@@ -31437,7 +31437,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:rob-jetten" : {
@@ -32001,7 +32001,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:mario-soares" : {
@@ -32393,7 +32393,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:adolfo-suarez" : {
@@ -33754,7 +33754,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:gottfried-feder" : {
@@ -34220,7 +34220,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:alberto-nunez-feijoo" : {
@@ -35170,7 +35170,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:grzegorz-braun" : {
@@ -35219,7 +35219,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:jozef-tiso" : {
@@ -35532,7 +35532,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:sadiq-khan" : {
@@ -35777,7 +35777,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:aneurin-bevan" : {
@@ -38217,7 +38217,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:domingo-faustino-sarmiento" : {
@@ -38499,7 +38499,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:hipolito-yrigoyen" : {
@@ -39756,7 +39756,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:kotoku-shusui" : {
@@ -40676,7 +40676,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:georges-pompidou" : {
@@ -40823,7 +40823,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:bruno-retailleau" : {
@@ -41264,7 +41264,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:daniel-webster" : {
@@ -41313,7 +41313,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "personality:ioannis-kapodistrias" : {
@@ -42227,7 +42227,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "personality:miguel-reale" : {
@@ -42742,7 +42742,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "personality:gilles-deleuze" : {
@@ -44091,7 +44091,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "ideology:aceleracionismo-de-direita" : {
@@ -48507,7 +48507,7 @@
     "v" : "27.50,60.00,58.80,76.20,76.20,36.20,18.80,23.80,26.20,30.00,26.20,57.50",
     "religion" : "catholic,protestant,orthodox,judaism,sunni,shia,buddhism,hinduism,other",
     "ideologies" : [ "nacional-liberalismo:100.00:99.70", "neoliberalismo-conservador:97.30:99.30", "bolsonarismo:95.50:99.00", "neoconservadorismo:95.00:98.60" ],
-    "bottomIdeology" : [ "anarcocomunismo:28.60:0.00" ],
+    "bottomIdeology" : [ "anarco-naturalismo:28.60:0.00" ],
     "personalities" : [ "francois-fillon:97.60:99.90", "abelardo-de-la-espriella:96.50:99.80", "jair-bolsonaro:96.30:99.60", "jose-maria-aznar:95.70:99.20", "benjamin-netanyahu:95.50:99.00", "agustin-laje:96.30:99.60", "irving-kristol:95.90:99.50", "olavo-de-carvalho:95.60:99.10" ],
     "personalityDims" : [ "political:abelardo-de-la-espriella:96.50", "social:agustin-laje:96.30", "economic:jair-bolsonaro:96.30" ],
     "bottomPersonalities" : [ "subcomandante-marcos:20.10:0.00", "jean-meslier:27.00:0.10", "jose-bove:28.20:0.20" ],
@@ -48549,7 +48549,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "ideology:arqueofuturismo" : {
@@ -48825,7 +48825,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "ideology:pacifismo-militar" : {
@@ -51417,7 +51417,7 @@
   "ideology:anarquismo-kropotkiniano" : {
     "v" : "91.20,88.80,12.50,17.50,21.20,80.00,85.00,65.00,67.50,91.20,70.00,51.20",
     "religion" : null,
-    "ideologies" : [ "anarquismo-kropotkiniano:100.00:99.70", "republicanismo-federal:96.70:99.30", "comunismo-de-conselhos:95.40:99.00", "anarco-progressismo:94.90:98.30" ],
+    "ideologies" : [ "anarquismo-kropotkiniano:100.00:99.70", "republicanismo-federal:96.70:99.30", "comunismo-de-conselhos:95.40:99.00", "anarcocomunismo:94.90:98.30" ],
     "bottomIdeology" : [ "neoliberalismo-autoritario:25.60:0.00" ],
     "personalities" : [ "anton-pannekoek:98.50:99.90", "bakunin:97.90:99.70", "bookchin:97.80:99.50", "david-graeber:98.20:99.80", "durruti:97.80:99.50", "abraham-guillen:96.90:99.20", "guy-debord:96.80:99.10", "chomsky:96.60:99.00" ],
     "personalityDims" : [ "political:bakunin:97.90", "social:david-graeber:98.20", "economic:ocalan:95.60" ],
@@ -52613,7 +52613,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "ideology:tradicionalismo-carlista" : {
@@ -53827,7 +53827,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "ideology:anarco-monarquismo" : {
@@ -56807,7 +56807,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "ideology:trumpismo" : {
@@ -56856,7 +56856,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "ideology:macronismo" : {
@@ -61130,7 +61130,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 13,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo Secular" ]
     }
   },
   "country:colombia" : {
@@ -61277,7 +61277,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "country:republica-holandesa" : {
@@ -61608,7 +61608,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "country:eua-florida" : {
@@ -61749,7 +61749,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "country:butao" : {
@@ -63129,7 +63129,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "country:panama" : {
@@ -63325,7 +63325,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "country:eslovenia" : {
@@ -65392,7 +65392,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "country:servia" : {
@@ -65582,7 +65582,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "country:reino-de-israel" : {
@@ -70328,7 +70328,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "country:pais-de-gales" : {
@@ -71787,7 +71787,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "country:eua-nevada" : {
@@ -72958,7 +72958,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "country:honduras" : {
@@ -73321,7 +73321,7 @@
     "v" : "23.80,26.40,79.70,34.60,50.20,34.20,25.10,19.20,3.60,60.00,27.00,72.40",
     "religion" : null,
     "ideologies" : [ "tecnocracia-liberal:93.20:99.70", "neocameralismo:91.20:99.30", "liberalismo-autoritario:90.20:99.00", "capitalismo-dinastico:89.60:98.60" ],
-    "bottomIdeology" : [ "anarcocomunismo:33.10:0.00" ],
+    "bottomIdeology" : [ "anarco-naturalismo:33.10:0.00" ],
     "personalities" : [ "alberto-fujimori:95.00:99.80", "roberto-campos:95.00:99.80", "jack-ma:94.70:99.70", "julio-argentino-roca:92.40:99.60", "carlos-menem:92.10:99.50", "mohamed-bin-zayed-al-nahyan:91.80:99.40", "lee-kuan-yew:91.70:99.20", "goh-keng-swee:91.30:99.10" ],
     "personalityDims" : [ "political:julio-argentino-roca:92.40", "social:salvador-dali:88.40", "economic:roberto-campos:95.00" ],
     "bottomPersonalities" : [ "subcomandante-marcos:24.80:0.00", "mazdak:29.10:0.10", "jose-bove:31.60:0.20" ],
@@ -75657,7 +75657,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "party:partido-republicano-eua-new-deal" : {
@@ -75706,7 +75706,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "party:partido-democrata-eua" : {
@@ -77006,7 +77006,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:frente-amplio-chile" : {
@@ -77699,7 +77699,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:podemos" : {
@@ -78606,7 +78606,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "party:partido-comunista-da-russia" : {
@@ -79354,7 +79354,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "party:casa-de-hanover" : {
@@ -79403,7 +79403,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:casa-de-tudor" : {
@@ -79452,7 +79452,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "party:casa-de-stuart" : {
@@ -79501,7 +79501,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "party:casa-de-bonaparte" : {
@@ -80427,7 +80427,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 13,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo Secular" ]
     }
   },
   "party:jacobinos" : {
@@ -80568,7 +80568,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 13,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo Secular" ]
     }
   },
   "party:populares-roma" : {
@@ -82310,7 +82310,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "party:casa-de-habsburgo-espanha" : {
@@ -83806,7 +83806,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 18,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Conservadorismo Secular", "Imperialismo" ]
+      "examples" : [ "Direita Radical", "Conservadorismo Secular", "Imperialismo" ]
     }
   },
   "party:psd-portugal" : {
@@ -83855,7 +83855,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:partido-socialista-portugal" : {
@@ -84149,7 +84149,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:socialdemokraterna" : {
@@ -84247,7 +84247,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:union-por-la-patria" : {
@@ -84633,7 +84633,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "party:sumar" : {
@@ -85510,7 +85510,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "party:bbb" : {
@@ -85792,7 +85792,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:reconquista-portugal" : {
@@ -85890,7 +85890,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "party:sanseito" : {
@@ -86136,7 +86136,7 @@
     "v" : "41.60,56.20,53.50,57.00,63.30,18.40,19.50,24.10,22.00,20.20,12.70,61.00",
     "religion" : "protestant",
     "ideologies" : [ "bolsonarismo:97.00:99.70", "nacional-liberalismo:96.00:99.30", "neoliberalismo-conservador:95.60:99.00", "liberalismo-conservador:94.40:98.60" ],
-    "bottomIdeology" : [ "anarcocomunismo:28.70:0.00" ],
+    "bottomIdeology" : [ "anarco-naturalismo:28.70:0.00" ],
     "personalities" : [ "flavio-bolsonaro:96.60:99.80", "jair-bolsonaro:96.10:99.50", "george-w-bush:95.90:99.20", "john-howard:95.00:98.40", "jorginho-mello:94.10:97.60", "ben-sasse:93.50:97.00", "edmund-burke:94.10:97.60", "eduardo-bolsonaro:94.20:97.80" ],
     "personalityDims" : [ "political:jair-bolsonaro:96.10", "social:eduardo-bolsonaro:94.20", "economic:george-w-bush:95.90" ],
     "bottomPersonalities" : [ "subcomandante-marcos:20.20:0.00", "jean-meslier:28.90:0.10", "elisee-reclus:29.50:0.20" ],
@@ -88263,7 +88263,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "party:ccf" : {
@@ -89379,7 +89379,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:partido-liberal-colombia" : {
@@ -89661,7 +89661,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "party:ps-belgica" : {
@@ -89759,7 +89759,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 22,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Neoconservadorismo", "Conservadorismo" ]
+      "examples" : [ "Direita Radical", "Neoconservadorismo", "Conservadorismo" ]
     }
   },
   "party:kdnp" : {
@@ -91642,7 +91642,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 2,
       "catalogSize" : 296,
-      "examples" : [ "Anarco-Naturalismo", "Mutualismo Proudhoniano" ]
+      "examples" : [ "Anarconaturismo", "Mutualismo Proudhoniano" ]
     }
   },
   "random:31" : {
@@ -91691,7 +91691,7 @@
       "second" : "Controle:Livre mercado",
       "matching" : 2,
       "catalogSize" : 296,
-      "examples" : [ "Anarco-Naturalismo", "Mutualismo Proudhoniano" ]
+      "examples" : [ "Anarconaturismo", "Mutualismo Proudhoniano" ]
     }
   },
   "random:32" : {
@@ -91789,7 +91789,7 @@
       "second" : "Comércio:Protecionismo",
       "matching" : 9,
       "catalogSize" : 296,
-      "examples" : [ "Direita radical", "Anarco-Naturalismo", "Conservadorismo Secular" ]
+      "examples" : [ "Direita Radical", "Anarconaturismo", "Conservadorismo Secular" ]
     }
   },
   "random:34" : {

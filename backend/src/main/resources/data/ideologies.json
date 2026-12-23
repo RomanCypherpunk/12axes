@@ -61,7 +61,7 @@
   },
   {
     "id": "socialismo-juche",
-    "name": "Jucheismo",
+    "name": "Juche",
     "category": "Esquerda Radical",
     "description": "Doutrina norte-coreana formulada por Kim Il-sung que combina socialismo de Estado, autossuficiência nacional, partido único, liderança suprema, militarização e rejeição da dependência externa, subordinando economia e sociedade à soberania do regime.",
     "phrase": "Quero uma sociedade autossuficiente e militarizada, guiada pelo Juche sob partido único e liderança suprema, sem depender do exterior.",
@@ -243,7 +243,7 @@
   },
   {
     "id": "alt-right",
-    "name": "Direita radical",
+    "name": "Direita Radical",
     "category": "Extrema Direita",
     "description": "Movimento de direita radical surgido na internet, que combina nacionalismo identitário, oposição à imigração e ao multiculturalismo, crítica ao globalismo e retórica provocadora. Parte de seus expoentes defende um nacionalismo de base racial.",
     "phrase": "Quero uma nação com identidade própria e fronteiras controladas, que questione o multiculturalismo e o globalismo, e com liberdade para falar sem censura.",
@@ -931,7 +931,7 @@
   },
   {
     "id": "anarco-progressismo",
-    "name": "Anarco-Progressismo",
+    "name": "Anarcoprogressismo",
     "category": "Anarquismo",
     "description": "Síntese das correntes anarquistas voltadas à libertação do corpo e da identidade, unindo a crítica ao patriarcado, às normas de gênero e sexualidade e a abertura à tecnologia como ferramenta de emancipação, todas sob rejeição do Estado, do capitalismo e de toda hierarquia imposta.",
     "phrase": "Quero uma sociedade sem Estado, capital ou hierarquia, libertando corpo e identidade do patriarcado com tecnologia emancipadora.",
@@ -960,7 +960,7 @@
   },
   {
     "id": "anarco-naturalismo",
-    "name": "Anarco-Naturalismo",
+    "name": "Anarconaturismo",
     "category": "Anarquismo",
     "description": "Vertente anarquista ligada ao naturismo que defende a vida simples em contato com a natureza, sem Estado nem convenções opressoras, valorizando autonomia individual, saúde e harmonia com o mundo natural.",
     "phrase": "Quero viver sem Estado nem convenções opressoras, em contato simples com a natureza, valorizando autonomia individual e saúde.",
@@ -1964,7 +1964,7 @@
   },
   {
     "id": "aristocratismo",
-    "name": "Aristocratismo",
+    "name": "Aristocracia",
     "category": "Direita",
     "description": "Doutrina do governo dos melhores, que confia o poder a uma minoria qualificada por virtude, educação ou nascimento, rejeitando a igualdade política e o governo da maioria, que vê como risco para a competência.",
     "phrase": "Quero o governo confiado a uma minoria qualificada por virtude e nascimento, com limites ao poder da maioria e prioridade à competência.",
@@ -2895,7 +2895,7 @@
   },
   {
     "id": "teocratismo-islamico",
-    "name": "Teocratismo Islâmico",
+    "name": "Teocracia Islâmica",
     "category": "Extrema Direita",
     "description": "Doutrina que entrega o Estado ao clero islâmico e faz da sharia a lei suprema, acima da soberania popular, como no governo do jurista (velayat-e faqih) de Khomeini no Irã e no emirado talibã do Afeganistão.",
     "phrase": "Quero a soberania de Deus acima do voto, com o jurista religioso no comando, a sharia como única lei e uma economia livre da usura.",
@@ -3220,7 +3220,7 @@
   },
   {
     "id": "anarco-monarquismo",
-    "name": "Anarco-Monarquismo",
+    "name": "Anarcomonarquismo",
     "category": "Libertário",
     "description": "Doutrina sincrética que propõe a abolição do Estado mantendo um monarca tradicional sem poder coercitivo, atuando como símbolo de unidade, árbitro voluntário e guardião da ordem contra a tirania.",
     "phrase": "Quero a abolição do Estado e uma ordem voluntária com propriedade privada e comunidades livres, sob a arbitragem moral de um rei tradicional.",
@@ -3232,7 +3232,7 @@
   },
   {
     "id": "tecnoprogressismo",
-    "name": "Tecnoprogressismo",
+    "name": "Tecno-Progressismo",
     "category": "Esquerda",
     "description": "Transumanismo democrático que une controle público da tecnologia e justiça social, defendendo melhoramento humano, extensão radical da vida, liberdade morfológica e repartição universal dos ganhos da automação.",
     "phrase": "Quero democratizar o melhoramento humano e a longevidade, garantir liberdade sobre o próprio corpo e repartir os ganhos da automação com todos.",
@@ -3588,7 +3588,7 @@
   },
   {
     "id": "nacional-distributismo",
-    "name": "Nacional Distributismo",
+    "name": "Nacional-Distributismo",
     "category": "Terceira Posição",
     "description": "Fusão de distributismo e nacionalismo que defende pequenas propriedades familiares e cooperativas de trabalhadores, reunidas em corporações de ofício que regulam o mercado e barram monopólios, contra o capitalismo financeiro e o comunismo, com identidade nacional e fé cristã.",
     "phrase": "Quero uma nação de famílias proprietárias e comunidades enraizadas, de fé cristã e ordem corporativa, contra o grande capital e o comunismo.",
@@ -3603,7 +3603,7 @@
   },
   {
     "id": "social-distributismo",
-    "name": "Social Distributismo",
+    "name": "Social-Distributismo",
     "category": "Centro",
     "description": "Vertente de esquerda do distributismo, inspirada na doutrina social da Igreja, que defende a propriedade distribuída entre cooperativas de trabalhadores, sindicatos e comunidades, com democracia, Estado de bem-estar e freio aos monopólios.",
     "phrase": "Quero oficinas, terras e cooperativas nas mãos de quem trabalha, com sindicatos, democracia local e proteção social contra monopólios e latifúndios.",
@@ -3942,7 +3942,7 @@
   },
   {
     "id": "tecnolibertarianismo",
-    "name": "Tecnolibertarianismo",
+    "name": "Tecno-Libertarianismo",
     "category": "Libertário",
     "description": "Corrente ligada a Peter Thiel, Elon Musk e Palmer Luckey: livre mercado, Estado enxuto e desregulação, com liderança de fundadores e engenheiros e aposta na tecnologia, na indústria e na defesa para renovar a civilização.",
     "phrase": "Quero fundadores construindo o futuro: mercado livre, Estado enxuto, menos burocracia e tecnologia forte o bastante para nos defender.",
