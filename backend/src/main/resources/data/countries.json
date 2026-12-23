@@ -6692,5 +6692,23 @@
       "global",
       "europe"
     ]
+  },
+  {
+    "id": "afeganistao-socialista",
+    "name": "Afeganistão Socialista",
+    "category": "República socialista",
+    "description": "Regime marxista-leninista do PDPA, apoiado pela União Soviética. Impôs reforma agrária, alfabetização e direitos às mulheres, reprimiu opositores e travou guerra contra os mujahidin até cair em 1992.",
+    "flagPath": "/countries/flags/afeganistao-socialista.png",
+    "historical": true,
+    "period": "1978–1992",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Afghanistan_(1980%E2%80%931987).svg",
+    "flagNote": "Bandeira usada entre 1980 e 1987 (domínio público).",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   }
 ]
