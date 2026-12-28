@@ -271,6 +271,8 @@ function compassRow(result: QuizResult, quiz: QuizPayload, color: Palette): HTML
     socialBase: view.socialBg,
     socialBg: view.socialBase
   });
+  // Os ícones desenhados com --cat-bg usam, em cada leitura, o fundo dela (a moeda é o pastel).
+  [view.spectrum.base, view.economicColor, view.socialBase].forEach((base, index) => (read.children[index] as HTMLElement | undefined)?.style.setProperty('--cat-bg', base));
   read.style.flex = '1 1 0';
   read.style.minWidth = '0';
   wrap.append(chart, read);
@@ -288,6 +290,9 @@ function valuesGrid(values: PoliticalValue[], color: Palette, religion: Religion
     // Sem fundo próprio (a caixa já é o fundo): as cores vão trocadas e o que separa um valor do outro são linhas suaves.
     const tile = valueTile(value, { ...color, base: color.bg, bg: color.base }, religion);
     Object.assign(tile.style, { height: '100%', background: 'transparent', borderRadius: '0' });
+    // Há ícones desenhados com as variáveis da página (--cat-bg é o desenho sobre a moeda): aqui elas vão trocadas junto.
+    tile.style.setProperty('--cat', color.bg);
+    tile.style.setProperty('--cat-bg', color.base);
     if (index % 2 === 0) tile.style.borderRight = line;
     if (index < values.length - 2) tile.style.borderBottom = line;
     grid.append(tile);
