@@ -109,7 +109,7 @@ export function strongestTension(user: Vector, axes: AxisText[], ideologies: { n
       if (sameDirection === corr > 0) continue;
       const firstSide = side(leanFirst);
       const secondSide = side(leanSecond);
-      const examples: string[] = [];
+      const matches: string[] = [];
       let matching = 0;
       for (const ideology of ideologies) {
         const a = ideology.vector[first.id];
@@ -117,7 +117,7 @@ export function strongestTension(user: Vector, axes: AxisText[], ideologies: { n
         if (a == null || b == null) continue;
         if (catalogSide(a) === firstSide && catalogSide(b) === secondSide) {
           matching++;
-          if (ideology.name != null && examples.length < MAX_EXAMPLES) examples.push(ideology.name);
+          if (ideology.name != null) matches.push(ideology.name);
         }
       }
       const rarity = 1 - matching / ideologies.length;
@@ -131,7 +131,8 @@ export function strongestTension(user: Vector, axes: AxisText[], ideologies: { n
           secondPole: leanSecond > 0 ? second.leftPole : second.rightPole,
           matchingIdeologies: matching,
           catalogSize: ideologies.length,
-          examples
+          examples: matches.slice(0, MAX_EXAMPLES),
+          matches
         };
       }
     }

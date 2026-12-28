@@ -16,6 +16,7 @@ import java.util.List;
  * @param secondPole polo do usuario no segundo eixo
  * @param matchingIdeologies quantas ideologias do catalogo tem a mesma combinacao
  * @param catalogSize tamanho do catalogo comparado
+ * @param matches todas as ideologias que combinam os mesmos polos (a lista do modal)
  * @param examples ate tres ideologias que combinam os mesmos polos
  */
 public record AxisTension(
@@ -25,6 +26,7 @@ public record AxisTension(
         String secondPole,
         int matchingIdeologies,
         int catalogSize,
-        List<String> examples
+        List<String> examples,
+        List<String> matches
 ) {
 }

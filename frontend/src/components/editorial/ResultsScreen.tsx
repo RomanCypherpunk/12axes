@@ -417,7 +417,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
 
           <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} onSimulate={onSimulate} onRevert={onRevertSimulation} />
 
-          <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
+          <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} expandableTension />
 
           {compass && (
             <PoliticalCompassSection

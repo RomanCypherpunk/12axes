@@ -241,6 +241,8 @@ export interface AxisTension {
   matchingIdeologies: number;
   catalogSize: number;
   examples: string[];
+  /** Todas as ideologias com a mesma combinacao; ausente em resultados de um backend antigo. */
+  matches?: string[];
 }
 
 export type ProfileDimension = 'political' | 'social' | 'economic';

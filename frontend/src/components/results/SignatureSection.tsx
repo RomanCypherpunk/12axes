@@ -1,6 +1,7 @@
-import type { CSSProperties, ReactNode } from 'react';
+import { useState, type CSSProperties, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisOutlier, AxisResult, AxisTension } from '../../types/quiz';
+import { InfoSheet } from './InfoSheet';
 
 interface SignatureSectionProps {
   unusual: AxisOutlier;
@@ -8,11 +9,13 @@ interface SignatureSectionProps {
   tension: AxisTension | null;
   axes: Axis[];
   results: Map<string, AxisResult>;
+  /** O "+N" da tensão vira botão que abre a lista completa (só na página de resultados). */
+  expandableTension?: boolean;
 }
 
 // Onde o perfil destoa do catalogo e onde ele se confunde com a media.
 // A regua mostra a distancia — que e o proprio dado — em vez de so citar o numero.
-export function SignatureSection({ unusual, common, tension, axes, results }: SignatureSectionProps) {
+export function SignatureSection({ unusual, common, tension, axes, results, expandableTension = false }: SignatureSectionProps) {
   return (
     <section className="e-panel" id="assinatura" data-reveal>
       <div className="e-sec-head">
@@ -33,7 +36,7 @@ export function SignatureSection({ unusual, common, tension, axes, results }: Si
       <div className="e-dist">
         <SignatureCard outlier={unusual} strong label={t.signatureUnusualLabel} results={results} />
         <SignatureCard outlier={common} strong={false} label={t.signatureCommonLabel} results={results} />
-        {tension && <TensionCard tension={tension} axes={axes} results={results} />}
+        {tension && <TensionCard tension={tension} axes={axes} results={results} expandable={expandableTension} />}
       </div>
     </section>
   );
@@ -51,11 +54,16 @@ function poleColor(axes: Axis[], results: Map<string, AxisResult>, axisLabel: st
 
 // A combinacao de eixos que contraria o padrao do catalogo. Nem todo perfil tem
 // uma: centristas e moderados nao pendem o bastante para contrariar nada.
-function TensionCard({ tension, axes, results }: { tension: AxisTension; axes: Axis[]; results: Map<string, AxisResult> }) {
+function TensionCard({ tension, axes, results, expandable }: { tension: AxisTension; axes: Axis[]; results: Map<string, AxisResult>; expandable: boolean }) {
+  const [open, setOpen] = useState(false);
+  const matches = tension.matches ?? [];
+  const canOpen = expandable && matches.length > tension.examples.length;
   const unique = tension.matchingIdeologies === 0;
   const hidden = tension.matchingIdeologies - tension.examples.length;
   const first = poleColor(axes, results, tension.firstAxisLabel, tension.firstPole);
   const second = poleColor(axes, results, tension.secondAxisLabel, tension.secondPole);
+
+  const sentence = unique ? t.tensionSentenceUnique(tension.firstPole, tension.secondPole) : t.tensionSentence(tension.matchingIdeologies, tension.firstPole, tension.secondPole);
 
   return (
     <article className="e-tension">
@@ -68,16 +76,38 @@ function TensionCard({ tension, axes, results }: { tension: AxisTension; axes: A
         </div>
       </div>
       <div>
-        <p>{unique ? t.tensionSentenceUnique(tension.firstPole, tension.secondPole) : t.tensionSentence(tension.matchingIdeologies, tension.firstPole, tension.secondPole)}</p>
+        <p>{sentence}</p>
         {tension.examples.length > 0 && (
           <ul className="e-chips">
             {tension.examples.map((name) => (
               <li key={name}>{name}</li>
             ))}
-            {hidden > 0 && <li className="e-chip-more">+{hidden}</li>}
+            {hidden > 0 && (
+              <li className="e-chip-more">
+                {canOpen ? (
+                  <button type="button" aria-haspopup="dialog" aria-label={`+${hidden}. ${sentence}`} onClick={() => setOpen(true)}>
+                    +{hidden}
+                  </button>
+                ) : (
+                  `+${hidden}`
+                )}
+              </li>
+            )}
           </ul>
         )}
       </div>
+      {open && (
+        <InfoSheet titleId="tension-sheet-title" className="e-tension-sheet" onClose={() => setOpen(false)}>
+          <span className="e-tag">{t.tensionLabel}</span>
+          <h3 id="tension-sheet-title">{`${tension.firstPole} + ${tension.secondPole}`}</h3>
+          <p>{sentence}</p>
+          <ul>
+            {[...matches].sort((a, b) => a.localeCompare(b)).map((name) => (
+              <li key={name}>{name}</li>
+            ))}
+          </ul>
+        </InfoSheet>
+      )}
     </article>
   );
 }

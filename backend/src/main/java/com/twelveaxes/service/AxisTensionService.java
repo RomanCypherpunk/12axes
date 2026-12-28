@@ -95,7 +95,7 @@ public class AxisTensionService {
 
                 int firstSide = side(leanFirst);
                 int secondSide = side(leanSecond);
-                List<String> examples = new ArrayList<>();
+                List<String> matches = new ArrayList<>();
                 int matching = 0;
                 for (IdeologyProfile profile : profiles) {
                     Double a = profile.vector().get(first.id());
@@ -106,8 +106,8 @@ public class AxisTensionService {
                     if (catalogSide(a) == firstSide && catalogSide(b) == secondSide) {
                         matching++;
                         Ideology ideology = ideologies.get(profile.ideologyId());
-                        if (ideology != null && examples.size() < MAX_EXAMPLES) {
-                            examples.add(ideology.name());
+                        if (ideology != null) {
+                            matches.add(ideology.name());
                         }
                     }
                 }
@@ -125,7 +125,8 @@ public class AxisTensionService {
                             leanSecond > 0 ? second.leftPole() : second.rightPole(),
                             matching,
                             profiles.size(),
-                            List.copyOf(examples)
+                            List.copyOf(matches.subList(0, Math.min(MAX_EXAMPLES, matches.size()))),
+                            List.copyOf(matches)
                     );
                 }
             }

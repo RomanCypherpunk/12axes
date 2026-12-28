@@ -475,6 +475,15 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .e-pair em{font-style:normal;font-family:var(--font-display);font-size:22px;color:var(--tinta)}
 .e-chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0;padding:0;list-style:none}
 .e-chips li{font-size:12.5px;background:var(--superficie);border:1px solid var(--borda);border-radius:999px;padding:4px 12px;color:var(--tinta)}
+.e-chips li.e-chip-more:has(button){padding:0;overflow:hidden}
+.e-chip-more button{display:block;font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:4px 12px;cursor:pointer}
+.e-chip-more button:hover{background:var(--neutro)}
+.e-tension-sheet{display:flex;flex-direction:column;align-items:flex-start;gap:8px;max-height:min(640px,85vh)}
+.e-tension-sheet .e-tag{background:var(--neutro);color:var(--tinta)}
+.e-tension-sheet h3{margin:0;font-size:20px;line-height:1.25}
+.e-tension-sheet p{margin:0;font-size:14px}
+.e-tension-sheet ul{align-self:stretch;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:8px 0 0;padding:0;list-style:none;border-top:1px solid var(--borda)}
+.e-tension-sheet li{padding:10px 2px;font-size:14.5px;color:var(--tinta);border-bottom:1px solid var(--borda)}
 .e-tag-white{background:var(--superficie);color:var(--tinta)}
 /* tabs */
 .e-tabs{display:inline-flex;gap:4px;background:var(--neutro);padding:5px;border-radius:999px;margin-bottom:22px}

@@ -80,6 +80,7 @@ class AxisTensionServiceTest {
                 .isGreaterThanOrEqualTo(0)
                 .isLessThanOrEqualTo(tensao.catalogSize());
         assertThat(tensao.examples()).hasSizeLessThanOrEqualTo(3);
+        assertThat(tensao.matches()).hasSize(tensao.matchingIdeologies()).startsWith(tensao.examples().toArray(String[]::new));
     }
 
     // A combinacao apontada tem de ser rara: se metade do catalogo a tem, nao e
