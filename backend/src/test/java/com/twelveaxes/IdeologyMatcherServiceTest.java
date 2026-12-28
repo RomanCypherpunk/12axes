@@ -129,7 +129,7 @@ class IdeologyMatcherServiceTest {
 
         var matches = matcherService.findMatches(axes);
 
-        assertThat(matches).hasSize(4);
+        assertThat(matches).hasSize(5);
         assertThat(matches.get(0).category()).isEqualTo("Extrema Direita");
         assertThat(matches.get(0).ideologyId()).isIn(
                 "alt-lite",
@@ -163,7 +163,7 @@ class IdeologyMatcherServiceTest {
 
         var matches = matcherService.findMatches(axes);
 
-        assertThat(matches).hasSize(4);
+        assertThat(matches).hasSize(5);
         for (int index = 1; index < matches.size(); index++) {
             assertThat(matches.get(index).compatibility())
                     .isLessThanOrEqualTo(matches.get(index - 1).compatibility());
@@ -195,7 +195,7 @@ class IdeologyMatcherServiceTest {
 
         var matches = matcherService.findMatches(axes);
 
-        assertThat(matches).hasSize(4);
+        assertThat(matches).hasSize(5);
         assertThat(matches.get(0).category())
                 .isIn("Extrema Direita", "Esquerda Radical", "Terceira Posição");
         // Every top match should have meaningful compatibility (>= 60%).
@@ -211,7 +211,7 @@ class IdeologyMatcherServiceTest {
 
         var matches = matcherService.findMatches(axes);
 
-        assertThat(matches).hasSize(4);
+        assertThat(matches).hasSize(5);
         assertThat(matches.get(0).category())
                 .isIn("Anarquismo", "Libertário");
     }

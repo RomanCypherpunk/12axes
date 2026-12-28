@@ -24,7 +24,7 @@ class QuizResultPayloadTest {
         mockMvc.perform(get("/api/results/by-axes").param("v", VETOR))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.axes.length()").value(12))
-                .andExpect(jsonPath("$.matches.length()").value(4))
+                .andExpect(jsonPath("$.matches.length()").value(5))
                 .andExpect(jsonPath("$.bottomIdeologyMatch.ideologyId").isNotEmpty())
                 .andExpect(jsonPath("$.topCountryMatch.historical").value(false))
                 .andExpect(jsonPath("$.topHistoricalCountryMatch.historical").value(true))

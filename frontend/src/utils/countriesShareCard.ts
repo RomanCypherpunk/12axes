@@ -57,7 +57,7 @@ interface Column {
   dimensions: CountryDimensionMatch[];
 }
 
-function columns(result: QuizResult): Column[] {
+export function columns(result: QuizResult): Column[] {
   const texts = {
     current: { title: t.countryGroupCurrent, chip: t.shareCountryCurrent },
     historical: { title: t.countryGroupHistorical, chip: t.shareCountryHistorical },

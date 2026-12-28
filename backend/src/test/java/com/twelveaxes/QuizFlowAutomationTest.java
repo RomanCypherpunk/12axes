@@ -64,7 +64,7 @@ class QuizFlowAutomationTest {
                     .andExpect(jsonPath("$.topMatch.ideologyId").isNotEmpty())
                     .andExpect(jsonPath("$.topPersonalityMatch.personalityId").isNotEmpty())
                     .andExpect(jsonPath("$.topPersonalityMatch.compatibility").isNumber())
-                    .andExpect(jsonPath("$.matches.length()").value(4));
+                    .andExpect(jsonPath("$.matches.length()").value(5));
         }
     }
 
@@ -154,7 +154,7 @@ class QuizFlowAutomationTest {
                         .content(objectMapper.writeValueAsString(new ResultRequest(answers, variant))))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.axes.length()").value(12))
-                .andExpect(jsonPath("$.matches.length()").value(4))
+                .andExpect(jsonPath("$.matches.length()").value(5))
                 .andReturn()
                 .getResponse()
                 .getContentAsByteArray();

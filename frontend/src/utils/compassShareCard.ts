@@ -249,7 +249,7 @@ function compassTile(coinKey: string, label: string, name: string, base: string,
 }
 
 /** Os três retângulos empilhados, esticados até a altura da grade da bússola. */
-function compassTiles(view: ReturnType<typeof compassView>): HTMLElement {
+export function compassTiles(view: ReturnType<typeof compassView>): HTMLElement {
   const wrap = el('div', {
     display: 'grid',
     gridTemplateRows: 'repeat(3, minmax(0, 1fr))',
@@ -305,7 +305,7 @@ function valueCoin(value: PoliticalValue, color: Palette, religion: Religion | n
   return circle;
 }
 
-function valueTile(value: PoliticalValue, color: Palette, religion: Religion | null): HTMLElement {
+export function valueTile(value: PoliticalValue, color: Palette, religion: Religion | null): HTMLElement {
   const tile = el('div', {
     minWidth: '0',
     height: `${VALUE_TILE_HEIGHT}px`,

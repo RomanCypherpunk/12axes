@@ -40,7 +40,7 @@ class IdeologyBottomMatchTest {
 
     // A secao de outras ideologias nao muda de tamanho.
     @Test
-    void topMatchesStillReturnFour() {
-        assertThat(matcherService.findMatches(axesDeTeste(), QuizDataService.LANG_PT)).hasSize(4);
+    void topMatchesStillReturnFive() {
+        assertThat(matcherService.findMatches(axesDeTeste(), QuizDataService.LANG_PT)).hasSize(5);
     }
 }

@@ -32,7 +32,7 @@ export const SOCIAL_CATEGORIES = ['filosofo', 'religioso', 'intelectual', 'ativi
 export const ECONOMIC_CATEGORIES = ['politico', 'economista', 'empresario'];
 export type Dimension = 'political' | 'social' | 'economic';
 
-export const IDEOLOGY_TOP = 4;
+export const IDEOLOGY_TOP = 5;
 export const PERSONALITY_TOP = 8;
 export const COUNTRY_TOP = 3;
 export const PARTY_TOP = 3;

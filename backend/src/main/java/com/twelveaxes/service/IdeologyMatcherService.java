@@ -16,7 +16,7 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class IdeologyMatcherService {
-    private static final int TOP_MATCHES = 4;
+    private static final int TOP_MATCHES = 5;
     private static final int SPECTRUM_TOP = 3;
     private final QuizDataService dataService;
     private final ProfileMatchScorer profileMatchScorer;
