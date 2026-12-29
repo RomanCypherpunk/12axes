@@ -4,7 +4,8 @@ import type { Axis, AxisResult, CountryMatch, PartyMatch, PersonalityMatch, Time
 import { resolveCountryFlagSrc } from '../../../utils/countryFlags';
 import { resolvePartyLogoSrc } from '../../../utils/partyLogos';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../../utils/personalityImage';
-import { Ring, SafeImg } from '../../editorial/primitives';
+import {  SafeImg } from '../../editorial/primitives';
+import { ArtCard } from '../ArtCard';
 import { CountryInfoSheet, flagAlt } from '../CountriesSection';
 import { PartyInfoSheet } from '../PartiesSection';
 import { P } from './premiumText';
@@ -175,7 +176,7 @@ export function TimelinePanel({ timeline, axes, results, footer, swap }: Timelin
   const bestCompatibility = best ? eraCompatibility(best) : 0;
 
   return (
-    <section className="e-panel e-prem e-tl" id="premium-linha-do-tempo" data-reveal>
+    <section className="e-panel e-prem e-tl" id="premium-linha-do-tempo">
       <h2>{P.timelineTitle}</h2>
 
       <ol className="e-tl-eras">
@@ -219,8 +220,9 @@ export function TimelinePanel({ timeline, axes, results, footer, swap }: Timelin
       </ol>
 
       {best && (
-        <article className="e-match e-tl-best">
-          <div className="e-match-top">
+        <ArtCard
+          className="e-tl-best"
+          visual={
             <div className="e-tl-mosaic" aria-hidden="true">
               {best.entries.map((entry) => {
                 const info = timelineEntryInfo(entry);
@@ -235,19 +237,13 @@ export function TimelinePanel({ timeline, axes, results, footer, swap }: Timelin
                 ) : null;
               })}
             </div>
-            <div className="e-match-info">
-              <div className="e-match-tags">
-                <span className="e-tag e-tag-cat e-match-pill">
-                  {Math.round(bestCompatibility)}% {t.matchWord}
-                </span>
-              </div>
-              <span className="e-dim">{P.timelineBestEra}</span>
-              <h3>{P.timelineEraNames[best.key]}</h3>
-              <p>{P.timelineRange(best.fromYear, best.toYear)}</p>
-            </div>
-            <Ring pct={bestCompatibility} size={104} stroke={6} />
-          </div>
-        </article>
+          }
+          compatibility={bestCompatibility}
+          kicker={P.timelineBestEra}
+          name={P.timelineEraNames[best.key]}
+          role={P.timelineRange(best.fromYear, best.toYear)}
+          description=""
+        />
       )}
 
       {footer}

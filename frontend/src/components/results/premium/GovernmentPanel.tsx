@@ -146,7 +146,7 @@ export function GovernmentPanel({
   const roleAxes = roles && user ? selectRoleAxes(seats.map((seat) => ({ seatKey: seat.seatKey, vector: seat.holder.vector })), roles, user.results) : null;
 
   return (
-    <section className="e-panel e-prem" id="premium-governo" data-reveal>
+    <section className="e-panel e-prem" id="premium-governo">
       <h2>{P.governmentTitle}</h2>
       {/* A mesa só no computador; no celular a grade abaixo ocupa o lugar dela. */}
       <div className="e-gov-desktop">

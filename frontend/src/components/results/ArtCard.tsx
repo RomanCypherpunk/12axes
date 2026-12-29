@@ -14,6 +14,8 @@ interface ArtCardProps {
   /** Linha acima da descrição (o período). */
   eyebrow?: string | null;
   description: string;
+  /** Rótulo acima do nome, quando não é o "mais compatível". */
+  kicker?: string;
   /** Aviso curto depois da descrição, também atrás do "saber mais". */
   note?: string;
   /** Ícones no canto da imagem (ex.: bandeira e logo do partido do candidato). */
@@ -25,7 +27,7 @@ interface ArtCardProps {
 
 /** O item mais compatível no formato do cartão de arquétipo: imagem de um lado e, do outro, a compatibilidade, o nome
  * e o papel. A descrição fica atrás do "saber mais". */
-export function ArtCard({ visual, compatibility, name, title, role, eyebrow, description, note, badges, profile, className }: ArtCardProps) {
+export function ArtCard({ visual, compatibility, name, title, role, eyebrow, description, kicker, note, badges, profile, className }: ArtCardProps) {
   const [open, setOpen] = useState(false);
   const moreId = useId();
   const hrefOf = useContext(ProfileLinks);
@@ -43,7 +45,7 @@ export function ArtCard({ visual, compatibility, name, title, role, eyebrow, des
           <p className="e-art-match">
             <strong>{Math.round(compatibility)}%</strong>
           </p>
-          <p className="e-art-kicker">{t.matchTopKicker}</p>
+          <p className="e-art-kicker">{kicker ?? t.matchTopKicker}</p>
           <h3>{href ? <a href={href} target="_blank" rel="noopener">{shownName}</a> : shownName}</h3>
           <p className="e-art-role">{role}</p>
           {description && (

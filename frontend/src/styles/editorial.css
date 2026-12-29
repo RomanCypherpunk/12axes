@@ -2406,20 +2406,20 @@ body.is-on-versions .e-nav .e-nav-results .e-btn-primary{background:transparent;
 @media (min-width:720px) and (max-width:979px){.ed .e-rhero h1{font-size:48px}}
 
 /* resultado: 12 eixos direto na página, sem painel; o polo vencedor se marca pelo peso, não por outra caixa */
-.ed :is(#eixos-resultado,#conflitos){background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
-.ed :is(#eixos-resultado,#conflitos)>h2{font-size:34px;margin:0}
-.ed :is(#eixos-resultado,#conflitos) .e-axes-list{gap:var(--e-6) var(--e-8);margin-top:var(--e-6)}
-.ed :is(#eixos-resultado,#conflitos) .e-axis-row-head{flex-wrap:nowrap;align-items:flex-end;min-height:var(--e-7)}
-.ed :is(#eixos-resultado,#conflitos) .e-axis-row-head h3{font:400 16px var(--font-body);letter-spacing:0;color:var(--texto-suave)}
-.ed :is(#eixos-resultado,#conflitos) .e-axis-value{font-size:14px;font-weight:400;color:var(--texto-suave);filter:none}
-.ed :is(#eixos-resultado,#conflitos) .e-axis-value strong{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--tinta)}
-.ed :is(#eixos-resultado,#conflitos) .e-axis-value span{display:none}
-.ed :is(#eixos-resultado,#conflitos) .e-amid{background:var(--tinta)}
-.ed :is(#eixos-resultado,#conflitos) .e-pole{padding:var(--e-1) 0;border:0;border-radius:0;background:none;font-size:14px;color:var(--texto-suave)}
-.ed :is(#eixos-resultado,#conflitos) .e-pole .e-ico{width:24px;height:24px;color:var(--texto-suave)}
-.ed :is(#eixos-resultado,#conflitos) .e-pole.e-win{color:var(--tinta);background:none}
-.ed :is(#eixos-resultado,#conflitos) .e-pole.e-win .e-ico{color:var(--ac)}
-@media (max-width:719px){.ed :is(#eixos-resultado,#conflitos)>h2{font-size:22px}}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos){background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos)>h2{font-size:34px;margin:0}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-axes-list{gap:var(--e-6) var(--e-8);margin-top:var(--e-6)}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-axis-row-head{flex-wrap:nowrap;align-items:flex-end;min-height:var(--e-7)}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-axis-row-head h3{font:400 16px var(--font-body);letter-spacing:0;color:var(--texto-suave)}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-axis-value{font-size:14px;font-weight:400;color:var(--texto-suave);filter:none}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-axis-value strong{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--tinta)}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-axis-value span{display:none}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-amid{background:var(--tinta)}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-pole{padding:var(--e-1) 0;border:0;border-radius:0;background:none;font-size:14px;color:var(--texto-suave)}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-pole .e-ico{width:24px;height:24px;color:var(--texto-suave)}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-pole.e-win{color:var(--tinta);background:none}
+.ed :is(#eixos-resultado,#conflitos,#premium-eixos) .e-pole.e-win .e-ico{color:var(--ac)}
+@media (max-width:719px){.ed :is(#eixos-resultado,#conflitos,#premium-eixos)>h2{font-size:22px}}
 
 /* resultado: o que te distingue (um bloco no pastel, três linhas: frase à esquerda, régua ou nomes à direita) */
 .e-sig{background:var(--cat-bg);border-radius:var(--r-g);padding:var(--e-7);color:var(--tinta)}
@@ -2529,35 +2529,35 @@ body.is-on-versions .e-nav .e-nav-results .e-btn-primary{background:transparent;
 @media (max-width:979px){.ed #areas .e-rank{grid-template-columns:minmax(0,1fr)}}
 
 /* resultado: países no cartão das personalidades, com a bandeira no tamanho de sempre e o "saber mais" embaixo de tudo. */
-.ed :is(#paises,#partidos) .e-art-card{background:var(--cat-pastel,var(--cat-bg))}
-.ed :is(#paises,#partidos) .e-art-card :is(h3,.e-art-role,.e-arch-toggle,.e-arch-eyebrow,.e-arch-desc){color:var(--tinta)}
-.ed :is(#paises,#partidos) .e-art-card :is(.e-art-match,.e-art-kicker){color:var(--cat-base,var(--cat))}
-.ed :is(#paises,#partidos) .e-art-card .e-arch-toggle::before{background:var(--cat-base,var(--cat));color:#F4F1E8}
-html[data-quiz-theme="dark"] .ed :is(#paises,#partidos) .e-art-card{background:var(--cat-base,var(--cat))}
-html[data-quiz-theme="dark"] .ed :is(#paises,#partidos) .e-art-card :is(h3,.e-art-role,.e-arch-toggle,.e-arch-eyebrow,.e-arch-desc){color:#F4F1E8}
-html[data-quiz-theme="dark"] .ed :is(#paises,#partidos) .e-art-card :is(.e-art-match,.e-art-kicker){color:var(--cat-pastel,var(--cat-bg))}
-html[data-quiz-theme="dark"] .ed :is(#paises,#partidos) .e-art-card .e-arch-toggle::before{background:rgba(244,241,232,.18)}
-.ed :is(#paises,#partidos) .e-art-card .e-arch-art::after{display:none}
-.ed :is(#paises,#partidos) .e-art-card .e-arch-art img.e-flag-art{width:220px;max-width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:0;border-radius:var(--r-p);-webkit-mask-image:none;mask-image:none}
-.ed :is(#paises,#partidos) .e-art-wrap~.e-dims .e-dim-row>.e-flagimg{position:static;grid-area:auto;margin:0;width:48px;height:32px;border:0;object-fit:cover;border-radius:var(--r-p)}
+.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card{background:var(--cat-pastel,var(--cat-bg))}
+.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card :is(h3,.e-art-role,.e-arch-toggle,.e-arch-eyebrow,.e-arch-desc){color:var(--tinta)}
+.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card :is(.e-art-match,.e-art-kicker){color:var(--cat-base,var(--cat))}
+.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-toggle::before{background:var(--cat-base,var(--cat));color:#F4F1E8}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card{background:var(--cat-base,var(--cat))}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card :is(h3,.e-art-role,.e-arch-toggle,.e-arch-eyebrow,.e-arch-desc){color:#F4F1E8}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card :is(.e-art-match,.e-art-kicker){color:var(--cat-pastel,var(--cat-bg))}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-toggle::before{background:rgba(244,241,232,.18)}
+.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-art::after{display:none}
+.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-art img.e-flag-art{width:220px;max-width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:0;border-radius:var(--r-p);-webkit-mask-image:none;mask-image:none}
+.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-wrap~.e-dims .e-dim-row>.e-flagimg{position:static;grid-area:auto;margin:0;width:48px;height:32px;border:0;object-fit:cover;border-radius:var(--r-p)}
 @media (min-width:720px){
-  .ed :is(#paises,#partidos) .e-art-card.e-arch-card{grid-template-columns:auto minmax(0,1fr);grid-template-rows:none;column-gap:var(--e-6);padding:var(--e-6)}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-art{grid-column:1;grid-row:1/5;align-self:center;width:220px;padding:0}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-body{display:contents}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-body>*{grid-column:2;padding:0}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-body>.e-arch-toggle{grid-column:1/-1;justify-self:start;margin-top:var(--e-5)}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-body>.e-arch-more{grid-column:1/-1}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card.e-arch-card{grid-template-columns:auto minmax(0,1fr);grid-template-rows:none;column-gap:var(--e-6);padding:var(--e-6)}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-art{grid-column:1;grid-row:1/5;align-self:center;width:220px;padding:0}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-body{display:contents}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-body>*{grid-column:2;padding:0}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-body>.e-arch-toggle{grid-column:1/-1;justify-self:start;margin-top:var(--e-5)}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-body>.e-arch-more{grid-column:1/-1}
 }
 /* celular: bandeira em cima, texto embaixo, centralizado */
 @media (max-width:719px){
-  .ed :is(#paises,#partidos) .e-art-card.e-arch-card{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-art{display:flex;justify-content:center;grid-column:auto;grid-row:auto;padding:var(--e-4) var(--e-4) 0}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-art img.e-flag-art{width:calc(100vw - var(--e-9) - var(--e-4) - var(--e-1));max-width:min(100%,300px)}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-body{display:flex;align-items:center;padding:var(--e-4);text-align:center}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-body>*{grid-column:auto;padding:0}
-  .ed :is(#paises,#partidos) .e-art-card .e-art-match,.ed :is(#paises,#partidos) .e-art-card .e-art-kicker{display:none}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-toggle{align-self:center;min-height:44px;text-align:center}
-  .ed :is(#paises,#partidos) .e-art-card .e-arch-more{align-self:stretch}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card.e-arch-card{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-art{display:flex;justify-content:center;grid-column:auto;grid-row:auto;padding:var(--e-4) var(--e-4) 0}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-art img.e-flag-art{width:calc(100vw - var(--e-9) - var(--e-4) - var(--e-1));max-width:min(100%,300px)}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-body{display:flex;align-items:center;padding:var(--e-4);text-align:center}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-body>*{grid-column:auto;padding:0}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-art-match,.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-art-kicker{display:none}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-toggle{align-self:center;min-height:44px;text-align:center}
+  .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-more{align-self:stretch}
 }
 
 /* resultado: mapa. Regiões como abas, mapa solto na página e os cinco em lista, sem numeração, barra ou destaque pintado. */
@@ -2640,3 +2640,68 @@ html[data-quiz-theme="dark"] .ed #ideologias .e-distant .e-tag{color:var(--c)!im
 .ed :is(#personalidades,#paises,#partidos,#ideologias) :is(.e-ocard,.e-dim-row):hover{transform:none;box-shadow:none}
 .ed #ideologias .e-distant .e-more{margin:0;padding:0;border:0}
 @media (max-width:719px){.ed #ideologias .e-others{column-gap:var(--e-3)}.ed #ideologias .e-morebtn{flex-direction:column;align-items:flex-start;gap:var(--e-2)}}
+
+/* relatório completo: todas as seções direto na página, como o resto dos resultados. */
+.ed [id^="premium-"].e-prem{background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
+.ed [id^="premium-"].e-prem h2{font-size:34px;margin:0 0 var(--e-5)}
+.ed [id^="premium-"] .e-sub{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
+@media (max-width:719px){.ed [id^="premium-"].e-prem h2{font-size:22px}}
+
+/* relatório: "ver detalhes" como botão de texto */
+.ed [id^="premium-"] .e-axis-drawer summary{min-height:44px;padding:0;border:0;border-radius:0;background:none;color:var(--tinta);font:600 14px var(--font-body);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+
+/* relatório: discordâncias em linhas, sem cartões pintados */
+.ed #premium-discorda .e-prem-gap-group{grid-template-columns:240px minmax(0,1fr);gap:var(--e-6);margin:0;padding:var(--e-5) 0;border-top:1px solid var(--borda)}
+.ed #premium-discorda .e-prem-gap-who{min-height:200px;border-radius:var(--r-g)}
+.ed #premium-discorda .e-prem-gap-who:not(.has-photo){min-height:0;padding:0;background:none;justify-content:flex-start;gap:var(--e-2)}
+.ed #premium-discorda .e-prem-gap-who:not(.has-photo) .e-prem-gap-name strong{color:var(--tinta)}
+.ed #premium-discorda .e-dcard{padding:0;background:none;border:0;border-radius:0}
+.ed #premium-discorda .e-tag{padding:0;background:none;border:0;border-radius:0;font-size:14px;font-weight:400;color:var(--texto-suave)}
+.ed #premium-discorda .e-prem-gap-who.has-photo .e-tag{color:#F4F1E8}
+.ed #premium-discorda .e-dcard h3{font-size:18px}
+@media (max-width:719px){.ed #premium-discorda .e-prem-gap-group{grid-template-columns:minmax(0,1fr);gap:var(--e-4)}}
+
+/* relatório: países por área em lista */
+.ed #premium-areas-paises .e-dims{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--e-8);border-top:1px solid var(--borda)}
+.ed #premium-areas-paises .e-dim-row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;grid-template-areas:none;align-items:center;gap:var(--e-4);padding:var(--e-3) 0;border:0;border-bottom:1px solid var(--borda);border-radius:0;background:none}
+.ed #premium-areas-paises .e-dim-row:hover{transform:none;box-shadow:none}
+.ed #premium-areas-paises .e-dim-row>*{grid-area:auto}
+.ed #premium-areas-paises .e-flagimg{width:48px;height:32px;border:0;border-radius:var(--r-p)}
+.ed #premium-areas-paises .e-dim{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
+.ed #premium-areas-paises .e-dim-row strong{font-size:16px;margin:0}
+.ed #premium-areas-paises .e-pctc{font:700 22px var(--font-display);color:var(--tinta)}
+@media (max-width:979px){.ed #premium-areas-paises .e-dims{grid-template-columns:minmax(0,1fr)}}
+
+/* relatório: os dez países e os dez partidos em lista, sem numeração nem barra */
+.ed :is(#premium-paises,#premium-partidos) .e-rank{margin:0;gap:0 var(--e-8);border-top:1px solid var(--borda)}
+.ed :is(#premium-paises,#premium-partidos) .e-rk{grid-template-columns:48px minmax(0,1fr) auto;gap:var(--e-4);padding:var(--e-3) 0;border-radius:0;border-bottom:1px solid var(--borda)}
+.ed :is(#premium-paises,#premium-partidos) .e-rk-n,.ed :is(#premium-paises,#premium-partidos) .e-rk .e-bar{display:none}
+.ed #premium-paises .e-rk-flag{width:48px;height:32px;border-radius:var(--r-p);box-shadow:none}
+.ed #premium-partidos .e-rk-logo{width:44px;height:44px;margin:0 var(--e-1)}
+.ed :is(#premium-paises,#premium-partidos) .e-rk-i b{font-size:16px;line-height:1.4}
+.ed :is(#premium-paises,#premium-partidos) .e-rk-i small{font-size:14px}
+.ed :is(#premium-paises,#premium-partidos) .e-rk .e-pctc{font:700 22px var(--font-display);color:var(--tinta)}
+@media (max-width:979px){.ed :is(#premium-paises,#premium-partidos) .e-rank{grid-template-columns:minmax(0,1fr)}}
+
+/* relatório: governo ideal e linha do tempo sem maiúsculas espaçadas e sem caixas */
+.ed #premium-governo .e-gov-name{letter-spacing:0;text-transform:none}
+.ed #premium-governo .e-gov-roles ol{gap:0}
+.ed #premium-governo .e-gov-roles li{padding:var(--e-4) 0;border-bottom:1px solid var(--borda)}
+.ed #premium-linha-do-tempo .e-tl-item{padding-inline:0;background:none;border:0;border-radius:0}
+.ed #premium-linha-do-tempo .e-tl-item:hover{background:color-mix(in srgb,var(--tinta) 6%,transparent)}
+.ed #premium-linha-do-tempo .e-tl-best{margin-top:var(--e-5)}
+.ed #premium-linha-do-tempo .e-tl-best .e-tl-mosaic{width:146px;height:146px;border-radius:var(--r-g)}
+.ed #premium-linha-do-tempo .e-tl-best .e-arch-art img{aspect-ratio:1;-webkit-mask-image:none;mask-image:none}
+@media (min-width:720px){.ed #premium-linha-do-tempo .e-art-card .e-arch-art{width:146px}}
+@media (max-width:719px){.ed #premium-linha-do-tempo .e-art-card .e-art-match{display:flex;justify-content:center}.ed #premium-linha-do-tempo .e-art-card .e-art-kicker{display:block}}
+/* relatório: eixo a eixo no desenho dos 12 eixos */
+.ed #premium-eixos .e-prem-track{margin:var(--e-5) var(--e-3) var(--e-3)}
+.ed #premium-eixos .e-adot{z-index:5}
+
+/* relatório: nada levanta nem ganha sombra com o mouse; "ver detalhes" igual ao "saber mais". */
+.ed [id^="premium-"] :is(.e-dcard,.e-dim-row,.e-ocard,.e-near,.e-rk,.e-match):hover{transform:none;box-shadow:none}
+.ed #premium-discorda .e-prem-gap-who:not(.has-photo){overflow:visible}
+.ed [id^="premium-"] .e-axis-drawer summary{justify-content:flex-start;gap:var(--e-3);margin:var(--e-3) 0 0;text-decoration:none}
+.ed [id^="premium-"] .e-axis-drawer summary::after{content:none}
+.ed [id^="premium-"] .e-axis-drawer summary::before{content:'+';flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:color-mix(in srgb,var(--tinta) 10%,transparent);font-size:16px;line-height:1}
+.ed [id^="premium-"] .e-axis-drawer[open] summary::before{content:'–'}

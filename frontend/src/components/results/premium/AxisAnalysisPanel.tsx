@@ -81,8 +81,11 @@ interface RowProps {
 }
 
 /** Uma linha do eixo: o nível, a trilha com as marcas (país, personalidade e você), os polos e o que vier em `children`. */
-export function AxisRowView({ item, axis, result, ctx, children }: RowProps) {
+export function AxisRowView({ item, axis, ctx, children }: RowProps) {
   const { personality, country } = ctx;
+  // Como nos 12 eixos: a barra sai do centro na cor do polo que venceu (cinza no equilíbrio).
+  const youAt = 100 - item.userLeftPercent;
+  const accent = item.side === 'left' ? axis.leftColor : item.side === 'right' ? axis.rightColor : 'var(--texto-suave)';
   const readings = [
     `${P.positions.you} ${Math.round(item.userLeftPercent)}%`,
     item.personalityLeftPercent !== null && personality ? `${personality.profileName} ${Math.round(item.personalityLeftPercent)}%` : null,
@@ -90,18 +93,18 @@ export function AxisRowView({ item, axis, result, ctx, children }: RowProps) {
   ].filter(Boolean);
 
   return (
-    <li className="e-cp-axis e-prem-axis" style={{ ...ctx.cardStyle, '--al': axis.leftColor, '--ar': axis.rightColor } as CSSProperties}>
+    <li className="e-cp-axis e-prem-axis" style={{ ...ctx.cardStyle, '--al': axis.leftColor, '--ar': axis.rightColor, '--ac': accent } as CSSProperties}>
       <div className="e-axis-row-head e-prem-axis-head">
-        <h3>{axis.label}</h3>
-        <p className="e-prem-level">
-          {result && item.side !== 'balanced' ? `${result.dominantPole} · ` : ''}
-          {P.levelLabels[item.level]}
-        </p>
+        <h3>
+          {axis.label} · {P.levelLabels[item.level]}
+        </h3>
+        <span className="e-axis-value">
+          <strong>{Math.round(Math.max(item.userLeftPercent, 100 - item.userLeftPercent))}%</strong>
+        </span>
       </div>
 
-      <div
-        className={`e-cp-track e-prem-track${item.side === 'left' ? ' is-fade-right' : item.side === 'right' ? ' is-fade-left' : ''}`}
-        role="img" aria-label={`${axis.label}: ${readings.join(', ')}`}>
+      <div className="e-atrack e-prem-track" role="img" aria-label={`${axis.label}: ${readings.join(', ')}`}>
+        <i className="e-afill" style={{ left: `${Math.min(youAt, 50)}%`, width: `${Math.abs(youAt - 50)}%` }} />
         <span className="e-amid" />
         {item.countryLeftPercent !== null && country && (
           <span
@@ -123,14 +126,7 @@ export function AxisRowView({ item, axis, result, ctx, children }: RowProps) {
             {ctx.personalityFace}
           </span>
         )}
-        <span
-          className="e-cp-pin e-cp-tag"
-          tabIndex={0}
-          data-tip={`${P.positions.you} · ${Math.round(Math.max(item.userLeftPercent, 100 - item.userLeftPercent))}%`}
-          style={{ ...profileColor(ctx.youColor), ...at(item.userLeftPercent), zIndex: 5 }}
-        >
-          {P.positions.you}
-        </span>
+        <span className="e-adot" title={`${P.positions.you} · ${Math.round(Math.max(item.userLeftPercent, 100 - item.userLeftPercent))}%`} style={{ left: `${youAt}%` }} />
       </div>
 
       <div className="e-axis-poles">
@@ -154,7 +150,7 @@ export function AxisAnalysisPanel({ analysis, axes, results, disagreements, coun
   const axisById = new Map(axes.map((axis) => [axis.id, axis]));
 
   return (
-    <section className="e-panel e-prem" id="premium-eixos" data-reveal>
+    <section className="e-panel e-prem" id="premium-eixos">
       <h2>{P.axisTitle}</h2>
 
       <ol className="e-cp-axes e-prem-axes">

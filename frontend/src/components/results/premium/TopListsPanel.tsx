@@ -21,7 +21,7 @@ interface TopCountriesProps {
 export function TopCountriesPanel({ countries, axes, results, footer }: TopCountriesProps) {
   const [info, setInfo] = useState<CountryMatch | null>(null);
   return (
-    <section className="e-panel e-prem" id="premium-paises" data-reveal>
+    <section className="e-panel e-prem" id="premium-paises">
       <h2>{P.countriesTitle}</h2>
       <ol className="e-rank">
         {countries.map((country, index) => (
@@ -51,7 +51,7 @@ export function TopCountriesPanel({ countries, axes, results, footer }: TopCount
 export function TopPartiesPanel({ parties }: { parties: PartyMatch[] }) {
   const [info, setInfo] = useState<PartyMatch | null>(null);
   return (
-    <section className="e-panel e-prem" id="premium-partidos" data-reveal>
+    <section className="e-panel e-prem" id="premium-partidos">
       <h2>{P.topPartiesTitle}</h2>
       <ol className="e-rank">
         {parties.map((party, index) => (

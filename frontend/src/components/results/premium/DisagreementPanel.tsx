@@ -48,7 +48,7 @@ export function DisagreementPanel({ disagreements, results, countries, personali
   };
 
   return (
-    <section className="e-panel e-prem" id="premium-discorda" data-reveal>
+    <section className="e-panel e-prem" id="premium-discorda">
       <div className="e-sec-head">
         <h2 className="e-sec-title">{P.disagreeTitle}</h2>
         <p className="e-mleg" aria-hidden="true">

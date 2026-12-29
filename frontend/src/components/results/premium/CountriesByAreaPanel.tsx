@@ -13,7 +13,7 @@ export function CountriesByAreaPanel({ areas, footer }: { areas: AreaCountryMatc
   const [info, setInfo] = useState<CountryMatch | null>(null);
   if (areas.length === 0) return null;
   return (
-    <section className="e-panel e-prem" id="premium-areas-paises" data-reveal>
+    <section className="e-panel e-prem" id="premium-areas-paises">
       <h2>{P.areasTitle}</h2>
       <ul className="e-dims">
         {areas.map(({ area, country }) => (
