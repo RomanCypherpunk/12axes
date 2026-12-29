@@ -6710,5 +6710,25 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "reino-do-havai",
+    "name": "Reino do Havaí",
+    "category": "Monarquia do Pacífico",
+    "description": "Reino unificado por Kamehameha I que passou do regime de chefes e tabus sagrados à monarquia constitucional protestante, com reforma fundiária, plantações de açúcar e diplomacia entre potências, até o golpe de 1893.",
+    "flagPath": "/countries/flags/reino-do-havai.png",
+    "historical": true,
+    "period": "1795–1893",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hawaii.svg",
+    "flagNote": "Bandeira do Reino do Havaí (Ka Hae Hawaiʻi), via Wikimedia Commons (domínio público).",
+    "religions": [
+      "protestant"
+    ],
+    "regions": [
+      "asia"
+    ]
   }
 ]
