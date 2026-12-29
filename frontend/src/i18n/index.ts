@@ -360,12 +360,10 @@ export interface Strings {
   steps: { title: string; text: string }[];
   axesGuideTitle: string;
   axesGuideLead: string;
+  homeExampleNote: string;
   discoveryTitle: string;
   discoveryLead: string;
   discoveryItems: { icon: string; title: string; text: string }[];
-  exampleTitle: string;
-  exampleCaption: string;
-  exampleCta: string;
   spectrumTitle: string;
   spectrumLead: string;
   faqTitle: string;

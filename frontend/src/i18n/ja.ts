@@ -495,6 +495,7 @@ export const ja: Strings = {
   axesGuideTitle: '各軸は何を意味しますか？',
   axesGuideLead:
     '12 Axesのイデオロギー診断は、連邦制、政治的代表、民主主義、選挙、移民、国際貿易、政治と宗教、経済政策、道徳、技術を別々の次元で分析します。',
+  homeExampleNote: 'カタログの実データを使った例です。あなたの結果には、政党、政治コンパス、理想の国、おすすめの本も表示されます。',
   discoveryTitle: 'あなたの政治的信念の全体像',
   discoveryLead:
     '左か右かだけではありません。あなたの考えが誰と、どこと、どのくらい一致するかがわかります。',
@@ -506,9 +507,6 @@ export const ja: Strings = {
     { icon: 'profile', title: 'あなたのプロフィール', text: '信念の全体像' },
     { icon: 'compatibility', title: '一致度', text: '自分のイデオロギーとどのくらい本当に一致するか' }
   ],
-  exampleTitle: '結果はこのように表示されます',
-  exampleCaption: '12 Axesのカタログの実データを使った例です。',
-  exampleCta: '自分の結果を見る',
   spectrumTitle: 'あなたの政治スペクトラムを知る',
   spectrumLead:
     '結果では、左派・右派・中道のどこにいるかを視覚的に確認でき、極右、急進左派、第三の立場、リバタリアニズム、アナキズムのように、その軸の外にある急進的・権威主義的・自由至上主義的な形も特定します。',

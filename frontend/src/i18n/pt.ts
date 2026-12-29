@@ -484,6 +484,7 @@ export const pt: Strings = {
   axesGuideTitle: 'O que significa cada eixo?',
   axesGuideLead:
     'O teste ideológico 12 Axes analisa federalismo, representação política, democracia, eleições, imigração, comércio internacional, religião na política, política econômica, moral e tecnologia em dimensões separadas.',
+  homeExampleNote: 'Exemplo com dados reais do catálogo. O seu resultado também traz partidos, bússola política, país ideal e livros recomendados.',
   discoveryTitle: 'Um retrato completo das suas convicções políticas',
   discoveryLead:
     'Mais do que esquerda ou direita: seu resultado mostra com quem, onde e com que intensidade suas ideias realmente combinam.',
@@ -495,9 +496,6 @@ export const pt: Strings = {
     { icon: 'profile', title: 'Seu perfil', text: 'Um retrato completo das suas convicções' },
     { icon: 'compatibility', title: 'Compatibilidade', text: 'O quanto você realmente concorda com sua própria ideologia' }
   ],
-  exampleTitle: 'É assim que fica o seu resultado',
-  exampleCaption: 'Exemplo ilustrativo com dados reais do catálogo do 12 Axes.',
-  exampleCta: 'Quero ver o meu resultado',
   spectrumTitle: 'Descubra seu espectro político',
   spectrumLead:
     'O resultado ajuda a visualizar seu posicionamento político entre esquerda, direita e centro, além de identificar formas mais radicais, autoritárias ou libertárias que não cabem nesse eixo, como extrema direita, esquerda radical, terceira posição, libertarianismo e anarquismo.',

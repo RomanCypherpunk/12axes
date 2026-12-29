@@ -495,6 +495,7 @@ export const en: Strings = {
   axesGuideTitle: 'What does each axis mean?',
   axesGuideLead:
     'The 12 Axes ideology test analyzes federalism, political representation, democracy, elections, immigration, international trade, religion in politics, economic policy, morality, and technology in separate dimensions.',
+  homeExampleNote: 'An example with real data from the catalog. Your result also includes parties, a political compass, an ideal country and recommended books.',
   discoveryTitle: 'A complete portrait of your political convictions',
   discoveryLead:
     'More than left or right: your result shows who, where, and how strongly your ideas actually align.',
@@ -506,9 +507,6 @@ export const en: Strings = {
     { icon: 'profile', title: 'Your profile', text: 'A complete portrait of your convictions' },
     { icon: 'compatibility', title: 'Compatibility', text: 'How much you truly agree with your own ideology' }
   ],
-  exampleTitle: "Here's what your result looks like",
-  exampleCaption: 'Illustrative example using real data from the 12 Axes catalog.',
-  exampleCta: 'I want to see my result',
   spectrumTitle: 'Discover your political spectrum',
   spectrumLead:
     'The result helps you visualize your political position between left, right, and center, and also identifies more radical, authoritarian, or libertarian forms that fall outside that axis, such as far-right, radical left, third position, libertarianism, and anarchism.',

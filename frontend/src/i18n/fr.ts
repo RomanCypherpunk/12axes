@@ -495,6 +495,7 @@ export const fr: DeepPartial<Strings> = {
   axesGuideTitle: 'Que signifie chaque axe ?',
   axesGuideLead:
     'Le test d’idéologie 12 Axes analyse le fédéralisme, la représentation politique, la démocratie, les élections, l’immigration, le commerce international, la religion en politique, la politique économique, la morale et la technologie dans des dimensions séparées.',
+  homeExampleNote: 'Exemple avec des données réelles du catalogue. Ton résultat présente aussi des partis, la boussole politique, le pays idéal et des livres recommandés.',
   discoveryTitle: 'Un portrait complet de vos convictions politiques',
   discoveryLead:
     'Plus que gauche ou droite : votre résultat montre qui, où et avec quelle force vos idées s’alignent réellement.',
@@ -506,9 +507,6 @@ export const fr: DeepPartial<Strings> = {
     { icon: 'profile', title: 'Votre profil', text: 'Un portrait complet de vos convictions' },
     { icon: 'compatibility', title: 'Compatibilité', text: 'À quel point vous adhérez réellement à votre propre idéologie' }
   ],
-  exampleTitle: 'Voici à quoi ressemble votre résultat',
-  exampleCaption: 'Exemple illustratif utilisant des données réelles du catalogue 12 Axes.',
-  exampleCta: 'Je veux voir mon résultat',
   spectrumTitle: 'Découvrez votre spectre politique',
   spectrumLead:
     'Le résultat vous aide à visualiser votre position politique entre gauche, droite et centre, et identifie aussi des formes plus radicales, autoritaires ou libertaires qui sortent de cet axe, comme l’extrême droite, la gauche radicale, la troisième position, le libertarianisme et l’anarchisme.',

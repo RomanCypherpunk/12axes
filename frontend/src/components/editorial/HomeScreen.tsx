@@ -1,8 +1,8 @@
-import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
 import { LANG, t } from '../../i18n';
 import type { ExampleResult } from '../../data/exampleResult';
 import type { Axis, AxisResult, QuizVariant } from '../../types/quiz';
-import { AxisIcon, PoleIcon } from '../AxisIcon';
+import { PoleIcon } from '../AxisIcon';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
 import { catStyle, localCatStyle, SPECTRUM_ORDER } from '../../utils/ideologyColors';
@@ -23,51 +23,6 @@ interface HomeScreenProps {
   onOpenChooser: () => void;
   onStart: (variant: QuizVariant) => void;
 }
-
-const DISCOVERY_ICONS: Record<string, ReactNode> = {
-  ideology: (
-    <>
-      <path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z" />
-      <path d="M4 19a2 2 0 0 1 2-2h13" />
-      <path d="M9 7h6" />
-    </>
-  ),
-  country: (
-    <>
-      <circle cx="12" cy="12" r="9" />
-      <path d="M3 12h18" />
-      <path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18Z" />
-    </>
-  ),
-  personality: (
-    <>
-      <circle cx="12" cy="8" r="4" />
-      <path d="M4 21a8 8 0 0 1 16 0" />
-    </>
-  ),
-  books: (
-    <>
-      <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-      <path d="M22 3h-6a4 4 0 0 1-4 4v14a3 3 0 0 1 3-3h7z" />
-    </>
-  ),
-  profile: (
-    <>
-      <rect x="3" y="4" width="18" height="16" rx="2" />
-      <circle cx="9" cy="11" r="2.5" />
-      <path d="M5.5 17a3.5 3.5 0 0 1 7 0" />
-      <path d="M15 10h3" />
-      <path d="M15 14h3" />
-    </>
-  ),
-  compatibility: (
-    <>
-      <path d="M19 5 5 19" />
-      <circle cx="7" cy="7" r="2.5" />
-      <circle cx="17" cy="17" r="2.5" />
-    </>
-  )
-};
 
 export function HomeScreen({ example, examples, axes, lastResult, showBelowFold, onOpenChooser, onStart }: HomeScreenProps) {
   const style = (example ? catStyle(example.ideology.category) : undefined) as CSSProperties | undefined;
@@ -129,42 +84,16 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
 
       {showBelowFold && (
         <>
-          <section className="e-sec" id="descubra" style={{ paddingTop: 24 }}>
-            <div className="e-wrap" data-reveal>
+          <section className="e-sec e-portrait" id="descubra">
+            <div className="e-wrap">
               <div className="e-split-head">
                 <div>
                   <h2>{t.discoveryTitle}</h2>
                 </div>
                 <p className="e-lead">{t.discoveryLead}</p>
               </div>
-              <ul className="e-disc-list">
-                {t.discoveryItems.map((item) => (
-                  <li className="e-disc-item" key={item.title}>
-                    <svg className="e-ico" viewBox="0 0 24 24" aria-hidden="true">
-                      {DISCOVERY_ICONS[item.icon]}
-                    </svg>
-                    <div>
-                      <h3>{item.title}</h3>
-                      <p>{item.text}</p>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
-
-          <section className="e-sec e-example" id="exemplo">
-            <div className="e-wrap" data-reveal>
-              <div className="e-sec-head">
-                <h2>{t.exampleTitle}</h2>
-              </div>
-              {example && <ExampleGrid example={example} />}
-              <div className="e-ex-foot">
-                <p>{t.exampleCaption}</p>
-                <button className="e-btn e-btn-primary" type="button" onClick={onOpenChooser}>
-                  {t.exampleCta} <ArrowIcon />
-                </button>
-              </div>
+              {example && <ExampleMosaic example={example} />}
+              <p className="e-portrait-note">{t.homeExampleNote}</p>
             </div>
           </section>
 
@@ -297,70 +226,66 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
   );
 }
 
-function ExampleGrid({ example }: { example: ExampleResult }) {
+function ExampleMosaic({ example }: { example: ExampleResult }) {
   const { ideology, country, personality } = example;
-  const flagSrc = resolveCountryFlagSrc(country.flagPath);
-  const portraitSrc = resolvePersonalityImageSrc(personality.imagePath);
 
   return (
-    <div className="e-ex-grid">
-      <article className="e-card">
-        <div className="e-ex-main-head">
+    <div className="e-mosaic">
+      <article className="e-mosaic-ideo">
+        <div className="e-mosaic-head">
           <div>
-            <span className="e-tag e-tag-solid">{ideology.category}</span>
-            <h3 className={ideology.name.length >= 18 ? 'e-long-name' : undefined}>{ideology.name}</h3>
+            <p>{ideology.category}</p>
+            <h3>{ideology.name}</h3>
           </div>
-          <Ring pct={ideology.compatibility} size={112} stroke={5} sized={false} />
+          <strong>{pct(ideology.compatibility)}%</strong>
         </div>
-        <p className="e-ex-desc">{ideology.description}</p>
-        <div className="e-ex-axes">
+        <p className="e-mosaic-desc">{ideology.description}</p>
+        <ul className="e-mosaic-axes">
           {example.axes.map((axis) => (
-            <ExampleAxis key={axis.axisId} axis={axis} />
+            <MosaicAxis key={axis.axisId} axis={axis} />
           ))}
+        </ul>
+      </article>
+      <article className="e-mosaic-photo">
+        <SafeImg
+          className="e-mosaic-portrait"
+          src={resolvePersonalityImageSrc(personality.imagePath)}
+          alt={t.portraitAlt(personality.name)}
+          fallback={personalityInitials(personality.name)}
+        />
+        <div>
+          <strong>{pct(personality.compatibility)}%</strong>
+          <h3>{personality.name}</h3>
+          <p>{t.personalityKicker}</p>
         </div>
       </article>
-      <div className="e-ex-side">
-        <article className="e-card e-mini">
-          <SafeImg className="e-flag" src={flagSrc} alt={t.flagAlt(t.flagLabel, country.name)} fallback={t.flagUnavailable} />
-          <div>
-            <div className="e-mini-top">
-              <span className="e-tag e-tag-cat">{t.countryKicker}</span>
-              <span className="e-tag e-tag-solid">
-                {pct(country.compatibility)}% {t.matchWord}
-              </span>
-            </div>
-            <h3>{country.name}</h3>
-            <p className="e-meta">
-              <span className="e-tag e-tag-neutral">{country.historical && country.period ? country.period : country.category}</span>
-            </p>
-            <p>{country.description}</p>
-          </div>
-        </article>
-        <article className="e-card e-mini">
-          <SafeImg
-            className=""
-            src={portraitSrc}
-            alt={t.portraitAlt(personality.name)}
-            fallback={personalityInitials(personality.name)}
-          />
-          <div>
-            <div className="e-mini-top">
-              <span className="e-tag e-tag-cat">{t.personalityKicker}</span>
-              <span className="e-tag e-tag-solid">
-                {pct(personality.compatibility)}% {t.matchWord}
-              </span>
-            </div>
-            <h3>{personality.name}</h3>
-            <p className="e-meta">
-              <span className="e-tag e-tag-neutral">
-                {[personality.role, personality.lifespan].filter(Boolean).join(' · ')}
-              </span>
-            </p>
-            <p>{personality.description}</p>
-          </div>
-        </article>
-      </div>
+      <article className="e-mosaic-photo">
+        <span className="e-mosaic-flag">
+          <SafeImg className="" src={resolveCountryFlagSrc(country.flagPath)} alt={t.flagAlt(t.flagLabel, country.name)} fallback={t.flagUnavailable} />
+        </span>
+        <div>
+          <strong>{pct(country.compatibility)}%</strong>
+          <h3>{country.name}</h3>
+          <p>{t.countryKicker}</p>
+        </div>
+      </article>
     </div>
+  );
+}
+
+function MosaicAxis({ axis }: { axis: AxisResult }) {
+  const leftWins = axis.leftPercent >= axis.rightPercent;
+  const winner = leftWins ? axis.leftPercent : axis.rightPercent;
+
+  return (
+    <li>
+      <span className={leftWins ? 'is-win' : undefined}>{axis.leftPole}</span>
+      <i aria-hidden="true">
+        <b style={{ [leftWins ? 'right' : 'left']: '50%', width: `${Math.max(0, winner - 50)}%` }} />
+      </i>
+      <span className={leftWins ? undefined : 'is-win'}>{axis.rightPole}</span>
+      <em>{pct(winner)}%</em>
+    </li>
   );
 }
 
@@ -523,37 +448,3 @@ function HeroExample({ example }: { example: ExampleResult }) {
   );
 }
 
-function ExampleAxis({ axis }: { axis: AxisResult }) {
-  const leftWins = axis.leftPercent >= axis.rightPercent;
-  const leftFill = leftWins ? Math.max(0, (axis.leftPercent - 50) * 2) : 0;
-  const rightFill = leftWins ? 0 : Math.max(0, (axis.rightPercent - 50) * 2);
-
-  return (
-    <div className="e-ax-row">
-      <div className="e-ax-head">
-        <AxisIcon id={axis.axisId} className="e-ico" />
-        <h4>{axis.label}</h4>
-        <span className="e-tag e-tag-cat">
-          {axis.intensity} · {axis.dominantPole}
-        </span>
-      </div>
-      <div className="e-ax-bar">
-        <span className={leftWins ? 'e-win' : undefined}>
-          {axis.leftPole} {pct(axis.leftPercent)}%
-        </span>
-        <div className="e-track" aria-hidden="true">
-          <div className="e-half e-l">
-            <i style={{ width: `${leftFill}%` }} />
-          </div>
-          <b />
-          <div className="e-half e-r">
-            <i style={{ width: `${rightFill}%` }} />
-          </div>
-        </div>
-        <span className={leftWins ? undefined : 'e-win'}>
-          {pct(axis.rightPercent)}% {axis.rightPole}
-        </span>
-      </div>
-    </div>
-  );
-}

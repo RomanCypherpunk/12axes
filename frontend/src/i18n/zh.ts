@@ -365,6 +365,7 @@ export const zh: Strings = {
   ],
   axesGuideTitle: '每条轴代表什么？',
   axesGuideLead: '12 Axes意识形态测试从不同维度分析联邦制、政治代议、民主、选举、移民、国际贸易、宗教参政、经济政策、道德和科技。',
+  homeExampleNote: '示例使用目录中的真实数据。你的结果还包括政党、政治罗盘、理想国家和推荐书籍。',
   discoveryTitle: '一幅完整的政治信念画像',
   discoveryLead: '不只是左或右：结果告诉你，你的想法实际上与谁、与哪里、以多大程度相合。',
   discoveryItems: [
@@ -375,9 +376,6 @@ export const zh: Strings = {
     { icon: 'profile', title: '你的画像', text: '一幅完整的信念画像' },
     { icon: 'compatibility', title: '匹配度', text: '你到底有多认同自己的意识形态' }
   ],
-  exampleTitle: '你的结果长这样',
-  exampleCaption: '示例使用12 Axes资料库中的真实数据。',
-  exampleCta: '我想看我的结果',
   spectrumTitle: '发现你在政治光谱上的位置',
   spectrumLead: '结果帮助你看清自己在左翼、右翼与中间派之间的位置，也能识别落在这条轴之外的更激进、威权或自由意志主义形态，例如极右翼、激进左翼、第三立场、自由意志主义和无政府主义。',
   faqTitle: '常见问题',

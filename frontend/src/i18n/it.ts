@@ -495,6 +495,7 @@ export const it: DeepPartial<Strings> = {
   axesGuideTitle: 'Che cosa significa ogni asse?',
   axesGuideLead:
     'Il test sulle ideologie 12 Axes analizza federalismo, rappresentanza politica, democrazia, elezioni, immigrazione, commercio internazionale, religione in politica, politica economica, morale e tecnologia in dimensioni separate.',
+  homeExampleNote: 'Esempio con dati reali del catalogo. Il tuo risultato include anche partiti, bussola politica, paese ideale e libri consigliati.',
   discoveryTitle: 'Un ritratto completo delle tue convinzioni politiche',
   discoveryLead:
     'Più che sinistra o destra: il tuo risultato mostra chi, dove e con quale intensità le tue idee si allineano davvero.',
@@ -506,9 +507,6 @@ export const it: DeepPartial<Strings> = {
     { icon: 'profile', title: 'Il tuo profilo', text: 'Un ritratto completo delle tue convinzioni' },
     { icon: 'compatibility', title: 'Compatibilità', text: 'Quanto sei davvero d\'accordo con la tua stessa ideologia' }
   ],
-  exampleTitle: 'Ecco come appare il tuo risultato',
-  exampleCaption: 'Esempio illustrativo con dati reali del catalogo di 12 Axes.',
-  exampleCta: 'Voglio vedere il mio risultato',
   spectrumTitle: 'Scopri il tuo spettro politico',
   spectrumLead:
     "Il risultato ti aiuta a visualizzare la tua posizione politica tra sinistra, destra e centro, e individua anche forme più radicali, autoritarie o libertarie che escono da quell'asse, come estrema destra, sinistra radicale, terza posizione, libertarismo e anarchismo.",

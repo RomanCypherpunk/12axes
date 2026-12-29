@@ -495,6 +495,7 @@ export const de: DeepPartial<Strings> = {
   axesGuideTitle: 'Was bedeutet jede Achse?',
   axesGuideLead:
     'Der Ideologietest von 12 Axes analysiert Föderalismus, politische Repräsentation, Demokratie, Wahlen, Einwanderung, internationalen Handel, Religion in der Politik, Wirtschaftspolitik, Moral und Technologie in getrennten Dimensionen.',
+  homeExampleNote: 'Beispiel mit echten Daten aus dem Katalog. Dein Ergebnis zeigt außerdem Parteien, den politischen Kompass, das ideale Land und Buchempfehlungen.',
   discoveryTitle: 'Ein vollständiges Porträt deiner politischen Überzeugungen',
   discoveryLead:
     'Mehr als links oder rechts: Dein Ergebnis zeigt, wer, wo und wie stark deine Ideen tatsächlich übereinstimmen.',
@@ -506,9 +507,6 @@ export const de: DeepPartial<Strings> = {
     { icon: 'profile', title: 'Dein Profil', text: 'Ein vollständiges Porträt deiner Überzeugungen' },
     { icon: 'compatibility', title: 'Übereinstimmung', text: 'Wie sehr du wirklich mit deiner eigenen Ideologie übereinstimmst' }
   ],
-  exampleTitle: 'So sieht dein Ergebnis aus',
-  exampleCaption: 'Anschauliches Beispiel mit echten Daten aus dem Katalog von 12 Axes.',
-  exampleCta: 'Ich will mein Ergebnis sehen',
   spectrumTitle: 'Entdecke dein politisches Spektrum',
   spectrumLead:
     'Das Ergebnis hilft dir, deine politische Position zwischen links, rechts und Mitte zu sehen, und erkennt auch radikalere, autoritäre oder libertäre Formen außerhalb dieser Achse, etwa die extreme Rechte, die radikale Linke, die Dritte Position, Libertarismus und Anarchismus.',
