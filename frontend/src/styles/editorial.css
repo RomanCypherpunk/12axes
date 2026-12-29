@@ -51,7 +51,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .ed .e-btn.e-btn-share:disabled{opacity:.7;cursor:progress}
 
 /* nav */
-.e-nav{position:sticky;top:0;z-index:20;background:rgba(244,241,232,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--borda)}
+.e-nav{position:sticky;top:0;z-index:20;background:var(--papel);border-bottom:1px solid var(--borda)}
 .e-nav .e-wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px;max-width:1360px}
 .e-nav-links{display:flex;align-items:center;gap:22px;font-size:14.5px}
 .e-nav-links a{text-decoration:none;color:var(--texto-suave);white-space:nowrap}
@@ -286,15 +286,15 @@ html[data-quiz-theme="dark"] .e-hero-fmt.is-rec{background:#287153}
 .e-foot .e-logo{font-size:30px}
 .e-foot .e-logo b{color:var(--papel)}
 .e-foot-brand{display:flex;flex-direction:column;gap:14px}
-.e-foot-brand p{font-size:13.5px;color:#9A968C}
+.e-foot-brand p{font-size:14px;color:#9A968C}
 .e-foot-side{display:flex;flex-direction:column;align-items:flex-end;gap:40px}
 .e-foot-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px}
 .e-foot .e-btn-ghost{border-color:rgba(244,241,232,.38);color:var(--papel)}
 .e-foot .e-btn-ghost:hover{border-color:var(--papel);background:rgba(244,241,232,.08)}
 .e-foot-cols{display:flex;gap:clamp(48px,8vw,120px);text-align:right}
-.e-foot-col h3{font:600 11.5px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:#9A968C;margin:0 0 18px}
+.e-foot-col h3{font:600 16px var(--font-body);color:#9A968C;margin:0 0 var(--e-4)}
 .e-foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
-.e-foot-col a{font-size:15px;color:var(--papel);text-decoration:none;opacity:.88;transition:opacity .15s}
+.e-foot-col a{font-size:14px;color:var(--papel);text-decoration:none;opacity:.88;transition:opacity .15s}
 .e-foot-col a:hover,.e-foot-col a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:4px}
 
 /* responsive */
@@ -2454,3 +2454,14 @@ html[data-quiz-theme="dark"] .e-demo{--papel:#121513;--superficie:#1A1E1B;--neut
 .ed section.e-arch-strip + section.e-faq{padding-top:0}
 .ed .e-faq summary{font-size:18px;padding:var(--e-5) 0}
 .ed .e-faq-more{margin-top:var(--e-6);min-height:48px;padding:var(--e-3) var(--e-6);font-size:16px;white-space:normal}
+
+/* home: escolha a profundidade, em lista com linhas */
+.e-depth ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--tinta)}
+.e-depth li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 288px;gap:var(--e-6);align-items:center;padding:var(--e-6) 0;border-bottom:1px solid var(--borda)}
+.e-depth h3{margin:0 0 var(--e-1);font-size:22px}
+.e-depth p{margin:0;font-size:16px;color:var(--texto-suave)}
+.e-depth .e-depth-name p{display:flex;flex-wrap:wrap;gap:var(--e-3);font-size:14px}
+.e-depth-name strong{color:var(--tinta);font-weight:600}
+.ed .e-depth .e-btn{min-height:48px;padding:var(--e-3) var(--e-6);font-size:16px;white-space:normal}
+@media (max-width:979px){.e-depth li{grid-template-columns:minmax(0,1fr);gap:var(--e-4)}.ed .e-depth .e-btn{justify-self:start}}
+@media (max-width:719px){.ed .e-depth .e-btn{justify-self:stretch}}

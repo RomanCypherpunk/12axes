@@ -1256,7 +1256,7 @@ function MainApp() {
                 <CatalogLinks showCompare={false} />
               </NavLinks>
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={openVariantChooser}>
-                {t.navStart} <ArrowIcon />
+                {t.navStart}
               </button>
               <MenuButton open={isMenuOpen} onToggle={() => setIsMenuOpen((open) => !open)} />
               </div>

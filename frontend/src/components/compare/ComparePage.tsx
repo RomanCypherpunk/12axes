@@ -16,7 +16,7 @@ import {
   type CompareRef
 } from '../../utils/compareUrl';
 import { compassPoints } from '../../utils/politicalCompass';
-import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
+import { Logo, SiteFooter } from '../editorial/primitives';
 import { CatalogLinks, MenuButton, NavLinks } from '../editorial/SiteNav';
 import { PrefsBar } from '../editorial/PrefsBar';
 import { HeaderSearch } from '../editorial/HeaderSearch';
@@ -192,7 +192,7 @@ export function ComparePage() {
                 <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
               </div>
               <a className="e-btn e-btn-primary e-btn-sm" href={home}>
-                {t.navStart} <ArrowIcon />
+                {t.navStart}
               </a>
             </div>
             <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>

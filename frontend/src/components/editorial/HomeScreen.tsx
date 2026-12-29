@@ -14,7 +14,7 @@ import { HowDemo } from './HowDemo';
 import { SpectrumPicker } from './SpectrumPicker';
 import type { LastResult } from '../../utils/lastResult';
 import { QUIZ_FORMATS } from './formats';
-import { ArrowIcon, ClockIcon, pct, Ring, SafeImg } from './primitives';
+import { pct, Ring, SafeImg } from './primitives';
 
 interface HomeScreenProps {
   example: ExampleResult | null;
@@ -171,33 +171,29 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
             </div>
           </section>
 
-          <section className="e-sec e-dark" id="versoes">
-            <div className="e-wrap" data-reveal>
-              <div className="e-sec-head">
-                <h2>{t.versionsTitle}</h2>
+          <section className="e-sec e-depth" id="versoes">
+            <div className="e-wrap">
+              <div className="e-split-head">
+                <div>
+                  <h2>{t.versionsTitle}</h2>
+                </div>
                 <p className="e-lead">{t.versionsLead}</p>
               </div>
-              <ul className="e-ver-grid">
+              <ul>
                 {QUIZ_FORMATS.map((format) => (
-                  <li className={format.featured ? 'e-ver-card e-hi' : 'e-ver-card'} key={format.variant}>
-                    <div className="e-ver-top">
-                      <span className="e-ver-tag">{format.label}</span>
-                      {format.featured && <span className="e-rec">{t.recommended}</span>}
+                  <li key={format.variant}>
+                    <div className="e-depth-name">
+                      <h3>
+                        {format.count} {format.countWord}
+                      </h3>
+                      <p>
+                        {format.duration}
+                        {format.featured && <strong>{t.recommended}</strong>}
+                      </p>
                     </div>
-                    <p className="e-ver-num">
-                      <strong>{format.count}</strong> {format.countWord}
-                    </p>
-                    <p className="e-ver-desc">{format.description}</p>
-                    <p className="e-ver-time">
-                      <ClockIcon />
-                      {format.duration}
-                    </p>
-                    <button
-                      className={format.featured ? 'e-btn e-btn-light' : 'e-btn e-btn-primary'}
-                      type="button"
-                      onClick={() => onStart(format.variant)}
-                    >
-                      {format.action} <ArrowIcon />
+                    <p className="e-depth-desc">{format.description}</p>
+                    <button className={format.featured ? 'e-btn e-btn-primary' : 'e-btn e-btn-ghost'} type="button" onClick={() => onStart(format.variant)}>
+                      {format.action}
                     </button>
                   </li>
                 ))}

@@ -14,7 +14,7 @@ import {
   personInitials,
   type PersonResult
 } from '../../utils/peopleCompare';
-import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
+import { Logo, SiteFooter } from '../editorial/primitives';
 import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { SharePhoneStage } from '../results/SharePhoneStage';
 import { profileColor } from './CompareAxes';
@@ -305,7 +305,7 @@ export function ComparePeoplePage() {
         <div className="e-wrap">
           <Logo href={home} />
           <a className="e-btn e-btn-primary e-btn-sm" href={home}>
-            {t.navTakeTest} <ArrowIcon />
+            {t.navTakeTest}
           </a>
         </div>
       </header>
