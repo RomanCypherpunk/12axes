@@ -61,42 +61,22 @@
 
 /* ── Cascata dos cards quando a seção entra em cena ─────────────────────── */
 
-.e-disc-list > *,
-.e-steps > *,
-.e-axes-grid > *,
-.e-spec-grid > *,
-.e-ver-grid > *,
-.e-faq-list > *,
-.e-near-grid > *,
-.e-others > *,
-.e-dims > *,
-.e-fars > *,
-.e-axes-list > *,
-.e-read-grid > *,
-.e-oss-cards > * {
+.e-faq-list > *,.e-near-grid > *,.e-others > *,.e-dims > *,.e-fars > *,.e-axes-list > *,.e-read-grid > *,.e-oss-cards > * {
   animation: e-m-rise 0.6s var(--m-ease) backwards;
 }
 
-[data-reveal]:not([data-revealed]) :is(.e-disc-list, .e-steps, .e-axes-grid, .e-spec-grid, .e-ver-grid, .e-faq-list,
-  .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid) > * {
+[data-reveal]:not([data-revealed]) :is(.e-faq-list, .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid) > * {
   animation: none;
   opacity: 0;
 }
 
-:is(.e-disc-list, .e-steps, .e-axes-grid, .e-spec-grid, .e-ver-grid, .e-faq-list, .e-near-grid, .e-others, .e-dims,
-  .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(1) { animation-delay: 0.08s; }
-:is(.e-disc-list, .e-steps, .e-axes-grid, .e-spec-grid, .e-ver-grid, .e-faq-list, .e-near-grid, .e-others, .e-dims,
-  .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(2) { animation-delay: 0.14s; }
-:is(.e-disc-list, .e-steps, .e-axes-grid, .e-spec-grid, .e-ver-grid, .e-faq-list, .e-near-grid, .e-others, .e-dims,
-  .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(3) { animation-delay: 0.2s; }
-:is(.e-disc-list, .e-steps, .e-axes-grid, .e-spec-grid, .e-ver-grid, .e-faq-list, .e-near-grid, .e-others, .e-dims,
-  .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(4) { animation-delay: 0.26s; }
-:is(.e-disc-list, .e-steps, .e-axes-grid, .e-spec-grid, .e-ver-grid, .e-faq-list, .e-near-grid, .e-others, .e-dims,
-  .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(5) { animation-delay: 0.32s; }
-:is(.e-disc-list, .e-steps, .e-axes-grid, .e-spec-grid, .e-ver-grid, .e-faq-list, .e-near-grid, .e-others, .e-dims,
-  .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(6) { animation-delay: 0.38s; }
-:is(.e-disc-list, .e-steps, .e-axes-grid, .e-spec-grid, .e-ver-grid, .e-faq-list, .e-near-grid, .e-others, .e-dims,
-  .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(n + 7) { animation-delay: 0.44s; }
+:is(.e-faq-list, .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(1) { animation-delay: 0.08s; }
+:is(.e-faq-list, .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(2) { animation-delay: 0.14s; }
+:is(.e-faq-list, .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(3) { animation-delay: 0.2s; }
+:is(.e-faq-list, .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(4) { animation-delay: 0.26s; }
+:is(.e-faq-list, .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(5) { animation-delay: 0.32s; }
+:is(.e-faq-list, .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(6) { animation-delay: 0.38s; }
+:is(.e-faq-list, .e-near-grid, .e-others, .e-dims, .e-fars, .e-axes-list, .e-read-grid, .e-oss-cards) > :nth-child(n + 7) { animation-delay: 0.44s; }
 
 /* A seção "Código aberto" não usa data-reveal: entra quando a página rola até ela. */
 @supports (animation-timeline: view()) {
@@ -109,20 +89,17 @@
 
 /* ── Hover: cards levantam; toque: cards afundam ────────────────────────── */
 
-:is(.e-axis-card, .e-spec-card, .e-ocard, .e-near, .e-dim-row, .e-dcard, .e-far-row, .e-ver-grid > *, .e-card,
-  .e-match) {
+:is(.e-ocard, .e-near, .e-dim-row, .e-dcard, .e-far-row, .e-card, .e-match) {
   transition: transform 0.28s var(--m-ease), box-shadow 0.28s var(--m-ease), border-color 0.28s var(--m-ease),
     background-color 0.28s var(--m-ease);
 }
 
 @media (hover: hover) {
-  :is(.e-axis-card, .e-spec-card, .e-ocard, .e-near, .e-dim-row, .e-dcard, .e-ver-grid > *):hover {
+  :is(.e-ocard, .e-near, .e-dim-row, .e-dcard):hover {
     transform: translateY(var(--m-lift));
     box-shadow: var(--m-shadow);
   }
-  .e-axis-card:hover,
-  .e-near:hover,
-  .e-dim-row:hover {
+  .e-near:hover,.e-dim-row:hover {
     border-color: color-mix(in srgb, var(--cat, var(--tinta)) 40%, var(--borda));
   }
   .e-far-row:hover { transform: translateX(4px); }
@@ -137,17 +114,10 @@
   .e-match:hover .e-portrait,
   .e-match:hover .e-flagbig { transform: scale(1.03); }
 
-  .e-disc-item .e-ico { transition: transform 0.35s var(--m-spring); }
-  .e-disc-item:hover .e-ico { transform: scale(1.15) rotate(-6deg); }
-
-  .e-step { transition: border-color 0.3s var(--m-ease); }
-  .e-step:hover { border-top-color: var(--destaque-sobre-escuro); }
-
 }
 
 @media (hover: none) {
-  :is(.e-axis-card, .e-spec-card, .e-ocard, .e-near, .e-dim-row, .e-dcard, .e-far-row, .e-ver-grid > *, .e-match,
-    .e-read-card):active {
+  :is(.e-ocard, .e-near, .e-dim-row, .e-dcard, .e-far-row, .e-match, .e-read-card):active {
     transform: scale(0.98);
   }
 }
@@ -188,24 +158,13 @@ a:hover > .e-arr { transform: translateX(4px); }
 
 /* ── Barras, marcadores e anéis se desenham ao entrar em cena ───────────── */
 
-.e-ahalf i,
-.e-spec-bar span,
-.e-track i,
-.e-ax-bar i {
+.e-ahalf i,.e-track i {
   animation: e-m-grow-x 0.9s var(--m-ease) 0.2s backwards;
 }
 .e-ahalf.e-l i { transform-origin: right center; }
 .e-track i { transform-origin: left center; }
 .e-track .e-l i { transform-origin: right center; }
 .e-ahalf.e-r i { transform-origin: left center; }
-.e-spec-bar span { transform-origin: left center; }
-.e-spec-bar span:nth-child(2) { animation-delay: 0.26s; }
-.e-spec-bar span:nth-child(3) { animation-delay: 0.32s; }
-.e-spec-bar span:nth-child(4) { animation-delay: 0.38s; }
-.e-spec-bar span:nth-child(5) { animation-delay: 0.44s; }
-.e-spec-bar span:nth-child(6) { animation-delay: 0.5s; }
-.e-spec-bar span:nth-child(7) { animation-delay: 0.56s; }
-.e-spec-bar span:nth-child(8) { animation-delay: 0.62s; }
 
 .e-adot,
 .e-close-pin { animation: e-m-pop 0.55s var(--m-spring) 0.7s backwards; }
@@ -215,8 +174,7 @@ a:hover > .e-arr { transform: translateX(4px); }
 
 .e-ring-arc { animation: e-m-draw 1.2s var(--m-ease) 0.15s backwards; }
 
-[data-reveal]:not([data-revealed]) :is(.e-ahalf i, .e-spec-bar span, .e-track i, .e-ax-bar i, .e-adot, .e-close-pin,
-  .e-myou, .e-mmed, .e-ring-arc) {
+[data-reveal]:not([data-revealed]) :is(.e-ahalf i, .e-track i, .e-adot, .e-close-pin, .e-myou, .e-mmed, .e-ring-arc) {
   animation: none;
 }
 

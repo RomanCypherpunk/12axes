@@ -23,6 +23,7 @@ import { PARTY_PAGE_CSS } from './party-page.mjs';
 import { policyPages, POLICY_CSS } from './policy-pages.mjs';
 import { cdnifyHtml, cdnifyShareImage } from './cdn.mjs';
 import { APP_DICTIONARY } from './app-strings.mjs';
+import { ARCHETYPES } from '../src/data/archetypes.ts';
 import { ES } from './locales/es.mjs';
 import { DE } from './locales/de.mjs';
 import { IT } from './locales/it.mjs';
@@ -521,20 +522,40 @@ function seoHomeContent(locale) {
   ]
     .map(([key, label]) => `<a href="${prefix}/${key}">${e(label)}</a>`)
     .join('') + `<a href="${e(L.compareHref)}">${e(L.navCompare)}</a>`;
-  const axes = Object.values(d.homeAxes)
-    .map((axis) => `<li><strong>${e(axis.label)}</strong>: ${e(axis.leftPole)} · ${e(axis.rightPole)}</li>`)
+  // Mesma ordem e mesmo conteúdo da home do app (components/editorial/HomeScreen.tsx).
+  const spectrumCatalog = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), '../src/data/spectrumCatalog.json'), 'utf8'));
+  const list = new Intl.ListFormat(locale, { type: 'conjunction' });
+  const statements = d.howDemo.statements.map((text) => `<li>${e(text)}</li>`).join('');
+  const axes = Object.entries(d.homeAxes)
+    .map(([id, axis]) => `<h3>${e(axis.label)}: ${e(axis.leftPole)} · ${e(axis.rightPole)}</h3><p>${e(d.axisExplanations[id] ?? '')}</p>`)
     .join('');
-  const steps = d.steps.map((step) => `<li><strong>${e(step.title)}.</strong> ${e(step.text)}</li>`).join('');
-  const discovery = d.discoveryItems.map((item) => `<li><strong>${e(item.title)}</strong>: ${e(item.text)}</li>`).join('');
+  const spectrum = d.spectrumItems
+    .map((item) => {
+      const data = spectrumCatalog[item.id];
+      const examples = data ? `<p>${e(d.spectrumCatalog(data.count, list.format(data.examples[locale] ?? data.examples.en)))}</p>` : '';
+      return `<h3>${e(item.label)}</h3><p>${e(item.description)}</p>${examples}`;
+    })
+    .join('');
+  const archetypes = ARCHETYPES.map((archetype) => {
+    const text = archetype[locale];
+    return `<li><a href="${prefix}/archetype#${archetype.id}">${e(text.name)}</a>: ${e(text.description)}</li>`;
+  }).join('');
   const faq = d.faqItems.map((item) => `<h3>${e(item.question)}</h3><p>${e(item.answer)}</p>`).join('');
+  const versions = ['short', 'extended', 'extreme']
+    .map((key) => d.formats[key])
+    .map((format) => `<li><strong>${e(format.questionCount)}</strong> (${e(format.duration)}): ${e(format.description)}</li>`)
+    .join('');
   return `${SEO_HOME_START}<style>${SEO_HOME_CSS}</style><main class="seo-home">
 <nav aria-label="${e(L.navCatalog)}">${nav}</nav>
 <h1>${e(d.h1Pre)}${e(d.h1Em)}${e(d.h1Post)}</h1>
 <p>${e(d.introLead)}</p>
-<h2>${e(d.discoveryTitle)}</h2><p>${e(d.discoveryLead)}</p><ul>${discovery}</ul>
-<h2>${e(d.howTitle)}</h2><p>${e(d.howLead)}</p><ol>${steps}</ol>
-<h2>${e(d.axesGuideTitle)}</h2><p>${e(d.axesGuideLead)}</p><ul>${axes}</ul>
+<h2>${e(d.discoveryTitle)}</h2><p>${e(d.discoveryLead)}</p><p>${e(d.homeExampleNote)}</p>
+<h2>${e(d.howTitle)}</h2><p>${e(d.howLead)}</p><ul>${statements}</ul>
+<h2>${e(d.axesGuideTitle)}</h2><p>${e(d.axesGuideLead)}</p>${axes}
+<h2>${e(d.spectrumTitle)}</h2><p>${e(d.spectrumLead)}</p>${spectrum}
+<h2>${e(d.homeArchetypesTitle(ARCHETYPES.length))}</h2><ul>${archetypes}</ul>
 <h2>${e(d.faqTitle)}</h2><p>${e(d.faqLead)}</p>${faq}
+<h2>${e(d.versionsTitle)}</h2><p>${e(d.versionsLead)}</p><ul>${versions}</ul>
 </main>${SEO_HOME_END}`;
 }
 

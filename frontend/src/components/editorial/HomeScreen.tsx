@@ -37,6 +37,20 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
     </>
   );
 
+  // Na seção das versões o botão cheio é o dela: o "Começar" do cabeçalho vira contorno (só um cheio por tela).
+  useEffect(() => {
+    const section = showBelowFold ? document.getElementById('versoes') : null;
+    if (!section) {
+      return undefined;
+    }
+    const observer = new IntersectionObserver(([entry]) => document.body.classList.toggle('is-on-versions', entry.isIntersecting));
+    observer.observe(section);
+    return () => {
+      observer.disconnect();
+      document.body.classList.remove('is-on-versions');
+    };
+  }, [showBelowFold]);
+
   return (
     <div className="ed" style={style}>
       <section className="e-hero" id="inicio">
