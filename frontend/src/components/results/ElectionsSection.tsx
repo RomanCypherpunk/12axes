@@ -1,11 +1,10 @@
 import { useEffect, useRef, type ReactNode } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
 import type { ElectionResult } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
-import { formatElectionDate, isElectionOver } from '../../utils/electionDate';
 import { resolvePartyLogoSrc } from '../../utils/partyLogos';
 import { SafeImg } from '../editorial/primitives';
-import { MatchHero } from './parts';
+import { ArtCard } from './ArtCard';
 import { Portrait } from './PersonalitiesSection';
 
 interface ElectionsSectionProps {
@@ -14,28 +13,24 @@ interface ElectionsSectionProps {
   footer?: ReactNode;
 }
 
-/** Eleição ativa: só o candidato mais próximo do usuário. A linha de etiquetas traz país, partido e match, lado a lado. */
+/** Eleição ativa: só o candidato mais próximo do usuário, no mesmo cartão das personalidades. */
 export function ElectionsSection({ election, footer }: ElectionsSectionProps) {
   const top = election.candidates[0];
   if (!top) return null;
   const { candidate, party } = top;
 
   return (
-    <section className="e-panel" id="eleicoes" data-reveal>
+    <section className="e-panel" id="eleicoes">
       <h2>{t.electionsClosestLabel}</h2>
-      <p className="e-sub">
-        {formatElectionDate(election.date, LANG)}
-        {isElectionOver(election.date) ? ` · ${t.electionsEnded}` : ''}
-      </p>
-
-      <MatchHero
-        className="e-match-election"
-        visual={<Portrait match={candidate} className="e-election-portrait" />}
+      <ArtCard
+        key={candidate.name}
+        visual={<Portrait match={candidate} className="e-art-img" />}
         compatibility={candidate.compatibility}
         name={candidate.name}
-        tags={[candidate.role, party?.name ?? ''].filter(Boolean)}
+        role={[candidate.role, party?.name ?? ''].filter(Boolean).join(' · ')}
         description={candidate.description}
-        kickerPrefix={
+        note={t.electionsNotice}
+        badges={
           party ? (
             <>
               {party.countryFlagPath && (
@@ -55,7 +50,6 @@ export function ElectionsSection({ election, footer }: ElectionsSectionProps) {
             </>
           ) : null
         }
-        note={t.electionsNotice}
       />
       {footer}
     </section>

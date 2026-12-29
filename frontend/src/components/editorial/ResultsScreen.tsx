@@ -507,7 +507,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
 
           <SpectraSection vector={premiumVector} religion={religion ?? null} footer={shareButton('spectra')} />
 
-          <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
+          <IdeologiesSection others={result.matches.slice(1, 5)} distant={result.bottomIdeologyMatch} />
 
           <FullSharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={sharingKind === 'full'} onShare={() => void shareSection('full')} footer={shareButton('full')} />
 

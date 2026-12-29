@@ -2495,27 +2495,27 @@ body.is-on-versions .e-nav .e-nav-results .e-btn-primary{background:transparent;
 @media (max-width:719px){.ed #valores>h2{font-size:22px}.ed #valores .e-dims.e-values-grid.e-values-2x4{gap:0 var(--e-4)}.ed #valores .e-values-grid.e-values-2x4 .e-dim-row{gap:0 var(--e-2)}.ed #valores .e-dim-row .e-vcoin{width:32px;height:32px}.ed #valores .e-dim{font-size:12px}.ed #valores .e-dim-row strong{font-size:14px}}
 
 /* resultado: personalidades direto na página. Mesma estrutura (abas, destaque, dimensões, distantes), no padrão. */
-.ed :is(#personalidades,#areas){background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
-.ed :is(#personalidades,#areas)>h2{font-size:34px;margin:0 0 var(--e-5)}
-.ed :is(#personalidades,#areas) .e-tabs{display:flex;gap:var(--e-6);margin:0 0 var(--e-6);padding:0;background:none;border-radius:0;border-bottom:1px solid var(--borda)}
-.ed :is(#personalidades,#areas) .e-tabs button{min-height:48px;padding:0;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--texto-suave);font:500 16px var(--font-body)}
-.ed :is(#personalidades,#areas) .e-tabs button[aria-selected=true]{background:none;color:var(--tinta);font-weight:600;border-bottom-color:var(--tinta)}
+.ed :is(#personalidades,#areas,#paises,#mapa,#partidos,#livros,#eleicoes,#espectros,#ideologias){background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
+.ed :is(#personalidades,#areas,#paises,#mapa,#partidos,#livros,#eleicoes,#espectros,#ideologias)>h2{font-size:34px;margin:0 0 var(--e-5)}
+.ed :is(#personalidades,#areas,#paises,#mapa,#partidos,#livros,#eleicoes,#espectros,#ideologias) .e-tabs{display:flex;gap:var(--e-6);margin:0 0 var(--e-6);padding:0;background:none;border-radius:0;border-bottom:1px solid var(--borda)}
+.ed :is(#personalidades,#areas,#paises,#mapa,#partidos,#livros,#eleicoes,#espectros,#ideologias) .e-tabs button{min-height:48px;padding:0;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--texto-suave);font:500 16px var(--font-body)}
+.ed :is(#personalidades,#areas,#paises,#mapa,#partidos,#livros,#eleicoes,#espectros,#ideologias) .e-tabs button[aria-selected=true]{background:none;color:var(--tinta);font-weight:600;border-bottom-color:var(--tinta)}
 /* dimensões: lista com linhas, foto redonda, porcentagem à direita */
-.ed #personalidades .e-sub{margin:var(--e-6) 0 var(--e-3);font-size:18px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--tinta)}
-.ed #personalidades .e-dims{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--borda)}
-.ed #personalidades .e-art-wrap~.e-dims .e-dim-row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;grid-template-areas:none;align-items:center;gap:var(--e-4);min-height:0;padding:var(--e-3) 0;border:0;border-bottom:1px solid var(--borda);border-radius:0;background:none;overflow:visible}
-.ed #personalidades .e-art-wrap~.e-dims .e-dim-row>.e-avatar{position:static;grid-area:auto;width:48px;height:48px;border-radius:50%}
-.ed #personalidades .e-art-wrap~.e-dims .e-dim-row>div{grid-area:auto}
-.ed #personalidades .e-art-wrap~.e-dims .e-dim-row>.e-pctc{order:0;grid-area:auto;font-size:22px;font-weight:700;color:var(--tinta)}
-.ed #personalidades .e-art-wrap~.e-dims .e-dim{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
-.ed #personalidades .e-art-wrap~.e-dims .e-dim-row strong{margin:0;font-size:16px;font-weight:600;line-height:1.4}
+.ed :is(#personalidades,#paises,#partidos) .e-sub{margin:var(--e-6) 0 var(--e-3);font-size:18px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--tinta)}
+.ed :is(#personalidades,#paises,#partidos) .e-dims{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--borda)}
+.ed :is(#personalidades,#paises,#partidos) .e-art-wrap~.e-dims .e-dim-row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;grid-template-areas:none;align-items:center;gap:var(--e-4);min-height:0;padding:var(--e-3) 0;border:0;border-bottom:1px solid var(--borda);border-radius:0;background:none;overflow:visible}
+.ed :is(#personalidades,#paises,#partidos) .e-art-wrap~.e-dims .e-dim-row>.e-avatar{position:static;grid-area:auto;width:48px;height:48px;border-radius:50%}
+.ed :is(#personalidades,#paises,#partidos) .e-art-wrap~.e-dims .e-dim-row>div{grid-area:auto}
+.ed :is(#personalidades,#paises,#partidos) .e-art-wrap~.e-dims .e-dim-row>.e-pctc{order:0;grid-area:auto;font-size:22px;font-weight:700;color:var(--tinta)}
+.ed :is(#personalidades,#paises,#partidos) .e-art-wrap~.e-dims .e-dim{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
+.ed :is(#personalidades,#paises,#partidos) .e-art-wrap~.e-dims .e-dim-row strong{margin:0;font-size:16px;font-weight:600;line-height:1.4}
 /* os mais distantes: nomes em texto corrido, sem etiquetas */
-.ed #personalidades .e-far{display:block;margin-top:var(--e-6)}
-.ed #personalidades .e-far .e-sub{margin:0 0 var(--e-2)}
-.ed #personalidades .e-fars{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-5)}
-.ed #personalidades .e-far-row{padding:0;border:0;border-radius:0;background:none;font-size:14px}
+.ed :is(#personalidades,#paises,#partidos) .e-far{display:block;margin-top:var(--e-6)}
+.ed :is(#personalidades,#paises,#partidos) .e-far .e-sub{margin:0 0 var(--e-2)}
+.ed :is(#personalidades,#paises,#partidos) .e-fars{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-5)}
+.ed :is(#personalidades,#paises,#partidos) .e-far-row{padding:0;border:0;border-radius:0;background:none;font-size:14px}
 @media (max-width:719px){
-  .ed :is(#personalidades,#areas)>h2{font-size:22px}
+  .ed :is(#personalidades,#areas,#paises,#mapa,#partidos,#livros,#eleicoes,#espectros,#ideologias)>h2{font-size:22px}
 }
 
 /* resultado: os mais próximos em lista (foto, nome, área, porcentagem), sem numeração nem barra. */
@@ -2527,3 +2527,116 @@ body.is-on-versions .e-nav .e-nav-results .e-btn-primary{background:transparent;
 .ed #areas .e-rk-i small{font-size:14px}
 .ed #areas .e-rk .e-pctc{font:700 22px var(--font-display);color:var(--tinta)}
 @media (max-width:979px){.ed #areas .e-rank{grid-template-columns:minmax(0,1fr)}}
+
+/* resultado: países no cartão das personalidades, com a bandeira no tamanho de sempre e o "saber mais" embaixo de tudo. */
+.ed :is(#paises,#partidos) .e-art-card{background:var(--cat-pastel,var(--cat-bg))}
+.ed :is(#paises,#partidos) .e-art-card :is(h3,.e-art-role,.e-arch-toggle,.e-arch-eyebrow,.e-arch-desc){color:var(--tinta)}
+.ed :is(#paises,#partidos) .e-art-card :is(.e-art-match,.e-art-kicker){color:var(--cat-base,var(--cat))}
+.ed :is(#paises,#partidos) .e-art-card .e-arch-toggle::before{background:var(--cat-base,var(--cat));color:#F4F1E8}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos) .e-art-card{background:var(--cat-base,var(--cat))}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos) .e-art-card :is(h3,.e-art-role,.e-arch-toggle,.e-arch-eyebrow,.e-arch-desc){color:#F4F1E8}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos) .e-art-card :is(.e-art-match,.e-art-kicker){color:var(--cat-pastel,var(--cat-bg))}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos) .e-art-card .e-arch-toggle::before{background:rgba(244,241,232,.18)}
+.ed :is(#paises,#partidos) .e-art-card .e-arch-art::after{display:none}
+.ed :is(#paises,#partidos) .e-art-card .e-arch-art img.e-flag-art{width:220px;max-width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:0;border-radius:var(--r-p);-webkit-mask-image:none;mask-image:none}
+.ed :is(#paises,#partidos) .e-art-wrap~.e-dims .e-dim-row>.e-flagimg{position:static;grid-area:auto;margin:0;width:48px;height:32px;border:0;object-fit:cover;border-radius:var(--r-p)}
+@media (min-width:720px){
+  .ed :is(#paises,#partidos) .e-art-card.e-arch-card{grid-template-columns:auto minmax(0,1fr);grid-template-rows:none;column-gap:var(--e-6);padding:var(--e-6)}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-art{grid-column:1;grid-row:1/5;align-self:center;width:220px;padding:0}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-body{display:contents}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-body>*{grid-column:2;padding:0}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-body>.e-arch-toggle{grid-column:1/-1;justify-self:start;margin-top:var(--e-5)}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-body>.e-arch-more{grid-column:1/-1}
+}
+/* celular: bandeira em cima, texto embaixo, centralizado */
+@media (max-width:719px){
+  .ed :is(#paises,#partidos) .e-art-card.e-arch-card{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-art{display:flex;justify-content:center;grid-column:auto;grid-row:auto;padding:var(--e-4) var(--e-4) 0}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-art img.e-flag-art{width:calc(100vw - var(--e-9) - var(--e-4) - var(--e-1));max-width:min(100%,300px)}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-body{display:flex;align-items:center;padding:var(--e-4);text-align:center}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-body>*{grid-column:auto;padding:0}
+  .ed :is(#paises,#partidos) .e-art-card .e-art-match,.ed :is(#paises,#partidos) .e-art-card .e-art-kicker{display:none}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-toggle{align-self:center;min-height:44px;text-align:center}
+  .ed :is(#paises,#partidos) .e-art-card .e-arch-more{align-self:stretch}
+}
+
+/* resultado: mapa. Regiões como abas, mapa solto na página e os cinco em lista, sem numeração, barra ou destaque pintado. */
+.ed #mapa .e-tabs{flex-wrap:nowrap;gap:var(--e-5);overflow-x:auto;scrollbar-width:none}
+.ed #mapa .e-tabs button{flex:none;white-space:nowrap}
+.ed #mapa .e-map-lead{font-size:18px;margin:0 0 var(--e-5)}
+.ed #mapa .e-map-lead b{color:var(--tinta)}
+.ed #mapa .e-map-legend{margin-top:var(--e-3)}
+.ed #mapa .e-map-picked{font-size:14px;margin-top:var(--e-2)}
+.ed #mapa .e-rank{margin:0;gap:0 var(--e-8);border-top:1px solid var(--borda)}
+.ed #mapa .e-rk{grid-template-columns:48px minmax(0,1fr) auto;gap:var(--e-4);padding:var(--e-3) 0;border-radius:0;border-bottom:1px solid var(--borda);background:none}
+.ed #mapa .e-rk:hover{background:color-mix(in srgb,var(--tinta) 6%,transparent)}
+.ed #mapa .e-rk-n,.ed #mapa .e-rk .e-bar{display:none}
+.ed #mapa .e-rk-flag{width:48px;height:32px;border-radius:var(--r-p)}
+.ed #mapa .e-rk .e-rk-i b{color:var(--tinta);font-size:16px}
+.ed #mapa .e-rk-i small{color:var(--texto-suave);font-size:14px}
+.ed #mapa .e-rk .e-pctc{font:700 22px var(--font-display);color:var(--tinta)}
+@media (max-width:719px){.ed #mapa .e-map-lead{font-size:16px}}
+
+/* resultado: partidos usam o cartão dos países; o logo é 1:1 sobre fundo claro, no tamanho de sempre. */
+.ed #partidos .e-art-card .e-arch-art img.e-logo-art{width:146px;aspect-ratio:1;object-fit:contain;padding:var(--e-3);background:#fff;border-radius:var(--r-m)} /* design: fundo claro dos logos, como no resto do projeto */
+html[data-quiz-theme="dark"] .ed #partidos .e-art-card .e-arch-art img.e-logo-art{background:#E4E1D6} /* design: fundo claro dos logos, como no resto do projeto */
+.ed #partidos .e-art-card .e-logo-art:not(img){width:146px;height:146px}
+@media (min-width:720px){.ed #partidos .e-art-card .e-arch-art{width:146px}}
+@media (max-width:719px){.ed #partidos .e-art-card .e-arch-art img.e-logo-art{width:min(200px,calc((100vw - 100px) * 2 / 3));max-width:100%}}
+
+/* resultado: para ler. Três colunas soltas separadas por uma linha, sem caixa nem numeração. */
+.ed #livros .e-read-head{margin-bottom:var(--e-6)}
+.ed #livros .e-read-head h2{font-size:34px}
+.ed #livros .e-read-lead{font-size:16px;margin-top:var(--e-2)}
+.ed #livros .e-read-grid{gap:0 var(--e-6)}
+.ed #livros .e-read-card{gap:var(--e-4);padding:var(--e-5) 0;background:none;border:0;border-top:1px solid var(--borda);border-radius:0;box-shadow:none;transform:none}
+.ed #livros .e-read-author img,.ed #livros .e-read-author>[role="img"]{width:44px;height:44px;box-shadow:none}
+.ed #livros .e-read-label{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;white-space:normal}
+.ed #livros .e-read-author strong{font-size:16px}
+.ed #livros .e-read-book{padding-top:0;border-top:0}
+.ed #livros .e-read-year{font-size:14px}
+.ed #livros .e-read-btn{min-height:48px;padding:0 var(--e-5);font:600 16px var(--font-body)}
+@media (max-width:979px){.ed #livros .e-read-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:719px){.ed #livros .e-read-head h2{font-size:22px}}
+
+/* resultado: candidato, no cartão das personalidades, com bandeira e partido no canto da foto. */
+.ed #eleicoes .e-art-badges{position:absolute;left:var(--e-4);bottom:var(--e-4);z-index:1;display:flex;align-items:center;gap:var(--e-2)}
+.ed #eleicoes .e-art-badges img.e-flagmini{width:72px;height:48px;aspect-ratio:3/2;-webkit-mask-image:none;mask-image:none;border:0;border-radius:var(--r-p)}
+.ed #eleicoes .e-art-badges img.e-election-logo{width:48px;height:48px;aspect-ratio:1;-webkit-mask-image:none;mask-image:none;padding:var(--e-1);object-fit:contain;box-sizing:border-box;background:#fff;border-radius:var(--r-p)} /* design: fundo claro dos logos */
+@media (max-width:719px){.ed #eleicoes .e-art-card .e-art-badges{left:var(--e-2);bottom:var(--e-2);gap:var(--e-1)}.ed #eleicoes .e-art-badges img.e-flagmini{width:48px;height:32px}.ed #eleicoes .e-art-badges img.e-election-logo{width:32px;height:32px}}
+
+/* resultado: espectros. A roda fica; a lista ao lado vira linhas, sem barras repetindo o gráfico. */
+.ed #espectros .e-spectra{margin:0;gap:var(--e-6) var(--e-8)}
+.ed #espectros .e-spectra-center strong{font-size:22px}
+.ed #espectros .e-spectra-center b{font-size:12px}
+.ed #espectros .e-spectra-list{gap:0;border-top:1px solid var(--borda)}
+.ed #espectros .e-spectra-list li{grid-template-columns:8px minmax(0,1fr) auto;column-gap:var(--e-3);padding:var(--e-3) 0;border-radius:0;border-bottom:1px solid var(--borda)}
+.ed #espectros .e-spectra-list li.is-on{background:color-mix(in srgb,var(--tinta) 6%,transparent)}
+.ed #espectros .e-spectra-list i{width:8px;height:8px}
+.ed #espectros .e-spectra-list p{font-size:16px}
+.ed #espectros .e-spectra-list span{display:block;margin:0;font-size:14px}
+.ed #espectros .e-spectra-list strong{font:700 22px var(--font-display)}
+.ed #espectros .e-spectra-list em{display:none}
+
+/* resultado: outras ideologias numa grade 2x2 com linhas, como os valores; "saber mais" como no cartão de personalidade. */
+.ed #ideologias .e-others{margin:0;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 var(--e-8)}
+.ed #ideologias .e-ocard{gap:var(--e-1);min-height:0;max-height:none;padding:var(--e-4) 0;background:none;border-radius:0;border-top:1px solid var(--borda)}
+.ed #ideologias .e-ocard .e-osolid{padding:0;background:none;border:0;border-radius:0;font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--c)}
+.ed #ideologias .e-ocard h3,.ed #ideologias .e-ocard h3.e-long-name{margin:0;font-size:18px;color:var(--tinta);letter-spacing:-.02em}
+.ed #ideologias .e-ocard-text{font-size:16px}
+.ed #ideologias .e-morebtn,.ed #ideologias .e-distant summary{display:inline-flex;align-items:center;gap:var(--e-3);min-height:44px;padding:0;background:none;border:0;font:600 14px var(--font-body);color:var(--tinta);text-align:left;text-decoration:none;list-style:none;cursor:pointer}
+.ed #ideologias .e-morebtn{margin-top:auto}
+.ed #ideologias .e-morebtn::before,.ed #ideologias .e-distant summary::before{content:'+';flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:color-mix(in srgb,var(--tinta) 10%,transparent);font-size:16px;line-height:1}
+.ed #ideologias .e-morebtn[aria-expanded=true]::before,.ed #ideologias .e-distant details[open] summary::before{content:'–'}
+.ed #ideologias .e-distant summary::-webkit-details-marker{display:none}
+@media (max-width:719px){.ed #ideologias .e-others{column-gap:var(--e-4)}.ed #ideologias .e-ocard h3,.ed #ideologias .e-ocard h3.e-long-name{font-size:16px;overflow-wrap:anywhere}}
+.ed #ideologias .e-distant{margin-top:var(--e-6);padding:var(--e-5) 0 0;border:0;border-top:1px solid var(--borda);background:none}
+.ed #ideologias .e-distant .e-sub{margin:0;font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
+.ed #ideologias .e-distant>strong{font-size:18px}
+.ed #ideologias .e-distant .e-tag{padding:0;background:none!important;border:0;font-size:14px;font-weight:600}
+html[data-quiz-theme="dark"] .ed #ideologias .e-distant .e-tag{color:var(--c)!important}
+
+/* resultado: linhas e colunas soltas não levantam nem ganham sombra com o mouse. */
+.ed :is(#personalidades,#paises,#partidos,#ideologias) :is(.e-ocard,.e-dim-row):hover{transform:none;box-shadow:none}
+.ed #ideologias .e-distant .e-more{margin:0;padding:0;border:0}
+@media (max-width:719px){.ed #ideologias .e-others{column-gap:var(--e-3)}.ed #ideologias .e-morebtn{flex-direction:column;align-items:flex-start;gap:var(--e-2)}}

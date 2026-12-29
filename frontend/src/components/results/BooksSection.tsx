@@ -13,7 +13,7 @@ export function BooksSection({ books }: { books?: BookRecommendation[] }) {
   }
 
   return (
-    <section className="e-panel e-read" id="livros" aria-labelledby="livros-titulo" data-reveal>
+    <section className="e-panel e-read" id="livros" aria-labelledby="livros-titulo">
       <header className="e-read-head">
         <div>
           <h2 id="livros-titulo">{t.booksTitle}</h2>
@@ -23,10 +23,6 @@ export function BooksSection({ books }: { books?: BookRecommendation[] }) {
       <ul className="e-read-grid">
         {books.map((book, index) => (
           <li className={index === 0 ? 'e-read-card e-read-top' : 'e-read-card'} key={book.personalityId}>
-            <div className="e-read-meta">
-              <span className="e-read-rank">{String(index + 1).padStart(2, '0')}</span>
-              <span className="e-read-pct">{t.booksWhy(Math.round(book.compatibility))}</span>
-            </div>
             <div className="e-read-author">
               <SafeImg
                 className=""

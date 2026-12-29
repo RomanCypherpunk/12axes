@@ -77,7 +77,7 @@ export function SpectraSection({ vector, religion, footer }: { vector: number[];
   }, [key]);
 
   return (
-    <section className="e-panel" id="espectros" data-reveal>
+    <section className="e-panel" id="espectros">
       <h2>{t.spectraTitle}</h2>
       {spectra && spectra.length > 2 && <SpectraChart spectra={spectra} />}
       {spectra && spectra.length > 2 && footer}

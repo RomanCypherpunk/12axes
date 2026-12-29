@@ -78,7 +78,7 @@ export function CountryMapSection({ results, color, religion = null, onRegionCha
   const shapes = [...map.shapes].sort((a, b) => Number(a === picked) - Number(b === picked));
 
   return (
-    <section className={region === 'world' ? 'e-panel e-map is-world' : 'e-panel e-map'} id="mapa" data-reveal>
+    <section className={region === 'world' ? 'e-panel e-map is-world' : 'e-panel e-map'} id="mapa">
       <h2>{t.mapTitle}</h2>
       <Tabs
         label={t.mapTitle}

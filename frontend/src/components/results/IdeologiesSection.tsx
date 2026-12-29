@@ -16,27 +16,24 @@ export function IdeologiesSection({ others, distant }: IdeologiesSectionProps) {
   const distantColor = distant ? resolveIdeologyColor(distant.category, distant.ideologyId) : null;
   const [openId, setOpenId] = useState<string | null>(null);
   const hrefOf = useContext(ProfileLinks);
-  const columns = others.map((match) => (!openId || match.ideologyId === openId ? '1fr' : '0fr')).join(' ');
 
   return (
-    <section className="e-panel" id="ideologias" data-reveal>
+    <section className="e-panel" id="ideologias">
       <h2>{t.otherMatches}</h2>
-      <ul className={openId ? 'e-others is-open' : 'e-others'} style={{ gridTemplateColumns: columns }}>
+      <ul className="e-others">
         {others.map((match) => {
           const open = openId === match.ideologyId;
-          const hidden = Boolean(openId) && !open;
           const text = match.longDescription || match.description;
           return (
             <li
-              className={open ? 'e-ocard is-open' : hidden ? 'e-ocard is-hidden' : 'e-ocard'}
+              className={open ? 'e-ocard is-open' : 'e-ocard'}
               key={match.ideologyId}
               style={localCatStyle(match.category, match.ideologyId) as CSSProperties}
-              aria-hidden={hidden}
             >
               <span className="e-tag e-osolid">{match.category}</span>
               <h3 className={match.name.length >= 18 ? 'e-long-name' : undefined}>
                 {hrefOf ? (
-                  <a className="e-ocard-link" href={hrefOf({ kind: 'ideology', id: match.ideologyId })} target="_blank" rel="noopener" tabIndex={hidden ? -1 : undefined}>
+                  <a className="e-ocard-link" href={hrefOf({ kind: 'ideology', id: match.ideologyId })} target="_blank" rel="noopener">
                     {match.name}
                   </a>
                 ) : (
@@ -50,7 +47,6 @@ export function IdeologiesSection({ others, distant }: IdeologiesSectionProps) {
                 type="button"
                 className="e-morebtn"
                 aria-expanded={open}
-                tabIndex={hidden ? -1 : undefined}
                 onClick={() => setOpenId(open ? null : match.ideologyId)}
               >
                 {open ? t.showLess : t.knowMoreAbout(match.name)}

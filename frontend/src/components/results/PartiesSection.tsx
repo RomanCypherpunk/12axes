@@ -5,6 +5,7 @@ import type { Axis, AxisResult, PartyDimensionMatch, PartyMatch, ProfileDimensio
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { resolvePartyLogoSrc } from '../../utils/partyLogos';
 import { SafeImg } from '../editorial/primitives';
+import { ArtCard } from './ArtCard';
 import { ProfileSheet } from './ProfileSheet';
 import { DimList, FarList, MatchHero, Tabs, withSwap, type DimensionSwap, type DimItem, type FarItem } from './parts';
 
@@ -67,6 +68,20 @@ export function PartyHero({ match }: { match: PartyMatch }) {
   );
 }
 
+/** Destaque da seção: o mesmo cartão dos países, com o logo no lugar da bandeira. */
+function PartyArtCard({ match }: { match: PartyMatch }) {
+  return (
+    <ArtCard
+      visual={<Logo match={match} className="e-flag-art e-logo-art" />}
+      compatibility={match.compatibility}
+      name={match.name}
+      role={tags(match).join(' · ')}
+      description={match.description}
+      profile={{ kind: 'party', id: match.partyId }}
+    />
+  );
+}
+
 export function partyDimItems(dimensions: PartyDimensionMatch[], onInfo?: (match: PartyMatch, dimension: ProfileDimension) => void): DimItem[] {
   return dimensions.map(({ dimension, match }) => ({
     key: dimension,
@@ -122,7 +137,7 @@ export function PartiesSection({
   }
 
   return (
-    <section className="e-panel" id={id ?? 'partidos'} data-reveal>
+    <section className="e-panel" id={id ?? 'partidos'}>
       <h2>{title ?? t.partiesSectionTitle}</h2>
       {header}
 
@@ -138,7 +153,7 @@ export function PartiesSection({
         />
       )}
 
-      <PartyHero key={shown.partyId} match={shown} />
+      <PartyArtCard key={shown.partyId} match={shown} />
 
       <DimList items={withSwap(partyDimItems(dimensions, setInfo), dimensionSwap)} />
 
