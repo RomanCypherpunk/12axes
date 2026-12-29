@@ -526,7 +526,7 @@ function Compass({ position, category, ideologyId, moralAxis }: { position: Comp
       <div className="cmp-read">
         <ul className="cmp-tiles">
           {tiles.map((tile) => (
-            <li key={tile.key} style={{ '--cat': tile.base, '--cat-bg': tile.bg } as CSSProperties}>
+            <li key={tile.key} style={{ '--tile': tile.base, '--cat-bg': tile.bg } as CSSProperties}>
               <Coin size={30} coin={COMPASS_COINS[tile.key]} />
               <div>
                 <span className="dim">{tile.label}</span>
