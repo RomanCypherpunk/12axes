@@ -478,9 +478,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "personality:garrett-hardin" : {
@@ -527,9 +527,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "personality:otto-neurath" : {
@@ -2898,7 +2898,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "79.70"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "controle",
@@ -3640,7 +3640,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "77.00"
+      "abovePercent" : "77.40"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -5605,7 +5605,7 @@
     "tension" : {
       "first" : "Poder:Ordem",
       "second" : "Moral:Progressismo",
-      "matching" : 17,
+      "matching" : 16,
       "catalogSize" : 296,
       "examples" : [ "Progressismo Autoritário", "Ecoautoritarismo", "Positivismo" ]
     }
@@ -5920,7 +5920,7 @@
   "personality:marinetti" : {
     "v" : "16.20,21.20,72.50,77.50,93.80,13.80,48.80,68.80,85.00,63.70,25.00,97.50",
     "religion" : null,
-    "ideologies" : [ "modernismo-reacionario:98.10:99.70", "tecno-fascismo:96.30:99.30", "bonapartismo:94.00:99.00", "arqueofuturismo:93.70:98.60", "imperialismo:93.20:98.30" ],
+    "ideologies" : [ "modernismo-reacionario:98.10:99.70", "tecno-fascismo:96.30:99.30", "futurismo:95.30:99.00", "bonapartismo:94.00:98.60", "arqueofuturismo:93.70:98.30" ],
     "bottomIdeology" : [ "anarcossindicalismo:30.70:0.00" ],
     "personalities" : [ "marinetti:100.00:99.90", "guillaume-faye:95.90:99.70", "ramiro-ledesma-ramos:95.90:99.70", "napoleao-bonaparte:94.90:99.60", "vladimir-zhirinovsky:94.80:99.50", "yevgeny-prigozhin:94.50:99.40", "park-chung-hee:94.40:99.30", "jose-ii-da-austria:93.60:99.00" ],
     "personalityDims" : [ "political:guillaume-faye:95.90", "social:hegel:89.10", "economic:napoleao-bonaparte:94.90" ],
@@ -6939,7 +6939,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "77.00"
+      "abovePercent" : "77.40"
     },
     "common" : {
       "axisId" : "estrutura",
@@ -8202,7 +8202,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "80.10"
+      "abovePercent" : "80.40"
     },
     "common" : {
       "axisId" : "economia",
@@ -12385,7 +12385,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "68.90"
+      "abovePercent" : "69.30"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -13477,11 +13477,11 @@
       "abovePercent" : "51.00"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Poder:Liberdade",
-      "matching" : 17,
+      "first" : "Imigração:Multicultura",
+      "second" : "Moral:Tradicionalismo",
+      "matching" : 14,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Social-Democracia", "Socialismo" ]
+      "examples" : [ "Cameralismo", "Democracia Cristã", "Mutualismo" ]
     }
   },
   "personality:henry-ford" : {
@@ -14518,7 +14518,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "74.00"
+      "abovePercent" : "74.30"
     },
     "common" : {
       "axisId" : "poder",
@@ -15477,9 +15477,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "personality:cristovao-colombo" : {
@@ -18170,7 +18170,7 @@
   "personality:oda-nobunaga" : {
     "v" : "17.50,4.30,88.60,47.10,93.30,12.60,54.20,74.30,40.70,83.70,46.40,84.40",
     "religion" : null,
-    "ideologies" : [ "monarquismo-iluminista:96.50:99.70", "socialismo-chines:92.00:99.30", "liberalismo-autoritario:91.10:99.00", "capitalismo-de-estado:90.40:98.30", "bonapartismo:90.00:98.00" ],
+    "ideologies" : [ "monarquismo-iluminista:96.50:99.70", "socialismo-chines:92.00:99.30", "liberalismo-autoritario:91.10:99.00", "futurismo:90.90:98.60", "capitalismo-de-estado:90.40:98.00" ],
     "bottomIdeology" : [ "anarcoconservadorismo:32.50:0.00" ],
     "personalities" : [ "oda-nobunaga:100.00:99.90", "pedro-o-grande:95.20:99.80", "genghis-khan:91.40:99.70", "bashar-al-assad:91.20:99.60", "xi-jinping:91.10:99.50", "wang-huning:90.60:99.30", "victor-gao:91.00:99.40", "frederico-ii-da-prussia:90.10:99.10" ],
     "personalityDims" : [ "political:pedro-o-grande:95.20", "social:victor-gao:91.00", "economic:genghis-khan:91.40" ],
@@ -19153,7 +19153,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "75.30"
+      "abovePercent" : "75.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -20705,7 +20705,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "75.30"
+      "abovePercent" : "75.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -22244,7 +22244,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "77.00"
+      "abovePercent" : "77.40"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -24224,7 +24224,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "74.70"
+      "abovePercent" : "75.00"
     },
     "common" : {
       "axisId" : "controle",
@@ -26029,9 +26029,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "personality:klaus-schwab" : {
@@ -26413,11 +26413,11 @@
       "abovePercent" : "51.40"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "personality:rene-guenon" : {
@@ -28949,7 +28949,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "75.30"
+      "abovePercent" : "75.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -28998,7 +28998,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "80.10"
+      "abovePercent" : "80.40"
     },
     "common" : {
       "axisId" : "comercio",
@@ -29195,11 +29195,11 @@
       "abovePercent" : "50.30"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "personality:julio-prestes" : {
@@ -29507,7 +29507,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "77.00"
+      "abovePercent" : "77.40"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -30739,7 +30739,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "74.70"
+      "abovePercent" : "75.00"
     },
     "common" : {
       "axisId" : "controle",
@@ -33266,11 +33266,11 @@
       "abovePercent" : "50.30"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "personality:charlie-chaplin" : {
@@ -35967,7 +35967,7 @@
   "personality:georges-clemenceau" : {
     "v" : "18.00,71.30,57.60,72.70,81.10,16.30,59.80,71.60,65.00,95.50,43.00,71.40",
     "religion" : null,
-    "ideologies" : [ "dirigismo:92.60:99.30", "socialismo-blanquista:90.30:99.00", "socialismo-lassalliano:90.20:98.60", "futurismo:89.60:98.30", "socialismo-marcial:89.50:98.00" ],
+    "ideologies" : [ "dirigismo:92.60:99.30", "futurismo:91.30:99.00", "socialismo-blanquista:90.30:98.60", "socialismo-lassalliano:90.20:98.30", "socialismo-marcial:89.50:98.00" ],
     "bottomIdeology" : [ "anarco-monarquismo:36.90:0.00" ],
     "personalities" : [ "georges-clemenceau:100.00:99.90", "eduard-limonov:93.80:99.60", "georges-pompidou:92.70:99.40", "markus-allard:91.00:99.00", "john-curtin:90.70:98.90", "antoun-saadeh:91.10:99.10", "euclides-da-cunha:91.20:99.30", "auguste-blanqui:90.30:98.80" ],
     "personalityDims" : [ "political:georges-pompidou:92.70", "social:eduard-limonov:93.80", "economic:john-curtin:90.70" ],
@@ -38164,11 +38164,11 @@
       "abovePercent" : "51.70"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "personality:arthur-do-val" : {
@@ -39972,7 +39972,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "80.10"
+      "abovePercent" : "80.40"
     },
     "common" : {
       "axisId" : "estrutura",
@@ -40107,7 +40107,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Progressismo",
-      "abovePercent" : "66.20"
+      "abovePercent" : "66.60"
     },
     "common" : {
       "axisId" : "religiao",
@@ -40757,7 +40757,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "80.10"
+      "abovePercent" : "80.40"
     },
     "common" : {
       "axisId" : "controle",
@@ -43197,7 +43197,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "79.70"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "controle",
@@ -45625,7 +45625,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "79.10"
+      "abovePercent" : "79.40"
     },
     "common" : {
       "axisId" : "economia",
@@ -46349,7 +46349,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "76.40"
+      "abovePercent" : "76.70"
     },
     "common" : {
       "axisId" : "controle",
@@ -47866,7 +47866,7 @@
     "tension" : {
       "first" : "Poder:Ordem",
       "second" : "Moral:Progressismo",
-      "matching" : 17,
+      "matching" : 16,
       "catalogSize" : 296,
       "examples" : [ "Progressismo Autoritário", "Ecoautoritarismo", "Positivismo" ]
     }
@@ -48050,7 +48050,7 @@
     "tension" : {
       "first" : "Poder:Ordem",
       "second" : "Moral:Progressismo",
-      "matching" : 17,
+      "matching" : 16,
       "catalogSize" : 296,
       "examples" : [ "Progressismo Autoritário", "Ecoautoritarismo", "Positivismo" ]
     }
@@ -49482,7 +49482,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "71.30"
+      "abovePercent" : "71.60"
     },
     "common" : {
       "axisId" : "imigracao",
@@ -49966,7 +49966,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "74.70"
+      "abovePercent" : "75.00"
     },
     "common" : {
       "axisId" : "intervencao",
@@ -50469,11 +50469,11 @@
       "abovePercent" : "51.40"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "ideology:mutualismo-proudhoniano" : {
@@ -51568,9 +51568,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "ideology:conservadorismo-reaganista" : {
@@ -52224,26 +52224,26 @@
     }
   },
   "ideology:futurismo" : {
-    "v" : "21.20,30.00,63.70,75.00,97.50,10.00,58.80,73.80,78.80,90.00,67.50,92.50",
+    "v" : "21.20,30.00,63.70,75.00,97.50,10.00,58.80,73.80,78.80,90.00,52.50,92.50",
     "religion" : null,
-    "ideologies" : [ "futurismo:100.00:99.70", "modernismo-reacionario:91.80:99.30", "comunismo-maoista:88.50:99.00", "capitalismo-de-estado:88.20:98.60", "socialismo-blanquista:88.00:98.30" ],
-    "bottomIdeology" : [ "paleolibertarianismo:31.20:0.00" ],
-    "personalities" : [ "marinetti:92.80:99.90", "ramiro-ledesma-ramos:91.70:99.80", "antoun-saadeh:90.70:99.70", "frederico-ii-da-prussia:89.70:99.60", "georges-clemenceau:89.60:99.50", "oda-nobunaga:89.50:99.40", "subhas-chandra-bose:88.80:99.00", "mao-zedong:88.50:98.80" ],
-    "personalityDims" : [ "political:ramiro-ledesma-ramos:91.70", "social:sergei-korolev:89.00", "economic:frederico-ii-da-prussia:89.70" ],
-    "bottomPersonalities" : [ "muhammad-ali:30.30:0.00", "ron-paul:31.90:0.10", "bob-dylan:33.00:0.20" ],
-    "personalityContrast" : [ "xi-jinping:86.90:97.50" ],
-    "countryGroups" : [ "current:china:political:ruanda:83.40|social:cuba:82.80|economic:bielorrussia:88.70", "historical:primeira-republica-francesa:political:prussia:89.70|social:turquia-de-ataturk:92.30|economic:taiwan-do-kuomintang:90.20" ],
-    "countryTop" : [ "china:88.80:99.30" ],
-    "countryHistorical" : [ "primeira-republica-francesa:93.60:99.80" ],
-    "countries" : [ "primeira-republica-francesa:93.60:99.80", "prussia:89.70:99.50", "china:88.80:99.30" ],
-    "countryDims" : [ "political:prussia:89.70", "social:turquia-de-ataturk:92.30", "economic:taiwan-do-kuomintang:90.20" ],
-    "bottomCountries" : [ "polonia-lituania:33.30:0.00", "islandia-medieval:35.20:0.30", "liechtenstein:39.10:0.50" ],
-    "partyTop" : [ "outra-russia-limonov:91.30:99.10" ],
-    "partyHistorical" : [ "jacobinos:93.20:99.70" ],
-    "parties" : [ "jacobinos:93.20:99.70", "partido-rastakhiz:92.70:99.40", "outra-russia-limonov:91.30:99.10" ],
-    "partyDims" : [ "political:partido-rastakhiz:92.70", "social:chp-kemalista:91.60", "economic:partido-comunista-da-china:92.70" ],
-    "bottomParties" : [ "casa-de-liechtenstein:33.50:0.00", "partido-libertario-eua:39.00:0.30", "partido-libertario-russia:39.80:0.60" ],
-    "values" : [ "politicos:tecnocracia", "territorial:centralismo", "controle-social:legalismo:neutral", "externa:imperialismo", "nacao:nacionalismo-modernizador", "economicos:corporativismo", "sociedade:progressismo-assimilacionista", "tecnologicos:transhumanismo" ],
+    "ideologies" : [ "futurismo:100.00:99.70", "modernismo-reacionario:94.30:99.30", "capitalismo-de-estado:90.70:99.00", "monarquismo-iluminista:90.00:98.60", "tecno-fascismo:89.90:98.30" ],
+    "bottomIdeology" : [ "paleolibertarianismo:32.20:0.00" ],
+    "personalities" : [ "marinetti:95.30:99.90", "ramiro-ledesma-ramos:93.30:99.80", "antoun-saadeh:93.00:99.70", "frederico-ii-da-prussia:91.50:99.60", "georges-clemenceau:91.30:99.40", "oda-nobunaga:90.90:99.10", "floriano-peixoto:90.70:98.90", "vladimir-zhirinovsky:90.70:98.90" ],
+    "personalityDims" : [ "political:ramiro-ledesma-ramos:93.30", "social:sergei-korolev:91.10", "economic:frederico-ii-da-prussia:91.50" ],
+    "bottomPersonalities" : [ "muhammad-ali:32.70:0.00", "ron-paul:33.50:0.10", "bob-dylan:33.60:0.20" ],
+    "personalityContrast" : [ "xi-jinping:89.40:98.50" ],
+    "countryGroups" : [ "current:china:political:ruanda:86.30|social:cazaquistao:85.40|economic:bielorrussia:90.50", "historical:primeira-republica-francesa:political:prussia:91.50|social:turquia-de-ataturk:93.70|economic:franca-de-gaulle:91.70" ],
+    "countryTop" : [ "china:91.60:99.50" ],
+    "countryHistorical" : [ "primeira-republica-francesa:95.60:99.80" ],
+    "countries" : [ "primeira-republica-francesa:95.60:99.80", "china:91.60:99.50", "prussia:91.50:99.30" ],
+    "countryDims" : [ "political:prussia:91.50", "social:turquia-de-ataturk:93.70", "economic:franca-de-gaulle:91.70" ],
+    "bottomCountries" : [ "polonia-lituania:36.00:0.00", "islandia-medieval:37.80:0.30", "liechtenstein:40.50:0.50" ],
+    "partyTop" : [ "outra-russia-limonov:92.40:99.10" ],
+    "partyHistorical" : [ "jacobinos:94.60:99.70" ],
+    "parties" : [ "jacobinos:94.60:99.70", "partido-rastakhiz:93.30:99.40", "outra-russia-limonov:92.40:99.10" ],
+    "partyDims" : [ "political:partido-rastakhiz:93.30", "social:chp-kemalista:93.40", "economic:partido-comunista-da-china:94.30" ],
+    "bottomParties" : [ "casa-de-liechtenstein:36.30:0.00", "partido-libertario-eua:38.20:0.30", "partido-libertario-russia:39.10:0.60" ],
+    "values" : [ "politicos:tecnocracia", "territorial:centralismo", "controle-social:paternalismo", "externa:imperialismo", "nacao:nacionalismo-modernizador", "economicos:corporativismo", "sociedade:progressismo-assimilacionista", "tecnologicos:aceleracionismo" ],
     "unusual" : {
       "axisId" : "diplomacia",
       "userPercent" : "97.50",
@@ -52266,10 +52266,10 @@
     },
     "tension" : {
       "first" : "Imigração:Assimilação",
-      "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "second" : "Religião:Secular",
+      "matching" : 37,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Comunismo Nacional", "Pol-Potismo", "Denguismo" ]
     }
   },
   "ideology:anarcoprimitivismo" : {
@@ -53138,9 +53138,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "ideology:feudalismo" : {
@@ -55290,9 +55290,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "ideology:capitalismo-dinastico" : {
@@ -55416,7 +55416,7 @@
       "dominantPole" : null,
       "balanced" : true,
       "abovePole" : "Progressismo",
-      "abovePercent" : "67.90"
+      "abovePercent" : "68.20"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -57078,7 +57078,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "79.70"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "estrutura",
@@ -57127,7 +57127,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "72.60"
+      "abovePercent" : "73.00"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -57464,7 +57464,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "78.70"
+      "abovePercent" : "79.10"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -58163,7 +58163,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "79.10"
+      "abovePercent" : "79.40"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -58206,7 +58206,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "77.00"
+      "abovePercent" : "77.40"
     },
     "common" : {
       "axisId" : "poder",
@@ -61097,9 +61097,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "country:australia" : {
@@ -61131,7 +61131,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "80.10"
+      "abovePercent" : "80.40"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -62133,9 +62133,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "country:luxemburgo" : {
@@ -62737,7 +62737,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "74.70"
+      "abovePercent" : "75.00"
     },
     "common" : {
       "axisId" : "poder",
@@ -63142,7 +63142,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "75.30"
+      "abovePercent" : "75.70"
     },
     "common" : {
       "axisId" : "economia",
@@ -63933,7 +63933,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "79.10"
+      "abovePercent" : "79.40"
     },
     "common" : {
       "axisId" : "estrutura",
@@ -64497,7 +64497,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "77.00"
+      "abovePercent" : "77.40"
     },
     "common" : {
       "axisId" : "religiao",
@@ -68515,11 +68515,11 @@
       "abovePercent" : "57.80"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "country:angola" : {
@@ -69024,11 +69024,11 @@
       "abovePercent" : "53.70"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "country:camaroes" : {
@@ -69116,11 +69116,11 @@
       "abovePercent" : "53.70"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "country:macedonia-do-norte" : {
@@ -69165,11 +69165,11 @@
       "abovePercent" : "56.10"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "country:guiana" : {
@@ -69214,11 +69214,11 @@
       "abovePercent" : "51.40"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "country:reino-da-bulgaria" : {
@@ -69306,11 +69306,11 @@
       "abovePercent" : "60.10"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "country:polonia-lituania" : {
@@ -69365,7 +69365,7 @@
   "country:primeira-republica-francesa" : {
     "v" : "12.80,55.50,71.90,80.70,85.00,13.80,66.10,83.80,84.80,88.10,36.00,74.90",
     "religion" : null,
-    "ideologies" : [ "futurismo:93.60:99.70", "modernismo-reacionario:92.20:99.30", "comunismo-maoista:91.40:99.00", "capitalismo-de-estado:90.00:98.30", "nacionalismo-gaullista:89.30:98.00" ],
+    "ideologies" : [ "futurismo:95.60:99.70", "modernismo-reacionario:92.20:99.30", "comunismo-maoista:91.40:99.00", "capitalismo-de-estado:90.00:98.30", "nacionalismo-gaullista:89.30:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:33.20:0.00" ],
     "personalities" : [ "georges-clemenceau:95.40:99.90", "floriano-peixoto:94.80:99.80", "antoun-saadeh:94.70:99.70", "ramiro-ledesma-ramos:94.50:99.60", "slobodan-milosevic:94.10:99.40", "ziya-gokalp:93.30:99.10", "marinetti:92.80:99.00", "subhas-chandra-bose:91.60:98.70" ],
     "personalityDims" : [ "political:floriano-peixoto:94.80", "social:eduard-limonov:91.10", "economic:slobodan-milosevic:94.10" ],
@@ -70065,7 +70065,7 @@
     "v" : "26.00,82.30,61.50,35.00,15.70,66.00,53.20,50.90,24.60,31.80,23.00,38.10",
     "religion" : "hinduism",
     "ideologies" : [ "ordoliberalismo:88.90:98.60", "bioconservadorismo:88.00:98.30", "georgismo:87.80:98.00", "centrismo-conservador:87.70:97.60", "monarquismo-constitucional:86.50:97.30" ],
-    "bottomIdeology" : [ "futurismo:40.60:0.00" ],
+    "bottomIdeology" : [ "tecno-socialismo:42.10:0.00" ],
     "personalities" : [ "mikhail-gorbachev:91.60:98.30", "masaryk:91.50:98.20", "augusto-cury:92.40:98.50", "paul-keating:91.40:98.10", "sergio-mattarella:90.90:97.70", "henri-bergson:91.10:97.80", "hipolito-yrigoyen:90.00:96.90", "mariano-rajoy:89.20:96.30" ],
     "personalityDims" : [ "political:masaryk:91.50", "social:henri-bergson:91.10", "economic:paul-keating:91.40" ],
     "bottomPersonalities" : [ "stalin:38.00:0.00", "pol-pot:41.00:0.20", "leonid-brezhnev:42.20:0.30" ],
@@ -71625,9 +71625,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "country:veneto" : {
@@ -71770,11 +71770,11 @@
       "abovePercent" : "51.70"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "country:japao-do-alto-crescimento" : {
@@ -78834,7 +78834,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "75.30"
+      "abovePercent" : "75.70"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -81101,7 +81101,7 @@
   "party:jacobinos" : {
     "v" : "6.80,37.60,86.20,67.60,87.40,15.00,71.50,86.50,87.10,76.20,37.10,71.30",
     "religion" : null,
-    "ideologies" : [ "comunismo-maoista:95.80:99.30", "modernismo-reacionario:95.50:99.00", "nacional-bolchevismo:93.80:98.60", "socialismo-cubano:93.70:98.30", "socialismo-stalinista:93.30:98.00" ],
+    "ideologies" : [ "comunismo-maoista:95.80:99.30", "modernismo-reacionario:95.50:99.00", "futurismo:94.60:98.60", "nacional-bolchevismo:93.80:98.30", "socialismo-cubano:93.70:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:28.80:0.00" ],
     "personalities" : [ "ramiro-ledesma-ramos:98.00:99.90", "slobodan-milosevic:96.80:99.80", "mao-zedong:95.80:99.70", "floriano-peixoto:95.40:99.50", "fidel-castro:95.10:99.40", "gamal-abdel-nasser:94.80:99.30", "antoun-saadeh:95.40:99.50", "giovanni-gentile:94.50:99.10" ],
     "personalityDims" : [ "political:slobodan-milosevic:96.80", "social:sergei-korolev:94.10", "economic:mao-zedong:95.80" ],
@@ -82041,7 +82041,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "78.70"
+      "abovePercent" : "79.10"
     },
     "common" : {
       "axisId" : "controle",
@@ -85480,7 +85480,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "75.30"
+      "abovePercent" : "75.70"
     },
     "common" : {
       "axisId" : "economia",
@@ -85986,9 +85986,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "party:progressief-nederland" : {
@@ -87400,11 +87400,11 @@
       "abovePercent" : "52.40"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "party:partido-tudeh" : {
@@ -88655,7 +88655,7 @@
   "party:outra-russia-limonov" : {
     "v" : "18.40,56.60,43.50,80.80,92.40,11.30,90.90,88.80,87.50,72.10,44.60,77.30",
     "religion" : null,
-    "ideologies" : [ "socialismo-lassalliano:92.10:99.70", "futurismo:91.30:99.30", "socialismo-marcial:88.40:98.60", "socialismo-patriotico:88.20:98.30", "modernismo-reacionario:88.10:98.00" ],
+    "ideologies" : [ "futurismo:92.40:99.70", "socialismo-lassalliano:92.10:99.30", "socialismo-marcial:88.40:98.60", "socialismo-patriotico:88.20:98.30", "modernismo-reacionario:88.10:98.00" ],
     "bottomIdeology" : [ "feminismo-libertario:34.40:0.00" ],
     "personalities" : [ "eduard-limonov:96.60:99.90", "ramiro-ledesma-ramos:93.10:99.70", "ferdinand-lassalle:92.10:99.60", "georges-clemenceau:91.30:99.30", "subhas-chandra-bose:91.30:99.30", "vladimir-zhirinovsky:91.00:98.90", "ziya-gokalp:91.40:99.50", "gennady-zyuganov:90.20:98.70" ],
     "personalityDims" : [ "political:ramiro-ledesma-ramos:93.10", "social:sergei-korolev:89.30", "economic:georges-clemenceau:91.30" ],
@@ -88976,11 +88976,11 @@
       "abovePercent" : "57.10"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "party:partido-whig-eua" : {
@@ -89602,11 +89602,11 @@
       "abovePercent" : "53.70"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "party:panteras-negras" : {
@@ -89834,7 +89834,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "79.70"
+      "abovePercent" : "80.10"
     },
     "common" : {
       "axisId" : "tecnologia",
@@ -89994,11 +89994,11 @@
       "abovePercent" : "53.00"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "party:renovacion-nacional" : {
@@ -90748,11 +90748,11 @@
       "abovePercent" : "51.70"
     },
     "tension" : {
-      "first" : "Estrutura:Centralização",
-      "second" : "Diplomacia:Pacifismo",
+      "first" : "Diplomacia:Pacifismo",
+      "second" : "Moral:Tradicionalismo",
       "matching" : 36,
       "catalogSize" : 296,
-      "examples" : [ "Luxemburguismo", "Ecoautoritarismo", "Tecnocracia de Esquerda" ]
+      "examples" : [ "Cameralismo", "Bioconservadorismo", "Democracia Cristã" ]
     }
   },
   "party:sonho-georgiano" : {
@@ -91336,7 +91336,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "75.30"
+      "abovePercent" : "75.70"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -92357,9 +92357,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "random:29" : {
@@ -92679,7 +92679,7 @@
       "dominantPole" : "Progressismo",
       "balanced" : false,
       "abovePole" : "Progressismo",
-      "abovePercent" : "76.40"
+      "abovePercent" : "76.70"
     },
     "common" : {
       "axisId" : "diplomacia",
@@ -92835,9 +92835,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "random:39" : {
@@ -92884,9 +92884,9 @@
     "tension" : {
       "first" : "Imigração:Assimilação",
       "second" : "Moral:Progressismo",
-      "matching" : 6,
+      "matching" : 5,
       "catalogSize" : 296,
-      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Futurismo" ]
+      "examples" : [ "Lassallianismo", "Ambientalismo Malthusiano", "Sionismo Trabalhista" ]
     }
   },
   "random:40" : {
