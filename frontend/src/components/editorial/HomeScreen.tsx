@@ -108,32 +108,39 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
             </div>
           </section>
 
-          <section className="e-sec" id="guia-eixos">
-            <div className="e-wrap" data-reveal>
+          <section className="e-sec e-guide" id="guia-eixos">
+            <div className="e-wrap">
               <div className="e-split-head">
                 <div>
                   <h2>{t.axesGuideTitle}</h2>
                 </div>
                 <p className="e-lead">{t.axesGuideLead}</p>
               </div>
-              <ul className="e-axes-grid">
-                {axes.map((axis, index) => (
-                  <li className="e-axis-card" key={axis.id}>
-                    <div className="e-axis-top">
-                      <span className="e-num">{String(index + 1).padStart(2, '0')}</span>
-                      <h3>{axis.label}</h3>
-                    </div>
-                    <p className="e-poles">
-                      <PoleIcon axisId={axis.id} side="left" className="e-ico" />
-                      <span>{axis.leftPole}</span>
-                      <em>↔</em>
-                      <span>{axis.rightPole}</span>
-                      <PoleIcon axisId={axis.id} side="right" className="e-ico" />
-                    </p>
+              {/* A explicação fica no HTML mesmo fechada: o buscador e o leitor de tela a alcançam. */}
+              <div className="e-guide-list">
+                {axes.map((axis) => (
+                  <details key={axis.id} style={{ '--l': axis.leftColor, '--r': axis.rightColor } as CSSProperties}>
+                    <summary>
+                      <span className="e-guide-top">
+                        <h3>{axis.label}</h3>
+                        <span className="e-plus" aria-hidden="true" />
+                      </span>
+                      <span className="e-guide-poles">
+                        <span>
+                          <PoleIcon axisId={axis.id} side="left" className="e-guide-ico" />
+                          {axis.leftPole}
+                        </span>
+                        <i aria-hidden="true" />
+                        <span>
+                          {axis.rightPole}
+                          <PoleIcon axisId={axis.id} side="right" className="e-guide-ico" />
+                        </span>
+                      </span>
+                    </summary>
                     <p>{t.axisExplanations[axis.id]}</p>
-                  </li>
+                  </details>
                 ))}
-              </ul>
+              </div>
             </div>
           </section>
 

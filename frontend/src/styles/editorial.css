@@ -2381,3 +2381,27 @@ html[data-quiz-theme="dark"] .e-demo{--papel:#121513;--superficie:#1A1E1B;--neut
 @media (max-width:719px){.e-how{padding:var(--e-8) 0}.e-demo{padding:var(--e-5) var(--e-4)}.e-demo .qz-ans{min-height:48px;padding:var(--e-2) var(--e-4)}.e-demo .e-btn{width:100%;justify-content:center}}
 @media (prefers-reduced-motion:reduce){.e-demo-track i,.e-demo-track b{transition:none}}
 @media (max-width:720px){.e-demo .qz-ans{min-height:48px;padding:var(--e-2) var(--e-4)}}
+
+/* Home: os 12 eixos em lista que abre. */
+.e-guide{padding:var(--e-9) 0}
+.e-guide h2{font-size:var(--t-2)}
+.e-guide .e-lead{font-size:var(--t-base);line-height:1.6}
+.e-guide .e-split-head{margin-bottom:var(--e-6)}
+.e-guide-list{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--e-8);align-items:start;border-top:1px solid var(--tinta)}
+.e-guide-list details{min-width:0;border-bottom:var(--traco)}
+.e-guide-list summary{display:block;padding:var(--e-4) 0;list-style:none;cursor:pointer}
+.e-guide-list summary::-webkit-details-marker{display:none}
+.e-guide-list summary:focus-visible{outline:3px solid var(--carmim);outline-offset:3px}
+.e-guide-top{display:flex;justify-content:space-between;align-items:center;gap:var(--e-4)}
+.e-guide-top h3{font-family:var(--font-display);font-size:var(--t-base);font-weight:600}
+.e-guide-poles{display:grid;grid-template-columns:auto minmax(32px,1fr) auto;align-items:center;gap:var(--e-3);margin-top:var(--e-2);font-size:var(--t-apoio);font-weight:500}
+.e-guide-poles>span{display:flex;align-items:center;gap:var(--e-2)}
+.e-guide-poles>span:first-child .e-guide-ico{color:var(--l)}
+.e-guide-poles>span:last-child .e-guide-ico{color:var(--r)}
+.e-guide-ico{width:20px;height:20px;flex:none}
+.e-guide-poles>i{display:flex;gap:var(--e-1);height:8px}
+.e-guide-poles>i::before,.e-guide-poles>i::after{content:"";flex:1;border-radius:var(--r-p);background:var(--l)}
+.e-guide-poles>i::after{background:var(--r)}
+.e-guide-list details p{max-width:640px;padding:0 0 var(--e-4);font-size:var(--t-base);line-height:1.6;color:var(--texto-suave)}
+@media (max-width:979px){.e-guide-list{grid-template-columns:1fr}}
+@media (max-width:719px){.e-guide{padding:var(--e-8) 0}}
