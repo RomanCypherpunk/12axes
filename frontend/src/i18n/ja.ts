@@ -517,6 +517,12 @@ export const ja: Strings = {
   spectrumTitle: 'あなたの政治スペクトラムを知る',
   spectrumLead:
     '結果では、左派・右派・中道のどこにいるかを視覚的に確認でき、極右、急進左派、第三の立場、リバタリアニズム、アナキズムのように、その軸の外にある急進的・権威主義的・自由至上主義的な形も特定します。',
+  homeArchetypesTitle: (count) => `${count}のアーキタイプ。あなたはどれ？`,
+  homeArchetypesPrev: '前のアーキタイプ',
+  homeArchetypesNext: '次のアーキタイプ',
+  homeArchetypesAll: 'すべてのアーキタイプを見る',
+  faqShowAll: (count) => `${count}件の質問をすべて見る`,
+  faqShowLess: '質問を閉じる',
   faqTitle: 'よくある質問',
   faqLead: '診断の前によく聞かれることをまとめました。',
   navStart: '開始',

@@ -517,6 +517,12 @@ export const it: DeepPartial<Strings> = {
   spectrumTitle: 'Scopri il tuo spettro politico',
   spectrumLead:
     "Il risultato ti aiuta a visualizzare la tua posizione politica tra sinistra, destra e centro, e individua anche forme più radicali, autoritarie o libertarie che escono da quell'asse, come estrema destra, sinistra radicale, terza posizione, libertarismo e anarchismo.",
+  homeArchetypesTitle: (count) => `${count} archetipi. Qual è il tuo?`,
+  homeArchetypesPrev: 'Archetipi precedenti',
+  homeArchetypesNext: 'Archetipi successivi',
+  homeArchetypesAll: 'Vedi tutti gli archetipi',
+  faqShowAll: (count) => `Vedi tutte le ${count} domande`,
+  faqShowLess: 'Vedi meno domande',
   faqTitle: 'Domande frequenti',
   faqLead: 'Tutto ciò che di solito si chiede prima di fare il test.',
   navStart: 'Inizio',

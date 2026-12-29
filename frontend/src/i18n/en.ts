@@ -517,6 +517,12 @@ export const en: Strings = {
   spectrumTitle: 'Discover your political spectrum',
   spectrumLead:
     'The result helps you visualize your political position between left, right, and center, and also identifies more radical, authoritarian, or libertarian forms that fall outside that axis, such as far-right, radical left, third position, libertarianism, and anarchism.',
+  homeArchetypesTitle: (count) => `${count} archetypes. Which one is yours?`,
+  homeArchetypesPrev: 'Previous archetypes',
+  homeArchetypesNext: 'Next archetypes',
+  homeArchetypesAll: 'See all archetypes',
+  faqShowAll: (count) => `See all ${count} questions`,
+  faqShowLess: 'See fewer questions',
   faqTitle: 'Frequently asked questions',
   faqLead: 'Everything people usually ask before taking the test.',
   navStart: 'Start',

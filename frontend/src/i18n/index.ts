@@ -368,6 +368,12 @@ export interface Strings {
   discoveryItems: { icon: string; title: string; text: string }[];
   spectrumTitle: string;
   spectrumLead: string;
+  homeArchetypesTitle: (count: number) => string;
+  homeArchetypesPrev: string;
+  homeArchetypesNext: string;
+  homeArchetypesAll: string;
+  faqShowAll: (count: number) => string;
+  faqShowLess: string;
   faqTitle: string;
   faqLead: string;
   navStart: string;

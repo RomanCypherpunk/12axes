@@ -2433,3 +2433,24 @@ html[data-quiz-theme="dark"] .e-demo{--papel:#121513;--superficie:#1A1E1B;--neut
 }
 @media (max-width:719px){.e-picker-sec{padding:var(--e-8) 0}}
 @media (prefers-reduced-motion:reduce){.e-picker li{transition:none}}
+
+/* home: carrossel dos arquétipos (4 por tela, 2 até 980, 1 no celular) */
+.e-arch-strip>.e-wrap{width:100%;margin:0 auto;box-sizing:border-box}
+.e-arch-strip-head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:var(--e-4);margin-bottom:var(--e-6)}
+.e-arch-strip-head a{font-weight:500;font-size:16px;color:inherit;text-underline-offset:4px}
+.e-arch-carousel{position:relative}
+.e-arch-carousel>ul{--n:4;list-style:none;margin:0;padding:0;display:flex;gap:var(--e-5);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.e-arch-carousel>ul::-webkit-scrollbar{display:none}
+.e-arch-carousel li{flex:0 0 calc((100% - (var(--n) - 1) * var(--e-5)) / var(--n));scroll-snap-align:start;min-width:0}
+.e-arch-carousel li a{display:block;color:inherit;text-decoration:none}
+.e-arch-carousel img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-g)}
+.e-arch-carousel h3{margin:var(--e-4) 0 var(--e-1);font-size:22px;line-height:1.25}
+.e-arch-carousel p{margin:0;font-size:14px;color:var(--texto-suave)}
+.e-arch-arrow{position:absolute;top:35%;z-index:1;width:48px;height:48px;border-radius:999px;display:grid;place-items:center;border:1px solid var(--borda);background:var(--superficie);color:var(--tinta);box-shadow:var(--flutua);cursor:pointer}
+.e-arch-arrow.is-prev{left:calc(-1 * var(--e-5))}
+.e-arch-arrow.is-next{right:calc(-1 * var(--e-5))}
+@media (max-width:979px){.e-arch-carousel>ul{--n:2}.e-arch-arrow.is-prev{left:calc(-1 * var(--e-2))}.e-arch-arrow.is-next{right:calc(-1 * var(--e-2))}}
+@media (max-width:719px){.e-arch-carousel>ul{gap:var(--e-4)}.e-arch-carousel li{flex-basis:80%}.e-arch-carousel h3{font-size:18px}.e-arch-arrow.is-prev{left:calc(-1 * var(--e-2))}.e-arch-arrow.is-next{right:calc(-1 * var(--e-2))}}
+.ed section.e-arch-strip + section.e-faq{padding-top:0}
+.ed .e-faq summary{font-size:18px;padding:var(--e-5) 0}
+.ed .e-faq-more{margin-top:var(--e-6);min-height:48px;padding:var(--e-3) var(--e-6);font-size:16px;white-space:normal}

@@ -506,6 +506,12 @@ export const pt: Strings = {
   spectrumTitle: 'Descubra seu espectro político',
   spectrumLead:
     'O resultado ajuda a visualizar seu posicionamento político entre esquerda, direita e centro, além de identificar formas mais radicais, autoritárias ou libertárias que não cabem nesse eixo, como extrema direita, esquerda radical, terceira posição, libertarianismo e anarquismo.',
+  homeArchetypesTitle: (count) => `${count} arquétipos. Qual deles é o seu?`,
+  homeArchetypesPrev: 'Arquétipos anteriores',
+  homeArchetypesNext: 'Próximos arquétipos',
+  homeArchetypesAll: 'Ver todos os arquétipos',
+  faqShowAll: (count) => `Ver todas as ${count} perguntas`,
+  faqShowLess: 'Ver menos perguntas',
   faqTitle: 'Perguntas frequentes',
   faqLead: 'Tudo o que as pessoas costumam perguntar antes de fazer o teste.',
   navStart: 'Começar',

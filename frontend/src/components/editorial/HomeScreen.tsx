@@ -8,6 +8,8 @@ import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/per
 import { catStyle } from '../../utils/ideologyColors';
 import { assetUrl, retryLocalAsset } from '../../utils/assetUrl';
 import { HomeLastResult } from './HomeLastResult';
+import { ArchetypeStrip } from './ArchetypeStrip';
+import { FaqList } from './FaqList';
 import { HowDemo } from './HowDemo';
 import { SpectrumPicker } from './SpectrumPicker';
 import type { LastResult } from '../../utils/lastResult';
@@ -157,23 +159,15 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
             </div>
           </section>
 
+          <ArchetypeStrip />
+
           <section className="e-sec e-faq" id="faq">
-            <div className="e-wrap" data-reveal>
+            <div className="e-wrap">
               <div>
                 <h2>{t.faqTitle}</h2>
                 <p className="e-lead">{t.faqLead}</p>
               </div>
-              <div className="e-faq-list">
-                {t.faqItems.map((item) => (
-                  <details key={item.question}>
-                    <summary>
-                      {item.question}
-                      <span className="e-plus" aria-hidden="true" />
-                    </summary>
-                    <p>{item.answer}</p>
-                  </details>
-                ))}
-              </div>
+              <FaqList />
             </div>
           </section>
 
