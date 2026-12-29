@@ -10,6 +10,7 @@ import './styles/app.css';
 import './styles/results.css';
 import './styles/editorial.css';
 import './styles/motion.css';
+import './styles/quiz.css';
 
 // Uma tela carregada sob demanda pode não chegar: aba aberta antes de um deploy (o bloco antigo não existe mais) ou CDN e
 // hospedagem do HTML fora de sincronia. A página recarrega uma vez, servindo /assets pelo próprio site se a falha foi na CDN.

@@ -1275,7 +1275,7 @@ function MainApp() {
                 <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
               </div>
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
-                {t.restartQuiz} <ArrowIcon />
+                {t.restartQuiz}
               </button>
             </div>
           )}
@@ -1361,7 +1361,7 @@ function MainApp() {
             </section>
           )}
         >
-        <section className="quiz-layout">
+        <section className="quiz-layout qz-layout">
           <ProgressHeader
             current={counter.current}
             total={counter.total}
@@ -1373,12 +1373,14 @@ function MainApp() {
           {screen === 'quiz' && currentQuestion ? (
             <>
               <div
-                className="question-stage"
+                className="qz-stage"
                 data-direction={navDirection}
                 data-leaving={isAdvancing ? 'true' : undefined}
               >
               <QuestionCard
-                modeToggle
+                quiz
+                onSwap={canSwapQuestions ? swapQuestion : undefined}
+                swapDisabled={swapsLeft === 0 || isAdvancing || isSubmitting}
                 key={currentQuestion.id}
                 question={currentQuestion}
                 axisLabel={quiz.axes.find((axis) => axis.id === currentQuestion.axisId)?.label}
@@ -1392,72 +1394,30 @@ function MainApp() {
               />
               </div>
 
-              <nav className="quiz-actions" aria-label={t.quizNavAria}>
-                <div className="quiz-actions-group">
-                <button
-                  className="secondary-button"
-                  type="button"
-                  onClick={goToPreviousQuestion}
-                  disabled={flowIndex <= 0 || isAdvancing}
-                >
-                  <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true" style={{ transform: 'rotate(180deg)' }}>
-                    <path d="M5 12h14" />
-                    <path d="m13 6 6 6-6 6" />
-                  </svg>
+              <nav className="qz-nav" aria-label={t.quizNavAria}>
+                <button className="qz-back" type="button" onClick={goToPreviousQuestion} disabled={flowIndex <= 0 || isAdvancing}>
+                  <ArrowIcon />
                   {t.back}
                 </button>
-                <AnswerModeToggle />
-                <button
-                  className="auto-advance-toggle"
-                  type="button"
-                  role="switch"
-                  aria-checked={autoAdvance}
-                  onClick={() => setAutoAdvance((value) => !value)}
-                >
-                  <span className="auto-advance-switch" aria-hidden="true" />
-                  {t.autoAdvance}
-                </button>
-                </div>
-                <div className="quiz-actions-group">
-                {canSwapQuestions && (
-                  <button
-                    className="secondary-button swap-button"
-                    type="button"
-                    onClick={swapQuestion}
-                    disabled={swapsLeft === 0 || isAdvancing || isSubmitting}
-                    aria-label={t.swapQuestionAria}
-                    title={t.swapQuestionAria}
-                  >
-                    <svg className="swap-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                      <path
-                        fill="currentColor"
-                        d="M14.293 2.293a1 1 0 0 1 1.414 0l4 4a1 1 0 0 1 0 1.414l-4 4a1 1 0 0 1-1.414-1.414L16.586 8H5a1 1 0 0 1 0-2h11.586l-2.293-2.293a1 1 0 0 1 0-1.414m-4.586 10a1 1 0 0 1 0 1.414L7.414 16H19a1 1 0 1 1 0 2H7.414l2.293 2.293a1 1 0 0 1-1.414 1.414l-4-4a1 1 0 0 1 0-1.414l4-4a1 1 0 0 1 1.414 0"
-                      />
-                    </svg>
-                    {t.swapQuestion}
+                <div className="qz-prefs">
+                  <AnswerModeToggle />
+                  <button className="auto-advance-toggle" type="button" role="switch" aria-checked={autoAdvance} onClick={() => setAutoAdvance((value) => !value)}>
+                    <span className="auto-advance-switch" aria-hidden="true" />
+                    {t.autoAdvance}
                   </button>
-                )}
-              <button
-                  className="primary-button"
-                  type="button"
-                  onClick={goToNextQuestion}
-                  disabled={!answers[currentQuestion.id] || isAdvancing}
-                >
-                  {t.next}
-                  <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m13 6 6 6-6 6" />
-                  </svg>
-                </button>
                 </div>
+                <button className="qz-next" type="button" onClick={goToNextQuestion} disabled={!answers[currentQuestion.id] || isAdvancing}>
+                  {t.next}
+                </button>
               </nav>
             </>
           ) : archetypeSteps[archetypeIndex] ? (
             <>
-              <div className="question-stage" data-direction={navDirection} data-leaving={isAdvancing ? 'true' : undefined}>
+              <div className="qz-stage" data-direction={navDirection} data-leaving={isAdvancing ? 'true' : undefined}>
                 {/* Depois da última escolha o resultado está sendo calculado: troca o cartão
                     congelado por um carregamento explícito. */}
                 {isSubmitting ? <QuizSkeleton message={t.loadingAnalysis} /> : <ArchetypeCard
+                  quiz
                   key={archetypeSteps[archetypeIndex].id}
                   question={archetypeSteps[archetypeIndex]}
                   axes={quiz.axes}
@@ -1468,51 +1428,27 @@ function MainApp() {
                   onSelect={chooseArchetype}
                 />}
               </div>
-              <nav className="quiz-actions" aria-label={t.quizNavAria}>
-                <div className="quiz-actions-group">
-                  <button className="secondary-button" type="button" onClick={goBackFromArchetype} disabled={isAdvancing || isSubmitting}>
-                    <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true" style={{ transform: 'rotate(180deg)' }}>
-                      <path d="M5 12h14" />
-                      <path d="m13 6 6 6-6 6" />
-                    </svg>
-                    {t.back}
-                  </button>
-                  <button
-                    className="auto-advance-toggle"
-                    type="button"
-                    role="switch"
-                    aria-checked={autoAdvance}
-                    onClick={() => setAutoAdvance((value) => !value)}
-                  >
+              <nav className="qz-nav" aria-label={t.quizNavAria}>
+                <button className="qz-back" type="button" onClick={goBackFromArchetype} disabled={isAdvancing || isSubmitting}>
+                  <ArrowIcon />
+                  {t.back}
+                </button>
+                <div className="qz-prefs">
+                  <button className="auto-advance-toggle" type="button" role="switch" aria-checked={autoAdvance} onClick={() => setAutoAdvance((value) => !value)}>
                     <span className="auto-advance-switch" aria-hidden="true" />
                     {t.autoAdvance}
                   </button>
                 </div>
-                <div className="quiz-actions-group">
-                  {/* Só a religião pode ser pulada; nas demais perguntas o botão é o "Avançar" das perguntas comuns. */}
-                  {RELIGION_STEP_IDS.includes(archetypeSteps[archetypeIndex].id) && archetypeChoices[archetypeSteps[archetypeIndex].id] === undefined ? (
-                    <button className="secondary-button archetype-skip" type="button" onClick={skipArchetype} disabled={isAdvancing || isSubmitting}>
-                      {isSubmitting ? t.calculating : t.archetypeSkip}
-                      <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M5 12h14" />
-                        <path d="m13 6 6 6-6 6" />
-                      </svg>
-                    </button>
-                  ) : (
-                    <button
-                      className="primary-button"
-                      type="button"
-                      onClick={goToNextArchetype}
-                      disabled={archetypeChoices[archetypeSteps[archetypeIndex].id] === undefined || isAdvancing || isSubmitting}
-                    >
-                      {isSubmitting ? t.calculating : t.next}
-                      <svg className="btn-arrow" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M5 12h14" />
-                        <path d="m13 6 6 6-6 6" />
-                      </svg>
-                    </button>
-                  )}
-                </div>
+                {/* Só a religião pode ser pulada; nas demais perguntas o botão é o "Avançar" das perguntas comuns. */}
+                {RELIGION_STEP_IDS.includes(archetypeSteps[archetypeIndex].id) && archetypeChoices[archetypeSteps[archetypeIndex].id] === undefined ? (
+                  <button className="qz-next is-skip" type="button" onClick={skipArchetype} disabled={isAdvancing || isSubmitting}>
+                    {isSubmitting ? t.calculating : t.archetypeSkip}
+                  </button>
+                ) : (
+                  <button className="qz-next" type="button" onClick={goToNextArchetype} disabled={archetypeChoices[archetypeSteps[archetypeIndex].id] === undefined || isAdvancing || isSubmitting}>
+                    {isSubmitting ? t.calculating : t.next}
+                  </button>
+                )}
               </nav>
             </>
           ) : null}

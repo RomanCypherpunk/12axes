@@ -36,15 +36,103 @@ interface QuestionCardProps {
   modeToggle?: boolean;
   /** id do título; precisa ser único quando várias perguntas aparecem juntas (edição das respostas). */
   titleId?: string;
+  /** Desenho da tela do quiz (sem cartão). A edição de respostas continua com o cartão. */
+  quiz?: boolean;
+  /** Só no desenho do quiz: troca a pergunta por outra do mesmo eixo. */
+  onSwap?: () => void;
+  swapDisabled?: boolean;
 }
 
-export function QuestionCard({ question, axisLabel, axis, number, options, selected, disabled = false, onSelect, onCommit, keepPreciseAnswers = false, modeToggle = false, titleId = 'question-title' }: QuestionCardProps) {
+export function QuestionCard({ question, axisLabel, axis, number, options, selected, disabled = false, onSelect, onCommit, keepPreciseAnswers = false, modeToggle = false, titleId = 'question-title', quiz = false, onSwap, swapDisabled = false }: QuestionCardProps) {
   const [isAxisInfoOpen, setIsAxisInfoOpen] = useState(false);
   const agreeColor = axis && (question.agreePole === 'LEFT' ? axis.leftColor : axis.rightColor);
   const { mode } = useAnswerMode();
   // O formato escolhido manda; só a edição de respostas mantém na barra o que foi respondido nela.
   const showSlider = mode === 'slider' || (keepPreciseAnswers && preciseValue(selected) !== null);
   const sliderValue = sliderValueOf(selected);
+
+  const sheet = axis && isAxisInfoOpen && (
+    <InfoSheet
+      titleId="quiz-axis-sheet-title"
+      className={question.help ? 'e-question-sheet' : undefined}
+      style={{ '--ac': agreeColor } as CSSProperties}
+      onClose={() => setIsAxisInfoOpen(false)}
+    >
+      {question.help ? (
+        <QuestionHelpContent help={question.help} />
+      ) : (
+        <>
+          <p className="e-axis-sheet-label">{axis.label}</p>
+          <h3 id="quiz-axis-sheet-title">
+            {question.agreePole === 'LEFT' ? (
+              <><span>{axis.leftPole}</span> × {axis.rightPole}</>
+            ) : (
+              <>{axis.leftPole} × <span>{axis.rightPole}</span></>
+            )}
+          </h3>
+          <p className="e-axis-sheet-text">{t.axisExplanations[axis.id]}</p>
+        </>
+      )}
+    </InfoSheet>
+  );
+
+  if (quiz) {
+    return (
+      <article className="qz" aria-labelledby={titleId}>
+        <header>
+          <p className="qz-topic">
+            {axis && <PoleIcon axisId={axis.id} side={question.agreePole === 'LEFT' ? 'left' : 'right'} className="e-ico" />}
+            {axis ? (question.agreePole === 'LEFT' ? axis.leftPole : axis.rightPole) : axisLabel}
+          </p>
+          <h2 id={titleId}><GlossaryText text={question.text} terms={question.terms} /></h2>
+          <div className="qz-tools">
+            {axis && (
+              <button type="button" aria-label={question.help ? t.questionHelpAria : t.axisInfoAria(axis.label)} onClick={() => setIsAxisInfoOpen(true)}>
+                <HelpIcon />
+                {t.questionHelpLabel}
+              </button>
+            )}
+            {onSwap && (
+              <button type="button" aria-label={t.swapQuestionAria} title={t.swapQuestionAria} disabled={swapDisabled} onClick={onSwap}>
+                <SwapIcon />
+                {t.swapQuestion}
+              </button>
+            )}
+          </div>
+        </header>
+        {showSlider ? (
+          <AnswerSlider
+            value={sliderValue}
+            disabled={disabled}
+            onChange={(value) => onSelect(preciseAnswer(value))}
+            onCommit={(value) => (onCommit ?? onSelect)(preciseAnswer(value))}
+          />
+        ) : (
+          <div className={selected ? 'qz-answers has-choice' : 'qz-answers'} role="radiogroup" aria-label={t.answersAria}>
+            {/* Discordo à esquerda e concordo à direita, como na barra. */}
+            {[...options].reverse().map((option) => (
+              <button
+                key={option.id}
+                className="qz-ans"
+                data-answer={option.id}
+                type="button"
+                role="radio"
+                aria-checked={selected === option.id}
+                disabled={disabled}
+                onClick={(event) => {
+                  event.currentTarget.blur();
+                  onSelect(option.id);
+                }}
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
+        )}
+        {sheet}
+      </article>
+    );
+  }
 
   return (
     <article className={modeToggle ? 'question-card has-mode-toggle' : 'question-card'} aria-labelledby={titleId}>
@@ -68,13 +156,7 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
               onClick={() => setIsAxisInfoOpen(true)}
             >
               <i aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path
-                    fill="currentColor"
-                    fillRule="evenodd"
-                    d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m0-2a8 8 0 1 0 0-16a8 8 0 0 0 0 16m-1-4h2v2h-2zm0-1.992s2-.008 2 0C13 13.006 16 12 16 10c0-2.21-1.773-4-3.991-4A4 4 0 0 0 8 10h2c0-1.1.9-2 2-2s2 .9 2 2c0 .9-3 2.367-3 4.008"
-                  />
-                </svg>
+                <HelpIcon />
               </i>
               <span>{t.questionHelpLabel}</span>
             </button>
@@ -126,30 +208,7 @@ export function QuestionCard({ question, axisLabel, axis, number, options, selec
         })}
       </div>
       )}
-      {axis && isAxisInfoOpen && (
-        <InfoSheet
-          titleId="quiz-axis-sheet-title"
-          className={question.help ? 'e-question-sheet' : undefined}
-          style={{ '--ac': agreeColor } as CSSProperties}
-          onClose={() => setIsAxisInfoOpen(false)}
-        >
-          {question.help ? (
-            <QuestionHelpContent help={question.help} />
-          ) : (
-            <>
-              <p className="e-axis-sheet-label">{axis.label}</p>
-              <h3 id="quiz-axis-sheet-title">
-                {question.agreePole === 'LEFT' ? (
-                  <><span>{axis.leftPole}</span> × {axis.rightPole}</>
-                ) : (
-                  <>{axis.leftPole} × <span>{axis.rightPole}</span></>
-                )}
-              </h3>
-              <p className="e-axis-sheet-text">{t.axisExplanations[axis.id]}</p>
-            </>
-          )}
-        </InfoSheet>
-      )}
+      {sheet}
     </article>
   );
 }
@@ -185,6 +244,29 @@ function QuestionHelpContent({ help }: { help: QuestionHelp }) {
         <p className="e-question-note"><strong>{t.questionHelpNote}:</strong> {help.note}</p>
       )}
     </>
+  );
+}
+
+export function HelpIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        fill="currentColor"
+        fillRule="evenodd"
+        d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m0-2a8 8 0 1 0 0-16a8 8 0 0 0 0 16m-1-4h2v2h-2zm0-1.992s2-.008 2 0C13 13.006 16 12 16 10c0-2.21-1.773-4-3.991-4A4 4 0 0 0 8 10h2c0-1.1.9-2 2-2s2 .9 2 2c0 .9-3 2.367-3 4.008"
+      />
+    </svg>
+  );
+}
+
+function SwapIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path
+        fill="currentColor"
+        d="M14.293 2.293a1 1 0 0 1 1.414 0l4 4a1 1 0 0 1 0 1.414l-4 4a1 1 0 0 1-1.414-1.414L16.586 8H5a1 1 0 0 1 0-2h11.586l-2.293-2.293a1 1 0 0 1 0-1.414m-4.586 10a1 1 0 0 1 0 1.414L7.414 16H19a1 1 0 1 1 0 2H7.414l2.293 2.293a1 1 0 0 1-1.414 1.414l-4-4a1 1 0 0 1 0-1.414l4-4a1 1 0 0 1 1.414 0"
+      />
+    </svg>
   );
 }
 

@@ -3,6 +3,7 @@ import { t } from '../i18n';
 import type { ArchetypeQuestion, Axis, QuestionIcon } from '../types/quiz';
 import { PoleIcon } from './AxisIcon';
 import { GlossaryText } from './GlossaryText';
+import { HelpIcon } from './QuestionCard';
 import { InfoSheet } from './results/InfoSheet';
 
 interface ArchetypeCardProps {
@@ -17,6 +18,8 @@ interface ArchetypeCardProps {
   onSelect: (optionId: string) => void;
   /** id do título; precisa ser único quando várias perguntas aparecem juntas (edição das respostas). */
   titleId?: string;
+  /** Desenho da tela do quiz (lista única, sem letras). */
+  quiz?: boolean;
 }
 
 // Selo de cada tema, no mesmo formato do selo de eixo das perguntas comuns:
@@ -75,7 +78,7 @@ function FilledSvg({ icon, className }: { icon: QuestionIcon; className?: string
 }
 
 /** Pergunta de arquétipo do quiz: alternativas com letra (ou ícone), uma escolha. */
-export function ArchetypeCard({ question, axes, index, number, selected, disabled = false, onSelect, titleId = 'archetype-title' }: ArchetypeCardProps) {
+export function ArchetypeCard({ question, axes, index, number, selected, disabled = false, onSelect, titleId = 'archetype-title', quiz = false }: ArchetypeCardProps) {
   const [isHelpOpen, setIsHelpOpen] = useState(false);
   const themeId = question.theme ?? question.id;
   const theme = THEME_ICONS[THEME_ICON_ALIASES[themeId] ?? themeId] ?? THEME_ICONS.sociedade;
@@ -88,6 +91,66 @@ export function ArchetypeCard({ question, axes, index, number, selected, disable
   const pole = THEME_POLE[themeId];
   const poleAxis = pole ? axes?.find((axis) => axis.id === pole.axisId) : undefined;
   const color = poleAxis ? (pole.side === 'left' ? poleAxis.leftColor : poleAxis.rightColor) : THEME_COLOR;
+  const sheet = question.help && isHelpOpen && (
+    <InfoSheet titleId={`${titleId}-help`} style={{ '--ac': color } as CSSProperties} onClose={() => setIsHelpOpen(false)}>
+      <p className="e-axis-sheet-label">{question.label}</p>
+      <h3 id={`${titleId}-help`}>{question.text}</h3>
+      <p className="e-axis-sheet-text">{question.help}</p>
+    </InfoSheet>
+  );
+
+  if (quiz) {
+    return (
+      <article className="qz" aria-labelledby={titleId}>
+        <header>
+          <p className="qz-topic">
+            {poleAxis ? <PoleIcon axisId={poleAxis.id} side={pole.side} className="e-ico" /> : <FilledSvg icon={icon} className="e-ico" />}
+            {question.label}
+          </p>
+          <h2 id={titleId}><GlossaryText text={question.text} terms={question.terms} /></h2>
+          {question.help && (
+            <div className="qz-tools">
+              <button type="button" aria-label={t.axisInfoAria(question.label)} onClick={() => setIsHelpOpen(true)}>
+                <HelpIcon />
+                {t.questionHelpLabel}
+              </button>
+            </div>
+          )}
+        </header>
+        <div className={['qz-opts', question.options.length > 5 && 'is-two', selected && 'has-choice'].filter(Boolean).join(' ')} role="radiogroup" aria-label={question.text}>
+          {question.options.map((option) => (
+            <button
+              key={option.id}
+              className={option.wide ? 'qz-opt is-wide' : 'qz-opt'}
+              type="button"
+              role="radio"
+              aria-checked={selected === option.id}
+              disabled={disabled}
+              onClick={(event) => {
+                event.currentTarget.blur();
+                onSelect(option.id);
+              }}
+            >
+              {option.icon && <FilledSvg icon={option.icon} className="qz-opt-ico" />}
+              <span>
+                {option.text}
+                {option.badge && <em>{option.badge}</em>}
+              </span>
+              {option.flags && (
+                <span className="qz-flags" aria-hidden="true">
+                  {option.flags.map((flag) => (
+                    <img key={flag} src={`/region-flags/${flag}.svg`} alt="" loading="lazy" />
+                  ))}
+                </span>
+              )}
+            </button>
+          ))}
+        </div>
+        {sheet}
+      </article>
+    );
+  }
+
   return (
     <article
       className={question.layout === 'tiles' ? 'question-card archetype-card archetype-card--tiles' : 'question-card archetype-card'}
@@ -164,13 +227,7 @@ export function ArchetypeCard({ question, axes, index, number, selected, disable
           );
         })}
       </div>
-      {question.help && isHelpOpen && (
-        <InfoSheet titleId={`${titleId}-help`} style={{ '--ac': color } as CSSProperties} onClose={() => setIsHelpOpen(false)}>
-          <p className="e-axis-sheet-label">{question.label}</p>
-          <h3 id={`${titleId}-help`}>{question.text}</h3>
-          <p className="e-axis-sheet-text">{question.help}</p>
-        </InfoSheet>
-      )}
+      {sheet}
     </article>
   );
 }
