@@ -92,10 +92,8 @@
 /* Rótulos dos extremos, como na bússola política do resultado */
 .tree-page .tree-compass {
   position: absolute;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--tinta);
   pointer-events: none;
 }
@@ -300,4 +298,12 @@
   .tree-page .tree-search {
     margin-left: auto;
   }
+}
+
+html[data-quiz-theme='dark'] .tree-page .sh {
+  background: #121513;
+  border-bottom-color: #2d332f;
+}
+html[data-quiz-theme='dark'] .tree-page .sh :is(.sh-logo, .sh-menu > summary, .sh-links a) {
+  color: #ece8dc;
 }

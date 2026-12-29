@@ -128,7 +128,7 @@ export const en: Strings = {
     extreme: {
       label: 'Extreme',
       questionCount: '240 questions',
-      description: 'Know the exact synthesis of your thinking with 100% precision.',
+      description: 'More questions, a more precise result.',
       duration: 'About 30 min',
       action: 'Start extreme version'
     }

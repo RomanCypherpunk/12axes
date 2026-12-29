@@ -266,6 +266,7 @@ export function booksIndexPage(L, { locale, site, gaSnippet, escapeHtml, profile
 <html lang="${L.s.htmlLang}">
   ${catalogHead(L, { site, basePath, title, description, ogType: 'website', ogImage: '/logo.png', css: '/books.css', jsonLd: [jsonLd], gaSnippet, escapeHtml })}
   <body>
+<script>try{if(localStorage.getItem('12axes-quiz-theme')==='dark')document.documentElement.setAttribute('data-quiz-theme','dark')}catch(e){}</script>
 <a class="skip" href="#lista">${escapeHtml(t.skip)}</a>
 ${siteHeader({ L, basePath, current: 'books' })}
 
@@ -416,6 +417,26 @@ export const BOOKS_CSS = `${IDEOLOGIES_CSS}
 @media (prefers-reduced-motion:reduce){.e-read-card,.e-read-btn{transition:none}}
 
 .bc[hidden]{display:none}
-.credit{font-size:12.5px;color:var(--suave);margin:8px 0 0}
+.credit{font-size:14px;color:var(--suave);margin:8px 0 0}
+
+/* Padrão novo: sem rótulo espaçado, sem caixa por item, sem vidro; linhas de 1px e modo escuro. */
+.eyebrow,.abar{display:none}
+.e-read-label{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none}
+.e-read-card{background:none;border:0;border-top:1px solid var(--borda);border-radius:0;padding:16px 0;overflow:visible}
+.e-read-card:hover{transform:none;box-shadow:none;border-color:var(--borda)}
+.life{background:none;padding:0;border-radius:0;font-size:14px}
+.cat,.cat-body,.cat ul,.cat li,.e-read-card,.bc,.bc-author{min-width:0}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:979px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:719px){.grid{grid-template-columns:minmax(0,1fr)}}
+.cat-mark{display:none}
+.cat h2{font-size:34px}
+.cat-count{background:none;padding:0;font-size:14px}
+@media (max-width:719px){.cat h2{font-size:22px}}
+.tools{background:var(--papel);backdrop-filter:none}
+.ph{box-shadow:none}
+html[data-quiz-theme="dark"]{--papel:#131514;--sup:#1A1E1B;--borda:#2D332F;--neutro:#232824;--tinta:#ECE8DC;--texto:#ECE8DC;--suave:#A9A79C;--floresta:#7CC4A5;--carmim:#E0626B}
+html[data-quiz-theme="dark"] body{background:var(--papel);color:var(--tinta)}
+html[data-quiz-theme="dark"] .ph::before{color:#102E24}
 `;
 

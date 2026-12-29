@@ -128,7 +128,7 @@ export const ja: Strings = {
     extreme: {
       label: '究極版',
       questionCount: '240問',
-      description: '100%の精度で、あなたの考えの全体像がわかります。',
+      description: '質問が多いほど、結果はより正確になります。',
       duration: '約30分',
       action: '究極版を始める'
     }

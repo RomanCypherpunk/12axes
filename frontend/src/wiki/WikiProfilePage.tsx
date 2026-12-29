@@ -308,7 +308,7 @@ export function WikiProfilePage({ subject, result, axes, religion, text }: WikiP
 
           <SpectraSection vector={axes.map((axis) => vector[axis.id] ?? 50)} religion={null} />
 
-          <IdeologiesSection others={result.matches.slice(0, 3)} />
+          <IdeologiesSection others={result.matches.slice(0, 4)} />
 
           {subject.kind === 'personality' && subject.image && (
             <PersonalityCardSection

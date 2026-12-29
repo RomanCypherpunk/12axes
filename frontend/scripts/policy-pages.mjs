@@ -279,6 +279,7 @@ export function policyPages(L, { site, gaSnippet, escapeHtml }) {
 <html lang="${L.s.htmlLang}">
   ${catalogHead(L, { site, basePath, title, description: page.lead, ogType: 'website', ogImage: '/logo.png', css: '/policy.css', jsonLd: [jsonLd], gaSnippet, escapeHtml })}
   <body>
+<script>try{if(localStorage.getItem('12axes-quiz-theme')==='dark')document.documentElement.setAttribute('data-quiz-theme','dark')}catch(e){}</script>
 <a class="skip" href="#conteudo">${escapeHtml(labels.skip)}</a>
 ${siteHeader({ L, basePath })}
 
@@ -301,6 +302,11 @@ ${siteHeader({ L, basePath })}
 }
 
 export const POLICY_CSS = `${IDEOLOGIES_CSS}
+.eyebrow{text-transform:none;letter-spacing:0;font-size:14px}.eyebrow::before{content:none}
+html[data-quiz-theme="dark"]{--papel:#131514;--sup:#1A1E1B;--borda:#2D332F;--neutro:#232824;--tinta:#ECE8DC;--texto:#ECE8DC;--suave:#A9A79C;--floresta:#7CC4A5;--carmim:#E0626B}
+html[data-quiz-theme="dark"] body{background:var(--papel);color:var(--tinta)}
+html[data-quiz-theme="dark"] .foot{background:#0E100F;color:#ECE8DC}
+html[data-quiz-theme="dark"] .foot :is(p,p a,.logo,.logo b){color:#A9A79C}
 .updated{margin-top:14px;font-size:13px;color:var(--suave)}
 .prose{max-width:760px;padding-bottom:72px}
 .prose section{margin-top:34px}

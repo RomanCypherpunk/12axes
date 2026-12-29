@@ -127,7 +127,7 @@ export const hi: Strings = {
     extreme: {
       label: 'एक्सट्रीम',
       questionCount: '240 सवाल',
-      description: '100% सटीकता के साथ अपनी सोच का पूरा निचोड़ जानें।',
+      description: 'ज़्यादा सवाल, ज़्यादा सटीक नतीजा।',
       duration: 'लगभग 30 मिनट',
       action: 'एक्सट्रीम संस्करण शुरू करें'
     }

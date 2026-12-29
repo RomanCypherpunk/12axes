@@ -128,7 +128,7 @@ export const it: DeepPartial<Strings> = {
     extreme: {
       label: 'Estrema',
       questionCount: '240 domande',
-      description: 'Conosci la sintesi esatta del tuo pensiero con una precisione del 100%.',
+      description: 'Più domande, un risultato più preciso.',
       duration: 'Circa 30 min',
       action: 'Avvia la versione estrema'
     }

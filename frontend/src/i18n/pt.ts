@@ -128,7 +128,7 @@ export const pt: Strings = {
     extreme: {
       label: 'Extrema',
       questionCount: '240 perguntas',
-      description: 'Saiba exatamente a síntese do seu pensamento com 100% de precisão.',
+      description: 'Mais perguntas, resultado mais preciso.',
       duration: 'Aprox. 30 min',
       action: 'Começar versão extrema'
     }
@@ -961,7 +961,7 @@ export const pt: Strings = {
   portraitAlt: (name) => `Retrato de ${name}`,
   portraitUnavailableAria: (name) => `Retrato indisponível de ${name}`,
   compatibilityAria: (pct) => `Compatibilidade: ${pct} por cento`,
-  matchWord: 'match',
+  matchWord: 'compatível',
   compatibilityLevels: {
     veryHigh: 'Compatibilidade muito alta',
     high: 'Compatibilidade alta',

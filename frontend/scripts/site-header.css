@@ -1,7 +1,7 @@
 /* Cabeçalho único do site: mesma aparência da home (.e-nav) nas páginas do catálogo e na teia.
    Usado por scripts/site-header.mjs (HTML gerado) e por src/tree/TreePage.tsx. Valores fixos de
    propósito: cada página gerada tem o seu próprio conjunto de variáveis de cor. */
-.sh{position:sticky;top:0;z-index:20;background:rgba(244,241,232,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #E2DDCF;font-family:"Poppins",ui-sans-serif,system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.sh{position:sticky;top:0;z-index:20;background:#F4F1E8;border-bottom:1px solid #E2DDCF;font-family:"Poppins",ui-sans-serif,system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
 .sh *{box-sizing:border-box}
 .sh .sh-wrap{max-width:1360px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .sh .sh-logo{display:inline-flex;align-items:baseline;gap:.16em;text-decoration:none;font-size:26px;line-height:1;color:#101010;flex:none}
@@ -99,7 +99,7 @@ html[data-quiz-theme="dark"] .sh .sh-menu-list>a[aria-current]{background:#252B2
 .sh .sh-search-results[hidden]{display:none}
 .sh .sh-search-results a{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;padding:9px 12px;border-radius:10px;color:#101010;text-decoration:none}
 .sh .sh-search-results li:hover>a,.sh .sh-search-results li.is-active>a{background:#F1EDE3}
-.sh .sh-search-kind{flex:none;min-width:84px;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6F736E}
+.sh .sh-search-kind{flex:none;min-width:84px;font-size:14px;font-weight:600;color:#6F736E}
 .sh .sh-search-kind-i{color:#880912}.sh .sh-search-kind-p{color:#102E24}.sh .sh-search-kind-c{color:#1F5C8A}.sh .sh-search-kind-t{color:#7A5A12}
 .sh .sh-search-name{font-size:14.5px;font-weight:600}
 .sh .sh-search-sub{font-size:12.5px;color:#6F736E}
@@ -122,3 +122,8 @@ html[data-quiz-theme="dark"] .sh .sh-search-kind,html[data-quiz-theme="dark"] .s
   .sh .sh-menu>summary svg{width:26px;height:26px}
   .sh .sh-menu[open]>summary{justify-content:center;margin-right:0;border-radius:10px}
 }
+
+html[data-quiz-theme="dark"] .sh .sh-menu[open]>summary{color:#ECE8DC;background:transparent}
+html[data-quiz-theme="dark"] .sh{background:#131514;border-bottom-color:#2D332F} /* design: mesmas cores do modo escuro já usadas neste arquivo */
+html[data-quiz-theme="dark"] .sh :is(.sh-logo,.sh-logo b,.sh-links>a,.sh-links>a[aria-current],.sh-lang>summary,.sh-theme,.sh-btn-ghost){color:#ECE8DC}
+html[data-quiz-theme="dark"] .sh .sh-btn-ghost{border-color:#3A403B} /* design: mesmas cores do modo escuro já usadas neste arquivo */

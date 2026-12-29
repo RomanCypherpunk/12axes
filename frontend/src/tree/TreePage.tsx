@@ -321,7 +321,8 @@ interface View {
 }
 
 const MAX_ZOOM_FACTOR = 16;
-const PAPER = '244,241,232';
+const isDark = () => document.documentElement.getAttribute('data-quiz-theme') === 'dark';
+const paper = () => (isDark() ? '19,21,20' : '244,241,232');
 const INK = '16,16,16';
 const IMAGE_ZOOM = 2.4;
 
@@ -692,12 +693,10 @@ function TreeView({
       const cy = wy * k + ty;
       if (cx + rr < 0 || cx - rr > w || cy + rr < 0 || cy - rr > h) continue;
       const breath = animateRef.current ? 1 + 0.025 * Math.sin(t / 3200 + cr * 0.1 + ca * 0.07) : 1;
-      const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, rr * breath);
-      const bg = ideologyColorByKey(key).bg;
-      grad.addColorStop(0, `${bg}cc`);
-      grad.addColorStop(1, `${bg}00`);
-      ctx.fillStyle = grad;
-      ctx.fillRect(cx - rr * breath, cy - rr * breath, rr * 2 * breath, rr * 2 * breath);
+      ctx.fillStyle = `${ideologyColorByKey(key).bg}${isDark() ? '14' : '55'}`;
+      ctx.beginPath();
+      ctx.arc(cx, cy, rr * breath * 0.6, 0, Math.PI * 2);
+      ctx.fill();
     }
 
     // Ligações, com um brilho lento que passa por elas
@@ -785,7 +784,7 @@ function TreeView({
         ctx.beginPath();
         ctx.arc(px[i], py[i], r, 0, Math.PI * 2);
         ctx.closePath();
-        ctx.fillStyle = `rgb(${PAPER})`;
+        ctx.fillStyle = `rgb(${paper()})`;
         ctx.fill();
         ctx.clip();
         const side = Math.min(img.naturalWidth, img.naturalHeight);
@@ -825,12 +824,12 @@ function TreeView({
       for (const c of categoryCenters) {
         const cx = c.x * k + tx;
         const cy = c.y * k + ty;
-        const label = s.regions[c.key].toUpperCase();
+        const label = s.regions[c.key];
         ctx.globalAlpha = catAlpha * 0.95;
         ctx.lineWidth = 5;
-        ctx.strokeStyle = `rgba(${PAPER},0.9)`;
+        ctx.strokeStyle = `rgba(${paper()},0.9)`;
         ctx.strokeText(label, cx, cy);
-        ctx.fillStyle = ideologyColorByKey(c.key).base;
+        ctx.fillStyle = isDark() ? ideologyColorByKey(c.key).bg : ideologyColorByKey(c.key).base;
         ctx.fillText(label, cx, cy);
       }
       ctx.globalAlpha = 1;
@@ -860,9 +859,9 @@ function TreeView({
       const dim = focus >= 0 && !focusSet.has(i);
       ctx.globalAlpha = dim ? 0.3 : 1;
       ctx.lineWidth = 3.5;
-      ctx.strokeStyle = `rgba(${PAPER},0.92)`;
+      ctx.strokeStyle = `rgba(${paper()},0.92)`;
       ctx.strokeText(text, lx, py[i]);
-      ctx.fillStyle = i === sel || i === hover ? '#101010' : '#2c2b27';
+      ctx.fillStyle = isDark() ? '#ECE8DC' : i === sel || i === hover ? '#101010' : '#2c2b27';
       ctx.fillText(text, lx, py[i]);
     }
     ctx.globalAlpha = 1;

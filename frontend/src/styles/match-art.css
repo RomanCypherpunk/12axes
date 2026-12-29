@@ -13,7 +13,7 @@
    celular), percentual, rótulo, nome, papel e o "saber mais". */
 .e-art-card{background:var(--arch)}
 .e-art-card .e-art-match{margin:0;color:var(--cat-pastel,var(--cat-bg))}
-.e-art-kicker{margin:8px 0 6px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--cat-pastel,var(--cat-bg))}
+.e-art-kicker{margin:8px 0 6px;font-size:14px;font-weight:600;color:var(--cat-pastel,var(--cat-bg))}
 .e-art-card .e-arch-body h3{margin:0}
 .e-art-role{margin:6px 0 16px;font-size:14px;line-height:1.35;color:rgba(255,255,255,.82)}
 @media screen{
@@ -36,8 +36,8 @@
   .e-art-card .e-art-match strong{font-size:34px}
   .e-art-card .e-art-kicker{margin:6px 0 4px;font-size:10px;letter-spacing:.12em}
   .e-art-card .e-arch-body h3{font-size:20px}
-  .e-art-card .e-art-role{margin:4px 0 10px;font-size:12px}
-  .e-art-card .e-arch-toggle{margin:0;padding-bottom:28px;font-size:12px}
+  .e-art-card .e-art-role{margin:4px 0 10px;font-size:14px}
+  .e-art-card .e-arch-toggle{margin:0;padding-bottom:28px;font-size:14px}
   .e-art-card .e-arch-more{grid-column:1/-1;padding:14px 18px 18px}
 }
 /* Também próximos: foto quadrada no canto e, ao lado, porcentagem, categoria e nome. */
@@ -50,7 +50,7 @@
   /* A foto tem a altura inteira do cartão. */
   .e-panel .e-art-wrap~.e-dims .e-dim-row>.e-avatar{top:0;height:100%}
   .e-panel .e-art-wrap~.e-dims .e-dim-row>.e-pctc{font-size:19px}
-  .e-panel .e-art-wrap~.e-dims .e-dim-row strong{font-size:12.5px;line-height:1.25;margin-top:0}
+  .e-panel .e-art-wrap~.e-dims .e-dim-row strong{font-size:14px;line-height:1.25;margin-top:0}
   .e-panel .e-art-wrap~.e-dims .e-dim{font-size:9.5px;letter-spacing:.04em;overflow-wrap:anywhere}
 }
 /* Celular: foto e cartão cerca de 30% menores, com o texto mais justo para caber. */
@@ -58,5 +58,7 @@
   .e-panel .e-art-wrap~.e-dims .e-dim-row{--foto:74px;gap:1px;padding-top:4px;padding-bottom:4px;border-radius:16px}
   .e-panel .e-art-wrap~.e-dims .e-dim-row>.e-pctc{font-size:18px}
   .e-panel .e-art-wrap~.e-dims .e-dim{font-size:9px;line-height:1.3}
-  .e-panel .e-art-wrap~.e-dims .e-dim-row strong{font-size:12.5px;line-height:1.25;margin-top:0}
+  .e-panel .e-art-wrap~.e-dims .e-dim-row strong{font-size:14px;line-height:1.25;margin-top:0}
 }
+
+@media (max-width:719px){.e-art-kicker{font-size:14px;letter-spacing:0}}
