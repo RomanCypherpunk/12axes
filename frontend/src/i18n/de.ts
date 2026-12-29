@@ -525,8 +525,8 @@ export const de: DeepPartial<Strings> = {
   variantTitlePre: 'Willst du Tempo oder ',
   variantTitleEm: 'Genauigkeit?',
   backToStart: 'Zurück zum Start',
-  depthLabel: 'Tiefe',
-  depthAria: (level) => `Tiefe ${level} von 3`,
+  depthLabel: 'Präzision',
+  depthAria: (level) => `Präzision ${level} von 3`,
   recommended: 'Empfohlen',
   formatNotes: ['Alle Versionen nutzen dieselben 12 Achsen', 'Anonym, ohne Anmeldung', 'Sofort-Ergebnis'],
   variantLead:

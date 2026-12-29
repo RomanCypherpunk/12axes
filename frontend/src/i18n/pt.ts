@@ -514,8 +514,8 @@ export const pt: Strings = {
   variantTitlePre: 'Você quer velocidade ou ',
   variantTitleEm: 'precisão?',
   backToStart: 'Voltar ao início',
-  depthLabel: 'Profundidade',
-  depthAria: (level) => `Profundidade ${level} de 3`,
+  depthLabel: 'Precisão',
+  depthAria: (level) => `Precisão ${level} de 3`,
   recommended: 'Recomendada',
   formatNotes: ['Todas as versões usam os mesmos 12 eixos', 'Anônimo, sem cadastro', 'Resultado imediato'],
   variantLead:

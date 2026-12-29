@@ -525,8 +525,8 @@ export const en: Strings = {
   variantTitlePre: 'Do you want speed or ',
   variantTitleEm: 'precision?',
   backToStart: 'Back to start',
-  depthLabel: 'Depth',
-  depthAria: (level) => `Depth ${level} of 3`,
+  depthLabel: 'Precision',
+  depthAria: (level) => `Precision ${level} of 3`,
   recommended: 'Recommended',
   formatNotes: ['All versions use the same 12 axes', 'Anonymous, no sign-up', 'Instant result'],
   variantLead:

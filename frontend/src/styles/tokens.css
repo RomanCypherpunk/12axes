@@ -358,3 +358,64 @@ html[data-quiz-theme="dark"] {
   --quiz-green-50: #16241E;
   --qp-chumbo: #B5B3A8;
 }
+
+/* Padrão de design, seção 17 (docs/design). CSS novo usa só estes valores. */
+:root {
+  --floresta-ativa: #1B4234;
+  --floresta-clara: #DDE7E1;
+  --sobre-escuro: #BFD1C6;
+  --rosa-sobre-escuro: #E7A9A4;
+
+  --t-destaque: 4rem;
+  --t-1: 3rem;
+  --t-2: 2.125rem;
+  --t-3: 1.375rem;
+  --t-grande: 1.125rem;
+  --t-base: 1rem;
+  --t-apoio: 0.875rem;
+  --t-grafico: 0.75rem;
+
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 24px;
+  --e-6: 32px;
+  --e-7: 48px;
+  --e-8: 64px;
+  --e-9: 96px;
+
+  --r-p: 8px;
+  --r-m: 14px;
+  --r-g: 24px;
+  --r-pilula: 999px;
+
+  --traco: 1px solid var(--borda);
+  --flutua: 0 16px 40px -16px rgb(16 16 16 / 0.28);
+  --objeto: 0 24px 56px -20px rgb(16 16 16 / 0.45);
+
+  --b-g: 56px;
+  --b-m: 48px;
+  --b-p: 40px;
+
+  --rapido: 120ms;
+  --normal: 220ms;
+  --medida: 900ms;
+  --sai: cubic-bezier(0.22, 1, 0.36, 1);
+  --assenta: cubic-bezier(0.16, 0.84, 0.28, 1);
+}
+
+@media (max-width: 719px) {
+  :root {
+    --t-destaque: 2.75rem;
+    --t-1: 2.125rem;
+    --t-2: 1.75rem;
+    --t-3: 1.25rem;
+    --t-grande: 1rem;
+  }
+}
+
+html[data-quiz-theme="dark"] {
+  --floresta-ativa: #348264;
+  --floresta-clara: #1E3329;
+}

@@ -73,8 +73,8 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
   const style = (example ? catStyle(example.ideology.category) : undefined) as CSSProperties | undefined;
   const exampleCard = example && (
     <>
-      <p className="e-hero-example-label">{t.heroTeaserTag}</p>
       {examples.length > 1 ? <HeroDeck examples={examples} /> : <HeroExample example={example} />}
+      <p className="e-hero-caption">{t.heroTeaserTag}</p>
     </>
   );
 
@@ -95,40 +95,25 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
             <ul className="e-hero-fmts" aria-label={t.variantTitlePre + t.variantTitleEm}>
               {QUIZ_FORMATS.map((format) => (
                 <li key={format.variant}>
-                  <button className="e-hero-fmt" type="button" onClick={() => onStart(format.variant)} aria-label={format.action}>
-                    <span className="e-hero-fmt-main">
-                      <span className="e-hero-fmt-top">
-                        <span className="e-fmt-tag">{format.label}</span>
-                        {format.featured && <span className="e-hero-fmt-rec">{t.recommended}</span>}
-                      </span>
-                      <span className="e-hero-fmt-num">
-                        <strong>{format.count}</strong> {format.countWord}
-                      </span>
+                  <button className={format.featured ? 'e-hero-fmt is-rec' : 'e-hero-fmt'} type="button" onClick={() => onStart(format.variant)} aria-label={format.action}>
+                    <span className="e-hero-fmt-box">
+                      {format.featured && <em>{t.recommended}</em>}
+                      <strong>{format.count}</strong>
+                      <span>{format.countWord}</span>
                     </span>
                     <span className="e-hero-fmt-meta">
-                      <span>
-                        <ClockIcon />
-                        {format.duration}
-                      </span>
+                      <span>{format.duration}</span>
                       <span className="e-hero-fmt-depth" role="img" aria-label={t.depthAria(format.depth)}>
                         {t.depthLabel}
-                        <span className="e-depth" aria-hidden="true">
+                        <span className="e-hero-fmt-bars" aria-hidden="true">
                           {[1, 2, 3].map((level) => (
-                            <i key={level} className={level <= format.depth ? 'e-on' : undefined} />
+                            <i key={level} className={level <= format.depth ? 'is-on' : undefined} />
                           ))}
                         </span>
                       </span>
                     </span>
-                    <span className="e-hero-fmt-go" aria-hidden="true">
-                      <ArrowIcon />
-                    </span>
                   </button>
                 </li>
-              ))}
-            </ul>
-            <ul className="e-hero-labels">
-              {t.heroLabels.map((label) => (
-                <li key={label}>{label}</li>
               ))}
             </ul>
           </div>

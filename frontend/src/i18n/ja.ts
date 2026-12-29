@@ -525,8 +525,8 @@ export const ja: Strings = {
   variantTitlePre: '速さと',
   variantTitleEm: '精度、どちらを選びますか？',
   backToStart: '最初に戻る',
-  depthLabel: '深さ',
-  depthAria: (level) => `深さ${level}（全3段階）`,
+  depthLabel: '精度',
+  depthAria: (level) => `精度${level}（全3段階）`,
   recommended: 'おすすめ',
   formatNotes: ['どの版も同じ12軸', '匿名・登録不要', 'すぐに結果'],
   variantLead:

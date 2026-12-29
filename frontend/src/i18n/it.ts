@@ -525,8 +525,8 @@ export const it: DeepPartial<Strings> = {
   variantTitlePre: 'Vuoi velocità o ',
   variantTitleEm: 'precisione?',
   backToStart: "Torna all'inizio",
-  depthLabel: 'Profondità',
-  depthAria: (level) => `Profondità ${level} di 3`,
+  depthLabel: 'Precisione',
+  depthAria: (level) => `Precisione ${level} di 3`,
   recommended: 'Consigliata',
   formatNotes: ['Tutte le versioni usano gli stessi 12 assi', 'Anonimo, senza registrazione', 'Risultato immediato'],
   variantLead:

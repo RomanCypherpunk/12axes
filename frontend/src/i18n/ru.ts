@@ -536,8 +536,8 @@ export const ru: Strings = {
   variantTitlePre: 'Вам нужна скорость или ',
   variantTitleEm: 'точность?',
   backToStart: 'Назад в начало',
-  depthLabel: 'Глубина',
-  depthAria: (level) => `Глубина ${level} из 3`,
+  depthLabel: 'Точность',
+  depthAria: (level) => `Точность ${level} из 3`,
   recommended: 'Рекомендуется',
   formatNotes: ['Все версии используют одни и те же 12 осей', 'Анонимно, без регистрации', 'Мгновенный результат'],
   variantLead:

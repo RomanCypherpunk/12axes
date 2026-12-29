@@ -513,8 +513,8 @@ export const es: DeepPartial<Strings> = {
   variantTitlePre: '¿Quieres rapidez o ',
   variantTitleEm: 'precisión?',
   backToStart: 'Volver al inicio',
-  depthLabel: 'Profundidad',
-  depthAria: (level) => `Profundidad ${level} de 3`,
+  depthLabel: 'Precisión',
+  depthAria: (level) => `Precisión ${level} de 3`,
   recommended: 'Recomendado',
   formatNotes: ['Todas las versiones usan los mismos 12 ejes', 'Anónimo, sin registro', 'Resultado al instante'],
   variantLead:
