@@ -2705,3 +2705,33 @@ html[data-quiz-theme="dark"] .ed #ideologias .e-distant .e-tag{color:var(--c)!im
 .ed [id^="premium-"] .e-axis-drawer summary::after{content:none}
 .ed [id^="premium-"] .e-axis-drawer summary::before{content:'+';flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:color-mix(in srgb,var(--tinta) 10%,transparent);font-size:16px;line-height:1}
 .ed [id^="premium-"] .e-axis-drawer[open] summary::before{content:'–'}
+
+/* escuro: botões de trocar do governo ideal legíveis, e só o primeiro livro com o botão cheio. */
+html[data-quiz-theme="dark"] .ed #premium-governo :is(.e-gov-swap,.e-gov-mswap,.e-gov-gswap):not(.is-swapped){background:var(--cat-base,var(--cat));color:#F4F1E8}
+html[data-quiz-theme="dark"] .ed #livros .e-read-card:not(.e-read-top) .e-read-btn{background:transparent;border-color:#F4F1E8;color:#F4F1E8}
+
+/* fichas de perfil (pop-up de "Saber mais") no padrão novo: sem rótulo em caixa-alta, texto à esquerda e imagem sem anel. */
+.e-axis-sheet .e-value-sheet{align-items:flex-start;text-align:left;gap:var(--e-1);padding:0}
+.e-axis-sheet .e-value-sheet .e-dim{margin-top:var(--e-3);font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
+.e-axis-sheet .e-value-sheet h3{margin:0 48px 0 0;font-size:22px;line-height:1.2}
+.e-axis-sheet .e-value-sheet p{margin:var(--e-1) 0 0;font-size:16px;line-height:1.6}
+.e-axis-sheet .e-value-sheet .e-axis-sheet-label{margin:0;font-size:14px}
+.e-axis-sheet .e-sheet-face{width:96px;height:96px;border:0;box-shadow:none}
+.e-axis-sheet .e-sheet-flag{width:168px;height:112px;border-radius:var(--r-p);box-shadow:none}
+.e-axis-sheet .e-sheet-logo{width:96px;height:96px;border-radius:var(--r-m);box-shadow:none}
+.e-axis-sheet .e-insight{gap:0;padding-block:0}
+.e-axis-sheet .e-insight section+section{margin-top:var(--e-4);padding-top:var(--e-4);border-top:1px solid var(--borda)}
+.e-axis-sheet .e-insight h4{margin:0 48px var(--e-2) 0;font-size:16px}
+.e-axis-sheet .e-insight p{font-size:14px;line-height:1.6}
+@media (max-width:719px){.ed #premium-governo .e-gov-gcell small{font-size:12px;font-weight:600;letter-spacing:0;text-transform:none}}
+
+/* pop-up de trocar: lista com linhas, sem caixa-alta, e percentual legível no escuro. */
+.e-gov-swap-body .e-gov-swap-current{border-radius:var(--r-m)}
+.e-gov-swap-body .e-gov-swap-current small{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none}
+.e-gov-swap-body .e-gov-swap-list{gap:0}
+.e-gov-swap-body .e-gov-swap-list button{padding:var(--e-3) 0;border:0;border-top:1px solid var(--borda);border-radius:0;background:transparent}
+.e-gov-swap-body .e-gov-swap-list li:first-child button{border-top:0}
+.e-gov-swap-body .e-gov-swap-list em{color:var(--tinta);font-size:16px;font-weight:700}
+.e-gov-swap-body .e-gov-swap-list button:hover b{text-decoration:underline}
+.e-gov-swap-body img.e-gov-swap-face[src*="flags"]{width:48px;height:32px;border:0;border-radius:var(--r-p);box-shadow:none}
+@media (max-width:719px){.e-axis-sheet .e-insight{padding-top:var(--e-4);margin-top:var(--e-2)}}

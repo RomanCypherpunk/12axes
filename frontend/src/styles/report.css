@@ -488,3 +488,71 @@
 .rp .bk .bk-n{color:var(--suave)}.rp .bk.top .bk-n{color:var(--cat)}
 /* o reset de margens acima tirava o centro do gráfico de espectros do lugar */
 .rp .e-spectra-center{margin:auto}
+
+/* ---- Padrão novo (o mesmo da página de resultados): sem maiúsculas espaçadas, número decorativo, faixa na borda,
+   barrinha ou caixa dentro de caixa. Listas com linhas de 1px. ---- */
+.rp :is(.eb,.cv-lab,.cont,.lab,.dim,.sub-h span,.kpis small,.cmp-lbl,.bk-a small,.rx-rank,.rx-lab b,.rx-gov-list small,.rx-best-t small,.arch .lab,.vals .dim,.ring small){text-transform:none;letter-spacing:0}
+.rp .eb::before{content:none}
+.rp .eb{color:var(--suave)}
+
+/* capa e sumário */
+.rp .cv-top::after,.rp .cv-line{display:none}
+.rp .cv-bar{justify-content:space-between}
+.rp .quote{display:block;background:none;border-radius:0;padding:0}
+.rp .quote .q{display:none}
+.rp .kpis{border:0;border-block:1px solid var(--borda);border-radius:0;background:none}
+.rp .kpis div{padding-inline:0 4mm}
+.rp .kpis div+div{border-left:0}
+.rp .toc ol{border-top-color:var(--borda)}
+.rp .toc li .tn{display:none}
+
+/* seções: sem caixa */
+.rp :is(.mc,.arch,.rx-hero){border-top:0}
+.rp .mc{background:none;border-radius:0;padding:0}
+.rp .arch{background:none;border-radius:0;padding:0}
+.rp .dims{gap:0 6mm}
+.rp .dc{border:0;border-top:1px solid var(--borda);border-radius:0;background:none;padding:3mm 0}
+.rp .fr,.rp .chips li{background:none;border:0;padding:0;margin-right:2mm}
+.rp .dcard,.rp .dcard.s{border:0;border-top:1px solid var(--borda);border-radius:0;background:none;padding:3.5mm 0 0}
+.rp .dist{gap:3.5mm 9mm}
+.rp .tension{background:none;border-top:1px solid var(--borda);border-radius:0;padding:4mm 0 0}
+.rp .cmp-tiles{gap:0}
+.rp .cmp-tiles li{background:none;border-radius:0;padding:3mm 0;border-top:1px solid var(--borda)}
+.rp .cmp-tiles li:first-child{border-top:0}
+.rp .vals{gap:0 6mm}
+.rp .vals li{flex-direction:row;text-align:left;gap:3mm;padding:2.6mm 0;border:0;border-top:1px solid var(--borda);border-radius:0;background:none}
+.rp .vals .dim{display:block}
+.rp .confl{gap:0}
+.rp .confl li{border:0;border-top:1px solid var(--borda);border-radius:0;background:none;padding:3mm 0}
+.rp .ideal{border:0;border-radius:0;background:none;padding:0}
+.rp .bk,.rp .bk.top{border:0;border-top:1px solid var(--borda);border-radius:0;background:none;padding:4mm 0 0}
+.rp .bk-top{display:none}
+.rp .bk-a{border-bottom:0;padding-bottom:0}
+.rp .pl.win{background:none;border-color:transparent}
+.rp .rm{background:none;border:0;border-top:1px solid var(--borda);border-radius:0;padding:4mm 0 0}
+
+/* rankings: sem número e sem barrinha */
+.rp .rk-n,.rp .rm-rank .rm-n,.rp .bar,.rp .rm-rank .bar{display:none}
+.rp .rk,.rp .rx-rank .rk{grid-template-columns:14mm 1fr auto}
+.rp .rm-rank li{grid-template-columns:24px minmax(0,1fr) auto;border-radius:0;border-top:1px solid var(--borda);padding-inline:0}
+.rp .rm-rank li:first-child{border-top:0}
+.rp .rm-rank li.is-best{background:none}
+
+/* outras ideologias: grade 2x2, como na página */
+.rp .others{grid-template-columns:1fr 1fr;gap:4mm 9mm}
+.rp .oc,.rp .osol{background:none;color:var(--tinta);border-top:1px solid var(--borda);border-radius:0;padding:4mm 0 0}
+.rp .oc h3{color:var(--tinta)}
+
+/* relatório completo */
+.rp .rx-dis{gap:5mm}
+.rp .rx-dis-card{background:none;border-radius:0;border-top:1px solid var(--borda);padding:4mm 0 0;color:var(--tinta)}
+.rp .rx-dis-card :is(.rx-poles){color:var(--suave);opacity:1}
+.rp .rx-mbar{background:var(--borda)}
+.rp .rx-gov-list{gap:0 6mm}
+.rp .rx-gov-list li{border:0;border-top:1px solid var(--borda);border-radius:0;background:none;padding:3mm 0}
+.rp .rx-era-card{border:0;background:none;padding-inline:0}
+.rp .rx-best,.rp .rx-hero{border-top:0}
+.rp .vals{grid-template-columns:1fr 1fr;gap:0 9mm}
+.rp .rm:first-of-type{border-top:0;padding-top:0}
+.rp .vals li{display:grid;grid-template-columns:auto 1fr;column-gap:3mm;row-gap:0;align-content:center;align-items:center}
+.rp .vals li>:first-child{grid-row:span 2}

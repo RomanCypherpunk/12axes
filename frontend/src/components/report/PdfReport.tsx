@@ -72,7 +72,7 @@ interface PdfReportProps {
 export function PdfReport({ result, axes, axisResults, answeredCount, religion, values = [], idealCountry = null, premium = null, mapRegions = null, spectra = null }: PdfReportProps) {
   const top = result.topMatch;
   const books = result.bookRecommendations ?? [];
-  const others = result.matches.slice(1, 4);
+  const others = result.matches.slice(1, 5);
   const compass = computeCompass(axisResults);
   const partyTop = result.topPartyMatches ?? [];
   const showParties = PARTIES_ENABLED && partyTop.length > 0;
