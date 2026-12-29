@@ -353,6 +353,7 @@ export interface Strings {
   peoplePageLoadError: string;
   peoplePageLoading: string;
   homeAxes: Record<string, { label: string; leftPole: string; rightPole: string }>;
+  spectrumCatalog: (count: number, names: string) => string;
   spectrumItems: { id: string; label: string; tone: string; description: string }[];
   faqItems: { question: string; answer: string }[];
   howDemo: { statements: string[]; hint: string; next: string; start: string };

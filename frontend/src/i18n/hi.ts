@@ -343,6 +343,7 @@ export const hi: Strings = {
     moral: { label: 'नैतिकता', leftPole: 'प्रगतिवाद', rightPole: 'परंपरावाद' },
     tecnologia: { label: 'प्रौद्योगिकी', leftPole: 'तकनीक', rightPole: 'प्रकृति' }
   },
+  spectrumCatalog: (count, names) => `सूची में ${count} विचारधाराएँ हैं, जैसे ${names}।`,
   spectrumItems: [
     {
       id: 'left-radical',

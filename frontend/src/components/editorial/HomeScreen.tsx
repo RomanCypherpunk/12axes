@@ -5,10 +5,11 @@ import type { Axis, AxisResult, QuizVariant } from '../../types/quiz';
 import { PoleIcon } from '../AxisIcon';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/personalityImage';
-import { catStyle, localCatStyle, SPECTRUM_ORDER } from '../../utils/ideologyColors';
+import { catStyle } from '../../utils/ideologyColors';
 import { assetUrl, retryLocalAsset } from '../../utils/assetUrl';
 import { HomeLastResult } from './HomeLastResult';
 import { HowDemo } from './HowDemo';
+import { SpectrumPicker } from './SpectrumPicker';
 import type { LastResult } from '../../utils/lastResult';
 import { QUIZ_FORMATS } from './formats';
 import { ArrowIcon, ClockIcon, pct, Ring, SafeImg } from './primitives';
@@ -144,26 +145,15 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
             </div>
           </section>
 
-          <section className="e-sec e-spectrum" id="espectro-politico">
-            <div className="e-wrap" data-reveal>
-              <div className="e-sec-head">
-                <h2>{t.spectrumTitle}</h2>
+          <section className="e-sec e-picker-sec" id="espectro-politico">
+            <div className="e-wrap">
+              <div className="e-split-head">
+                <div>
+                  <h2>{t.spectrumTitle}</h2>
+                </div>
                 <p className="e-lead">{t.spectrumLead}</p>
               </div>
-              <div className="e-spec-bar" role="img" aria-label={t.spectrumBarAria}>
-                {SPECTRUM_ORDER.map((color) => (
-                  <span key={color.key} style={{ background: color.base }} />
-                ))}
-              </div>
-              <ul className="e-spec-grid">
-                {t.spectrumItems.map((item) => (
-                  <li className="e-spec-card" key={item.id} style={localCatStyle(item.id) as CSSProperties}>
-                    <span className="e-spec-dot" />
-                    <h3>{item.label}</h3>
-                    <p>{item.description}</p>
-                  </li>
-                ))}
-              </ul>
+              <SpectrumPicker />
             </div>
           </section>
 

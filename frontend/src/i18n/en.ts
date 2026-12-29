@@ -345,6 +345,7 @@ export const en: Strings = {
     moral: { label: 'Morality', leftPole: 'Progressivism', rightPole: 'Traditionalism' },
     tecnologia: { label: 'Technology', leftPole: 'Technology', rightPole: 'Nature' }
   },
+  spectrumCatalog: (count, names) => `${count} ideologies in the catalog, such as ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',

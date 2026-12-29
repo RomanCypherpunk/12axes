@@ -329,6 +329,7 @@ export const zh: Strings = {
     moral: { label: '道德', leftPole: '进步主义', rightPole: '传统主义' },
     tecnologia: { label: '科技', leftPole: '技术', rightPole: '自然' }
   },
+  spectrumCatalog: (count, names) => `目录中有 ${count} 种意识形态，例如${names}。`,
   spectrumItems: [
     { id: 'left-radical', label: '激进左翼', tone: 'darkred', description: '革命的或极权的一党制共产主义，实行计划经济、高度中央集权和国家权力集中。' },
     { id: 'left', label: '左翼', tone: 'green', description: '主张社会民主、进步主义，以及在自由民主框架内国家更多干预经济。' },

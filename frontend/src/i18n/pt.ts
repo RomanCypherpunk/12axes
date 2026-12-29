@@ -334,6 +334,7 @@ export const pt: Strings = {
       'Mede entusiasmo por tecnologia, IA, engenharia genética e desenvolvimento técnico contra cautela ambiental e preservacionista.'
   },
   homeAxes: {},
+  spectrumCatalog: (count, names) => `${count} ideologias no catálogo, como ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',

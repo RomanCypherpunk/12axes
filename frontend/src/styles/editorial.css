@@ -2405,3 +2405,31 @@ html[data-quiz-theme="dark"] .e-demo{--papel:#121513;--superficie:#1A1E1B;--neut
 .e-guide-list details p{max-width:640px;padding:0 0 var(--e-4);font-size:var(--t-base);line-height:1.6;color:var(--texto-suave)}
 @media (max-width:979px){.e-guide-list{grid-template-columns:1fr}}
 @media (max-width:719px){.e-guide{padding:var(--e-8) 0}}
+
+/* Home: espectro em uma peça só. Desktop em colunas; abaixo de 980, empilhado. */
+.e-picker-sec{padding:var(--e-9) 0;background:var(--superficie)}
+.e-picker-sec h2{font-size:var(--t-2)}
+.e-picker-sec .e-lead{font-size:var(--t-base);line-height:1.6}
+.e-picker-sec .e-split-head{margin-bottom:var(--e-6)}
+.e-picker{display:flex;gap:var(--e-1);min-height:320px}
+.e-picker li{display:flex;flex-direction:column;flex:0 0 64px;min-width:0;border-radius:var(--r-m);overflow:hidden;background:var(--c-pastel);color:#101010;transition:flex-grow var(--normal) var(--sai),background var(--rapido) ease-out}
+.e-picker li.is-on{flex:1 1 0;background:var(--c-base);color:#F4F1E8}
+.e-picker h3{display:flex;flex:1;font-size:var(--t-base);font-weight:600;line-height:1.2}
+.e-picker button{width:100%;display:flex;justify-content:center;align-items:flex-end;padding:var(--e-4) 0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.e-picker button:focus-visible{outline:3px solid var(--carmim);outline-offset:-4px}
+/* Fechada: o nome em pé, lido de baixo para cima, sempre em uma linha. */
+.e-picker li:not(.is-on) button{writing-mode:vertical-rl;transform:rotate(180deg);align-items:center;justify-content:flex-start;white-space:nowrap}
+.e-picker .is-on h3{flex:none;font-size:var(--t-2);line-height:1.15}
+.e-picker .is-on button{justify-content:flex-start;padding:var(--e-6) var(--e-6) 0;text-align:left}
+.e-picker li>div{display:none;max-width:640px;padding:var(--e-4) var(--e-6) var(--e-6);font-size:var(--t-base);line-height:1.6}
+.e-picker li.is-on>div{display:block}
+.e-picker li>div p+p{margin-top:var(--e-3)}
+@media (max-width:979px){
+.e-picker{flex-direction:column;min-height:0}
+.e-picker li,.e-picker li.is-on{flex:none}
+.e-picker li:not(.is-on) button,.e-picker .is-on button{writing-mode:horizontal-tb;transform:none;min-height:48px;align-items:center;justify-content:flex-start;padding:var(--e-3) var(--e-4)}
+.e-picker h3,.e-picker .is-on h3{flex:none;font-size:var(--t-base)}
+.e-picker li>div{max-width:none;margin-top:0;padding:0 var(--e-4) var(--e-4)}
+}
+@media (max-width:719px){.e-picker-sec{padding:var(--e-8) 0}}
+@media (prefers-reduced-motion:reduce){.e-picker li{transition:none}}

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "compass": "node --experimental-strip-types scripts/compass-model.mjs",
+    "compass": "node --experimental-strip-types scripts/compass-model.mjs && node scripts/spectrum-catalog.mjs",
     "predev": "npm run compass",
     "dev": "vite",
     "build": "npm run compass && tsc --noEmit && vite build && node --experimental-strip-types scripts/generate-pages.mjs",

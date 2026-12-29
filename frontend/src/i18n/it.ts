@@ -345,6 +345,7 @@ export const it: DeepPartial<Strings> = {
     moral: { label: 'Morale', leftPole: 'Progressismo', rightPole: 'Tradizionalismo' },
     tecnologia: { label: 'Tecnologia', leftPole: 'Tecnologia', rightPole: 'Natura' }
   },
+  spectrumCatalog: (count, names) => `${count} ideologie nel catalogo, come ${names}.`,
   spectrumItems: [
     {
       id: 'left-radical',

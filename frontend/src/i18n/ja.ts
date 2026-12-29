@@ -345,6 +345,7 @@ export const ja: Strings = {
     moral: { label: '道徳', leftPole: '進歩主義', rightPole: '伝統主義' },
     tecnologia: { label: '技術', leftPole: 'テクノロジー', rightPole: '自然' }
   },
+  spectrumCatalog: (count, names) => `カタログには${names}など、${count}のイデオロギーがあります。`,
   spectrumItems: [
     {
       id: 'left-radical',
