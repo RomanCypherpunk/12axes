@@ -244,7 +244,7 @@ export function PoliticalCompassSection({ position, category, ideologyId, moralA
   ];
 
   return (
-    <section className="e-panel e-compass" id="bussola" data-reveal>
+    <section className="e-panel e-compass" id="bussola">
       <h2>{t.compassTitle}</h2>
 
       <div className="e-compass-body">

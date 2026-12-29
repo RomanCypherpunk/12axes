@@ -2384,3 +2384,146 @@ html[data-quiz-theme="dark"] .e-demo{--papel:#121513;--superficie:#1A1E1B;--neut
 
 /* home: com a seção das versões na tela, o botão do cabeçalho vira contorno */
 body.is-on-versions .e-nav .e-nav-results .e-btn-primary{background:transparent;color:var(--text-strong,var(--tinta));border-color:currentColor}
+
+/* resultado: faixa do topo no padrão (caixa normal, texto em papel, porcentagem no pastel, tamanhos e espaços da escala) */
+.e-rhero{--papel-fixo:#F4F1E8;color:var(--papel-fixo);padding:var(--e-8) 0}
+.ed .e-rhero .e-rhero-eyebrow{display:block;margin:0 0 var(--e-2);font-size:18px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--cat-pastel)}
+.e-rhero-eyebrow .e-rhero-tag{padding:0;border-radius:0;background:none;letter-spacing:0}
+.ed .e-rhero h1{font-size:64px;line-height:1.05;color:var(--papel-fixo)}
+.ed .e-rhero .e-top-body{margin-top:var(--e-5)}
+.ed .e-rhero .e-phrase blockquote{font-size:18px;color:var(--papel-fixo)}
+.e-rhero-score{gap:var(--e-4);padding-bottom:var(--e-4)}
+.e-rhero-score strong{font-size:48px;color:var(--cat-pastel)}
+.e-rhero-score span{font-size:14px;color:var(--papel-fixo)}
+.ed .e-rhero-side li a{gap:var(--e-3);padding:var(--e-3) 0;color:var(--papel-fixo)}
+.e-rhero-face{border-radius:50%}
+.e-rhero-flag{border-radius:var(--r-p)}
+.e-rhero-side li em{font-size:14px;color:var(--cat-pastel)}
+.e-rhero-side li strong{margin-top:var(--e-1);font-size:18px}
+@media (max-width:719px){.e-rhero{padding:var(--e-6) 0}.ed .e-rhero h1{font-size:34px}}
+.e-rhero-score span{max-width:184px}
+@media (min-width:980px){.e-rhero .e-wrap{grid-template-columns:minmax(0,1fr) 304px}}
+@media (min-width:720px) and (max-width:979px){.ed .e-rhero h1{font-size:48px}}
+
+/* resultado: 12 eixos direto na página, sem painel; o polo vencedor se marca pelo peso, não por outra caixa */
+.ed :is(#eixos-resultado,#conflitos){background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
+.ed :is(#eixos-resultado,#conflitos)>h2{font-size:34px;margin:0}
+.ed :is(#eixos-resultado,#conflitos) .e-axes-list{gap:var(--e-6) var(--e-8);margin-top:var(--e-6)}
+.ed :is(#eixos-resultado,#conflitos) .e-axis-row-head{flex-wrap:nowrap;align-items:flex-end;min-height:var(--e-7)}
+.ed :is(#eixos-resultado,#conflitos) .e-axis-row-head h3{font:400 16px var(--font-body);letter-spacing:0;color:var(--texto-suave)}
+.ed :is(#eixos-resultado,#conflitos) .e-axis-value{font-size:14px;font-weight:400;color:var(--texto-suave);filter:none}
+.ed :is(#eixos-resultado,#conflitos) .e-axis-value strong{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--tinta)}
+.ed :is(#eixos-resultado,#conflitos) .e-axis-value span{display:none}
+.ed :is(#eixos-resultado,#conflitos) .e-amid{background:var(--tinta)}
+.ed :is(#eixos-resultado,#conflitos) .e-pole{padding:var(--e-1) 0;border:0;border-radius:0;background:none;font-size:14px;color:var(--texto-suave)}
+.ed :is(#eixos-resultado,#conflitos) .e-pole .e-ico{width:24px;height:24px;color:var(--texto-suave)}
+.ed :is(#eixos-resultado,#conflitos) .e-pole.e-win{color:var(--tinta);background:none}
+.ed :is(#eixos-resultado,#conflitos) .e-pole.e-win .e-ico{color:var(--ac)}
+@media (max-width:719px){.ed :is(#eixos-resultado,#conflitos)>h2{font-size:22px}}
+
+/* resultado: o que te distingue (um bloco no pastel, três linhas: frase à esquerda, régua ou nomes à direita) */
+.e-sig{background:var(--cat-bg);border-radius:var(--r-g);padding:var(--e-7);color:var(--tinta)}
+.e-sig-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--e-3) var(--e-5);padding-bottom:var(--e-4)}
+.e-sig-head h2{margin:0;font-size:34px}
+.e-sig-head p{display:flex;gap:var(--e-4);margin:0;font-size:14px;color:var(--texto-suave)}
+.e-sig-head p span{display:flex;align-items:center;gap:var(--e-2)}
+.e-sig i{display:block;flex:none}
+.e-sig .e-sig-you{width:16px;height:16px;border-radius:50%;border:4px solid var(--tinta);background:var(--superficie);box-sizing:border-box}
+.e-sig .e-sig-median{width:2px;height:16px;background:var(--tinta)}
+.e-sig-row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--e-7);align-items:center;padding:var(--e-5) 0;border-top:1px solid color-mix(in srgb,var(--tinta) 16%,transparent)}
+.e-sig-row:last-of-type{padding-bottom:0}
+.e-sig-row>p{margin:0;font-size:18px}
+.e-sig-row b{font-weight:600}
+.e-sig-bar{position:relative;height:8px;margin:var(--e-2) 0;border-radius:999px;background:color-mix(in srgb,var(--tinta) 14%,transparent)}
+.e-sig-bar b{position:absolute;top:0;height:8px;background:var(--tinta)}
+.e-sig-bar i{position:absolute;top:50%;transform:translate(-50%,-50%)}
+.e-sig .e-sig-bar .e-sig-you{width:20px;height:20px}
+.e-sig-poles{display:flex;justify-content:space-between;gap:var(--e-3);font-size:14px;color:var(--texto-suave)}
+.e-sig-row>p.e-sig-names{font-size:14px;color:var(--texto-suave)}
+.e-sig-names button{min-height:32px;padding:0;border:0;background:none;font:500 16px var(--font-body);color:var(--tinta);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+@media (max-width:719px){.e-sig{padding:var(--e-6) var(--e-4)}.e-sig-head h2{font-size:22px}.e-sig-row{grid-template-columns:minmax(0,1fr);gap:var(--e-3)}}
+
+/* resultado: botões na escala do padrão (seção 8). Médio 48, pequeno 40; ideologia sólida, secundário de 1,5px */
+#resultados .e-btn,#resultados .e-pw-unlock,.app-shell[data-screen="results"] .e-nav .e-btn{min-height:48px;min-width:120px;padding:var(--e-2) var(--e-5);gap:var(--e-2);font:600 16px var(--font-body);border-radius:999px;transform:none}
+#resultados .e-btn-sm,.app-shell[data-screen="results"] .e-nav .e-btn-sm,#resultados .e-axes-edit-btn,#resultados .e-axes-apply-btn{min-height:40px;min-width:88px;padding:var(--e-2) var(--e-4);font:600 14px var(--font-body)}
+#resultados .e-btn svg,#resultados .e-pw-unlock svg{width:20px;height:20px}
+#resultados .e-btn-sm svg,#resultados .e-axes-edit-btn svg{width:18px;height:18px}
+#resultados .e-btn:hover:not(:disabled),.app-shell[data-screen="results"] .e-nav .e-btn:hover{transform:none}
+#resultados :is(.e-btn,.e-pw-unlock,.e-axes-edit-btn,.e-axes-apply-btn):active:not(:disabled){transform:scale(.98)}
+#resultados :is(.e-btn,.e-pw-unlock,.e-axes-edit-btn,.e-axes-apply-btn):focus-visible{outline:3px solid var(--carmim);outline-offset:3px}
+#resultados .e-btn-ghost,#resultados .e-axes-edit-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--e-2);border:1.5px solid var(--tinta);border-radius:999px;background:transparent;color:var(--tinta)}
+#resultados .e-btn-ghost:hover:not(:disabled),#resultados .e-axes-edit-btn:hover:not(:disabled){background:color-mix(in srgb,var(--tinta) 6%,transparent)}
+#resultados .e-axes-apply-btn{border-radius:999px;background:var(--floresta);color:var(--on-solid,var(--papel))}
+#resultados .e-axes-edit{justify-content:flex-start;gap:var(--e-3);margin-top:var(--e-6)}
+#resultados .e-btn.e-btn-share{margin:0;border:0;background:var(--cat-base,var(--cat));color:#F4F1E8;box-shadow:none;filter:none}
+#resultados .e-btn.e-btn-share:hover:not(:disabled){transform:none;box-shadow:none;filter:brightness(.92)}
+@media (max-width:719px){#resultados .e-actions .e-btn{width:100%}#resultados :is(.e-btn-sm,.e-axes-edit-btn,.e-axes-apply-btn){min-height:44px}}
+/* "Saber mais": ação leve, botão de texto */
+#resultados .e-morebtn{min-height:40px;border:0;background:none;box-shadow:none;font:600 14px var(--font-body);color:var(--tinta);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+
+/* resultado: bússola direto na página; ao lado, três linhas curtas (ícone, dimensão, posição). A explicação abre no clique. */
+.ed #bussola{background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
+.ed #bussola>h2{font-size:34px;margin:0 0 var(--e-6)}
+.ed #bussola .e-compass-body{grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:var(--e-7) var(--e-8)}
+.ed #bussola .e-compass-hit{max-width:400px}
+.ed #bussola .e-compass-lbl{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none}
+.ed #bussola .e-compass-x:not(.e-compass-face){width:20px;border-radius:50%;background:var(--tinta);border:4px solid #F4F1E8;box-sizing:content-box;width:12px}
+.ed #bussola .e-compass-x:not(.e-compass-face) svg{display:none}
+.ed #bussola .e-compass-tiles{gap:0}
+.ed #bussola .e-compass-tiles .e-dim-row{gap:0 var(--e-4);padding:var(--e-4) 0;border:0;border-bottom:1px solid var(--borda);border-radius:0;background:none;box-shadow:none}
+.ed #bussola .e-compass-tiles>:last-child,.ed #bussola .e-compass-tiles>:last-child.e-dim-row{border-bottom:0}
+.ed #bussola .e-compass-tiles .e-dim{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
+.ed #bussola .e-compass-tiles strong{font-family:var(--font-display);font-size:22px;font-weight:600;line-height:1.25;color:var(--tinta)}
+@media (max-width:979px){.ed #bussola .e-compass-body{grid-template-columns:minmax(0,1fr)}.ed #bussola .e-compass-read{max-width:400px}}
+@media (max-width:719px){.ed #bussola>h2{font-size:22px}.ed #bussola .e-compass-tiles strong{font-size:18px}}
+/* bússola em tela estreita: gráfico e lista na mesma largura, centrados no eixo da página */
+@media (max-width:979px){
+  .ed #bussola .e-compass-body{justify-items:center;gap:var(--e-6)}
+  .ed #bussola :is(.e-compass-hit,.e-compass-chart,.e-compass-read){width:100%;max-width:400px;margin-inline:auto}
+}
+/* resultado no celular: margem de 24 para o conteúdo sem painel não encostar nas bordas */
+@media (max-width:719px){#resultados>.e-wrap,#resultados .e-rhero>.e-wrap,.app-shell[data-screen="results"] .e-nav .e-wrap{padding-inline:var(--e-5)}}
+
+/* resultado: valores em lista de duas colunas, separados por linha */
+.ed #valores{background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
+.ed #valores>h2{font-size:34px;margin:0 0 var(--e-6)}
+.ed #valores .e-dims.e-values-grid.e-values-2x4{gap:0 var(--e-7);margin:0;border-top:1px solid var(--borda)}
+.ed #valores .e-values-grid.e-values-2x4 .e-dim-row{gap:0 var(--e-3);padding:var(--e-3) 0;border:0;border-bottom:1px solid var(--borda);border-radius:0;background:none;box-shadow:none}
+.ed #valores .e-dim-row .e-vcoin{width:48px;height:48px}
+.ed #valores .e-dim{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
+.ed #valores .e-dim-row strong{margin:0;font-size:16px;font-weight:600;line-height:1.4;color:var(--tinta)}
+@media (max-width:719px){.ed #valores>h2{font-size:22px}.ed #valores .e-dims.e-values-grid.e-values-2x4{gap:0 var(--e-4)}.ed #valores .e-values-grid.e-values-2x4 .e-dim-row{gap:0 var(--e-2)}.ed #valores .e-dim-row .e-vcoin{width:32px;height:32px}.ed #valores .e-dim{font-size:12px}.ed #valores .e-dim-row strong{font-size:14px}}
+
+/* resultado: personalidades direto na página. Mesma estrutura (abas, destaque, dimensões, distantes), no padrão. */
+.ed :is(#personalidades,#areas){background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
+.ed :is(#personalidades,#areas)>h2{font-size:34px;margin:0 0 var(--e-5)}
+.ed :is(#personalidades,#areas) .e-tabs{display:flex;gap:var(--e-6);margin:0 0 var(--e-6);padding:0;background:none;border-radius:0;border-bottom:1px solid var(--borda)}
+.ed :is(#personalidades,#areas) .e-tabs button{min-height:48px;padding:0;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--texto-suave);font:500 16px var(--font-body)}
+.ed :is(#personalidades,#areas) .e-tabs button[aria-selected=true]{background:none;color:var(--tinta);font-weight:600;border-bottom-color:var(--tinta)}
+/* dimensões: lista com linhas, foto redonda, porcentagem à direita */
+.ed #personalidades .e-sub{margin:var(--e-6) 0 var(--e-3);font-size:18px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--tinta)}
+.ed #personalidades .e-dims{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--borda)}
+.ed #personalidades .e-art-wrap~.e-dims .e-dim-row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;grid-template-areas:none;align-items:center;gap:var(--e-4);min-height:0;padding:var(--e-3) 0;border:0;border-bottom:1px solid var(--borda);border-radius:0;background:none;overflow:visible}
+.ed #personalidades .e-art-wrap~.e-dims .e-dim-row>.e-avatar{position:static;grid-area:auto;width:48px;height:48px;border-radius:50%}
+.ed #personalidades .e-art-wrap~.e-dims .e-dim-row>div{grid-area:auto}
+.ed #personalidades .e-art-wrap~.e-dims .e-dim-row>.e-pctc{order:0;grid-area:auto;font-size:22px;font-weight:700;color:var(--tinta)}
+.ed #personalidades .e-art-wrap~.e-dims .e-dim{font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
+.ed #personalidades .e-art-wrap~.e-dims .e-dim-row strong{margin:0;font-size:16px;font-weight:600;line-height:1.4}
+/* os mais distantes: nomes em texto corrido, sem etiquetas */
+.ed #personalidades .e-far{display:block;margin-top:var(--e-6)}
+.ed #personalidades .e-far .e-sub{margin:0 0 var(--e-2)}
+.ed #personalidades .e-fars{display:flex;flex-wrap:wrap;gap:var(--e-2) var(--e-5)}
+.ed #personalidades .e-far-row{padding:0;border:0;border-radius:0;background:none;font-size:14px}
+@media (max-width:719px){
+  .ed :is(#personalidades,#areas)>h2{font-size:22px}
+}
+
+/* resultado: os mais próximos em lista (foto, nome, área, porcentagem), sem numeração nem barra. */
+.ed #areas .e-rank{margin:0;gap:0 var(--e-8);border-top:1px solid var(--borda)}
+.ed #areas .e-rk{grid-template-columns:44px minmax(0,1fr) auto;gap:var(--e-4);padding:var(--e-3) 0;border-radius:0;border-bottom:1px solid var(--borda)}
+.ed #areas .e-rk-n,.ed #areas .e-rk .e-bar{display:none}
+.ed #areas .e-rk-av{width:44px;height:44px}
+.ed #areas .e-rk-i b{font-size:16px;line-height:1.4;white-space:normal}
+.ed #areas .e-rk-i small{font-size:14px}
+.ed #areas .e-rk .e-pctc{font:700 22px var(--font-display);color:var(--tinta)}
+@media (max-width:979px){.ed #areas .e-rank{grid-template-columns:minmax(0,1fr)}}

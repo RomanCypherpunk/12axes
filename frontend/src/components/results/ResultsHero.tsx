@@ -31,7 +31,7 @@ export function ResultsHero({ result, extra }: { result: QuizResult; extra?: Rea
       <div className="e-wrap">
         <div className="e-rhero-main">
           <p className="e-rhero-eyebrow">
-            {t.heroYourResult} <span className="e-rhero-tag">{top.category}</span>
+            <span className="e-rhero-tag">{top.category}</span>
           </p>
           <h1>{top.name}</h1>
           <PhraseSection match={top} />

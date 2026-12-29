@@ -67,7 +67,7 @@ export function PoliticalValuesSection({ values, category, ideologyId, religion,
   }
 
   return (
-    <section className="e-panel e-values" id={id ?? 'valores'} data-reveal>
+    <section className="e-panel e-values" id={id ?? 'valores'}>
       <h2>{title ?? t.valuesSectionTitle}</h2>
       {header}
 

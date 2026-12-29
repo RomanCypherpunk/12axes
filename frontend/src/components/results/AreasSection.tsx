@@ -37,7 +37,7 @@ export function AreasSection({ generalMatches, areaMatches, axes, results, areaL
   }
 
   return (
-    <section className="e-panel" id="areas" data-reveal>
+    <section className="e-panel" id="areas">
       <h2>{tab === 'general' ? t.areasGeneralTitle : t.areasSectionTitle}</h2>
       {showAreaTab && (
         <Tabs

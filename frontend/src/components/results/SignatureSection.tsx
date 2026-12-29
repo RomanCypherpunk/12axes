@@ -1,4 +1,4 @@
-import { useState, type CSSProperties, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisOutlier, AxisResult, AxisTension } from '../../types/quiz';
 import { InfoSheet } from './InfoSheet';
@@ -15,87 +15,59 @@ interface SignatureSectionProps {
 
 // Onde o perfil destoa do catalogo e onde ele se confunde com a media.
 // A regua mostra a distancia — que e o proprio dado — em vez de so citar o numero.
-export function SignatureSection({ unusual, common, tension, axes, results, expandableTension = false }: SignatureSectionProps) {
+export function SignatureSection({ unusual, common, tension, results, expandableTension = false }: SignatureSectionProps) {
   return (
-    <section className="e-panel" id="assinatura" data-reveal>
-      <div className="e-sec-head">
-        <h2 className="e-sec-title">
-          {t.signatureTitle}
-        </h2>
-        <p className="e-mleg" aria-hidden="true">
+    <section className="e-sig" id="assinatura">
+      <div className="e-sig-head">
+        <h2>{t.signatureTitle}</h2>
+        <p aria-hidden="true">
           <span>
-            <i className="e-k-m" />
-            {t.signatureMedian}
+            <i className="e-sig-you" />
+            {t.signatureYou}
           </span>
           <span>
-            <i className="e-k-y" />
-            {t.signatureYou}
+            <i className="e-sig-median" />
+            {t.signatureMedian}
           </span>
         </p>
       </div>
-      <div className="e-dist">
-        <SignatureCard outlier={unusual} strong label={t.signatureUnusualLabel} results={results} />
-        <SignatureCard outlier={common} strong={false} label={t.signatureCommonLabel} results={results} />
-        {tension && <TensionCard tension={tension} axes={axes} results={results} expandable={expandableTension} />}
-      </div>
+      <OutlierRow outlier={unusual} text={highlight(unusualLead(unusual), unusual.balanced ? null : `${Math.round(unusual.abovePercent)}%`)} results={results} />
+      <OutlierRow outlier={common} text={t.signatureCommonLead(common.label)} results={results} />
+      {tension && <TensionRow tension={tension} expandable={expandableTension} />}
     </section>
   );
 }
 
-// Cor do polo que o usuario ocupa no eixo da tensao (undefined se nao achar).
-function poleColor(axes: Axis[], results: Map<string, AxisResult>, axisLabel: string, pole: string): string | undefined {
-  const axis = axes.find((candidate) => results.get(candidate.id)?.label === axisLabel);
-  const result = axis ? results.get(axis.id) : undefined;
-  if (!axis || !result) {
-    return undefined;
-  }
-  return result.rightPole === pole ? axis.rightColor : axis.leftColor;
-}
-
 // A combinacao de eixos que contraria o padrao do catalogo. Nem todo perfil tem
 // uma: centristas e moderados nao pendem o bastante para contrariar nada.
-function TensionCard({ tension, axes, results, expandable }: { tension: AxisTension; axes: Axis[]; results: Map<string, AxisResult>; expandable: boolean }) {
+function TensionRow({ tension, expandable }: { tension: AxisTension; expandable: boolean }) {
   const [open, setOpen] = useState(false);
   const matches = tension.matches ?? [];
   const canOpen = expandable && matches.length > tension.examples.length;
   const unique = tension.matchingIdeologies === 0;
   const hidden = tension.matchingIdeologies - tension.examples.length;
-  const first = poleColor(axes, results, tension.firstAxisLabel, tension.firstPole);
-  const second = poleColor(axes, results, tension.secondAxisLabel, tension.secondPole);
 
   const sentence = unique ? t.tensionSentenceUnique(tension.firstPole, tension.secondPole) : t.tensionSentence(tension.matchingIdeologies, tension.firstPole, tension.secondPole);
 
   return (
-    <article className="e-tension">
-      <div>
-        <span className="e-tag e-tag-white">{t.tensionLabel}</span>
-        <div className="e-pair" aria-label={t.tensionCombo(tension.firstPole, tension.secondPole)}>
-          <span style={{ '--c': first } as CSSProperties}>{tension.firstPole}</span>
-          <em aria-hidden="true">+</em>
-          <span style={{ '--c': second } as CSSProperties}>{tension.secondPole}</span>
-        </div>
-      </div>
-      <div>
-        <p>{sentence}</p>
-        {tension.examples.length > 0 && (
-          <ul className="e-chips">
-            {tension.examples.map((name) => (
-              <li key={name}>{name}</li>
+    <article className="e-sig-row">
+      <p>{highlight(sentence, unique ? null : String(tension.matchingIdeologies))}</p>
+      {tension.examples.length > 0 && (
+        <p className="e-sig-names">
+          {tension.examples.join(', ')}
+          {hidden > 0 &&
+            (canOpen ? (
+              <>
+                {' '}
+                <button type="button" aria-haspopup="dialog" aria-label={`+${hidden}. ${sentence}`} onClick={() => setOpen(true)}>
+                  +{hidden}
+                </button>
+              </>
+            ) : (
+              ` +${hidden}`
             ))}
-            {hidden > 0 && (
-              <li className="e-chip-more">
-                {canOpen ? (
-                  <button type="button" aria-haspopup="dialog" aria-label={`+${hidden}. ${sentence}`} onClick={() => setOpen(true)}>
-                    +{hidden}
-                  </button>
-                ) : (
-                  `+${hidden}`
-                )}
-              </li>
-            )}
-          </ul>
-        )}
-      </div>
+        </p>
+      )}
       {open && (
         <InfoSheet titleId="tension-sheet-title" className="e-tension-sheet" onClose={() => setOpen(false)}>
           <span className="e-tag">{t.tensionLabel}</span>
@@ -134,67 +106,43 @@ export function commonNote(outlier: AxisOutlier): string {
   return t.signatureCommonNote(outlier.dominantPole ?? outlier.abovePole);
 }
 
-interface SignatureCardProps {
-  outlier: AxisOutlier;
-  strong: boolean;
-  label: string;
-  results: Map<string, AxisResult>;
-}
-
-function SignatureCard({ outlier, strong, label, results }: SignatureCardProps) {
-  // A regua usa a escala real do eixo (0-100), entao a distancia entre os dois
-  // marcadores e visualmente proporcional a diferenca de posicao.
-  const axisResult = results.get(outlier.axisId);
-  // O backend manda a escala como % do polo ESQUERDO; a regua tem o polo
+/** Frase à esquerda e régua à direita: a distância entre você e a mediana é o próprio dado. */
+function OutlierRow({ outlier, text, results }: { outlier: AxisOutlier; text: ReactNode; results: Map<string, AxisResult> }) {
+  // A regua usa a escala real do eixo (0-100). O backend manda a escala como % do polo ESQUERDO; a regua tem o polo
   // esquerdo na ponta esquerda, entao a posicao visual e o complemento.
+  const axisResult = results.get(outlier.axisId);
   const median = clamp(100 - outlier.catalogMedian);
   const you = clamp(100 - outlier.userPercent);
 
-  let cap: string;
-  if (strong) {
-    // A posição mais incomum é uma frase inteira ("Você puxa mais para religioso que 92% das ideologias do catálogo."), com a
-    // porcentagem em destaque, em vez de um número solto com a legenda ao lado.
-    cap = unusualLead(outlier);
-  } else {
-    // A posição mais comum também é uma frase só ("Sua posição em Economia é praticamente a mediana do catálogo.").
-    cap = outlier.balanced ? t.signatureCommonNoteBalanced(outlier.label) : t.signatureCommonLead(outlier.label);
-  }
-
   return (
-    <article className={strong ? 'e-dcard e-strong' : 'e-dcard'}>
-      <div className="e-dcard-head">
-        <span className={strong ? 'e-tag e-tag-white' : 'e-tag e-tag-cat'}>{label}</span>
-        <h3>{outlier.label}</h3>
-      </div>
-      <div className="e-dcard-body">
-        <p className="e-cap e-lead">{strong ? highlightPercent(cap, outlier) : cap}</p>
-      </div>
-      <div className="e-mbar" aria-hidden="true">
-        <span className="e-mtrack" />
-        <span className="e-mfill" style={{ left: `${Math.min(median, you)}%`, width: `${Math.abs(you - median)}%` }} />
-        <span className="e-mmed" style={{ left: `${median}%` }} />
-        <span className={strong ? 'e-myou e-strong' : 'e-myou'} style={{ left: `${you}%` }} />
-      </div>
-      {axisResult && (
-        <div className="e-mlab">
-          <span>{axisResult.leftPole}</span>
-          <span>{axisResult.rightPole}</span>
+    <article className="e-sig-row">
+      <p>{text}</p>
+      <div>
+        <div className="e-sig-bar" aria-hidden="true">
+          <b style={{ left: `${Math.min(median, you)}%`, width: `${Math.abs(you - median)}%` }} />
+          <i className="e-sig-median" style={{ left: `${median}%` }} />
+          <i className="e-sig-you" style={{ left: `${you}%` }} />
         </div>
-      )}
+        {axisResult && (
+          <div className="e-sig-poles">
+            <span>{axisResult.leftPole}</span>
+            <span>{axisResult.rightPole}</span>
+          </div>
+        )}
+      </div>
     </article>
   );
 }
 
-/** O texto com a porcentagem ("92%") em negrito e na cor do cartão; sem porcentagem na frase, o texto fica como está. */
-function highlightPercent(text: string, outlier: AxisOutlier): ReactNode {
-  const percent = `${Math.round(outlier.abovePercent)}%`;
-  const at = text.indexOf(percent);
-  if (outlier.balanced || at < 0) return text;
+/** O trecho (porcentagem ou contagem) em negrito; sem ele na frase, o texto fica como está. */
+function highlight(text: string, part: string | null): ReactNode {
+  const at = part ? text.indexOf(part) : -1;
+  if (!part || at < 0) return text;
   return (
     <>
       {text.slice(0, at)}
-      <b>{percent}</b>
-      {text.slice(at + percent.length)}
+      <b>{part}</b>
+      {text.slice(at + part.length)}
     </>
   );
 }

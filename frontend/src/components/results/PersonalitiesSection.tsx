@@ -80,7 +80,7 @@ export function PersonalitiesSection({ top, contrast, dimensions, distant, axes,
   const eraLabel = (match: PersonalityMatch) => (isAlive(match.lifespan) ? t.personalityCurrentTab : t.personalityHistoricalTab);
 
   return (
-    <section className="e-panel" id={id ?? 'personalidades'} data-reveal>
+    <section className="e-panel" id={id ?? 'personalidades'}>
       <h2>{title ?? t.personalitiesSectionTitle}</h2>
       {header}
 

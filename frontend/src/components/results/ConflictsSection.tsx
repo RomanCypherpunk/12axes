@@ -93,7 +93,7 @@ export function ConflictsSection({ conflicts, footer, onPositions }: { conflicts
   }
 
   return (
-    <section className={draft ? 'e-panel e-simulating' : 'e-panel'} id="conflitos" data-reveal>
+    <section className={draft ? 'e-panel e-simulating' : 'e-panel'} id="conflitos">
       <h2 className="e-sec-title">{CONFLICT_TEXTS[LANG].title}</h2>
       <ul className="e-axes-list">
         {rows.map(({ id, name, leftName, rightName, left, right, position, leftWins, rightWins, accent, value }, index) => (
@@ -101,7 +101,15 @@ export function ConflictsSection({ conflicts, footer, onPositions }: { conflicts
           <li className="e-axis-row" key={id} style={{ '--ac': accent, '--al': left.color, '--ar': right.color, '--rank': index } as CSSProperties}>
             <div className="e-axis-row-head">
               <h3>{name}</h3>
-              <span className="e-axis-value">{value}</span>
+              <span className="e-axis-value">
+                {leftWins || rightWins ? (
+                  <>
+                    <strong>{value.slice(0, value.indexOf('%') + 1)}</strong> <span>{value.slice(value.indexOf('%') + 1).trim()}</span>
+                  </>
+                ) : (
+                  value
+                )}
+              </span>
             </div>
             <div className="e-atrack" role="img" aria-label={`${name}: ${value}`}>
               <i className="e-afill" style={{ left: `${Math.min(position, 50)}%`, width: `${Math.abs(position - 50)}%` }} />

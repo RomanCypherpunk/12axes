@@ -1288,7 +1288,7 @@ function MainApp() {
                   <QuizThemeToggle theme={quizTheme.theme} onToggle={quizTheme.toggle} />
                 </div>
                 <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={() => void startQuiz(selectedVariant)}>
-                  {t.redoQuiz} <ArrowIcon />
+                  {t.redoQuiz}
                 </button>
               </div>
               <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
