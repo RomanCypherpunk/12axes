@@ -464,6 +464,12 @@ export const pt: Strings = {
       answer: 'Há três versões: a rápida, com 36 perguntas, a completa, com 60, e a extrema, com 240. Todas cobrem os mesmos 12 eixos; quanto mais perguntas, mais preciso tende a ser o resultado.'
     }
   ],
+  howDemo: {
+    statements: ["Compras em sites estrangeiros deveriam ser livres de impostos.", "Igrejas e templos deveriam pagar impostos como qualquer outra organização.", "A maior parte dos impostos deveria ficar no estado ou município onde foi arrecadada."],
+    hint: "Escolha uma resposta e veja o eixo se mexer.",
+    next: "Próxima afirmação",
+    start: "Começar o teste"
+  },
   howTitle: 'Como funciona o quiz político 12 Axes',
   howLead:
     'Um teste de ideologia política simples e visual: você responde a afirmações, o 12 Axes calcula seus percentuais e mostra onde você está no espectro político em cada dimensão.',

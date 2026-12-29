@@ -8,6 +8,7 @@ import { personalityInitials, resolvePersonalityImageSrc } from '../../utils/per
 import { catStyle, localCatStyle, SPECTRUM_ORDER } from '../../utils/ideologyColors';
 import { assetUrl, retryLocalAsset } from '../../utils/assetUrl';
 import { HomeLastResult } from './HomeLastResult';
+import { HowDemo } from './HowDemo';
 import type { LastResult } from '../../utils/lastResult';
 import { QUIZ_FORMATS } from './formats';
 import { ArrowIcon, ClockIcon, pct, Ring, SafeImg } from './primitives';
@@ -97,21 +98,13 @@ export function HomeScreen({ example, examples, axes, lastResult, showBelowFold,
             </div>
           </section>
 
-          <section className="e-sec e-dark" id="como-funciona">
-            <div className="e-wrap" data-reveal>
-              <div className="e-sec-head">
+          <section className="e-sec e-dark e-how" id="como-funciona">
+            <div className="e-wrap">
+              <div>
                 <h2>{t.howTitle}</h2>
                 <p className="e-lead">{t.howLead}</p>
               </div>
-              <ol className="e-steps">
-                {t.steps.map((step, index) => (
-                  <li className="e-step" key={step.title}>
-                    <span className="e-n">{String(index + 1).padStart(2, '0')}</span>
-                    <h3>{step.title}</h3>
-                    <p>{step.text}</p>
-                  </li>
-                ))}
-              </ol>
+              <HowDemo axes={axes} onStart={onOpenChooser} />
             </div>
           </section>
 

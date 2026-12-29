@@ -463,6 +463,12 @@ export const es: DeepPartial<Strings> = {
       answer: 'Hay tres versiones: rápida, con 36 preguntas, completa, con 60, y extrema, con 240. Todas cubren los mismos 12 ejes; cuantas más preguntas, más preciso tiende a ser el resultado.'
     }
   ],
+  howDemo: {
+    statements: ["Las compras en sitios extranjeros deberían estar libres de impuestos.", "Las iglesias y los templos deberían pagar impuestos como cualquier otra organización.", "La mayor parte de los impuestos debería quedarse en la región o el municipio donde se recaudó."],
+    hint: "Elige una respuesta y mira cómo se mueve el eje.",
+    next: "Siguiente afirmación",
+    start: "Empezar el test"
+  },
   howTitle: 'Cómo funciona el test político 12 Axes',
   howLead:
     'Un test de ideología política simple y visual: respondes a afirmaciones, 12 Axes calcula tus porcentajes y muestra dónde te sitúas en el espectro político en cada dimensión.',

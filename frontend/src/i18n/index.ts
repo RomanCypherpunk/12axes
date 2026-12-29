@@ -355,6 +355,7 @@ export interface Strings {
   homeAxes: Record<string, { label: string; leftPole: string; rightPole: string }>;
   spectrumItems: { id: string; label: string; tone: string; description: string }[];
   faqItems: { question: string; answer: string }[];
+  howDemo: { statements: string[]; hint: string; next: string; start: string };
   howTitle: string;
   howLead: string;
   steps: { title: string; text: string }[];

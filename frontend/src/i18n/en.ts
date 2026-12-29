@@ -475,6 +475,12 @@ export const en: Strings = {
       answer: 'There are three versions: quick, with 36 questions, full, with 60, and extreme, with 240. All cover the same 12 axes; the more questions, the more precise the result tends to be.'
     }
   ],
+  howDemo: {
+    statements: ["Purchases from foreign websites should be tax-free.", "Churches and temples should pay taxes like any other organization.", "Most taxes should stay in the state or city where they were collected."],
+    hint: "Pick an answer and watch the axis move.",
+    next: "Next statement",
+    start: "Start the test"
+  },
   howTitle: 'How the 12 Axes political quiz works',
   howLead:
     'A simple, visual political ideology test: you respond to statements, 12 Axes calculates your percentages, and shows where you stand on the political spectrum in each dimension.',
