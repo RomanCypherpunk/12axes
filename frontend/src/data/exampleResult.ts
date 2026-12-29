@@ -83,14 +83,14 @@ const pt: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'cidade-do-mexico',
-      name: 'Cidade do México (México)',
-      category: 'Região progressista-social',
-      description: 'Capital e entidade federativa do México, governada pela esquerda desde 1997, hoje pelo Morena de Clara Brugada. Pioneira na legalização do aborto (2007) e do casamento igualitário (2009), com programas sociais e grande peso urbano, estatal e cultural.',
-      flagPath: '/countries/flags/cidade-do-mexico.png',
-      historical: false,
-      period: '',
-      compatibility: 96
+      countryId: 'chile-de-allende',
+      name: 'Chile de Allende',
+      category: 'Socialismo democrático-nacionalizante',
+      description: 'Governo da Unidade Popular de Allende, tentou construir socialismo por via democrática, com nacionalização do cobre e dos bancos, reforma agrária e planejamento econômico até o golpe de 1973.',
+      flagPath: '/countries/flags/chile.gif',
+      historical: true,
+      period: '1970–1973',
+      compatibility: 95
     },
     personality: {
       personalityId: 'lula-da-silva',
@@ -461,14 +461,14 @@ const pt: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'suica-zug',
-      name: 'Zug (Suíça)',
-      category: 'Região cripto-fiscal',
-      description: 'Menor cantão suíço e um dos de menor tributação do mundo, Zug atrai holdings e fundações via imposto baixo, sedia a Crypto Valley em torno de Ethereum e aceita pagamento de impostos em bitcoin, sob democracia direta cantonal.',
-      flagPath: '/countries/flags/suica-zug.png',
-      historical: false,
-      period: '',
-      compatibility: 92
+      countryId: 'republica-holandesa',
+      name: 'República Holandesa',
+      category: 'Confederação mercantil-tolerante',
+      description: 'Pioneira república mercantil moderna, as Províncias Unidas eram uma confederação governada por uma oligarquia comercial, marcada por tolerância religiosa, livre comércio e imenso poder naval e financeiro no seu auge.',
+      flagPath: '/countries/flags/republica-holandesa.png',
+      historical: true,
+      period: '1581–1795',
+      compatibility: 87
     },
     personality: {
       personalityId: 'javier-milei',
@@ -590,14 +590,14 @@ const en: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'pais-de-gales',
-      name: 'Wales (United Kingdom)',
-      category: 'Labour and nationalist constituent nation',
-      description: 'A constituent country of the United Kingdom with its own parliament (Senedd), Wales combines official Welsh-English bilingualism, a post-industrial labour and trade-union tradition, universal public healthcare, and a nationalist Plaid Cymru government since 2026.',
-      flagPath: '/countries/flags/pais-de-gales.png',
+      countryId: 'islandia',
+      name: 'Iceland',
+      category: 'Social-pacifist republic',
+      description: 'A Nordic parliamentary republic, Iceland combines stable democracy, a welfare state, an open market economy, a highly secular and progressive society, strong institutional trust, and a peaceful foreign policy without permanent armed forces.',
+      flagPath: '/countries/flags/islandia.png',
       historical: false,
       period: '',
-      compatibility: 98
+      compatibility: 92
     },
     personality: {
       personalityId: 'zohran-mamdani',
@@ -905,14 +905,14 @@ const en: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'suica-zug',
-      name: 'Zug (Switzerland)',
-      category: 'Crypto-fiscal region',
-      description: 'Switzerland\'s smallest canton and one of the lowest-taxed jurisdictions in the world, Zug attracts holdings and foundations through low taxation, hosts the Crypto Valley around Ethereum and accepts tax payments in bitcoin, under cantonal direct democracy.',
-      flagPath: '/countries/flags/suica-zug.png',
-      historical: false,
-      period: '',
-      compatibility: 95
+      countryId: 'suica-republica-liberal',
+      name: 'Liberal Switzerland',
+      category: 'Liberal-radical federal republic',
+      description: 'First decades of the federal state created in 1848 under the Radicals: a parliamentary, cantonal republic with a unified internal market, free trade, armed neutrality, a militia army and conflict with ultramontane Catholicism.',
+      flagPath: '/countries/flags/suica.gif',
+      historical: true,
+      period: '1848–1874',
+      compatibility: 91
     },
     personality: {
       personalityId: 'milton-friedman',
@@ -1097,14 +1097,14 @@ const es: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'londres',
-      name: 'Londres (Reino Unido)',
-      category: 'Región cosmopolita y laborista',
-      description: 'Capital británica y mayor centro financiero de Europa, Londres es cosmopolita y votó contra el Brexit. Gobernada desde 2016 por el laborista Sadiq Khan, tiene una zona de ultra bajas emisiones (ULEZ) en toda la ciudad y objetivos de vivienda asequible.',
-      flagPath: '/countries/flags/londres.png',
+      countryId: 'islandia',
+      name: 'Islandia',
+      category: 'República social y pacifista',
+      description: 'República parlamentaria nórdica, Islandia combina democracia estable, Estado de bienestar, una economía de mercado abierta, una sociedad muy laica y progresista, fuerte confianza institucional y una política exterior pacífica sin fuerzas armadas permanentes.',
+      flagPath: '/countries/flags/islandia.png',
       historical: false,
       period: '',
-      compatibility: 97
+      compatibility: 95
     },
     personality: {
       personalityId: 'pedro-sanchez',
@@ -1412,14 +1412,14 @@ const es: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'suica-zug',
-      name: 'Zug (Suiza)',
-      category: 'Región criptofiscal',
-      description: 'Cantón más pequeño de Suiza y una de las jurisdicciones con menos impuestos del mundo, Zug atrae holdings y fundaciones con baja tributación, alberga el Crypto Valley en torno a Ethereum y acepta pagos de impuestos en bitcoin, bajo democracia directa cantonal.',
-      flagPath: '/countries/flags/suica-zug.png',
-      historical: false,
-      period: '',
-      compatibility: 92
+      countryId: 'republica-holandesa',
+      name: 'República Neerlandesa',
+      category: 'Confederación mercantil tolerante',
+      description: 'República mercantil pionera de la era moderna, las Provincias Unidas eran una confederación gobernada por una oligarquía comercial, marcada por la tolerancia religiosa, el libre comercio y un inmenso poder naval y financiero en su apogeo.',
+      flagPath: '/countries/flags/republica-holandesa.png',
+      historical: true,
+      period: '1581–1795',
+      compatibility: 87
     },
     personality: {
       personalityId: 'javier-milei',
@@ -1604,14 +1604,14 @@ const de: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'berlim',
-      name: 'Berlin (Deutschland)',
-      category: 'Progressiver metropolitaner Stadtstaat',
-      description: 'Als Hauptstadt und Stadtstaat machte Berlin 2026 erstmals Die Linke zur stärksten Partei. Bekannt ist es für interventionistische Mietpolitik (Volksentscheid 2021 zur Enteignung großer Vermieter), Bohème-Kultur und vielfältige Zuwanderung.',
-      flagPath: '/countries/flags/berlim.png',
+      countryId: 'uruguai',
+      name: 'Uruguay',
+      category: 'Säkular-progressive Republik',
+      description: 'Uruguay, eine südamerikanische präsidentielle Republik, ist bekannt für solide Demokratie, starken Laizismus, breite soziale Rechte und progressive Politik und paart institutionelle Stabilität mit einer Marktwirtschaft.',
+      flagPath: '/countries/flags/uruguai.png',
       historical: false,
       period: '',
-      compatibility: 94
+      compatibility: 93
     },
     personality: {
       personalityId: 'friedrich-engels',
@@ -1667,14 +1667,14 @@ const de: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'madrid',
-      name: 'Autonome Gemeinschaft Madrid (Spanien)',
-      category: 'Liberal-konservative Region',
-      description: 'Die Autonome Gemeinschaft um die spanische Hauptstadt wird seit 1995 von der Volkspartei regiert und wurde unter Isabel Díaz Ayuso zum Schaufenster für niedrige Steuern, wirtschaftliche Freiheit, Schulwahl und die Anziehung von Kapital und lateinamerikanischen Einwanderern.',
-      flagPath: '/countries/flags/madrid.png',
+      countryId: 'panama',
+      name: 'Panama',
+      category: 'Präsidialrepublik und Dienstleistungswirtschaft',
+      description: 'Zentralistische präsidentielle Republik, die ihr stehendes Heer abgeschafft hat und eine dollarisierte Wirtschaft unterhält, die sich auf den Kanal, Finanzdienstleistungen, die Freihandelszone Colón und die Einbindung in den internationalen Handel stützt.',
+      flagPath: '/countries/flags/panama.png',
       historical: false,
       period: '',
-      compatibility: 96
+      compatibility: 94
     },
     personality: {
       personalityId: 'ludwig-erhard',
@@ -1982,14 +1982,14 @@ const de: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'eua-new-hampshire',
-      name: 'New Hampshire (Vereinigte Staaten)',
-      category: 'Libertär-fiskalische Region',
-      description: 'New Hampshire, ein kleiner Bundesstaat im Nordosten der Vereinigten Staaten, ist bekannt für seine starke libertäre Kultur, niedrige Steuern, das Fehlen einer staatlichen Einkommensteuer und ein Motto, das die Freiheit über alles stellt.',
-      flagPath: '/countries/flags/eua-new-hampshire.png',
+      countryId: 'canada',
+      name: 'Kanada',
+      category: 'Multikulturelle Wohlfahrtsmonarchie',
+      description: 'Kanada, eine föderale parlamentarische Monarchie, verbindet stabile Demokratie, Multikulturalismus, einen breiten Sozialstaat und eine rohstoffreiche Marktwirtschaft, mit einem starken Bekenntnis zu Rechten und Vielfalt.',
+      flagPath: '/countries/flags/canada.png',
       historical: false,
       period: '',
-      compatibility: 92
+      compatibility: 86
     },
     personality: {
       personalityId: 'max-stirner',
@@ -2111,14 +2111,14 @@ const it: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'cidade-do-mexico',
-      name: 'Città del Messico (Messico)',
-      category: 'Regione progressista e sociale',
-      description: 'Capitale ed entità federale del Messico, governata dalla sinistra dal 1997 e oggi da Clara Brugada di Morena. Pioniera nella legalizzazione dell\'aborto (2007) e del matrimonio egualitario (2009), con programmi sociali e grande peso urbano, statale e culturale.',
-      flagPath: '/countries/flags/cidade-do-mexico.png',
-      historical: false,
-      period: '',
-      compatibility: 96
+      countryId: 'africa-do-sul-de-mandela',
+      name: 'Sudafrica di Mandela',
+      category: 'Democrazia multirazziale della riconciliazione',
+      description: 'Transizione post-apartheid sotto Nelson Mandela: prime elezioni multirazziali, un governo di unità nazionale, la Costituzione del 1996, la Commissione per la verità e la riconciliazione e una politica economica moderatamente liberale.',
+      flagPath: '/countries/flags/africa-do-sul.gif',
+      historical: true,
+      period: '1994–1999',
+      compatibility: 95
     },
     personality: {
       personalityId: 'enrico-berlinguer',
@@ -2237,14 +2237,14 @@ const it: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'goias',
-      name: 'Goiás (Brasile)',
-      category: 'Regione conservatrice agroesportatrice',
-      description: 'Stato del Centro-Ovest, il Goiás ha un\'economia di agribusiness, miniere e agroindustria, un elettorato conservatore ed evangelico, la più grande rete di scuole a gestione militare del paese e l\'influenza di Brasília nei suoi dintorni.',
-      flagPath: '/countries/flags/goias.png',
-      historical: false,
-      period: '',
-      compatibility: 96
+      countryId: 'eua-de-reagan',
+      name: 'Stati Uniti di Reagan',
+      category: 'Repubblica conservatrice di libero mercato',
+      description: 'Sotto Ronald Reagan, gli Stati Uniti tagliarono le tasse e deregolamentarono l\'economia, affrontarono i sindacati, aumentarono la spesa militare contro l\'Unione Sovietica e diedero voce alla destra religiosa, in una democrazia competitiva con deficit crescenti.',
+      flagPath: '/countries/flags/estados-unidos.gif',
+      historical: true,
+      period: '1981–1989',
+      compatibility: 93
     },
     personality: {
       personalityId: 'silvio-berlusconi',
@@ -2426,14 +2426,14 @@ const it: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'suica-zug',
-      name: 'Zugo (Svizzera)',
-      category: 'Regione cripto-fiscale',
-      description: 'Il più piccolo cantone svizzero e una delle giurisdizioni con meno tasse al mondo, Zugo attira holding e fondazioni con una bassa tassazione, ospita la Crypto Valley attorno a Ethereum e accetta pagamenti di imposte in bitcoin, sotto la democrazia diretta cantonale.',
-      flagPath: '/countries/flags/suica-zug.png',
-      historical: false,
-      period: '',
-      compatibility: 92
+      countryId: 'republica-holandesa',
+      name: 'Repubblica olandese',
+      category: 'Confederazione mercantile tollerante',
+      description: 'Pionieristica repubblica mercantile moderna, le Province Unite erano una confederazione governata da un\'oligarchia commerciale, segnata da tolleranza religiosa, libero scambio e un immenso potere navale e finanziario al suo apice.',
+      flagPath: '/countries/flags/republica-holandesa.png',
+      historical: true,
+      period: '1581–1795',
+      compatibility: 87
     },
     personality: {
       personalityId: 'javier-milei',
@@ -2681,14 +2681,14 @@ const ru: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'madrid',
-      name: 'Мадридское сообщество (Испания)',
-      category: 'Либерально-консервативный регион',
-      description: 'Автономное сообщество вокруг испанской столицы, Мадрид с 1995 года управляется Народной партией и при Изабель Диас Аюсо стал витриной низких налогов, экономической свободы, выбора школы и привлечения капитала и латиноамериканских иммигрантов.',
-      flagPath: '/countries/flags/madrid.png',
+      countryId: 'argentina',
+      name: 'Аргентина',
+      category: 'Федеративная республика с рыночными реформами',
+      description: 'Президентская федеративная республика, Аргентина при Хавьере Милее с 2023 года проводит бюджетную сдержанность, дерегулирование и приватизацию, сохраняя государственные услуги и сближаясь с США и Израилем, порвав с перонизмом.',
+      flagPath: '/countries/flags/argentina.png',
       historical: false,
       period: '',
-      compatibility: 96
+      compatibility: 95
     },
     personality: {
       personalityId: 'boris-yeltsin',
@@ -2933,14 +2933,14 @@ const ru: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'eua-new-hampshire',
-      name: 'Нью-Гэмпшир (Соединенные Штаты)',
-      category: 'Либертарианско-фискальный регион',
-      description: 'Небольшой штат на северо-востоке Соединенных Штатов, Нью-Гэмпшир известен сильной либертарианской культурой, низкими налогами, отсутствием подоходного налога штата и девизом, превозносящим свободу превыше всего.',
-      flagPath: '/countries/flags/eua-new-hampshire.png',
+      countryId: 'suica',
+      name: 'Швейцария',
+      category: 'Либеральная прямая демократия',
+      description: 'Европейская федеративная конфедерация, Швейцария известна прямой демократией, сильной автономией кантонов, историческим нейтралитетом и процветающей экономикой, основанной на финансах, точной промышленности и институциональной стабильности.',
+      flagPath: '/countries/flags/suica.gif',
       historical: false,
       period: '',
-      compatibility: 92
+      compatibility: 85
     },
     personality: {
       personalityId: 'rothbard',
@@ -3125,14 +3125,14 @@ const fr: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'pais-de-gales',
-      name: 'Pays de Galles (Royaume-Uni)',
-      category: 'Nation constitutive travailliste et nationaliste',
-      description: 'Nation constitutive du Royaume-Uni dotée de son propre parlement (Senedd), le Pays de Galles combine bilinguisme officiel gallois-anglais, tradition ouvrière et syndicale postindustrielle, santé publique universelle et un gouvernement nationaliste du Plaid Cymru depuis 2026.',
-      flagPath: '/countries/flags/pais-de-gales.png',
+      countryId: 'belgica',
+      name: 'Belgique',
+      category: 'Monarchie parlementaire fédérale',
+      description: 'Monarchie parlementaire fédérale composée de trois régions et de trois communautés linguistiques, avec des élections compétitives, une large protection sociale et une économie ouverte intégrée à l’Union européenne. La politique nationale combine coalitions multipartites, autonomie régionale et garanties de liberté religieuse.',
+      flagPath: '/countries/flags/belgica.png',
       historical: false,
       period: '',
-      compatibility: 98
+      compatibility: 93
     },
     personality: {
       personalityId: 'albert-camus',
@@ -3188,14 +3188,14 @@ const fr: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'inglaterra',
-      name: 'Angleterre (Royaume-Uni)',
-      category: 'Pays constitutif libéral-conservateur',
-      description: 'Plus grande nation constitutive du Royaume-Uni, l’Angleterre est gouvernée directement par Westminster sans parlement propre, avec une Église d’Angleterre établie, un service public de santé (NHS), un centre financier à Londres, une majorité pour le Brexit et un vote populiste croissant.',
-      flagPath: '/countries/flags/inglaterra.png',
+      countryId: 'franca',
+      name: 'France',
+      category: 'République sociale et républicaine',
+      description: 'République semi-présidentielle européenne, la France combine une forte tradition républicaine et laïque, un État-providence robuste, une économie mixte et un rôle diplomatique, culturel et militaire de premier plan dans l’Union européenne et dans le monde.',
+      flagPath: '/countries/flags/franca.gif',
       historical: false,
       period: '',
-      compatibility: 96
+      compatibility: 95
     },
     personality: {
       personalityId: 'macron',
@@ -3440,14 +3440,14 @@ const fr: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'suica-zug',
-      name: 'Zoug (Suisse)',
-      category: 'Région crypto-fiscale',
-      description: 'Plus petit canton de Suisse et l’une des juridictions les moins imposées au monde, Zoug attire holdings et fondations par une faible fiscalité, abrite la Crypto Valley autour d’Ethereum et accepte le paiement des impôts en bitcoin, sous la démocratie directe cantonale.',
-      flagPath: '/countries/flags/suica-zug.png',
-      historical: false,
-      period: '',
-      compatibility: 94
+      countryId: 'suica-republica-liberal',
+      name: 'Suisse libérale',
+      category: 'République fédérale libérale-radicale',
+      description: 'Premières décennies de l’État fédéral créé en 1848 sous les radicaux : république parlementaire et cantonale, marché intérieur unifié, libre-échange, neutralité armée, armée de milice et conflit avec le catholicisme ultramontain.',
+      flagPath: '/countries/flags/suica.gif',
+      historical: true,
+      period: '1848–1874',
+      compatibility: 93
     },
     personality: {
       personalityId: 'bastiat',
@@ -3569,14 +3569,14 @@ const zh: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'chongqing',
-      name: '重庆（中国）',
-      category: '工业统制型市镇',
-      description: '中国面积最大的直辖市，重庆兼有重工业、汽车生产基地和开往欧洲的货运班列，以及薄熙来的“重庆模式”（公租房、打黑、唱红歌），该模式于2012年终结。',
-      flagPath: '/countries/flags/chongqing.png',
-      historical: false,
-      period: '',
-      compatibility: 99
+      countryId: 'china-de-deng-xiaoping',
+      name: '邓小平时代的中国',
+      category: '改革开放型社会主义',
+      description: '改革开放的中国：共产党保持对权力的垄断，同时实行农业非集体化、设立经济特区、吸引外资，并推动科学和工业现代化。',
+      flagPath: '/countries/flags/china.gif',
+      historical: true,
+      period: '1978–1992',
+      compatibility: 97
     },
     personality: {
       personalityId: 'jiang-zemin',
@@ -3947,14 +3947,14 @@ const zh: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'suica-zug',
-      name: '楚格州（瑞士）',
-      category: '加密财政地区',
-      description: '瑞士最小的州之一，也是全球税率最低的地区之一，楚格以低税吸引控股公司和基金会，是以太坊所在的“加密谷”，接受比特币缴税，实行州直接民主。',
-      flagPath: '/countries/flags/suica-zug.png',
-      historical: false,
-      period: '',
-      compatibility: 95
+      countryId: 'suica-republica-liberal',
+      name: '自由主义时期的瑞士',
+      category: '自由激进派联邦共和国',
+      description: '1848年由激进派建立的联邦国家的最初几十年：议会制州联邦共和国，统一的国内市场、自由贸易、武装中立、民兵军队，以及与越山主义天主教的冲突。',
+      flagPath: '/countries/flags/suica.gif',
+      historical: true,
+      period: '1848–1874',
+      compatibility: 91
     },
     personality: {
       personalityId: 'milton-friedman',
@@ -4010,13 +4010,13 @@ const zh: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'eua-oregon',
-      name: '俄勒冈州（美国）',
-      category: '生态进步地区',
-      description: '西海岸州，俄勒冈实行邮寄投票和公民倡议，环保意识强、宗教色彩在全美最淡之列，毒品和协助死亡法律宽松，经济靠林业、科技和葡萄酒。',
-      flagPath: '/countries/flags/eua-oregon.png',
-      historical: false,
-      period: '',
+      countryId: 'ucrania-territorio-livre',
+      name: '自由地区（乌克兰）',
+      category: '农民民兵无政府主义',
+      description: '在俄国革命期间，马赫诺的自由地区是乌克兰的一场无政府主义实验，有自治的农民公社和民众民兵，既拒绝白军的国家，也拒绝布尔什维克的权力。',
+      flagPath: '/countries/flags/ucrania-territorio-livre.png',
+      historical: true,
+      period: '1918–1921',
       compatibility: 91
     },
     personality: {
@@ -4139,14 +4139,14 @@ const hi: ExampleResult[] = [
       compatibility: 100
     },
     country: {
-      countryId: 'cidade-do-mexico',
-      name: 'मेक्सिको सिटी (मेक्सिको)',
-      category: 'प्रगतिशील सामाजिक क्षेत्र',
-      description: 'राजधानी और संघीय इकाई, 1997 से वाम शासित, अब मोरेना की क्लारा ब्रुगादा; गर्भपात (2007) और समलैंगिक विवाह (2009) वैध करने में अग्रणी, सामाजिक कार्यक्रम और भारी शहरी-सांस्कृतिक वज़न।',
-      flagPath: '/countries/flags/cidade-do-mexico.png',
-      historical: false,
-      period: '',
-      compatibility: 95
+      countryId: 'chile-de-allende',
+      name: 'आयेंदे का चिली',
+      category: 'लोकतांत्रिक-राष्ट्रीयकरण समाजवाद',
+      description: 'आयेंदे की पॉपुलर यूनिटी के तहत चिली ने 1973 के सैन्य तख़्तापलट तक तांबे और बैंकों के राष्ट्रीयकरण, भूमि सुधार और आर्थिक नियोजन से लोकतांत्रिक समाजवाद की कोशिश की।',
+      flagPath: '/countries/flags/chile.gif',
+      historical: true,
+      period: '1970–1973',
+      compatibility: 96
     },
     personality: {
       personalityId: 'jawaharlal-nehru',
@@ -4517,14 +4517,14 @@ const hi: ExampleResult[] = [
       compatibility: 100
     },
     country: {
-      countryId: 'eua-new-hampshire',
-      name: 'न्यू हैम्पशायर (अमेरिका)',
-      category: 'स्वतंत्रतावादी-कर क्षेत्र',
-      description: 'पूर्वोत्तर अमेरिका का छोटा राज्य न्यू हैम्पशायर मज़बूत स्वतंत्रतावादी संस्कृति, कम कराधान, राज्य आयकर न होने और आज़ादी को सबसे ऊपर रखने वाले आदर्श-वाक्य के लिए जाना जाता है।',
-      flagPath: '/countries/flags/eua-new-hampshire.png',
+      countryId: 'suica',
+      name: 'स्विट्ज़रलैंड',
+      category: 'उदार प्रत्यक्ष लोकतंत्र',
+      description: 'यूरोप का संघीय परिसंघ स्विट्ज़रलैंड प्रत्यक्ष लोकतंत्र, कैंटनों की मज़बूत स्वायत्तता, ऐतिहासिक तटस्थता और वित्त, सूक्ष्म उद्योग व संस्थागत स्थिरता पर टिकी समृद्ध अर्थव्यवस्था के लिए मशहूर है।',
+      flagPath: '/countries/flags/suica.gif',
       historical: false,
       period: '',
-      compatibility: 93
+      compatibility: 87
     },
     personality: {
       personalityId: 'robert-nozick',
@@ -4646,14 +4646,14 @@ const ja: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'pais-de-gales',
-      name: "ウェールズ（イギリス）",
-      category: "労働党と民族派の構成国",
-      description: "独自の議会（セネッド）をもつ英国の構成国。ウェールズ語と英語の公用二言語、脱工業の労働と組合の伝統、国民医療、2026年からプライド・カムリの政権。",
-      flagPath: '/countries/flags/pais-de-gales.png',
+      countryId: 'islandia',
+      name: "アイスランド",
+      category: "社会重視の平和共和国",
+      description: "北欧の議会制共和国。安定した民主主義、福祉国家、開かれた市場経済、非常に世俗的で進歩的な社会、制度への高い信頼、常備軍のない平和外交をもつ。",
+      flagPath: '/countries/flags/islandia.png',
       historical: false,
       period: '',
-      compatibility: 98
+      compatibility: 92
     },
     personality: {
       personalityId: 'zohran-mamdani',
@@ -4961,14 +4961,14 @@ const ja: ExampleResult[] = [
       compatibility: 98
     },
     country: {
-      countryId: 'suica-zug',
-      name: "ツーク州（スイス）",
-      category: "暗号資産の租税優遇地域",
-      description: "スイス最小の州で世界有数の低税地域。低税で持株会社や財団を集め、イーサリアムの「クリプトバレー」をもち、納税にビットコインを受け付ける。",
-      flagPath: '/countries/flags/suica-zug.png',
-      historical: false,
-      period: '',
-      compatibility: 95
+      countryId: 'suica-republica-liberal',
+      name: "自由主義期のスイス",
+      category: "自由急進主義の連邦共和国",
+      description: "1848年の連邦国家の最初の数十年。急進派主導の議会制・州の共和国で、統一市場、自由貿易、武装中立、民兵軍、教皇至上派との対立。",
+      flagPath: '/countries/flags/suica.gif',
+      historical: true,
+      period: '1848–1874',
+      compatibility: 91
     },
     personality: {
       personalityId: 'milton-friedman',
