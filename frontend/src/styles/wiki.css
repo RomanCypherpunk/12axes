@@ -190,8 +190,8 @@ html[data-quiz-theme="dark"] .sh .sh-links a:hover,html[data-quiz-theme="dark"] 
 html[data-quiz-theme="dark"] .sh .sh-lang>summary,html[data-quiz-theme="dark"] .sh .sh-theme{border-color:#3A403B;color:#B5B3A8}
 html[data-quiz-theme="dark"] .sh .sh-lang>summary:hover,html[data-quiz-theme="dark"] .sh .sh-theme:hover{background:#232824;color:#F4F1E8}
 html[data-quiz-theme="dark"] .sh .sh-lang-menu,html[data-quiz-theme="dark"] .sh .sh-menu-list{background:#1A1E1B;border-color:#2D332F;box-shadow:0 12px 32px -12px rgba(0,0,0,.7)}
-html[data-quiz-theme="dark"] .sh .sh-links .sh-lang-menu a,html[data-quiz-theme="dark"] .sh .sh-menu-list>a:not(.sh-btn),html[data-quiz-theme="dark"] .sh .sh-menu>summary{color:#ECE8DC}
-html[data-quiz-theme="dark"] .sh .sh-links .sh-lang-menu a:hover,html[data-quiz-theme="dark"] .sh .sh-menu-list>a[aria-current]{background:#232824}
+html[data-quiz-theme="dark"] .sh .sh-lang-menu a,html[data-quiz-theme="dark"] .sh .sh-menu-list>a:not(.sh-btn),html[data-quiz-theme="dark"] .sh .sh-menu>summary{color:#ECE8DC}
+html[data-quiz-theme="dark"] .sh .sh-lang-menu a:hover,html[data-quiz-theme="dark"] .sh .sh-menu-list>a[aria-current]{background:#232824}
 html[data-quiz-theme="dark"] .sh .sh-btn-primary{background:#2E7D5F;color:#F4F1E8}
 html[data-quiz-theme="dark"] .sh .sh-btn-primary:hover{background:#38916F}
 html[data-quiz-theme="dark"] .sh .sh-btn-ghost{border-color:#ECE8DC;color:#ECE8DC}

@@ -21,7 +21,9 @@ export const WIKI_SHELL_CSS =
   IDEOLOGIES_CSS.split('\n')
     .filter((line) => /^(:root|\*|html|body|a\{|\.wrap\{|\.skip|\.foot|\.logo)/.test(line))
     .join('\n') +
-  '\n' +
+  // O filtro pega só a primeira linha do bloco :root. Sem fechar aqui, o cabeçalho fica aninhado nele e as regras
+  // html[data-quiz-theme="dark"] nunca casam.
+  '}\n' +
   SITE_HEADER_CSS;
 
 /** Empacota src/wiki/server.tsx para o Node (uma vez por build). */

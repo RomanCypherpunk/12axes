@@ -15965,5 +15965,21 @@
     "regions": [
       "europe"
     ]
+  },
+  {
+    "id": "sun-tzu",
+    "name": "Sun Tzu",
+    "role": "Mestre da estratégia militar",
+    "category": "teorico",
+    "lifespan": "c. 544–496 a.C.",
+    "description": "General e estrategista chinês a quem se atribui A Arte da Guerra: planejamento calculado, comando disciplinado, espionagem e economia de recursos, evitando guerras longas e preferindo vencer sem combater.",
+    "imagePath": "/personalities/portraits/sun-tzu.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Sun_Tzu",
+    "imageNote": "Retrato de Sun Tzu via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "asia"
+    ]
   }
 ]
