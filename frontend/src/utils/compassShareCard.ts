@@ -98,7 +98,7 @@ function axisLabel(text: string, vertical?: 'left' | 'right'): HTMLElement {
   if (vertical) {
     node.style.setProperty('writing-mode', 'vertical-rl');
     // Em chinês o ideograma fica em pé: girar 180° o deixaria de cabeça para baixo.
-    if (vertical === 'left' && !t.htmlLang.startsWith('zh')) node.style.transform = 'rotate(180deg)';
+    if (vertical === 'left' && !/^(zh|ja)/.test(t.htmlLang)) node.style.transform = 'rotate(180deg)';
   }
   return node;
 }

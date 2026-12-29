@@ -4,7 +4,7 @@
 
 import type { Strings } from '../i18n';
 
-export type WikiLang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh' | 'hi';
+export type WikiLang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'fr' | 'ru' | 'zh' | 'hi' | 'ja';
 export type WikiKind = 'personality' | 'ideology' | 'country' | 'party';
 
 const pct = (value: number): number => Math.round(value);
@@ -78,6 +78,12 @@ const NOUNS: Record<WikiLang, Record<WikiKind, Noun>> = {
     ideology: { plural: 'विचारधाराएँ', of: 'विचारधाराओं', none: 'कोई भी विचारधारा', median: 'विचारधाराओं की माध्यिका' },
     country: { plural: 'देश', of: 'देशों', none: 'कोई भी देश', median: 'देशों की माध्यिका' },
     party: { plural: 'दल', of: 'दलों', none: 'कोई भी दल', median: 'दलों की माध्यिका' }
+  },
+  ja: {
+    personality: { plural: '人物', of: 'の人物', none: 'どの人物も', median: '人物の中央値' },
+    ideology: { plural: 'イデオロギー', of: 'のイデオロギー', none: 'どのイデオロギーも', median: 'イデオロギーの中央値' },
+    country: { plural: '国', of: 'の国', none: 'どの国も', median: '国の中央値' },
+    party: { plural: '政党', of: 'の政党', none: 'どの政党も', median: '政党の中央値' }
   }
 };
 
@@ -326,6 +332,33 @@ const PERSPECTIVE: Record<WikiLang, Perspective> = {
     countriesSectionTitle: 'सबसे क़रीबी देश',
     personalitiesSectionTitle: 'सबसे क़रीबी व्यक्तित्व',
     partiesSectionTitle: 'सबसे क़रीबी दल',
+  }),
+  ja: (n, k) => ({
+    areasGeneralTitle: '総合の一致度',
+    resultsNavAreas: '一致度',
+    axesSectionTitle: '12軸のプロフィール',
+    signatureTitle: `${n}を特徴づけるもの`,
+    signatureUnusualLabel: '最も珍しい立場',
+    signatureCommonLabel: '最も一般的な立場',
+    signatureMedian: k.median,
+    signatureUnusualLead: (pole, percent) => `${n}は、カタログ内${k.of}の${pct(percent)}%より「${pole}」寄りです。`,
+    signatureUnusualLeadMax: (pole) => `カタログ内の${k.none}、${n}ほど「${pole}」寄りではありません。`,
+    signatureUnusualLeadBalanced: (axis, pole, percent) =>
+      `「${axis}」での${n}の立場は中間です。それでもカタログ内${k.of}の${pct(percent)}%より「${pole}」寄りです。`,
+    signatureCommonNote: (pole) => `ここで${n}は多数派と同じ位置にいます。「${pole}」にも反対の極にも傾いていません。`,
+    signatureCommonNoteBalanced: (axis) => `${n}は「${axis}」で中央にあり、カタログ全体も同様です。最も目立たない部分です。`,
+    signatureYou: n,
+    signatureBigCap: (pole) => `${k.of}は、${n}ほど「${pole}」寄りではありません。`,
+    tensionLabel: '内なる緊張',
+    tensionUnique: `カタログに、この2つの立場を併せ持つ${k.plural}はありません。`,
+    tensionRareShort: (count, total) => `この2つを併せ持つ${k.plural}は${total}件中${count}件だけです。`,
+    tensionSentence: (count, a, b) => `「${a}」と「${b}」を併せ持つ${k.plural}は${count}件だけです。${n}の珍しい特徴です。`,
+    tensionSentenceUnique: (a, b) => `カタログに「${a}」と「${b}」を併せ持つ${k.plural}はありません。${n}だけの特徴です。`,
+    signatureCommonLead: (axis) => `「${axis}」での${n}の位置は、カタログの中央値とほぼ同じです。`,
+    closenessYou: n,
+    countriesSectionTitle: '最も近い国',
+    personalitiesSectionTitle: '最も近い人物',
+    partiesSectionTitle: '最も近い政党',
   })
 };
 
@@ -339,7 +372,8 @@ const TENDS: Record<WikiLang, [RegExp, (name: string) => string]> = {
   fr: [/^Vous tendez/, (n) => `${n} tend`],
   ru: [/^Вы склонны/, (n) => `${n}: склонность`],
   zh: [/^你倾向于/, (n) => `${n}倾向于`],
-  hi: [/^आपका झुकाव/, (n) => `${n} का झुकाव`]
+  hi: [/^आपका झुकाव/, (n) => `${n} का झुकाव`],
+  ja: [/^あなたは/, (n) => `${n}は`]
 };
 
 type CompassTexts = Pick<Strings, 'compassSpectrumDescriptions' | 'compassEconomicDescriptions' | 'compassSocialDescriptions'>;
@@ -476,6 +510,16 @@ export const WIKI_TEXT: Record<WikiLang, WikiText> = {
     nearestCountry: 'सबसे क़रीबी देश', compare: 'किसी अन्य प्रोफ़ाइल से तुलना करें', compareYou: 'अपने नतीजे से तुलना करें', ctaTitle: 'और आप किससे मिलते हैं?',
     ctaText: (n) => `प्रश्नोत्तरी दें और 12 अक्षों पर ${n}, विचारधाराओं, देशों और व्यक्तित्वों से अपनी अनुकूलता देखें।`,
     ctaButton: 'टेस्ट दें', all: 'सभी', showing: (s, t) => `${t} में से ${s} दिख रहे हैं`, more: 'और दिखाएँ'
+  },
+  ja: {
+    cardSection: '人物カード',
+    cardLabel: '人物',
+    cardIdeology: '近いイデオロギー',
+    cardAxes: '12の軸',
+    nearestSpectrum: '最も近いスペクトラム', nearestIdeology: '最も近いイデオロギー', nearestPerson: '最も近い人物',
+    nearestCountry: '最も近い国', compare: '他のプロフィールと比較', compareYou: '自分の結果と比較', ctaTitle: 'あなたは誰に似ている？',
+    ctaText: (n) => `診断を受けて、12の軸で${n}やさまざまなイデオロギー、国、人物との一致度を確かめましょう。`,
+    ctaButton: '診断を始める', all: 'すべて', showing: (s, t) => `${t}件中${s}件を表示`, more: 'もっと見る'
   }
 };
 
@@ -542,6 +586,12 @@ export const WIKI_LIST_TEXT: Record<WikiLang, Record<WikiKind, WikiListText>> = 
     ideology: { title: 'राजनीतिक विचारधाराएँ', lead: (c) => `${c} राजनीतिक धाराएँ, हर एक की 12 अक्षों पर पूरी प्रोफ़ाइल।`, search: 'विचारधारा खोजें', panel: 'सभी विचारधाराएँ', empty: 'कोई विचारधारा नहीं मिली।' },
     country: { title: 'देश और शासन', lead: (c) => `${c} देश, क्षेत्र और ऐतिहासिक शासन, हर एक की 12 अक्षों पर पूरी प्रोफ़ाइल।`, search: 'देश या शासन खोजें', panel: 'सभी देश', empty: 'कोई देश नहीं मिला।' },
     party: { title: 'दल और संगठन', lead: (c) => `${c} दल, आंदोलन और संगठन, हर एक की 12 अक्षों पर पूरी प्रोफ़ाइल।`, search: 'दल या देश खोजें', panel: 'सभी दल', empty: 'कोई दल नहीं मिला।' }
+  },
+  ja: {
+    personality: { title: '政治的人物', lead: (c) => `${c}人の指導者、思想家、活動家。全員に12軸の完全なプロフィールがあります。`, search: '名前や肩書きで検索', panel: 'すべての人物', empty: '人物が見つかりません。' },
+    ideology: { title: '政治イデオロギー', lead: (c) => `${c}の政治思想。すべてに12軸の完全なプロフィールがあります。`, search: 'イデオロギーを検索', panel: 'すべてのイデオロギー', empty: 'イデオロギーが見つかりません。' },
+    country: { title: '国と体制', lead: (c) => `${c}の国、地域、歴史上の体制。すべてに12軸の完全なプロフィールがあります。`, search: '国や体制を検索', panel: 'すべての国', empty: '国が見つかりません。' },
+    party: { title: '政党と組織', lead: (c) => `${c}の政党、運動、組織。すべてに12軸の完全なプロフィールがあります。`, search: '政党や国を検索', panel: 'すべての政党', empty: '政党が見つかりません。' }
   }
 };
 
@@ -555,7 +605,8 @@ export const WIKI_ARCHETYPES_TEXT: Record<WikiLang, { title: string; lead: strin
   it: { title: "Archetipi politici", lead: "I {n} archetipi a cui può indicare il tuo risultato. Clicca su uno per vedere a cosa dà valore.", pageTitle: "Archetipi politici: i {n} profili di 12 Axes | 12 Axes", pageDescription: "Scopri i {n} archetipi politici di 12 Axes e a cosa dà valore ciascuno in politica, società ed economia. Trova il tuo con il test gratuito." },
   ru: { title: "Политические архетипы", lead: "{n} архетипов, на которые может указать ваш результат. Нажмите на любой, чтобы узнать, что он ценит.", pageTitle: "Политические архетипы: {n} профилей 12 Axes | 12 Axes", pageDescription: "Познакомьтесь с {n} политическими архетипами 12 Axes и тем, что каждый ценит в политике, обществе и экономике. Узнайте свой в бесплатном тесте." },
   zh: { title: "政治原型", lead: "测试结果可能指向的{n}种原型。点击任意一个，看看它看重什么。", pageTitle: "政治原型：12 Axes 的{n}种画像 | 12 Axes", pageDescription: "认识 12 Axes 的{n}种政治原型，了解它们在政治、社会和经济上看重什么。到免费测试中找出你的原型。" },
-  hi: { title: "राजनीतिक आर्केटाइप", lead: "{n} आर्केटाइप जिनकी ओर आपका नतीजा इशारा कर सकता है। किसी पर क्लिक करके देखें कि वह किसे महत्व देता है।", pageTitle: "राजनीतिक आर्केटाइप: 12 Axes की {n} प्रोफ़ाइलें | 12 Axes", pageDescription: "12 Axes के {n} राजनीतिक आर्केटाइप जानें और देखें कि हर एक राजनीति, समाज और अर्थव्यवस्था में किसे महत्व देता है। मुफ़्त टेस्ट में अपना खोजें।" }
+  hi: { title: "राजनीतिक आर्केटाइप", lead: "{n} आर्केटाइप जिनकी ओर आपका नतीजा इशारा कर सकता है। किसी पर क्लिक करके देखें कि वह किसे महत्व देता है।", pageTitle: "राजनीतिक आर्केटाइप: 12 Axes की {n} प्रोफ़ाइलें | 12 Axes", pageDescription: "12 Axes के {n} राजनीतिक आर्केटाइप जानें और देखें कि हर एक राजनीति, समाज और अर्थव्यवस्था में किसे महत्व देता है। मुफ़्त टेस्ट में अपना खोजें।" },
+  ja: { title: "政治アーキタイプ", lead: "診断結果が示しうる{n}のアーキタイプ。クリックすると、何を大切にするかがわかります。", pageTitle: "政治アーキタイプ：12 Axesの{n}の人物像 | 12 Axes", pageDescription: "12 Axesの{n}の政治アーキタイプと、政治・社会・経済で大切にするものを紹介します。無料の診断で自分のアーキタイプを見つけましょう。" }
 };
 
 /** Textos da página /ideal-country; `{n}` é o número de países ideais. */
@@ -568,7 +619,8 @@ export const WIKI_IDEAL_COUNTRIES_TEXT: Record<WikiLang, { title: string; lead: 
   it: { title: "Paese ideale", lead: "I {n} paesi ideali a cui può indicare il tuo risultato. Clicca su uno per vedere com’è quella società.", pageTitle: "Paesi ideali: le {n} società di 12 Axes | 12 Axes", pageDescription: "Scopri i {n} paesi ideali di 12 Axes, società immaginate dalle combinazioni dei 12 assi politici. Trova il tuo con il test gratuito." },
   ru: { title: "Идеальная страна", lead: "{n} идеальных стран, на которые может указать ваш результат. Нажмите на любую, чтобы увидеть, каково это общество.", pageTitle: "Идеальные страны: {n} обществ 12 Axes | 12 Axes", pageDescription: "Познакомьтесь с {n} идеальными странами 12 Axes, вымышленными обществами, построенными из сочетаний 12 политических осей. Узнайте свою в бесплатном тесте." },
   zh: { title: "理想国家", lead: "测试结果可能指向的{n}个理想国家。点击任意一个，看看那是怎样的社会。", pageTitle: "理想国家：12 Axes 的{n}种社会 | 12 Axes", pageDescription: "认识 12 Axes 的{n}个理想国家，它们是根据12个政治轴的组合构想出的社会。到免费测试中找出你的理想国家。" },
-  hi: { title: "आदर्श देश", lead: "{n} आदर्श देश जिनकी ओर आपका नतीजा इशारा कर सकता है। किसी पर क्लिक करके देखें कि वह समाज कैसा है।", pageTitle: "आदर्श देश: 12 Axes के {n} समाज | 12 Axes", pageDescription: "12 Axes के {n} आदर्श देश जानें, जो 12 राजनीतिक अक्षों के संयोजनों से गढ़े गए काल्पनिक समाज हैं। मुफ़्त टेस्ट में अपना खोजें।" }
+  hi: { title: "आदर्श देश", lead: "{n} आदर्श देश जिनकी ओर आपका नतीजा इशारा कर सकता है। किसी पर क्लिक करके देखें कि वह समाज कैसा है।", pageTitle: "आदर्श देश: 12 Axes के {n} समाज | 12 Axes", pageDescription: "12 Axes के {n} आदर्श देश जानें, जो 12 राजनीतिक अक्षों के संयोजनों से गढ़े गए काल्पनिक समाज हैं। मुफ़्त टेस्ट में अपना खोजें।" },
+  ja: { title: "理想の国", lead: "診断結果が示しうる{n}の理想の国。クリックすると、どんな社会かがわかります。", pageTitle: "理想の国：12 Axesの{n}の社会 | 12 Axes", pageDescription: "12の政治的な軸の組み合わせから構想した、12 Axesの{n}の理想の国を紹介します。無料の診断で自分の理想の国を見つけましょう。" }
 };
 
 /** Textos do botão "Filtrar" das listas. */
@@ -595,7 +647,8 @@ export const WIKI_FILTER_TEXT: Record<WikiLang, WikiFilterText> = {
   ru: { title: 'Фильтр', archetype: 'Архетип', clear: 'Сбросить', religion: 'Религия', era: 'Эпоха', current: 'Современные', historical: 'Исторические', regionLabel: 'Регион', regions: { latam: 'Латинская Америка', europe: 'Северная Америка и Европа', asia: 'Азия и Австралия', global: 'Весь мир' }, religions: { catholic: 'Католицизм', protestant: 'Протестантизм', orthodox: 'Православие', sunni: 'Суннитский ислам', shia: 'Шиитский ислам', judaism: 'Иудаизм', buddhism: 'Буддизм', hinduism: 'Индуизм', other: 'Другая', none: 'Без религии' } },
   fr: { title: 'Filtrer', archetype: 'Archétype', clear: 'Effacer les filtres', religion: 'Religion', era: 'Époque', current: 'Actuel', historical: 'Historique', regionLabel: 'Région', regions: { latam: 'Amérique latine', europe: 'Amérique du Nord et Europe', asia: 'Asie et Australie', global: 'Le monde entier' }, religions: { catholic: 'Catholicisme', protestant: 'Protestantisme', orthodox: 'Orthodoxie', sunni: 'Islam sunnite', shia: 'Islam chiite', judaism: 'Judaïsme', buddhism: 'Bouddhisme', hinduism: 'Hindouisme', other: 'Autre', none: 'Sans religion' } },
   zh: { title: '筛选', archetype: '原型', clear: '清除筛选', religion: '宗教', era: '时代', current: '现今', historical: '历史', regionLabel: '地区', regions: { latam: '拉丁美洲', europe: '北美和欧洲', asia: '亚洲和澳大利亚', global: '全世界' }, religions: { catholic: '天主教', protestant: '新教', orthodox: '东正教', sunni: '伊斯兰教逊尼派', shia: '伊斯兰教什叶派', judaism: '犹太教', buddhism: '佛教', hinduism: '印度教', other: '其他', none: '无宗教' } },
-  hi: { title: 'फ़िल्टर', archetype: 'आर्केटाइप', clear: 'फ़िल्टर हटाएँ', religion: 'धर्म', era: 'युग', current: 'मौजूदा', historical: 'ऐतिहासिक', regionLabel: 'क्षेत्र', regions: { latam: 'लैटिन अमेरिका', europe: 'उत्तरी अमेरिका और यूरोप', asia: 'एशिया और ऑस्ट्रेलिया', global: 'पूरी दुनिया' }, religions: { catholic: 'कैथोलिक', protestant: 'प्रोटेस्टेंट', orthodox: 'ऑर्थोडॉक्स', sunni: 'सुन्नी इस्लाम', shia: 'शिया इस्लाम', judaism: 'यहूदी धर्म', buddhism: 'बौद्ध धर्म', hinduism: 'हिंदू धर्म', other: 'अन्य', none: 'कोई धर्म नहीं' } }
+  hi: { title: 'फ़िल्टर', archetype: 'आर्केटाइप', clear: 'फ़िल्टर हटाएँ', religion: 'धर्म', era: 'युग', current: 'मौजूदा', historical: 'ऐतिहासिक', regionLabel: 'क्षेत्र', regions: { latam: 'लैटिन अमेरिका', europe: 'उत्तरी अमेरिका और यूरोप', asia: 'एशिया और ऑस्ट्रेलिया', global: 'पूरी दुनिया' }, religions: { catholic: 'कैथोलिक', protestant: 'प्रोटेस्टेंट', orthodox: 'ऑर्थोडॉक्स', sunni: 'सुन्नी इस्लाम', shia: 'शिया इस्लाम', judaism: 'यहूदी धर्म', buddhism: 'बौद्ध धर्म', hinduism: 'हिंदू धर्म', other: 'अन्य', none: 'कोई धर्म नहीं' } },
+  ja: { title: '絞り込み', archetype: 'アーキタイプ', clear: '絞り込みを解除', religion: '宗教', era: '時代', current: '現代', historical: '歴史上', regionLabel: '地域', regions: { latam: 'ラテンアメリカ', europe: '北米と欧州', asia: 'アジアと豪州', global: '全世界' }, religions: { catholic: 'カトリック', protestant: 'プロテスタント', orthodox: '正教会', sunni: 'イスラム教スンナ派', shia: 'イスラム教シーア派', judaism: 'ユダヤ教', buddhism: '仏教', hinduism: 'ヒンドゥー教', other: 'その他', none: '無宗教' } }
 };
 
 
@@ -614,5 +667,6 @@ export const WIKI_VALUES_TEXT: Record<WikiLang, WikiValuesText> = {
   fr: { title: 'Valeurs politiques', lead: (c) => `Les ${c} valeurs que peut indiquer votre résultat, en 8 catégories, avec la position de chacune sur les axes.`, search: 'Chercher une valeur', panel: 'Toutes les valeurs', empty: 'Aucune valeur trouvée.', pageTitle: (c, k) => `Valeurs politiques : ${c} valeurs en ${k} catégories | 12 Axes`, pageDescription: (c, k) => `Les ${c} valeurs politiques de 12 Axes en ${k} catégories, avec la position de chacune sur les axes. Découvrez les vôtres dans le test gratuit.` },
   ru: { title: 'Политические ценности', lead: (c) => `Все ${c} ценностей, на которые может указать ваш результат, в 8 категориях, с положением каждой на осях.`, search: 'Искать ценность', panel: 'Все ценности', empty: 'Ничего не найдено.', pageTitle: (c, k) => `Политические ценности: ${c} ценностей в ${k} категориях | 12 Axes`, pageDescription: (c, k) => `Все ${c} политических ценностей 12 Axes в ${k} категориях, с положением каждой на осях. Узнайте свои в бесплатном тесте.` },
   zh: { title: '政治价值观', lead: (c) => `测试结果可能指向的${c}种价值观，分为8类，附各自在坐标轴上的位置。`, search: '搜索价值观', panel: '全部价值观', empty: '没有找到价值观。', pageTitle: (c, k) => `政治价值观：${k}类共${c}种 | 12 Axes`, pageDescription: (c, k) => `12 Axes的${c}种政治价值观，分为${k}类，附各自在坐标轴上的位置。到免费测试中找出你的价值观。` },
-  hi: { title: 'राजनीतिक मूल्य', lead: (c) => `सभी ${c} मूल्य जिनकी ओर आपका नतीजा इशारा कर सकता है, 8 श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ।`, search: 'मूल्य खोजें', panel: 'सभी मूल्य', empty: 'कोई मूल्य नहीं मिला।', pageTitle: (c, k) => `राजनीतिक मूल्य: ${k} श्रेणियों में ${c} मूल्य | 12 Axes`, pageDescription: (c, k) => `12 Axes के सभी ${c} राजनीतिक मूल्य ${k} श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ। मुफ़्त टेस्ट में अपने मूल्य जानें।` }
+  hi: { title: 'राजनीतिक मूल्य', lead: (c) => `सभी ${c} मूल्य जिनकी ओर आपका नतीजा इशारा कर सकता है, 8 श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ।`, search: 'मूल्य खोजें', panel: 'सभी मूल्य', empty: 'कोई मूल्य नहीं मिला।', pageTitle: (c, k) => `राजनीतिक मूल्य: ${k} श्रेणियों में ${c} मूल्य | 12 Axes`, pageDescription: (c, k) => `12 Axes के सभी ${c} राजनीतिक मूल्य ${k} श्रेणियों में, अक्षों पर हर एक की स्थिति के साथ। मुफ़्त टेस्ट में अपने मूल्य जानें।` },
+  ja: { title: '政治的価値観', lead: (c) => `診断結果が示しうる${c}の価値観を8つの分類に分け、各軸での位置とともに紹介します。`, search: '価値観を検索', panel: 'すべての価値観', empty: '価値観が見つかりません。', pageTitle: (c, k) => `政治的価値観：${k}分類の${c}項目 | 12 Axes`, pageDescription: (c, k) => `12 Axesの${c}の政治的価値観を${k}分類に分け、各軸での位置とともに紹介します。無料の診断で自分の価値観を見つけましょう。` }
 };

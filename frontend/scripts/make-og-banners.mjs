@@ -34,7 +34,8 @@ const LANGS = {
   fr: { lines: ['Connais-tu', 'vraiment ton', 'idéologie', 'politique ?'], green: 2, ...latin() },
   ru: { lines: ['Вы правда', 'знаете свою', 'политическую', 'идеологию?'], green: 2, font: 'Manrope Bold', fontfile: fontsource('manrope', 'manrope-cyrillic-700-normal.woff'), size: 64 },
   zh: { lines: ['你真的了解', '自己的', '政治意识', '形态吗？'], green: 2, font: 'Microsoft YaHei UI Bold', fontfile: win('msyhbd.ttc'), size: 66 },
-  hi: { lines: ['क्या आप सच में', 'अपनी राजनीतिक', 'विचारधारा को', 'जानते हैं?'], green: 2, font: 'Nirmala UI Bold', fontfile: win('NIRMALAB.TTF'), size: 58 }
+  hi: { lines: ['क्या आप सच में', 'अपनी राजनीतिक', 'विचारधारा को', 'जानते हैं?'], green: 2, font: 'Nirmala UI Bold', fontfile: win('NIRMALAB.TTF'), size: 58 },
+  ja: { lines: ['あなたは本当に', '自分の政治', 'イデオロギーを', '知っていますか？'], green: 2, font: 'Yu Gothic Bold', fontfile: win('YuGothB.ttc'), size: 60 }
 };
 
 function latin() {

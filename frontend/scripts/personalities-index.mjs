@@ -14,6 +14,7 @@ import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
 import { HI } from './locales/hi.mjs';
+import { JA } from './locales/ja.mjs';
 
 // Ordem das áreas no catálogo (a mesma do mockup de docs/).
 export const AREA_ORDER = ['politico', 'teorico', 'filosofo', 'economista', 'intelectual', 'ativista', 'religioso', 'empresario'];
@@ -47,6 +48,7 @@ AREA_LABELS.ru = { ...AREA_LABELS.en, ...RU.areaLabels };
 AREA_LABELS.fr = { ...AREA_LABELS.en, ...FR.areaLabels };
 AREA_LABELS.zh = { ...AREA_LABELS.en, ...ZH.areaLabels };
 AREA_LABELS.hi = { ...AREA_LABELS.en, ...HI.areaLabels };
+AREA_LABELS.ja = { ...AREA_LABELS.en, ...JA.areaLabels };
 
 const STR = {
   pt: {
@@ -133,6 +135,7 @@ STR.ru = { ...STR.en, ...RU.personalitiesIndex };
 STR.fr = { ...STR.en, ...FR.personalitiesIndex };
 STR.zh = { ...STR.en, ...ZH.personalitiesIndex };
 STR.hi = { ...STR.en, ...HI.personalitiesIndex };
+STR.ja = { ...STR.en, ...JA.personalitiesIndex };
 
 export function initials(name) {
   const words = name.replace(/[.,]/g, '').split(/\s+/).filter((w) => /^\p{Lu}/u.test(w));
@@ -151,7 +154,7 @@ export function catalogHead(L, { site, basePath, title, description, ogType, ogI
     <meta name="theme-color" content="#F4F1E8" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
-    <meta name="copyright" content="${{ pt: '© 2026 12 Axes. Todos os direitos reservados', en: '© 2026 12 Axes. All rights reserved', es: '© 2026 12 Axes. Todos los derechos reservados', de: '© 2026 12 Axes. Alle Rechte vorbehalten', it: '© 2026 12 Axes. Tutti i diritti riservati', ru: '© 2026 12 Axes. Все права защищены', fr: '© 2026 12 Axes. Tous droits réservés', zh: '© 2026 12 Axes. 版权所有', hi: '© 2026 12 Axes. सर्वाधिकार सुरक्षित' }[L.locale]}" />
+    <meta name="copyright" content="${{ pt: '© 2026 12 Axes. Todos os direitos reservados', en: '© 2026 12 Axes. All rights reserved', es: '© 2026 12 Axes. Todos los derechos reservados', de: '© 2026 12 Axes. Alle Rechte vorbehalten', it: '© 2026 12 Axes. Tutti i diritti riservati', ru: '© 2026 12 Axes. Все права защищены', fr: '© 2026 12 Axes. Tous droits réservés', zh: '© 2026 12 Axes. 版权所有', hi: '© 2026 12 Axes. सर्वाधिकार सुरक्षित', ja: '© 2026 12 Axes. All rights reserved' }[L.locale]}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${url}" />
     <link rel="alternate" hreflang="pt-BR" href="${site}${basePath}" />
@@ -163,6 +166,7 @@ export function catalogHead(L, { site, basePath, title, description, ogType, ogI
     <link rel="alternate" hreflang="fr" href="${site}/fr${basePath}" />
     <link rel="alternate" hreflang="zh-Hans" href="${site}/zh${basePath}" />
     <link rel="alternate" hreflang="hi" href="${site}/hi${basePath}" />
+    <link rel="alternate" hreflang="ja" href="${site}/ja${basePath}" />
     <link rel="alternate" hreflang="x-default" href="${site}/en${basePath}" />
     ${iconLinks()}
     <meta property="og:type" content="${ogType}" />

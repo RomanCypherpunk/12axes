@@ -15,7 +15,8 @@ const TEXT = {
   fr: { placeholder: 'Rechercher un profil…', none: 'Aucun résultat', kinds: { i: 'Idéologie', p: 'Personnalité', c: 'Pays', t: 'Parti' } },
   ru: { placeholder: 'Поиск профилей…', none: 'Ничего не найдено', kinds: { i: 'Идеология', p: 'Личность', c: 'Страна', t: 'Партия' } },
   zh: { placeholder: '搜索档案…', none: '没有结果', kinds: { i: '意识形态', p: '人物', c: '国家', t: '政党' } },
-  hi: { placeholder: 'प्रोफ़ाइल खोजें…', none: 'कोई परिणाम नहीं', kinds: { i: 'विचारधारा', p: 'व्यक्तित्व', c: 'देश', t: 'दल' } }
+  hi: { placeholder: 'प्रोफ़ाइल खोजें…', none: 'कोई परिणाम नहीं', kinds: { i: 'विचारधारा', p: 'व्यक्तित्व', c: 'देश', t: 'दल' } },
+  ja: { placeholder: 'プロフィールを検索…', none: '結果がありません', kinds: { i: 'イデオロギー', p: '人物', c: '国', t: '政党' } }
 };
 
 const SEARCH_ICON =
@@ -55,7 +56,7 @@ export const SITE_SEARCH_SCRIPT = String.raw`(function(){
 var box=document.querySelector('.sh-search');if(!box)return;
 var input=box.querySelector('input'),list=box.querySelector('ul'),cfg=JSON.parse(box.getAttribute('data-search')),items=null,pending=null,shown=[],active=-1;
 var FOLD={'ł':'l','ø':'o','đ':'d','ı':'i','æ':'ae','œ':'oe','ß':'ss'};
-function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[łøđıæœß]/g,function(c){return FOLD[c]}).replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
+function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC').toLowerCase().replace(/[łøđıæœß]/g,function(c){return FOLD[c]}).replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
 function keys(s){var w=norm(s).split(' ').filter(Boolean);return{w:w,c:w.join('')}}
 function tier(q,n){if(n.c===q.c)return 0;if(n.c.indexOf(q.c)===0)return 1;if(q.w.every(function(x){return n.w.some(function(y){return y.indexOf(x)===0})}))return 2;if(n.c.indexOf(q.c)>-1)return 3;return -1}
 function load(){if(items)return Promise.resolve();if(!pending)pending=fetch(cfg.url).then(function(r){return r.json()}).then(function(d){items=d.map(function(r){return{k:r[0],id:r[1],name:r[2],sub:r[3],key:keys(r[2])}})}).catch(function(){pending=null});return pending}

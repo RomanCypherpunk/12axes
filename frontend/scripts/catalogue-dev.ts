@@ -33,14 +33,14 @@ export function catalogueDevPlugin({ only }: { only?: string[] } = {}): Plugin {
       server.middlewares.use(async (req, res, next) => {
         if (req.method !== 'GET' && req.method !== 'HEAD') return next();
         const path = (req.url ?? '/').split('?')[0].replace(/\/+$/, '');
-        const catalogue = /^\/(?:en\/|es\/|de\/|it\/|ru\/|fr\/|zh\/|hi\/)?(?:ideologies|personalities|countries|parties|books|values|livros|report|terms|privacy|refund)(?:\/[a-z0-9-]+)?(?:\.html)?$/.test(path);
+        const catalogue = /^\/(?:en\/|es\/|de\/|it\/|ru\/|fr\/|zh\/|hi\/|ja\/)?(?:ideologies|personalities|countries|parties|books|values|livros|report|terms|privacy|refund)(?:\/[a-z0-9-]+)?(?:\.html)?$/.test(path);
         const stylesheet = /^\/(?:ideologies|personalities|countries|parties|profile|books|policy|wiki-shell)\.css$/.test(path);
-        const treeData = /^\/tree-data\/(?:pt|en|es|de|it|ru|fr|zh|hi)-(?:ideologies|personalities|countries|parties)\.json$/.test(path);
-        const searchIndex = /^\/search-index\/(?:pt|en|es|de|it|ru|fr|zh|hi)\.json$/.test(path);
+        const treeData = /^\/tree-data\/(?:pt|en|es|de|it|ru|fr|zh|hi|ja)-(?:ideologies|personalities|countries|parties)\.json$/.test(path);
+        const searchIndex = /^\/search-index\/(?:pt|en|es|de|it|ru|fr|zh|hi|ja)\.json$/.test(path);
         if (!catalogue && !stylesheet && !treeData && !searchIndex) return next();
 
         try {
-          const locale = /^\/search-index\/(\w+)\.json$/.exec(path)?.[1] ?? /^\/(en|es|de|it|ru|fr|zh|hi)(?:\/|$)/.exec(path)?.[1] ?? 'pt';
+          const locale = /^\/search-index\/(\w+)\.json$/.exec(path)?.[1] ?? /^\/(en|es|de|it|ru|fr|zh|hi|ja)(?:\/|$)/.exec(path)?.[1] ?? 'pt';
           if (!generations.has(locale)) {
             generations.set(locale, run(process.execPath, [STRIP_TYPES, join(scripts, 'generate-pages.mjs'), '--catalogue-only', `--locales=${locale}`, ...(only ? [`--only=${only.join(',')}`] : [])]));
           }

@@ -1,7 +1,7 @@
 import type { PremiumRanking, RankingRow } from '../types/quiz';
 import { resolveIdeologyColor } from './ideologyColors';
 
-type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr' | 'zh' | 'hi';
+type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr' | 'zh' | 'hi' | 'ja';
 type Kind = keyof PremiumRanking;
 
 interface SheetText {
@@ -68,6 +68,12 @@ const TEXT: Record<Lang, Record<Kind, SheetText>> = {
     personalities: { name: 'व्यक्तित्व', subject: 'व्यक्तित्व', hasHistorical: false },
     countries: { name: 'देश', subject: 'देश', hasHistorical: true },
     parties: { name: 'दल', subject: 'दल', hasHistorical: true }
+  },
+  ja: {
+    ideologies: { name: 'イデオロギー', subject: 'イデオロギー', hasHistorical: false },
+    personalities: { name: '人物', subject: '人物', hasHistorical: false },
+    countries: { name: '国', subject: '国', hasHistorical: true },
+    parties: { name: '政党', subject: '政党', hasHistorical: true }
   }
 };
 
@@ -80,7 +86,8 @@ const COLUMNS: Record<Lang, { position: string; category: string; historical: st
   ru: { position: 'Позиция', category: 'Категория', historical: 'Исторический', compatibility: 'Совместимость', yes: 'Да', no: 'Нет' },
   fr: { position: 'Rang', category: 'Catégorie', historical: 'Historique', compatibility: 'Compatibilité', yes: 'Oui', no: 'Non' },
   zh: { position: '排名', category: '类别', historical: '历史', compatibility: '匹配度', yes: '是', no: '否' },
-  hi: { position: 'स्थान', category: 'श्रेणी', historical: 'ऐतिहासिक', compatibility: 'अनुकूलता', yes: 'हाँ', no: 'नहीं' }
+  hi: { position: 'स्थान', category: 'श्रेणी', historical: 'ऐतिहासिक', compatibility: 'अनुकूलता', yes: 'हाँ', no: 'नहीं' },
+  ja: { position: '順位', category: '分類', historical: '歴史上', compatibility: '一致度', yes: 'はい', no: 'いいえ' }
 };
 
 export interface RankingSheet {

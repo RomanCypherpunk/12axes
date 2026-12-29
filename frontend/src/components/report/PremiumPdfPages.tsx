@@ -212,7 +212,7 @@ export function PremiumPdfPages({ premium, axes, axisResults, topName, closing }
                     <p>{role.intro}</p>
                     {role.lines.map((line) => (
                       <p key={line.axisId}>
-                        {P.roleAxis[line.axisId]}{LANG === 'zh' ? '' : ' '}{line.text}
+                        {P.roleAxis[line.axisId]}{LANG === 'zh' || LANG === 'ja' ? '' : ' '}{line.text}
                       </p>
                     ))}
                   </li>

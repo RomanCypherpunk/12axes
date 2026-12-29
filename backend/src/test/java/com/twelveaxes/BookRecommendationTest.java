@@ -152,6 +152,12 @@ class BookRecommendationTest {
     }
 
     @Test
+    void everyBookHasAJapaneseTitle() {
+        assertThat(dataService.getBooks().values())
+                .allSatisfy(book -> assertThat(book.title().get("ja")).as(book.personalityId()).isNotBlank());
+    }
+
+    @Test
     void everyBookHasAHindiTitle() {
         assertThat(dataService.getBooks().values())
                 .allSatisfy(book -> assertThat(book.title().get("hi")).as(book.personalityId()).isNotBlank());

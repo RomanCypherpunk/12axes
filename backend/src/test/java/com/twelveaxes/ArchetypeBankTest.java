@@ -15,7 +15,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 class ArchetypeBankTest {
     static final List<String> THEMES = List.of("economia", "comercio", "estrutura", "representacao", "controle-social",
             "sociedade", "nacao", "geopolitica", "tecnologia");
-    static final List<String> LANGS = List.of("pt", "en", "es", "de", "it", "ru", "fr", "zh", "hi");
+    static final List<String> LANGS = List.of("pt", "en", "es", "de", "it", "ru", "fr", "zh", "hi", "ja");
 
     @Autowired
     private QuizDataService dataService;

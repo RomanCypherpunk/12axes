@@ -1,0 +1,752 @@
+[
+  {
+    "id": "autonomia",
+    "term": "自治権",
+    "definition": "上位の政府の許可を求めずに、自分たちの問題を自分で決める権限。",
+    "match": [
+      "自治権",
+      "自治的"
+    ]
+  },
+  {
+    "id": "constituicao",
+    "term": "憲法",
+    "definition": "国や州の最も重要な法律。ほかのすべての法律は憲法に従わなければならない。",
+    "match": [
+      "憲法"
+    ]
+  },
+  {
+    "id": "secessao",
+    "term": "分離独立",
+    "definition": "ある地域が国から離れて独立すること。",
+    "match": [
+      "分離独立"
+    ]
+  },
+  {
+    "id": "quilombolas",
+    "term": "キロンボーラ",
+    "definition": "キロンボと呼ばれる共同体を築いた、奴隷にされた人々の子孫。土地と伝統を守り続けている。",
+    "match": []
+  },
+  {
+    "id": "anular",
+    "term": "無効化・覆すこと",
+    "definition": "法律や決定を取り消し、その効力をなくすこと。",
+    "match": [
+      "無効にでき",
+      "覆せる"
+    ]
+  },
+  {
+    "id": "stf",
+    "term": "最高裁判所",
+    "definition": "国の最上位の裁判所。法律や政府の行為が憲法に反していないかを判断する。",
+    "match": []
+  },
+  {
+    "id": "referendo",
+    "term": "国民投票",
+    "definition": "国民が直接、法律に賛成か反対かを投票で決めること。",
+    "match": [
+      "国民投票"
+    ]
+  },
+  {
+    "id": "cassacao",
+    "term": "解職（リコール）",
+    "definition": "任期が終わる前に政治家を職から退かせること。",
+    "match": [
+      "解職"
+    ]
+  },
+  {
+    "id": "limite_mandatos",
+    "term": "任期制限",
+    "definition": "同じ人が同じ職を決められた回数を超えて務められないようにする規則。",
+    "match": [
+      "任期の制限"
+    ]
+  },
+  {
+    "id": "voto_universal",
+    "term": "普通選挙",
+    "definition": "所得、学歴、性別、人種で排除せず、すべての成人が投票できる仕組み。",
+    "match": [
+      "普通選挙"
+    ]
+  },
+  {
+    "id": "autoritario",
+    "term": "権威主義体制",
+    "definition": "権力が少数の手に集中し、反対する自由がほとんど、またはまったくない政治体制。",
+    "match": [
+      "権威主義"
+    ]
+  },
+  {
+    "id": "toque_recolher",
+    "term": "外出禁止令",
+    "definition": "特定の時間帯に外出することを政府が禁じる措置。",
+    "match": [
+      "外出禁止令"
+    ]
+  },
+  {
+    "id": "eutanasia",
+    "term": "安楽死",
+    "definition": "治る見込みのない病の人が苦しみを避けるために、本人の求めに応じて命を終える手助けをすること。",
+    "match": [
+      "安楽死"
+    ]
+  },
+  {
+    "id": "reconhecimento_facial",
+    "term": "顔認識",
+    "definition": "カメラに映った顔をデータベースの写真と照合して人物を特定する技術。",
+    "match": [
+      "顔認識"
+    ]
+  },
+  {
+    "id": "faccoes",
+    "term": "犯罪組織",
+    "definition": "地域や違法な活動を支配することが多い、組織化された犯罪集団。",
+    "match": [
+      "犯罪組織"
+    ]
+  },
+  {
+    "id": "poliamor",
+    "term": "ポリアモリー",
+    "definition": "関係する全員が知り、同意したうえで、同時に複数の人と恋愛関係を持つこと。",
+    "match": [
+      "ポリアモリー"
+    ]
+  },
+  {
+    "id": "relacao_aberta",
+    "term": "開かれた関係",
+    "definition": "互いにほかのパートナーを持ってよいと合意している関係。",
+    "match": [
+      "開かれた関係"
+    ]
+  },
+  {
+    "id": "linguagem_neutra",
+    "term": "ジェンダー中立的な言葉",
+    "definition": "「彼・彼女」のように男女を区別せずに話したり書いたりする表現。",
+    "match": [
+      "ジェンダー中立的な言葉"
+    ]
+  },
+  {
+    "id": "identidade_genero",
+    "term": "性自認",
+    "definition": "生まれたときの性別にかかわらず、自分を男性、女性、その両方、またはどちらでもないと認識すること。",
+    "match": [
+      "性自認"
+    ]
+  },
+  {
+    "id": "lgbt",
+    "term": "LGBT",
+    "definition": "レズビアン、ゲイ、バイセクシュアル、トランスジェンダーの頭文字。",
+    "match": [
+      "LGBT"
+    ]
+  },
+  {
+    "id": "cotas_raciais",
+    "term": "人種別優先枠",
+    "definition": "大学の定員や職の一部を、特定の人種集団の人に割り当てること。",
+    "match": [
+      "人種別優先枠"
+    ]
+  },
+  {
+    "id": "multicultural",
+    "term": "多文化",
+    "definition": "多様な文化、言語、宗教の人々が、それぞれの伝統を保ちながら共に暮らす状態。",
+    "match": [
+      "多文化"
+    ]
+  },
+  {
+    "id": "ataque_preventivo",
+    "term": "先制攻撃",
+    "definition": "相手が攻撃を準備していると考え、先に敵を攻撃すること。",
+    "match": [
+      "先制攻撃"
+    ]
+  },
+  {
+    "id": "desarmamento",
+    "term": "軍縮",
+    "definition": "特定の兵器を減らす、またはなくすための国家間の合意。",
+    "match": [
+      "軍縮"
+    ]
+  },
+  {
+    "id": "armas_autonomas",
+    "term": "自律型致死兵器",
+    "definition": "人ではなくコンピューターが判断し、自ら標的を選んで攻撃する兵器。",
+    "match": [
+      "自律型の致死兵器"
+    ]
+  },
+  {
+    "id": "dissuadir",
+    "term": "抑止",
+    "definition": "報復が深刻になることを示して、相手に攻撃を思いとどまらせること。",
+    "match": [
+      "抑止"
+    ]
+  },
+  {
+    "id": "crimes_guerra",
+    "term": "戦争犯罪",
+    "definition": "民間人への攻撃や捕虜の虐待など、戦争のルールの重大な違反。",
+    "match": [
+      "戦争犯罪"
+    ]
+  },
+  {
+    "id": "onu",
+    "term": "国際連合",
+    "definition": "平和、人権、協力のために、ほぼすべての国が参加する組織。",
+    "match": [
+      "国連"
+    ]
+  },
+  {
+    "id": "genocidio",
+    "term": "ジェノサイド",
+    "definition": "ある民族や宗教の集団を滅ぼす意図で、組織的に殺害や迫害を行うこと。",
+    "match": [
+      "ジェノサイド"
+    ]
+  },
+  {
+    "id": "missoes_paz",
+    "term": "平和維持活動",
+    "definition": "紛争地域の秩序を保つため、国際的な調整のもとで国外に派遣される部隊の活動。",
+    "match": [
+      "平和維持活動"
+    ]
+  },
+  {
+    "id": "sancoes",
+    "term": "制裁",
+    "definition": "貿易の停止や海外資産の凍結など、国に対する経済的な懲罰。",
+    "match": [
+      "制裁"
+    ]
+  },
+  {
+    "id": "aliancas_militares",
+    "term": "軍事同盟",
+    "definition": "一国が攻撃されたら他の国が助けるという、相互防衛の国家間合意。",
+    "match": [
+      "軍事同盟"
+    ]
+  },
+  {
+    "id": "alinhamento_automatico",
+    "term": "自動的な追随",
+    "definition": "個別に判断せず、常に他国や陣営の立場に従うこと。",
+    "match": [
+      "自動的な追随"
+    ]
+  },
+  {
+    "id": "tratado_internacional",
+    "term": "国際条約",
+    "definition": "双方が守ると約束した規則を定める、国家間の正式な合意。",
+    "match": [
+      "国際条約"
+    ]
+  },
+  {
+    "id": "potencias",
+    "term": "大国",
+    "definition": "軍事、経済、政治の面で非常に大きな力を持つ国。",
+    "match": [
+      "大国"
+    ]
+  },
+  {
+    "id": "redistribuir",
+    "term": "再分配",
+    "definition": "税や法律、公的な制度を通じて、多く持つ人から取り、少ない人に配ること。",
+    "match": [
+      "再分配"
+    ]
+  },
+  {
+    "id": "estrategico",
+    "term": "戦略的",
+    "definition": "エネルギー、石油、水、技術など、国の運営や防衛に欠かせない分野や企業。",
+    "match": [
+      "戦略的に重要な",
+      "戦略分野",
+      "戦略的な"
+    ]
+  },
+  {
+    "id": "estatais",
+    "term": "国有企業",
+    "definition": "政府が支配する企業。",
+    "match": [
+      "国有企業"
+    ]
+  },
+  {
+    "id": "reforma_agraria",
+    "term": "農地改革",
+    "definition": "大規模な農地を分割し、耕したい人に土地を与えること。",
+    "match": [
+      "農地改革"
+    ]
+  },
+  {
+    "id": "sindicatos",
+    "term": "労働組合",
+    "definition": "賃金や労働条件を、働く人の集団を代表して交渉する組織。",
+    "match": [
+      "労働組合"
+    ]
+  },
+  {
+    "id": "renda_basica",
+    "term": "最低所得",
+    "definition": "基本的な生活水準を保障するため、困窮する人に国が定期的に支給するお金。",
+    "match": [
+      "最低所得"
+    ]
+  },
+  {
+    "id": "bolsa_familia",
+    "term": "ボルサ・ファミリア",
+    "definition": "低所得世帯に毎月一定額を支給するブラジル連邦政府の制度。",
+    "match": []
+  },
+  {
+    "id": "estabilidade_servidores",
+    "term": "終身雇用の身分保障",
+    "definition": "正規の公務員を解雇することを非常に難しくする規則。",
+    "match": [
+      "終身雇用"
+    ]
+  },
+  {
+    "id": "subsidiar",
+    "term": "補助金",
+    "definition": "費用を下げたり利益を増やしたりするため、公的資金で活動を支援すること。",
+    "match": [
+      "補助金"
+    ]
+  },
+  {
+    "id": "banco_central",
+    "term": "中央銀行",
+    "definition": "国の通貨を管理し、政策金利を決める公的機関。",
+    "match": [
+      "中央銀行"
+    ]
+  },
+  {
+    "id": "taxa_juros",
+    "term": "金利",
+    "definition": "借りたお金の値段。金利が高いと借り入れが高くつき物価は抑えられやすく、低いと逆になる。",
+    "match": [
+      "金利"
+    ]
+  },
+  {
+    "id": "inflacao",
+    "term": "インフレ",
+    "definition": "物価が全体的に上がり続け、お金で買えるものが減ること。原因には通貨の増発、需要、コストなど諸説ある。",
+    "match": [
+      "インフレ"
+    ]
+  },
+  {
+    "id": "carga_tributaria",
+    "term": "租税負担",
+    "definition": "経済規模に対する、人々や企業が払う税の合計。",
+    "match": []
+  },
+  {
+    "id": "arrecadacao",
+    "term": "税収",
+    "definition": "政府が税として集めるお金。",
+    "match": [
+      "税収",
+      "政府の収入"
+    ]
+  },
+  {
+    "id": "recessao",
+    "term": "不況",
+    "definition": "経済が縮小する時期。生産が減り、失業が増えやすい。",
+    "match": [
+      "不況"
+    ]
+  },
+  {
+    "id": "cambio",
+    "term": "為替レート",
+    "definition": "ドルなど他の通貨と比べた、自国通貨の値段。",
+    "match": [
+      "為替レート"
+    ]
+  },
+  {
+    "id": "criptomoedas",
+    "term": "暗号資産",
+    "definition": "ビットコインのように、政府や中央銀行が発行しないデジタル通貨。",
+    "match": [
+      "暗号資産"
+    ]
+  },
+  {
+    "id": "economia_planejada",
+    "term": "計画経済",
+    "definition": "何をどれだけ、いくらで生産するかを政府が決める仕組み。",
+    "match": [
+      "国家が計画する経済"
+    ]
+  },
+  {
+    "id": "livre_mercado",
+    "term": "自由市場",
+    "definition": "政府の干渉が少なく、売り手と買い手の自由な取引で価格と生産が決まる仕組み。",
+    "match": [
+      "自由市場"
+    ]
+  },
+  {
+    "id": "campeas_nacionais",
+    "term": "ナショナル・チャンピオン",
+    "definition": "世界で成長し競争できるよう、政府が選んで支援する大型の国内企業。",
+    "match": [
+      "有力な国内企業"
+    ]
+  },
+  {
+    "id": "regulacao",
+    "term": "規制",
+    "definition": "経済活動の行い方を定める政府のルール。",
+    "match": [
+      "規制"
+    ]
+  },
+  {
+    "id": "tarifas",
+    "term": "関税",
+    "definition": "輸入品にかけて価格を高くする税。",
+    "match": [
+      "関税"
+    ]
+  },
+  {
+    "id": "livre_comercio",
+    "term": "自由貿易",
+    "definition": "関税や障壁がほとんど、またはまったくない国家間の貿易。",
+    "match": [
+      "自由貿易"
+    ]
+  },
+  {
+    "id": "soberania_economica",
+    "term": "経済主権",
+    "definition": "他国に依存せず、自国の経済を自ら決める力。",
+    "match": [
+      "経済的な主権"
+    ]
+  },
+  {
+    "id": "multinacionais",
+    "term": "多国籍企業",
+    "definition": "複数の国で同時に事業を行う企業。",
+    "match": [
+      "多国籍企業"
+    ]
+  },
+  {
+    "id": "integracao_economica",
+    "term": "経済統合",
+    "definition": "貿易、投資、共通の規則を通じて各国の経済を近づけること。",
+    "match": [
+      "経済の統合"
+    ]
+  },
+  {
+    "id": "cadeias_suprimento",
+    "term": "供給網",
+    "definition": "原材料から完成品まで、ものを作るのに必要なすべての工程。",
+    "match": [
+      "供給網"
+    ]
+  },
+  {
+    "id": "transgenicos",
+    "term": "遺伝子組み換え作物",
+    "definition": "害虫への耐性を持たせるなど、研究室で遺伝子を改変した作物。",
+    "match": [
+      "遺伝子組み換え"
+    ]
+  },
+  {
+    "id": "agrotoxicos",
+    "term": "農薬",
+    "definition": "害虫や植物の病気を防ぐために作物に使う化学物質。",
+    "match": [
+      "農薬"
+    ]
+  },
+  {
+    "id": "edicao_genetica",
+    "term": "遺伝子編集",
+    "definition": "生物のDNAを改変して、性質を直したり変えたりすること。",
+    "match": [
+      "遺伝子編集"
+    ]
+  },
+  {
+    "id": "embrioes",
+    "term": "胚",
+    "definition": "受精後の最初の数週間にあたる、人の発生のごく初期の段階。",
+    "match": [
+      "胚"
+    ]
+  },
+  {
+    "id": "implantes_cerebrais",
+    "term": "脳インプラント",
+    "definition": "脳の信号を読み取ったり、精神活動を刺激したりするため脳に埋め込む装置。",
+    "match": [
+      "脳インプラント"
+    ]
+  },
+  {
+    "id": "ia",
+    "term": "人工知能",
+    "definition": "文章の理解や画像の認識など、通常は人の知能が必要な作業をこなすコンピュータープログラム。",
+    "match": [
+      "AI"
+    ]
+  },
+  {
+    "id": "automacao",
+    "term": "自動化",
+    "definition": "人がしていた仕事を機械やソフトウェアに行わせること。",
+    "match": [
+      "自動化"
+    ]
+  },
+  {
+    "id": "carne_cultivada",
+    "term": "培養肉",
+    "definition": "動物を丸ごと育てて殺すことなく、動物の細胞から研究室で作る肉。",
+    "match": [
+      "培養肉"
+    ]
+  },
+  {
+    "id": "espionagem",
+    "term": "諜報活動",
+    "definition": "他国や企業、個人の情報を秘密裏に入手すること。",
+    "match": [
+      "諜報活動"
+    ]
+  },
+  {
+    "id": "arsenais",
+    "term": "兵器庫（軍備）",
+    "definition": "国が保有する兵器の総体。",
+    "match": [
+      "軍備"
+    ]
+  },
+  {
+    "id": "interesse_nacional",
+    "term": "国益",
+    "definition": "安全、経済、国際的影響力など、政府が国全体にとってよいと考えるもの。",
+    "match": [
+      "国益"
+    ]
+  },
+  {
+    "id": "organismos_internacionais",
+    "term": "国際機関",
+    "definition": "国連やWTOのように、共通の課題に取り組むため複数の国がつくる機関。",
+    "match": [
+      "国際機関"
+    ]
+  },
+  {
+    "id": "cidadao_mundo",
+    "term": "世界市民",
+    "definition": "ある国の一員である前に、人類全体の一員だと感じる人。",
+    "match": [
+      "世界市民"
+    ]
+  },
+  {
+    "id": "congresso",
+    "term": "議会",
+    "definition": "国の法律を作る、選挙で選ばれた機関。",
+    "match": [
+      "議会"
+    ]
+  },
+  {
+    "id": "alternancia_poder",
+    "term": "政権交代",
+    "definition": "選挙を経て、異なる政党が交代で政権を担うこと。",
+    "match": [
+      "政党が交代して"
+    ]
+  },
+  {
+    "id": "assembleia_popular",
+    "term": "民衆の集会",
+    "definition": "代表を選ぶ代わりに、人々が集まって直接決める開かれた会合。",
+    "match": [
+      "民衆の集会"
+    ]
+  },
+  {
+    "id": "criminalizar",
+    "term": "犯罪化",
+    "definition": "法律で刑罰を定め、ある行為を犯罪にすること。",
+    "match": [
+      "犯罪にすべき"
+    ]
+  },
+  {
+    "id": "legalizar",
+    "term": "合法化",
+    "definition": "それまで禁じられていたことを法律で認めること。",
+    "match": [
+      "合法化"
+    ]
+  },
+  {
+    "id": "industrializacao",
+    "term": "工業化",
+    "definition": "工場や機械でより多く生産する経済へと変えること。",
+    "match": [
+      "工業化"
+    ]
+  },
+  {
+    "id": "mineracao",
+    "term": "採掘",
+    "definition": "金、鉄、ニオブなどの鉱物を地中から取り出すこと。",
+    "match": [
+      "採掘"
+    ]
+  },
+  {
+    "id": "pecuaria",
+    "term": "畜産",
+    "definition": "肉や乳などを得るために牛などの家畜を育てること。",
+    "match": [
+      "畜産"
+    ]
+  },
+  {
+    "id": "penas_alternativas",
+    "term": "刑務所以外の手段",
+    "definition": "社会奉仕、罰金、電子監視装置など、収監に代わる刑罰。",
+    "match": [
+      "刑務所以外の手段"
+    ]
+  },
+  {
+    "id": "cidadania",
+    "term": "国籍",
+    "definition": "投票や旅券の取得などの権利を与える、国との法的なつながり。",
+    "match": [
+      "国籍"
+    ]
+  },
+  {
+    "id": "regularizar",
+    "term": "合法的な在留資格",
+    "definition": "その国で暮らし、働くことを公に認める許可。",
+    "match": [
+      "在留資格"
+    ]
+  },
+  {
+    "id": "programas_sociais",
+    "term": "社会保障制度",
+    "definition": "所得支援や公営住宅など、困っている人への政府の金銭的・現物的な支援。",
+    "match": [
+      "社会保障制度"
+    ]
+  },
+  {
+    "id": "luta_armada",
+    "term": "武装闘争",
+    "definition": "ゲリラのように、武器を使って政府を倒したり権力を握ったりすること。",
+    "match": [
+      "武装闘争"
+    ]
+  },
+  {
+    "id": "gastos_publicos",
+    "term": "公共支出",
+    "definition": "給与、公共工事、医療、年金など、政府が使うすべてのお金。",
+    "match": [
+      "公共支出",
+      "支出"
+    ]
+  },
+  {
+    "id": "jornada_trabalho",
+    "term": "労働時間",
+    "definition": "1日または1週間に働く時間の長さ。",
+    "match": [
+      "労働時間"
+    ]
+  },
+  {
+    "id": "minerais_raros",
+    "term": "希少鉱物",
+    "definition": "レアアースなど、入手が難しく、携帯電話、電池、電気自動車、兵器に使われる鉱物。",
+    "match": [
+      "希少鉱物"
+    ]
+  },
+  {
+    "id": "energia_nuclear",
+    "term": "原子力",
+    "definition": "主にウランの原子核を分裂させて作る電力。大気汚染は少ないが、放射性廃棄物が出る。",
+    "match": [
+      "原子力"
+    ]
+  },
+  {
+    "id": "ultraprocessados",
+    "term": "超加工食品",
+    "definition": "着色料や保存料などの添加物を多く使った工場製の食品。清涼飲料水や袋菓子など。",
+    "match": [
+      "超加工食品"
+    ]
+  },
+  {
+    "id": "tratamentos_naturais",
+    "term": "自然療法",
+    "definition": "お茶、薬草、鍼など、工場製の医薬品を使わない健康法。",
+    "match": [
+      "自然療法"
+    ]
+  }
+]

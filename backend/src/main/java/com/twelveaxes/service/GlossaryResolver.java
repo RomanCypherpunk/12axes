@@ -56,9 +56,16 @@ public final class GlossaryResolver {
     }
 
     // Só casa palavra inteira: "IA" não pode sublinhar o meio de "ideia".
+    // Chines e japones nao separam palavras com espaco: la o trecho casa em qualquer posicao.
+    private static final Pattern CJK = Pattern.compile("[\\p{IsHan}\\p{IsHiragana}\\p{IsKatakana}]");
+
+    // Kana e ideograma não contam como continuação da palavra: em "AIと" o termo "AI" casa.
+    private static final String WORD_CHAR = "[\\p{L}\\p{M}\\p{N}&&[^\\p{IsHan}\\p{IsHiragana}\\p{IsKatakana}]]";
+
     private static Pattern compile(String match) {
+        String quoted = Pattern.quote(match);
         return Pattern.compile(
-                "(?<![\\p{L}\\p{M}\\p{N}])" + Pattern.quote(match) + "(?![\\p{L}\\p{M}\\p{N}])",
+                CJK.matcher(match).find() ? quoted : "(?<!" + WORD_CHAR + ")" + quoted + "(?!" + WORD_CHAR + ")",
                 Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE
         );
     }

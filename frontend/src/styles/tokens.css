@@ -252,6 +252,21 @@ a {
   letter-spacing: normal !important;
 }
 
+/* Japonês: como no chinês, a fonte CJK é a do aparelho (nada é baixado). */
+:root:lang(ja) {
+  --font-display: "Sora", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  --font-body: "Poppins", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+}
+
+:root:lang(ja) h1 .e-accent {
+  display: inline-block;
+}
+
+:root:lang(ja) .e-lang-code,
+:root:lang(ja) .sh-lang-code {
+  white-space: nowrap;
+}
+
 /* Chinês: Sora e Poppins não têm ideogramas; usa a fonte CJK do próprio aparelho (nada é baixado). */
 :root:lang(zh) {
   --font-display: "Sora", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;

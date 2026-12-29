@@ -250,12 +250,15 @@ public class IdeologyMatcherService {
         boolean fr = QuizDataService.LANG_FR.equals(lang);
         boolean zh = QuizDataService.LANG_ZH.equals(lang);
         boolean hi = QuizDataService.LANG_HI.equals(lang);
+        boolean ja = QuizDataService.LANG_JA.equals(lang);
         DescriptionParts parts = splitDescription(cleanDescription(rawDescription));
         StringBuilder description = new StringBuilder(parts.summary());
         if (!parts.summary().endsWith(".") && !parts.summary().endsWith("。") && !parts.summary().endsWith("।")) {
-            description.append(zh ? "。" : hi ? "।" : ".");
+            description.append(zh || ja ? "。" : hi ? "।" : ".");
         }
-        description.append(hi
+        description.append(ja
+                ? "一致度は、あなたの回答がこのプロフィールにどれだけ近いかを示します。"
+                : hi
                 ? " अनुकूलता बताती है कि आपके जवाब इस प्रोफ़ाइल के कितने क़रीब हैं।"
                 : zh
                 ? "匹配度表示你的回答与这一画像有多接近。"

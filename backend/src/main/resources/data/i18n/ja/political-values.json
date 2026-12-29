@@ -1,0 +1,694 @@
+[
+  {
+    "id": "economicos",
+    "label": "経済"
+  },
+  {
+    "id": "socialismo-de-mercado",
+    "name": "市場社会主義",
+    "description": "公有または集団所有の企業が市場で競争し、全体計画がある一方、価格はおおむね自由。"
+  },
+  {
+    "id": "capitalismo-de-estado",
+    "name": "国家資本主義",
+    "description": "国家の指揮下の市場と利潤。国家が計画し戦略部門を握り、民間企業と併存する。"
+  },
+  {
+    "id": "desenvolvimentismo",
+    "name": "開発主義",
+    "description": "公共投資と計画で国を工業化し、成長するまで国内産業を保護する。"
+  },
+  {
+    "id": "liberalismo-social",
+    "name": "社会自由主義",
+    "description": "市場を基本に、不可欠なサービスを全員に保障し、格差を抑えるルールを設ける。"
+  },
+  {
+    "id": "pragmatismo",
+    "name": "実用主義",
+    "description": "公有と民営、計画と市場、保護と開放のどれにも固執せず、個別に判断する。"
+  },
+  {
+    "id": "sindicalismo",
+    "name": "サンディカリスム",
+    "description": "労働組合と労働者組織が経済を組織し、生産を運営して部門ごとに交渉する。"
+  },
+  {
+    "id": "social-democracia",
+    "name": "社会民主主義",
+    "description": "市場経済に、手厚い社会保障、幅広い公共サービス、所得再分配を併せる。"
+  },
+  {
+    "id": "distributismo",
+    "name": "分配主義",
+    "description": "財産が大企業や単一の中枢に集中せず、家族と小生産者に広く分散する。"
+  },
+  {
+    "id": "liberalismo",
+    "name": "自由主義",
+    "description": "私有財産と自由競争を経済の土台とし、明確なルールと限定的な介入を置く。"
+  },
+  {
+    "id": "nacional-liberalismo",
+    "name": "国民自由主義",
+    "description": "国内は自由市場と小さな国家、対外開放は国益に照らして判断する。"
+  },
+  {
+    "id": "ordoliberalismo",
+    "name": "オルド自由主義",
+    "description": "競争を守り独占を防ぐ確固たるルールの中の自由市場。"
+  },
+  {
+    "id": "liberal-desenvolvimentismo",
+    "name": "自由主義的開発主義",
+    "description": "市場と民間の力が成長を担い、産業とインフラには的を絞った公的支援を行う。"
+  },
+  {
+    "id": "corporativismo",
+    "name": "協調組合主義",
+    "description": "経済部門を使用者と労働者の組合に組織し、国の生産を交渉で調整する。"
+  },
+  {
+    "id": "liberalismo-austriaco",
+    "name": "オーストリア学派の自由主義",
+    "description": "自由な価格と個人の選択、強い私有財産、経済への最小限の干渉。"
+  },
+  {
+    "id": "liberalismo-classico",
+    "name": "古典的自由主義",
+    "description": "自由市場、私有財産、自由貿易。国家は法、契約、治安の維持に専念する。"
+  },
+  {
+    "id": "sociedade",
+    "label": "社会"
+  },
+  {
+    "id": "tradicionalismo-religioso",
+    "name": "宗教的伝統主義",
+    "description": "信仰と受け継いだ伝統が社会を支え、慣習と法を導くべきと考える。"
+  },
+  {
+    "id": "moderado",
+    "name": "穏健派",
+    "description": "慣習の伝統と変化、宗教と世俗のいずれにも明確に傾かない。"
+  },
+  {
+    "id": "progressismo",
+    "name": "進歩主義",
+    "description": "慣習の変化と個人の権利の拡大を支持し、宗教と公的生活を分ける。"
+  },
+  {
+    "id": "politicos",
+    "label": "代表制"
+  },
+  {
+    "id": "autocracia",
+    "name": "独裁制",
+    "description": "自由な選挙も制度的な制約もなく、権力が一人や一集団に集中する。"
+  },
+  {
+    "id": "anarquismo",
+    "name": "アナキズム",
+    "description": "中央政府なしに、自発的な合意と自主管理で社会を組織する。"
+  },
+  {
+    "id": "anarcocapitalismo",
+    "name": "アナルコ・キャピタリズム",
+    "description": "国家なき社会で、治安、司法などすべてを契約と私有財産で提供する。"
+  },
+  {
+    "id": "minarquismo",
+    "name": "最小国家主義",
+    "description": "公権力を治安、司法、防衛だけに縮小する。"
+  },
+  {
+    "id": "democracia",
+    "name": "代表民主主義",
+    "description": "自由な選挙で選ばれた政府が、権利の保障と権力の制限の下で統治する。"
+  },
+  {
+    "id": "conselhos",
+    "name": "評議会共産主義",
+    "description": "下から選ばれた労働者と共同体の評議会が意思を決める。"
+  },
+  {
+    "id": "monarquismo-absoluto",
+    "name": "絶対主義",
+    "description": "王や独裁者一人が、選挙も憲法の制約もなく全権を握る。"
+  },
+  {
+    "id": "tecnocracia",
+    "name": "テクノクラシー",
+    "description": "政治的対立ではなく、専門家と技術的知見が決定を導く。"
+  },
+  {
+    "id": "federalismo",
+    "name": "連邦主義",
+    "description": "権力を中央政府と自治的な地域で分ける。"
+  },
+  {
+    "id": "confederalismo",
+    "name": "国家連合主義",
+    "description": "主権をもつ地域や民族が盟約で結ばれ、中央は弱い。"
+  },
+  {
+    "id": "municipalismo",
+    "name": "自治体主義",
+    "description": "強い分権。重要な政治決定は都市と地域共同体が担い、互いに調整する。"
+  },
+  {
+    "id": "comunalismo",
+    "name": "コミューン主義",
+    "description": "中央国家なしに、経済と決定を共有して自治する地域共同体。"
+  },
+  {
+    "id": "neocameralismo",
+    "name": "新官房学",
+    "description": "領土を企業のように運営し、経営陣が株主に責任を負う。"
+  },
+  {
+    "id": "aristocracia",
+    "name": "貴族制",
+    "description": "出自、伝統、認められた功績で選ばれたエリートが統治する。"
+  },
+  {
+    "id": "partocracia",
+    "name": "党支配制",
+    "description": "一党または支配政党が国家と社会を統制する。"
+  },
+  {
+    "id": "teocracia",
+    "name": "神権政治",
+    "description": "宗教指導者や宗教法による統治。"
+  },
+  {
+    "id": "externa",
+    "label": "地政学"
+  },
+  {
+    "id": "imperialismo",
+    "name": "帝国主義",
+    "description": "武力と政治で他の地域や民族への影響や支配を広げる。"
+  },
+  {
+    "id": "realismo-politico",
+    "name": "政治的現実主義",
+    "description": "国家間の関係は理想ではなく利益と力で動くとする。"
+  },
+  {
+    "id": "neutralidade-armada",
+    "name": "武装中立",
+    "description": "他国の戦争に加わらず、自国防衛のための強い軍を保つ。"
+  },
+  {
+    "id": "pacifismo",
+    "name": "平和主義",
+    "description": "戦争と軍事力を手段とせず、平和と交渉を最優先する。"
+  },
+  {
+    "id": "internacionalismo",
+    "name": "国際協調主義",
+    "description": "共通の機関と協定を通じた国際協力と開かれた貿易。"
+  },
+  {
+    "id": "isolacionismo",
+    "name": "孤立主義",
+    "description": "対外同盟や紛争に関わらず、国内に集中し、国境をより閉じる。"
+  },
+  {
+    "id": "tecnologicos",
+    "label": "技術"
+  },
+  {
+    "id": "primitivismo",
+    "name": "原始主義",
+    "description": "産業技術と現代技術を拒み、自然に近い小規模な生活を選ぶ。"
+  },
+  {
+    "id": "ambientalismo",
+    "name": "環境主義",
+    "description": "環境保護の制約の範囲で技術を受け入れる。"
+  },
+  {
+    "id": "cosmopolitismo",
+    "name": "コスモポリタニズム",
+    "description": "人類を一つの共同体とみなし、開かれた国境と移動の自由を支持する。"
+  },
+  {
+    "id": "multiculturalismo",
+    "name": "多文化主義",
+    "description": "一国に複数の文化が共存し、それぞれの伝統を保つことを尊ぶ。"
+  },
+  {
+    "id": "nacionalismo-etnico",
+    "name": "民族ナショナリズム",
+    "description": "国民は共通の出自と血統で定義され、移民は厳しく制限すべきとする。"
+  },
+  {
+    "id": "nao-intervencionismo",
+    "name": "不干渉主義",
+    "description": "他国の問題に干渉せず、国境の外の戦争や関与を避ける。"
+  },
+  {
+    "id": "democracia-direta",
+    "name": "直接民主主義",
+    "description": "重要事項を国民投票などで市民が直接決め、権力を分散する。"
+  },
+  {
+    "id": "liberalismo-pragmatico",
+    "name": "実利的自由主義",
+    "description": "市場を経済の土台とし、状況に応じた実践的な調整と適度な開放を行う。"
+  },
+  {
+    "id": "fascismo",
+    "name": "ファシズム",
+    "description": "強い国家と単一政党。国民を個人の上に置き、経済と社会を統制する。"
+  },
+  {
+    "id": "hipercentralismo",
+    "name": "超中央集権主義",
+    "description": "全権力が中央政府に集中し、地域や都市の自治はない。"
+  },
+  {
+    "id": "centralismo",
+    "name": "中央集権主義",
+    "description": "強い中央政府が要点を決め、地域と都市はこれに従う。"
+  },
+  {
+    "id": "unitarismo",
+    "name": "単一国家主義",
+    "description": "単一国家の中央が重要事項を決め、行政と一部の判断を地方に委ねる。"
+  },
+  {
+    "id": "regionalismo",
+    "name": "地域主義",
+    "description": "共通の中央を保つ国家の中で、地域に自治を認める。"
+  },
+  {
+    "id": "patchwork",
+    "name": "パッチワーク",
+    "description": "主に民間が運営し、独自のルールをもつ主権都市と共同体の集まり。"
+  },
+  {
+    "id": "territorial",
+    "label": "国家構造"
+  },
+  {
+    "id": "libertarianismo",
+    "name": "リバタリアニズム",
+    "description": "国家は私生活に立ち入らず、法は少なく監視は弱く、個人の自由が広い。"
+  },
+  {
+    "id": "liberalismo-social-civil",
+    "name": "社会的自由主義",
+    "description": "市民的自由を法で守り、国家が権利を保障して権力の濫用を抑える。"
+  },
+  {
+    "id": "legalismo",
+    "name": "法治主義",
+    "description": "法の枠内の自由と秩序。国家は不在でも監視的でもなく、権利を保障し規則を執行する。"
+  },
+  {
+    "id": "paternalismo",
+    "name": "父権的保護主義",
+    "description": "国家が経済支援と慣習の擁護で市民を守り導き、本人の選択に反してもそうする。"
+  },
+  {
+    "id": "moralismo",
+    "name": "道徳主義",
+    "description": "法が多くは宗教に由来する慣習と道徳を強制し、背くものを罰する。"
+  },
+  {
+    "id": "securitismo",
+    "name": "治安至上主義",
+    "description": "治安と秩序を最優先し、制度の枠内で警察、監視、処罰を強化する。"
+  },
+  {
+    "id": "regimentalismo",
+    "name": "規律主義",
+    "description": "服従、秩序、強い指揮をもつ規律ある階層社会で、参加は少ない。"
+  },
+  {
+    "id": "totalismo",
+    "name": "全面統制主義",
+    "description": "経済から私生活まで国家がすべてを支配し、異論を許さない。"
+  },
+  {
+    "id": "controle-social",
+    "label": "統制"
+  },
+  {
+    "id": "intervencionismo",
+    "name": "介入主義",
+    "description": "国の利益や価値を守るため、政治的・軍事的に国外へ介入する。"
+  },
+  {
+    "id": "globalismo",
+    "name": "グローバリズム",
+    "description": "国連などの世界的機関で協力し、各国で決定とルールを共有する。"
+  },
+  {
+    "id": "messianismo",
+    "name": "使命主義",
+    "description": "国の宗教的・歴史的使命が、信仰、価値、運命の拡大を正当化する。"
+  },
+  {
+    "id": "colonialismo",
+    "name": "植民地主義",
+    "description": "海外領土を占領・統治し、入植して現地の人々を従属させる。"
+  },
+  {
+    "id": "nacionalismo",
+    "name": "ナショナリズム",
+    "description": "他国との貿易を含め、自国の利益と主権を優先する。"
+  },
+  {
+    "id": "nacionalismo-civico",
+    "name": "市民的ナショナリズム",
+    "description": "出自を問わず、同じ法と制度を共有する市民の共同体が国民である。"
+  },
+  {
+    "id": "nacionalismo-cultural",
+    "name": "文化的ナショナリズム",
+    "description": "国民は文化、言語、慣習であり、保存し、新参者にも受け入れさせるべきとする。"
+  },
+  {
+    "id": "nacionalismo-religioso",
+    "name": "宗教的ナショナリズム",
+    "description": "国のアイデンティティは信仰にあり、国家はそれを守り広めるべきとする。"
+  },
+  {
+    "id": "pan-islamismo",
+    "name": "汎イスラム主義",
+    "description": "ムスリム共同体は国境を超え、信仰で結ばれた一つの国民である。"
+  },
+  {
+    "id": "tribalismo",
+    "name": "部族主義",
+    "description": "忠誠は国家や国民より先に、氏族、部族、出身共同体に向かう。"
+  },
+  {
+    "id": "individualismo",
+    "name": "個人主義",
+    "description": "個人は国民や集団より先にあり、自ら選ぶ自律と自由をもつ。"
+  },
+  {
+    "id": "comunitarismo",
+    "name": "共同体主義",
+    "description": "家族、地域、伝統といった地域共同体の価値と絆が社会生活に意味を与える。"
+  },
+  {
+    "id": "nacionalismo-regional",
+    "name": "地域ナショナリズム",
+    "description": "独自の言語、歴史、自治をもつ地域のアイデンティティを国家より優先する。"
+  },
+  {
+    "id": "nacao",
+    "label": "国民"
+  },
+  {
+    "id": "patriotismo",
+    "name": "愛国主義",
+    "description": "民族や宗教によらず、自国と制度、象徴を愛し忠誠を尽くす。"
+  },
+  {
+    "id": "nacionalismo-anticolonial",
+    "name": "反植民地ナショナリズム",
+    "description": "外国支配に抗して国民を打ち立てる。解放、主権、自立的発展。"
+  },
+  {
+    "id": "nacionalismo-modernizador",
+    "name": "近代化ナショナリズム",
+    "description": "強い国家、自国産業、技術進歩の近代化で大国に並び、超えようとする。"
+  },
+  {
+    "id": "socialismo",
+    "name": "プロレタリア国際主義",
+    "description": "階級の連帯は国民に優先し、労働者を結ぶのは国境でなく労働と平等。"
+  },
+  {
+    "id": "socialismo-de-estado",
+    "name": "労働者ナショナリズム",
+    "description": "国民とは労働者階級であり、強い集権国家が労働者に仕え、経済を統制し社会を導く。"
+  },
+  {
+    "id": "agrarianismo",
+    "name": "農本主義",
+    "description": "農村生活と農業を社会の土台とし、土地は耕す者の手にあるべきとする。"
+  },
+  {
+    "id": "tecnocapitalismo",
+    "name": "テクノ資本主義",
+    "description": "技術革新と大手テック企業が進歩を推し進め、市場は自由で規制は少ない。"
+  },
+  {
+    "id": "cybercomunismo",
+    "name": "サイバー共産主義",
+    "description": "技術と自動化が計画的な共有経済に仕え、万人に豊かさをもたらす。"
+  },
+  {
+    "id": "transhumanismo",
+    "name": "トランスヒューマニズム",
+    "description": "寿命延長や機械との融合など、科学技術で心身の限界を超える。"
+  },
+  {
+    "id": "neutralidade-tecnologica",
+    "name": "中立",
+    "description": "技術と自然について強い立場をとらず、否定も礼賛もせず個別に判断する。"
+  },
+  {
+    "id": "aceleracionismo",
+    "name": "加速主義",
+    "description": "社会変革の道として、技術進歩とその変化を歯止めなく最大限に加速する。"
+  },
+  {
+    "id": "industrialismo-nacional",
+    "name": "国民産業主義",
+    "description": "国民のための産業。国内生産を保護し、国家の力で工業化する。"
+  },
+  {
+    "id": "industrialismo-capitalista",
+    "name": "資本主義的産業主義",
+    "description": "自由市場の下、民間の発意と資本が産業と技術進歩を担う。"
+  },
+  {
+    "id": "industrialismo-socialista",
+    "name": "社会主義的産業主義",
+    "description": "国家と公有が集団のために工業化と技術進歩を主導する。"
+  },
+  {
+    "id": "industrialismo",
+    "name": "産業主義",
+    "description": "産業と技術進歩を国の原動力とし、国家と民間の力をうまく組み合わせる。"
+  },
+  {
+    "id": "modernismo",
+    "name": "モダニズム",
+    "description": "技術と科学の進歩が、より公正で近代的、合理的な社会を生むと信じる。"
+  },
+  {
+    "id": "socialismo-estatal",
+    "name": "国有型社会主義",
+    "description": "国家が経済全体を所有・計画し、生産、価格、貿易を中央で統制する。"
+  },
+  {
+    "id": "socialismo-classico",
+    "name": "社会主義",
+    "description": "生産手段の社会的所有と経済的平等を、計画と再分配で実現する。"
+  },
+  {
+    "id": "social-distributismo",
+    "name": "社会的分配主義",
+    "description": "財産を家族と協同組合に広く分け、国家が権利と社会保護を保障する。"
+  },
+  {
+    "id": "distributismo-de-mercado",
+    "name": "市場分配主義",
+    "description": "自由な地域市場の中で、財産を家族と小生産者に広く分ける。"
+  },
+  {
+    "id": "mutualismo",
+    "name": "相互主義",
+    "description": "働く者が財産をもつ自由市場。小生産者と協同組合の交換、相互信用、小さな国家。"
+  },
+  {
+    "id": "cameralismo",
+    "name": "官房学",
+    "description": "国家が経済を大きな家計のように運営し、財政、生産振興、有能な官僚制を整える。"
+  },
+  {
+    "id": "terceira-via",
+    "name": "第三の道",
+    "description": "資本主義と社会主義の中間。どちらの極端も避け、市場に社会政策を併せる。"
+  },
+  {
+    "id": "liberalismo-keynesiano",
+    "name": "ケインズ的自由主義",
+    "description": "自由市場を基本に、国家が経済を安定させ雇用と需要を支える。"
+  },
+  {
+    "id": "feudalismo",
+    "name": "封建制",
+    "description": "土地と、領主と農民の奉仕と保護の絆に基づく、地域的で階層的な経済。"
+  },
+  {
+    "id": "socialismo-internacionalista",
+    "name": "国際主義的社会主義",
+    "description": "公有の計画経済で、国境を超えた諸民族の協力と開かれた貿易を行う。"
+  },
+  {
+    "id": "protecionismo",
+    "name": "保護主義",
+    "description": "保護主義的資本主義。私有財産と市場を保ち、関税と障壁で国内生産を守る。"
+  },
+  {
+    "id": "mercantilismo",
+    "name": "重商主義",
+    "description": "国家が民間企業を導いて国を富ませる。関税、独占、生産統制で輸出を増やし輸入を抑える。"
+  },
+  {
+    "id": "nacionalismo-economico",
+    "name": "経済ナショナリズム",
+    "description": "国民のための経済。国家が開発を導き、国内生産を守り、国益を優先する。"
+  },
+  {
+    "id": "trabalhismo",
+    "name": "労働主義",
+    "description": "労働を経済の中心に置き、労働権、強い組合、労働者を守る国家を重んじる。"
+  },
+  {
+    "id": "progressismo-social",
+    "name": "社会進歩主義",
+    "description": "社会正義を伴う文化変革。権利と自由を広げ、再分配と弱者保護を行う。"
+  },
+  {
+    "id": "liberalismo-conservador",
+    "name": "保守的自由主義",
+    "description": "自由市場に伝統的慣習と価値を併せ、社会の変化には慎重。"
+  },
+  {
+    "id": "conservadorismo-liberal",
+    "name": "自由保守主義",
+    "description": "自由主義の制度の中で伝統を守る。漸進的改革、権利の保障、制限政府。"
+  },
+  {
+    "id": "conservadorismo-progressista",
+    "name": "進歩的保守主義",
+    "description": "伝統的価値に社会改革を併せ、慣習を壊さず家族と弱者を支える。"
+  },
+  {
+    "id": "conservadorismo",
+    "name": "保守主義",
+    "description": "思慮と、伝統、家族、制度の尊重。変化はゆるやかに、移民には慎重。"
+  },
+  {
+    "id": "conservadorismo-tradicionalista",
+    "name": "伝統主義的保守主義",
+    "description": "受け継いだ慣習、信仰、共同体の生活は、物質的進歩や近代化より大切。"
+  },
+  {
+    "id": "reacionarismo",
+    "name": "反動主義",
+    "description": "近代の変化を覆し、過去の社会秩序、慣習、階層を復活させる。"
+  },
+  {
+    "id": "paleoconservadorismo",
+    "name": "パレオ保守主義",
+    "description": "伝統、国家主権、移民制限を重んじ、介入主義とグローバリズムに反対する。"
+  },
+  {
+    "id": "neorreacionarismo",
+    "name": "新反動主義",
+    "description": "近代民主主義を批判し、階層への回帰を高度技術と分断された権力に結ぶ。"
+  },
+  {
+    "id": "modernismo-reacionario",
+    "name": "反動的モダニズム",
+    "description": "技術と近代化を、強い国民意識をもつ階層的・反自由主義的秩序に仕えさせる。"
+  },
+  {
+    "id": "secularismo",
+    "name": "世俗主義",
+    "description": "理性、科学、人権を公的生活の土台とし、宗教を国家から分離する。"
+  },
+  {
+    "id": "ateismo-moderado",
+    "name": "穏健な無神論",
+    "description": "闘争的でない無神論。信仰はもたず、慣習に極端な立場をとらず、宗教は私事とする。"
+  },
+  {
+    "id": "ateismo-tradicionalista",
+    "name": "伝統主義的無神論",
+    "description": "信仰はもたないが、神に根拠を置かず伝統、家族、秩序を重んじる。"
+  },
+  {
+    "id": "conservadorismo-secular",
+    "name": "世俗的保守主義",
+    "description": "宗教的な根拠なしに、伝統、秩序、国民意識を擁護する。"
+  },
+  {
+    "id": "tradicionalismo-universalista",
+    "name": "普遍主義的伝統主義",
+    "description": "伝統的な信仰と慣習をすべての人々に開き、外から来る者を迎える。"
+  },
+  {
+    "id": "progressismo-assimilacionista",
+    "name": "同化主義的進歩主義",
+    "description": "進歩的な慣習と世俗国家を掲げ、新参者に国の価値の受容を求める。"
+  },
+  {
+    "id": "progressismo-religioso",
+    "name": "宗教的進歩主義",
+    "description": "社会正義、権利、受け入れ、慣習の改革を促す信仰。"
+  },
+  {
+    "id": "iluminismo",
+    "name": "啓蒙主義",
+    "description": "教条と絶対主義に抗し、理性、科学、寛容、進歩、個人の権利と自由を重んじる。"
+  },
+  {
+    "id": "objetivismo",
+    "name": "客観主義",
+    "description": "理性と自己利益が生を導き、自由な資本主義だけが個人の権利を尊重する。"
+  },
+  {
+    "id": "nietzschianismo",
+    "name": "ニーチェ主義",
+    "description": "生を肯定して自らの価値を創り、群衆道徳を超えて卓越した個人を重んじる。"
+  },
+  {
+    "id": "marxismo",
+    "name": "マルクス主義",
+    "description": "文化、慣習、制度は権力関係を映し、社会の解放には経済と共にそれらの変革が必要。"
+  },
+  {
+    "id": "stratocracia",
+    "name": "軍政",
+    "description": "軍の指揮部が国家権力を握る、軍人による統治。"
+  },
+  {
+    "id": "anarco-monarquismo",
+    "name": "アナルコ君主主義",
+    "description": "近代国家はなく、伝統に根ざす王の象徴的・自発的な権威の下の自由な共同体。"
+  },
+  {
+    "id": "neutralidade-politica",
+    "name": "政治的中立",
+    "description": "誰が統治し国民がどれだけ発言すべきか、明確な傾きのない折衷的立場。"
+  },
+  {
+    "id": "atlantismo",
+    "name": "大西洋主義",
+    "description": "NATOでの米欧の戦略同盟。西側の軍事力と自由市場で自由民主主義を守る。"
+  },
+  {
+    "id": "eurasianismo",
+    "name": "ユーラシア主義",
+    "description": "モスクワが主導し、伝統と共通の戦略指揮をもつ大陸ブロックで米欧の覇権に対抗する。"
+  },
+  {
+    "id": "georgismo",
+    "name": "ジョージ主義",
+    "description": "土地と天然資源は万人のもの。地価への単一税と自由貿易で、労働には課税しない。"
+  }
+]

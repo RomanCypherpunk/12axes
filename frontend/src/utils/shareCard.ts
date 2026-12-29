@@ -413,6 +413,8 @@ function buildPortraitName(name: string, ink: string = SHARE_COLORS.papel): HTML
   return node;
 }
 
+const CJK = /[\u3040-\u30ff\u3400-\u9fff]/;
+
 /** Quebra o texto nos espaços e hifens para caber em `width` px. */
 function wrapLines(text: string, weight: number, family: string, size: number, width: number): string[] {
   const ctx = document.createElement('canvas').getContext('2d');
@@ -420,7 +422,11 @@ function wrapLines(text: string, weight: number, family: string, size: number, w
   ctx.font = `${weight} ${size}px ${family}`;
   const lines: string[] = [];
   let line = '';
-  for (const word of text.split(/(?<=[\s-])/)) {
+  // Japonês e chinês não têm espaços: quebra depois do "・" e, se ainda não couber, entre os caracteres.
+  const words = text.split(/(?<=[\s・-])/).flatMap((word) =>
+    CJK.test(word) && ctx.measureText(word.trimEnd()).width > width ? word.match(/.[ー…）」』、。っゃゅょッャュョァィゥェォ]*/gu) ?? [word] : [word]
+  );
+  for (const word of words) {
     if (line && ctx.measureText((line + word).trimEnd()).width > width) {
       lines.push(line.trimEnd());
       line = '';
@@ -650,7 +656,7 @@ export function buildShareCountryItems(result: QuizResult): ShareListItem[] {
       sublabel: parts?.[2],
       pct: country.compatibility,
       avatar: resolveCountryFlagSrc(country.flagPath),
-      initials: (LANG === 'hi' ? Array.from(country.name)[0] : country.name.slice(0, 2)).toUpperCase()
+      initials: (LANG === 'hi' || LANG === 'ja' ? Array.from(country.name)[0] : country.name.slice(0, 2)).toUpperCase()
     };
   });
 }
@@ -869,8 +875,8 @@ export function buildShareCompass(position: CompassPosition, color: { base: stri
     }, text);
     if (row === '2') {
       node.style.setProperty('writing-mode', 'vertical-rl');
-      // Em chinês o ideograma fica em pé: girar 180° o deixaria de cabeça para baixo.
-      if (column === '1' && !t.htmlLang.startsWith('zh')) node.style.transform = 'rotate(180deg)';
+      // Em chinês e japonês o ideograma fica em pé: girar 180° o deixaria de cabeça para baixo.
+      if (column === '1' && !/^(zh|ja)/.test(t.htmlLang)) node.style.transform = 'rotate(180deg)';
     }
     return node;
   };

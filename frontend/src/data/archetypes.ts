@@ -34,7 +34,8 @@ export const ARCHETYPE_LABELS: Record<Lang, ArchetypeLabels> = {
   it: { title: "Il tuo archetipo", nav: "Archetipo", values: "A cosa dai valore", political: "Politicamente", social: "Socialmente", economic: "Economicamente", traits: "Con tratti di", ally: "Alleato", rival: "Avversario", back: "Torna a", share: "Condividi archetipo", filePrefix: "12axes-archetipo", shareTitle: "Il mio archetipo politico · 12axes.vercel.app", approx: "Archetipo approssimativo" },
   ru: { title: "Ваш архетип", nav: "Архетип", values: "Что вы цените", political: "Политически", social: "Социально", economic: "Экономически", traits: "С чертами:", ally: "Союзник", rival: "Противник", back: "Вернуться к:", share: "Поделиться архетипом", filePrefix: "12axes-arhetip", shareTitle: "Мой политический архетип · 12axes.vercel.app", approx: "Приблизительный архетип" },
   zh: { title: "你的原型", nav: "原型", values: "你看重什么", political: "政治上", social: "社会上", economic: "经济上", traits: "兼具特质", ally: "盟友", rival: "对手", back: "返回", share: "分享原型", filePrefix: "12axes-archetype", shareTitle: "我的政治原型 · 12axes.vercel.app", approx: "近似原型" },
-  hi: { title: "आपका आर्केटाइप", nav: "आर्केटाइप", values: "आप किसे महत्व देते हैं", political: "राजनीतिक रूप से", social: "सामाजिक रूप से", economic: "आर्थिक रूप से", traits: "इनके भी गुण", ally: "सहयोगी", rival: "प्रतिद्वंद्वी", back: "वापस जाएँ", share: "आर्केटाइप साझा करें", filePrefix: "12axes-archetype", shareTitle: "मेरा राजनीतिक आर्केटाइप · 12axes.vercel.app", approx: "अनुमानित आर्केटाइप" }
+  hi: { title: "आपका आर्केटाइप", nav: "आर्केटाइप", values: "आप किसे महत्व देते हैं", political: "राजनीतिक रूप से", social: "सामाजिक रूप से", economic: "आर्थिक रूप से", traits: "इनके भी गुण", ally: "सहयोगी", rival: "प्रतिद्वंद्वी", back: "वापस जाएँ", share: "आर्केटाइप साझा करें", filePrefix: "12axes-archetype", shareTitle: "मेरा राजनीतिक आर्केटाइप · 12axes.vercel.app", approx: "अनुमानित आर्केटाइप" },
+  ja: { title: "あなたのアーキタイプ", nav: "アーキタイプ", values: "大切にしていること", political: "政治面", social: "社会面", economic: "経済面", traits: "次の特徴も持つ", ally: "盟友", rival: "対抗者", back: "戻る", share: "アーキタイプを共有", filePrefix: "12axes-archetype", shareTitle: "私の政治アーキタイプ · 12axes.vercel.app", approx: "近いアーキタイプ" }
 };
 
 export const ARCHETYPES: Archetype[] = [
@@ -104,6 +105,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["लोकतंत्र", "कूटनीति", "नागरिक स्वतंत्रता"],
       social: ["विविधता", "धर्मनिरपेक्षता", "प्रगतिवाद"],
       economic: ["विनियमित बाज़ार", "सामाजिक कल्याण", "खुला व्यापार"]
+    },
+    ja: {
+      name: "進歩の大使",
+      description: "あなたは、社会は対話、権利、開かれた扉によって前進すると考えています。市場は富を生み、それが全員に行き渡るようにするのは国家の役目です。",
+      political: ["民主主義", "外交", "市民的自由"],
+      social: ["多様性", "政教分離", "進歩主義"],
+      economic: ["規制された市場", "社会福祉", "開かれた貿易"]
     }
   },
   {
@@ -172,6 +180,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["संस्थाएँ", "प्रतिनिधि लोकतंत्र", "सुरक्षा"],
       social: ["परिवार", "योग्यता", "ज़िम्मेदारी"],
       economic: ["मुक्त बाज़ार", "निजी संपत्ति", "नवाचार"]
+    },
+    ja: {
+      name: "市場の騎士",
+      description: "あなたは、繁栄は労働、財産、自由な企業活動から生まれると考えています。うまくいっているものを保つかぎり、変化は歓迎です。",
+      political: ["制度", "代表民主制", "治安"],
+      social: ["家族", "実力", "責任"],
+      economic: ["自由市場", "私有財産", "イノベーション"]
     }
   },
   {
@@ -240,6 +255,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["सत्ता", "एकात्मक राज्य", "मज़बूत रक्षा"],
       social: ["परंपरा", "आस्था", "राष्ट्रीय पहचान"],
       economic: ["निर्देशित अर्थव्यवस्था", "संरक्षणवाद", "आत्मनिर्भरता"]
+    },
+    ja: {
+      name: "国家の摂政",
+      description: "あなたは、国には確かな指揮、結束、記憶が必要だと考えています。秩序と共通のアイデンティティは、利害の争いより優先されます。",
+      political: ["権威", "単一国家", "強い国防"],
+      social: ["伝統", "信仰", "国民意識"],
+      economic: ["指導された経済", "保護主義", "自給自足"]
     }
   },
   {
@@ -308,6 +330,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["लोकतंत्र", "सहयोग", "शांति"],
       social: ["समुदाय", "आस्था", "एकजुटता"],
       economic: ["सामाजिक न्याय", "श्रम अधिकार", "संतुलन"]
+    },
+    ja: {
+      name: "社会の調停者",
+      description: "あなたは、政治は分断ではなく結束のためにあると考えています。信仰、共同体、困っている人への配慮は、常に民主的な手段とともに歩みます。",
+      political: ["民主主義", "協力", "平和"],
+      social: ["共同体", "信仰", "連帯"],
+      economic: ["社会正義", "労働者の権利", "均衡"]
     }
   },
   {
@@ -376,6 +405,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["सुरक्षा", "संप्रभुता", "सीमाएँ"],
       social: ["परिवार", "धर्म", "रीति-रिवाज"],
       economic: ["स्वदेशी उत्पादन", "निजी पहल", "उत्पादक संरक्षण"]
+    },
+    ja: {
+      name: "伝統の守護者",
+      description: "あなたは、家族、信仰、祖国のように、譲れないものがあると考えています。それを守ることが統治する者の第一の務めです。",
+      political: ["治安", "主権", "国境"],
+      social: ["家族", "宗教", "慣習"],
+      economic: ["国内生産", "民間企業", "生産者の保護"]
     }
   },
   {
@@ -444,6 +480,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["मज़बूत राज्य", "संप्रभुता", "राष्ट्रीय एकता"],
       social: ["श्रम अधिकार", "राष्ट्रीय पहचान", "व्यवस्था"],
       economic: ["औद्योगीकरण", "संरक्षणवाद", "आर्थिक योजना"]
+    },
+    ja: {
+      name: "国家の建築家",
+      description: "あなたは、強い国は計画、産業、働く人の権利によって築かれると考えています。主権は外国の利害より優先されます。",
+      political: ["強い国家", "主権", "国民の結束"],
+      social: ["労働者の権利", "国民意識", "秩序"],
+      economic: ["工業化", "保護主義", "経済計画"]
     }
   },
   {
@@ -512,6 +555,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["स्वशासन", "विकेंद्रीकरण", "शांतिवाद"],
       social: ["स्वतंत्रता", "समानता", "विविधता"],
       economic: ["सामूहिक संपत्ति", "सहकारिता", "परस्पर सहायता"]
+    },
+    ja: {
+      name: "コミューンの反逆者",
+      description: "あなたは、共に生きるのに上役は要らないと考えています。自由な共同体は、遠くのどんな権力よりもよい決定を下します。",
+      political: ["自主管理", "分権", "平和主義"],
+      social: ["自由", "平等", "多様性"],
+      economic: ["集団所有", "協力", "相互扶助"]
     }
   },
   {
@@ -580,6 +630,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["जन-शक्ति", "अंतरराष्ट्रीयतावाद", "संगठन"],
       social: ["समानता", "धर्मनिरपेक्षता", "प्रगति"],
       economic: ["सामूहिक संपत्ति", "आर्थिक योजना", "शोषण का अंत"]
+    },
+    ja: {
+      name: "革命の戦士",
+      description: "あなたは、働く人が組織されると歴史が動くと考えています。平等には、経済の手直しではなく変革が必要です。",
+      political: ["人民権力", "国際主義", "組織化"],
+      social: ["平等", "政教分離", "進歩"],
+      economic: ["集団所有", "経済計画", "搾取の廃止"]
     }
   },
   {
@@ -648,6 +705,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["न्यूनतम राज्य", "विकेंद्रीकरण", "अनाक्रमण"],
       social: ["व्यक्तिगत स्वतंत्रता", "स्वायत्तता", "चयन"],
       economic: ["मुक्त बाज़ार", "निजी संपत्ति", "मुक्त व्यापार"]
+    },
+    ja: {
+      name: "自由の船長",
+      description: "あなたは、一人ひとりが自分の人生の持ち主だと考えています。権力の指図が少ないほど、人は創造し、取引し、豊かになります。",
+      political: ["最小国家", "分権", "非侵害"],
+      social: ["個人の自由", "自律", "選択"],
+      economic: ["自由市場", "私有財産", "自由貿易"]
     }
   },
   {
@@ -716,6 +780,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["योग्यतातंत्र", "व्यवस्था", "स्थिरता"],
       social: ["अनुशासन", "धर्मनिरपेक्षता", "सामूहिक कर्तव्य"],
       economic: ["विकास", "निर्देशित खुलापन", "प्रौद्योगिकी"]
+    },
+    ja: {
+      name: "改革の官僚",
+      description: "あなたは、統治とは成果を出すことだと考えています。有能で規律ある国家は、専門知識と貿易に開かれることで国を変えます。",
+      political: ["能力主義", "秩序", "安定"],
+      social: ["規律", "政教分離", "集団への義務"],
+      economic: ["開発", "管理された開放", "技術"]
     }
   },
   {
@@ -784,6 +855,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["अग्रणी पार्टी", "केंद्रीकरण", "मज़बूत रक्षा"],
       social: ["अनुशासन", "धर्मनिरपेक्षता", "सामूहिकता"],
       economic: ["नियोजित अर्थव्यवस्था", "राष्ट्रीयकरण", "भारी उद्योग"]
+    },
+    ja: {
+      name: "赤い委員",
+      description: "あなたは、平等にはそれを実現できる権力が必要だと考えています。党、計画、規律が新しい社会の建設を導きます。",
+      political: ["指導政党", "中央集権", "強い国防"],
+      social: ["規律", "政教分離", "集団"],
+      economic: ["計画経済", "国有化", "重工業"]
     }
   },
   {
@@ -852,6 +930,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["स्थानीय सत्ता", "शांति", "स्वायत्तता"],
       social: ["समुदाय", "जड़ें", "प्रकृति"],
       economic: ["छोटी संपत्ति", "स्थानीय उत्पादन", "संतोष"]
+    },
+    ja: {
+      name: "大地の守り人",
+      description: "あなたは、よい暮らしとは簡素で、身近で、根のあるものだと考えています。国家、産業、機械など、大きくなりすぎるものは何であれ信用しません。",
+      political: ["地域の力", "平和", "自律"],
+      social: ["共同体", "ルーツ", "自然"],
+      economic: ["小規模所有", "地域生産", "足るを知る"]
     }
   },
   {
@@ -920,6 +1005,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["कार्यकारी कमान", "स्वायत्त नगर", "दक्षता"],
       social: ["पदानुक्रम", "क्षमता", "आमूल बदलाव"],
       economic: ["पूँजीवाद", "विनियमन-मुक्ति", "तकनीकी त्वरण"]
+    },
+    ja: {
+      name: "機械の君主",
+      description: "あなたは、投票は最良の統治方法ではないと考えています。効率的な指揮、統治領域どうしの競争、制限のない技術を好みます。",
+      political: ["強い執行権", "自治都市", "効率"],
+      social: ["階層", "能力", "破壊的革新"],
+      economic: ["資本主義", "規制撤廃", "技術の加速"]
     }
   },
   {
@@ -988,6 +1080,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["लोकतंत्र", "संवाद", "संस्थाएँ"],
       social: ["संयम", "सहिष्णुता", "सह-अस्तित्व"],
       economic: ["मिश्रित अर्थव्यवस्था", "वित्तीय ज़िम्मेदारी", "व्यावहारिकता"]
+    },
+    ja: {
+      name: "調整者",
+      description: "あなたは、ほとんどの陣営に一理あると考えています。対立より合意を好み、どの考えも旗印ではなく成果で判断します。",
+      political: ["民主主義", "対話", "制度"],
+      social: ["穏健", "寛容", "共存"],
+      economic: ["混合経済", "財政規律", "実利主義"]
     }
   },
   {
@@ -1056,6 +1155,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["लोकतंत्र", "सुधार", "नागरिक स्वतंत्रता"],
       social: ["समानता", "धर्मनिरपेक्षता", "विविधता"],
       economic: ["सार्वजनिक सेवाएँ", "पुनर्वितरण", "नवाचार"]
+    },
+    ja: {
+      name: "平等の護民官",
+      description: "あなたは、全員が参加する手段を持って初めて民主主義は完成すると考えています。ルールを壊さなくても、改革は人々の暮らしを変えられます。",
+      political: ["民主主義", "改革", "市民的自由"],
+      social: ["平等", "政教分離", "多様性"],
+      economic: ["公共サービス", "再分配", "イノベーション"]
     }
   },
   {
@@ -1124,6 +1230,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["अधिकार", "संप्रभुता", "पहचान"],
       social: ["धर्म", "परिवार", "परंपरा"],
       economic: ["स्थानीय संरक्षण", "ग्रामीण जीवन", "बाज़ार पर सीमाएँ"]
+    },
+    ja: {
+      name: "信仰の番人",
+      description: "あなたは、信仰とルーツを失った民は道を見失うと考えています。聖なるものは、利益や目新しさより大切です。",
+      political: ["権威", "主権", "アイデンティティ"],
+      social: ["宗教", "家族", "伝統"],
+      economic: ["地域の保護", "農村の暮らし", "市場への制限"]
     }
   },
   {
@@ -1192,6 +1305,13 @@ export const ARCHETYPES: Archetype[] = [
       political: ["मज़बूत नेतृत्व", "संप्रभुता", "लामबंदी"],
       social: ["सामूहिकता", "अनुशासन", "धर्मनिरपेक्षता"],
       economic: ["राष्ट्रीयकरण", "योजना", "आत्मनिर्भरता"]
+    },
+    ja: {
+      name: "人民の元帥",
+      description: "あなたは、民は確かな指揮と共通の目標があって初めて自らを解放できると考えています。まず結束、ほかはすべてその後です。",
+      political: ["強い指導力", "主権", "動員"],
+      social: ["集団", "規律", "政教分離"],
+      economic: ["国有化", "経済計画", "自給自足"]
     }
   }
 ];
@@ -1206,7 +1326,8 @@ const THIRD: Record<Lang, [you: string, third: string]> = {
   it: ["Credi che ", "{name} tende a credere che "],
   ru: ["Вы верите, что ", "{name}, как правило, считает, что "],
   zh: ["你相信", "{name}倾向于认为"],
-  hi: ["आप मानते हैं कि ", "{name} का मानना है कि "]
+  hi: ["आप मानते हैं कि ", "{name} का मानना है कि "],
+  ja: ["あなた", "{name}"]
 };
 // Só estes três falavam direto com a pessoa também na segunda frase. Em português os verbos já servem.
 const THIRD_REST: Partial<Record<Lang, Record<string, string>>> = {
@@ -1226,7 +1347,7 @@ export function describeInThird(archetype: Archetype, lang: Lang, name: string):
   const rest = THIRD_REST[lang]?.[archetype.id];
   if (rest) {
     const end = text.search(/[.。।]/) + 1;
-    text = text.slice(0, end) + (lang === 'zh' ? '' : ' ') + rest;
+    text = text.slice(0, end) + (lang === 'zh' || lang === 'ja' ? '' : ' ') + rest;
   }
   return text.replace(you, () => third.replace('{name}', () => name));
 }

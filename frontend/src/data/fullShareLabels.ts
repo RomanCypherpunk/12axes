@@ -21,5 +21,6 @@ export const FULL_SHARE_LABELS: Record<Lang, FullShareLabels> = {
   it: { section: 'Il tuo risultato completo', share: 'Condividi il risultato completo', filePrefix: '12axes-completo', title: 'Il mio risultato completo · 12axes.vercel.app' },
   ru: { section: 'Ваш полный результат', share: 'Поделиться полным результатом', filePrefix: '12axes-polnyj', title: 'Мой полный результат · 12axes.vercel.app' },
   zh: { section: '你的完整结果', share: '分享完整结果', filePrefix: '12axes-full', title: '我的完整结果 · 12axes.vercel.app' },
-  hi: { section: 'आपका पूरा परिणाम', share: 'पूरा परिणाम साझा करें', filePrefix: '12axes-full', title: 'मेरा पूरा परिणाम · 12axes.vercel.app' }
+  hi: { section: 'आपका पूरा परिणाम', share: 'पूरा परिणाम साझा करें', filePrefix: '12axes-full', title: 'मेरा पूरा परिणाम · 12axes.vercel.app' },
+  ja: { section: 'あなたの全結果', share: '全結果を共有', filePrefix: '12axes-full', title: '私の全結果 · 12axes.vercel.app' }
 };

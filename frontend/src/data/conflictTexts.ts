@@ -48,5 +48,9 @@ export const CONFLICT_TEXTS: Record<Lang, ConflictTexts> = {
   hi: {
     title: 'भू-राजनीतिक संघर्ष', balanced: 'कोई नहीं', share: 'संघर्ष साझा करें',
     conflicts: { 'guerra-fria': ['शीत युद्ध', 'सोवियत संघ', 'अमेरिका'], 'revolucao-francesa': ['फ़्रांसीसी क्रांति', 'क्रांतिकारी', 'राजतंत्रवादी'], 'ordem-mundial': ['विश्व व्यवस्था', 'बहुध्रुवीय', 'पश्चिम'], 'taiwan-china': ['चीन बनाम ताइवान', 'चीन', 'ताइवान'], 'primeira-guerra': ['प्रथम विश्व युद्ध', 'एंटांट', 'केंद्रीय'], 'segunda-guerra': ['द्वितीय विश्व युद्ध', 'मित्र राष्ट्र', 'धुरी राष्ट्र'] }
+  },
+  ja: {
+    title: '地政学上の対立', balanced: 'どちらでもない', share: '対立を共有',
+    conflicts: { 'guerra-fria': ['冷戦', 'ソ連', 'アメリカ'], 'revolucao-francesa': ['フランス革命', '革命派', '王党派'], 'ordem-mundial': ['世界秩序', '多極', '西側'], 'taiwan-china': ['中国と台湾', '中国', '台湾'], 'primeira-guerra': ['第一次世界大戦', '協商国', '同盟国'], 'segunda-guerra': ['第二次世界大戦', '連合国', '枢軸国'] }
   }
 };

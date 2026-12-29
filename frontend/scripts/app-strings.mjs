@@ -42,7 +42,8 @@ export const APP_DICTIONARY = {
   ru: { ...enDictionary, ...(await loadDictionary('ru.ts', 'ru')) },
   fr: { ...enDictionary, ...(await loadDictionary('fr.ts', 'fr')) },
   zh: { ...enDictionary, ...(await loadDictionary('zh.ts', 'zh')) },
-  hi: { ...enDictionary, ...(await loadDictionary('hi.ts', 'hi')) }
+  hi: { ...enDictionary, ...(await loadDictionary('hi.ts', 'hi')) },
+  ja: { ...enDictionary, ...(await loadDictionary('ja.ts', 'ja')) }
 };
 
 const en = explanationBlock('en.ts');
@@ -55,5 +56,6 @@ export const AXIS_EXPLANATIONS = {
   ru: { ...en, ...explanationBlock('ru.ts') },
   fr: { ...en, ...explanationBlock('fr.ts') },
   zh: { ...en, ...explanationBlock('zh.ts') },
-  hi: { ...en, ...explanationBlock('hi.ts') }
+  hi: { ...en, ...explanationBlock('hi.ts') },
+  ja: { ...en, ...explanationBlock('ja.ts') }
 };

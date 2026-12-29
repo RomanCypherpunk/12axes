@@ -1,0 +1,74 @@
+[
+  {
+    "id": "estrutura",
+    "label": "国家構造",
+    "leftPole": "分権",
+    "rightPole": "集権"
+  },
+  {
+    "id": "representacao",
+    "label": "代表制",
+    "leftPole": "民主主義",
+    "rightPole": "独裁"
+  },
+  {
+    "id": "poder",
+    "label": "権力",
+    "leftPole": "秩序",
+    "rightPole": "自由"
+  },
+  {
+    "id": "imigracao",
+    "label": "移民",
+    "leftPole": "同化",
+    "rightPole": "多文化主義"
+  },
+  {
+    "id": "diplomacia",
+    "label": "外交",
+    "leftPole": "軍事主義",
+    "rightPole": "平和主義"
+  },
+  {
+    "id": "intervencao",
+    "label": "介入",
+    "leftPole": "不干渉",
+    "rightPole": "介入"
+  },
+  {
+    "id": "economia",
+    "label": "経済",
+    "leftPole": "公有",
+    "rightPole": "民営"
+  },
+  {
+    "id": "controle",
+    "label": "統制",
+    "leftPole": "規制",
+    "rightPole": "自由市場"
+  },
+  {
+    "id": "comercio",
+    "label": "貿易",
+    "leftPole": "保護主義",
+    "rightPole": "自由貿易"
+  },
+  {
+    "id": "religiao",
+    "label": "宗教",
+    "leftPole": "世俗",
+    "rightPole": "宗教"
+  },
+  {
+    "id": "moral",
+    "label": "道徳",
+    "leftPole": "進歩主義",
+    "rightPole": "伝統主義"
+  },
+  {
+    "id": "tecnologia",
+    "label": "技術",
+    "leftPole": "テクノロジー",
+    "rightPole": "自然"
+  }
+]

@@ -91,6 +91,16 @@ describe('idioma pelo caminho', () => {
     expect(langForcedByPath('/hindi')).toBeNull();
   });
 
+  it('japonês: /ja e /ja/compare forçam o idioma e o seletor troca as rotas', () => {
+    expect(langForcedByPath('/ja')).toBe('ja');
+    expect(langForcedByPath('/ja/compare/')).toBe('ja');
+    expect(langSwitchPath('/ja/compare', 'pt')).toBe('/compare');
+    expect(langSwitchPath('/compare', 'ja')).toBe('/ja/compare');
+    expect(langSwitchPath('/ja', 'de')).toBe('/de');
+    expect(langSwitchPath('/ja', 'pt')).toBe('/br');
+    expect(langForcedByPath('/japanese')).toBeNull();
+  });
+
   it('o toggle troca entre /compare e /en/compare', () => {
     expect(langSwitchPath('/compare', 'en')).toBe('/en/compare');
     expect(langSwitchPath('/en/compare/', 'pt')).toBe('/compare');

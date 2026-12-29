@@ -105,16 +105,16 @@ class PaymentControllerLangTest {
 
     @Test
     void theRealLanguageOfThePageIsSavedEvenThoughTheCurrencyIsAlwaysDollarForNonPortuguese() throws Exception {
-        for (String lang : List.of("es", "de", "it", "ru", "fr", "zh", "hi")) {
+        for (String lang : List.of("es", "de", "it", "ru", "fr", "zh", "hi", "ja")) {
             mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON).content(checkoutBody(lang)))
                     .andExpect(status().isOk());
         }
 
-        assertThat(GATEWAY.creates).hasSize(7);
+        assertThat(GATEWAY.creates).hasSize(8);
         for (FakeGateway.Call call : GATEWAY.creates) {
             assertThat(call.currency()).isEqualTo("USD");
         }
-        assertThat(GATEWAY.creates.stream().map(FakeGateway.Call::lang)).containsExactly("es", "de", "it", "ru", "fr", "zh", "hi");
+        assertThat(GATEWAY.creates.stream().map(FakeGateway.Call::lang)).containsExactly("es", "de", "it", "ru", "fr", "zh", "hi", "ja");
     }
 
     @Test

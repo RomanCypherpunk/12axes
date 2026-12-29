@@ -919,4 +919,100 @@ const hi: PremiumText = {
   saveCopied: 'लिंक कॉपी हो गया'
 };
 
-export const P: PremiumText = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : LANG === 'hi' ? hi : en;
+const ja: PremiumText = {
+  title: '完全レポート',
+  devBadge: '開発モード：このマシンに限り、支払いなしで開いています。',
+  loading: '完全レポートを作成しています…',
+  error: 'レポートを読み込めませんでした。しばらくしてからもう一度お試しください。',
+  retry: 'もう一度試す',
+  historical: '歴史上',
+  axisTitle: '軸ごとの詳しい分析',
+  axisDetails: '詳細を見る',
+  positions: { you: 'あなた', ideology: 'イデオロギー', personality: '人物', country: '国' },
+  levelLabels: { equilibrado: '均衡', inclinado: 'やや傾向', forte: '強い', muito_forte: '非常に強い' },
+  disagreeTitle: '最も意見が分かれる点',
+  disagreeKinds: { ideology: 'あなたのイデオロギーとの比較', personality: 'あなたに近い人物との比較', country: 'あなたに近い国との比較' },
+  disagreeLegendProfile: 'プロフィール',
+  gapRank: (position) => (position === 1 ? '最大の差' : `${position}番目に大きい差`),
+  governmentTitle: 'あなたの理想の政府',
+  governmentRolesTitle: '政府での各人の役割',
+  profileSwap: {
+    aria: (name) => `${name}を差し替える`,
+    title: (label) => `差し替え：${label}`,
+    lead: 'あなたに近い他の3つの候補です。結果は変わりません。',
+    original: '元の提案',
+    none: '現在の絞り込みでは他の候補がありません。'
+  },
+  topPartiesTitle: '相性の合う政党10選',
+  topPartiesNav: '政党',
+  governmentSwap: {
+    aria: (seat) => `${seat}の担当者を差し替える`,
+    title: (seat) => `差し替え：${seat}`,
+    lead: (category) => `現在の担当者の次にあなたに近い「${category}」の人物です。1人選んで理想の政府を作りましょう。`,
+    current: '現在',
+    none: 'この分野には差し替えられる人物が他にいません。',
+    swapped: 'あなたが差し替え',
+    searchLabel: 'または他の人物を検索',
+    holdsNow: (seat) => `現在：${seat}。役職を入れ替えます。`,
+    searchPlaceholder: '名前を入力',
+    searchNone: 'その名前の人物は見つかりません。',
+    searchError: '今は検索できません。しばらくしてからもう一度お試しください。',
+    searching: '検索中…'
+  },
+  governmentRolesLead: '各役職は、その役職で重みの大きい軸でのあなたの立場をもとに説明しています。なぜこの結果になったかがわかります。',
+  roleAxis: {
+    estrutura: '国家構造では、',
+    representacao: '政治面では、',
+    poder: '権力では、',
+    imigracao: '移民では、',
+    diplomacia: '外交では、',
+    intervencao: '介入では、',
+    economia: '経済では、',
+    controle: '統制では、',
+    comercio: '貿易では、',
+    religiao: '宗教では、',
+    moral: '道徳では、',
+    tecnologia: '技術では、'
+  },
+  roleSubject: null,
+  governmentWhy: (area, pct) => `「${area}」分野であなたに最も近い人物としてこの役職に就いています。一致度${pct}%。`,
+  governmentWhySwapped: (pct) => `あなたの差し替えで就任しました。あなたの結果との一致度${pct}%。`,
+  timelineTitle: 'あなたの思想の年表',
+  timelineEraNames: {
+    antiguidade: '古代',
+    medieval: '中世',
+    moderna: '近世',
+    xix: '19世紀',
+    xx: '20世紀',
+    xxi: '21世紀'
+  },
+  timelineRange: (from, to) => {
+    const year = (value: number) => (value < 0 ? `前${-value}年` : `${value}年`);
+    if (from === null && to !== null) return `${year(to)}まで`;
+    if (to === null && from !== null) return `${year(from)}以降`;
+    return `${year(from ?? 0)}〜${year(to ?? 0)}`;
+  },
+  timelineCurrent: '現在',
+  timelineBestEra: '最も相性の合う時代：',
+  seats: {
+    lider: '政治指導者',
+    vice: '副指導者',
+    economia: '経済担当',
+    educacao: '教育担当',
+    estrategia: '政治戦略の責任者',
+    filosofia: '哲学顧問',
+    social: '社会政策の調整役',
+    industria: '産業・イノベーションの調整役',
+    cultura: '文化顧問'
+  },
+  countriesTitle: '住むのに合う10の国・地域',
+  areasTitle: '分野別の近い国',
+  areaLabels: { politico: '政治体制', externa: '外交政策', territorial: '国土の統治構造', economico: '経済体制', sociedade: '社会と文化', tecnologia: '技術と自然' },
+  saveTitle: 'アクセス情報を保存',
+  saveIntro: '別の端末で開く場合や、ブラウザのデータを消去した後に開く場合は、下のリンクを保存してください。リンクを知っている人は誰でもこの結果のレポートを開けるため、大切に保管してください。',
+  saveField: 'レポートへのアクセスリンク',
+  saveCopy: 'リンクをコピー',
+  saveCopied: 'リンクをコピーしました',
+};
+
+export const P: PremiumText = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : LANG === 'ja' ? ja : LANG === 'hi' ? hi : en;

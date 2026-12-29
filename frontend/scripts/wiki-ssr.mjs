@@ -107,6 +107,7 @@ const COUNTRY_KIND = {
   fr: { current: 'Pays actuel', historical: 'Régime historique', groups: { current: 'Actuels', region: 'Régions' } },
   zh: { current: '现今国家', historical: '历史政权', groups: { current: '现今', region: '地区' } },
   hi: { current: 'मौजूदा देश', historical: 'ऐतिहासिक शासन', groups: { current: 'मौजूदा', region: 'क्षेत्र' } },
+  ja: { current: '現在の国', historical: '歴史上の体制', groups: { current: '現在', region: '地域' } },
   ru: { current: 'Современная страна', historical: 'Исторический режим', groups: { current: 'Современные', region: 'Регионы' } }
 };
 
@@ -259,13 +260,14 @@ const PARTY_GROUPS = {
   fr: [['Parti', 'Partis'], ['Mouvement', 'Mouvements'], ['Organisation armée', 'Organisations armées'], ['Maison dynastique', 'Maisons dynastiques']],
   ru: [['Партия', 'Партии'], ['Движение', 'Движения'], ['Вооруженная организация', 'Вооруженные организации'], ['Династический дом', 'Династические дома']],
   zh: [['政党', '政党'], ['运动', '运动'], ['武装组织', '武装组织'], ['王朝家族', '王朝家族']],
-  hi: [['दल', 'दल'], ['आंदोलन', 'आंदोलन'], ['सशस्त्र संगठन', 'सशस्त्र संगठन'], ['राजवंश', 'राजवंश']]
+  hi: [['दल', 'दल'], ['आंदोलन', 'आंदोलन'], ['सशस्त्र संगठन', 'सशस्त्र संगठन'], ['राजवंश', 'राजवंश']],
+  ja: [['政党', '政党'], ['運動', '運動'], ['武装組織', '武装組織'], ['王朝', '王朝']]
 };
 
 /** As eras da linha do tempo (as mesmas de EraResolver, no backend): o regime histórico entra pelo primeiro ano do período. */
 const ERAS = [['antiguidade', 476], ['medieval', 1500], ['moderna', 1800], ['xix', 1900], ['xx', 2000], ['xxi', Infinity]];
-const BC = /a\.\s?C\.|BC\b|v\. Chr\.|av\. J\.-C\.|до н\. э\.|公元前|ई\.पू\./g;
-const AD = /d\.\s?C\.|AD\b|n\. Chr\.|apr\. J\.-C\.|(?<!до )н\. э\.|公元(?!前)|ई\.(?!पू)/g;
+const BC = /a\.\s?C\.|BC\b|v\. Chr\.|av\. J\.-C\.|до н\. э\.|公元前|ई\.पू\.|前(?=\d)/g;
+const AD = /d\.\s?C\.|AD\b|n\. Chr\.|apr\. J\.-C\.|(?<!до )н\. э\.|公元(?!前)|ई\.(?!पू)|後(?=\d)/g;
 export function eraOfPeriod(period) {
   const text = (period ?? '').replace(AD, 'd.C.').replace(BC, 'a.C.');
   // Período inteiro a.C. quando só a ponta final traz a marca ("509–27 a.C.").

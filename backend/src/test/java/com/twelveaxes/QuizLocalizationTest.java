@@ -145,6 +145,23 @@ class QuizLocalizationTest {
     }
 
     @Test
+    void quizInJapaneseHasJapaneseLabelsAndNeverFallsBack() {
+        QuizPayload quiz = dataService.getQuiz("extreme", "ja");
+        var otherTexts = java.util.stream.Stream.of("pt", "en")
+                .flatMap(lang -> dataService.getQuiz("extreme", lang).questions().stream().map(question -> question.text()))
+                .toList();
+
+        assertThat(quiz.description()).contains("政治的な軸");
+        assertThat(quiz.answerOptions()).anySatisfy(option -> assertThat(option.label()).isEqualTo("強くそう思う"));
+        assertThat(quiz.questions()).noneMatch(question -> otherTexts.contains(question.text()));
+        assertThat(quiz.questions()).allMatch(question -> question.help() != null);
+        assertThat(quiz.questions()).anyMatch(question -> !question.terms().isEmpty());
+        assertThat(quiz.questions()).anyMatch(question -> question.terms().stream()
+                .anyMatch(term -> question.text().substring(term.start(), term.end()).equals("AI")));
+        assertThat(QuizDataService.normalizeLang("ja-JP")).isEqualTo("ja");
+    }
+
+    @Test
     void quizInHindiHasHindiLabelsAndNeverFallsBack() {
         QuizPayload quiz = dataService.getQuiz("extreme", "hi");
         var otherTexts = java.util.stream.Stream.of("pt", "en")
@@ -258,7 +275,7 @@ class QuizLocalizationTest {
 
     @Test
     void unknownLangFallsBackToPortuguese() throws Exception {
-        mockMvc.perform(get("/api/quiz").param("lang", "ja"))
+        mockMvc.perform(get("/api/quiz").param("lang", "xx"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.description").value(org.hamcrest.Matchers.containsString("eixos políticos")));
     }

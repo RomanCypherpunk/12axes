@@ -14,7 +14,7 @@ describe('findArchetypes', () => {
     for (const a of ARCHETYPES) {
       expect(existsSync(`public/archetypes/${a.id}.jpg`), a.id).toBe(true);
       expect(a.centroid).toHaveLength(12);
-      for (const text of (['pt', 'en', 'es', 'de', 'fr', 'it', 'ru', 'zh', 'hi'] as const).map((lang) => a[lang])) {
+      for (const text of (['pt', 'en', 'es', 'de', 'fr', 'it', 'ru', 'zh', 'hi', 'ja'] as const).map((lang) => a[lang])) {
         expect(text.name && text.description).toBeTruthy();
         expect([text.political, text.social, text.economic].map((tags) => tags.length)).toEqual([3, 3, 3]);
       }
@@ -60,7 +60,7 @@ describe('allyAndRival', () => {
 
 describe('describeInThird', () => {
   it('troca o "você" pelo nome em todos os idiomas, sem sobrar segunda pessoa', () => {
-    const you = { pt: /Você/, en: /\b[Yy]ou\b/, es: /Crees|Prefieres|Desconfías/, de: /\bDu\b/, fr: /\bTu\b/, it: /Credi |Preferisci|Diffidi/, ru: /(^|\s)Вы\s/, zh: /你/, hi: /आप/ } as const;
+    const you = { pt: /Você/, en: /\b[Yy]ou\b/, es: /Crees|Prefieres|Desconfías/, de: /\bDu\b/, fr: /\bTu\b/, it: /Credi |Preferisci|Diffidi/, ru: /(^|\s)Вы\s/, zh: /你/, hi: /आप/, ja: /あなた/ } as const;
     for (const a of ARCHETYPES) {
       for (const lang of Object.keys(you) as (keyof typeof you)[]) {
         const text = describeInThird(a, lang, 'Keynes');

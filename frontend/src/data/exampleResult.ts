@@ -4571,4 +4571,511 @@ const hi: ExampleResult[] = [
   }
 ];
 
-export const EXAMPLE_RESULTS: ExampleResult[] = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : LANG === 'hi' ? hi : en;
+const ja: ExampleResult[] = [
+  {
+    ideology: {
+      ideologyId: 'socialismo-marxista',
+      name: "マルクス主義",
+      category: "急進左派",
+      description: "歴史を階級闘争として分析し、生産手段の私有廃止と強い宗教批判を伴うプロレタリア革命による資本主義の克服を予見するマルクス本来の教義。",
+      longDescription: "歴史を階級闘争として分析し、生産手段の私有廃止と強い宗教批判を伴うプロレタリア革命による資本主義の克服を予見するマルクス本来の教義。",
+      phrase: "生産手段の私有を廃し、民衆の阿片である宗教を乗り越えるプロレタリア革命を望みます。",
+      compatibility: 98
+    },
+    country: {
+      countryId: 'segunda-republica-espanhola',
+      name: "スペイン第二共和政",
+      category: "紛争下の世俗議会制共和国",
+      description: "保守の2年間、人民戦線の勝利、内戦が特徴。共和国は世俗主義と議会制民主主義を守り、ソ連と国際旅団の支援でフランコ派ファシズムと戦った。",
+      flagPath: '/countries/flags/segunda-republica-espanhola.png',
+      historical: true,
+      period: '1933–1939',
+      compatibility: 89
+    },
+    personality: {
+      personalityId: 'karl-marx',
+      name: "カール・マルクス",
+      role: "科学的社会主義の父",
+      category: 'economista',
+      lifespan: '1818–1883',
+      description: "史的唯物論と資本主義批判を築き、階級闘争と労働搾取を分析して、社会主義と共産主義の最大の典拠となった。",
+      imagePath: '/personalities/portraits/karl-marx.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: "代表制",
+        leftPole: "民主主義",
+        rightPole: "独裁",
+        leftPercent: 50,
+        rightPercent: 50,
+        dominantPole: "民主主義",
+        intensity: "均衡"
+      },
+      {
+        axisId: 'economia',
+        label: "経済",
+        leftPole: "公有",
+        rightPole: "民営",
+        leftPercent: 89,
+        rightPercent: 11,
+        dominantPole: "公有",
+        intensity: "非常に強い"
+      },
+      {
+        axisId: 'moral',
+        label: "道徳",
+        leftPole: "進歩主義",
+        rightPole: "伝統主義",
+        leftPercent: 72,
+        rightPercent: 28,
+        dominantPole: "進歩主義",
+        intensity: "強い"
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'socialismo-liberal',
+      name: "自由社会主義",
+      category: "左派",
+      description: "平等と社会正義という社会主義の目標を個人の自由と民主主義の擁護に結び、強い社会保護、多元主義、市民権、混合経済を組み合わせる潮流。",
+      longDescription: "平等と社会正義という社会主義の目標を個人の自由と民主主義の擁護に結び、強い社会保護、多元主義、市民権、混合経済を組み合わせる潮流。",
+      phrase: "民主的多元主義と混合経済をもち、社会主義の平等と完全な個人の自由を結ぶ社会を望みます。",
+      compatibility: 98
+    },
+    country: {
+      countryId: 'pais-de-gales',
+      name: "ウェールズ（イギリス）",
+      category: "労働党と民族派の構成国",
+      description: "独自の議会（セネッド）をもつ英国の構成国。ウェールズ語と英語の公用二言語、脱工業の労働と組合の伝統、国民医療、2026年からプライド・カムリの政権。",
+      flagPath: '/countries/flags/pais-de-gales.png',
+      historical: false,
+      period: '',
+      compatibility: 98
+    },
+    personality: {
+      personalityId: 'zohran-mamdani',
+      name: "ゾーラン・マムダニ",
+      role: "ニューヨーク市長",
+      category: 'politico',
+      lifespan: '1991–',
+      description: "ウガンダ生まれの民主社会主義者。家賃凍結、市営食料品店、無料バス、移民保護を掲げつつ、就任後は警察本部長を留任させた。",
+      imagePath: '/personalities/portraits/zohran-mamdani.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: "代表制",
+        leftPole: "民主主義",
+        rightPole: "独裁",
+        leftPercent: 86,
+        rightPercent: 14,
+        dominantPole: "民主主義",
+        intensity: "強い"
+      },
+      {
+        axisId: 'economia',
+        label: "経済",
+        leftPole: "公有",
+        rightPole: "民営",
+        leftPercent: 82,
+        rightPercent: 18,
+        dominantPole: "公有",
+        intensity: "強い"
+      },
+      {
+        axisId: 'moral',
+        label: "道徳",
+        leftPole: "進歩主義",
+        rightPole: "伝統主義",
+        leftPercent: 85,
+        rightPercent: 15,
+        dominantPole: "進歩主義",
+        intensity: "強い"
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'liberalismo-pragmatico',
+      name: "実利的自由主義",
+      category: "中道",
+      description: "民主主義、個人の権利、市場経済を擁護しつつ政策を証拠で検証し、市場の失敗を正すなら規制、安全網、的を絞った介入を受け入れる自由主義。",
+      longDescription: "民主主義、個人の権利、市場経済を擁護しつつ政策を証拠で検証し、市場の失敗を正すなら規制、安全網、的を絞った介入を受け入れる自由主義。",
+      phrase: "効果が証拠で示されたときだけ規制と安全網を入れる、開かれた市場と自由貿易の自由民主主義を望みます。",
+      compatibility: 98
+    },
+    country: {
+      countryId: 'argentina',
+      name: "アルゼンチン",
+      category: "市場改革の連邦共和国",
+      description: "大統領制の連邦共和国。2023年以降ミレイ政権のもと緊縮、規制緩和、民営化を進めつつ公共サービスを保ち、米国・イスラエルに寄りペロン主義と決別。",
+      flagPath: '/countries/flags/argentina.png',
+      historical: false,
+      period: '',
+      compatibility: 96
+    },
+    personality: {
+      personalityId: 'bill-clinton',
+      name: "ビル・クリントン",
+      role: "第42代米大統領",
+      category: 'politico',
+      lifespan: '1946–',
+      description: "財政規律と福祉改革を教育・技術投資と結ぶ「第三の道」を進め、NAFTAと中国のWTO加盟で貿易を開き、弾劾を受けた。",
+      imagePath: '/personalities/portraits/bill-clinton.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: "代表制",
+        leftPole: "民主主義",
+        rightPole: "独裁",
+        leftPercent: 74,
+        rightPercent: 26,
+        dominantPole: "民主主義",
+        intensity: "強い"
+      },
+      {
+        axisId: 'economia',
+        label: "経済",
+        leftPole: "公有",
+        rightPole: "民営",
+        leftPercent: 46,
+        rightPercent: 54,
+        dominantPole: "民営",
+        intensity: "均衡"
+      },
+      {
+        axisId: 'moral',
+        label: "道徳",
+        leftPole: "進歩主義",
+        rightPole: "伝統主義",
+        leftPercent: 56,
+        rightPercent: 44,
+        dominantPole: "進歩主義",
+        intensity: "均衡"
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'populismo-de-direita',
+      name: "右派ポピュリズム",
+      category: "右派",
+      description: "政治・文化エリートに対して民衆を動員し、民族主義、移民制限、伝統的価値、公的宗教、強い治安、反体制の経済実利を個人指導者のもとに結ぶ潮流。",
+      longDescription: "政治・文化エリートに対して民衆を動員し、民族主義、移民制限、伝統的価値、公的宗教、強い治安、反体制の経済実利を個人指導者のもとに結ぶ潮流。",
+      phrase: "管理された国境、伝統的価値、秩序を取り戻す指導者をもち、遠いエリートに対して団結した民衆を望みます。",
+      compatibility: 98
+    },
+    country: {
+      countryId: 'imperio-alemao',
+      name: "ドイツ帝国",
+      category: "立憲軍国主義王政",
+      description: "1871〜1918年の帝国。プロイセン主導の連邦制、限定的な立憲君主制、帝国議会の男子普通選挙、皇帝と宰相の強い権限、急速な工業化、軍国主義をもつ新興大国。",
+      flagPath: '/countries/flags/imperio-alemao.png',
+      historical: true,
+      period: '1871–1918',
+      compatibility: 94
+    },
+    personality: {
+      personalityId: 'donald-trump',
+      name: "ドナルド・トランプ",
+      role: "第47代米大統領",
+      category: 'politico',
+      lifespan: '1946–',
+      description: "MAGA運動の国民ポピュリズムを率い、関税保護主義、厳しい移民政策、反体制の言説で右派を塗り替えた起業家・大統領。",
+      imagePath: '/personalities/portraits/donald-trump.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: "代表制",
+        leftPole: "民主主義",
+        rightPole: "独裁",
+        leftPercent: 39,
+        rightPercent: 61,
+        dominantPole: "独裁",
+        intensity: "やや傾向"
+      },
+      {
+        axisId: 'economia',
+        label: "経済",
+        leftPole: "公有",
+        rightPole: "民営",
+        leftPercent: 25,
+        rightPercent: 75,
+        dominantPole: "民営",
+        intensity: "強い"
+      },
+      {
+        axisId: 'moral',
+        label: "道徳",
+        leftPole: "進歩主義",
+        rightPole: "伝統主義",
+        leftPercent: 21,
+        rightPercent: 79,
+        dominantPole: "伝統主義",
+        intensity: "強い"
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'neoliberalismo-autoritario',
+      name: "権威主義的新自由主義",
+      category: "極右",
+      description: "軍事独裁下で急進的な自由市場政策を導入する体制。民営化、貿易開放、シカゴ学派の経済学者を用い、秩序と反共の名で組合、政党、反対派を制限する。",
+      longDescription: "軍事独裁下で急進的な自由市場政策を導入する体制。民営化、貿易開放、シカゴ学派の経済学者を用い、秩序と反共の名で組合、政党、反対派を制限する。",
+      phrase: "政治秩序と野党への制限を伴う強い政府のもと、開かれた市場、民営化、財政規律を望みます。",
+      compatibility: 98
+    },
+    country: {
+      countryId: 'chile-de-pinochet',
+      name: "ピノチェト政権のチリ",
+      category: "新自由主義軍事独裁",
+      description: "1973年のクーデターで生まれた軍事独裁。厳しい政治弾圧と新自由主義的な自由市場改革の先駆的導入を結び、経済と記憶に深い跡を残した。",
+      flagPath: '/countries/flags/chile-de-pinochet.png',
+      historical: true,
+      period: '1973–1990',
+      compatibility: 98
+    },
+    personality: {
+      personalityId: 'augusto-pinochet',
+      name: "アウグスト・ピノチェト",
+      role: "チリの独裁者",
+      category: 'politico',
+      lifespan: '1915–2006',
+      description: "アジェンデを倒し、政治弾圧、権威主義的保守主義、新自由主義改革を結ぶ反共軍事政権を敷いた。",
+      imagePath: '/personalities/portraits/augusto-pinochet.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: "代表制",
+        leftPole: "民主主義",
+        rightPole: "独裁",
+        leftPercent: 14,
+        rightPercent: 86,
+        dominantPole: "独裁",
+        intensity: "強い"
+      },
+      {
+        axisId: 'economia',
+        label: "経済",
+        leftPole: "公有",
+        rightPole: "民営",
+        leftPercent: 12,
+        rightPercent: 88,
+        dominantPole: "民営",
+        intensity: "非常に強い"
+      },
+      {
+        axisId: 'moral',
+        label: "道徳",
+        leftPole: "進歩主義",
+        rightPole: "伝統主義",
+        leftPercent: 11,
+        rightPercent: 89,
+        dominantPole: "伝統主義",
+        intensity: "非常に強い"
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'fascismo',
+      name: "ファシズム",
+      category: "第三の立場",
+      description: "民族の再生を掲げる超国家主義。自由主義とマルクス主義を退け、全体主義国家と単一の指導者を崇め、行動と暴力を再生の手段とし、民族を世俗宗教のように扱う。",
+      longDescription: "民族の再生を掲げる超国家主義。自由主義とマルクス主義を退け、全体主義国家と単一の指導者を崇め、行動と暴力を再生の手段とし、民族を世俗宗教のように扱う。",
+      phrase: "軍国主義、大衆動員、祖国に仕える協調組合をもつ、強い国家と唯一の指導者のもとの高揚した民族を望みます。",
+      compatibility: 98
+    },
+    country: {
+      countryId: 'china-ming',
+      name: "明代の中国",
+      category: "儒教王朝帝国",
+      description: "朱元璋が再興した漢人の帝国。皇帝専制、科挙官僚、万里の長城、戸籍制度、海禁、農業基盤、鄭和の航海。",
+      flagPath: '/countries/flags/china-ming.png',
+      historical: true,
+      period: '1368–1644',
+      compatibility: 95
+    },
+    personality: {
+      personalityId: 'mussolini',
+      name: "ベニート・ムッソリーニ",
+      role: "ファシズムの創始者",
+      category: 'politico',
+      lifespan: '1883–1945',
+      description: "指導者崇拝と協調国家に立つ全体主義独裁としてイタリアを治めた。若い頃は無神論で反教権だったが、信仰より打算から1929年のラテラノ条約で教会と手を結んだ。",
+      imagePath: '/personalities/portraits/mussolini.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: "代表制",
+        leftPole: "民主主義",
+        rightPole: "独裁",
+        leftPercent: 11,
+        rightPercent: 89,
+        dominantPole: "独裁",
+        intensity: "非常に強い"
+      },
+      {
+        axisId: 'economia',
+        label: "経済",
+        leftPole: "公有",
+        rightPole: "民営",
+        leftPercent: 66,
+        rightPercent: 34,
+        dominantPole: "公有",
+        intensity: "やや傾向"
+      },
+      {
+        axisId: 'moral',
+        label: "道徳",
+        leftPole: "進歩主義",
+        rightPole: "伝統主義",
+        leftPercent: 23,
+        rightPercent: 77,
+        dominantPole: "伝統主義",
+        intensity: "強い"
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'minarquismo',
+      name: "最小国家主義",
+      category: "リバタリアン",
+      description: "警察、裁判所、国防に限った最小国家を擁護し、残りを市場と民間に委ねて、自由を抑圧せず個人の権利を守るリバタリアンの一派。",
+      longDescription: "警察、裁判所、国防に限った最小国家を擁護し、残りを市場と民間に委ねて、自由を抑圧せず個人の権利を守るリバタリアンの一派。",
+      phrase: "警察、裁判所、国防に限った最小国家と、残りを自由市場と民間に委ねることを望みます。",
+      compatibility: 98
+    },
+    country: {
+      countryId: 'suica-zug',
+      name: "ツーク州（スイス）",
+      category: "暗号資産の租税優遇地域",
+      description: "スイス最小の州で世界有数の低税地域。低税で持株会社や財団を集め、イーサリアムの「クリプトバレー」をもち、納税にビットコインを受け付ける。",
+      flagPath: '/countries/flags/suica-zug.png',
+      historical: false,
+      period: '',
+      compatibility: 95
+    },
+    personality: {
+      personalityId: 'milton-friedman',
+      name: "ミルトン・フリードマン",
+      role: "マネタリズムの父",
+      category: 'economista',
+      lifespan: '1912–2006',
+      description: "新自由主義とマネタリズムを率い、自由市場、通貨の安定、小さな国家を自由と繁栄の不可欠な条件として擁護した。",
+      imagePath: '/personalities/portraits/milton-friedman.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: "代表制",
+        leftPole: "民主主義",
+        rightPole: "独裁",
+        leftPercent: 68,
+        rightPercent: 32,
+        dominantPole: "民主主義",
+        intensity: "やや傾向"
+      },
+      {
+        axisId: 'economia',
+        label: "経済",
+        leftPole: "公有",
+        rightPole: "民営",
+        leftPercent: 11,
+        rightPercent: 89,
+        dominantPole: "民営",
+        intensity: "非常に強い"
+      },
+      {
+        axisId: 'moral',
+        label: "道徳",
+        leftPole: "進歩主義",
+        rightPole: "伝統主義",
+        leftPercent: 50,
+        rightPercent: 50,
+        dominantPole: "進歩主義",
+        intensity: "均衡"
+      }
+    ]
+  },
+  {
+    ideology: {
+      ideologyId: 'anarquismo',
+      name: "アナキズム",
+      category: "アナキスト",
+      description: "国家とあらゆる強制的権威を退け、自発的結社、協力、自主管理による自由な社会組織を唱える思想。自由と平等を中心の価値とする。",
+      longDescription: "国家とあらゆる強制的権威を退け、自発的結社、協力、自主管理による自由な社会組織を唱える思想。自由と平等を中心の価値とする。",
+      phrase: "自発的結社と相互扶助で組織され、自由と平等があらゆる強制的権威に取って代わる無国家社会を望みます。",
+      compatibility: 98
+    },
+    country: {
+      countryId: 'aragao-e-catalunha-anarquistas-revolucao-espanhola',
+      name: "アナキストのアラゴンとカタルーニャ",
+      category: "集産主義的自主管理アナキズム",
+      description: "スペイン革命期のアラゴンとカタルーニャでは、土地と工場の集団化、労働者自主管理、中央国家なき社会組織というアナキズムの実験が行われた。",
+      flagPath: '/countries/flags/aragao-e-catalunha-anarquistas-revolucao-espanhola.png',
+      historical: true,
+      period: '1936–1939',
+      compatibility: 98
+    },
+    personality: {
+      personalityId: 'bakunin',
+      name: "ミハイル・バクーニン",
+      role: "集産主義アナキズムの祖",
+      category: 'teorico',
+      lifespan: '1814–1876',
+      description: "ロシアの革命家。国家と権威主義的マルクス主義に抗し、自発的社会革命と共同体・労働者の自由な連合を唱えた大理論家。",
+      imagePath: '/personalities/portraits/bakunin.jpg',
+      compatibility: 98
+    },
+    axes: [
+      {
+        axisId: 'representacao',
+        label: "代表制",
+        leftPole: "民主主義",
+        rightPole: "独裁",
+        leftPercent: 80,
+        rightPercent: 20,
+        dominantPole: "民主主義",
+        intensity: "強い"
+      },
+      {
+        axisId: 'economia',
+        label: "経済",
+        leftPole: "公有",
+        rightPole: "民営",
+        leftPercent: 81,
+        rightPercent: 19,
+        dominantPole: "公有",
+        intensity: "強い"
+      },
+      {
+        axisId: 'moral',
+        label: "道徳",
+        leftPole: "進歩主義",
+        rightPole: "伝統主義",
+        leftPercent: 81,
+        rightPercent: 19,
+        dominantPole: "進歩主義",
+        intensity: "強い"
+      }
+    ]
+  }
+];
+
+export const EXAMPLE_RESULTS: ExampleResult[] = LANG === 'pt' ? pt : LANG === 'es' ? es : LANG === 'de' ? de : LANG === 'it' ? it : LANG === 'ru' ? ru : LANG === 'fr' ? fr : LANG === 'zh' ? zh : LANG === 'hi' ? hi : LANG === 'ja' ? ja : en;

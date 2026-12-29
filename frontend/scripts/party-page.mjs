@@ -14,6 +14,7 @@ import { RU } from './locales/ru.mjs';
 import { FR } from './locales/fr.mjs';
 import { ZH } from './locales/zh.mjs';
 import { HI } from './locales/hi.mjs';
+import { JA } from './locales/ja.mjs';
 
 const STR = {
   pt: {
@@ -118,6 +119,7 @@ STR.ru = { ...STR.en, ...RU.partyPage };
 STR.fr = { ...STR.en, ...FR.partyPage };
 STR.zh = { ...STR.en, ...ZH.partyPage };
 STR.hi = { ...STR.en, ...HI.partyPage };
+STR.ja = { ...STR.en, ...JA.partyPage };
 
 const ARR = '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
 const pct = (x) => Math.round(x);

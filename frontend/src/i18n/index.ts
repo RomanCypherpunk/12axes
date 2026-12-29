@@ -1,9 +1,9 @@
-// Dicionário de UI (PT, EN, ES, DE, IT, RU e FR; o que faltar nos idiomas gerados usa o EN). O idioma é resolvido uma vez por carga de página
+// Dicionário de UI (PT, EN, ES, DE, IT, RU, FR, ZH, HI e JA; o que faltar nos idiomas gerados usa o EN). O idioma é resolvido uma vez por carga de página
 // (?lang → localStorage → navigator) e trocar de idioma recarrega a página,
 // para que quiz e resultados sejam rebuscados já no idioma novo.
 import type { PersonalityCategory, ProfileDimension } from '../types/quiz';
 
-export type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr' | 'zh' | 'hi';
+export type Lang = 'pt' | 'en' | 'es' | 'de' | 'it' | 'ru' | 'fr' | 'zh' | 'hi' | 'ja';
 
 /** Prefixo das rotas do idioma: vazio em português, /en, /es, /de, /it, /ru e /fr nos demais. */
 export function langPrefix(lang: Lang): string {
@@ -11,12 +11,12 @@ export function langPrefix(lang: Lang): string {
 }
 
 /** Locale de datas e números (Intl). */
-export const INTL_LOCALE: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es', de: 'de-DE', it: 'it-IT', ru: 'ru-RU', fr: 'fr-FR', zh: 'zh-CN', hi: 'hi-IN' };
+export const INTL_LOCALE: Record<Lang, string> = { pt: 'pt-BR', en: 'en-US', es: 'es', de: 'de-DE', it: 'it-IT', ru: 'ru-RU', fr: 'fr-FR', zh: 'zh-CN', hi: 'hi-IN', ja: 'ja-JP' };
 
 /** Idiomas com rota própria (/en, /es, /de, /it, /ru, /fr); o português fica na raiz. */
-export const PREFIXED_LANGS: Lang[] = ['en', 'es', 'de', 'it', 'ru', 'fr', 'zh', 'hi'];
+export const PREFIXED_LANGS: Lang[] = ['en', 'es', 'de', 'it', 'ru', 'fr', 'zh', 'hi', 'ja'];
 
-const isLang = (value: string | null): value is Lang => value === 'pt' || value === 'en' || value === 'es' || value === 'de' || value === 'it' || value === 'ru' || value === 'fr' || value === 'zh' || value === 'hi';
+const isLang = (value: string | null): value is Lang => value === 'pt' || value === 'en' || value === 'es' || value === 'de' || value === 'it' || value === 'ru' || value === 'fr' || value === 'zh' || value === 'hi' || value === 'ja';
 
 const STORAGE_KEY = '12axes-lang';
 
@@ -74,6 +74,7 @@ export function resolveLang(): Lang {
   if (browser.startsWith('ru')) return 'ru';
   if (browser.startsWith('zh')) return 'zh';
   if (browser.startsWith('hi')) return 'hi';
+  if (browser.startsWith('ja')) return 'ja';
   return browser.startsWith('fr') ? 'fr' : 'en';
 }
 
@@ -767,7 +768,8 @@ async function loadStrings(): Promise<Strings> {
     ru: () => import('./ru').then((module) => module.ru),
     fr: () => import('./fr').then((module) => module.fr),
     zh: () => import('./zh').then((module) => module.zh),
-    hi: () => import('./hi').then((module) => module.hi)
+    hi: () => import('./hi').then((module) => module.hi),
+    ja: () => import('./ja').then((module) => module.ja)
   };
   const [partial, { mergeStrings }] = await Promise.all([partialLoaders[LANG](), import('./mergeStrings')]);
   return mergeStrings<Strings>(en, partial);

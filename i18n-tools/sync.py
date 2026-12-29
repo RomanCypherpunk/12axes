@@ -32,7 +32,7 @@ CHUNK_CHARS = 14000
 ROLE_MAX, ROLE_WORDS = 30, 5
 DESC_MAX, DESC_WORDS = 280, 45
 # Escritas sem espaço entre palavras: o limite é só de caracteres (um ideograma vale cerca de uma palavra).
-CHAR_LIMITS = {'zh': (14, 140)}  # (role, description)
+CHAR_LIMITS = {'zh': (14, 140), 'ja': (18, 170)}  # (role, description)
 TOKEN = re.compile(r'\{[^{}]*\}|<[^<>]+>')
 
 
