@@ -640,6 +640,7 @@ export const zh: Strings = {
   ideologyDistantTitle: '离你最远的意识形态',
   aboutIdeology: (ideology) => `关于${ideology}`,
   knowMoreAbout: (name) => `进一步了解${name}`,
+  viewProfile: '查看简介',
   showLess: '收起',
   matchTopKicker: '最匹配',
   dimensionsTitleShort: '分维度看也相近',

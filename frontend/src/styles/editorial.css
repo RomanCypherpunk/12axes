@@ -2550,6 +2550,8 @@ html[data-quiz-theme="dark"] .ed :is(#paises,#partidos,#premium-linha-do-tempo) 
   .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-body>.e-arch-toggle{grid-column:1/-1;justify-self:start;margin-top:var(--e-5)}
   .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card .e-arch-body>.e-arch-more{grid-column:1/-1}
 }
+.ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card a.e-wiki-btn{color:var(--tinta)}
+html[data-quiz-theme="dark"] .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card a.e-wiki-btn{color:#F4F1E8} /* design: mesma cor do texto do cartão escuro */
 /* celular: bandeira em cima, texto embaixo, centralizado */
 @media (max-width:719px){
   .ed :is(#paises,#partidos,#premium-linha-do-tempo) .e-art-card.e-arch-card{grid-template-columns:minmax(0,1fr);grid-template-rows:none}

@@ -30,6 +30,7 @@ export function ElectionsSection({ election, footer }: ElectionsSectionProps) {
         role={[candidate.role, party?.name ?? ''].filter(Boolean).join(' · ')}
         description={candidate.description}
         note={t.electionsNotice}
+        profile={{ kind: 'personality', id: candidate.personalityId }}
         badges={
           party ? (
             <>

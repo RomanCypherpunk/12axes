@@ -797,6 +797,7 @@ export const fr: DeepPartial<Strings> = {
   ideologyDistantTitle: 'L’idéologie la plus éloignée de vous',
   aboutIdeology: (ideology) => `À propos : ${ideology}`,
   knowMoreAbout: (name) => `En savoir plus sur ${name}`,
+  viewProfile: 'Voir le profil',
   showLess: 'Voir moins',
   matchTopKicker: 'Le plus compatible',
   dimensionsTitleShort: 'Aussi proches, par dimension',

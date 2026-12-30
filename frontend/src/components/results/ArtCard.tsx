@@ -1,6 +1,6 @@
 import { useContext, useId, useState, type ReactNode } from 'react';
 import { t } from '../../i18n';
-import { ProfileLinks, type ProfileRef } from './parts';
+import { ProfileLinks, WikiButton, type ProfileRef } from './parts';
 import '../../styles/archetype.css';
 import '../../styles/match-art.css';
 
@@ -57,6 +57,7 @@ export function ArtCard({ visual, compatibility, name, title, role, eyebrow, des
                 {eyebrow && <p className="e-arch-eyebrow">{eyebrow}</p>}
                 <p className="e-arch-desc">{description}</p>
                 {note && <p className="e-arch-desc">{note}</p>}
+                {open && <WikiButton profile={profile} />}
               </div>
             </>
           )}

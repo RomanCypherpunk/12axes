@@ -784,6 +784,7 @@ export const hi: Strings = {
   ideologyDistantTitle: 'आपसे सबसे दूर विचारधारा',
   aboutIdeology: (ideology) => `${ideology} के बारे में`,
   knowMoreAbout: (name) => `${name} के बारे में और जानें`,
+  viewProfile: 'प्रोफ़ाइल देखें',
   showLess: 'कम दिखाएँ',
   matchTopKicker: 'सबसे अनुकूल',
   dimensionsTitleShort: 'आयाम के हिसाब से भी क़रीब',

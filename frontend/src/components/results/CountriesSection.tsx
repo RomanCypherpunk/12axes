@@ -142,6 +142,7 @@ export function CountryInfoSheet({ match, onClose }: { match: CountryMatch; onCl
       description={match.description}
       vector={match.vector}
       onClose={onClose}
+      profile={{ kind: 'country', id: match.countryId }}
     />
   );
 }

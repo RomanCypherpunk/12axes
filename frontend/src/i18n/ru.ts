@@ -808,6 +808,7 @@ export const ru: Strings = {
   ideologyDistantTitle: 'Идеология, наиболее далекая от вас',
   aboutIdeology: (ideology) => `Об идеологии: ${ideology}`,
   knowMoreAbout: (name) => `Подробнее: ${name}`,
+  viewProfile: 'Открыть профиль',
   showLess: 'Свернуть',
   matchTopKicker: 'Наиболее совместимая',
   dimensionsTitleShort: 'Также близки, по измерениям',

@@ -129,6 +129,7 @@ export function PersonalityInfoSheet({ match, onClose }: { match: PersonalityMat
       description={match.description}
       vector={match.vector}
       onClose={onClose}
+      profile={{ kind: 'personality', id: match.personalityId }}
     />
   );
 }

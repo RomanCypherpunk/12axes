@@ -280,6 +280,7 @@ export function GovernmentPanel({
           caption={[openSeat.holder.role, openSeat.holder.lifespan].filter(Boolean).join(' · ')}
           description={openSeat.holder.description}
           vector={openSeat.holder.vector}
+          profile={{ kind: 'personality', id: openSeat.holder.personalityId }}
           style={catStyle(category) as CSSProperties}
           onClose={() => setOpen(null)}
         />

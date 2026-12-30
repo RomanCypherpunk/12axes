@@ -1,5 +1,6 @@
 import { useState, type CSSProperties, type ReactNode } from 'react';
 import { t } from '../../i18n';
+import { WikiButton, type ProfileRef } from '../results/parts';
 import type { CompareProfile, CountryMatch, PartyMatch, PersonalityMatch, ProfileDimension, QuizResult } from '../../types/quiz';
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { resolvePartyLogoSrc } from '../../utils/partyLogos';
@@ -28,6 +29,7 @@ interface Popup {
   title: string;
   caption: string;
   description: string;
+  profile: ProfileRef;
   color: string;
 }
 
@@ -114,6 +116,7 @@ function Pair({ id, title, people, tabs, hero, dims, popup, onClosePopup }: Pair
             <h3 id="people-near-sheet-title">{popup.title}</h3>
             {popup.caption && <p className="e-axis-sheet-label">{popup.caption}</p>}
             <p>{popup.description}</p>
+            <WikiButton profile={popup.profile} />
           </div>
         </InfoSheet>
       )}
@@ -164,6 +167,7 @@ export function CountriesPair({ people, id, title }: { people: NearbyPeople; id:
           title: info.match.name,
           caption: info.match.historical && info.match.period ? info.match.period : info.match.category,
           description: info.match.description,
+          profile: { kind: 'country', id: info.match.countryId },
           color: colorOf(people.profiles[info.index], info.index)
         }
       }
@@ -190,6 +194,7 @@ export function PersonalitiesPair({ people, id, title }: { people: NearbyPeople;
           title: info.match.name,
           caption: [info.match.role, info.match.lifespan].filter(Boolean).join(' · '),
           description: info.match.description,
+          profile: { kind: 'personality', id: info.match.personalityId },
           color: colorOf(people.profiles[info.index], info.index)
         }
       }
@@ -260,6 +265,7 @@ export function PartiesPair({ people, id, title }: { people: NearbyPeople; id: s
           title: info.match.name,
           caption: [info.match.category, info.match.historical ? info.match.period : '', info.match.countryName].filter(Boolean).join(' · '),
           description: info.match.description,
+          profile: { kind: 'party', id: info.match.partyId },
           color: colorOf(people.profiles[info.index], info.index)
         }
       }

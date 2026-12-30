@@ -62,3 +62,14 @@
 }
 
 @media (max-width:719px){.e-art-kicker{font-size:14px;letter-spacing:0}}
+
+/* "Ver perfil": botão secundário pequeno (padrão, seção 8), na cor do texto de onde está. */
+.e-wiki-action{margin:var(--e-4) 0 0}
+.ed .e-wiki-action a.e-wiki-btn,.e-wiki-action a.e-wiki-btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:88px;min-height:var(--b-p);padding:var(--e-2) var(--e-4);border:1.5px solid currentColor;border-radius:var(--r-pilula);font:600 var(--t-apoio) var(--font-body);color:var(--tinta);text-decoration:none;transition:background var(--rapido) ease-out}
+.e-wiki-action a.e-wiki-btn:hover{background:color-mix(in srgb,currentColor 6%,transparent)}
+.e-wiki-action a.e-wiki-btn:active{transform:scale(.98)}
+.e-wiki-action a.e-wiki-btn:focus-visible{outline:3px solid var(--carmim);outline-offset:3px}
+.ed .e-art-card .e-wiki-action a.e-wiki-btn{color:var(--cat-pastel,var(--cat-bg))}
+.e-art-card .e-wiki-action{margin:var(--e-4) 0 0}
+@media (max-width:719px){.ed .e-wiki-action a.e-wiki-btn,.e-wiki-action a.e-wiki-btn{min-height:44px}}
+@media print{.e-wiki-action{display:none}}

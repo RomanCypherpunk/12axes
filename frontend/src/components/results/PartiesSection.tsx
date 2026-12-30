@@ -177,6 +177,7 @@ export function PartyInfoSheet({ match, onClose }: { match: PartyMatch; onClose:
       description={match.description}
       vector={match.vector}
       onClose={onClose}
+      profile={{ kind: 'party', id: match.partyId }}
     />
   );
 }

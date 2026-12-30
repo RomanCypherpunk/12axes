@@ -797,6 +797,7 @@ export const ja: Strings = {
   ideologyDistantTitle: 'あなたから最も遠いイデオロギー',
   aboutIdeology: (ideology) => `${ideology}について`,
   knowMoreAbout: (name) => `${name}について詳しく`,
+  viewProfile: 'プロフィールを見る',
   showLess: '閉じる',
   matchTopKicker: '最も一致',
   dimensionsTitleShort: '次元別で近いもの',

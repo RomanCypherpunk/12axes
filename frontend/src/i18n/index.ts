@@ -565,6 +565,7 @@ export interface Strings {
   phraseNote: (ideology: string) => string;
   aboutIdeology: (ideology: string) => string;
   knowMoreAbout: (name: string) => string;
+  viewProfile: string;
   showLess: string;
   matchTopKicker: string;
   dimensionsTitleShort: string;

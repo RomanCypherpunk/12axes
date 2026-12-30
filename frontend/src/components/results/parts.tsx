@@ -1,6 +1,6 @@
 import type { ProfileDimension } from '../../types/quiz';
 import { createContext, useContext, type CSSProperties, type ReactNode } from 'react';
-import { t } from '../../i18n';
+import { LANG, t } from '../../i18n';
 import { CountUpValue } from './CountUpValue';
 import { Ring } from '../editorial/primitives';
 import { clickableProps } from './InfoSheet';
@@ -16,6 +16,25 @@ export interface ProfileRef {
  * ideologia) viram links para a página deles, abertos em outra aba, no lugar da ficha que abre nos resultados.
  */
 export const ProfileLinks = createContext<((profile: ProfileRef) => string) | null>(null);
+
+const WIKI_PATH: Record<ProfileKind, string> = { country: 'countries', personality: 'personalities', party: 'parties', ideology: 'ideologies' };
+
+/**
+ * "Ver perfil": abre a wiki em nova aba. Vem depois do texto, no "Saber mais" aberto dos cartões e nas fichas. Dentro da própria wiki não aparece:
+ * lá o nome já é o link.
+ */
+export function WikiButton({ profile }: { profile?: ProfileRef }) {
+  const insideWiki = useContext(ProfileLinks) !== null;
+  if (!profile || insideWiki) return null;
+  const prefix = LANG === 'pt' ? '' : `/${LANG}`;
+  return (
+    <p className="e-wiki-action">
+      <a className="e-wiki-btn" href={`${prefix}/${WIKI_PATH[profile.kind]}/${profile.id}`} target="_blank" rel="noopener">
+        {t.viewProfile}
+      </a>
+    </p>
+  );
+}
 
 /** Link que cobre o cartão inteiro (o cartão continua com o layout de sempre); abre o perfil em outra aba. */
 export function StretchLink({ href, label }: { href: string; label: string }) {
@@ -72,6 +91,7 @@ export function MatchHero({ visual, compatibility, name, title, titleSub, tags, 
           <summary>{t.knowMoreAbout(name)}</summary>
           <p>{description}</p>
           {note && <p className="e-match-note">{note}</p>}
+          <WikiButton profile={profile} />
         </details>
       )}
     </article>

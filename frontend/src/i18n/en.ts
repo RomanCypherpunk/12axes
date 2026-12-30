@@ -797,6 +797,7 @@ export const en: Strings = {
   ideologyDistantTitle: 'The ideology furthest from you',
   aboutIdeology: (ideology) => `About ${ideology}`,
   knowMoreAbout: (name) => `Learn more about ${name}`,
+  viewProfile: 'View profile',
   showLess: 'Show less',
   matchTopKicker: 'Most compatible',
   dimensionsTitleShort: 'Also close, by dimension',

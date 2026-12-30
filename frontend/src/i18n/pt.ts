@@ -786,6 +786,7 @@ export const pt: Strings = {
   ideologyDistantTitle: 'A ideologia mais distante de você',
   aboutIdeology: (ideology) => `Sobre o ${ideology}`,
   knowMoreAbout: (name) => `Saber mais sobre ${name}`,
+  viewProfile: 'Ver perfil',
   showLess: 'Mostrar menos',
   matchTopKicker: 'Mais compatível',
   dimensionsTitleShort: 'Também próximos, por dimensão',
