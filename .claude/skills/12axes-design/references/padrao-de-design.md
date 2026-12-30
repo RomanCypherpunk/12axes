@@ -268,7 +268,7 @@ Hoje 22 desenhos servem a 69 valores. Propostas para os grupos mais confusos:
 A maior parte do conteúdo não precisa de caixa: título, espaço e linha resolvem.
 
 - Painel: superfície com borda de 1px, canto 24. Só quando há ação própria, como formulário ou demonstração.
-- Destaque: fundo no pastel, sem borda. No máximo um por capítulo.
+- Destaque: fundo no pastel, sem borda. No máximo um por capítulo. Exceção: no resultado, as leituras da bússola e os valores ficam cada um num bloco cheio na base da ideologia, com texto papel.
 - Foto: imagem em cima, reta embaixo, bloco sólido com número e nome.
 - Lista, para quatro itens ou mais: linha de 1px entre eles, foto de 44, nome em 16, dado à direita em Sora 700. Sem card por item e sem barra que repete a porcentagem.
 
@@ -328,7 +328,7 @@ Texto nunca vai em cima da imagem.
 
 Menu lateral com os quatro capítulos, sem contador e sem caixa. Um botão de compartilhar por capítulo.
 
-**Wiki.** Perfil com três capítulos, reaproveitando os do resultado. Listas de ideologias ficam como estão: são a referência de sobriedade. Valores viram lista de três colunas.
+**Wiki.** Perfil com três capítulos, reaproveitando os do resultado. Listas de ideologias são sóbrias, com um ponto na cor do espectro no menu e no título de cada grupo e a linha divisória na mesma cor. Valores viram lista de três colunas.
 
 **Cabeçalho.** Um só para app e wiki: logo, busca, idioma, tema, botão principal e menu.
 

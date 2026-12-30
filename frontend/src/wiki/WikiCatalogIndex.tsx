@@ -81,7 +81,7 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes,
   const tint = (id: string) => ({ '--group': groupColors?.[id] ?? 'var(--floresta)' }) as CSSProperties;
 
   return (
-    <main className="ed e-res e-wiki e-wiki-index">
+    <main className={groupColors ? 'ed e-res e-wiki e-wiki-index has-group-colors' : 'ed e-res e-wiki e-wiki-index'}>
       <header className="e-wiki-band">
         <div className="e-wrap">
           <div className="e-wiki-band-text">

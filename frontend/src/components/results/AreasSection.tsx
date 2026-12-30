@@ -88,7 +88,7 @@ export function AreasSection({ generalMatches, areaMatches, axes, results, areaL
             {...(hrefOf ? { className: 'e-rk e-clickable e-has-link' } : { ...clickableProps(t.personalityInfoAria(match.name), () => setInfo(match)), className: 'e-rk e-clickable' })}
           >
             {hrefOf && <StretchLink href={hrefOf({ kind: 'personality', id: match.personalityId })} label={match.name} />}
-            <span className="e-rk-n">{String(index + 1).padStart(2, '0')}</span>
+            <span className="e-rk-n">{index + 1}</span>
             <Portrait match={match} className="e-rk-av" />
             <div className="e-rk-i">
               <b>{match.name}</b>

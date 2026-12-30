@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import type { Axis, CompareProfile } from '../../types/quiz';
-import { AxisTags, clusterIndexes } from './axisTags';
+import { AxisTags, clusterIndexes, spreadTags } from './axisTags';
 
 const axis = { id: 'economia', label: 'Economia', leftPole: 'Público', rightPole: 'Privado', leftColor: '#000', rightColor: '#fff' } as unknown as Axis;
 const person = (id: string, value: number): CompareProfile =>
@@ -31,5 +31,19 @@ describe('AxisTags', () => {
     const html = renderToStaticMarkup(<AxisTags axis={axis} profiles={[person('a', 10), person('b', 11), person('c', 50), person('d', 90)]} />);
     expect(html.match(/e-cp-pin/g)).toHaveLength(3);
     expect(html.match(/is-both/g)).toHaveLength(1);
+  });
+});
+
+describe('spreadTags', () => {
+  it('separa duas etiquetas que se cobrem sem sair da trilha', () => {
+    expect(spreadTags([18, 40], [90, 80], -14, 300)).toEqual([31, 120]);
+  });
+
+  it('empurra para a esquerda quem encosta na ponta direita', () => {
+    expect(spreadTags([250, 285], [90, 80], -14, 300)).toEqual([171, 260]);
+  });
+
+  it('não mexe em quem já tem espaço', () => {
+    expect(spreadTags([60, 220], [80, 80], -14, 300)).toEqual([60, 220]);
   });
 });

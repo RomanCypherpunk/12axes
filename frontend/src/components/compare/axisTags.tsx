@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react';
+import { useEffect, useLayoutEffect, useRef, type CSSProperties } from 'react';
 import { t } from '../../i18n';
 import type { Axis, CompareProfile } from '../../types/quiz';
 import { PoleIcon } from '../AxisIcon';
@@ -12,6 +12,28 @@ const BALANCED_DISTANCE = 7.5;
 const MERGE_DISTANCE = 12;
 // A etiqueta é larga: perto das pontas ela encosta na borda em vez de sair da trilha.
 const clampTag = (percent: number): number => Math.max(5, Math.min(95, percent));
+
+// Respiro entre duas etiquetas vizinhas e quanto elas podem passar das pontas da trilha (a margem lateral dela), em px.
+const TAG_GAP = 4;
+const TRACK_BLEED = 14;
+const useBrowserLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
+
+/**
+ * Centros das etiquetas (em ordem, da esquerda para a direita) afastados o bastante para nenhuma cobrir a outra nem sair
+ * dos limites. Quem já tem espaço fica onde está.
+ */
+export function spreadTags(centers: number[], widths: number[], min: number, max: number, gap = TAG_GAP): number[] {
+  const spread = [...centers];
+  for (let i = 0; i < spread.length; i++) {
+    const floor = i === 0 ? min + widths[i] / 2 : spread[i - 1] + (widths[i - 1] + widths[i]) / 2 + gap;
+    spread[i] = Math.max(spread[i], floor);
+  }
+  for (let i = spread.length - 1; i >= 0; i--) {
+    const ceiling = i === spread.length - 1 ? max - widths[i] / 2 : spread[i + 1] - (widths[i + 1] + widths[i]) / 2 - gap;
+    spread[i] = Math.min(spread[i], ceiling);
+  }
+  return spread;
+}
 
 /** Valor de um perfil no eixo (% do polo esquerdo); 50 quando o vetor não traz o eixo. */
 export const valueOf = (profile: CompareProfile, axisId: string): number => profile.vector[axisId] ?? 50;
@@ -65,8 +87,32 @@ function groupLabel(profiles: CompareProfile[], members: number[]): string {
 export function AxisTags({ axis, profiles }: { axis: Axis; profiles: CompareProfile[] }) {
   const values = profiles.map((profile) => valueOf(profile, axis.id));
   const percent = (value: number): number => Math.round(Math.max(value, 100 - value));
+  const anchor = useRef<HTMLElement>(null);
+
+  // A largura de cada etiqueta só existe na tela: depois de desenhar, as que se cobrem são empurradas para o lado.
+  useBrowserLayoutEffect(() => {
+    const track = anchor.current?.parentElement;
+    if (!track) return;
+    const fit = () => {
+      const tags = Array.from(track.querySelectorAll<HTMLElement>('.e-cp-tag'));
+      tags.forEach((tag) => (tag.style.marginLeft = ''));
+      tags.sort((a, b) => a.offsetLeft - b.offsetLeft);
+      const centers = tags.map((tag) => tag.offsetLeft);
+      const widths = tags.map((tag) => tag.offsetWidth);
+      spreadTags(centers, widths, -TRACK_BLEED, track.clientWidth + TRACK_BLEED).forEach((center, index) => {
+        if (center !== centers[index]) tags[index].style.marginLeft = `${center - centers[index]}px`;
+      });
+    };
+    fit();
+    const observer = new ResizeObserver(fit);
+    observer.observe(track);
+    void document.fonts?.ready.then(fit);
+    return () => observer.disconnect();
+  });
+
   return (
     <>
+      <i ref={anchor} hidden />
       {clusterIndexes(values).map((members) => {
         if (members.length > 1) {
           const middle = members.reduce((sum, index) => sum + values[index], 0) / members.length;

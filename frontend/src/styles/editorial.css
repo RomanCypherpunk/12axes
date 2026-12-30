@@ -2054,7 +2054,7 @@ html[data-quiz-theme="dark"] .e-nav .e-nav-actions .e-btn-primary:hover:not(:dis
 html[data-quiz-theme="dark"] .e-share-stage{background:linear-gradient(165deg,#1E2420 0%,#171B18 55%,#101311 100%)}
 html[data-quiz-theme="dark"] .e-share-stage::before{background:radial-gradient(60% 70% at 50% 30%,rgba(255,255,255,.07),rgba(255,255,255,0) 70%)}
 html[data-quiz-theme="dark"] .e-share-stage::after{background:radial-gradient(closest-side,rgba(0,0,0,.6),rgba(0,0,0,0))}
-html[data-quiz-theme="dark"] .e-share-stage>h2{color:#F4F1E8}
+
 
 /* Comparação entre pessoas: "Adicionar pessoa" e o botão de remover (com três ou mais) */
 .e-cmpp-add{margin:4px 0 18px;padding:16px;border:1px dashed var(--borda);border-radius:20px}
@@ -2520,10 +2520,10 @@ body.is-on-versions .e-nav .e-nav-results .e-btn-primary{background:transparent;
   .ed :is(#personalidades,#areas,#paises,#mapa,#partidos,#livros,#eleicoes,#espectros,#ideologias)>h2{font-size:22px}
 }
 
-/* resultado: os mais próximos em lista (foto, nome, área, porcentagem), sem numeração nem barra. */
+/* resultado: os mais próximos em lista (posição, foto, nome, área, porcentagem), sem barra. */
 .ed #areas .e-rank{margin:0;gap:0 var(--e-8);border-top:1px solid var(--borda)}
-.ed #areas .e-rk{grid-template-columns:44px minmax(0,1fr) auto;gap:var(--e-4);padding:var(--e-3) 0;border-radius:0;border-bottom:1px solid var(--borda)}
-.ed #areas .e-rk-n,.ed #areas .e-rk .e-bar{display:none}
+.ed #areas .e-rk{grid-template-columns:24px 44px minmax(0,1fr) auto;gap:var(--e-4);padding:var(--e-3) 0;border-radius:0;border-bottom:1px solid var(--borda)}
+.ed #areas .e-rk .e-bar{display:none}
 .ed #areas .e-rk-av{width:44px;height:44px}
 .ed #areas .e-rk-i b{font-size:16px;line-height:1.4;white-space:normal}
 .ed #areas .e-rk-i small{font-size:14px}
@@ -2664,6 +2664,7 @@ html[data-quiz-theme="dark"] .ed #partidos .e-art-card .e-arch-art img.e-logo-ar
 .ed #premium-discorda .e-dcard{padding:0;background:none;border:0;border-radius:0}
 .ed #premium-discorda .e-tag{padding:0;background:none;border:0;border-radius:0;font-size:14px;font-weight:400;color:var(--texto-suave)}
 .ed #premium-discorda .e-prem-gap-who.has-photo .e-tag{color:#F4F1E8}
+.ed #premium-discorda .e-prem-gap-who.has-photo::after{background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.4) 24%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.82) 100%)} /* design: escurece a foto atrás do rótulo e do nome */
 .ed #premium-discorda .e-dcard h3{font-size:18px}
 @media (max-width:719px){.ed #premium-discorda .e-prem-gap-group{grid-template-columns:minmax(0,1fr);gap:var(--e-4)}}
 
@@ -2678,10 +2679,10 @@ html[data-quiz-theme="dark"] .ed #partidos .e-art-card .e-arch-art img.e-logo-ar
 .ed #premium-areas-paises .e-pctc{font:700 22px var(--font-display);color:var(--tinta)}
 @media (max-width:979px){.ed #premium-areas-paises .e-dims{grid-template-columns:minmax(0,1fr)}}
 
-/* relatório: os dez países e os dez partidos em lista, sem numeração nem barra */
+/* relatório: os dez países e os dez partidos em lista, com a posição e sem barra */
 .ed :is(#premium-paises,#premium-partidos) .e-rank{margin:0;gap:0 var(--e-8);border-top:1px solid var(--borda)}
-.ed :is(#premium-paises,#premium-partidos) .e-rk{grid-template-columns:48px minmax(0,1fr) auto;gap:var(--e-4);padding:var(--e-3) 0;border-radius:0;border-bottom:1px solid var(--borda)}
-.ed :is(#premium-paises,#premium-partidos) .e-rk-n,.ed :is(#premium-paises,#premium-partidos) .e-rk .e-bar{display:none}
+.ed :is(#premium-paises,#premium-partidos) .e-rk{grid-template-columns:24px 48px minmax(0,1fr) auto;gap:var(--e-4);padding:var(--e-3) 0;border-radius:0;border-bottom:1px solid var(--borda)}
+.ed :is(#premium-paises,#premium-partidos) .e-rk .e-bar{display:none}
 .ed #premium-paises .e-rk-flag{width:48px;height:32px;border-radius:var(--r-p);box-shadow:none}
 .ed #premium-partidos .e-rk-logo{width:44px;height:44px;margin:0 var(--e-1)}
 .ed :is(#premium-paises,#premium-partidos) .e-rk-i b{font-size:16px;line-height:1.4}
@@ -2786,7 +2787,8 @@ html[data-quiz-theme="dark"] .e-cmpp .e-ocard :is(summary,.e-ocard-more>button){
 html[data-quiz-theme="dark"] .e-cmpp .e-ocard :is(summary,.e-ocard-more>button){color:#F4F1E8}
 .e-cmpp .e-ppl-error,.e-cmpp p[role="alert"]{padding:var(--e-3) 0;background:none;border-radius:0;color:var(--carmim)}
 /* ---- Auditoria: convite do relatório ---- */
-.ed .e-rk-n{display:none}
+.ed .e-rk-n{font:600 14px var(--font-body);letter-spacing:0;color:var(--texto-suave);font-variant-numeric:tabular-nums}
+.ed .e-pw-rank .e-rk-n{display:none}
 /* Sem o número, o convite dos países tem três colunas: sem isto o nome caía na coluna da bandeira e era cortado. */
 .ed .e-pw-rank .e-rk{grid-template-columns:48px minmax(0,1fr) auto;gap:var(--e-4)}
 .ed .e-pw-rank .e-rk-flag{width:48px;height:32px}
@@ -2808,3 +2810,31 @@ html[data-quiz-theme="dark"] .ed.e-cmpp .e-cp-common details summary{color:var(-
 html .e-home-last .e-share-stage.e-share-stage{background:none;border-radius:0;overflow:visible;padding-inline:0}
 html .e-home-last .e-share-stage.e-share-stage::before{display:none}
 .ed .e-home-last a.e-btn.e-home-last-view{top:0;right:0}
+/* comparação: o símbolo de cada polo na cor do eixo, como nos 12 eixos */
+.ed .e-cp-axes .e-cp-axis:not(.e-prem-axis) .e-pole.e-left .e-ico{color:var(--al)}
+.ed .e-cp-axes .e-cp-axis:not(.e-prem-axis) .e-pole.e-right .e-ico{color:var(--ar)}
+
+/* discordâncias: um bloco por perfil, com quem é de um lado (até a borda) e a diferença do outro */
+.ed #premium-discorda .e-prem-gap-group{grid-template-columns:240px minmax(0,1fr);gap:0;margin:0 0 var(--e-5);padding:0;border:var(--traco);border-radius:var(--r-g);background:var(--superficie);overflow:hidden}
+.ed #premium-discorda .e-prem-gap-who.has-photo{min-height:220px;border-radius:0}
+.ed #premium-discorda .e-prem-gap-who:not(.has-photo){min-height:220px;padding:var(--e-5);justify-content:space-between;border-radius:0;background:var(--cat-base,var(--cat))}
+.ed #premium-discorda .e-prem-gap-who:not(.has-photo) :is(.e-tag,.e-prem-gap-name strong){color:#F4F1E8}
+.ed #premium-discorda .e-prem-gap-cards{padding:var(--e-6)}
+.ed #premium-discorda .e-big{color:var(--tinta)}
+.ed #premium-discorda .e-dcard .e-mbar{height:8px}
+.ed #premium-discorda .e-mtrack{height:8px}
+.ed #premium-discorda .e-mfill{height:8px;background:var(--ac)}
+.ed #premium-discorda .e-myou{border-color:var(--ac)}
+.ed #premium-discorda .e-mlab span{display:inline-flex;align-items:center;gap:var(--e-2)}
+.ed #premium-discorda .e-mlab .e-ico{width:20px;height:20px}
+.ed #premium-discorda .e-mlab span:first-child .e-ico{color:var(--al)}
+.ed #premium-discorda .e-mlab span:last-child .e-ico{color:var(--ar)}
+@media (max-width:719px){.ed #premium-discorda .e-prem-gap-group{grid-template-columns:minmax(0,1fr)}.ed #premium-discorda .e-prem-gap-who.has-photo,.ed #premium-discorda .e-prem-gap-who:not(.has-photo){min-height:160px}.ed #premium-discorda .e-prem-gap-cards{padding:var(--e-4)}}
+
+/* bússola e valores: as leituras num bloco cheio na cor da ideologia */
+.ed #bussola .e-compass-tiles,.ed #valores .e-dims.e-values-grid.e-values-2x4{background:var(--cat-base,var(--cat));border:0;border-radius:var(--r-g);padding:var(--e-2) var(--e-6)}
+.ed #bussola .e-compass-tiles .e-dim-row,.ed #valores .e-values-grid.e-values-2x4 .e-dim-row{border-bottom-color:rgba(244,241,232,.2)}
+.ed #bussola .e-compass-tiles .e-dim,.ed #valores .e-values-grid .e-dim{color:var(--cat-pastel,var(--cat-bg))}
+.ed #bussola .e-compass-tiles strong,.ed #valores .e-values-grid .e-dim-row strong{color:#F4F1E8}
+.ed #valores .e-values-grid.e-values-2x4 .e-dim-row:nth-last-child(-n+2){border-bottom:0}
+@media (max-width:719px){.ed #bussola .e-compass-tiles,.ed #valores .e-dims.e-values-grid.e-values-2x4{padding:var(--e-2) var(--e-4)}}

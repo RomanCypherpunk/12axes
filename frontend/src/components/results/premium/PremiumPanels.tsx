@@ -41,6 +41,7 @@ export function premiumPanels(
       id: 'discorda',
       node: (
         <DisagreementPanel
+          axes={axes}
           disagreements={report.disagreements}
           results={results}
           countries={report.topCountries}

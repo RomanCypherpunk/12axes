@@ -1,7 +1,8 @@
 import type { CSSProperties, ReactNode } from 'react';
 import { LANG, t } from '../../../i18n';
-import type { AxisResult, CountryMatch, Disagreement, PersonalityMatch } from '../../../types/quiz';
+import type { Axis, AxisResult, CountryMatch, Disagreement, PersonalityMatch } from '../../../types/quiz';
 import { resolveCountryFlagSrc } from '../../../utils/countryFlags';
+import { PoleIcon } from '../../AxisIcon';
 import { catStyle } from '../../../utils/ideologyColors';
 import { personalityInitials, resolvePersonalityImageSrc } from '../../../utils/personalityImage';
 import { SafeImg } from '../../editorial/primitives';
@@ -11,6 +12,8 @@ import { P } from './premiumText';
 const clamp = (value: number): number => Math.max(0, Math.min(100, value));
 
 interface Props {
+  /** Os eixos, pelas cores dos polos. */
+  axes: Axis[];
   disagreements: Disagreement[];
   /** Resultado do usuário por eixo: os nomes dos polos para dizer de que lado cada um fica. */
   results: Map<string, AxisResult>;
@@ -27,7 +30,7 @@ const at = (leftPercent: number): number => clamp(100 - leftPercent);
  * colunas: à esquerda quem ele é (retrato, bandeira ou o nome da ideologia) e à direita os três eixos de maior diferença,
  * nos cartões de "O que te distingue".
  */
-export function DisagreementPanel({ disagreements, results, countries, personalities }: Props) {
+export function DisagreementPanel({ axes: allAxes, disagreements, results, countries, personalities }: Props) {
   const photoOf = (item: Disagreement): ReactNode => {
     if (item.kind === 'personality') {
       const match = personalities.find((candidate) => candidate.personalityId === item.profileId);
@@ -79,10 +82,16 @@ export function DisagreementPanel({ disagreements, results, countries, personali
             <div className="e-prem-gap-cards">
               {axes.map((axis, index) => {
                 const result = results.get(axis.axisId);
+                const colors = allAxes.find((candidate) => candidate.id === axis.axisId);
                 const you = at(axis.userLeftPercent);
                 const profile = at(axis.profileLeftPercent);
+                const accent = you > 50 ? colors?.rightColor : colors?.leftColor;
                 return (
-                  <article key={axis.axisId} className="e-dcard e-strong e-prem-gap-card">
+                  <article
+                    key={axis.axisId}
+                    className="e-dcard e-strong e-prem-gap-card"
+                    style={{ '--al': colors?.leftColor, '--ar': colors?.rightColor, '--ac': accent } as CSSProperties}
+                  >
                     <div className="e-dcard-head">
                       <span className="e-tag e-tag-white">{P.gapRank(index + 1)}</span>
                       <h3>{axis.label}</h3>
@@ -102,8 +111,14 @@ export function DisagreementPanel({ disagreements, results, countries, personali
                     </div>
                     {result && (
                       <div className="e-mlab">
-                        <span>{result.leftPole}</span>
-                        <span>{result.rightPole}</span>
+                        <span>
+                          <PoleIcon axisId={axis.axisId} side="left" className="e-ico" />
+                          {result.leftPole}
+                        </span>
+                        <span>
+                          {result.rightPole}
+                          <PoleIcon axisId={axis.axisId} side="right" className="e-ico" />
+                        </span>
                       </div>
                     )}
                   </article>

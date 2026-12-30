@@ -319,6 +319,7 @@ html[data-quiz-theme="dark"] a.e-wiki-tinted :is(.e-dim,strong){color:#F4F1E8}
 .e-wiki-groups i{display:none}
 
 /* Topo do perfil: dados comuns em texto, sem pílula nem rótulo espaçado. */
+.ed.e-wiki .e-whero .e-rhero-eyebrow{display:flex;flex-wrap:wrap;gap:var(--e-1) var(--e-4)}
 .e-wiki .e-whero .e-rhero-eyebrow .e-tag{background:none;padding:0;font-size:14px;font-weight:500;letter-spacing:0}
 .e-wiki .e-whero .e-wiki-near .e-dim{font-size:14px;font-weight:400;letter-spacing:0;opacity:.85}
 /* Valores: três colunas com linhas, sem caixa e sem repetir a categoria. */
@@ -328,3 +329,13 @@ html[data-quiz-theme="dark"] a.e-wiki-tinted :is(.e-dim,strong){color:#F4F1E8}
 .e-wiki .e-wiki-values .e-dim-row .e-dim{display:none}
 @media (max-width:979px){.e-wiki .e-wiki-values .e-dims.e-values-grid.e-values-2x4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:719px){.e-wiki .e-wiki-values .e-dims.e-values-grid.e-values-2x4{grid-template-columns:minmax(0,1fr)}}
+/* Índice de ideologias: ponto e linha divisória na cor de cada espectro. No escuro a cor clareia para aparecer. */
+.has-group-colors{--group-mix:100%}
+html[data-quiz-theme="dark"] .has-group-colors{--group-mix:55%}
+.has-group-colors .e-wiki-groups button[style] i{display:block;width:8px;height:8px;border-radius:50%;background:color-mix(in srgb,var(--group) var(--group-mix),#F4F1E8)}
+.has-group-colors .e-wiki-list section{border-top:2px solid color-mix(in srgb,var(--group) var(--group-mix),#F4F1E8)}
+.has-group-colors .e-wiki-list section h2::before{content:'';display:inline-block;width:12px;height:12px;margin-right:var(--e-3);border-radius:50%;background:color-mix(in srgb,var(--group) var(--group-mix),#F4F1E8)}
+@supports (color:rgb(from red r g b)){
+  html[data-quiz-theme="dark"] .has-group-colors .e-wiki-groups button[style] i,html[data-quiz-theme="dark"] .has-group-colors .e-wiki-list section h2::before{background:rgb(from var(--group) calc(r * 2) calc(g * 2) calc(b * 2))}
+  html[data-quiz-theme="dark"] .has-group-colors .e-wiki-list section{border-top-color:rgb(from var(--group) calc(r * 2) calc(g * 2) calc(b * 2))}
+}

@@ -26,7 +26,7 @@ export function TopCountriesPanel({ countries, axes, results, footer }: TopCount
       <ol className="e-rank">
         {countries.map((country, index) => (
           <li key={country.countryId} {...{ ...clickableProps(t.personalityInfoAria(country.name), () => setInfo(country)), className: 'e-rk e-clickable' }}>
-            <span className="e-rk-n">{String(index + 1).padStart(2, '0')}</span>
+            <span className="e-rk-n">{index + 1}</span>
             <SafeImg className="e-rk-flag" src={resolveCountryFlagSrc(country.flagPath)} alt={flagAlt(country)} fallback={t.flagUnavailable} />
             <div className="e-rk-i">
               <b>{country.name}</b>
@@ -56,7 +56,7 @@ export function TopPartiesPanel({ parties }: { parties: PartyMatch[] }) {
       <ol className="e-rank">
         {parties.map((party, index) => (
           <li key={party.partyId} {...{ ...clickableProps(t.personalityInfoAria(party.name), () => setInfo(party)), className: 'e-rk e-clickable' }}>
-            <span className="e-rk-n">{String(index + 1).padStart(2, '0')}</span>
+            <span className="e-rk-n">{index + 1}</span>
             <Logo match={party} className="e-rk-flag e-rk-logo" />
             <div className="e-rk-i">
               <b>{party.name}</b>
