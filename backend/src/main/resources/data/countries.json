@@ -6730,5 +6730,61 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "vietna-do-sul",
+    "name": "Vietnã do Sul",
+    "category": "República autoritária anticomunista",
+    "description": "Estado anticomunista apoiado pelos EUA, governado por Ngo Dinh Diem e depois por militares como Nguyen Van Thieu. Combinou eleições controladas, repressão a opositores e economia de mercado dependente de ajuda externa até a queda de Saigon.",
+    "flagPath": "/countries/flags/vietna-do-sul.png",
+    "historical": true,
+    "period": "1955–1975",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Vietnam.svg",
+    "flagNote": "Bandeira amarela com três faixas vermelhas, usada no período.",
+    "religions": [
+      "buddhism"
+    ],
+    "regions": [
+      "asia"
+    ]
+  },
+  {
+    "id": "romenia-socialista",
+    "name": "Romênia Socialista",
+    "category": "Socialismo nacional-autoritário",
+    "description": "Estado de partido único que, sob Ceaușescu, combinou economia planificada, industrialização forçada, polícia política onipresente, culto à personalidade e nacionalismo, com política externa autônoma de Moscou e dura austeridade nos anos 1980.",
+    "flagPath": "/countries/flags/romenia-socialista.png",
+    "historical": true,
+    "period": "1947–1989",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania_(1965%E2%80%931989).svg",
+    "flagNote": "Bandeira da República Socialista, com o brasão ao centro.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "zaire",
+    "name": "Zaire de Mobutu",
+    "category": "Ditadura personalista nacionalista",
+    "description": "Sob Mobutu, partido único, culto à personalidade e a campanha de autenticidade africana conviveram com nacionalizações, cleptocracia e alinhamento anticomunista com o Ocidente, até o colapso econômico e a queda do regime em 1997.",
+    "flagPath": "/countries/flags/zaire.png",
+    "historical": true,
+    "period": "1971–1997",
+    "vector": null,
+    "flagKind": "historical-flag",
+    "flagSourceName": "Wikimedia Commons",
+    "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zaire.svg",
+    "flagNote": "Bandeira do Zaire, com a mão e a tocha.",
+    "religions": [],
+    "regions": [
+      "global"
+    ]
   }
 ]

@@ -2398,5 +2398,23 @@
     "name": "Royaume d’Hawaï",
     "description": "Royaume unifié par Kamehameha Ier, passé du pouvoir des chefs et des tabous sacrés à une monarchie constitutionnelle protestante, avec réforme foncière, plantations sucrières et diplomatie entre puissances, jusqu’au coup d’État de 1893.",
     "category": "Monarchie du Pacifique"
+  },
+  {
+    "id": "vietna-do-sul",
+    "name": "Sud-Vietnam",
+    "description": "État anticommuniste soutenu par les États-Unis, dirigé par Ngo Dinh Diem puis par des militaires comme Nguyen Van Thieu. Il combinait élections contrôlées, répression des opposants et économie de marché dépendante de l’aide, jusqu’à la chute de Saïgon.",
+    "category": "République anticommuniste autoritaire"
+  },
+  {
+    "id": "romenia-socialista",
+    "name": "Roumanie socialiste",
+    "description": "État à parti unique qui, sous Ceaușescu, associait planification centrale, industrialisation forcée, police secrète omniprésente, culte de la personnalité et nationalisme, avec une politique étrangère indépendante de Moscou et une austérité sévère dans les années 1980.",
+    "category": "Socialisme national-autoritaire"
+  },
+  {
+    "id": "zaire",
+    "name": "Zaïre de Mobutu",
+    "description": "Sous Mobutu, parti unique, culte de la personnalité et campagne d’authenticité africaine coexistaient avec nationalisations, kleptocratie et alignement anticommuniste sur l’Occident, jusqu’à l’effondrement économique et la chute du régime en 1997.",
+    "category": "Dictature personnaliste nationaliste"
   }
 ]

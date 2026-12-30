@@ -6798,5 +6798,56 @@
       "moral": 16.3,
       "tecnologia": 58.4
     }
+  },
+  {
+    "countryId": "romenia-socialista",
+    "vector": {
+      "estrutura": 4.8,
+      "representacao": 15.0,
+      "poder": 86.5,
+      "imigracao": 76.4,
+      "diplomacia": 40.0,
+      "intervencao": 70.0,
+      "economia": 88.2,
+      "controle": 83.8,
+      "comercio": 81.6,
+      "religiao": 93.9,
+      "moral": 22.7,
+      "tecnologia": 68.6
+    }
+  },
+  {
+    "countryId": "zaire",
+    "vector": {
+      "estrutura": 10.0,
+      "representacao": 14.7,
+      "poder": 81.5,
+      "imigracao": 64.9,
+      "diplomacia": 55.9,
+      "intervencao": 24.5,
+      "economia": 39.1,
+      "controle": 61.4,
+      "comercio": 44.8,
+      "religiao": 68.0,
+      "moral": 32.3,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "countryId": "vietna-do-sul",
+    "vector": {
+      "estrutura": 19.8,
+      "representacao": 32.8,
+      "poder": 80.8,
+      "imigracao": 75.3,
+      "diplomacia": 76.0,
+      "intervencao": 39.3,
+      "economia": 48.6,
+      "controle": 62.7,
+      "comercio": 49.1,
+      "religiao": 30.4,
+      "moral": 19.8,
+      "tecnologia": 60.6
+    }
   }
 ]

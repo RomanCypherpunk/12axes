@@ -2398,5 +2398,23 @@
     "name": "Reino de Hawái",
     "description": "Reino unificado por Kamehameha I que pasó del gobierno de jefes y tabúes sagrados a una monarquía constitucional protestante, con reforma agraria, plantaciones de azúcar y diplomacia entre potencias, hasta el golpe de 1893.",
     "category": "Monarquía del Pacífico"
+  },
+  {
+    "id": "vietna-do-sul",
+    "name": "Vietnam del Sur",
+    "description": "Estado anticomunista respaldado por Estados Unidos, gobernado por Ngo Dinh Diem y luego por militares como Nguyen Van Thieu. Combinó elecciones controladas, represión de opositores y una economía de mercado dependiente de la ayuda hasta la caída de Saigón.",
+    "category": "República anticomunista autoritaria"
+  },
+  {
+    "id": "romenia-socialista",
+    "name": "Rumania socialista",
+    "description": "Estado de partido único que, bajo Ceaușescu, combinó planificación central, industrialización forzada, una policía secreta omnipresente, culto a la personalidad y nacionalismo, con una política exterior independiente de Moscú y una dura austeridad en los años ochenta.",
+    "category": "Socialismo nacional-autoritario"
+  },
+  {
+    "id": "zaire",
+    "name": "Zaire de Mobutu",
+    "description": "Con Mobutu, el partido único, el culto a la personalidad y la campaña de autenticidad africana convivieron con nacionalizaciones, cleptocracia y alineamiento anticomunista con Occidente, hasta el colapso económico y la caída del régimen en 1997.",
+    "category": "Dictadura personalista nacionalista"
   }
 ]
