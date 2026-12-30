@@ -15981,5 +15981,57 @@
     "regions": [
       "asia"
     ]
+  },
+  {
+    "id": "daniel-oconnell",
+    "name": "Daniel O'Connell",
+    "role": "Líder da emancipação católica",
+    "category": "politico",
+    "lifespan": "1775–1847",
+    "description": "Advogado católico irlandês, obteve a emancipação católica em 1829 com agitação de massas pacífica e lutou para revogar a União com a Grã-Bretanha. Liberal, defendeu a separação entre Igreja e Estado e o abolicionismo.",
+    "imagePath": "/personalities/portraits/daniel-oconnell.jpg",
+    "imageSourceName": "Encyclopædia Britannica",
+    "imageSourceUrl": "https://www.britannica.com/biography/Daniel-OConnell",
+    "imageNote": "Retrato de Daniel O'Connell via Encyclopædia Britannica.",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "charles-stewart-parnell",
+    "name": "Charles Stewart Parnell",
+    "role": "Líder do Home Rule irlandês",
+    "category": "politico",
+    "lifespan": "1846–1891",
+    "description": "Proprietário protestante, liderou o Partido Parlamentar Irlandês e a Liga da Terra, lutando pelo autogoverno e pelos arrendatários com obstrução parlamentar, boicotes e disciplina partidária. Caiu em 1890 após um escândalo conjugal.",
+    "imagePath": "/personalities/portraits/charles-stewart-parnell.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/Charles_Stewart_Parnell",
+    "imageNote": "Retrato de Charles Stewart Parnell via Wikipédia/Wikimedia Commons.",
+    "religions": [],
+    "regions": [
+      "europe"
+    ]
+  },
+  {
+    "id": "eamon-de-valera",
+    "name": "Éamon de Valera",
+    "role": "Fundador do Fianna Fáil",
+    "category": "politico",
+    "lifespan": "1882–1975",
+    "description": "Líder da independência irlandesa, fundou o Fianna Fáil, chefiou o governo e presidiu o país. Moldou a Constituição católica de 1937, buscou autossuficiência protecionista, promoveu o gaélico e manteve a neutralidade na Segunda Guerra.",
+    "imagePath": "/personalities/portraits/eamon-de-valera.jpg",
+    "imageSourceName": "Wikimedia Commons / Wikipédia",
+    "imageSourceUrl": "https://en.wikipedia.org/wiki/%C3%89amon_de_Valera",
+    "imageNote": "Retrato de Éamon de Valera via Wikipédia/Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ],
+    "regions": [
+      "europe"
+    ]
   }
 ]
