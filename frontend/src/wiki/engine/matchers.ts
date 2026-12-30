@@ -79,17 +79,38 @@ export const personalityOrder =
     Number(!sharesRegion(a.item, regions)) - Number(!sharesRegion(b.item, regions)) ||
     byScoreThenName(a, b);
 
+/**
+ * Só na wiki: perfil do mesmo país (ou regime histórico) do perfil da página ganha estes pontos de compatibilidade.
+ * 2,5 cobre casos como a Itália Fascista, em que o Fascismo fica 2,3 pontos atrás do Nazismo só pelas respostas.
+ */
+export const SAME_COUNTRY_BONUS = 2.5;
+/** A aproximação nunca leva a 100%: esse número fica para quem é igual de fato. */
+const BONUS_CEILING = 99;
+
+/** Diz se o item é do mesmo país do perfil da página. */
+export type SameCountry = (item: CatalogItem) => boolean;
+
+const boosted = (score: number, item: CatalogItem, same?: SameCountry): number =>
+  same?.(item) && score < BONUS_CEILING ? Math.min(BONUS_CEILING, round1(score + SAME_COUNTRY_BONUS)) : score;
+
+/** Na mesma porcentagem exibida, quem é do mesmo país vem antes de qualquer outro desempate. */
+const sameCountryFirst = <T extends CatalogItem>(order: (a: Ranked<T>, b: Ranked<T>) => number, same?: SameCountry) =>
+  !same
+    ? order
+    : (a: Ranked<T>, b: Ranked<T>): number =>
+        shownPercent(b.compatibility) - shownPercent(a.compatibility) || Number(!same(a.item)) - Number(!same(b.item)) || order(a, b);
+
 /** Ranking completo de um catálogo, como computeRanking de cada *MatcherService. */
 export function rankCatalog<T extends CatalogItem>(
   user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null,
-  order: (a: Ranked<T>, b: Ranked<T>) => number = rankingOrder<T>(religion)
+  order: (a: Ranked<T>, b: Ranked<T>) => number = rankingOrder<T>(religion), same?: SameCountry
 ): Ranked<T>[] {
   const scores = items.map((item) => compatibility(user, vectorOf(vectors, item.id)));
   const ranks = percentiles(scores);
   return items
-    .map((item, index) => ({ item, compatibility: scores[index], percentile: ranks[index] }))
+    .map((item, index) => ({ item, compatibility: boosted(scores[index], item, same), percentile: ranks[index] }))
     .filter((ranked) => religionAllows(ranked.item.religions, religion))
-    .sort(order);
+    .sort(sameCountryFirst(order, same));
 }
 
 /** Os três mais distantes, do menos ao mais distante (findBottomMatches). */
@@ -123,7 +144,8 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
   religion: string | null,
   excludeIds: string[],
   specs: DimensionSpec[],
-  regions: string[] = []
+  regions: string[] = [],
+  same?: SameCountry
 ): { dimension: Dimension; ranked: Ranked<T> }[] {
   const excluded = new Set(excludeIds);
   const out: { dimension: Dimension; ranked: Ranked<T> }[] = [];
@@ -134,9 +156,9 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
       .filter((item) => religionAllows(item.religions, religion));
     if (pool.length === 0) continue;
     const scored = pool
-      .map((item) => ({ item, compatibility: spec.weights ? weightedCompatibility(user, vectorOf(vectors, item.id), spec.weights) : compatibility(user, vectorOf(vectors, item.id), spec.axes), percentile: 0 }))
+      .map((item) => ({ item, compatibility: boosted(spec.weights ? weightedCompatibility(user, vectorOf(vectors, item.id), spec.weights) : compatibility(user, vectorOf(vectors, item.id), spec.axes), item, same), percentile: 0 }))
       // Só as dimensões de personalidade filtram por área de atuação.
-      .sort(spec.categories ? personalityOrder(religion, regions) : rankingOrder(religion));
+      .sort(sameCountryFirst(spec.categories ? personalityOrder(religion, regions) : rankingOrder(religion), same));
     const all = scored.map((entry) => entry.compatibility);
     const best = scored[0];
     out.push({ dimension: spec.dimension, ranked: { item: best.item, compatibility: round1(best.compatibility), percentile: percentile(best.compatibility, all) } });
@@ -147,14 +169,14 @@ function dimensionMatches<T extends CatalogItem & { category?: string }>(
 
 /** DimensionMatcherService.findAll: personalidades por área, nos 12 eixos. */
 export function personalityDimensions<T extends CatalogItem & { category?: string; regions?: string[] }>(
-  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeIds: string[], regions: string[] = []
+  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeIds: string[], regions: string[] = [], same?: SameCountry
 ) {
-  return dimensionMatches(user, items, vectors, religion, excludeIds, PERSONALITY_DIMENSIONS, regions);
+  return dimensionMatches(user, items, vectors, religion, excludeIds, PERSONALITY_DIMENSIONS, regions, same);
 }
 
 /** CountryDimensionMatcherService / PartyDimensionMatcherService.findAll: por grupo de eixos. */
 export function axisDimensions<T extends CatalogItem>(
-  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeIds: string[]
+  user: Vector, items: T[], vectors: Map<string, Vector>, religion: string | null, excludeIds: string[], same?: SameCountry
 ) {
-  return dimensionMatches(user, items, vectors, religion, excludeIds, AXIS_DIMENSIONS);
+  return dimensionMatches(user, items, vectors, religion, excludeIds, AXIS_DIMENSIONS, [], same);
 }

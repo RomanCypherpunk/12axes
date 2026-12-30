@@ -173,6 +173,24 @@ def main():
                     + ", ".join(sorted(PERSONALITY_CATEGORIES))
                 )
 
+    # ---------- [PAIS] ----------
+    # Personalidade aponta um pais (onde e mais relevante); pais historico ou regiao aponta o pais atual.
+    if catalog in ("personality", "country"):
+        entry = {m["id"]: m for m in load(CATALOGS[catalog][2])}.get(pid) or {}
+        countries = {c["id"]: c for c in load("countries.json")}
+        if (catalog == "personality" and pid not in ("george-weah", "satoshi-nakamoto")
+                and entry.get("countryId") not in countries):
+            errors.append(f"[PAIS] {pid}: falta countryId de um pais do catalogo (ver CountryLinksTest)")
+        if catalog == "country" and (entry.get("historical") or entry.get("region")):
+            current = countries.get(entry.get("currentCountryId"))
+            if not current or current.get("historical") or current.get("region"):
+                errors.append(f"[PAIS] {pid}: falta currentCountryId apontando para um pais atual")
+
+    if catalog == "ideology":
+        entry = {m["id"]: m for m in load(CATALOGS[catalog][2])}.get(pid) or {}
+        if "countryId" in entry and entry["countryId"] not in {c["id"] for c in load("countries.json")}:
+            errors.append(f"[PAIS] {pid}: countryId '{entry['countryId']}' nao existe (o campo e opcional)")
+
     # ---------- [PARTIDO] ----------
     # Partido/organizacao: categoria valida, pais existente e logo quadrado 1:1 no disco.
     if catalog == "party":

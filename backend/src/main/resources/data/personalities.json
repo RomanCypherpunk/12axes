@@ -1,6 +1,7 @@
 [
   {
     "id": "lenin",
+    "countryId": "uniao-sovietica-urss",
     "name": "Vladimir Lênin",
     "role": "Líder da Revolução Russa",
     "category": "politico",
@@ -18,6 +19,7 @@
   },
   {
     "id": "stalin",
+    "countryId": "uniao-sovietica-urss",
     "name": "Josef Stálin",
     "role": "Líder da União Soviética",
     "category": "politico",
@@ -35,6 +37,7 @@
   },
   {
     "id": "mao-zedong",
+    "countryId": "china-maoista",
     "name": "Mao Tsé-Tung",
     "role": "Fundador da China comunista",
     "category": "politico",
@@ -51,6 +54,7 @@
   },
   {
     "id": "trotsky",
+    "countryId": "uniao-sovietica-urss",
     "name": "Leon Trótski",
     "role": "Fundador do Exército Vermelho",
     "category": "politico",
@@ -68,6 +72,7 @@
   },
   {
     "id": "anton-pannekoek",
+    "countryId": "paises-baixos",
     "name": "Anton Pannekoek",
     "role": "Comunista de conselhos",
     "category": "teorico",
@@ -84,6 +89,7 @@
   },
   {
     "id": "kim-il-sung",
+    "countryId": "coreia-do-norte-de-kim-il-sung",
     "name": "Kim Il-sung",
     "role": "Fundador da Coreia do Norte",
     "category": "politico",
@@ -100,6 +106,7 @@
   },
   {
     "id": "pol-pot",
+    "countryId": "camboja-do-khmer-vermelho-pol-pot",
     "name": "Pol Pot",
     "role": "Líder do Khmer Vermelho",
     "category": "politico",
@@ -116,6 +123,7 @@
   },
   {
     "id": "deng-xiaoping",
+    "countryId": "china-de-deng-xiaoping",
     "name": "Deng Xiaoping",
     "role": "Reformador da China pós-Mao",
     "category": "politico",
@@ -132,6 +140,7 @@
   },
   {
     "id": "ferdinand-lassalle",
+    "countryId": "prussia",
     "name": "Ferdinand Lassalle",
     "role": "Pioneiro da social-democracia",
     "category": "teorico",
@@ -148,6 +157,7 @@
   },
   {
     "id": "ataturk",
+    "countryId": "turquia-de-ataturk",
     "name": "Mustafa Kemal Atatürk",
     "role": "Fundador da Turquia moderna",
     "category": "politico",
@@ -165,6 +175,7 @@
   },
   {
     "id": "garrett-hardin",
+    "countryId": "estados-unidos",
     "name": "Garrett Hardin",
     "role": "Autor de Tragédia dos Comuns",
     "category": "intelectual",
@@ -181,6 +192,7 @@
   },
   {
     "id": "otto-neurath",
+    "countryId": "austria",
     "name": "Otto Neurath",
     "role": "Filósofo do Círculo de Viena",
     "category": "economista",
@@ -197,6 +209,7 @@
   },
   {
     "id": "eduard-bernstein",
+    "countryId": "imperio-alemao",
     "name": "Eduard Bernstein",
     "role": "Pai do revisionismo marxista",
     "category": "teorico",
@@ -213,6 +226,7 @@
   },
   {
     "id": "ernst-niekisch",
+    "countryId": "republica-de-weimar",
     "name": "Ernst Niekisch",
     "role": "Teórico nacional-bolchevique",
     "category": "teorico",
@@ -229,6 +243,7 @@
   },
   {
     "id": "gregor-strasser",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Gregor Strasser",
     "role": "Líder da ala esquerda nazista",
     "category": "politico",
@@ -248,6 +263,7 @@
   },
   {
     "id": "mussolini",
+    "countryId": "italia-fascista-mussolini",
     "name": "Benito Mussolini",
     "role": "Fundador do fascismo",
     "category": "politico",
@@ -264,6 +280,7 @@
   },
   {
     "id": "hitler",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Adolf Hitler",
     "role": "Führer da Alemanha nazista",
     "category": "politico",
@@ -284,6 +301,7 @@
   },
   {
     "id": "engelbert-dollfuss",
+    "countryId": "austria-corporativista",
     "name": "Engelbert Dollfuss",
     "role": "Criador do austrofascismo",
     "category": "politico",
@@ -302,6 +320,7 @@
   },
   {
     "id": "jose-antonio-primo-de-rivera",
+    "countryId": "segunda-republica-espanhola",
     "name": "José Antonio Primo de Rivera",
     "role": "Fundador da Falange",
     "category": "politico",
@@ -320,6 +339,7 @@
   },
   {
     "id": "plinio-salgado",
+    "countryId": "brasil-era-vargas",
     "name": "Plínio Salgado",
     "role": "Líder do integralismo",
     "category": "politico",
@@ -338,6 +358,7 @@
   },
   {
     "id": "lee-kuan-yew",
+    "countryId": "singapura-de-lee-kuan-yew",
     "name": "Lee Kuan Yew",
     "role": "Fundador de Singapura",
     "category": "politico",
@@ -354,6 +375,7 @@
   },
   {
     "id": "putin",
+    "countryId": "russia",
     "name": "Vladimir Putin",
     "role": "Presidente da Rússia",
     "category": "politico",
@@ -373,6 +395,7 @@
   },
   {
     "id": "richard-spencer",
+    "countryId": "estados-unidos",
     "name": "Richard Spencer",
     "role": "Criador do termo alt-right",
     "category": "ativista",
@@ -394,6 +417,7 @@
   },
   {
     "id": "steve-bannon",
+    "countryId": "estados-unidos",
     "name": "Steve Bannon",
     "role": "Estrategista de Trump",
     "category": "ativista",
@@ -412,6 +436,7 @@
   },
   {
     "id": "nick-land",
+    "countryId": "reino-unido",
     "name": "Nick Land",
     "role": "Pai do aceleracionismo",
     "category": "filosofo",
@@ -428,6 +453,7 @@
   },
   {
     "id": "hendrik-verwoerd",
+    "countryId": "africa-do-sul-do-apartheid",
     "name": "Hendrik Verwoerd",
     "role": "Arquiteto do apartheid",
     "category": "politico",
@@ -446,6 +472,7 @@
   },
   {
     "id": "irving-kristol",
+    "countryId": "estados-unidos",
     "name": "Irving Kristol",
     "role": "Padrinho do neoconservadorismo",
     "category": "intelectual",
@@ -464,6 +491,7 @@
   },
   {
     "id": "louis-xiv",
+    "countryId": "reino-da-franca",
     "name": "Luís XIV",
     "role": "Rei Sol da França",
     "category": "politico",
@@ -482,6 +510,7 @@
   },
   {
     "id": "salazar",
+    "countryId": "portugal-estado-novo",
     "name": "António de Oliveira Salazar",
     "role": "Ditador do Estado Novo",
     "category": "politico",
@@ -500,6 +529,7 @@
   },
   {
     "id": "viktor-orban",
+    "countryId": "hungria",
     "name": "Viktor Orbán",
     "role": "Ex-premiê da Hungria",
     "category": "politico",
@@ -518,6 +548,7 @@
   },
   {
     "id": "benjamin-disraeli",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "Benjamin Disraeli",
     "role": "Premiê britânico vitoriano",
     "category": "politico",
@@ -537,6 +568,7 @@
   },
   {
     "id": "khomeini",
+    "countryId": "ira",
     "name": "Ruhollah Khomeini",
     "role": "Líder da Revolução Iraniana",
     "category": "religioso",
@@ -555,6 +587,7 @@
   },
   {
     "id": "jabotinsky",
+    "countryId": "israel",
     "name": "Zeev Jabotinsky",
     "role": "Líder do sionismo revisionista",
     "category": "ativista",
@@ -574,6 +607,7 @@
   },
   {
     "id": "ahad-haam",
+    "countryId": "israel",
     "name": "Ahad Haam",
     "role": "Pai do sionismo cultural",
     "category": "teorico",
@@ -593,6 +627,7 @@
   },
   {
     "id": "curtis-yarvin",
+    "countryId": "estados-unidos",
     "name": "Curtis Yarvin",
     "role": "Pai do neorreacionarismo",
     "category": "teorico",
@@ -609,6 +644,7 @@
   },
   {
     "id": "frederico-ii-da-prussia",
+    "countryId": "prussia",
     "name": "Frederico, o Grande",
     "role": "Rei da Prússia",
     "category": "politico",
@@ -625,6 +661,7 @@
   },
   {
     "id": "joseph-de-maistre",
+    "countryId": "reino-da-sardenha",
     "name": "Joseph de Maistre",
     "role": "Filósofo contrarrevolucionário",
     "category": "filosofo",
@@ -643,6 +680,7 @@
   },
   {
     "id": "aleksandr-dugin",
+    "countryId": "russia",
     "name": "Aleksandr Dugin",
     "role": "Teórico do eurasianismo",
     "category": "teorico",
@@ -662,6 +700,7 @@
   },
   {
     "id": "roman-dmowski",
+    "countryId": "segunda-republica-polonesa",
     "name": "Roman Dmowski",
     "role": "Pai do nacionalismo polonês",
     "category": "politico",
@@ -680,6 +719,7 @@
   },
   {
     "id": "leon-kass",
+    "countryId": "estados-unidos",
     "name": "Leon Kass",
     "role": "Bioeticista conservador",
     "category": "intelectual",
@@ -698,6 +738,7 @@
   },
   {
     "id": "konrad-adenauer",
+    "countryId": "alemanha-ocidental",
     "name": "Konrad Adenauer",
     "role": "1º Chanceler alemão-ocidental",
     "category": "politico",
@@ -716,6 +757,7 @@
   },
   {
     "id": "william-f-buckley",
+    "countryId": "estados-unidos",
     "name": "William F. Buckley Jr.",
     "role": "Fundador da National Review",
     "category": "intelectual",
@@ -734,6 +776,7 @@
   },
   {
     "id": "cicero",
+    "countryId": "roma-republicana",
     "name": "Cícero",
     "role": "Estadista romano",
     "category": "politico",
@@ -752,6 +795,7 @@
   },
   {
     "id": "montesquieu",
+    "countryId": "reino-da-franca",
     "name": "Montesquieu",
     "role": "Pai da separação de poderes",
     "category": "filosofo",
@@ -768,6 +812,7 @@
   },
   {
     "id": "milton-friedman",
+    "countryId": "estados-unidos",
     "name": "Milton Friedman",
     "role": "Pai do monetarismo",
     "category": "economista",
@@ -784,6 +829,7 @@
   },
   {
     "id": "ludwig-erhard",
+    "countryId": "alemanha-ocidental",
     "name": "Ludwig Erhard",
     "role": "Pai do milagre alemão",
     "category": "economista",
@@ -800,6 +846,7 @@
   },
   {
     "id": "gk-chesterton",
+    "countryId": "reino-unido-de-lloyd-george",
     "name": "G. K. Chesterton",
     "role": "Pioneiro do distributismo",
     "category": "intelectual",
@@ -819,6 +866,7 @@
   },
   {
     "id": "henri-de-saint-simon",
+    "countryId": "franca",
     "name": "Henri de Saint-Simon",
     "role": "Precursor da tecnocracia",
     "category": "teorico",
@@ -838,6 +886,7 @@
   },
   {
     "id": "michael-sandel",
+    "countryId": "estados-unidos",
     "name": "Michael Sandel",
     "role": "Filósofo comunitarista",
     "category": "filosofo",
@@ -854,6 +903,7 @@
   },
   {
     "id": "adrian-wooldridge",
+    "countryId": "reino-unido",
     "name": "Adrian Wooldridge",
     "role": "Defensor da meritocracia",
     "category": "intelectual",
@@ -870,6 +920,7 @@
   },
   {
     "id": "john-stuart-mill",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "John Stuart Mill",
     "role": "Autor de Sobre a Liberdade",
     "category": "filosofo",
@@ -886,6 +937,7 @@
   },
   {
     "id": "john-locke",
+    "countryId": "reino-unido",
     "name": "John Locke",
     "role": "Pai do liberalismo clássico",
     "category": "filosofo",
@@ -904,6 +956,7 @@
   },
   {
     "id": "robert-nozick",
+    "countryId": "estados-unidos",
     "name": "Robert Nozick",
     "role": "Filósofo libertário",
     "category": "filosofo",
@@ -920,6 +973,7 @@
   },
   {
     "id": "al-gore",
+    "countryId": "estados-unidos",
     "name": "Al Gore",
     "role": "45º Vice-presidente dos EUA",
     "category": "ativista",
@@ -936,6 +990,7 @@
   },
   {
     "id": "beveridge",
+    "countryId": "reino-unido-de-churchill",
     "name": "William Beveridge",
     "role": "Pai do Estado de bem-estar",
     "category": "economista",
@@ -952,6 +1007,7 @@
   },
   {
     "id": "thomas-paine",
+    "countryId": "eua-independencia",
     "name": "Thomas Paine",
     "role": "Autor de Senso Comum",
     "category": "teorico",
@@ -968,6 +1024,7 @@
   },
   {
     "id": "edmund-burke",
+    "countryId": "reino-unido",
     "name": "Edmund Burke",
     "role": "Pai do conservadorismo",
     "category": "filosofo",
@@ -986,6 +1043,7 @@
   },
   {
     "id": "hayek",
+    "countryId": "reino-unido",
     "name": "Friedrich Hayek",
     "role": "Teórico da ordem espontânea",
     "category": "economista",
@@ -1002,6 +1060,7 @@
   },
   {
     "id": "gustave-de-molinari",
+    "countryId": "franca",
     "name": "Gustave de Molinari",
     "role": "Pioneiro do anarcocapitalismo",
     "category": "economista",
@@ -1018,6 +1077,7 @@
   },
   {
     "id": "henry-george",
+    "countryId": "estados-unidos",
     "name": "Henry George",
     "role": "Pai do georgismo",
     "category": "economista",
@@ -1034,6 +1094,7 @@
   },
   {
     "id": "charles-fourier",
+    "countryId": "franca",
     "name": "Charles Fourier",
     "role": "Socialista utópico",
     "category": "teorico",
@@ -1050,6 +1111,7 @@
   },
   {
     "id": "nicolas-de-condorcet",
+    "countryId": "primeira-republica-francesa",
     "name": "Nicolas de Condorcet",
     "role": "Filósofo iluminista",
     "category": "filosofo",
@@ -1066,6 +1128,7 @@
   },
   {
     "id": "john-rawls",
+    "countryId": "estados-unidos",
     "name": "John Rawls",
     "role": "Pai da justiça como equidade",
     "category": "filosofo",
@@ -1082,6 +1145,7 @@
   },
   {
     "id": "aldo-leopold",
+    "countryId": "estados-unidos",
     "name": "Aldo Leopold",
     "role": "Criador da ética da terra",
     "category": "intelectual",
@@ -1098,6 +1162,7 @@
   },
   {
     "id": "theodore-roosevelt",
+    "countryId": "estados-unidos",
     "name": "Theodore Roosevelt",
     "role": "26º Presidente dos EUA",
     "category": "politico",
@@ -1116,6 +1181,7 @@
   },
   {
     "id": "srnicek",
+    "countryId": "reino-unido",
     "name": "Nick Srnicek",
     "role": "Aceleracionista de esquerda",
     "category": "teorico",
@@ -1132,6 +1198,7 @@
   },
   {
     "id": "ray-kurzweil",
+    "countryId": "estados-unidos",
     "name": "Ray Kurzweil",
     "role": "Profeta da Singularidade",
     "category": "intelectual",
@@ -1148,6 +1215,7 @@
   },
   {
     "id": "getulio-vargas",
+    "countryId": "brasil-era-vargas",
     "name": "Getúlio Vargas",
     "role": "Pai do trabalhismo",
     "category": "politico",
@@ -1164,6 +1232,7 @@
   },
   {
     "id": "ernest-renan",
+    "countryId": "terceira-republica-francesa",
     "name": "Ernest Renan",
     "role": "Teórico da nação cívica",
     "category": "filosofo",
@@ -1180,6 +1249,7 @@
   },
   {
     "id": "evo-morales",
+    "countryId": "bolivia",
     "name": "Evo Morales",
     "role": "Ex-presidente da Bolívia",
     "category": "politico",
@@ -1198,6 +1268,7 @@
   },
   {
     "id": "bismarck",
+    "countryId": "imperio-alemao",
     "name": "Otto von Bismarck",
     "role": "Unificador da Alemanha",
     "category": "politico",
@@ -1216,6 +1287,7 @@
   },
   {
     "id": "bakunin",
+    "countryId": "imperio-russo-czarista",
     "name": "Mikhail Bakunin",
     "role": "Pai do anarquismo coletivista",
     "category": "teorico",
@@ -1233,6 +1305,7 @@
   },
   {
     "id": "kropotkin",
+    "countryId": "imperio-russo-czarista",
     "name": "Piotr Kropotkin",
     "role": "Pai do anarcocomunismo",
     "category": "teorico",
@@ -1250,6 +1323,7 @@
   },
   {
     "id": "durruti",
+    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "name": "Buenaventura Durruti",
     "role": "Líder anarquista espanhol",
     "category": "ativista",
@@ -1266,6 +1340,7 @@
   },
   {
     "id": "sorel",
+    "countryId": "terceira-republica-francesa",
     "name": "Georges Sorel",
     "role": "Teórico sindicalista",
     "category": "teorico",
@@ -1282,6 +1357,7 @@
   },
   {
     "id": "chomsky",
+    "countryId": "estados-unidos",
     "name": "Noam Chomsky",
     "role": "Pai da linguística moderna",
     "category": "intelectual",
@@ -1298,6 +1374,7 @@
   },
   {
     "id": "gramsci",
+    "countryId": "reino-de-italia",
     "name": "Antonio Gramsci",
     "role": "Teórico da hegemonia",
     "category": "teorico",
@@ -1314,6 +1391,7 @@
   },
   {
     "id": "tito",
+    "countryId": "iugoslavia-socialista",
     "name": "Josip Broz Tito",
     "role": "Líder da Iugoslávia",
     "category": "politico",
@@ -1330,6 +1408,7 @@
   },
   {
     "id": "oskar-lange",
+    "countryId": "polonia-socialista",
     "name": "Oskar Lange",
     "role": "Pai do socialismo de mercado",
     "category": "economista",
@@ -1346,6 +1425,7 @@
   },
   {
     "id": "proudhon",
+    "countryId": "franca",
     "name": "Pierre-Joseph Proudhon",
     "role": "Primeiro anarquista declarado",
     "category": "teorico",
@@ -1362,6 +1442,7 @@
   },
   {
     "id": "ocalan",
+    "countryId": "turquia",
     "name": "Abdullah Öcalan",
     "role": "Fundador do PKK",
     "category": "politico",
@@ -1379,6 +1460,7 @@
   },
   {
     "id": "benjamin-tucker",
+    "countryId": "estados-unidos",
     "name": "Benjamin Tucker",
     "role": "Anarquista individualista",
     "category": "teorico",
@@ -1395,6 +1477,7 @@
   },
   {
     "id": "bookchin",
+    "countryId": "estados-unidos",
     "name": "Murray Bookchin",
     "role": "Pai da ecologia social",
     "category": "teorico",
@@ -1411,6 +1494,7 @@
   },
   {
     "id": "keir-hardie",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "Keir Hardie",
     "role": "Fundador do Labour britânico",
     "category": "politico",
@@ -1429,6 +1513,7 @@
   },
   {
     "id": "maritain",
+    "countryId": "franca",
     "name": "Jacques Maritain",
     "role": "Filósofo neotomista",
     "category": "filosofo",
@@ -1447,6 +1532,7 @@
   },
   {
     "id": "buber",
+    "countryId": "israel",
     "name": "Martin Buber",
     "role": "Filósofo do diálogo",
     "category": "filosofo",
@@ -1467,6 +1553,7 @@
   },
   {
     "id": "olof-palme",
+    "countryId": "suecia",
     "name": "Olof Palme",
     "role": "Premiê social-democrata sueco",
     "category": "politico",
@@ -1483,6 +1570,7 @@
   },
   {
     "id": "karl-marx",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "Karl Marx",
     "role": "Pai do socialismo científico",
     "category": "economista",
@@ -1499,6 +1587,7 @@
   },
   {
     "id": "rosselli",
+    "countryId": "reino-de-italia",
     "name": "Carlo Rosselli",
     "role": "Teórico do socialismo liberal",
     "category": "teorico",
@@ -1515,6 +1604,7 @@
   },
   {
     "id": "orwell",
+    "countryId": "reino-unido-de-churchill",
     "name": "George Orwell",
     "role": "Autor de 1984",
     "category": "intelectual",
@@ -1531,6 +1621,7 @@
   },
   {
     "id": "andre-gorz",
+    "countryId": "franca",
     "name": "André Gorz",
     "role": "Pioneiro da ecologia política",
     "category": "teorico",
@@ -1547,6 +1638,7 @@
   },
   {
     "id": "arne-naess",
+    "countryId": "noruega",
     "name": "Arne Næss",
     "role": "Pai da ecologia profunda",
     "category": "filosofo",
@@ -1563,6 +1655,7 @@
   },
   {
     "id": "zapata",
+    "countryId": "mexico",
     "name": "Emiliano Zapata",
     "role": "Líder da Revolução Mexicana",
     "category": "ativista",
@@ -1581,6 +1674,7 @@
   },
   {
     "id": "emile-armand",
+    "countryId": "franca",
     "name": "Émile Armand",
     "role": "Anarquista individualista",
     "category": "teorico",
@@ -1597,6 +1691,7 @@
   },
   {
     "id": "daniel-guerin",
+    "countryId": "franca",
     "name": "Daniel Guérin",
     "role": "Socialista libertário",
     "category": "teorico",
@@ -1613,6 +1708,7 @@
   },
   {
     "id": "tolstoy",
+    "countryId": "imperio-russo-czarista",
     "name": "Liev Tolstói",
     "role": "Autor de Guerra e Paz",
     "category": "intelectual",
@@ -1633,6 +1729,7 @@
   },
   {
     "id": "thoreau",
+    "countryId": "estados-unidos",
     "name": "Henry David Thoreau",
     "role": "Autor de A Desobediência Civil",
     "category": "intelectual",
@@ -1649,6 +1746,7 @@
   },
   {
     "id": "john-zerzan",
+    "countryId": "estados-unidos",
     "name": "John Zerzan",
     "role": "Teórico anarcoprimitivista",
     "category": "teorico",
@@ -1665,6 +1763,7 @@
   },
   {
     "id": "max-stirner",
+    "countryId": "confederacao-germanica",
     "name": "Max Stirner",
     "role": "Pai do anarquismo egoísta",
     "category": "filosofo",
@@ -1681,6 +1780,7 @@
   },
   {
     "id": "rothbard",
+    "countryId": "estados-unidos",
     "name": "Murray Rothbard",
     "role": "Pai do anarcocapitalismo",
     "category": "economista",
@@ -1697,6 +1797,7 @@
   },
   {
     "id": "bastiat",
+    "countryId": "franca",
     "name": "Frédéric Bastiat",
     "role": "Economista liberal clássico",
     "category": "economista",
@@ -1713,6 +1814,7 @@
   },
   {
     "id": "mises",
+    "countryId": "austria",
     "name": "Ludwig von Mises",
     "role": "Expoente da Escola Austríaca",
     "category": "economista",
@@ -1729,6 +1831,7 @@
   },
   {
     "id": "ron-paul",
+    "countryId": "estados-unidos",
     "name": "Ron Paul",
     "role": "Ex-deputado libertário dos EUA",
     "category": "politico",
@@ -1747,6 +1850,7 @@
   },
   {
     "id": "hoppe",
+    "countryId": "estados-unidos",
     "name": "Hans-Hermann Hoppe",
     "role": "Teórico anarcocapitalista",
     "category": "economista",
@@ -1763,6 +1867,7 @@
   },
   {
     "id": "adam-smith",
+    "countryId": "reino-unido",
     "name": "Adam Smith",
     "role": "Pai da economia moderna",
     "category": "economista",
@@ -1779,6 +1884,7 @@
   },
   {
     "id": "leonard-peikoff",
+    "countryId": "estados-unidos",
     "name": "Leonard Peikoff",
     "role": "Filósofo objetivista",
     "category": "filosofo",
@@ -1795,6 +1901,7 @@
   },
   {
     "id": "elon-musk",
+    "countryId": "estados-unidos",
     "name": "Elon Musk",
     "role": "CEO da Tesla e SpaceX",
     "category": "empresario",
@@ -1811,6 +1918,7 @@
   },
   {
     "id": "scruton",
+    "countryId": "reino-unido",
     "name": "Roger Scruton",
     "role": "Filósofo conservador",
     "category": "filosofo",
@@ -1829,6 +1937,7 @@
   },
   {
     "id": "friedrich-list",
+    "countryId": "confederacao-germanica",
     "name": "Friedrich List",
     "role": "Economista protecionista",
     "category": "economista",
@@ -1845,6 +1954,7 @@
   },
   {
     "id": "konkin",
+    "countryId": "estados-unidos",
     "name": "Samuel Edward Konkin III",
     "role": "Criador do agorismo",
     "category": "teorico",
@@ -1861,6 +1971,7 @@
   },
   {
     "id": "phil-zimmermann",
+    "countryId": "estados-unidos",
     "name": "Phil Zimmermann",
     "role": "Criador do PGP",
     "category": "intelectual",
@@ -1877,6 +1988,7 @@
   },
   {
     "id": "max-more",
+    "countryId": "estados-unidos",
     "name": "Max More",
     "role": "Pai do extropianismo",
     "category": "filosofo",
@@ -1893,6 +2005,7 @@
   },
   {
     "id": "javier-milei",
+    "countryId": "argentina",
     "name": "Javier Milei",
     "role": "Presidente da Argentina",
     "category": "economista",
@@ -1912,6 +2025,7 @@
   },
   {
     "id": "otto-von-habsburg",
+    "countryId": "austria",
     "name": "Otto von Habsburg",
     "role": "Herdeiro do trono austríaco",
     "category": "politico",
@@ -1930,6 +2044,7 @@
   },
   {
     "id": "goldwater",
+    "countryId": "estados-unidos",
     "name": "Barry Goldwater",
     "role": "Senador conservador dos EUA",
     "category": "politico",
@@ -1946,6 +2061,7 @@
   },
   {
     "id": "ezra-heywood",
+    "countryId": "estados-unidos",
     "name": "Ezra Heywood",
     "role": "Anarquista individualista",
     "category": "ativista",
@@ -1962,6 +2078,7 @@
   },
   {
     "id": "randolph-bourne",
+    "countryId": "estados-unidos",
     "name": "Randolph Bourne",
     "role": "Ensaísta antiguerra",
     "category": "intelectual",
@@ -1978,6 +2095,7 @@
   },
   {
     "id": "peter-maurin",
+    "countryId": "estados-unidos",
     "name": "Peter Maurin",
     "role": "Cofundador do Catholic Worker",
     "category": "ativista",
@@ -1996,6 +2114,7 @@
   },
   {
     "id": "lysander-spooner",
+    "countryId": "estados-unidos",
     "name": "Lysander Spooner",
     "role": "Jurista anarquista",
     "category": "intelectual",
@@ -2012,6 +2131,7 @@
   },
   {
     "id": "macron",
+    "countryId": "franca",
     "name": "Emmanuel Macron",
     "role": "Presidente da França",
     "category": "politico",
@@ -2028,6 +2148,7 @@
   },
   {
     "id": "comte",
+    "countryId": "franca",
     "name": "Auguste Comte",
     "role": "Pai do positivismo",
     "category": "religioso",
@@ -2046,6 +2167,7 @@
   },
   {
     "id": "masaryk",
+    "countryId": "tchequia",
     "name": "Tomáš Garrigue Masaryk",
     "role": "Fundador da Tchecoslováquia",
     "category": "politico",
@@ -2062,6 +2184,7 @@
   },
   {
     "id": "leonardo-boff",
+    "countryId": "brasil",
     "name": "Leonardo Boff",
     "role": "Teólogo da libertação",
     "category": "religioso",
@@ -2080,6 +2203,7 @@
   },
   {
     "id": "park-chung-hee",
+    "countryId": "coreia-do-sul-de-park-chung-hee",
     "name": "Park Chung-hee",
     "role": "Ditador sul-coreano",
     "category": "politico",
@@ -2096,6 +2220,7 @@
   },
   {
     "id": "kissinger",
+    "countryId": "estados-unidos",
     "name": "Henry Kissinger",
     "role": "Secretário de Estado dos EUA",
     "category": "politico",
@@ -2112,6 +2237,7 @@
   },
   {
     "id": "paul-romer",
+    "countryId": "estados-unidos",
     "name": "Paul Romer",
     "role": "Nobel de Economia",
     "category": "economista",
@@ -2128,6 +2254,7 @@
   },
   {
     "id": "peter-thiel",
+    "countryId": "estados-unidos",
     "name": "Peter Thiel",
     "role": "Cofundador do PayPal",
     "category": "empresario",
@@ -2147,6 +2274,7 @@
   },
   {
     "id": "allende",
+    "countryId": "chile-de-allende",
     "name": "Salvador Allende",
     "role": "Presidente socialista do Chile",
     "category": "politico",
@@ -2163,6 +2291,7 @@
   },
   {
     "id": "marinetti",
+    "countryId": "italia-fascista-mussolini",
     "name": "Filippo Tommaso Marinetti",
     "role": "Fundador do futurismo",
     "category": "teorico",
@@ -2179,6 +2308,7 @@
   },
   {
     "id": "donald-trump",
+    "countryId": "estados-unidos",
     "name": "Donald Trump",
     "role": "47º Presidente dos EUA",
     "category": "politico",
@@ -2197,6 +2327,7 @@
   },
   {
     "id": "che-guevara",
+    "countryId": "cuba-de-fidel-castro",
     "name": "Che Guevara",
     "role": "Ícone da Revolução Cubana",
     "category": "ativista",
@@ -2213,6 +2344,7 @@
   },
   {
     "id": "samora-machel",
+    "countryId": "mocambique-de-samora-machel",
     "name": "Samora Machel",
     "role": "1º Presidente de Moçambique",
     "category": "politico",
@@ -2229,6 +2361,7 @@
   },
   {
     "id": "walter-ulbricht",
+    "countryId": "alemanha-oriental",
     "name": "Walter Ulbricht",
     "role": "Líder da Alemanha Oriental",
     "category": "politico",
@@ -2245,6 +2378,7 @@
   },
   {
     "id": "ho-chi-minh",
+    "countryId": "vietna",
     "name": "Ho Chi Minh",
     "role": "Fundador do Vietnã comunista",
     "category": "politico",
@@ -2261,6 +2395,7 @@
   },
   {
     "id": "dominik-tarczynski",
+    "countryId": "polonia",
     "name": "Dominik Tarczyński",
     "role": "Eurodeputado polonês",
     "category": "politico",
@@ -2279,6 +2414,7 @@
   },
   {
     "id": "xi-jinping",
+    "countryId": "china",
     "name": "Xi Jinping",
     "role": "Líder da China",
     "category": "politico",
@@ -2295,6 +2431,7 @@
   },
   {
     "id": "lula-da-silva",
+    "countryId": "brasil",
     "name": "Lula da Silva",
     "role": "Presidente do Brasil",
     "category": "politico",
@@ -2311,6 +2448,7 @@
   },
   {
     "id": "nayib-bukele",
+    "countryId": "el-salvador",
     "name": "Nayib Bukele",
     "role": "Presidente de El Salvador",
     "category": "politico",
@@ -2330,6 +2468,7 @@
   },
   {
     "id": "volodymyr-zelensky",
+    "countryId": "ucrania",
     "name": "Volodymyr Zelensky",
     "role": "Presidente da Ucrânia",
     "category": "politico",
@@ -2346,6 +2485,7 @@
   },
   {
     "id": "bernie-sanders",
+    "countryId": "estados-unidos",
     "name": "Bernie Sanders",
     "role": "Senador socialista dos EUA",
     "category": "ativista",
@@ -2362,6 +2502,7 @@
   },
   {
     "id": "mohammed-bin-salman",
+    "countryId": "arabia-saudita",
     "name": "Mohammed bin Salman",
     "role": "Príncipe herdeiro saudita",
     "category": "politico",
@@ -2380,6 +2521,7 @@
   },
   {
     "id": "mahatma-gandhi",
+    "countryId": "india",
     "name": "Mahatma Gandhi",
     "role": "Líder da independência indiana",
     "category": "ativista",
@@ -2398,6 +2540,7 @@
   },
   {
     "id": "br-ambedkar",
+    "countryId": "india",
     "name": "B. R. Ambedkar",
     "role": "Pai da Constituição indiana",
     "category": "politico",
@@ -2417,6 +2560,7 @@
   },
   {
     "id": "frantz-fanon",
+    "countryId": "argelia",
     "name": "Frantz Fanon",
     "role": "Teórico anticolonial",
     "category": "teorico",
@@ -2433,6 +2577,7 @@
   },
   {
     "id": "thomas-sankara",
+    "countryId": "burkina-faso-de-sankara",
     "name": "Thomas Sankara",
     "role": "Presidente de Burkina Faso",
     "category": "politico",
@@ -2449,6 +2594,7 @@
   },
   {
     "id": "nelson-mandela",
+    "countryId": "africa-do-sul-de-mandela",
     "name": "Nelson Mandela",
     "role": "Líder contra o apartheid",
     "category": "politico",
@@ -2465,6 +2611,7 @@
   },
   {
     "id": "malcolm-x",
+    "countryId": "estados-unidos",
     "name": "Malcolm X",
     "role": "Líder do nacionalismo negro",
     "category": "ativista",
@@ -2483,6 +2630,7 @@
   },
   {
     "id": "carl-schmitt",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Carl Schmitt",
     "role": "Teórico do estado de exceção",
     "category": "teorico",
@@ -2501,6 +2649,7 @@
   },
   {
     "id": "confucio",
+    "countryId": "china",
     "name": "Confúcio",
     "role": "Fundador do confucionismo",
     "category": "religioso",
@@ -2520,6 +2669,7 @@
   },
   {
     "id": "sun-yat-sen",
+    "countryId": "china-de-beiyang",
     "name": "Sun Yat-sen",
     "role": "Pai da China moderna",
     "category": "politico",
@@ -2536,6 +2686,7 @@
   },
   {
     "id": "theodor-herzl",
+    "countryId": "israel",
     "name": "Theodor Herzl",
     "role": "Pai do sionismo político",
     "category": "teorico",
@@ -2556,6 +2707,7 @@
   },
   {
     "id": "hugo-chavez",
+    "countryId": "venezuela-de-chavez",
     "name": "Hugo Chávez",
     "role": "Presidente da Venezuela",
     "category": "politico",
@@ -2574,6 +2726,7 @@
   },
   {
     "id": "simon-bolivar",
+    "countryId": "gra-colombia",
     "name": "Simón Bolívar",
     "role": "Libertador da América do Sul",
     "category": "politico",
@@ -2590,6 +2743,7 @@
   },
   {
     "id": "julius-evola",
+    "countryId": "italia-fascista-mussolini",
     "name": "Julius Evola",
     "role": "Filósofo tradicionalista",
     "category": "teorico",
@@ -2609,6 +2763,7 @@
   },
   {
     "id": "slavoj-zizek",
+    "countryId": "eslovenia",
     "name": "Slavoj Žižek",
     "role": "Filósofo marxista esloveno",
     "category": "filosofo",
@@ -2625,6 +2780,7 @@
   },
   {
     "id": "isaiah-berlin",
+    "countryId": "reino-unido",
     "name": "Isaiah Berlin",
     "role": "Filósofo do pluralismo liberal",
     "category": "filosofo",
@@ -2641,6 +2797,7 @@
   },
   {
     "id": "karl-liebknecht",
+    "countryId": "imperio-alemao",
     "name": "Karl Liebknecht",
     "role": "Líder espartaquista",
     "category": "ativista",
@@ -2657,6 +2814,7 @@
   },
   {
     "id": "nathaniel-branden",
+    "countryId": "estados-unidos",
     "name": "Nathaniel Branden",
     "role": "Psicólogo objetivista",
     "category": "intelectual",
@@ -2673,6 +2831,7 @@
   },
   {
     "id": "jean-paul-sartre",
+    "countryId": "franca",
     "name": "Jean-Paul Sartre",
     "role": "Filósofo existencialista",
     "category": "filosofo",
@@ -2689,6 +2848,7 @@
   },
   {
     "id": "jose-bove",
+    "countryId": "franca",
     "name": "José Bové",
     "role": "Ativista antiglobalização",
     "category": "ativista",
@@ -2705,6 +2865,7 @@
   },
   {
     "id": "matteo-salvini",
+    "countryId": "italia",
     "name": "Matteo Salvini",
     "role": "Líder da Liga",
     "category": "politico",
@@ -2723,6 +2884,7 @@
   },
   {
     "id": "jeremy-corbyn",
+    "countryId": "reino-unido",
     "name": "Jeremy Corbyn",
     "role": "Ex-líder trabalhista britânico",
     "category": "ativista",
@@ -2739,6 +2901,7 @@
   },
   {
     "id": "ciro-gomes",
+    "countryId": "brasil",
     "name": "Ciro Gomes",
     "role": "Político desenvolvimentista",
     "category": "politico",
@@ -2755,6 +2918,7 @@
   },
   {
     "id": "jair-bolsonaro",
+    "countryId": "brasil",
     "name": "Jair Bolsonaro",
     "role": "38º Presidente do Brasil",
     "category": "politico",
@@ -2774,6 +2938,7 @@
   },
   {
     "id": "michel-temer",
+    "countryId": "brasil",
     "name": "Michel Temer",
     "role": "37º Presidente do Brasil",
     "category": "politico",
@@ -2790,6 +2955,7 @@
   },
   {
     "id": "fernando-henrique-cardoso",
+    "countryId": "brasil-de-fernando-henrique-cardoso",
     "name": "Fernando Henrique Cardoso",
     "role": "34º Presidente do Brasil",
     "category": "politico",
@@ -2806,6 +2972,7 @@
   },
   {
     "id": "emilio-medici",
+    "countryId": "brasil-regime-militar",
     "name": "Emílio Garrastazu Médici",
     "role": "28º Presidente do Brasil",
     "category": "politico",
@@ -2824,6 +2991,7 @@
   },
   {
     "id": "castelo-branco",
+    "countryId": "brasil-regime-militar",
     "name": "Humberto Castelo Branco",
     "role": "26º Presidente do Brasil",
     "category": "politico",
@@ -2842,6 +3010,7 @@
   },
   {
     "id": "joao-goulart",
+    "countryId": "brasil",
     "name": "João Goulart",
     "role": "24º Presidente do Brasil",
     "category": "politico",
@@ -2858,6 +3027,7 @@
   },
   {
     "id": "leonel-brizola",
+    "countryId": "brasil",
     "name": "Leonel Brizola",
     "role": "Fundador do PDT",
     "category": "politico",
@@ -2874,6 +3044,7 @@
   },
   {
     "id": "francisco-franco",
+    "countryId": "espanha-franquista",
     "name": "Francisco Franco",
     "role": "Caudilho da Espanha",
     "category": "politico",
@@ -2892,6 +3063,7 @@
   },
   {
     "id": "barack-obama",
+    "countryId": "eua-de-obama",
     "name": "Barack Obama",
     "role": "44º Presidente dos EUA",
     "category": "politico",
@@ -2908,6 +3080,7 @@
   },
   {
     "id": "benjamin-netanyahu",
+    "countryId": "israel",
     "name": "Benjamin Netanyahu",
     "role": "Ex-primeiro-ministro de Israel",
     "category": "politico",
@@ -2926,6 +3099,7 @@
   },
   {
     "id": "augusto-pinochet",
+    "countryId": "chile-de-pinochet",
     "name": "Augusto Pinochet",
     "role": "Ditador do Chile",
     "category": "politico",
@@ -2944,6 +3118,7 @@
   },
   {
     "id": "fidel-castro",
+    "countryId": "cuba-de-fidel-castro",
     "name": "Fidel Castro",
     "role": "Líder da Revolução Cubana",
     "category": "politico",
@@ -2960,6 +3135,7 @@
   },
   {
     "id": "jose-mujica",
+    "countryId": "uruguai",
     "name": "José Mujica",
     "role": "Presidente mais pobre do mundo",
     "category": "politico",
@@ -2976,6 +3152,7 @@
   },
   {
     "id": "recep-tayyip-erdogan",
+    "countryId": "turquia",
     "name": "Recep Tayyip Erdoğan",
     "role": "Presidente da Turquia",
     "category": "politico",
@@ -2995,6 +3172,7 @@
   },
   {
     "id": "bashar-al-assad",
+    "countryId": "siria-de-assad",
     "name": "Bashar al-Assad",
     "role": "Ex-ditador da Síria",
     "category": "politico",
@@ -3011,6 +3189,7 @@
   },
   {
     "id": "john-f-kennedy",
+    "countryId": "estados-unidos",
     "name": "John F. Kennedy",
     "role": "35º Presidente dos EUA",
     "category": "politico",
@@ -3027,6 +3206,7 @@
   },
   {
     "id": "ronald-reagan",
+    "countryId": "eua-de-reagan",
     "name": "Ronald Reagan",
     "role": "40º Presidente dos EUA",
     "category": "politico",
@@ -3045,6 +3225,7 @@
   },
   {
     "id": "george-w-bush",
+    "countryId": "estados-unidos",
     "name": "George W. Bush",
     "role": "43º Presidente dos EUA",
     "category": "politico",
@@ -3063,6 +3244,7 @@
   },
   {
     "id": "joe-biden",
+    "countryId": "estados-unidos",
     "name": "Joe Biden",
     "role": "46º Presidente dos EUA",
     "category": "politico",
@@ -3081,6 +3263,7 @@
   },
   {
     "id": "john-mcafee",
+    "countryId": "estados-unidos",
     "name": "John McAfee",
     "role": "Fundador da McAfee",
     "category": "ativista",
@@ -3097,6 +3280,7 @@
   },
   {
     "id": "hal-finney",
+    "countryId": "estados-unidos",
     "name": "Hal Finney",
     "role": "Pioneiro do Bitcoin",
     "category": "intelectual",
@@ -3113,6 +3297,7 @@
   },
   {
     "id": "kim-jong-un",
+    "countryId": "coreia-do-norte",
     "name": "Kim Jong Un",
     "role": "Ditador da Coreia do Norte",
     "category": "politico",
@@ -3129,6 +3314,7 @@
   },
   {
     "id": "george-washington",
+    "countryId": "eua-independencia",
     "name": "George Washington",
     "role": "1º Presidente dos EUA",
     "category": "politico",
@@ -3145,6 +3331,7 @@
   },
   {
     "id": "benjamin-franklin",
+    "countryId": "eua-independencia",
     "name": "Benjamin Franklin",
     "role": "Pai fundador dos EUA",
     "category": "politico",
@@ -3161,6 +3348,7 @@
   },
   {
     "id": "abraham-lincoln",
+    "countryId": "estados-unidos",
     "name": "Abraham Lincoln",
     "role": "16º Presidente dos EUA",
     "category": "politico",
@@ -3177,6 +3365,7 @@
   },
   {
     "id": "alex-karp",
+    "countryId": "estados-unidos",
     "name": "Alex Karp",
     "role": "CEO da Palantir",
     "category": "empresario",
@@ -3193,6 +3382,7 @@
   },
   {
     "id": "james-madison",
+    "countryId": "eua-independencia",
     "name": "James Madison",
     "role": "Pai da Constituição dos EUA",
     "category": "politico",
@@ -3209,6 +3399,7 @@
   },
   {
     "id": "alexander-hamilton",
+    "countryId": "eua-independencia",
     "name": "Alexander Hamilton",
     "role": "Pai fundador dos EUA",
     "category": "politico",
@@ -3227,6 +3418,7 @@
   },
   {
     "id": "maximilien-robespierre",
+    "countryId": "primeira-republica-francesa",
     "name": "Maximilien Robespierre",
     "role": "Líder do Terror jacobino",
     "category": "politico",
@@ -3245,6 +3437,7 @@
   },
   {
     "id": "alexandre-o-grande",
+    "countryId": "imperio-macedonico",
     "name": "Alexandre, o Grande",
     "role": "Rei da Macedônia",
     "category": "politico",
@@ -3264,6 +3457,7 @@
   },
   {
     "id": "napoleao-bonaparte",
+    "countryId": "imperio-napoleonico",
     "name": "Napoleão Bonaparte",
     "role": "Imperador dos franceses",
     "category": "politico",
@@ -3280,6 +3474,7 @@
   },
   {
     "id": "julio-cesar",
+    "countryId": "roma-republicana",
     "name": "Júlio César",
     "role": "Ditador romano",
     "category": "politico",
@@ -3298,6 +3493,7 @@
   },
   {
     "id": "cesar-augusto",
+    "countryId": "imperio-romano",
     "name": "César Augusto",
     "role": "Primeiro imperador romano",
     "category": "politico",
@@ -3316,6 +3512,7 @@
   },
   {
     "id": "carlos-magno",
+    "countryId": "franca",
     "name": "Carlos Magno",
     "role": "Imperador carolíngio",
     "category": "politico",
@@ -3334,6 +3531,7 @@
   },
   {
     "id": "eneas-carneiro",
+    "countryId": "brasil",
     "name": "Enéas Carneiro",
     "role": "Fundador do Prona",
     "category": "politico",
@@ -3350,6 +3548,7 @@
   },
   {
     "id": "jordan-peterson",
+    "countryId": "canada",
     "name": "Jordan Peterson",
     "role": "Psicólogo canadense",
     "category": "intelectual",
@@ -3370,6 +3569,7 @@
   },
   {
     "id": "aristoteles",
+    "countryId": "atenas-democratica",
     "name": "Aristóteles",
     "role": "Pai da lógica",
     "category": "filosofo",
@@ -3388,6 +3588,7 @@
   },
   {
     "id": "platao",
+    "countryId": "atenas-democratica",
     "name": "Platão",
     "role": "Autor de A República",
     "category": "filosofo",
@@ -3406,6 +3607,7 @@
   },
   {
     "id": "foucault",
+    "countryId": "franca",
     "name": "Michel Foucault",
     "role": "Filósofo pós-estruturalista",
     "category": "filosofo",
@@ -3422,6 +3624,7 @@
   },
   {
     "id": "tocqueville",
+    "countryId": "franca",
     "name": "Alexis de Tocqueville",
     "role": "Teórico liberal francês",
     "category": "filosofo",
@@ -3438,6 +3641,7 @@
   },
   {
     "id": "nietzsche",
+    "countryId": "imperio-alemao",
     "name": "Friedrich Nietzsche",
     "role": "Filósofo do além-do-homem",
     "category": "religioso",
@@ -3454,6 +3658,7 @@
   },
   {
     "id": "rousseau",
+    "countryId": "reino-da-franca",
     "name": "Jean-Jacques Rousseau",
     "role": "Autor de O Contrato Social",
     "category": "filosofo",
@@ -3470,6 +3675,7 @@
   },
   {
     "id": "hobbes",
+    "countryId": "comunidade-da-inglaterra",
     "name": "Thomas Hobbes",
     "role": "Autor de Leviatã",
     "category": "filosofo",
@@ -3486,6 +3692,7 @@
   },
   {
     "id": "maquiavel",
+    "countryId": "florenca-renascentista",
     "name": "Nicolau Maquiavel",
     "role": "Autor de O Príncipe",
     "category": "teorico",
@@ -3502,6 +3709,7 @@
   },
   {
     "id": "keynes",
+    "countryId": "reino-unido-de-churchill",
     "name": "John Maynard Keynes",
     "role": "Pai da macroeconomia",
     "category": "economista",
@@ -3518,6 +3726,7 @@
   },
   {
     "id": "dom-pedro-i",
+    "countryId": "imperio-do-brasil",
     "name": "Dom Pedro I",
     "role": "1º Imperador do Brasil",
     "category": "politico",
@@ -3536,6 +3745,7 @@
   },
   {
     "id": "dom-pedro-ii",
+    "countryId": "imperio-do-brasil",
     "name": "Dom Pedro II",
     "role": "2º Imperador do Brasil",
     "category": "politico",
@@ -3552,6 +3762,7 @@
   },
   {
     "id": "peron",
+    "countryId": "argentina-peronista",
     "name": "Juan Domingo Perón",
     "role": "Fundador do peronismo",
     "category": "politico",
@@ -3570,6 +3781,7 @@
   },
   {
     "id": "franklin-roosevelt",
+    "countryId": "eua-new-deal",
     "name": "Franklin D. Roosevelt",
     "role": "32º Presidente dos EUA",
     "category": "politico",
@@ -3602,6 +3814,7 @@
   },
   {
     "id": "george-soros",
+    "countryId": "estados-unidos",
     "name": "George Soros",
     "role": "Fundador da Open Society",
     "category": "empresario",
@@ -3618,6 +3831,7 @@
   },
   {
     "id": "bill-gates",
+    "countryId": "estados-unidos",
     "name": "Bill Gates",
     "role": "Cofundador da Microsoft",
     "category": "empresario",
@@ -3634,6 +3848,7 @@
   },
   {
     "id": "dalai-lama",
+    "countryId": "tibete",
     "name": "Dalai Lama (Tenzin Gyatso)",
     "role": "14º Dalai Lama",
     "category": "religioso",
@@ -3653,6 +3868,7 @@
   },
   {
     "id": "pentti-linkola",
+    "countryId": "finlandia",
     "name": "Pentti Linkola",
     "role": "Ecologista radical",
     "category": "teorico",
@@ -3669,6 +3885,7 @@
   },
   {
     "id": "thomas-jefferson",
+    "countryId": "eua-independencia",
     "name": "Thomas Jefferson",
     "role": "3º Presidente dos EUA",
     "category": "politico",
@@ -3685,6 +3902,7 @@
   },
   {
     "id": "janos-kadar",
+    "countryId": "hungria-de-kadar",
     "name": "János Kádár",
     "role": "Líder da Hungria (1956–88)",
     "category": "politico",
@@ -3701,6 +3919,7 @@
   },
   {
     "id": "h-l-mencken",
+    "countryId": "estados-unidos",
     "name": "H. L. Mencken",
     "role": "Jornalista iconoclasta",
     "category": "intelectual",
@@ -3717,6 +3936,7 @@
   },
   {
     "id": "marcus-garvey",
+    "countryId": "jamaica",
     "name": "Marcus Garvey",
     "role": "Líder pan-africanista",
     "category": "ativista",
@@ -3736,6 +3956,7 @@
   },
   {
     "id": "julius-nyerere",
+    "countryId": "tanzania-de-nyerere",
     "name": "Julius Nyerere",
     "role": "Pai da Tanzânia",
     "category": "politico",
@@ -3754,6 +3975,7 @@
   },
   {
     "id": "papa-pio-ix",
+    "countryId": "estados-papais",
     "name": "Papa Pio IX",
     "role": "Papa do Vaticano I",
     "category": "religioso",
@@ -3773,6 +3995,7 @@
   },
   {
     "id": "justiniano-i",
+    "countryId": "imperio-bizantino",
     "name": "Justiniano I",
     "role": "Imperador bizantino",
     "category": "politico",
@@ -3792,6 +4015,7 @@
   },
   {
     "id": "filipe-ii-da-espanha",
+    "countryId": "espanha-habsburgos",
     "name": "Filipe II da Espanha",
     "role": "Rei da Espanha e Portugal",
     "category": "politico",
@@ -3810,6 +4034,7 @@
   },
   {
     "id": "pedro-o-grande",
+    "countryId": "imperio-russo-czarista",
     "name": "Pedro, o Grande",
     "role": "Czar da Rússia",
     "category": "politico",
@@ -3827,6 +4052,7 @@
   },
   {
     "id": "joao-calvino",
+    "countryId": "genebra-calvinista",
     "name": "João Calvino",
     "role": "Reformador protestante",
     "category": "religioso",
@@ -3845,6 +4071,7 @@
   },
   {
     "id": "dom-manuel-i",
+    "countryId": "imperio-portugues",
     "name": "Dom Manuel I",
     "role": "Rei de Portugal",
     "category": "politico",
@@ -3863,6 +4090,7 @@
   },
   {
     "id": "genghis-khan",
+    "countryId": "imperio-mongol",
     "name": "Genghis Khan",
     "role": "Fundador do Império Mongol",
     "category": "politico",
@@ -3881,6 +4109,7 @@
   },
   {
     "id": "lazaro-cardenas",
+    "countryId": "mexico-de-cardenas",
     "name": "Lázaro Cárdenas",
     "role": "Presidente do México",
     "category": "politico",
@@ -3897,6 +4126,7 @@
   },
   {
     "id": "guillaume-faye",
+    "countryId": "franca",
     "name": "Guillaume Faye",
     "role": "Ideólogo da Nova Direita",
     "category": "teorico",
@@ -3916,6 +4146,7 @@
   },
   {
     "id": "juscelino-kubitschek",
+    "countryId": "brasil-de-juscelino-kubitschek",
     "name": "Juscelino Kubitschek",
     "role": "Construtor de Brasília",
     "category": "politico",
@@ -3932,6 +4163,7 @@
   },
   {
     "id": "jose-bonifacio",
+    "countryId": "imperio-do-brasil",
     "name": "José Bonifácio",
     "role": "Patriarca da Independência",
     "category": "intelectual",
@@ -3948,6 +4180,7 @@
   },
   {
     "id": "zumbi-dos-palmares",
+    "countryId": "brasil",
     "name": "Zumbi dos Palmares",
     "role": "Líder quilombola",
     "category": "ativista",
@@ -3966,6 +4199,7 @@
   },
   {
     "id": "deodoro-da-fonseca",
+    "countryId": "brasil-republica-velha",
     "name": "Deodoro da Fonseca",
     "role": "1º Presidente do Brasil",
     "category": "politico",
@@ -3982,6 +4216,7 @@
   },
   {
     "id": "ernesto-geisel",
+    "countryId": "brasil-regime-militar",
     "name": "Ernesto Geisel",
     "role": "Presidente do Brasil (1974–79)",
     "category": "politico",
@@ -3998,6 +4233,7 @@
   },
   {
     "id": "justin-trudeau",
+    "countryId": "canada",
     "name": "Justin Trudeau",
     "role": "Ex-primeiro-ministro do Canadá",
     "category": "politico",
@@ -4014,6 +4250,7 @@
   },
   {
     "id": "muammar-gaddafi",
+    "countryId": "libia-de-gaddafi",
     "name": "Muammar Gaddafi",
     "role": "Ditador da Líbia",
     "category": "politico",
@@ -4032,6 +4269,7 @@
   },
   {
     "id": "lee-teng-hui",
+    "countryId": "taiwan",
     "name": "Lee Teng-hui",
     "role": "Pai da democracia taiwanesa",
     "category": "politico",
@@ -4050,6 +4288,7 @@
   },
   {
     "id": "chiang-kai-shek",
+    "countryId": "china-de-chiang-kai-shek",
     "name": "Chiang Kai-shek",
     "role": "Líder do Kuomintang",
     "category": "politico",
@@ -4068,6 +4307,7 @@
   },
   {
     "id": "hirohito",
+    "countryId": "imperio-do-japao",
     "name": "Hirohito",
     "role": "Imperador da Segunda Guerra",
     "category": "politico",
@@ -4087,6 +4327,7 @@
   },
   {
     "id": "winston-churchill",
+    "countryId": "reino-unido-de-churchill",
     "name": "Winston Churchill",
     "role": "Premiê britânico na 2ª Guerra",
     "category": "politico",
@@ -4103,6 +4344,7 @@
   },
   {
     "id": "franz-ferdinand",
+    "countryId": "imperio-austro-hungaro",
     "name": "Franz Ferdinand",
     "role": "Arquiduque morto em 1914",
     "category": "politico",
@@ -4121,6 +4363,7 @@
   },
   {
     "id": "woodrow-wilson",
+    "countryId": "eua-de-wilson",
     "name": "Woodrow Wilson",
     "role": "28º Presidente dos EUA",
     "category": "politico",
@@ -4139,6 +4382,7 @@
   },
   {
     "id": "nicolau-ii",
+    "countryId": "imperio-russo-czarista",
     "name": "Nicolau II",
     "role": "Último czar da Rússia",
     "category": "politico",
@@ -4158,6 +4402,7 @@
   },
   {
     "id": "ted-kaczynski",
+    "countryId": "estados-unidos",
     "name": "Ted Kaczynski",
     "role": "Unabomber",
     "category": "ativista",
@@ -4174,6 +4419,7 @@
   },
   {
     "id": "bill-clinton",
+    "countryId": "eua-de-clinton",
     "name": "Bill Clinton",
     "role": "42º Presidente dos EUA",
     "category": "politico",
@@ -4190,6 +4436,7 @@
   },
   {
     "id": "harry-truman",
+    "countryId": "estados-unidos",
     "name": "Harry S. Truman",
     "role": "33º Presidente dos EUA",
     "category": "politico",
@@ -4206,6 +4453,7 @@
   },
   {
     "id": "dwight-eisenhower",
+    "countryId": "estados-unidos",
     "name": "Dwight D. Eisenhower",
     "role": "34º Presidente dos EUA",
     "category": "politico",
@@ -4224,6 +4472,7 @@
   },
   {
     "id": "napoleao-iii",
+    "countryId": "franca",
     "name": "Napoleão III",
     "role": "Último imperador francês",
     "category": "politico",
@@ -4242,6 +4491,7 @@
   },
   {
     "id": "papa-francisco",
+    "countryId": "vaticano",
     "name": "Papa Francisco",
     "role": "Papa (2013–2025)",
     "category": "religioso",
@@ -4261,6 +4511,7 @@
   },
   {
     "id": "papa-leao-xiv",
+    "countryId": "vaticano",
     "name": "Papa Leão XIV",
     "role": "Primeiro papa americano",
     "category": "religioso",
@@ -4280,6 +4531,7 @@
   },
   {
     "id": "tomas-de-aquino",
+    "countryId": "italia",
     "name": "Tomás de Aquino",
     "role": "Teólogo escolástico",
     "category": "religioso",
@@ -4299,6 +4551,7 @@
   },
   {
     "id": "charles-darwin",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "Charles Darwin",
     "role": "Pai da teoria da evolução",
     "category": "religioso",
@@ -4315,6 +4568,7 @@
   },
   {
     "id": "renan-santos",
+    "countryId": "brasil",
     "name": "Renan Santos",
     "role": "Fundador do MBL e Missão",
     "category": "ativista",
@@ -4331,6 +4585,7 @@
   },
   {
     "id": "flavio-bolsonaro",
+    "countryId": "brasil",
     "name": "Flávio Bolsonaro",
     "role": "Filho de Jair Bolsonaro",
     "category": "politico",
@@ -4350,6 +4605,7 @@
   },
   {
     "id": "anders-fogh-rasmussen",
+    "countryId": "dinamarca",
     "name": "Anders Fogh Rasmussen",
     "role": "Ex-secretário-geral da OTAN",
     "category": "politico",
@@ -4366,6 +4622,7 @@
   },
   {
     "id": "zohran-mamdani",
+    "countryId": "estados-unidos",
     "name": "Zohran Mamdani",
     "role": "Prefeito de Nova York",
     "category": "politico",
@@ -4384,6 +4641,7 @@
   },
   {
     "id": "jd-vance",
+    "countryId": "estados-unidos",
     "name": "JD Vance",
     "role": "50º Vice-presidente dos EUA",
     "category": "politico",
@@ -4403,6 +4661,7 @@
   },
   {
     "id": "marco-rubio",
+    "countryId": "estados-unidos",
     "name": "Marco Rubio",
     "role": "Secretário de Estado dos EUA",
     "category": "politico",
@@ -4422,6 +4681,7 @@
   },
   {
     "id": "nicolas-maduro",
+    "countryId": "venezuela",
     "name": "Nicolás Maduro",
     "role": "Ex-presidente da Venezuela",
     "category": "politico",
@@ -4438,6 +4698,7 @@
   },
   {
     "id": "pedro-sanchez",
+    "countryId": "espanha",
     "name": "Pedro Sánchez",
     "role": "Primeiro-ministro da Espanha",
     "category": "politico",
@@ -4454,6 +4715,7 @@
   },
   {
     "id": "charles-de-gaulle",
+    "countryId": "franca-de-gaulle",
     "name": "Charles de Gaulle",
     "role": "Fundador da Quinta República",
     "category": "politico",
@@ -4472,6 +4734,7 @@
   },
   {
     "id": "rudolf-rocker",
+    "countryId": "republica-de-weimar",
     "name": "Rudolf Rocker",
     "role": "Teórico anarcossindicalista",
     "category": "teorico",
@@ -4488,6 +4751,7 @@
   },
   {
     "id": "errico-malatesta",
+    "countryId": "italia",
     "name": "Errico Malatesta",
     "role": "Teórico anarquista",
     "category": "ativista",
@@ -4504,6 +4768,7 @@
   },
   {
     "id": "sidney-webb",
+    "countryId": "reino-unido-de-lloyd-george",
     "name": "Sidney Webb",
     "role": "Cofundador dos fabianos",
     "category": "economista",
@@ -4520,6 +4785,7 @@
   },
   {
     "id": "alberto-fujimori",
+    "countryId": "peru-fujimorista",
     "name": "Alberto Fujimori",
     "role": "Presidente do Peru",
     "category": "politico",
@@ -4536,6 +4802,7 @@
   },
   {
     "id": "saddam-hussein",
+    "countryId": "iraque-baathista",
     "name": "Saddam Hussein",
     "role": "Ditador do Iraque",
     "category": "politico",
@@ -4554,6 +4821,7 @@
   },
   {
     "id": "richard-nixon",
+    "countryId": "estados-unidos",
     "name": "Richard Nixon",
     "role": "37º Presidente dos EUA",
     "category": "politico",
@@ -4572,6 +4840,7 @@
   },
   {
     "id": "charles-iii",
+    "countryId": "reino-unido",
     "name": "Charles III",
     "role": "Rei do Reino Unido",
     "category": "politico",
@@ -4590,6 +4859,7 @@
   },
   {
     "id": "vitalik-buterin",
+    "countryId": "canada",
     "name": "Vitalik Buterin",
     "role": "Criador do Ethereum",
     "category": "empresario",
@@ -4606,6 +4876,7 @@
   },
   {
     "id": "howard-scott",
+    "countryId": "estados-unidos",
     "name": "Howard Scott",
     "role": "Fundador da Technocracy Inc.",
     "category": "teorico",
@@ -4622,6 +4893,7 @@
   },
   {
     "id": "james-lovelock",
+    "countryId": "reino-unido",
     "name": "James Lovelock",
     "role": "Criador da hipótese de Gaia",
     "category": "intelectual",
@@ -4638,6 +4910,7 @@
   },
   {
     "id": "benjamin-constant",
+    "countryId": "franca",
     "name": "Benjamin Constant",
     "role": "Teórico liberal franco-suíço",
     "category": "filosofo",
@@ -4654,6 +4927,7 @@
   },
   {
     "id": "martin-luther-king-jr",
+    "countryId": "estados-unidos",
     "name": "Martin Luther King Jr.",
     "role": "Líder dos direitos civis",
     "category": "ativista",
@@ -4672,6 +4946,7 @@
   },
   {
     "id": "mannerheim",
+    "countryId": "finlandia",
     "name": "Carl Gustaf Emil Mannerheim",
     "role": "Marechal da Finlândia",
     "category": "politico",
@@ -4688,6 +4963,7 @@
   },
   {
     "id": "nick-fuentes",
+    "countryId": "estados-unidos",
     "name": "Nick Fuentes",
     "role": "Streamer político",
     "category": "ativista",
@@ -4706,6 +4982,7 @@
   },
   {
     "id": "joseph-goebbels",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Joseph Goebbels",
     "role": "Ministro da Propaganda",
     "category": "politico",
@@ -4726,6 +5003,7 @@
   },
   {
     "id": "martin-heidegger",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Martin Heidegger",
     "role": "Autor de Ser e Tempo",
     "category": "filosofo",
@@ -4742,6 +5020,7 @@
   },
   {
     "id": "hegel",
+    "countryId": "prussia",
     "name": "Georg Wilhelm Friedrich Hegel",
     "role": "Filósofo idealista alemão",
     "category": "filosofo",
@@ -4760,6 +5039,7 @@
   },
   {
     "id": "marco-aurelio",
+    "countryId": "imperio-romano",
     "name": "Marco Aurélio",
     "role": "Imperador filósofo estoico",
     "category": "politico",
@@ -4778,6 +5058,7 @@
   },
   {
     "id": "agostinho-de-hipona",
+    "countryId": "imperio-romano",
     "name": "Agostinho de Hipona",
     "role": "Autor de Confissões",
     "category": "religioso",
@@ -4799,6 +5080,7 @@
   },
   {
     "id": "immanuel-kant",
+    "countryId": "prussia",
     "name": "Immanuel Kant",
     "role": "Filósofo iluminista",
     "category": "filosofo",
@@ -4815,6 +5097,7 @@
   },
   {
     "id": "socrates",
+    "countryId": "atenas-democratica",
     "name": "Sócrates",
     "role": "Pai da filosofia ocidental",
     "category": "filosofo",
@@ -4833,6 +5116,7 @@
   },
   {
     "id": "pericles",
+    "countryId": "atenas-democratica",
     "name": "Péricles",
     "role": "Líder de Atenas no apogeu",
     "category": "politico",
@@ -4851,6 +5135,7 @@
   },
   {
     "id": "rui-costa-pimenta",
+    "countryId": "brasil",
     "name": "Rui Costa Pimenta",
     "role": "Fundador do PCO",
     "category": "ativista",
@@ -4867,6 +5152,7 @@
   },
   {
     "id": "david-ricardo",
+    "countryId": "reino-unido",
     "name": "David Ricardo",
     "role": "Pai da vantagem comparativa",
     "category": "economista",
@@ -4883,6 +5169,7 @@
   },
   {
     "id": "joseph-schumpeter",
+    "countryId": "estados-unidos",
     "name": "Joseph Schumpeter",
     "role": "Teórico da destruição criativa",
     "category": "economista",
@@ -4899,6 +5186,7 @@
   },
   {
     "id": "karl-polanyi",
+    "countryId": "austria",
     "name": "Karl Polanyi",
     "role": "Historiador econômico",
     "category": "economista",
@@ -4915,6 +5203,7 @@
   },
   {
     "id": "friedrich-engels",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "Friedrich Engels",
     "role": "Coautor do Manifesto Comunista",
     "category": "teorico",
@@ -4931,6 +5220,7 @@
   },
   {
     "id": "carl-menger",
+    "countryId": "imperio-austro-hungaro",
     "name": "Carl Menger",
     "role": "Fundador da Escola Austríaca",
     "category": "economista",
@@ -4947,6 +5237,7 @@
   },
   {
     "id": "henry-ford",
+    "countryId": "estados-unidos",
     "name": "Henry Ford",
     "role": "Fundador da Ford Motor",
     "category": "empresario",
@@ -4965,6 +5256,7 @@
   },
   {
     "id": "mark-zuckerberg",
+    "countryId": "estados-unidos",
     "name": "Mark Zuckerberg",
     "role": "Cofundador do Facebook",
     "category": "empresario",
@@ -4981,6 +5273,7 @@
   },
   {
     "id": "warren-buffett",
+    "countryId": "estados-unidos",
     "name": "Warren Buffett",
     "role": "Investidor da Berkshire",
     "category": "empresario",
@@ -4997,6 +5290,7 @@
   },
   {
     "id": "jeff-bezos",
+    "countryId": "estados-unidos",
     "name": "Jeff Bezos",
     "role": "Fundador da Amazon",
     "category": "empresario",
@@ -5013,6 +5307,7 @@
   },
   {
     "id": "jensen-huang",
+    "countryId": "estados-unidos",
     "name": "Jensen Huang",
     "role": "Cofundador da NVIDIA",
     "category": "empresario",
@@ -5029,6 +5324,7 @@
   },
   {
     "id": "sam-altman",
+    "countryId": "estados-unidos",
     "name": "Sam Altman",
     "role": "CEO da OpenAI",
     "category": "empresario",
@@ -5045,6 +5341,7 @@
   },
   {
     "id": "olavo-de-carvalho",
+    "countryId": "brasil",
     "name": "Olavo de Carvalho",
     "role": "Ideólogo da nova direita",
     "category": "intelectual",
@@ -5063,6 +5360,7 @@
   },
   {
     "id": "jose-dirceu",
+    "countryId": "brasil",
     "name": "José Dirceu",
     "role": "Ex-ministro da Casa Civil",
     "category": "ativista",
@@ -5079,6 +5377,7 @@
   },
   {
     "id": "charlie-kirk",
+    "countryId": "estados-unidos",
     "name": "Charlie Kirk",
     "role": "Fundador da Turning Point USA",
     "category": "ativista",
@@ -5097,6 +5396,7 @@
   },
   {
     "id": "nikolas-ferreira",
+    "countryId": "brasil",
     "name": "Nikolas Ferreira",
     "role": "Deputado e influenciador",
     "category": "ativista",
@@ -5115,6 +5415,7 @@
   },
   {
     "id": "celso-furtado",
+    "countryId": "brasil",
     "name": "Celso Furtado",
     "role": "Teórico do subdesenvolvimento",
     "category": "economista",
@@ -5131,6 +5432,7 @@
   },
   {
     "id": "martinho-lutero",
+    "countryId": "sacro-imperio-romano-germanico",
     "name": "Martinho Lutero",
     "role": "Reformador protestante",
     "category": "religioso",
@@ -5149,6 +5451,7 @@
   },
   {
     "id": "paulo-de-tarso",
+    "countryId": "imperio-romano",
     "name": "São Paulo (Paulo de Tarso)",
     "role": "Apóstolo dos gentios",
     "category": "religioso",
@@ -5169,6 +5472,7 @@
   },
   {
     "id": "roberto-campos",
+    "countryId": "brasil-regime-militar",
     "name": "Roberto Campos",
     "role": "Criador do Banco Central",
     "category": "economista",
@@ -5185,6 +5489,7 @@
   },
   {
     "id": "bresser-pereira",
+    "countryId": "brasil",
     "name": "Luiz Carlos Bresser-Pereira",
     "role": "Pai do novo desenvolvimentismo",
     "category": "economista",
@@ -5201,6 +5506,7 @@
   },
   {
     "id": "jack-ma",
+    "countryId": "china",
     "name": "Jack Ma",
     "role": "Fundador do Alibaba",
     "category": "empresario",
@@ -5217,6 +5523,7 @@
   },
   {
     "id": "rong-yiren",
+    "countryId": "china",
     "name": "Rong Yiren",
     "role": "Fundador do CITIC",
     "category": "empresario",
@@ -5233,6 +5540,7 @@
   },
   {
     "id": "domenico-losurdo",
+    "countryId": "italia",
     "name": "Domenico Losurdo",
     "role": "Historiador marxista",
     "category": "intelectual",
@@ -5249,6 +5557,7 @@
   },
   {
     "id": "espinosa",
+    "countryId": "republica-holandesa",
     "name": "Baruch Espinosa",
     "role": "Filósofo racionalista",
     "category": "filosofo",
@@ -5265,6 +5574,7 @@
   },
   {
     "id": "mikhail-gorbachev",
+    "countryId": "uniao-sovietica-urss",
     "name": "Mikhail Gorbachev",
     "role": "Último líder soviético",
     "category": "politico",
@@ -5282,6 +5592,7 @@
   },
   {
     "id": "arthur-schopenhauer",
+    "countryId": "confederacao-germanica",
     "name": "Arthur Schopenhauer",
     "role": "Filósofo do pessimismo",
     "category": "filosofo",
@@ -5298,6 +5609,7 @@
   },
   {
     "id": "max-weber",
+    "countryId": "imperio-alemao",
     "name": "Max Weber",
     "role": "Pai da sociologia moderna",
     "category": "intelectual",
@@ -5314,6 +5626,7 @@
   },
   {
     "id": "jiang-zemin",
+    "countryId": "china",
     "name": "Jiang Zemin",
     "role": "Líder da China (1989–2002)",
     "category": "politico",
@@ -5330,6 +5643,7 @@
   },
   {
     "id": "hu-jintao",
+    "countryId": "china",
     "name": "Hu Jintao",
     "role": "Líder da China (2002–2012)",
     "category": "politico",
@@ -5346,6 +5660,7 @@
   },
   {
     "id": "tony-blair",
+    "countryId": "reino-unido-de-tony-blair",
     "name": "Tony Blair",
     "role": "Premiê do Novo Trabalhismo",
     "category": "politico",
@@ -5365,6 +5680,7 @@
   },
   {
     "id": "geraldo-alckmin",
+    "countryId": "brasil",
     "name": "Geraldo Alckmin",
     "role": "Vice-presidente do Brasil",
     "category": "politico",
@@ -5383,6 +5699,7 @@
   },
   {
     "id": "jrr-tolkien",
+    "countryId": "reino-unido",
     "name": "J. R. R. Tolkien",
     "role": "Criador da Terra-média",
     "category": "intelectual",
@@ -5401,6 +5718,7 @@
   },
   {
     "id": "papa-leao-xiii",
+    "countryId": "vaticano",
     "name": "Papa Leão XIII",
     "role": "Papa da Rerum Novarum",
     "category": "religioso",
@@ -5420,6 +5738,7 @@
   },
   {
     "id": "barao-do-rio-branco",
+    "countryId": "brasil-republica-velha",
     "name": "Barão do Rio Branco",
     "role": "Patrono da diplomacia",
     "category": "politico",
@@ -5436,6 +5755,7 @@
   },
   {
     "id": "rui-barbosa",
+    "countryId": "brasil-republica-velha",
     "name": "Rui Barbosa",
     "role": "Autor da Constituição de 1891",
     "category": "intelectual",
@@ -5452,6 +5772,7 @@
   },
   {
     "id": "carlos-lacerda",
+    "countryId": "brasil",
     "name": "Carlos Lacerda",
     "role": "Governador da Guanabara",
     "category": "politico",
@@ -5471,6 +5792,7 @@
   },
   {
     "id": "luis-carlos-prestes",
+    "countryId": "brasil",
     "name": "Luís Carlos Prestes",
     "role": "Líder da Coluna Prestes",
     "category": "ativista",
@@ -5487,6 +5809,7 @@
   },
   {
     "id": "mario-covas",
+    "countryId": "brasil",
     "name": "Mário Covas",
     "role": "Governador de São Paulo",
     "category": "politico",
@@ -5503,6 +5826,7 @@
   },
   {
     "id": "barao-de-maua",
+    "countryId": "imperio-do-brasil",
     "name": "Barão de Mauá",
     "role": "Pioneiro da industrialização",
     "category": "empresario",
@@ -5519,6 +5843,7 @@
   },
   {
     "id": "paulo-guedes",
+    "countryId": "brasil",
     "name": "Paulo Guedes",
     "role": "Ex-ministro da Economia",
     "category": "economista",
@@ -5535,6 +5860,7 @@
   },
   {
     "id": "guilherme-boulos",
+    "countryId": "brasil",
     "name": "Guilherme Boulos",
     "role": "Ministro e líder do MTST",
     "category": "ativista",
@@ -5551,6 +5877,7 @@
   },
   {
     "id": "alexandre-de-moraes",
+    "countryId": "brasil",
     "name": "Alexandre de Moraes",
     "role": "Ministro do STF",
     "category": "intelectual",
@@ -5567,6 +5894,7 @@
   },
   {
     "id": "tarcisio-de-freitas",
+    "countryId": "brasil",
     "name": "Tarcísio de Freitas",
     "role": "Governador de São Paulo",
     "category": "politico",
@@ -5585,6 +5913,7 @@
   },
   {
     "id": "joao-doria",
+    "countryId": "brasil",
     "name": "João Doria",
     "role": "Ex-governador de São Paulo",
     "category": "politico",
@@ -5601,6 +5930,7 @@
   },
   {
     "id": "eduardo-leite",
+    "countryId": "brasil",
     "name": "Eduardo Leite",
     "role": "Governador gaúcho",
     "category": "politico",
@@ -5617,6 +5947,7 @@
   },
   {
     "id": "fernando-haddad",
+    "countryId": "brasil",
     "name": "Fernando Haddad",
     "role": "Ex-ministro da Fazenda",
     "category": "politico",
@@ -5633,6 +5964,7 @@
   },
   {
     "id": "nero",
+    "countryId": "imperio-romano",
     "name": "Nero",
     "role": "Imperador romano tirânico",
     "category": "politico",
@@ -5651,6 +5983,7 @@
   },
   {
     "id": "guilherme-de-orange",
+    "countryId": "republica-holandesa",
     "name": "Guilherme de Orange",
     "role": "Líder da Revolta Holandesa",
     "category": "politico",
@@ -5669,6 +6002,7 @@
   },
   {
     "id": "cristovao-colombo",
+    "countryId": "reino-de-castela",
     "name": "Cristóvão Colombo",
     "role": "Navegador genovês",
     "category": "politico",
@@ -5687,6 +6021,7 @@
   },
   {
     "id": "rene-descartes",
+    "countryId": "reino-da-franca",
     "name": "René Descartes",
     "role": "Pai da filosofia moderna",
     "category": "filosofo",
@@ -5705,6 +6040,7 @@
   },
   {
     "id": "isaac-newton",
+    "countryId": "reino-unido",
     "name": "Isaac Newton",
     "role": "Pai da mecânica clássica",
     "category": "intelectual",
@@ -5723,6 +6059,7 @@
   },
   {
     "id": "einstein",
+    "countryId": "estados-unidos",
     "name": "Albert Einstein",
     "role": "Criador da relatividade",
     "category": "intelectual",
@@ -5739,6 +6076,7 @@
   },
   {
     "id": "voltaire",
+    "countryId": "reino-da-franca",
     "name": "Voltaire",
     "role": "Filósofo iluminista",
     "category": "filosofo",
@@ -5755,6 +6093,7 @@
   },
   {
     "id": "nikola-tesla",
+    "countryId": "estados-unidos",
     "name": "Nikola Tesla",
     "role": "Pioneiro da corrente alternada",
     "category": "intelectual",
@@ -5771,6 +6110,7 @@
   },
   {
     "id": "alan-turing",
+    "countryId": "reino-unido-de-churchill",
     "name": "Alan Turing",
     "role": "Pai da computação",
     "category": "intelectual",
@@ -5787,6 +6127,7 @@
   },
   {
     "id": "sergio-moro",
+    "countryId": "brasil",
     "name": "Sérgio Moro",
     "role": "Ex-juiz da Lava Jato",
     "category": "politico",
@@ -5803,6 +6144,7 @@
   },
   {
     "id": "robert-oppenheimer",
+    "countryId": "estados-unidos",
     "name": "J. Robert Oppenheimer",
     "role": "Pai da bomba atômica",
     "category": "intelectual",
@@ -5819,6 +6161,7 @@
   },
   {
     "id": "kim-kataguiri",
+    "countryId": "brasil",
     "name": "Kim Kataguiri",
     "role": "Cofundador do MBL",
     "category": "politico",
@@ -5835,6 +6178,7 @@
   },
   {
     "id": "machado-de-assis",
+    "countryId": "imperio-do-brasil",
     "name": "Machado de Assis",
     "role": "Autor de Dom Casmurro",
     "category": "intelectual",
@@ -5851,6 +6195,7 @@
   },
   {
     "id": "santos-dumont",
+    "countryId": "brasil-republica-velha",
     "name": "Santos Dumont",
     "role": "Pioneiro da aviação",
     "category": "intelectual",
@@ -5867,6 +6212,7 @@
   },
   {
     "id": "tiradentes",
+    "countryId": "brasil",
     "name": "Tiradentes",
     "role": "Líder da Inconfidência Mineira",
     "category": "ativista",
@@ -5885,6 +6231,7 @@
   },
   {
     "id": "john-d-rockefeller",
+    "countryId": "estados-unidos",
     "name": "John D. Rockefeller",
     "role": "Fundador da Standard Oil",
     "category": "empresario",
@@ -5903,6 +6250,7 @@
   },
   {
     "id": "dostoievski",
+    "countryId": "imperio-russo-czarista",
     "name": "Fiódor Dostoiévski",
     "role": "Autor de Crime e Castigo",
     "category": "intelectual",
@@ -5922,6 +6270,7 @@
   },
   {
     "id": "thomas-edison",
+    "countryId": "estados-unidos",
     "name": "Thomas Edison",
     "role": "Inventor do fonógrafo",
     "category": "intelectual",
@@ -5938,6 +6287,7 @@
   },
   {
     "id": "franz-kafka",
+    "countryId": "imperio-austro-hungaro",
     "name": "Franz Kafka",
     "role": "Autor de O Processo",
     "category": "intelectual",
@@ -5954,6 +6304,7 @@
   },
   {
     "id": "galileu-galilei",
+    "countryId": "grao-ducado-da-toscana",
     "name": "Galileu Galilei",
     "role": "Pai da ciência moderna",
     "category": "intelectual",
@@ -5972,6 +6323,7 @@
   },
   {
     "id": "thomas-muntzer",
+    "countryId": "sacro-imperio-romano-germanico",
     "name": "Thomas Müntzer",
     "role": "Teólogo revolucionário",
     "category": "religioso",
@@ -5990,6 +6342,7 @@
   },
   {
     "id": "paulo-freire",
+    "countryId": "brasil",
     "name": "Paulo Freire",
     "role": "Patrono da educação brasileira",
     "category": "intelectual",
@@ -6008,6 +6361,7 @@
   },
   {
     "id": "romeu-zema",
+    "countryId": "brasil",
     "name": "Romeu Zema",
     "role": "Ex-governador de Minas Gerais",
     "category": "politico",
@@ -6026,6 +6380,7 @@
   },
   {
     "id": "ronaldo-caiado",
+    "countryId": "brasil",
     "name": "Ronaldo Caiado",
     "role": "Ex-governador de Goiás",
     "category": "politico",
@@ -6044,6 +6399,7 @@
   },
   {
     "id": "jose-antonio-kast",
+    "countryId": "chile",
     "name": "José Antonio Kast",
     "role": "Presidente do Chile",
     "category": "politico",
@@ -6062,6 +6418,7 @@
   },
   {
     "id": "yamandu-orsi",
+    "countryId": "uruguai",
     "name": "Yamandú Orsi",
     "role": "Presidente do Uruguai",
     "category": "politico",
@@ -6078,6 +6435,7 @@
   },
   {
     "id": "santiago-pena",
+    "countryId": "paraguai",
     "name": "Santiago Peña",
     "role": "Ex-presidente do Paraguai",
     "category": "politico",
@@ -6096,6 +6454,7 @@
   },
   {
     "id": "gavin-newsom",
+    "countryId": "estados-unidos",
     "name": "Gavin Newsom",
     "role": "Governador da Califórnia",
     "category": "politico",
@@ -6112,6 +6471,7 @@
   },
   {
     "id": "jonas-gahr-store",
+    "countryId": "noruega",
     "name": "Jonas Gahr Støre",
     "role": "Primeiro-ministro da Noruega",
     "category": "politico",
@@ -6128,6 +6488,7 @@
   },
   {
     "id": "felipe-vi",
+    "countryId": "espanha",
     "name": "Felipe VI",
     "role": "Rei da Espanha",
     "category": "politico",
@@ -6144,6 +6505,7 @@
   },
   {
     "id": "friedrich-merz",
+    "countryId": "alemanha",
     "name": "Friedrich Merz",
     "role": "Chanceler da Alemanha",
     "category": "politico",
@@ -6162,6 +6524,7 @@
   },
   {
     "id": "naruhito",
+    "countryId": "japao",
     "name": "Naruhito",
     "role": "Imperador do Japão",
     "category": "politico",
@@ -6181,6 +6544,7 @@
   },
   {
     "id": "jerome-powell",
+    "countryId": "estados-unidos",
     "name": "Jerome Powell",
     "role": "Ex-presidente do Fed",
     "category": "economista",
@@ -6197,6 +6561,7 @@
   },
   {
     "id": "augusto-cury",
+    "countryId": "brasil",
     "name": "Augusto Cury",
     "role": "Psiquiatra e escritor",
     "category": "intelectual",
@@ -6213,6 +6578,7 @@
   },
   {
     "id": "jefferson-davis",
+    "countryId": "eua-confederados",
     "name": "Jefferson Davis",
     "role": "Presidente da Confederação",
     "category": "politico",
@@ -6231,6 +6597,7 @@
   },
   {
     "id": "john-c-calhoun",
+    "countryId": "estados-unidos",
     "name": "John C. Calhoun",
     "role": "Teórico dos direitos estaduais",
     "category": "teorico",
@@ -6249,6 +6616,7 @@
   },
   {
     "id": "nestor-kirchner",
+    "countryId": "argentina",
     "name": "Néstor Kirchner",
     "role": "Pai do kirchnerismo",
     "category": "politico",
@@ -6265,6 +6633,7 @@
   },
   {
     "id": "carlos-menem",
+    "countryId": "argentina",
     "name": "Carlos Menem",
     "role": "Pai do menemismo",
     "category": "politico",
@@ -6283,6 +6652,7 @@
   },
   {
     "id": "sergio-mattarella",
+    "countryId": "italia",
     "name": "Sergio Mattarella",
     "role": "Presidente da Itália",
     "category": "politico",
@@ -6299,6 +6669,7 @@
   },
   {
     "id": "marcelo-rebelo-de-sousa",
+    "countryId": "portugal",
     "name": "Marcelo Rebelo de Sousa",
     "role": "Ex-presidente de Portugal",
     "category": "politico",
@@ -6317,6 +6688,7 @@
   },
   {
     "id": "balduino-iv",
+    "countryId": "reino-de-jerusalem",
     "name": "Balduíno IV",
     "role": "Rei leproso de Jerusalém",
     "category": "politico",
@@ -6335,6 +6707,7 @@
   },
   {
     "id": "otto-strasser",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Otto Strasser",
     "role": "Fundador da Frente Negra",
     "category": "teorico",
@@ -6354,6 +6727,7 @@
   },
   {
     "id": "ahmed-al-sharaa",
+    "countryId": "siria",
     "name": "Ahmed al-Sharaa",
     "role": "Presidente interino da Síria",
     "category": "politico",
@@ -6372,6 +6746,7 @@
   },
   {
     "id": "hafez-al-assad",
+    "countryId": "siria-de-assad",
     "name": "Hafez al-Assad",
     "role": "Presidente da Síria",
     "category": "politico",
@@ -6388,6 +6763,7 @@
   },
   {
     "id": "reza-pahlavi",
+    "countryId": "ira",
     "name": "Reza Pahlavi",
     "role": "Príncipe herdeiro do Irã",
     "category": "politico",
@@ -6404,6 +6780,7 @@
   },
   {
     "id": "mohammad-reza-pahlavi",
+    "countryId": "ira-pahlavi",
     "name": "Mohammad Reza Pahlavi",
     "role": "Último xá do Irã",
     "category": "politico",
@@ -6422,6 +6799,7 @@
   },
   {
     "id": "gamal-abdel-nasser",
+    "countryId": "egito-de-nasser",
     "name": "Gamal Abdel Nasser",
     "role": "2º Presidente do Egito",
     "category": "politico",
@@ -6438,6 +6816,7 @@
   },
   {
     "id": "ernst-junger",
+    "countryId": "republica-de-weimar",
     "name": "Ernst Jünger",
     "role": "Autor de Tempestades de Aço",
     "category": "intelectual",
@@ -6454,6 +6833,7 @@
   },
   {
     "id": "oswald-spengler",
+    "countryId": "republica-de-weimar",
     "name": "Oswald Spengler",
     "role": "Filósofo da história",
     "category": "filosofo",
@@ -6470,6 +6850,7 @@
   },
   {
     "id": "fernando-iii-de-castela",
+    "countryId": "reino-de-castela",
     "name": "Fernando III de Castela",
     "role": "Rei de Castela e Leão",
     "category": "politico",
@@ -6488,6 +6869,7 @@
   },
   {
     "id": "muhammad-abduh",
+    "countryId": "egito-atual",
     "name": "Muhammad Abduh",
     "role": "Reformador islâmico",
     "category": "religioso",
@@ -6507,6 +6889,7 @@
   },
   {
     "id": "sayyid-qutb",
+    "countryId": "egito-de-nasser",
     "name": "Sayyid Qutb",
     "role": "Autor de Marcos no Caminho",
     "category": "teorico",
@@ -6526,6 +6909,7 @@
   },
   {
     "id": "averroes",
+    "countryId": "califado-de-cordoba",
     "name": "Averróis",
     "role": "Filósofo andaluz",
     "category": "filosofo",
@@ -6545,6 +6929,7 @@
   },
   {
     "id": "alwaleed-bin-talal",
+    "countryId": "arabia-saudita",
     "name": "Alwaleed bin Talal",
     "role": "Fundador da Kingdom Holding",
     "category": "empresario",
@@ -6563,6 +6948,7 @@
   },
   {
     "id": "muhammad-ali-jinnah",
+    "countryId": "paquistao",
     "name": "Muhammad Ali Jinnah",
     "role": "Fundador do Paquistão",
     "category": "politico",
@@ -6583,6 +6969,7 @@
   },
   {
     "id": "saladino",
+    "countryId": "egito-atual",
     "name": "Saladino",
     "role": "Sultão que retomou Jerusalém",
     "category": "politico",
@@ -6601,6 +6988,7 @@
   },
   {
     "id": "david-ben-gurion",
+    "countryId": "israel-trabalhista",
     "name": "David Ben-Gurion",
     "role": "1º Primeiro-ministro de Israel",
     "category": "politico",
@@ -6620,6 +7008,7 @@
   },
   {
     "id": "sergei-melikov",
+    "countryId": "daguestao",
     "name": "Sergei Melikov",
     "role": "Ex-chefe do Daguestão",
     "category": "politico",
@@ -6639,6 +7028,7 @@
   },
   {
     "id": "imperador-meiji",
+    "countryId": "japao-meiji",
     "name": "Imperador Meiji",
     "role": "Imperador da Restauração Meiji",
     "category": "politico",
@@ -6658,6 +7048,7 @@
   },
   {
     "id": "oda-nobunaga",
+    "countryId": "japao-muromachi",
     "name": "Oda Nobunaga",
     "role": "Primeiro unificador do Japão",
     "category": "politico",
@@ -6674,6 +7065,7 @@
   },
   {
     "id": "qin-shi-huang",
+    "countryId": "china",
     "name": "Qin Shi Huang",
     "role": "Primeiro imperador da China",
     "category": "politico",
@@ -6690,6 +7082,7 @@
   },
   {
     "id": "carlos-v",
+    "countryId": "sacro-imperio-romano-germanico",
     "name": "Carlos V",
     "role": "Imperador do Sacro Império",
     "category": "politico",
@@ -6708,6 +7101,7 @@
   },
   {
     "id": "salvador-dali",
+    "countryId": "espanha",
     "name": "Salvador Dalí",
     "role": "Pintor surrealista",
     "category": "intelectual",
@@ -6726,6 +7120,7 @@
   },
   {
     "id": "pablo-picasso",
+    "countryId": "espanha",
     "name": "Pablo Picasso",
     "role": "Cofundador do cubismo",
     "category": "intelectual",
@@ -6742,6 +7137,7 @@
   },
   {
     "id": "albert-camus",
+    "countryId": "franca",
     "name": "Albert Camus",
     "role": "Filósofo do absurdo",
     "category": "filosofo",
@@ -6758,6 +7154,7 @@
   },
   {
     "id": "victor-gao",
+    "countryId": "china",
     "name": "Victor Gao",
     "role": "Ex-intérprete de Deng Xiaoping",
     "category": "intelectual",
@@ -6774,6 +7171,7 @@
   },
   {
     "id": "thubten-gyatso",
+    "countryId": "tibete",
     "name": "13º Dalai Lama (Thubten Gyatso)",
     "role": "Líder do Tibete",
     "category": "religioso",
@@ -6793,6 +7191,7 @@
   },
   {
     "id": "abraham-isaac-kook",
+    "countryId": "israel",
     "name": "Abraham Isaac Kook",
     "role": "Teólogo do sionismo religioso",
     "category": "religioso",
@@ -6812,6 +7211,7 @@
   },
   {
     "id": "auguste-blanqui",
+    "countryId": "comuna-de-paris",
     "name": "Louis Auguste Blanqui",
     "role": "Pai do blanquismo",
     "category": "politico",
@@ -6828,6 +7228,7 @@
   },
   {
     "id": "swrd-bandaranaike",
+    "countryId": "sri-lanka",
     "name": "S. W. R. D. Bandaranaike",
     "role": "Primeiro-ministro do Ceilão",
     "category": "politico",
@@ -6846,6 +7247,7 @@
   },
   {
     "id": "jose-ii-da-austria",
+    "countryId": "sacro-imperio-romano-germanico",
     "name": "José II da Áustria",
     "role": "Imperador iluminista",
     "category": "politico",
@@ -6862,6 +7264,7 @@
   },
   {
     "id": "rei-davi",
+    "countryId": "reino-de-israel",
     "name": "Rei Davi",
     "role": "Rei de Israel",
     "category": "politico",
@@ -6880,6 +7283,7 @@
   },
   {
     "id": "olaf-scholz",
+    "countryId": "alemanha",
     "name": "Olaf Scholz",
     "role": "Ex-chanceler da Alemanha",
     "category": "politico",
@@ -6896,6 +7300,7 @@
   },
   {
     "id": "jimmy-carter",
+    "countryId": "estados-unidos",
     "name": "Jimmy Carter",
     "role": "39º Presidente dos EUA",
     "category": "politico",
@@ -6914,6 +7319,7 @@
   },
   {
     "id": "lyndon-b-johnson",
+    "countryId": "estados-unidos",
     "name": "Lyndon B. Johnson",
     "role": "36º Presidente dos EUA",
     "category": "politico",
@@ -6930,6 +7336,7 @@
   },
   {
     "id": "helmut-kohl",
+    "countryId": "alemanha",
     "name": "Helmut Kohl",
     "role": "Chanceler da reunificação",
     "category": "politico",
@@ -6948,6 +7355,7 @@
   },
   {
     "id": "mark-carney",
+    "countryId": "canada",
     "name": "Mark Carney",
     "role": "Primeiro-ministro do Canadá",
     "category": "politico",
@@ -6964,6 +7372,7 @@
   },
   {
     "id": "boris-johnson",
+    "countryId": "reino-unido",
     "name": "Boris Johnson",
     "role": "Premiê do Brexit",
     "category": "politico",
@@ -6980,6 +7389,7 @@
   },
   {
     "id": "lachlan-macquarie",
+    "countryId": "australia",
     "name": "Lachlan Macquarie",
     "role": "Governador colonial australiano",
     "category": "politico",
@@ -6998,6 +7408,7 @@
   },
   {
     "id": "andy-burnham",
+    "countryId": "reino-unido",
     "name": "Andy Burnham",
     "role": "Primeiro-ministro britânico",
     "category": "politico",
@@ -7014,6 +7425,7 @@
   },
   {
     "id": "anthony-albanese",
+    "countryId": "australia",
     "name": "Anthony Albanese",
     "role": "Primeiro-ministro da Austrália",
     "category": "politico",
@@ -7030,6 +7442,7 @@
   },
   {
     "id": "gustavo-ii-adolfo",
+    "countryId": "imperio-sueco",
     "name": "Gustavo II Adolfo",
     "role": "Leão do Norte",
     "category": "politico",
@@ -7048,6 +7461,7 @@
   },
   {
     "id": "carlos-x-gustavo",
+    "countryId": "imperio-sueco",
     "name": "Carlos X Gustavo",
     "role": "Rei da Suécia",
     "category": "politico",
@@ -7066,6 +7480,7 @@
   },
   {
     "id": "henrique-viii",
+    "countryId": "reino-unido",
     "name": "Henrique VIII",
     "role": "Rei que rompeu com Roma",
     "category": "politico",
@@ -7085,6 +7500,7 @@
   },
   {
     "id": "guilherme-ii-da-alemanha",
+    "countryId": "imperio-alemao",
     "name": "Guilherme II da Alemanha",
     "role": "Último Kaiser alemão",
     "category": "politico",
@@ -7103,6 +7519,7 @@
   },
   {
     "id": "constantino-o-grande",
+    "countryId": "imperio-romano",
     "name": "Constantino, o Grande",
     "role": "Primeiro imperador cristão",
     "category": "politico",
@@ -7122,6 +7539,7 @@
   },
   {
     "id": "vladimir-o-grande",
+    "countryId": "rus-de-kiev",
     "name": "Vladimir, o Grande",
     "role": "Grão-príncipe de Kiev",
     "category": "politico",
@@ -7140,6 +7558,7 @@
   },
   {
     "id": "desmond-tutu",
+    "countryId": "africa-do-sul",
     "name": "Desmond Tutu",
     "role": "Arcebispo contra o apartheid",
     "category": "religioso",
@@ -7158,6 +7577,7 @@
   },
   {
     "id": "russell-kirk",
+    "countryId": "estados-unidos",
     "name": "Russell Kirk",
     "role": "Pai do conservadorismo dos EUA",
     "category": "filosofo",
@@ -7176,6 +7596,7 @@
   },
   {
     "id": "nikita-khrushchev",
+    "countryId": "uniao-sovietica-urss",
     "name": "Nikita Khrushchev",
     "role": "Líder da desestalinização",
     "category": "politico",
@@ -7193,6 +7614,7 @@
   },
   {
     "id": "sigmund-freud",
+    "countryId": "austria",
     "name": "Sigmund Freud",
     "role": "Pai da psicanálise",
     "category": "religioso",
@@ -7209,6 +7631,7 @@
   },
   {
     "id": "jean-paul-marat",
+    "countryId": "primeira-republica-francesa",
     "name": "Jean-Paul Marat",
     "role": "Editor de L'Ami du peuple",
     "category": "politico",
@@ -7225,6 +7648,7 @@
   },
   {
     "id": "grigory-zinoviev",
+    "countryId": "uniao-sovietica-urss",
     "name": "Grigory Zinoviev",
     "role": "Presidente do Comintern",
     "category": "politico",
@@ -7241,6 +7665,7 @@
   },
   {
     "id": "dante-alighieri",
+    "countryId": "florenca-renascentista",
     "name": "Dante Alighieri",
     "role": "Autor da Divina Comédia",
     "category": "intelectual",
@@ -7259,6 +7684,7 @@
   },
   {
     "id": "dom-joao-iv-portugal",
+    "countryId": "imperio-portugues",
     "name": "Dom João IV de Portugal",
     "role": "Rei da Restauração de 1640",
     "category": "politico",
@@ -7277,6 +7703,7 @@
   },
   {
     "id": "carlos-i-inglaterra",
+    "countryId": "reino-unido",
     "name": "Carlos I da Inglaterra",
     "role": "Rei executado da Inglaterra",
     "category": "politico",
@@ -7295,6 +7722,7 @@
   },
   {
     "id": "pythagoras",
+    "countryId": "grecia",
     "name": "Pitágoras",
     "role": "Filósofo e matemático",
     "category": "filosofo",
@@ -7313,6 +7741,7 @@
   },
   {
     "id": "epicurus",
+    "countryId": "grecia",
     "name": "Epicuro",
     "role": "Fundador do epicurismo",
     "category": "filosofo",
@@ -7329,6 +7758,7 @@
   },
   {
     "id": "heraclitus",
+    "countryId": "grecia",
     "name": "Heráclito",
     "role": "Filósofo do fluxo",
     "category": "filosofo",
@@ -7345,6 +7775,7 @@
   },
   {
     "id": "democrito",
+    "countryId": "grecia",
     "name": "Demócrito",
     "role": "Pai do atomismo",
     "category": "filosofo",
@@ -7363,6 +7794,7 @@
   },
   {
     "id": "diogenes",
+    "countryId": "grecia",
     "name": "Diógenes de Sínope",
     "role": "Filósofo cínico",
     "category": "filosofo",
@@ -7381,6 +7813,7 @@
   },
   {
     "id": "seneca",
+    "countryId": "imperio-romano",
     "name": "Sêneca",
     "role": "Filósofo estoico romano",
     "category": "filosofo",
@@ -7399,6 +7832,7 @@
   },
   {
     "id": "epicteto",
+    "countryId": "imperio-romano",
     "name": "Epicteto",
     "role": "Filósofo estoico",
     "category": "filosofo",
@@ -7417,6 +7851,7 @@
   },
   {
     "id": "oliver-cromwell",
+    "countryId": "comunidade-da-inglaterra",
     "name": "Oliver Cromwell",
     "role": "Lorde Protetor da Inglaterra",
     "category": "politico",
@@ -7435,6 +7870,7 @@
   },
   {
     "id": "inacio-de-loyola",
+    "countryId": "espanha-habsburgos",
     "name": "Inácio de Loyola",
     "role": "Fundador dos jesuítas",
     "category": "religioso",
@@ -7453,6 +7889,7 @@
   },
   {
     "id": "francisco-i-da-austria",
+    "countryId": "imperio-austriaco",
     "name": "Francisco I da Áustria",
     "role": "Imperador da Áustria",
     "category": "politico",
@@ -7471,6 +7908,7 @@
   },
   {
     "id": "luiz-felipe-ponde",
+    "countryId": "brasil",
     "name": "Luiz Felipe Pondé",
     "role": "Pensador liberal-conservador",
     "category": "filosofo",
@@ -7487,6 +7925,7 @@
   },
   {
     "id": "mark-fisher",
+    "countryId": "reino-unido",
     "name": "Mark Fisher",
     "role": "Autor de Realismo Capitalista",
     "category": "filosofo",
@@ -7503,6 +7942,7 @@
   },
   {
     "id": "alex-williams",
+    "countryId": "reino-unido",
     "name": "Alex Williams",
     "role": "Teórico aceleracionista",
     "category": "teorico",
@@ -7519,6 +7959,7 @@
   },
   {
     "id": "enrico-berlinguer",
+    "countryId": "italia",
     "name": "Enrico Berlinguer",
     "role": "Pai do eurocomunismo",
     "category": "politico",
@@ -7535,6 +7976,7 @@
   },
   {
     "id": "pier-paolo-pasolini",
+    "countryId": "italia",
     "name": "Pier Paolo Pasolini",
     "role": "Cineasta marxista italiano",
     "category": "intelectual",
@@ -7551,6 +7993,7 @@
   },
   {
     "id": "per-albin-hansson",
+    "countryId": "suecia",
     "name": "Per Albin Hansson",
     "role": "Pai do folkhemmet",
     "category": "politico",
@@ -7567,6 +8010,7 @@
   },
   {
     "id": "kalevi-sorsa",
+    "countryId": "finlandia",
     "name": "Kalevi Sorsa",
     "role": "Primeiro-ministro finlandês",
     "category": "politico",
@@ -7583,6 +8027,7 @@
   },
   {
     "id": "tage-erlander",
+    "countryId": "suecia",
     "name": "Tage Erlander",
     "role": "Premiê sueco por 23 anos",
     "category": "politico",
@@ -7599,6 +8044,7 @@
   },
   {
     "id": "einar-gerhardsen",
+    "countryId": "noruega",
     "name": "Einar Gerhardsen",
     "role": "Primeiro-ministro norueguês",
     "category": "politico",
@@ -7615,6 +8061,7 @@
   },
   {
     "id": "gosta-rehn",
+    "countryId": "suecia",
     "name": "Gösta Rehn",
     "role": "Pai do modelo Rehn–Meidner",
     "category": "economista",
@@ -7631,6 +8078,7 @@
   },
   {
     "id": "eduard-limonov",
+    "countryId": "russia",
     "name": "Eduard Limonov",
     "role": "Líder nacional-bolchevique",
     "category": "intelectual",
@@ -7648,6 +8096,7 @@
   },
   {
     "id": "nicola-bombacci",
+    "countryId": "republica-social-italiana",
     "name": "Nicola Bombacci",
     "role": "Comunista que virou fascista",
     "category": "politico",
@@ -7664,6 +8113,7 @@
   },
   {
     "id": "corneliu-zelea-codreanu",
+    "countryId": "romenia-legionaria",
     "name": "Corneliu Zelea Codreanu",
     "role": "Fundador da Guarda de Ferro",
     "category": "politico",
@@ -7682,6 +8132,7 @@
   },
   {
     "id": "oswald-mosley",
+    "countryId": "reino-unido",
     "name": "Oswald Mosley",
     "role": "Líder fascista britânico",
     "category": "politico",
@@ -7702,6 +8153,7 @@
   },
   {
     "id": "michel-aflaq",
+    "countryId": "siria",
     "name": "Michel Aflaq",
     "role": "Cofundador do Baath",
     "category": "teorico",
@@ -7721,6 +8173,7 @@
   },
   {
     "id": "ramiro-ledesma-ramos",
+    "countryId": "segunda-republica-espanhola",
     "name": "Ramiro Ledesma Ramos",
     "role": "Fundador das JONS",
     "category": "teorico",
@@ -7737,6 +8190,7 @@
   },
   {
     "id": "gabriele-dannunzio",
+    "countryId": "italia-fascista-mussolini",
     "name": "Gabriele D'Annunzio",
     "role": "Poeta e líder de Fiume",
     "category": "politico",
@@ -7753,6 +8207,7 @@
   },
   {
     "id": "alain-de-benoist",
+    "countryId": "franca",
     "name": "Alain de Benoist",
     "role": "Teórico da Nouvelle Droite",
     "category": "teorico",
@@ -7772,6 +8227,7 @@
   },
   {
     "id": "leon-degrell",
+    "countryId": "belgica",
     "name": "Léon Degrelle",
     "role": "Líder rexista belga",
     "category": "politico",
@@ -7790,6 +8246,7 @@
   },
   {
     "id": "gustavo-barroso",
+    "countryId": "brasil-era-vargas",
     "name": "Gustavo Barroso",
     "role": "Dirigente integralista",
     "category": "teorico",
@@ -7808,6 +8265,7 @@
   },
   {
     "id": "hugh-macdiarmid",
+    "countryId": "reino-unido",
     "name": "Hugh MacDiarmid",
     "role": "Poeta nacionalista escocês",
     "category": "intelectual",
@@ -7824,6 +8282,7 @@
   },
   {
     "id": "john-maclean",
+    "countryId": "reino-unido-de-lloyd-george",
     "name": "John Maclean",
     "role": "Marxista escocês",
     "category": "teorico",
@@ -7840,6 +8299,7 @@
   },
   {
     "id": "james-connolly",
+    "countryId": "irlanda",
     "name": "James Connolly",
     "role": "Líder do Levante de Páscoa",
     "category": "teorico",
@@ -7858,6 +8318,7 @@
   },
   {
     "id": "lorenzo-de-medici",
+    "countryId": "florenca-renascentista",
     "name": "Lorenzo de’ Medici",
     "role": "Governante de Florença",
     "category": "politico",
@@ -7876,6 +8337,7 @@
   },
   {
     "id": "leonardo-da-vinci",
+    "countryId": "florenca-renascentista",
     "name": "Leonardo da Vinci",
     "role": "Gênio do Renascimento",
     "category": "intelectual",
@@ -7894,6 +8356,7 @@
   },
   {
     "id": "thomas-carlyle",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "Thomas Carlyle",
     "role": "Teórico do Grande Homem",
     "category": "filosofo",
@@ -7912,6 +8375,7 @@
   },
   {
     "id": "hans-adam-ii",
+    "countryId": "liechtenstein",
     "name": "Hans-Adam II",
     "role": "Príncipe de Liechtenstein",
     "category": "politico",
@@ -7930,6 +8394,7 @@
   },
   {
     "id": "dom-bertrand",
+    "countryId": "brasil",
     "name": "Dom Bertrand",
     "role": "Pretendente monárquico",
     "category": "ativista",
@@ -7948,6 +8413,7 @@
   },
   {
     "id": "lukashenko",
+    "countryId": "bielorrussia",
     "name": "Aleksandr Lukashenko",
     "role": "Presidente da Bielorrússia",
     "category": "politico",
@@ -7966,6 +8432,7 @@
   },
   {
     "id": "giovanni-giolitti",
+    "countryId": "reino-de-italia",
     "name": "Giovanni Giolitti",
     "role": "Cinco vezes premiê italiano",
     "category": "politico",
@@ -7982,6 +8449,7 @@
   },
   {
     "id": "aldo-moro",
+    "countryId": "italia",
     "name": "Aldo Moro",
     "role": "Primeiro-ministro da Itália",
     "category": "politico",
@@ -8000,6 +8468,7 @@
   },
   {
     "id": "silvio-berlusconi",
+    "countryId": "italia",
     "name": "Silvio Berlusconi",
     "role": "Premiê italiano e magnata",
     "category": "politico",
@@ -8018,6 +8487,7 @@
   },
   {
     "id": "juan-bautista-alberdi",
+    "countryId": "argentina-republica-liberal",
     "name": "Juan Bautista Alberdi",
     "role": "Autor das Bases (1852)",
     "category": "teorico",
@@ -8036,6 +8506,7 @@
   },
   {
     "id": "julio-argentino-roca",
+    "countryId": "argentina-republica-liberal",
     "name": "Julio Argentino Roca",
     "role": "Líder da Campanha do Deserto",
     "category": "politico",
@@ -8052,6 +8523,7 @@
   },
   {
     "id": "rupert-murdoch",
+    "countryId": "australia",
     "name": "Rupert Murdoch",
     "role": "Fundador da Fox News",
     "category": "empresario",
@@ -8068,6 +8540,7 @@
   },
   {
     "id": "gabriel-boric",
+    "countryId": "chile",
     "name": "Gabriel Boric",
     "role": "Ex-presidente do Chile",
     "category": "politico",
@@ -8084,6 +8557,7 @@
   },
   {
     "id": "gustavo-petro",
+    "countryId": "colombia",
     "name": "Gustavo Petro",
     "role": "Ex-presidente de esquerda",
     "category": "politico",
@@ -8100,6 +8574,7 @@
   },
   {
     "id": "donald-tusk",
+    "countryId": "polonia",
     "name": "Donald Tusk",
     "role": "Primeiro-ministro da Polônia",
     "category": "politico",
@@ -8118,6 +8593,7 @@
   },
   {
     "id": "andrzej-duda",
+    "countryId": "polonia",
     "name": "Andrzej Duda",
     "role": "Ex-presidente da Polônia",
     "category": "politico",
@@ -8136,6 +8612,7 @@
   },
   {
     "id": "shigeru-ishiba",
+    "countryId": "japao",
     "name": "Shigeru Ishiba",
     "role": "Ex-primeiro-ministro do Japão",
     "category": "politico",
@@ -8154,6 +8631,7 @@
   },
   {
     "id": "cyril-ramaphosa",
+    "countryId": "africa-do-sul",
     "name": "Cyril Ramaphosa",
     "role": "Presidente da África do Sul",
     "category": "politico",
@@ -8172,6 +8650,7 @@
   },
   {
     "id": "miguel-diaz-canel",
+    "countryId": "cuba",
     "name": "Miguel Díaz-Canel",
     "role": "Presidente de Cuba",
     "category": "politico",
@@ -8188,6 +8667,7 @@
   },
   {
     "id": "to-lam",
+    "countryId": "vietna",
     "name": "Tô Lâm",
     "role": "Líder do Vietnã",
     "category": "politico",
@@ -8204,6 +8684,7 @@
   },
   {
     "id": "mohamed-bin-zayed-al-nahyan",
+    "countryId": "emirados-arabes-unidos",
     "name": "Mohamed bin Zayed Al Nahyan",
     "role": "Presidente dos Emirados",
     "category": "politico",
@@ -8222,6 +8703,7 @@
   },
   {
     "id": "keir-starmer",
+    "countryId": "reino-unido",
     "name": "Keir Starmer",
     "role": "Ex-primeiro-ministro britânico",
     "category": "politico",
@@ -8238,6 +8720,7 @@
   },
   {
     "id": "david-friedman",
+    "countryId": "estados-unidos",
     "name": "David Friedman",
     "role": "Teórico anarcocapitalista",
     "category": "economista",
@@ -8254,6 +8737,7 @@
   },
   {
     "id": "henry-hazlitt",
+    "countryId": "estados-unidos",
     "name": "Henry Hazlitt",
     "role": "Economista libertário",
     "category": "economista",
@@ -8270,6 +8754,7 @@
   },
   {
     "id": "david-graeber",
+    "countryId": "estados-unidos",
     "name": "David Graeber",
     "role": "Antropólogo anarquista",
     "category": "intelectual",
@@ -8286,6 +8771,7 @@
   },
   {
     "id": "ricardo-flores-magon",
+    "countryId": "mexico",
     "name": "Ricardo Flores Magón",
     "role": "Revolucionário mexicano",
     "category": "ativista",
@@ -8302,6 +8788,7 @@
   },
   {
     "id": "gustav-landauer",
+    "countryId": "republica-de-weimar",
     "name": "Gustav Landauer",
     "role": "Anarquista comunitarista",
     "category": "filosofo",
@@ -8318,6 +8805,7 @@
   },
   {
     "id": "guy-debord",
+    "countryId": "franca",
     "name": "Guy Debord",
     "role": "Teórico situacionista",
     "category": "teorico",
@@ -8334,6 +8822,7 @@
   },
   {
     "id": "alexander-berkman",
+    "countryId": "estados-unidos",
     "name": "Alexander Berkman",
     "role": "Anarquista e escritor",
     "category": "ativista",
@@ -8350,6 +8839,7 @@
   },
   {
     "id": "carlos-marighella",
+    "countryId": "brasil-regime-militar",
     "name": "Carlos Marighella",
     "role": "Guerrilheiro urbano",
     "category": "politico",
@@ -8366,6 +8856,7 @@
   },
   {
     "id": "josiah-warren",
+    "countryId": "estados-unidos",
     "name": "Josiah Warren",
     "role": "Primeiro anarquista americano",
     "category": "empresario",
@@ -8382,6 +8873,7 @@
   },
   {
     "id": "john-mackey",
+    "countryId": "estados-unidos",
     "name": "John Mackey",
     "role": "Cofundador da Whole Foods",
     "category": "empresario",
@@ -8398,6 +8890,7 @@
   },
   {
     "id": "alfried-krupp",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Alfried Krupp",
     "role": "Magnata do Grupo Krupp",
     "category": "empresario",
@@ -8414,6 +8907,7 @@
   },
   {
     "id": "henry-clay-frick",
+    "countryId": "estados-unidos",
     "name": "Henry Clay Frick",
     "role": "Magnata do aço e carvão",
     "category": "empresario",
@@ -8430,6 +8924,7 @@
   },
   {
     "id": "andrew-carnegie",
+    "countryId": "estados-unidos",
     "name": "Andrew Carnegie",
     "role": "Fundador da Carnegie Steel",
     "category": "empresario",
@@ -8446,6 +8941,7 @@
   },
   {
     "id": "kazuo-inamori",
+    "countryId": "japao-do-alto-crescimento",
     "name": "Kazuo Inamori",
     "role": "Fundador da Kyocera",
     "category": "empresario",
@@ -8464,6 +8960,7 @@
   },
   {
     "id": "adriano-olivetti",
+    "countryId": "italia",
     "name": "Adriano Olivetti",
     "role": "Industrial da Olivetti",
     "category": "empresario",
@@ -8480,6 +8977,7 @@
   },
   {
     "id": "robert-owen",
+    "countryId": "reino-unido",
     "name": "Robert Owen",
     "role": "Pioneiro do socialismo utópico",
     "category": "empresario",
@@ -8496,6 +8994,7 @@
   },
   {
     "id": "aldo-rebelo",
+    "countryId": "brasil",
     "name": "Aldo Rebelo",
     "role": "Ex-presidente da Câmara",
     "category": "politico",
@@ -8512,6 +9011,7 @@
   },
   {
     "id": "luiz-philippe-de-orleans-e-braganca",
+    "countryId": "brasil",
     "name": "Luiz Philippe de Orleans e Bragança",
     "role": "Príncipe e deputado federal",
     "category": "politico",
@@ -8530,6 +9030,7 @@
   },
   {
     "id": "eduardo-paes",
+    "countryId": "brasil",
     "name": "Eduardo Paes",
     "role": "Ex-prefeito do Rio de Janeiro",
     "category": "politico",
@@ -8548,6 +9049,7 @@
   },
   {
     "id": "joe-rogan",
+    "countryId": "estados-unidos",
     "name": "Joe Rogan",
     "role": "Podcaster americano",
     "category": "intelectual",
@@ -8564,6 +9066,7 @@
   },
   {
     "id": "tucker-carlson",
+    "countryId": "estados-unidos",
     "name": "Tucker Carlson",
     "role": "Ex-apresentador da Fox News",
     "category": "intelectual",
@@ -8582,6 +9085,7 @@
   },
   {
     "id": "ben-shapiro",
+    "countryId": "estados-unidos",
     "name": "Ben Shapiro",
     "role": "Cofundador do Daily Wire",
     "category": "intelectual",
@@ -8600,6 +9104,7 @@
   },
   {
     "id": "hasan-piker",
+    "countryId": "estados-unidos",
     "name": "Hasan Piker",
     "role": "Streamer da Twitch",
     "category": "ativista",
@@ -8616,6 +9121,7 @@
   },
   {
     "id": "glenn-greenwald",
+    "countryId": "estados-unidos",
     "name": "Glenn Greenwald",
     "role": "Cofundador do The Intercept",
     "category": "intelectual",
@@ -8632,6 +9138,7 @@
   },
   {
     "id": "eduardo-moreira",
+    "countryId": "brasil",
     "name": "Eduardo Moreira",
     "role": "Ex-banqueiro e comunicador",
     "category": "economista",
@@ -8648,6 +9155,7 @@
   },
   {
     "id": "jones-manoel",
+    "countryId": "brasil",
     "name": "Jones Manoel",
     "role": "Historiador e influenciador",
     "category": "ativista",
@@ -8664,6 +9172,7 @@
   },
   {
     "id": "guilherme-freire",
+    "countryId": "brasil",
     "name": "Guilherme Freire",
     "role": "Criador do Filosofia do Zero",
     "category": "filosofo",
@@ -8682,6 +9191,7 @@
   },
   {
     "id": "raphael-lima",
+    "countryId": "brasil",
     "name": "Raphaël Lima",
     "role": "Ativista e comunicador",
     "category": "ativista",
@@ -8698,6 +9208,7 @@
   },
   {
     "id": "joao-campos",
+    "countryId": "brasil",
     "name": "João Campos",
     "role": "Ex-prefeito do Recife",
     "category": "politico",
@@ -8716,6 +9227,7 @@
   },
   {
     "id": "alvaro-uribe",
+    "countryId": "colombia",
     "name": "Álvaro Uribe",
     "role": "Ex-presidente da Colômbia",
     "category": "politico",
@@ -8734,6 +9246,7 @@
   },
   {
     "id": "shinzo-abe",
+    "countryId": "japao",
     "name": "Shinzo Abe",
     "role": "Premiê mais longevo do Japão",
     "category": "politico",
@@ -8752,6 +9265,7 @@
   },
   {
     "id": "jose-carlos-mariategui",
+    "countryId": "peru",
     "name": "José Carlos Mariátegui",
     "role": "Autor dos Sete Ensaios",
     "category": "teorico",
@@ -8768,6 +9282,7 @@
   },
   {
     "id": "kwame-nkrumah",
+    "countryId": "gana",
     "name": "Kwame Nkrumah",
     "role": "1º Presidente de Gana",
     "category": "politico",
@@ -8784,6 +9299,7 @@
   },
   {
     "id": "amilcar-cabral",
+    "countryId": "cabo-verde",
     "name": "Amílcar Cabral",
     "role": "Líder anticolonial africano",
     "category": "teorico",
@@ -8800,6 +9316,7 @@
   },
   {
     "id": "ali-al-sistani",
+    "countryId": "iraque",
     "name": "Ali al-Sistani",
     "role": "Grande aiatolá do Iraque",
     "category": "religioso",
@@ -8818,6 +9335,7 @@
   },
   {
     "id": "norodom-sihanouk",
+    "countryId": "camboja",
     "name": "Norodom Sihanouk",
     "role": "Rei do Camboja",
     "category": "politico",
@@ -8836,6 +9354,7 @@
   },
   {
     "id": "boris-iii",
+    "countryId": "reino-da-bulgaria",
     "name": "Boris III da Bulgária",
     "role": "Czar da Bulgária",
     "category": "politico",
@@ -8854,6 +9373,7 @@
   },
   {
     "id": "jan-iii-sobieski",
+    "countryId": "polonia-lituania",
     "name": "Jan III Sobieski",
     "role": "Vencedor de Viena (1683)",
     "category": "politico",
@@ -8872,6 +9392,7 @@
   },
   {
     "id": "jozef-pilsudski",
+    "countryId": "segunda-republica-polonesa",
     "name": "Józef Piłsudski",
     "role": "Marechal da Polônia restaurada",
     "category": "politico",
@@ -8888,6 +9409,7 @@
   },
   {
     "id": "georges-danton",
+    "countryId": "primeira-republica-francesa",
     "name": "Georges Danton",
     "role": "Líder da Revolução Francesa",
     "category": "politico",
@@ -8904,6 +9426,7 @@
   },
   {
     "id": "bob-marley",
+    "countryId": "jamaica",
     "name": "Bob Marley",
     "role": "Ícone do reggae",
     "category": "ativista",
@@ -8922,6 +9445,7 @@
   },
   {
     "id": "abdullah-ii",
+    "countryId": "jordania",
     "name": "Abdullah II da Jordânia",
     "role": "Rei da Jordânia",
     "category": "politico",
@@ -8940,6 +9464,7 @@
   },
   {
     "id": "qaboos-bin-said",
+    "countryId": "oma",
     "name": "Qaboos bin Said",
     "role": "Sultão de Omã",
     "category": "politico",
@@ -8959,6 +9484,7 @@
   },
   {
     "id": "nasser-al-din-shah",
+    "countryId": "imperio-cajar",
     "name": "Nasser al-Din Shah Qajar",
     "role": "Xá da Pérsia",
     "category": "politico",
@@ -8977,6 +9503,7 @@
   },
   {
     "id": "conde-de-cavour",
+    "countryId": "reino-da-sardenha",
     "name": "Conde de Cavour",
     "role": "Arquiteto da Itália unificada",
     "category": "politico",
@@ -8995,6 +9522,7 @@
   },
   {
     "id": "leopoldo-i-da-toscana",
+    "countryId": "grao-ducado-da-toscana",
     "name": "Leopoldo I da Toscana",
     "role": "Grão-Duque da Toscana",
     "category": "politico",
@@ -9013,6 +9541,7 @@
   },
   {
     "id": "luis-ii-da-baviera",
+    "countryId": "reino-da-baviera",
     "name": "Luís II da Baviera",
     "role": "Rei da Baviera",
     "category": "politico",
@@ -9031,6 +9560,7 @@
   },
   {
     "id": "frederico-augusto-i",
+    "countryId": "reino-da-saxonia",
     "name": "Frederico Augusto I da Saxônia",
     "role": "Primeiro rei da Saxônia",
     "category": "politico",
@@ -9050,6 +9580,7 @@
   },
   {
     "id": "ferdinando-i-das-duas-sicilias",
+    "countryId": "reino-de-napoles",
     "name": "Ferdinando I das Duas Sicílias",
     "role": "Rei das Duas Sicílias",
     "category": "politico",
@@ -9068,6 +9599,7 @@
   },
   {
     "id": "vitor-emanuel-iii",
+    "countryId": "reino-de-italia",
     "name": "Vítor Emanuel III",
     "role": "Rei da Itália",
     "category": "politico",
@@ -9086,6 +9618,7 @@
   },
   {
     "id": "cristiano-iv",
+    "countryId": "reino-da-dinamarca-e-noruega",
     "name": "Cristiano IV da Dinamarca",
     "role": "Rei da Dinamarca e Noruega",
     "category": "politico",
@@ -9104,6 +9637,7 @@
   },
   {
     "id": "jorge-i-da-gra-bretanha",
+    "countryId": "reino-unido",
     "name": "Jorge I da Grã-Bretanha",
     "role": "Rei da Grã-Bretanha",
     "category": "politico",
@@ -9122,6 +9656,7 @@
   },
   {
     "id": "eleftherios-venizelos",
+    "countryId": "reino-da-grecia",
     "name": "Elefthérios Venizélos",
     "role": "Primeiro-ministro da Grécia",
     "category": "politico",
@@ -9140,6 +9675,7 @@
   },
   {
     "id": "swami-vivekananda",
+    "countryId": "india",
     "name": "Swami Vivekananda",
     "role": "Monge hindu do Vedanta",
     "category": "religioso",
@@ -9159,6 +9695,7 @@
   },
   {
     "id": "sri-aurobindo",
+    "countryId": "india",
     "name": "Sri Aurobindo",
     "role": "Criador do ioga integral",
     "category": "filosofo",
@@ -9178,6 +9715,7 @@
   },
   {
     "id": "adi-shankaracharya",
+    "countryId": "india",
     "name": "Adi Shankaracharya",
     "role": "Mestre do Advaita Vedanta",
     "category": "filosofo",
@@ -9197,6 +9735,7 @@
   },
   {
     "id": "chanakya",
+    "countryId": "imperio-maurya",
     "name": "Chanakya",
     "role": "Autor do Arthashastra",
     "category": "teorico",
@@ -9216,6 +9755,7 @@
   },
   {
     "id": "jawaharlal-nehru",
+    "countryId": "india",
     "name": "Jawaharlal Nehru",
     "role": "1º Primeiro-ministro da Índia",
     "category": "politico",
@@ -9235,6 +9775,7 @@
   },
   {
     "id": "sardar-vallabhbhai-patel",
+    "countryId": "india",
     "name": "Sardar Vallabhbhai Patel",
     "role": "Homem de Ferro da Índia",
     "category": "politico",
@@ -9254,6 +9795,7 @@
   },
   {
     "id": "vd-savarkar",
+    "countryId": "india",
     "name": "V. D. Savarkar",
     "role": "Pai do Hindutva",
     "category": "teorico",
@@ -9273,6 +9815,7 @@
   },
   {
     "id": "atal-bihari-vajpayee",
+    "countryId": "india",
     "name": "Atal Bihari Vajpayee",
     "role": "Ex-primeiro-ministro indiano",
     "category": "politico",
@@ -9292,6 +9835,7 @@
   },
   {
     "id": "sukarno",
+    "countryId": "indonesia",
     "name": "Sukarno",
     "role": "1º Presidente da Indonésia",
     "category": "politico",
@@ -9311,6 +9855,7 @@
   },
   {
     "id": "amartya-sen",
+    "countryId": "india",
     "name": "Amartya Sen",
     "role": "Nobel de Economia de 1998",
     "category": "economista",
@@ -9330,6 +9875,7 @@
   },
   {
     "id": "narendra-modi",
+    "countryId": "india",
     "name": "Narendra Modi",
     "role": "Primeiro-ministro da Índia",
     "category": "politico",
@@ -9349,6 +9895,7 @@
   },
   {
     "id": "ashoka",
+    "countryId": "imperio-maurya",
     "name": "Ashoka",
     "role": "Imperador Maurya",
     "category": "politico",
@@ -9369,6 +9916,7 @@
   },
   {
     "id": "akbar",
+    "countryId": "india",
     "name": "Akbar",
     "role": "Imperador mogol",
     "category": "politico",
@@ -9390,6 +9938,7 @@
   },
   {
     "id": "ibrahim-traore",
+    "countryId": "burkina-faso",
     "name": "Ibrahim Traoré",
     "role": "Líder de Burkina Faso",
     "category": "politico",
@@ -9406,6 +9955,7 @@
   },
   {
     "id": "jean-luc-melenchon",
+    "countryId": "franca",
     "name": "Jean-Luc Mélenchon",
     "role": "Líder da França Insubmissa",
     "category": "politico",
@@ -9422,6 +9972,7 @@
   },
   {
     "id": "jean-marie-le-pen",
+    "countryId": "franca",
     "name": "Jean-Marie Le Pen",
     "role": "Fundador da Frente Nacional",
     "category": "politico",
@@ -9440,6 +9991,7 @@
   },
   {
     "id": "eric-zemmour",
+    "countryId": "franca",
     "name": "Éric Zemmour",
     "role": "Fundador do Reconquête",
     "category": "politico",
@@ -9456,6 +10008,7 @@
   },
   {
     "id": "philippe-petain",
+    "countryId": "franca-de-vichy",
     "name": "Philippe Pétain",
     "role": "Chefe do regime de Vichy",
     "category": "politico",
@@ -9474,6 +10027,7 @@
   },
   {
     "id": "francois-mitterrand",
+    "countryId": "franca",
     "name": "François Mitterrand",
     "role": "Presidente socialista da França",
     "category": "politico",
@@ -9490,6 +10044,7 @@
   },
   {
     "id": "jacques-chirac",
+    "countryId": "franca",
     "name": "Jacques Chirac",
     "role": "Presidente gaullista da França",
     "category": "politico",
@@ -9506,6 +10061,7 @@
   },
   {
     "id": "thomas-malthus",
+    "countryId": "reino-unido",
     "name": "Thomas Malthus",
     "role": "Teórico da população",
     "category": "economista",
@@ -9524,6 +10080,7 @@
   },
   {
     "id": "paulo-kogos",
+    "countryId": "brasil",
     "name": "Paulo Kogos",
     "role": "Ativista e influenciador",
     "category": "ativista",
@@ -9542,6 +10099,7 @@
   },
   {
     "id": "pim-fortuyn",
+    "countryId": "paises-baixos",
     "name": "Pim Fortuyn",
     "role": "Fundador da LPF",
     "category": "politico",
@@ -9560,6 +10118,7 @@
   },
   {
     "id": "klaus-schwab",
+    "countryId": "suica",
     "name": "Klaus Schwab",
     "role": "Fundador do Fórum de Davos",
     "category": "economista",
@@ -9576,6 +10135,7 @@
   },
   {
     "id": "subcomandante-marcos",
+    "countryId": "mexico",
     "name": "Subcomandante Marcos",
     "role": "Porta-voz zapatista",
     "category": "ativista",
@@ -9592,6 +10152,7 @@
   },
   {
     "id": "michael-collins",
+    "countryId": "irlanda",
     "name": "Michael Collins",
     "role": "Líder revolucionário irlandês",
     "category": "politico",
@@ -9610,6 +10171,7 @@
   },
   {
     "id": "jose-gervasio-artigas",
+    "countryId": "uruguai",
     "name": "José Gervasio Artigas",
     "role": "Pai da nação uruguaia",
     "category": "politico",
@@ -9626,6 +10188,7 @@
   },
   {
     "id": "costin-vlad-alamariu",
+    "countryId": "romenia",
     "name": "Costin Vlad Alamariu (BAP)",
     "role": "Autor de Bronze Age Mindset",
     "category": "teorico",
@@ -9642,6 +10205,7 @@
   },
   {
     "id": "campos-sales",
+    "countryId": "brasil-republica-velha",
     "name": "Campos Sales",
     "role": "4º Presidente do Brasil",
     "category": "politico",
@@ -9658,6 +10222,7 @@
   },
   {
     "id": "floriano-peixoto",
+    "countryId": "brasil-republica-velha",
     "name": "Floriano Peixoto",
     "role": "2º Presidente do Brasil",
     "category": "politico",
@@ -9674,6 +10239,7 @@
   },
   {
     "id": "henri-bergson",
+    "countryId": "terceira-republica-francesa",
     "name": "Henri Bergson",
     "role": "Filósofo do élan vital",
     "category": "filosofo",
@@ -9690,6 +10256,7 @@
   },
   {
     "id": "rene-guenon",
+    "countryId": "franca",
     "name": "René Guénon",
     "role": "Pai do tradicionalismo",
     "category": "religioso",
@@ -9708,6 +10275,7 @@
   },
   {
     "id": "abelardo-de-la-espriella",
+    "countryId": "colombia",
     "name": "Abelardo de la Espriella",
     "role": "Presidente da Colômbia",
     "category": "politico",
@@ -9726,6 +10294,7 @@
   },
   {
     "id": "antonio-negri",
+    "countryId": "italia",
     "name": "Antonio Negri",
     "role": "Coautor de Império",
     "category": "teorico",
@@ -9742,6 +10311,7 @@
   },
   {
     "id": "francis-fukuyama",
+    "countryId": "estados-unidos",
     "name": "Francis Fukuyama",
     "role": "Teórico do Fim da História",
     "category": "intelectual",
@@ -9758,6 +10328,7 @@
   },
   {
     "id": "giuseppe-garibaldi",
+    "countryId": "reino-da-sardenha",
     "name": "Giuseppe Garibaldi",
     "role": "Herói da unificação italiana",
     "category": "politico",
@@ -9774,6 +10345,7 @@
   },
   {
     "id": "amadeo-bordiga",
+    "countryId": "reino-de-italia",
     "name": "Amadeo Bordiga",
     "role": "Fundador do PC da Itália",
     "category": "teorico",
@@ -9790,6 +10362,7 @@
   },
   {
     "id": "oscar-wilde",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "Oscar Wilde",
     "role": "Autor de Dorian Gray",
     "category": "intelectual",
@@ -9806,6 +10379,7 @@
   },
   {
     "id": "hg-wells",
+    "countryId": "reino-unido-de-lloyd-george",
     "name": "H. G. Wells",
     "role": "Pioneiro da ficção científica",
     "category": "intelectual",
@@ -9822,6 +10396,7 @@
   },
   {
     "id": "bertrand-russell",
+    "countryId": "reino-unido",
     "name": "Bertrand Russell",
     "role": "Filósofo analítico pacifista",
     "category": "filosofo",
@@ -9838,6 +10413,7 @@
   },
   {
     "id": "herbert-marcuse",
+    "countryId": "estados-unidos",
     "name": "Herbert Marcuse",
     "role": "Teórico da Nova Esquerda",
     "category": "teorico",
@@ -9854,6 +10430,7 @@
   },
   {
     "id": "nigel-farage",
+    "countryId": "reino-unido",
     "name": "Nigel Farage",
     "role": "Líder do Reform UK",
     "category": "politico",
@@ -9870,6 +10447,7 @@
   },
   {
     "id": "andrew-jackson",
+    "countryId": "estados-unidos",
     "name": "Andrew Jackson",
     "role": "7º Presidente dos EUA",
     "category": "politico",
@@ -9888,6 +10466,7 @@
   },
   {
     "id": "ferdinand-marcos",
+    "countryId": "filipinas",
     "name": "Ferdinand Marcos",
     "role": "Ditador das Filipinas",
     "category": "politico",
@@ -9906,6 +10485,7 @@
   },
   {
     "id": "leonid-brezhnev",
+    "countryId": "uniao-sovietica-urss",
     "name": "Leonid Brejnev",
     "role": "Líder da Era da Estagnação",
     "category": "politico",
@@ -9922,6 +10502,7 @@
   },
   {
     "id": "juan-manuel-santos",
+    "countryId": "colombia",
     "name": "Juan Manuel Santos",
     "role": "Nobel da Paz colombiano",
     "category": "politico",
@@ -9938,6 +10519,7 @@
   },
   {
     "id": "zhuangzi",
+    "countryId": "china",
     "name": "Zhuangzi",
     "role": "Filósofo taoísta",
     "category": "filosofo",
@@ -9956,6 +10538,7 @@
   },
   {
     "id": "lao-tse",
+    "countryId": "china",
     "name": "Lao-Tsé",
     "role": "Fundador do taoísmo",
     "category": "filosofo",
@@ -9974,6 +10557,7 @@
   },
   {
     "id": "mozi",
+    "countryId": "china",
     "name": "Mozi",
     "role": "Fundador do moísmo",
     "category": "filosofo",
@@ -9992,6 +10576,7 @@
   },
   {
     "id": "espartaco",
+    "countryId": "roma-republicana",
     "name": "Espártaco",
     "role": "Líder da revolta de escravos",
     "category": "politico",
@@ -10010,6 +10595,7 @@
   },
   {
     "id": "tiberio-graco",
+    "countryId": "roma-republicana",
     "name": "Tibério Graco",
     "role": "Tribuno da plebe",
     "category": "politico",
@@ -10028,6 +10614,7 @@
   },
   {
     "id": "caio-graco",
+    "countryId": "roma-republicana",
     "name": "Caio Graco",
     "role": "Tribuno da plebe",
     "category": "politico",
@@ -10046,6 +10633,7 @@
   },
   {
     "id": "mazdak",
+    "countryId": "ira-sassanida",
     "name": "Mazdak",
     "role": "Reformador persa igualitário",
     "category": "religioso",
@@ -10064,6 +10652,7 @@
   },
   {
     "id": "john-ball",
+    "countryId": "reino-unido",
     "name": "John Ball",
     "role": "Padre da Revolta de 1381",
     "category": "ativista",
@@ -10082,6 +10671,7 @@
   },
   {
     "id": "wat-tyler",
+    "countryId": "reino-unido",
     "name": "Wat Tyler",
     "role": "Líder da Revolta Camponesa",
     "category": "ativista",
@@ -10100,6 +10690,7 @@
   },
   {
     "id": "gerrard-winstanley",
+    "countryId": "comunidade-da-inglaterra",
     "name": "Gerrard Winstanley",
     "role": "Líder dos Diggers",
     "category": "ativista",
@@ -10118,6 +10709,7 @@
   },
   {
     "id": "jean-meslier",
+    "countryId": "reino-da-franca",
     "name": "Jean Meslier",
     "role": "Padre ateu",
     "category": "religioso",
@@ -10134,6 +10726,7 @@
   },
   {
     "id": "etienne-de-la-boetie",
+    "countryId": "reino-da-franca",
     "name": "Étienne de La Boétie",
     "role": "Autor da Servidão Voluntária",
     "category": "filosofo",
@@ -10150,6 +10743,7 @@
   },
   {
     "id": "william-godwin",
+    "countryId": "reino-unido",
     "name": "William Godwin",
     "role": "Pioneiro do anarquismo",
     "category": "teorico",
@@ -10166,6 +10760,7 @@
   },
   {
     "id": "thomas-spence",
+    "countryId": "reino-unido",
     "name": "Thomas Spence",
     "role": "Reformador agrário",
     "category": "teorico",
@@ -10182,6 +10777,7 @@
   },
   {
     "id": "nestor-makhno",
+    "countryId": "ucrania-territorio-livre",
     "name": "Néstor Makhno",
     "role": "Comandante anarquista",
     "category": "politico",
@@ -10198,6 +10794,7 @@
   },
   {
     "id": "elisee-reclus",
+    "countryId": "franca",
     "name": "Élisée Reclus",
     "role": "Geógrafo anarquista",
     "category": "teorico",
@@ -10214,6 +10811,7 @@
   },
   {
     "id": "gary-johnson",
+    "countryId": "estados-unidos",
     "name": "Gary Johnson",
     "role": "Ex-governador do Novo México",
     "category": "politico",
@@ -10230,6 +10828,7 @@
   },
   {
     "id": "joao-amoedo",
+    "countryId": "brasil",
     "name": "João Amoêdo",
     "role": "Fundador do Partido Novo",
     "category": "politico",
@@ -10246,6 +10845,7 @@
   },
   {
     "id": "jackson-hinkle",
+    "countryId": "estados-unidos",
     "name": "Jackson Hinkle",
     "role": "Dirigente do ACP",
     "category": "ativista",
@@ -10266,6 +10866,7 @@
   },
   {
     "id": "zakhar-prilepin",
+    "countryId": "russia",
     "name": "Zakhar Prilepin",
     "role": "Escritor nacionalista russo",
     "category": "intelectual",
@@ -10285,6 +10886,7 @@
   },
   {
     "id": "jordan-bardella",
+    "countryId": "franca",
     "name": "Jordan Bardella",
     "role": "Presidente do RN francês",
     "category": "politico",
@@ -10301,6 +10903,7 @@
   },
   {
     "id": "santiago-abascal",
+    "countryId": "espanha",
     "name": "Santiago Abascal",
     "role": "Presidente do Vox",
     "category": "politico",
@@ -10319,6 +10922,7 @@
   },
   {
     "id": "sv3rige",
+    "countryId": "suecia",
     "name": "Gatis Lagzdiņš (Sv3rige)",
     "role": "Youtuber antivegano",
     "category": "ativista",
@@ -10337,6 +10941,7 @@
   },
   {
     "id": "raphael-machado",
+    "countryId": "brasil",
     "name": "Raphael Machado",
     "role": "Fundador da Nova Resistência",
     "category": "ativista",
@@ -10355,6 +10960,7 @@
   },
   {
     "id": "mark-rutte",
+    "countryId": "paises-baixos",
     "name": "Mark Rutte",
     "role": "Secretário-geral da OTAN",
     "category": "politico",
@@ -10371,6 +10977,7 @@
   },
   {
     "id": "johannes-kaiser",
+    "countryId": "chile",
     "name": "Johannes Kaiser",
     "role": "Fundador do PNL chileno",
     "category": "politico",
@@ -10389,6 +10996,7 @@
   },
   {
     "id": "zayed-bin-sultan-al-nahyan",
+    "countryId": "emirados-arabes-unidos",
     "name": "Zayed bin Sultan Al Nahyan",
     "role": "Fundador dos Emirados",
     "category": "politico",
@@ -10407,6 +11015,7 @@
   },
   {
     "id": "carlos-drummond-de-andrade",
+    "countryId": "brasil",
     "name": "Carlos Drummond de Andrade",
     "role": "Poeta modernista",
     "category": "intelectual",
@@ -10423,6 +11032,7 @@
   },
   {
     "id": "graciliano-ramos",
+    "countryId": "brasil-era-vargas",
     "name": "Graciliano Ramos",
     "role": "Autor de Vidas Secas",
     "category": "intelectual",
@@ -10439,6 +11049,7 @@
   },
   {
     "id": "euclides-da-cunha",
+    "countryId": "brasil-republica-velha",
     "name": "Euclides da Cunha",
     "role": "Autor de Os Sertões",
     "category": "intelectual",
@@ -10455,6 +11066,7 @@
   },
   {
     "id": "necmettin-erbakan",
+    "countryId": "turquia",
     "name": "Necmettin Erbakan",
     "role": "Fundador do Milli Görüş",
     "category": "politico",
@@ -10474,6 +11086,7 @@
   },
   {
     "id": "peter-magyar",
+    "countryId": "hungria",
     "name": "Péter Magyar",
     "role": "Primeiro-ministro da Hungria",
     "category": "politico",
@@ -10490,6 +11103,7 @@
   },
   {
     "id": "suharto",
+    "countryId": "indonesia-de-suharto",
     "name": "Suharto",
     "role": "2º Presidente da Indonésia",
     "category": "politico",
@@ -10508,6 +11122,7 @@
   },
   {
     "id": "hayato-ikeda",
+    "countryId": "japao-do-alto-crescimento",
     "name": "Hayato Ikeda",
     "role": "Premiê do milagre japonês",
     "category": "politico",
@@ -10524,6 +11139,7 @@
   },
   {
     "id": "shigeru-yoshida",
+    "countryId": "japao",
     "name": "Shigeru Yoshida",
     "role": "Autor da Doutrina Yoshida",
     "category": "politico",
@@ -10540,6 +11156,7 @@
   },
   {
     "id": "oscar-niemeyer",
+    "countryId": "brasil",
     "name": "Oscar Niemeyer",
     "role": "Arquiteto de Brasília",
     "category": "intelectual",
@@ -10556,6 +11173,7 @@
   },
   {
     "id": "chiang-ching-kuo",
+    "countryId": "taiwan-do-kuomintang",
     "name": "Chiang Ching-kuo",
     "role": "Presidente de Taiwan",
     "category": "politico",
@@ -10572,6 +11190,7 @@
   },
   {
     "id": "raul-prebisch",
+    "countryId": "argentina",
     "name": "Raúl Prebisch",
     "role": "Pioneiro do estruturalismo",
     "category": "economista",
@@ -10588,6 +11207,7 @@
   },
   {
     "id": "michal-kalecki",
+    "countryId": "polonia-socialista",
     "name": "Michał Kalecki",
     "role": "Economista marxista polonês",
     "category": "economista",
@@ -10604,6 +11224,7 @@
   },
   {
     "id": "dmitry-medvedev",
+    "countryId": "russia",
     "name": "Dmitry Medvedev",
     "role": "3º Presidente da Rússia",
     "category": "politico",
@@ -10623,6 +11244,7 @@
   },
   {
     "id": "giovanni-gentile",
+    "countryId": "italia-fascista-mussolini",
     "name": "Giovanni Gentile",
     "role": "Filósofo do fascismo",
     "category": "teorico",
@@ -10639,6 +11261,7 @@
   },
   {
     "id": "itamar-franco",
+    "countryId": "brasil",
     "name": "Itamar Franco",
     "role": "33º Presidente do Brasil",
     "category": "politico",
@@ -10657,6 +11280,7 @@
   },
   {
     "id": "fernando-collor",
+    "countryId": "brasil",
     "name": "Fernando Collor",
     "role": "32º Presidente do Brasil",
     "category": "politico",
@@ -10673,6 +11297,7 @@
   },
   {
     "id": "julio-prestes",
+    "countryId": "brasil-republica-velha",
     "name": "Júlio Prestes",
     "role": "Presidente eleito em 1930",
     "category": "politico",
@@ -10691,6 +11316,7 @@
   },
   {
     "id": "joao-figueiredo",
+    "countryId": "brasil-regime-militar",
     "name": "João Figueiredo",
     "role": "Último presidente militar",
     "category": "politico",
@@ -10709,6 +11335,7 @@
   },
   {
     "id": "john-adams",
+    "countryId": "eua-independencia",
     "name": "John Adams",
     "role": "2º Presidente dos EUA",
     "category": "politico",
@@ -10727,6 +11354,7 @@
   },
   {
     "id": "james-monroe",
+    "countryId": "estados-unidos",
     "name": "James Monroe",
     "role": "5º Presidente dos EUA",
     "category": "politico",
@@ -10743,6 +11371,7 @@
   },
   {
     "id": "allan-kardec",
+    "countryId": "franca",
     "name": "Allan Kardec",
     "role": "Codificador do espiritismo",
     "category": "religioso",
@@ -10762,6 +11391,7 @@
   },
   {
     "id": "miguel-primo-de-rivera",
+    "countryId": "espanha-primo-de-rivera",
     "name": "Miguel Primo de Rivera",
     "role": "Ditador da Espanha (1923–30)",
     "category": "politico",
@@ -10780,6 +11410,7 @@
   },
   {
     "id": "elias-jabbour",
+    "countryId": "brasil",
     "name": "Elias Jabbour",
     "role": "Economista da China socialista",
     "category": "economista",
@@ -10796,6 +11427,7 @@
   },
   {
     "id": "ted-cruz",
+    "countryId": "estados-unidos",
     "name": "Ted Cruz",
     "role": "Senador republicano do Texas",
     "category": "politico",
@@ -10814,6 +11446,7 @@
   },
   {
     "id": "ben-sasse",
+    "countryId": "estados-unidos",
     "name": "Ben Sasse",
     "role": "Ex-senador de Nebraska",
     "category": "politico",
@@ -10832,6 +11465,7 @@
   },
   {
     "id": "pete-hegseth",
+    "countryId": "estados-unidos",
     "name": "Pete Hegseth",
     "role": "Secretário de Guerra dos EUA",
     "category": "politico",
@@ -10850,6 +11484,7 @@
   },
   {
     "id": "rand-paul",
+    "countryId": "estados-unidos",
     "name": "Rand Paul",
     "role": "Senador libertário do Kentucky",
     "category": "politico",
@@ -10866,6 +11501,7 @@
   },
   {
     "id": "heinrich-himmler",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Heinrich Himmler",
     "role": "Chefe da SS nazista",
     "category": "politico",
@@ -10885,6 +11521,7 @@
   },
   {
     "id": "alexander-rustow",
+    "countryId": "alemanha-ocidental",
     "name": "Alexander Rüstow",
     "role": "Cunhou o termo neoliberalismo",
     "category": "economista",
@@ -10901,6 +11538,7 @@
   },
   {
     "id": "alfred-muller-armack",
+    "countryId": "alemanha-ocidental",
     "name": "Alfred Müller-Armack",
     "role": "Pai da economia social alemã",
     "category": "economista",
@@ -10919,6 +11557,7 @@
   },
   {
     "id": "walter-eucken",
+    "countryId": "alemanha-ocidental",
     "name": "Walter Eucken",
     "role": "Fundador do ordoliberalismo",
     "category": "economista",
@@ -10935,6 +11574,7 @@
   },
   {
     "id": "john-a-macdonald",
+    "countryId": "canada",
     "name": "John A. Macdonald",
     "role": "1º Primeiro-ministro do Canadá",
     "category": "politico",
@@ -10953,6 +11593,7 @@
   },
   {
     "id": "pierre-poilievre",
+    "countryId": "canada",
     "name": "Pierre Poilievre",
     "role": "Líder conservador do Canadá",
     "category": "politico",
@@ -10969,6 +11610,7 @@
   },
   {
     "id": "benito-juarez",
+    "countryId": "mexico",
     "name": "Benito Juárez",
     "role": "Presidente da Reforma mexicana",
     "category": "politico",
@@ -10985,6 +11627,7 @@
   },
   {
     "id": "porfirio-diaz",
+    "countryId": "mexico-de-porfirio-diaz",
     "name": "Porfirio Díaz",
     "role": "Ditador do Porfiriato",
     "category": "politico",
@@ -11001,6 +11644,7 @@
   },
   {
     "id": "andres-manuel-lopez-obrador",
+    "countryId": "mexico",
     "name": "Andrés Manuel López Obrador",
     "role": "Ex-presidente do México",
     "category": "politico",
@@ -11017,6 +11661,7 @@
   },
   {
     "id": "robert-menzies",
+    "countryId": "australia",
     "name": "Robert Menzies",
     "role": "Fundador do Partido Liberal",
     "category": "politico",
@@ -11035,6 +11680,7 @@
   },
   {
     "id": "john-howard",
+    "countryId": "australia",
     "name": "John Howard",
     "role": "25º Premiê da Austrália",
     "category": "politico",
@@ -11051,6 +11697,7 @@
   },
   {
     "id": "roger-douglas",
+    "countryId": "nova-zelandia-de-roger-douglas",
     "name": "Roger Douglas",
     "role": "Arquiteto da Rogernomics",
     "category": "politico",
@@ -11067,6 +11714,7 @@
   },
   {
     "id": "fethullah-gulen",
+    "countryId": "turquia",
     "name": "Fethullah Gülen",
     "role": "Líder do movimento Hizmet",
     "category": "religioso",
@@ -11086,6 +11734,7 @@
   },
   {
     "id": "osama-bin-laden",
+    "countryId": "arabia-saudita",
     "name": "Osama bin Laden",
     "role": "Fundador da Al-Qaeda",
     "category": "politico",
@@ -11104,6 +11753,7 @@
   },
   {
     "id": "janio-quadros",
+    "countryId": "brasil",
     "name": "Jânio Quadros",
     "role": "22º Presidente do Brasil",
     "category": "politico",
@@ -11122,6 +11772,7 @@
   },
   {
     "id": "ulysses-guimaraes",
+    "countryId": "brasil",
     "name": "Ulysses Guimarães",
     "role": "Líder da Constituinte de 1988",
     "category": "politico",
@@ -11138,6 +11789,7 @@
   },
   {
     "id": "paulo-maluf",
+    "countryId": "brasil",
     "name": "Paulo Maluf",
     "role": "Ex-prefeito de São Paulo",
     "category": "politico",
@@ -11156,6 +11808,7 @@
   },
   {
     "id": "jose-maria-eymael",
+    "countryId": "brasil",
     "name": "José Maria Eymael",
     "role": "Fundador do Democracia Cristã",
     "category": "politico",
@@ -11174,6 +11827,7 @@
   },
   {
     "id": "jose-serra",
+    "countryId": "brasil",
     "name": "José Serra",
     "role": "Autor da lei dos genéricos",
     "category": "politico",
@@ -11190,6 +11844,7 @@
   },
   {
     "id": "anthony-garotinho",
+    "countryId": "brasil",
     "name": "Anthony Garotinho",
     "role": "Ex-governador do Rio",
     "category": "politico",
@@ -11208,6 +11863,7 @@
   },
   {
     "id": "aecio-neves",
+    "countryId": "brasil",
     "name": "Aécio Neves",
     "role": "Candidato do PSDB em 2014",
     "category": "politico",
@@ -11224,6 +11880,7 @@
   },
   {
     "id": "cabo-daciolo",
+    "countryId": "brasil",
     "name": "Cabo Daciolo",
     "role": "Bombeiro e ex-deputado federal",
     "category": "politico",
@@ -11242,6 +11899,7 @@
   },
   {
     "id": "henrique-meirelles",
+    "countryId": "brasil",
     "name": "Henrique Meirelles",
     "role": "Ex-presidente do Banco Central",
     "category": "politico",
@@ -11258,6 +11916,7 @@
   },
   {
     "id": "felipe-davila",
+    "countryId": "brasil",
     "name": "Felipe d'Avila",
     "role": "Candidato do Novo em 2022",
     "category": "politico",
@@ -11274,6 +11933,7 @@
   },
   {
     "id": "rupert-lowe",
+    "countryId": "reino-unido",
     "name": "Rupert Lowe",
     "role": "Líder do Restore Britain",
     "category": "politico",
@@ -11292,6 +11952,7 @@
   },
   {
     "id": "james-talarico",
+    "countryId": "estados-unidos",
     "name": "James Talarico",
     "role": "Senador eleito pelo Texas",
     "category": "politico",
@@ -11310,6 +11971,7 @@
   },
   {
     "id": "roy-cooper",
+    "countryId": "estados-unidos",
     "name": "Roy Cooper",
     "role": "Ex-governador e senador eleito",
     "category": "politico",
@@ -11326,6 +11988,7 @@
   },
   {
     "id": "abdul-el-sayed",
+    "countryId": "estados-unidos",
     "name": "Abdul El-Sayed",
     "role": "Senador eleito por Michigan",
     "category": "politico",
@@ -11346,6 +12009,7 @@
   },
   {
     "id": "cleitinho-azevedo",
+    "countryId": "brasil",
     "name": "Cleitinho Azevedo",
     "role": "Governador eleito de MG",
     "category": "politico",
@@ -11365,6 +12029,7 @@
   },
   {
     "id": "arnold-schwarzenegger",
+    "countryId": "estados-unidos",
     "name": "Arnold Schwarzenegger",
     "role": "Ator e ex-governador (CA)",
     "category": "politico",
@@ -11381,6 +12046,7 @@
   },
   {
     "id": "eduardo-campos",
+    "countryId": "brasil",
     "name": "Eduardo Campos",
     "role": "Governador de Pernambuco",
     "category": "politico",
@@ -11397,6 +12063,7 @@
   },
   {
     "id": "jorginho-mello",
+    "countryId": "brasil",
     "name": "Jorginho Mello",
     "role": "Governador de Santa Catarina",
     "category": "politico",
@@ -11416,6 +12083,7 @@
   },
   {
     "id": "tancredo-neves",
+    "countryId": "brasil",
     "name": "Tancredo Neves",
     "role": "Presidente eleito sem posse",
     "category": "politico",
@@ -11434,6 +12102,7 @@
   },
   {
     "id": "chico-mendes",
+    "countryId": "brasil",
     "name": "Chico Mendes",
     "role": "Seringueiro e ambientalista",
     "category": "ativista",
@@ -11452,6 +12121,7 @@
   },
   {
     "id": "miguel-arraes",
+    "countryId": "brasil",
     "name": "Miguel Arraes",
     "role": "Governador deposto em 1964",
     "category": "politico",
@@ -11468,6 +12138,7 @@
   },
   {
     "id": "rafael-fonteles",
+    "countryId": "brasil",
     "name": "Rafael Fonteles",
     "role": "Governador do Piauí",
     "category": "politico",
@@ -11484,6 +12155,7 @@
   },
   {
     "id": "luis-montenegro",
+    "countryId": "portugal",
     "name": "Luís Montenegro",
     "role": "Primeiro-ministro de Portugal",
     "category": "politico",
@@ -11500,6 +12172,7 @@
   },
   {
     "id": "rob-jetten",
+    "countryId": "paises-baixos",
     "name": "Rob Jetten",
     "role": "Premiê dos Países Baixos",
     "category": "politico",
@@ -11516,6 +12189,7 @@
   },
   {
     "id": "andrej-babis",
+    "countryId": "tchequia",
     "name": "Andrej Babiš",
     "role": "Premiê tcheco e bilionário",
     "category": "politico",
@@ -11532,6 +12206,7 @@
   },
   {
     "id": "robert-fico",
+    "countryId": "eslovaquia",
     "name": "Robert Fico",
     "role": "Premiê da Eslováquia",
     "category": "politico",
@@ -11550,6 +12225,7 @@
   },
   {
     "id": "alexander-stubb",
+    "countryId": "finlandia",
     "name": "Alexander Stubb",
     "role": "Presidente da Finlândia",
     "category": "politico",
@@ -11566,6 +12242,7 @@
   },
   {
     "id": "sebastien-lecornu",
+    "countryId": "franca",
     "name": "Sébastien Lecornu",
     "role": "Premiê da França",
     "category": "politico",
@@ -11582,6 +12259,7 @@
   },
   {
     "id": "john-healey",
+    "countryId": "reino-unido",
     "name": "John Healey",
     "role": "Chanceler do Tesouro britânico",
     "category": "politico",
@@ -11598,6 +12276,7 @@
   },
   {
     "id": "edouard-philippe",
+    "countryId": "franca",
     "name": "Édouard Philippe",
     "role": "Ex-premiê da França",
     "category": "politico",
@@ -11614,6 +12293,7 @@
   },
   {
     "id": "klemens-von-metternich",
+    "countryId": "imperio-austriaco",
     "name": "Klemens von Metternich",
     "role": "Chanceler do Império Austríaco",
     "category": "politico",
@@ -11632,6 +12312,7 @@
   },
   {
     "id": "jean-monnet",
+    "countryId": "uniao-europeia",
     "name": "Jean Monnet",
     "role": "Arquiteto da CECA",
     "category": "politico",
@@ -11648,6 +12329,7 @@
   },
   {
     "id": "mario-draghi",
+    "countryId": "italia",
     "name": "Mario Draghi",
     "role": "Ex-presidente do BCE",
     "category": "politico",
@@ -11664,6 +12346,7 @@
   },
   {
     "id": "antonio-costa",
+    "countryId": "portugal",
     "name": "António Costa",
     "role": "Ex-premiê de Portugal",
     "category": "politico",
@@ -11680,6 +12363,7 @@
   },
   {
     "id": "andre-ventura",
+    "countryId": "portugal",
     "name": "André Ventura",
     "role": "Líder do Chega",
     "category": "politico",
@@ -11698,6 +12382,7 @@
   },
   {
     "id": "mario-soares",
+    "countryId": "portugal",
     "name": "Mário Soares",
     "role": "Fundador do PS português",
     "category": "politico",
@@ -11714,6 +12399,7 @@
   },
   {
     "id": "alvaro-cunhal",
+    "countryId": "portugal",
     "name": "Álvaro Cunhal",
     "role": "Líder histórico do PCP",
     "category": "politico",
@@ -11730,6 +12416,7 @@
   },
   {
     "id": "clement-attlee",
+    "countryId": "reino-unido",
     "name": "Clement Attlee",
     "role": "Premiê do Estado de bem-estar",
     "category": "politico",
@@ -11746,6 +12433,7 @@
   },
   {
     "id": "david-cameron",
+    "countryId": "reino-unido",
     "name": "David Cameron",
     "role": "Ex-premiê do Brexit",
     "category": "politico",
@@ -11762,6 +12450,7 @@
   },
   {
     "id": "felipe-gonzalez",
+    "countryId": "espanha",
     "name": "Felipe González",
     "role": "Premiê da Espanha, 1982–96",
     "category": "politico",
@@ -11778,6 +12467,7 @@
   },
   {
     "id": "jose-maria-aznar",
+    "countryId": "espanha",
     "name": "José María Aznar",
     "role": "Premiê da Espanha, 1996–2004",
     "category": "politico",
@@ -11796,6 +12486,7 @@
   },
   {
     "id": "jose-luis-rodriguez-zapatero",
+    "countryId": "espanha",
     "name": "José Luis Rodríguez Zapatero",
     "role": "Premiê da Espanha, 2004–11",
     "category": "politico",
@@ -11812,6 +12503,7 @@
   },
   {
     "id": "mariano-rajoy",
+    "countryId": "espanha",
     "name": "Mariano Rajoy",
     "role": "Premiê da Espanha, 2011–18",
     "category": "politico",
@@ -11828,6 +12520,7 @@
   },
   {
     "id": "adolfo-suarez",
+    "countryId": "espanha",
     "name": "Adolfo Suárez",
     "role": "Premiê da Transição espanhola",
     "category": "politico",
@@ -11846,6 +12539,7 @@
   },
   {
     "id": "mauricio-macri",
+    "countryId": "argentina",
     "name": "Mauricio Macri",
     "role": "Presidente argentino, 2015–19",
     "category": "politico",
@@ -11862,6 +12556,7 @@
   },
   {
     "id": "raul-alfonsin",
+    "countryId": "argentina",
     "name": "Raúl Alfonsín",
     "role": "Presidente da redemocratização",
     "category": "politico",
@@ -11878,6 +12573,7 @@
   },
   {
     "id": "alberto-fernandez",
+    "countryId": "argentina",
     "name": "Alberto Fernández",
     "role": "Presidente argentino, 2019–23",
     "category": "politico",
@@ -11894,6 +12590,7 @@
   },
   {
     "id": "jorge-rafael-videla",
+    "countryId": "argentina-regime-militar",
     "name": "Jorge Rafael Videla",
     "role": "Ditador argentino, 1976–81",
     "category": "politico",
@@ -11912,6 +12609,7 @@
   },
   {
     "id": "willy-brandt",
+    "countryId": "alemanha-ocidental",
     "name": "Willy Brandt",
     "role": "Chanceler alemão, 1969–74",
     "category": "politico",
@@ -11928,6 +12626,7 @@
   },
   {
     "id": "nicolas-sarkozy",
+    "countryId": "franca",
     "name": "Nicolas Sarkozy",
     "role": "Presidente francês, 2007–12",
     "category": "politico",
@@ -11944,6 +12643,7 @@
   },
   {
     "id": "goh-keng-swee",
+    "countryId": "singapura-de-lee-kuan-yew",
     "name": "Goh Keng Swee",
     "role": "Pai da economia singapuriana",
     "category": "economista",
@@ -11960,6 +12660,7 @@
   },
   {
     "id": "delfim-netto",
+    "countryId": "brasil-regime-militar",
     "name": "Delfim Netto",
     "role": "Ministro do milagre econômico",
     "category": "economista",
@@ -11976,6 +12677,7 @@
   },
   {
     "id": "sergei-korolev",
+    "countryId": "uniao-sovietica-urss",
     "name": "Sergei Korolev",
     "role": "Pai da astronáutica soviética",
     "category": "intelectual",
@@ -11993,6 +12695,7 @@
   },
   {
     "id": "zhou-enlai",
+    "countryId": "china-maoista",
     "name": "Zhou Enlai",
     "role": "1º Premiê da China comunista",
     "category": "politico",
@@ -12009,6 +12712,7 @@
   },
   {
     "id": "zhu-rongji",
+    "countryId": "china",
     "name": "Zhu Rongji",
     "role": "Premiê reformista da China",
     "category": "politico",
@@ -12025,6 +12729,7 @@
   },
   {
     "id": "paul-volcker",
+    "countryId": "estados-unidos",
     "name": "Paul Volcker",
     "role": "Presidente do Fed, 1979–87",
     "category": "economista",
@@ -12041,6 +12746,7 @@
   },
   {
     "id": "domingo-cavallo",
+    "countryId": "argentina",
     "name": "Domingo Cavallo",
     "role": "Pai da Conversibilidade",
     "category": "economista",
@@ -12057,6 +12763,7 @@
   },
   {
     "id": "charlie-chaplin",
+    "countryId": "reino-unido",
     "name": "Charlie Chaplin",
     "role": "Criador de Carlitos",
     "category": "intelectual",
@@ -12073,6 +12780,7 @@
   },
   {
     "id": "bob-dylan",
+    "countryId": "estados-unidos",
     "name": "Bob Dylan",
     "role": "Nobel de Literatura 2016",
     "category": "intelectual",
@@ -12089,6 +12797,7 @@
   },
   {
     "id": "john-lennon",
+    "countryId": "reino-unido",
     "name": "John Lennon",
     "role": "Cofundador dos Beatles",
     "category": "ativista",
@@ -12105,6 +12814,7 @@
   },
   {
     "id": "victor-jara",
+    "countryId": "chile-de-allende",
     "name": "Víctor Jara",
     "role": "Cantor da Nova Canção Chilena",
     "category": "ativista",
@@ -12121,6 +12831,7 @@
   },
   {
     "id": "muhammad-ali",
+    "countryId": "estados-unidos",
     "name": "Muhammad Ali",
     "role": "Lenda do boxe e antiguerra",
     "category": "ativista",
@@ -12139,6 +12850,7 @@
   },
   {
     "id": "diego-maradona",
+    "countryId": "argentina",
     "name": "Diego Maradona",
     "role": "Campeão mundial em 1986",
     "category": "intelectual",
@@ -12157,6 +12869,7 @@
   },
   {
     "id": "socrates-brasileiro",
+    "countryId": "brasil",
     "name": "Sócrates",
     "role": "Líder da Democracia Corintiana",
     "category": "ativista",
@@ -12191,6 +12904,7 @@
   },
   {
     "id": "pedro-alliana",
+    "countryId": "paraguai",
     "name": "Pedro Alliana",
     "role": "Presidente do Paraguai",
     "category": "politico",
@@ -12209,6 +12923,7 @@
   },
   {
     "id": "ernst-thalmann",
+    "countryId": "republica-de-weimar",
     "name": "Ernst Thälmann",
     "role": "Líder comunista alemão",
     "category": "politico",
@@ -12225,6 +12940,7 @@
   },
   {
     "id": "christian-lindner",
+    "countryId": "alemanha",
     "name": "Christian Lindner",
     "role": "Ex-líder do FDP alemão",
     "category": "politico",
@@ -12241,6 +12957,7 @@
   },
   {
     "id": "johann-most",
+    "countryId": "estados-unidos",
     "name": "Johann Most",
     "role": "Anarquista alemão-americano",
     "category": "ativista",
@@ -12257,6 +12974,7 @@
   },
   {
     "id": "rudolf-hilferding",
+    "countryId": "republica-de-weimar",
     "name": "Rudolf Hilferding",
     "role": "Autor de O Capital Financeiro",
     "category": "economista",
@@ -12273,6 +12991,7 @@
   },
   {
     "id": "wilhelm-ropke",
+    "countryId": "alemanha-ocidental",
     "name": "Wilhelm Röpke",
     "role": "Teórico do ordoliberalismo",
     "category": "economista",
@@ -12291,6 +13010,7 @@
   },
   {
     "id": "hjalmar-schacht",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Hjalmar Schacht",
     "role": "Presidente do Reichsbank",
     "category": "economista",
@@ -12307,6 +13027,7 @@
   },
   {
     "id": "gottfried-feder",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Gottfried Feder",
     "role": "Teórico econômico do NSDAP",
     "category": "teorico",
@@ -12327,6 +13048,7 @@
   },
   {
     "id": "bertolt-brecht",
+    "countryId": "republica-de-weimar",
     "name": "Bertolt Brecht",
     "role": "Dramaturgo do teatro épico",
     "category": "intelectual",
@@ -12343,6 +13065,7 @@
   },
   {
     "id": "gunter-grass",
+    "countryId": "alemanha-ocidental",
     "name": "Günter Grass",
     "role": "Nobel alemão de Literatura",
     "category": "intelectual",
@@ -12359,6 +13082,7 @@
   },
   {
     "id": "thomas-mann",
+    "countryId": "alemanha",
     "name": "Thomas Mann",
     "role": "Autor de A Montanha Mágica",
     "category": "intelectual",
@@ -12375,6 +13099,7 @@
   },
   {
     "id": "erich-muhsam",
+    "countryId": "republica-de-weimar",
     "name": "Erich Mühsam",
     "role": "Anarquista e poeta alemão",
     "category": "ativista",
@@ -12391,6 +13116,7 @@
   },
   {
     "id": "wilhelm-von-humboldt",
+    "countryId": "prussia",
     "name": "Wilhelm von Humboldt",
     "role": "Reformador do ensino prussiano",
     "category": "intelectual",
@@ -12407,6 +13133,7 @@
   },
   {
     "id": "ralf-dahrendorf",
+    "countryId": "alemanha-ocidental",
     "name": "Ralf Dahrendorf",
     "role": "Sociólogo do conflito social",
     "category": "intelectual",
@@ -12423,6 +13150,7 @@
   },
   {
     "id": "jurgen-habermas",
+    "countryId": "alemanha",
     "name": "Jürgen Habermas",
     "role": "Teórico da ação comunicativa",
     "category": "filosofo",
@@ -12439,6 +13167,7 @@
   },
   {
     "id": "joseph-ratzinger",
+    "countryId": "vaticano",
     "name": "Joseph Ratzinger",
     "role": "Papa Bento XVI",
     "category": "religioso",
@@ -12457,6 +13186,7 @@
   },
   {
     "id": "fritz-thyssen",
+    "countryId": "alemanha-nazista-terceiro-reich",
     "name": "Fritz Thyssen",
     "role": "Industrial apoiador de Hitler",
     "category": "empresario",
@@ -12475,6 +13205,7 @@
   },
   {
     "id": "alberto-nunez-feijoo",
+    "countryId": "espanha",
     "name": "Alberto Núñez Feijóo",
     "role": "Presidente do PP espanhol",
     "category": "politico",
@@ -12491,6 +13222,7 @@
   },
   {
     "id": "wang-huning",
+    "countryId": "china",
     "name": "Wang Huning",
     "role": "Ideólogo-chefe do PCCh",
     "category": "teorico",
@@ -12507,6 +13239,7 @@
   },
   {
     "id": "slobodan-milosevic",
+    "countryId": "servia",
     "name": "Slobodan Milošević",
     "role": "Presidente da Iugoslávia",
     "category": "politico",
@@ -12523,6 +13256,7 @@
   },
   {
     "id": "nicolae-ceausescu",
+    "countryId": "romenia-socialista",
     "name": "Nicolae Ceaușescu",
     "role": "Ditador da Romênia comunista",
     "category": "politico",
@@ -12539,6 +13273,7 @@
   },
   {
     "id": "palmiro-togliatti",
+    "countryId": "italia",
     "name": "Palmiro Togliatti",
     "role": "Líder do PCI italiano",
     "category": "politico",
@@ -12555,6 +13290,7 @@
   },
   {
     "id": "franjo-tudjman",
+    "countryId": "croacia",
     "name": "Franjo Tuđman",
     "role": "1º Presidente da Croácia",
     "category": "politico",
@@ -12573,6 +13309,7 @@
   },
   {
     "id": "alija-izetbegovic",
+    "countryId": "bosnia",
     "name": "Alija Izetbegović",
     "role": "Líder da Bósnia independente",
     "category": "politico",
@@ -12591,6 +13328,7 @@
   },
   {
     "id": "tan-malaka",
+    "countryId": "indonesia",
     "name": "Tan Malaka",
     "role": "Autor de Madilog",
     "category": "teorico",
@@ -12607,6 +13345,7 @@
   },
   {
     "id": "franco-freda",
+    "countryId": "italia",
     "name": "Franco Freda",
     "role": "Teórico do nazimaoismo",
     "category": "teorico",
@@ -12626,6 +13365,7 @@
   },
   {
     "id": "boris-yeltsin",
+    "countryId": "russia-de-yeltsin",
     "name": "Boris Yeltsin",
     "role": "1º Presidente da Rússia",
     "category": "politico",
@@ -12643,6 +13383,7 @@
   },
   {
     "id": "balaji-srinivasan",
+    "countryId": "estados-unidos",
     "name": "Balaji Srinivasan",
     "role": "Autor de The Network State",
     "category": "teorico",
@@ -12659,6 +13400,7 @@
   },
   {
     "id": "marc-andreessen",
+    "countryId": "estados-unidos",
     "name": "Marc Andreessen",
     "role": "Cofundador da Netscape",
     "category": "empresario",
@@ -12675,6 +13417,7 @@
   },
   {
     "id": "afonso-goncalves",
+    "countryId": "portugal",
     "name": "Afonso Gonçalves",
     "role": "Fundador da Reconquista",
     "category": "ativista",
@@ -12693,6 +13436,7 @@
   },
   {
     "id": "julio-de-castilhos",
+    "countryId": "brasil-republica-velha",
     "name": "Júlio de Castilhos",
     "role": "Criador do castilhismo",
     "category": "politico",
@@ -12709,6 +13453,7 @@
   },
   {
     "id": "ioannis-metaxas",
+    "countryId": "reino-da-grecia",
     "name": "Ioannis Metaxas",
     "role": "Criador do Metaxismo",
     "category": "politico",
@@ -12727,6 +13472,7 @@
   },
   {
     "id": "darcy-ribeiro",
+    "countryId": "brasil",
     "name": "Darcy Ribeiro",
     "role": "Autor de O Povo Brasileiro",
     "category": "intelectual",
@@ -12743,6 +13489,7 @@
   },
   {
     "id": "auberon-herbert",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "Auberon Herbert",
     "role": "Pai do voluntarismo",
     "category": "teorico",
@@ -12759,6 +13506,7 @@
   },
   {
     "id": "palmer-luckey",
+    "countryId": "estados-unidos",
     "name": "Palmer Luckey",
     "role": "Fundador da Anduril",
     "category": "empresario",
@@ -12775,6 +13523,7 @@
   },
   {
     "id": "georgios-papadopoulos",
+    "countryId": "grecia",
     "name": "Georgios Papadopoulos",
     "role": "Líder da Junta Grega",
     "category": "politico",
@@ -12793,6 +13542,7 @@
   },
   {
     "id": "viktor-yanukovych",
+    "countryId": "ucrania",
     "name": "Viktor Yanukovych",
     "role": "Ex-presidente da Ucrânia",
     "category": "politico",
@@ -12811,6 +13561,7 @@
   },
   {
     "id": "grzegorz-braun",
+    "countryId": "polonia",
     "name": "Grzegorz Braun",
     "role": "Fundador da KKP",
     "category": "politico",
@@ -12829,6 +13580,7 @@
   },
   {
     "id": "jozef-tiso",
+    "countryId": "eslovaquia",
     "name": "Jozef Tiso",
     "role": "Padre e Presidente eslovaco",
     "category": "politico",
@@ -12847,6 +13599,7 @@
   },
   {
     "id": "ante-pavelic",
+    "countryId": "croacia",
     "name": "Ante Pavelić",
     "role": "Poglavnik do Estado Croata",
     "category": "politico",
@@ -12865,6 +13618,7 @@
   },
   {
     "id": "kita-ikki",
+    "countryId": "imperio-do-japao",
     "name": "Kita Ikki",
     "role": "Teórico do ultranacionalismo",
     "category": "teorico",
@@ -12884,6 +13638,7 @@
   },
   {
     "id": "hideki-tojo",
+    "countryId": "imperio-do-japao",
     "name": "Hideki Tojo",
     "role": "Premiê do Japão na guerra",
     "category": "politico",
@@ -12903,6 +13658,7 @@
   },
   {
     "id": "yukio-mishima",
+    "countryId": "japao-do-alto-crescimento",
     "name": "Yukio Mishima",
     "role": "Escritor e nacionalista",
     "category": "intelectual",
@@ -12922,6 +13678,7 @@
   },
   {
     "id": "zack-polanski",
+    "countryId": "reino-unido",
     "name": "Zack Polanski",
     "role": "Líder dos Verdes britânicos",
     "category": "politico",
@@ -12938,6 +13695,7 @@
   },
   {
     "id": "rishi-sunak",
+    "countryId": "reino-unido",
     "name": "Rishi Sunak",
     "role": "Premiê britânico (2022–2024)",
     "category": "politico",
@@ -12956,6 +13714,7 @@
   },
   {
     "id": "sadiq-khan",
+    "countryId": "reino-unido",
     "name": "Sadiq Khan",
     "role": "Prefeito de Londres",
     "category": "politico",
@@ -12974,6 +13733,7 @@
   },
   {
     "id": "tommy-robinson",
+    "countryId": "reino-unido",
     "name": "Tommy Robinson",
     "role": "Fundador da EDL",
     "category": "ativista",
@@ -12993,6 +13753,7 @@
   },
   {
     "id": "william-gladstone",
+    "countryId": "reino-unido-vitoriano-imperio-britanico",
     "name": "William Gladstone",
     "role": "Premiê liberal vitoriano",
     "category": "politico",
@@ -13011,6 +13772,7 @@
   },
   {
     "id": "david-lloyd-george",
+    "countryId": "reino-unido-de-lloyd-george",
     "name": "David Lloyd George",
     "role": "Premiê britânico na 1ª Guerra",
     "category": "politico",
@@ -13027,6 +13789,7 @@
   },
   {
     "id": "enoch-powell",
+    "countryId": "reino-unido",
     "name": "Enoch Powell",
     "role": "Autor de Rios de Sangue",
     "category": "politico",
@@ -13045,6 +13808,7 @@
   },
   {
     "id": "aneurin-bevan",
+    "countryId": "reino-unido",
     "name": "Aneurin Bevan",
     "role": "Criador do NHS",
     "category": "politico",
@@ -13061,6 +13825,7 @@
   },
   {
     "id": "tony-benn",
+    "countryId": "reino-unido",
     "name": "Tony Benn",
     "role": "Ícone da esquerda trabalhista",
     "category": "politico",
@@ -13077,6 +13842,7 @@
   },
   {
     "id": "neville-chamberlain",
+    "countryId": "reino-unido",
     "name": "Neville Chamberlain",
     "role": "Premiê do apaziguamento",
     "category": "politico",
@@ -13093,6 +13859,7 @@
   },
   {
     "id": "charles-james-fox",
+    "countryId": "reino-unido",
     "name": "Charles James Fox",
     "role": "Líder whig radical",
     "category": "politico",
@@ -13109,6 +13876,7 @@
   },
   {
     "id": "georges-clemenceau",
+    "countryId": "terceira-republica-francesa",
     "name": "Georges Clemenceau",
     "role": "Premiê francês na 1ª Guerra",
     "category": "politico",
@@ -13125,6 +13893,7 @@
   },
   {
     "id": "alberto-i-da-belgica",
+    "countryId": "belgica-de-alberto-i",
     "name": "Alberto I da Bélgica",
     "role": "3º Rei dos Belgas",
     "category": "politico",
@@ -13143,6 +13912,7 @@
   },
   {
     "id": "alexei-navalny",
+    "countryId": "russia",
     "name": "Alexei Navalny",
     "role": "Líder da oposição a Putin",
     "category": "politico",
@@ -13160,6 +13930,7 @@
   },
   {
     "id": "gennady-zyuganov",
+    "countryId": "russia",
     "name": "Gennady Zyuganov",
     "role": "Líder comunista russo",
     "category": "politico",
@@ -13177,6 +13948,7 @@
   },
   {
     "id": "vladimir-zhirinovsky",
+    "countryId": "russia",
     "name": "Vladimir Zhirinovsky",
     "role": "Fundador do LDPR",
     "category": "politico",
@@ -13194,6 +13966,7 @@
   },
   {
     "id": "boris-nemtsov",
+    "countryId": "russia",
     "name": "Boris Nemtsov",
     "role": "Opositor liberal de Putin",
     "category": "politico",
@@ -13211,6 +13984,7 @@
   },
   {
     "id": "yevgeny-prigozhin",
+    "countryId": "russia",
     "name": "Yevgeny Prigozhin",
     "role": "Chefe do Grupo Wagner",
     "category": "empresario",
@@ -13228,6 +14002,7 @@
   },
   {
     "id": "ramzan-kadyrov",
+    "countryId": "tchetchenia",
     "name": "Ramzan Kadyrov",
     "role": "Líder da Chechênia",
     "category": "politico",
@@ -13247,6 +14022,7 @@
   },
   {
     "id": "gough-whitlam",
+    "countryId": "australia",
     "name": "Gough Whitlam",
     "role": "21º premiê da Austrália",
     "category": "politico",
@@ -13263,6 +14039,7 @@
   },
   {
     "id": "bob-hawke",
+    "countryId": "australia",
     "name": "Bob Hawke",
     "role": "23º premiê da Austrália",
     "category": "politico",
@@ -13279,6 +14056,7 @@
   },
   {
     "id": "paul-keating",
+    "countryId": "australia",
     "name": "Paul Keating",
     "role": "24º premiê da Austrália",
     "category": "politico",
@@ -13295,6 +14073,7 @@
   },
   {
     "id": "john-curtin",
+    "countryId": "australia",
     "name": "John Curtin",
     "role": "14º premiê da Austrália",
     "category": "politico",
@@ -13311,6 +14090,7 @@
   },
   {
     "id": "peter-dutton",
+    "countryId": "australia",
     "name": "Peter Dutton",
     "role": "Ex-líder liberal australiano",
     "category": "politico",
@@ -13327,6 +14107,7 @@
   },
   {
     "id": "bob-katter",
+    "countryId": "australia",
     "name": "Bob Katter",
     "role": "Populista rural de Queensland",
     "category": "politico",
@@ -13345,6 +14126,7 @@
   },
   {
     "id": "peter-singer",
+    "countryId": "australia",
     "name": "Peter Singer",
     "role": "Autor de Libertação Animal",
     "category": "filosofo",
@@ -13361,6 +14143,7 @@
   },
   {
     "id": "pierre-trudeau",
+    "countryId": "canada",
     "name": "Pierre Trudeau",
     "role": "15º premiê do Canadá",
     "category": "politico",
@@ -13377,6 +14160,7 @@
   },
   {
     "id": "tommy-douglas",
+    "countryId": "canada",
     "name": "Tommy Douglas",
     "role": "Criador da saúde pública",
     "category": "politico",
@@ -13395,6 +14179,7 @@
   },
   {
     "id": "stephen-harper",
+    "countryId": "canada",
     "name": "Stephen Harper",
     "role": "22º premiê do Canadá",
     "category": "politico",
@@ -13411,6 +14196,7 @@
   },
   {
     "id": "rene-levesque",
+    "countryId": "quebec",
     "name": "René Lévesque",
     "role": "Líder soberanista do Quebec",
     "category": "politico",
@@ -13427,6 +14213,7 @@
   },
   {
     "id": "maxime-bernier",
+    "countryId": "canada",
     "name": "Maxime Bernier",
     "role": "Fundador do Partido Popular",
     "category": "politico",
@@ -13443,6 +14230,7 @@
   },
   {
     "id": "helmut-schmidt",
+    "countryId": "alemanha-ocidental",
     "name": "Helmut Schmidt",
     "role": "5º chanceler alemão",
     "category": "politico",
@@ -13459,6 +14247,7 @@
   },
   {
     "id": "gustav-stresemann",
+    "countryId": "republica-de-weimar",
     "name": "Gustav Stresemann",
     "role": "Chanceler de Weimar",
     "category": "politico",
@@ -13475,6 +14264,7 @@
   },
   {
     "id": "dean-withers",
+    "countryId": "estados-unidos",
     "name": "Dean Withers",
     "role": "Debatedor liberal do TikTok",
     "category": "ativista",
@@ -13491,6 +14281,7 @@
   },
   {
     "id": "jiang-xueqin",
+    "countryId": "china",
     "name": "Jiang Xueqin",
     "role": "Criador do Predictive History",
     "category": "intelectual",
@@ -13509,6 +14300,7 @@
   },
   {
     "id": "sneako",
+    "countryId": "estados-unidos",
     "name": "Sneako",
     "role": "Streamer da direita radical",
     "category": "ativista",
@@ -13527,6 +14319,7 @@
   },
   {
     "id": "myron-gaines",
+    "countryId": "estados-unidos",
     "name": "Myron Gaines",
     "role": "Apresentador do Fresh and Fit",
     "category": "ativista",
@@ -13545,6 +14338,7 @@
   },
   {
     "id": "ali-khamenei",
+    "countryId": "ira",
     "name": "Ali Khamenei",
     "role": "2º líder supremo do Irã",
     "category": "religioso",
@@ -13563,6 +14357,7 @@
   },
   {
     "id": "mohammad-mossadegh",
+    "countryId": "ira",
     "name": "Mohammad Mossadegh",
     "role": "Nacionalizou o petróleo do Irã",
     "category": "politico",
@@ -13579,6 +14374,7 @@
   },
   {
     "id": "ali-shariati",
+    "countryId": "ira",
     "name": "Ali Shariati",
     "role": "Ideólogo da Revolução do Irã",
     "category": "teorico",
@@ -13597,6 +14393,7 @@
   },
   {
     "id": "mahmoud-ahmadinejad",
+    "countryId": "ira",
     "name": "Mahmoud Ahmadinejad",
     "role": "6º Presidente do Irã",
     "category": "politico",
@@ -13615,6 +14412,7 @@
   },
   {
     "id": "masoud-pezeshkian",
+    "countryId": "ira",
     "name": "Masoud Pezeshkian",
     "role": "9º Presidente do Irã",
     "category": "politico",
@@ -13633,6 +14431,7 @@
   },
   {
     "id": "mohammad-hatta",
+    "countryId": "indonesia",
     "name": "Mohammad Hatta",
     "role": "1º vice-presidente indonésio",
     "category": "politico",
@@ -13651,6 +14450,7 @@
   },
   {
     "id": "joko-widodo",
+    "countryId": "indonesia",
     "name": "Joko Widodo",
     "role": "7º Presidente da Indonésia",
     "category": "politico",
@@ -13669,6 +14469,7 @@
   },
   {
     "id": "prabowo-subianto",
+    "countryId": "indonesia",
     "name": "Prabowo Subianto",
     "role": "8º Presidente da Indonésia",
     "category": "politico",
@@ -13687,6 +14488,7 @@
   },
   {
     "id": "mahathir-mohamad",
+    "countryId": "malasia",
     "name": "Mahathir Mohamad",
     "role": "4º e 7º premiê malaio",
     "category": "politico",
@@ -13705,6 +14507,7 @@
   },
   {
     "id": "anwar-ibrahim",
+    "countryId": "malasia",
     "name": "Anwar Ibrahim",
     "role": "10º premiê da Malásia",
     "category": "politico",
@@ -13723,6 +14526,7 @@
   },
   {
     "id": "tunku-abdul-rahman",
+    "countryId": "malasia",
     "name": "Tunku Abdul Rahman",
     "role": "Pai da independência malaia",
     "category": "politico",
@@ -13741,6 +14545,7 @@
   },
   {
     "id": "najib-razak",
+    "countryId": "malasia",
     "name": "Najib Razak",
     "role": "6º premiê, caso 1MDB",
     "category": "politico",
@@ -13759,6 +14564,7 @@
   },
   {
     "id": "ekrem-imamoglu",
+    "countryId": "turquia",
     "name": "Ekrem İmamoğlu",
     "role": "Prefeito afastado de Istambul",
     "category": "politico",
@@ -13778,6 +14584,7 @@
   },
   {
     "id": "mehmed-ii",
+    "countryId": "imperio-otomano",
     "name": "Mehmed II, o Conquistador",
     "role": "Conquistador de Constantinopla",
     "category": "politico",
@@ -13797,6 +14604,7 @@
   },
   {
     "id": "solimao-o-magnifico",
+    "countryId": "imperio-otomano",
     "name": "Solimão, o Magnífico",
     "role": "Sultão do auge otomano",
     "category": "politico",
@@ -13816,6 +14624,7 @@
   },
   {
     "id": "abdulhamid-ii",
+    "countryId": "imperio-otomano",
     "name": "Abdülhamid II",
     "role": "Sultão pan-islamista otomano",
     "category": "politico",
@@ -13835,6 +14644,7 @@
   },
   {
     "id": "adnan-menderes",
+    "countryId": "turquia",
     "name": "Adnan Menderes",
     "role": "Premiê turco nos anos 1950",
     "category": "politico",
@@ -13854,6 +14664,7 @@
   },
   {
     "id": "turgut-ozal",
+    "countryId": "turquia",
     "name": "Turgut Özal",
     "role": "Premiê e presidente turco",
     "category": "politico",
@@ -13873,6 +14684,7 @@
   },
   {
     "id": "alparslan-turkes",
+    "countryId": "turquia",
     "name": "Alparslan Türkeş",
     "role": "Fundador do MHP",
     "category": "politico",
@@ -13892,6 +14704,7 @@
   },
   {
     "id": "ziya-gokalp",
+    "countryId": "imperio-otomano",
     "name": "Ziya Gökalp",
     "role": "Teórico do nacionalismo turco",
     "category": "teorico",
@@ -13909,6 +14722,7 @@
   },
   {
     "id": "said-nursi",
+    "countryId": "turquia",
     "name": "Said Nursi",
     "role": "Teólogo da Risale-i Nur",
     "category": "religioso",
@@ -13928,6 +14742,7 @@
   },
   {
     "id": "arthur-do-val",
+    "countryId": "brasil",
     "name": "Arthur do Val",
     "role": "Ativista do MBL e Missão",
     "category": "ativista",
@@ -13944,6 +14759,7 @@
   },
   {
     "id": "agustin-laje",
+    "countryId": "argentina",
     "name": "Agustín Laje",
     "role": "Escritor da batalha cultural",
     "category": "intelectual",
@@ -13962,6 +14778,7 @@
   },
   {
     "id": "axel-kicillof",
+    "countryId": "argentina",
     "name": "Axel Kicillof",
     "role": "Governador de Buenos Aires",
     "category": "economista",
@@ -13978,6 +14795,7 @@
   },
   {
     "id": "domingo-faustino-sarmiento",
+    "countryId": "argentina-republica-liberal",
     "name": "Domingo Sarmiento",
     "role": "Presidente educador argentino",
     "category": "politico",
@@ -13994,6 +14812,7 @@
   },
   {
     "id": "juan-manuel-de-rosas",
+    "countryId": "argentina",
     "name": "Juan Manuel de Rosas",
     "role": "Caudilho federal argentino",
     "category": "politico",
@@ -14012,6 +14831,7 @@
   },
   {
     "id": "san-martin",
+    "countryId": "argentina",
     "name": "José de San Martín",
     "role": "Libertador sul-americano",
     "category": "politico",
@@ -14030,6 +14850,7 @@
   },
   {
     "id": "hipolito-yrigoyen",
+    "countryId": "argentina-republica-liberal",
     "name": "Hipólito Yrigoyen",
     "role": "Líder radical argentino",
     "category": "politico",
@@ -14046,6 +14867,7 @@
   },
   {
     "id": "arturo-frondizi",
+    "countryId": "argentina",
     "name": "Arturo Frondizi",
     "role": "Presidente desenvolvimentista",
     "category": "politico",
@@ -14062,6 +14884,7 @@
   },
   {
     "id": "ernesto-laclau",
+    "countryId": "argentina",
     "name": "Ernesto Laclau",
     "role": "Teórico do populismo",
     "category": "filosofo",
@@ -14078,6 +14901,7 @@
   },
   {
     "id": "alberto-benegas-lynch",
+    "countryId": "argentina",
     "name": "Alberto Benegas Lynch (filho)",
     "role": "Economista liberal argentino",
     "category": "economista",
@@ -14094,6 +14918,7 @@
   },
   {
     "id": "joao-paulo-ii",
+    "countryId": "vaticano",
     "name": "João Paulo II",
     "role": "Papa de 1978 a 2005",
     "category": "religioso",
@@ -14112,6 +14937,7 @@
   },
   {
     "id": "lech-walesa",
+    "countryId": "polonia",
     "name": "Lech Wałęsa",
     "role": "Líder do Solidariedade",
     "category": "politico",
@@ -14130,6 +14956,7 @@
   },
   {
     "id": "jaroslaw-kaczynski",
+    "countryId": "polonia",
     "name": "Jarosław Kaczyński",
     "role": "Presidente do PiS",
     "category": "politico",
@@ -14148,6 +14975,7 @@
   },
   {
     "id": "karol-nawrocki",
+    "countryId": "polonia",
     "name": "Karol Nawrocki",
     "role": "Presidente da Polônia",
     "category": "politico",
@@ -14166,6 +14994,7 @@
   },
   {
     "id": "slawomir-mentzen",
+    "countryId": "polonia",
     "name": "Sławomir Mentzen",
     "role": "Líder da Nova Esperança",
     "category": "politico",
@@ -14184,6 +15013,7 @@
   },
   {
     "id": "adrian-zandberg",
+    "countryId": "polonia",
     "name": "Adrian Zandberg",
     "role": "Líder da esquerda Razem",
     "category": "politico",
@@ -14200,6 +15030,7 @@
   },
   {
     "id": "wojciech-jaruzelski",
+    "countryId": "polonia-socialista",
     "name": "Wojciech Jaruzelski",
     "role": "General da lei marcial",
     "category": "politico",
@@ -14216,6 +15047,7 @@
   },
   {
     "id": "tadeusz-kosciuszko",
+    "countryId": "polonia-lituania",
     "name": "Tadeusz Kościuszko",
     "role": "Herói da independência",
     "category": "politico",
@@ -14232,6 +15064,7 @@
   },
   {
     "id": "leszek-balcerowicz",
+    "countryId": "polonia",
     "name": "Leszek Balcerowicz",
     "role": "Autor da terapia de choque",
     "category": "economista",
@@ -14248,6 +15081,7 @@
   },
   {
     "id": "jacque-fresco",
+    "countryId": "estados-unidos",
     "name": "Jacque Fresco",
     "role": "Criador do Projeto Vênus",
     "category": "intelectual",
@@ -14264,6 +15098,7 @@
   },
   {
     "id": "stephen-hawking",
+    "countryId": "reino-unido",
     "name": "Stephen Hawking",
     "role": "Físico e divulgador britânico",
     "category": "intelectual",
@@ -14280,6 +15115,7 @@
   },
   {
     "id": "subhas-chandra-bose",
+    "countryId": "raj-britanico",
     "name": "Subhas Chandra Bose",
     "role": "Líder da independência armada",
     "category": "politico",
@@ -14296,6 +15132,7 @@
   },
   {
     "id": "bhagat-singh",
+    "countryId": "raj-britanico",
     "name": "Bhagat Singh",
     "role": "Revolucionário socialista",
     "category": "ativista",
@@ -14312,6 +15149,7 @@
   },
   {
     "id": "periyar",
+    "countryId": "india",
     "name": "Periyar E. V. Ramasamy",
     "role": "Reformador racionalista tâmil",
     "category": "ativista",
@@ -14328,6 +15166,7 @@
   },
   {
     "id": "rabindranath-tagore",
+    "countryId": "india",
     "name": "Rabindranath Tagore",
     "role": "Poeta e pensador bengali",
     "category": "intelectual",
@@ -14346,6 +15185,7 @@
   },
   {
     "id": "ms-golwalkar",
+    "countryId": "india",
     "name": "M. S. Golwalkar",
     "role": "Segundo chefe do RSS",
     "category": "teorico",
@@ -14365,6 +15205,7 @@
   },
   {
     "id": "manmohan-singh",
+    "countryId": "india",
     "name": "Manmohan Singh",
     "role": "Primeiro-ministro e economista",
     "category": "politico",
@@ -14381,6 +15222,7 @@
   },
   {
     "id": "rahul-gandhi",
+    "countryId": "india",
     "name": "Rahul Gandhi",
     "role": "Líder da oposição indiana",
     "category": "politico",
@@ -14397,6 +15239,7 @@
   },
   {
     "id": "arvind-kejriwal",
+    "countryId": "india",
     "name": "Arvind Kejriwal",
     "role": "Fundador do Partido Aam Aadmi",
     "category": "politico",
@@ -14413,6 +15256,7 @@
   },
   {
     "id": "yogi-adityanath",
+    "countryId": "india",
     "name": "Yogi Adityanath",
     "role": "Monge e governador hindu",
     "category": "politico",
@@ -14432,6 +15276,7 @@
   },
   {
     "id": "saigo-takamori",
+    "countryId": "japao-meiji",
     "name": "Saigō Takamori",
     "role": "Samurai líder da Restauração",
     "category": "politico",
@@ -14448,6 +15293,7 @@
   },
   {
     "id": "fukuzawa-yukichi",
+    "countryId": "japao-meiji",
     "name": "Fukuzawa Yukichi",
     "role": "Educador e pensador liberal",
     "category": "intelectual",
@@ -14464,6 +15310,7 @@
   },
   {
     "id": "ito-hirobumi",
+    "countryId": "japao-meiji",
     "name": "Itō Hirobumi",
     "role": "Primeiro premiê do Japão",
     "category": "politico",
@@ -14480,6 +15327,7 @@
   },
   {
     "id": "kotoku-shusui",
+    "countryId": "japao-meiji",
     "name": "Kōtoku Shūsui",
     "role": "Anarquista e anti-imperialista",
     "category": "ativista",
@@ -14496,6 +15344,7 @@
   },
   {
     "id": "kakuei-tanaka",
+    "countryId": "japao-do-alto-crescimento",
     "name": "Kakuei Tanaka",
     "role": "Premiê do Japão (1972–1974)",
     "category": "politico",
@@ -14512,6 +15361,7 @@
   },
   {
     "id": "junichiro-koizumi",
+    "countryId": "japao",
     "name": "Junichiro Koizumi",
     "role": "Premiê reformista do Japão",
     "category": "politico",
@@ -14528,6 +15378,7 @@
   },
   {
     "id": "sohei-kamiya",
+    "countryId": "japao",
     "name": "Sōhei Kamiya",
     "role": "Líder do partido Sanseito",
     "category": "politico",
@@ -14546,6 +15397,7 @@
   },
   {
     "id": "paul-samuelson",
+    "countryId": "estados-unidos",
     "name": "Paul Samuelson",
     "role": "Pai da síntese neoclássica",
     "category": "economista",
@@ -14562,6 +15414,7 @@
   },
   {
     "id": "hyman-minsky",
+    "countryId": "estados-unidos",
     "name": "Hyman Minsky",
     "role": "Teórico das crises financeiras",
     "category": "economista",
@@ -14578,6 +15431,7 @@
   },
   {
     "id": "robert-lucas",
+    "countryId": "estados-unidos",
     "name": "Robert Lucas Jr.",
     "role": "Economista de Chicago",
     "category": "economista",
@@ -14594,6 +15448,7 @@
   },
   {
     "id": "joseph-stiglitz",
+    "countryId": "estados-unidos",
     "name": "Joseph Stiglitz",
     "role": "Crítico do neoliberalismo",
     "category": "economista",
@@ -14610,6 +15465,7 @@
   },
   {
     "id": "rodrigo-loconte",
+    "countryId": "brasil",
     "name": "Rodrigo Loconte",
     "role": "Economista e analista político",
     "category": "intelectual",
@@ -14626,6 +15482,7 @@
   },
   {
     "id": "dimitrije-ljotic",
+    "countryId": "reino-da-iugoslavia",
     "name": "Dimitrije Ljotić",
     "role": "Líder fascista sérvio",
     "category": "politico",
@@ -14644,6 +15501,7 @@
   },
   {
     "id": "augusto-cesar-sandino",
+    "countryId": "nicaragua",
     "name": "Augusto César Sandino",
     "role": "Guerrilheiro antiimperialista",
     "category": "politico",
@@ -14662,6 +15520,7 @@
   },
   {
     "id": "daniel-ortega",
+    "countryId": "nicaragua",
     "name": "Daniel Ortega",
     "role": "Líder sandinista da Nicarágua",
     "category": "politico",
@@ -14681,6 +15540,7 @@
   },
   {
     "id": "joao-pedro-stedile",
+    "countryId": "brasil",
     "name": "João Pedro Stedile",
     "role": "Líder do MST",
     "category": "ativista",
@@ -14697,6 +15557,7 @@
   },
   {
     "id": "tomas-borge",
+    "countryId": "nicaragua",
     "name": "Tomás Borge",
     "role": "Fundador da FSLN",
     "category": "politico",
@@ -14713,6 +15574,7 @@
   },
   {
     "id": "pavel-durov",
+    "countryId": "russia",
     "name": "Pavel Durov",
     "role": "Fundador do Telegram",
     "category": "empresario",
@@ -14730,6 +15592,7 @@
   },
   {
     "id": "bongbong-marcos",
+    "countryId": "filipinas",
     "name": "Bongbong Marcos",
     "role": "17º Presidente das Filipinas",
     "category": "politico",
@@ -14748,6 +15611,7 @@
   },
   {
     "id": "rodrigo-duterte",
+    "countryId": "filipinas",
     "name": "Rodrigo Duterte",
     "role": "16º Presidente das Filipinas",
     "category": "politico",
@@ -14764,6 +15628,7 @@
   },
   {
     "id": "david-lisnard",
+    "countryId": "franca",
     "name": "David Lisnard",
     "role": "Prefeito de Cannes",
     "category": "politico",
@@ -14780,6 +15645,7 @@
   },
   {
     "id": "francois-hollande",
+    "countryId": "franca",
     "name": "François Hollande",
     "role": "Presidente francês, 2012–17",
     "category": "politico",
@@ -14796,6 +15662,7 @@
   },
   {
     "id": "francois-fillon",
+    "countryId": "franca",
     "name": "François Fillon",
     "role": "Ex-premiê da França",
     "category": "politico",
@@ -14814,6 +15681,7 @@
   },
   {
     "id": "bruno-retailleau",
+    "countryId": "franca",
     "name": "Bruno Retailleau",
     "role": "Ex-ministro do Interior",
     "category": "politico",
@@ -14832,6 +15700,7 @@
   },
   {
     "id": "jean-jaures",
+    "countryId": "terceira-republica-francesa",
     "name": "Jean Jaurès",
     "role": "Pai do socialismo francês",
     "category": "politico",
@@ -14848,6 +15717,7 @@
   },
   {
     "id": "leon-blum",
+    "countryId": "terceira-republica-francesa",
     "name": "Léon Blum",
     "role": "Líder da Frente Popular",
     "category": "politico",
@@ -14864,6 +15734,7 @@
   },
   {
     "id": "charles-maurras",
+    "countryId": "terceira-republica-francesa",
     "name": "Charles Maurras",
     "role": "Fundador da Action Française",
     "category": "teorico",
@@ -14882,6 +15753,7 @@
   },
   {
     "id": "georges-pompidou",
+    "countryId": "franca",
     "name": "Georges Pompidou",
     "role": "Presidente francês, 1969–74",
     "category": "politico",
@@ -14898,6 +15770,7 @@
   },
   {
     "id": "giscard-d-estaing",
+    "countryId": "franca",
     "name": "Valéry Giscard d'Estaing",
     "role": "Presidente francês, 1974–81",
     "category": "politico",
@@ -14914,6 +15787,7 @@
   },
   {
     "id": "raphael-glucksmann",
+    "countryId": "franca",
     "name": "Raphaël Glucksmann",
     "role": "Eurodeputado do Place Publique",
     "category": "politico",
@@ -14930,6 +15804,7 @@
   },
   {
     "id": "gabriel-attal",
+    "countryId": "franca",
     "name": "Gabriel Attal",
     "role": "Ex-primeiro-ministro da França",
     "category": "politico",
@@ -14946,6 +15821,7 @@
   },
   {
     "id": "gerald-darmanin",
+    "countryId": "franca",
     "name": "Gérald Darmanin",
     "role": "Ministro da Justiça da França",
     "category": "politico",
@@ -14962,6 +15838,7 @@
   },
   {
     "id": "francois-ruffin",
+    "countryId": "franca",
     "name": "François Ruffin",
     "role": "Deputado e cineasta francês",
     "category": "politico",
@@ -14978,6 +15855,7 @@
   },
   {
     "id": "jack-layton",
+    "countryId": "canada",
     "name": "Jack Layton",
     "role": "Líder do NDP canadense",
     "category": "politico",
@@ -14994,6 +15872,7 @@
   },
   {
     "id": "avi-lewis",
+    "countryId": "canada",
     "name": "Avi Lewis",
     "role": "Líder do NDP desde 2026",
     "category": "politico",
@@ -15010,6 +15889,7 @@
   },
   {
     "id": "henry-clay",
+    "countryId": "estados-unidos",
     "name": "Henry Clay",
     "role": "Pai do Sistema Americano",
     "category": "politico",
@@ -15026,6 +15906,7 @@
   },
   {
     "id": "daniel-webster",
+    "countryId": "estados-unidos",
     "name": "Daniel Webster",
     "role": "Defensor da União",
     "category": "politico",
@@ -15044,6 +15925,7 @@
   },
   {
     "id": "ioannis-kapodistrias",
+    "countryId": "grecia",
     "name": "Ioannis Kapodistrias",
     "role": "1º Governador da Grécia",
     "category": "politico",
@@ -15062,6 +15944,7 @@
   },
   {
     "id": "charles-coughlin",
+    "countryId": "eua-new-deal",
     "name": "Charles Coughlin",
     "role": "Padre radialista de Detroit",
     "category": "religioso",
@@ -15080,6 +15963,7 @@
   },
   {
     "id": "adam-doboszynski",
+    "countryId": "segunda-republica-polonesa",
     "name": "Adam Doboszyński",
     "role": "Líder do ataque a Myślenice",
     "category": "ativista",
@@ -15098,6 +15982,7 @@
   },
   {
     "id": "albert-jay-nock",
+    "countryId": "estados-unidos",
     "name": "Albert Jay Nock",
     "role": "Pioneiro do libertarianismo",
     "category": "intelectual",
@@ -15114,6 +15999,7 @@
   },
   {
     "id": "hilaire-belloc",
+    "countryId": "reino-unido-de-lloyd-george",
     "name": "Hilaire Belloc",
     "role": "Autor de O Estado Servil",
     "category": "intelectual",
@@ -15132,6 +16018,7 @@
   },
   {
     "id": "gadi-eisenkot",
+    "countryId": "israel",
     "name": "Gadi Eisenkot",
     "role": "Primeiro-ministro de Israel",
     "category": "politico",
@@ -15150,6 +16037,7 @@
   },
   {
     "id": "vaush",
+    "countryId": "estados-unidos",
     "name": "Vaush",
     "role": "Streamer socialista libertário",
     "category": "ativista",
@@ -15166,6 +16054,7 @@
   },
   {
     "id": "destiny",
+    "countryId": "estados-unidos",
     "name": "Destiny",
     "role": "Debatedor político e streamer",
     "category": "ativista",
@@ -15182,6 +16071,7 @@
   },
   {
     "id": "asmongold",
+    "countryId": "estados-unidos",
     "name": "Asmongold",
     "role": "Streamer conservador",
     "category": "ativista",
@@ -15198,6 +16088,7 @@
   },
   {
     "id": "abdul-malik-al-houthi",
+    "countryId": "iemen",
     "name": "Abdul-Malik al-Houthi",
     "role": "Líder dos Houthis",
     "category": "religioso",
@@ -15216,6 +16107,7 @@
   },
   {
     "id": "stepan-bandera",
+    "countryId": "ucrania",
     "name": "Stepan Bandera",
     "role": "Líder nacionalista ucraniano",
     "category": "politico",
@@ -15235,6 +16127,7 @@
   },
   {
     "id": "muqtada-al-sadr",
+    "countryId": "iraque",
     "name": "Muqtada al-Sadr",
     "role": "Clérigo xiita iraquiano",
     "category": "religioso",
@@ -15253,6 +16146,7 @@
   },
   {
     "id": "joshua-wong",
+    "countryId": "hong-kong",
     "name": "Joshua Wong",
     "role": "Ativista pró-democracia",
     "category": "ativista",
@@ -15271,6 +16165,7 @@
   },
   {
     "id": "jimmy-lai",
+    "countryId": "hong-kong",
     "name": "Jimmy Lai",
     "role": "Empresário e dono de jornal",
     "category": "empresario",
@@ -15289,6 +16184,7 @@
   },
   {
     "id": "shintaro-ishihara",
+    "countryId": "japao",
     "name": "Shintarō Ishihara",
     "role": "Ex-governador de Tóquio",
     "category": "politico",
@@ -15305,6 +16201,7 @@
   },
   {
     "id": "huey-long",
+    "countryId": "eua-new-deal",
     "name": "Huey Long",
     "role": "Governador da Louisiana",
     "category": "politico",
@@ -15323,6 +16220,7 @@
   },
   {
     "id": "thomas-sowell",
+    "countryId": "estados-unidos",
     "name": "Thomas Sowell",
     "role": "Autor de Economia Básica",
     "category": "economista",
@@ -15339,6 +16237,7 @@
   },
   {
     "id": "karl-popper",
+    "countryId": "reino-unido",
     "name": "Karl Popper",
     "role": "Teórico da sociedade aberta",
     "category": "filosofo",
@@ -15355,6 +16254,7 @@
   },
   {
     "id": "leopoldo-ii-da-belgica",
+    "countryId": "belgica",
     "name": "Leopoldo II da Bélgica",
     "role": "Rei que explorou o Congo",
     "category": "politico",
@@ -15372,6 +16272,7 @@
   },
   {
     "id": "luciano-hang",
+    "countryId": "brasil",
     "name": "Luciano Hang",
     "role": "Fundador da Havan",
     "category": "empresario",
@@ -15390,6 +16291,7 @@
   },
   {
     "id": "nicolas-gomez-davila",
+    "countryId": "colombia",
     "name": "Nicolás Gómez Dávila",
     "role": "Aforista reacionário",
     "category": "filosofo",
@@ -15408,6 +16310,7 @@
   },
   {
     "id": "miguel-reale",
+    "countryId": "brasil",
     "name": "Miguel Reale",
     "role": "Jurista e filósofo do direito",
     "category": "filosofo",
@@ -15424,6 +16327,7 @@
   },
   {
     "id": "axel-kaiser",
+    "countryId": "chile",
     "name": "Axel Kaiser",
     "role": "Divulgador liberal chileno",
     "category": "teorico",
@@ -15440,6 +16344,7 @@
   },
   {
     "id": "silas-malafaia",
+    "countryId": "brasil",
     "name": "Silas Malafaia",
     "role": "Pastor e líder evangélico",
     "category": "religioso",
@@ -15458,6 +16363,7 @@
   },
   {
     "id": "dom-helder-camara",
+    "countryId": "brasil-regime-militar",
     "name": "Dom Hélder Câmara",
     "role": "Arcebispo dos pobres",
     "category": "religioso",
@@ -15476,6 +16382,7 @@
   },
   {
     "id": "jorge-paulo-lemann",
+    "countryId": "brasil",
     "name": "Jorge Paulo Lemann",
     "role": "Cofundador da 3G Capital",
     "category": "empresario",
@@ -15492,6 +16399,7 @@
   },
   {
     "id": "enrique-dussel",
+    "countryId": "mexico",
     "name": "Enrique Dussel",
     "role": "Filósofo da libertação",
     "category": "filosofo",
@@ -15510,6 +16418,7 @@
   },
   {
     "id": "abraham-guillen",
+    "countryId": "espanha",
     "name": "Abraham Guillén",
     "role": "Teórico da guerrilha urbana",
     "category": "teorico",
@@ -15527,6 +16436,7 @@
   },
   {
     "id": "salvador-borrego",
+    "countryId": "mexico",
     "name": "Salvador Borrego",
     "role": "Autor negacionista mexicano",
     "category": "teorico",
@@ -15547,6 +16457,7 @@
   },
   {
     "id": "jagdish-bhagwati",
+    "countryId": "india",
     "name": "Jagdish Bhagwati",
     "role": "Teórico do livre comércio",
     "category": "economista",
@@ -15564,6 +16475,7 @@
   },
   {
     "id": "wu-jinglian",
+    "countryId": "china",
     "name": "Wu Jinglian",
     "role": "Economista da reforma chinesa",
     "category": "economista",
@@ -15580,6 +16492,7 @@
   },
   {
     "id": "gilles-deleuze",
+    "countryId": "franca",
     "name": "Gilles Deleuze",
     "role": "Coautor de O Anti-Édipo",
     "category": "filosofo",
@@ -15596,6 +16509,7 @@
   },
   {
     "id": "eduardo-bolsonaro",
+    "countryId": "brasil",
     "name": "Eduardo Bolsonaro",
     "role": "Ex-deputado filho de Bolsonaro",
     "category": "ativista",
@@ -15615,6 +16529,7 @@
   },
   {
     "id": "ricardo-almeida",
+    "countryId": "brasil",
     "name": "Ricardo Almeida",
     "role": "Coordenador nacional do MBL",
     "category": "intelectual",
@@ -15634,6 +16549,7 @@
   },
   {
     "id": "yan-xishan",
+    "countryId": "china-de-beiyang",
     "name": "Yan Xishan",
     "role": "Senhor da guerra de Shanxi",
     "category": "politico",
@@ -15650,6 +16566,7 @@
   },
   {
     "id": "aleksandr-bogdanov",
+    "countryId": "uniao-sovietica-urss",
     "name": "Aleksandr Bogdanov",
     "role": "Fundador do Proletkult",
     "category": "teorico",
@@ -15666,6 +16583,7 @@
   },
   {
     "id": "anatoli-lunacharsky",
+    "countryId": "uniao-sovietica-urss",
     "name": "Anatoli Lunacharsky",
     "role": "Comissário da Educação",
     "category": "politico",
@@ -15682,6 +16600,7 @@
   },
   {
     "id": "nikolai-bukharin",
+    "countryId": "uniao-sovietica-urss",
     "name": "Nikolai Bukharin",
     "role": "Teórico bolchevique da NEP",
     "category": "teorico",
@@ -15698,6 +16617,7 @@
   },
   {
     "id": "imperador-jimmu",
+    "countryId": "japao-yamato",
     "name": "Imperador Jimmu",
     "role": "Imperador lendário do Japão",
     "category": "politico",
@@ -15717,6 +16637,7 @@
   },
   {
     "id": "pavel-pestel",
+    "countryId": "imperio-russo-czarista",
     "name": "Pavel Pestel",
     "role": "Líder dezembrista",
     "category": "teorico",
@@ -15733,6 +16654,7 @@
   },
   {
     "id": "alexander-kerensky",
+    "countryId": "imperio-russo-czarista",
     "name": "Alexander Kerensky",
     "role": "Chefe do Governo Provisório",
     "category": "politico",
@@ -15749,6 +16671,7 @@
   },
   {
     "id": "anibal-barca",
+    "countryId": "cartago",
     "name": "Aníbal Barca",
     "role": "General que cruzou os Alpes",
     "category": "politico",
@@ -15768,6 +16691,7 @@
   },
   {
     "id": "markus-allard",
+    "countryId": "suecia",
     "name": "Markus Allard",
     "role": "Líder do Örebropartiet",
     "category": "politico",
@@ -15784,6 +16708,7 @@
   },
   {
     "id": "zianon-pazniak",
+    "countryId": "bielorrussia",
     "name": "Zianon Pazniak",
     "role": "Líder nacionalista bielorrusso",
     "category": "politico",
@@ -15802,6 +16727,7 @@
   },
   {
     "id": "jaime-guzman",
+    "countryId": "chile-de-pinochet",
     "name": "Jaime Guzmán",
     "role": "Ideólogo do regime de Pinochet",
     "category": "politico",
@@ -15820,6 +16746,7 @@
   },
   {
     "id": "edward-gierek",
+    "countryId": "polonia-socialista",
     "name": "Edward Gierek",
     "role": "Líder da Polônia comunista",
     "category": "politico",
@@ -15836,6 +16763,7 @@
   },
   {
     "id": "antonio-carlos-magalhaes",
+    "countryId": "brasil",
     "name": "Antônio Carlos Magalhães",
     "role": "Líder do carlismo na Bahia",
     "category": "politico",
@@ -15852,6 +16780,7 @@
   },
   {
     "id": "acm-neto",
+    "countryId": "brasil",
     "name": "ACM Neto",
     "role": "Ex-prefeito de Salvador",
     "category": "politico",
@@ -15868,6 +16797,7 @@
   },
   {
     "id": "john-mcentee",
+    "countryId": "estados-unidos",
     "name": "John McEntee",
     "role": "Ex-chefe de pessoal de Trump",
     "category": "politico",
@@ -15886,6 +16816,7 @@
   },
   {
     "id": "richard-stallman",
+    "countryId": "estados-unidos",
     "name": "Richard Stallman",
     "role": "Pai do software livre",
     "category": "ativista",
@@ -15902,6 +16833,7 @@
   },
   {
     "id": "karlis-ulmanis",
+    "countryId": "letonia",
     "name": "Kārlis Ulmanis",
     "role": "Ditador agrarista da Letônia",
     "category": "politico",
@@ -15918,6 +16850,7 @@
   },
   {
     "id": "antoun-saadeh",
+    "countryId": "libano",
     "name": "Antoun Saadeh",
     "role": "Pai do nacionalismo sírio",
     "category": "teorico",
@@ -15934,6 +16867,7 @@
   },
   {
     "id": "radovan-karadzic",
+    "countryId": "bosnia",
     "name": "Radovan Karadžić",
     "role": "Presidente da Republika Srpska",
     "category": "politico",
@@ -15952,6 +16886,7 @@
   },
   {
     "id": "julio-anguita",
+    "countryId": "espanha",
     "name": "Julio Anguita",
     "role": "Líder da Izquierda Unida",
     "category": "politico",
@@ -15968,6 +16903,7 @@
   },
   {
     "id": "sun-tzu",
+    "countryId": "china",
     "name": "Sun Tzu",
     "role": "Mestre da estratégia militar",
     "category": "teorico",
@@ -15984,6 +16920,7 @@
   },
   {
     "id": "daniel-oconnell",
+    "countryId": "irlanda",
     "name": "Daniel O'Connell",
     "role": "Líder da emancipação católica",
     "category": "politico",
@@ -16002,6 +16939,7 @@
   },
   {
     "id": "charles-stewart-parnell",
+    "countryId": "irlanda",
     "name": "Charles Stewart Parnell",
     "role": "Líder do Home Rule irlandês",
     "category": "politico",
@@ -16018,6 +16956,7 @@
   },
   {
     "id": "eamon-de-valera",
+    "countryId": "irlanda",
     "name": "Éamon de Valera",
     "role": "Fundador do Fianna Fáil",
     "category": "politico",
@@ -16036,6 +16975,7 @@
   },
   {
     "id": "mobutu-sese-seko",
+    "countryId": "zaire",
     "name": "Mobutu Sese Seko",
     "role": "Ditador do Zaire",
     "category": "politico",
@@ -16052,6 +16992,7 @@
   },
   {
     "id": "geert-wilders",
+    "countryId": "paises-baixos",
     "name": "Geert Wilders",
     "role": "Fundador do PVV holandês",
     "category": "politico",
@@ -16068,6 +17009,7 @@
   },
   {
     "id": "jacques-delors",
+    "countryId": "uniao-europeia",
     "name": "Jacques Delors",
     "role": "Arquiteto do mercado único",
     "category": "politico",
@@ -16084,6 +17026,7 @@
   },
   {
     "id": "calin-georgescu",
+    "countryId": "romenia",
     "name": "Călin Georgescu",
     "role": "Líder soberanista romeno",
     "category": "politico",
@@ -16102,6 +17045,7 @@
   },
   {
     "id": "ion-antonescu",
+    "countryId": "romenia-legionaria",
     "name": "Ion Antonescu",
     "role": "Ditador da Romênia na guerra",
     "category": "politico",

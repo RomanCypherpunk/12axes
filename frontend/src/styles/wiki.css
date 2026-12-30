@@ -339,3 +339,13 @@ html[data-quiz-theme="dark"] .has-group-colors{--group-mix:55%}
   html[data-quiz-theme="dark"] .has-group-colors .e-wiki-groups button[style] i,html[data-quiz-theme="dark"] .has-group-colors .e-wiki-list section h2::before{background:rgb(from var(--group) calc(r * 2) calc(g * 2) calc(b * 2))}
   html[data-quiz-theme="dark"] .has-group-colors .e-wiki-list section{border-top-color:rgb(from var(--group) calc(r * 2) calc(g * 2) calc(b * 2))}
 }
+
+/* País: bandeira na etiqueta do cabeçalho, linha na lista de personalidades e períodos históricos do país. */
+.e-wiki-tag-flag{display:inline-block;width:24px;height:16px;margin-right:8px;vertical-align:-3px;object-fit:cover;border-radius:var(--r-p)}
+.ed.e-wiki .e-whero .e-rhero-eyebrow .e-tag a,.ed .e-whero .e-wiki-related a{display:inline-flex;align-items:center}
+.ed.e-wiki .e-whero .e-rhero-eyebrow .e-tag a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.e-wiki-people .e-wiki-person-country{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--texto-suave);margin-top:4px}
+.ed .e-whero .e-wiki-related{margin-top:16px}
+.ed .e-whero .e-wiki-related h2{margin:0 0 8px;font-size:14px;font-weight:700;letter-spacing:0;color:var(--papel-fixo)}
+.e-wiki-related ul{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0;padding:0;list-style:none;font-size:14px}
+.ed .e-whero .e-wiki-related a{color:var(--papel-fixo);text-decoration:underline;text-underline-offset:3px}

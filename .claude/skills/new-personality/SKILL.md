@@ -19,6 +19,7 @@ Leia **NEW_PROFILE.md inteiro** (`/profile-audit`) e **profile-audit/README.md i
 | Metadados PT | `backend/src/main/resources/data/personalities.json` |
 | Metadados EN | `backend/src/main/resources/data/i18n/en/personalities.json` |
 | Perfis com vetor | `backend/src/main/resources/data/personality-profiles.json` (chave `personalityId`) |
+| `countryId` | só no JSON PT, logo depois de `id`: **um** país do catálogo, atual ou histórico, onde a pessoa é mais relevante (Stalin → `uniao-sovietica-urss`, Che → `cuba-de-fidel-castro`), não onde nasceu. Obrigatório; sem país no catálogo ou pessoa anônima, adicione o id à lista de `CountryLinksTest` e avise o usuário |
 | Campos obrigatórios | `id`, `name`, `role`, `category`, `lifespan`, `description`, `imagePath`, `imageSourceName`, `imageSourceUrl`, `imageNote`, `religions`, `regions` |
 | `role` | texto curto que diz **quem é a pessoa e por que é conhecida** (não só a ocupação), em PT e EN: **máx. 30 caracteres e 5 palavras**; "Pai da psicanálise", "Fundador da Kyocera", "Autor de Os Sertões", "4º Presidente do Brasil" (ordinal correto, nunca chutado); evite rótulo genérico sozinho ("Político", "Estadista", "Filósofo") quando há um fato que define a pessoa; sem listas de profissões, só a inicial maiúscula, sem ponto final (regras completas em `NEW_PROFILE.md`, "O campo `role`") |
 | `category` | um de: `politico`, `religioso`, `economista`, `filosofo`, `teorico`, `empresario`, `intelectual`, `ativista` (ver NEW_PROFILE.md) |

@@ -43,7 +43,6 @@
     "phrase": "Quero uma sociedade movida pela espontaneidade das massas e greve geral, revolucionária e livre, sem vanguarda autoritária nem reformismo.",
     "vector": null,
     "countryId": "alemanha",
-    "personalityId": "anton-pannekoek",
     "religions": [],
     "regions": []
   },
@@ -54,8 +53,6 @@
     "description": "Vertente que combina economia socialista planificada com forte identidade nacional, priorizando a soberania e os interesses do próprio país em vez do internacionalismo, muitas vezes sob liderança personalista e centralizada.",
     "phrase": "Quero uma sociedade socialista voltada à soberania e aos interesses da própria nação, sob liderança forte, e não ao internacionalismo.",
     "vector": null,
-    "countryId": "coreia-do-norte",
-    "personalityId": "kim-il-sung",
     "religions": [],
     "regions": []
   },
@@ -66,7 +63,7 @@
     "description": "Doutrina norte-coreana formulada por Kim Il-sung que combina socialismo de Estado, autossuficiência nacional, partido único, liderança suprema, militarização e rejeição da dependência externa, subordinando economia e sociedade à soberania do regime.",
     "phrase": "Quero uma sociedade autossuficiente e militarizada, guiada pelo Juche sob partido único e liderança suprema, sem depender do exterior.",
     "vector": null,
-    "countryId": "coreia-do-norte",
+    "countryId": "coreia-do-norte-de-kim-il-sung",
     "personalityId": "kim-il-sung",
     "religions": [],
     "regions": [
@@ -94,7 +91,7 @@
     "description": "Reforma pragmática iniciada por Deng Xiaoping que introduziu mercado, propriedade privada e abertura econômica sob controle absoluto do Partido Comunista, formando o modelo de socialismo com características chinesas.",
     "phrase": "Quero um socialismo pragmático, abrindo mercado e propriedade privada para enriquecer o país, sob controle absoluto do Partido Comunista.",
     "vector": null,
-    "countryId": "china",
+    "countryId": "china-de-deng-xiaoping",
     "personalityId": "deng-xiaoping",
     "religions": [],
     "regions": [
@@ -108,8 +105,6 @@
     "description": "Projeto que impõe de cima transformações sociais progressistas, usando o poder do Estado para acelerar mudanças de costumes e igualdade, mesmo à custa de liberdades individuais e da oposição política organizada.",
     "phrase": "Quero uma sociedade transformada de cima para baixo em costumes e igualdade, usando o Estado mesmo contra a oposição organizada.",
     "vector": null,
-    "countryId": "turquia",
-    "personalityId": "ataturk",
     "religions": [],
     "regions": []
   },
@@ -120,8 +115,6 @@
     "description": "Corrente que defende um Estado forte e intervencionista para enfrentar a crise ambiental, subordinando liberdades econômicas e políticas à urgência ecológica e ao controle rígido do consumo e da produção.",
     "phrase": "Quero uma sociedade em que o Estado imponha limites rígidos ao consumo e à produção para deter a crise ecológica, acima de liberdades individuais.",
     "vector": null,
-    "countryId": "china",
-    "personalityId": "garrett-hardin",
     "religions": [],
     "regions": []
   },
@@ -132,8 +125,6 @@
     "description": "Modelo que combina planejamento socialista com gestão científica da economia, confiando a comissões de especialistas, e não a eleições ou disputa partidária, a organização racional da produção e a distribuição igualitária dos recursos da sociedade.",
     "phrase": "Quero uma sociedade organizada por comissões de especialistas, não por eleições, planejando a produção e distribuindo recursos com igualdade.",
     "vector": null,
-    "countryId": "china",
-    "personalityId": "otto-neurath",
     "religions": [],
     "regions": []
   },
@@ -144,7 +135,6 @@
     "description": "Corrente sincrética (NazBol) surgida na Alemanha dos anos 1920, com Niekisch e os irmãos Strasser, que une ultranacionalismo e bolchevismo: Estado forte, economia coletivista e aliança com o Leste contra o liberalismo, o capitalismo e a hegemonia anglo-saxã.",
     "phrase": "Quero uma sociedade que funda soviete e nação, coletivista e autoritária, contra o liberalismo, o Ocidente e o individualismo burguês.",
     "vector": null,
-    "countryId": "russia",
     "personalityId": "ernst-niekisch",
     "religions": [],
     "regions": []
@@ -236,7 +226,7 @@
     "description": "Modelo que combina economia de mercado e propriedade privada com regime político fechado, no qual o Estado garante ordem, crescimento e estabilidade enquanto restringe liberdades civis e a competição política.",
     "phrase": "Quero uma economia de mercado com propriedade privada, sob um Estado fechado que garante ordem e crescimento restringindo a competição política.",
     "vector": null,
-    "countryId": "singapura",
+    "countryId": "singapura-de-lee-kuan-yew",
     "personalityId": "lee-kuan-yew",
     "religions": [],
     "regions": []
@@ -265,7 +255,6 @@
     "description": "Corrente que defende acelerar as contradições do sistema por meio da tecnologia e do enfraquecimento das instituições liberais, apostando na ruptura da ordem vigente para dar origem a uma nova ordem social e política hierárquica.",
     "phrase": "Quero acelerar, com tecnologia e mercados sem Estado, a superação das instituições liberais, para que uma nova ordem hierárquica surja.",
     "vector": null,
-    "countryId": "eua-california",
     "personalityId": "nick-land",
     "religions": [],
     "regions": []
@@ -277,7 +266,7 @@
     "description": "Corrente da direita que une livre mercado, valores tradicionais e política externa intervencionista, defendendo a promoção da democracia e dos interesses nacionais pela força militar e liderança global.",
     "phrase": "Quero exportar a democracia e defender os interesses da nação pela força militar, unindo livre mercado a valores tradicionais em casa.",
     "vector": null,
-    "countryId": "eua-washington-dc",
+    "countryId": "estados-unidos",
     "personalityId": "irving-kristol",
     "religions": [],
     "regions": []
@@ -289,7 +278,7 @@
     "description": "Defesa da monarquia com poder ilimitado concentrado no soberano, legitimado pela tradição ou pelo direito divino, sem constituição ou parlamento que restrinjam a autoridade do rei sobre o Estado e a sociedade.",
     "phrase": "Quero um reino unitário governado por um soberano de direito divino, sem parlamento ou constituição que limitem a autoridade da coroa.",
     "vector": null,
-    "countryId": "arabia-saudita",
+    "countryId": "reino-da-franca",
     "personalityId": "louis-xiv",
     "religions": [
       "catholic",
@@ -377,8 +366,6 @@
     "description": "Nacionalismo baseado na língua, nas tradições e na herança compartilhadas, e não na raça, que valoriza a identidade cultural do povo e a integração de quem adota esses valores, defendendo a coesão da nação.",
     "phrase": "Quero uma nação unida pela língua, pelas tradições e pela herança comuns, aberta a quem adota nossos valores, com economia protegida e coordenada.",
     "vector": null,
-    "countryId": "israel",
-    "personalityId": "ahad-haam",
     "religions": [],
     "regions": []
   },
@@ -389,7 +376,6 @@
     "description": "Corrente que rejeita a democracia e o igualitarismo modernos e propõe substituí-los por governos hierárquicos e eficientes, geridos como empresas por um soberano, combinando tradicionalismo e tecnologia.",
     "phrase": "Quero uma sociedade regida por um soberano hierárquico como CEO, sem democracia, unindo tradição e tecnologia num Estado enxuto e eficiente.",
     "vector": null,
-    "countryId": "singapura",
     "personalityId": "curtis-yarvin",
     "religions": [],
     "regions": []
@@ -435,7 +421,6 @@
     "description": "Postura que rejeita a modernidade e busca restaurar a ordem anterior às revoluções, defendendo monarquia, religião, tradição e hierarquia contra o racionalismo iluminista, o liberalismo e a democracia.",
     "phrase": "Quero restaurar o trono, o altar e a hierarquia anteriores às revoluções, em contraponto ao racionalismo iluminista e à democracia liberal.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
     "personalityId": "joseph-de-maistre",
     "religions": [
       "catholic",
@@ -473,7 +458,6 @@
     "description": "Posição que se opõe à manipulação genética e ao aprimoramento tecnológico do corpo humano, defendendo limites éticos à ciência em nome da dignidade, da natureza humana e da prudência diante do futuro.",
     "phrase": "Quero uma sociedade que trace limites éticos à manipulação genética e ao aprimoramento do corpo, protegendo a dignidade humana diante da ciência.",
     "vector": null,
-    "countryId": "japao",
     "personalityId": "leon-kass",
     "religions": [],
     "regions": []
@@ -485,7 +469,7 @@
     "description": "Modelo que confia a gestão do Estado e da economia a especialistas e à eficiência tecnológica, combinando mercado, inovação e decisões técnicas em vez da deliberação política e da disputa partidária tradicional.",
     "phrase": "Quero um governo entregue a especialistas e à eficiência tecnológica, que substitua a disputa partidária por decisões técnicas e mercado.",
     "vector": null,
-    "countryId": "singapura",
+    "countryId": "singapura-de-lee-kuan-yew",
     "personalityId": "lee-kuan-yew",
     "religions": [],
     "regions": []
@@ -497,7 +481,7 @@
     "description": "Corrente de centro que aplica valores cristãos à política democrática, defendendo a economia social de mercado, a família, a solidariedade e o bem comum como base de instituições livres e pluralistas.",
     "phrase": "Quero uma democracia pluralista guiada por valores cristãos, com economia social de mercado que sustente a família e o bem comum.",
     "vector": null,
-    "countryId": "brasil",
+    "countryId": "alemanha-ocidental",
     "personalityId": "konrad-adenauer",
     "religions": [
       "catholic",
@@ -514,8 +498,6 @@
     "description": "Vertente que fundamenta a política na moral e na tradição cristãs, defendendo família, vida e valores religiosos dentro da democracia, com ênfase na preservação dos costumes e da herança cultural do povo.",
     "phrase": "Quero uma sociedade fiel à moral e à fé cristãs, que proteja a família, a vida e os costumes herdados contra a erosão dos tempos.",
     "vector": null,
-    "countryId": "eua-texas",
-    "personalityId": "william-f-buckley",
     "religions": [
       "catholic",
       "protestant",
@@ -532,7 +514,6 @@
     "phrase": "Quero um rei submetido à constituição e ao parlamento, símbolo de unidade e continuidade dentro de uma democracia representativa estável.",
     "vector": null,
     "countryId": "reino-unido",
-    "personalityId": "montesquieu",
     "religions": [],
     "regions": []
   },
@@ -543,7 +524,6 @@
     "description": "Corrente que defende livre mercado, desregulamentação, privatizações e disciplina fiscal, reduzindo o papel econômico do Estado e confiando na concorrência e na estabilidade monetária como motores da prosperidade.",
     "phrase": "Quero um mercado livre e desregulado, com Estado enxuto, privatizações e disciplina fiscal como motores da prosperidade e da concorrência.",
     "vector": null,
-    "countryId": "eua-nova-york",
     "personalityId": "milton-friedman",
     "religions": [],
     "regions": []
@@ -555,8 +535,8 @@
     "description": "Vertente liberal alemã da Escola de Friburgo (Eucken, Rüstow, Müller-Armack) que defende o livre mercado dentro de regras firmes garantidas pelo Estado, contra monopólios e planejamento central, com base ética cristã e política social, origem da economia social de mercado.",
     "phrase": "Quero um mercado livre disciplinado por regras firmes do Estado, que impeçam monopólios e sustentem a economia social de mercado.",
     "vector": null,
-    "countryId": "alemanha",
-    "personalityId": "ludwig-erhard",
+    "countryId": "alemanha-ocidental",
+    "personalityId": "walter-eucken",
     "religions": [],
     "regions": []
   },
@@ -567,7 +547,7 @@
     "description": "Doutrina de inspiração cristã que defende a ampla distribuição da propriedade e da pequena produção, opondo-se tanto ao capitalismo monopolista quanto ao socialismo estatal em favor de comunidades autônomas.",
     "phrase": "Quero comunidades de pequenos proprietários autônomos, com propriedade amplamente distribuída, rejeitando o monopólio capitalista e o Estado socialista.",
     "vector": null,
-    "countryId": "reino-unido",
+    "countryId": "reino-unido-de-lloyd-george",
     "personalityId": "gk-chesterton",
     "religions": [
       "catholic",
@@ -584,7 +564,6 @@
     "description": "Modelo de governo em que decisões são tomadas por especialistas e critérios técnicos e científicos, confiando a engenheiros, economistas e cientistas a gestão racional e eficiente do Estado e da economia.",
     "phrase": "Quero uma sociedade dirigida por especialistas, com decisões técnicas substituindo a barganha política e a economia planejada por critérios científicos.",
     "vector": null,
-    "countryId": "singapura",
     "personalityId": "henri-de-saint-simon",
     "religions": [],
     "regions": []
@@ -596,7 +575,6 @@
     "description": "Corrente que valoriza laços comunitários, tradições e o bem comum acima do individualismo, sustentando que justiça e identidade nascem da vida em comunidade e das responsabilidades compartilhadas entre as pessoas.",
     "phrase": "Quero uma sociedade tecida por laços comunitários e tradições compartilhadas, com democracia participativa e economia voltada ao bem comum.",
     "vector": null,
-    "countryId": "japao",
     "personalityId": "michael-sandel",
     "religions": [],
     "regions": []
@@ -608,7 +586,6 @@
     "description": "Tradição política que coloca a liberdade individual no centro, defendendo direitos, tolerância, Estado de direito, economia de mercado e limites ao poder, com o governo submetido ao consentimento dos cidadãos.",
     "phrase": "Quero uma sociedade tolerante fundada nos direitos individuais, com governo limitado pelo Estado de direito e economia de mercado livre.",
     "vector": null,
-    "countryId": "franca",
     "personalityId": "john-stuart-mill",
     "religions": [],
     "regions": []
@@ -632,7 +609,6 @@
     "description": "Filosofia que defende a máxima liberdade individual e um Estado reduzido às funções essenciais, valorizando propriedade privada, livre mercado e autonomia pessoal e rejeitando a coerção estatal sobre a vida.",
     "phrase": "Quero uma sociedade de máxima autonomia pessoal, com o Estado reduzido a funções essenciais e propriedade privada acima de qualquer coerção.",
     "vector": null,
-    "countryId": "eua-new-hampshire",
     "personalityId": "robert-nozick",
     "religions": [],
     "regions": []
@@ -656,8 +632,6 @@
     "description": "Síntese que une o livre mercado e as liberdades econômicas à valorização da tradição, da ordem e das instituições, defendendo a mudança prudente e a estabilidade social dentro da moldura da democracia liberal.",
     "phrase": "Quero uma sociedade que una livre mercado à tradição e às instituições, mudando com prudência dentro da moldura da democracia liberal.",
     "vector": null,
-    "countryId": "eua-nova-york",
-    "personalityId": "edmund-burke",
     "religions": [
       "catholic",
       "protestant",
@@ -678,7 +652,6 @@
     "description": "Síntese entre libertarianismo e georgismo que combina livre mercado e liberdades individuais com a taxação do valor da terra, vista como recurso comum, para financiar o Estado mínimo sem punir o trabalho.",
     "phrase": "Quero liberdades civis plenas e livre mercado, tributando apenas a posse da terra para sustentar o Estado mínimo.",
     "vector": null,
-    "countryId": "hong-kong",
     "personalityId": "henry-george",
     "religions": [],
     "regions": []
@@ -690,8 +663,6 @@
     "description": "Movimento voltado à proteção do meio ambiente e ao uso sustentável dos recursos, defendendo políticas contra a poluição e a mudança climática e a harmonia entre desenvolvimento humano e equilíbrio ecológico.",
     "phrase": "Quero uma sociedade que ponha o equilíbrio ecológico acima do consumo, com políticas de Estado fortes contra poluição e mudança climática.",
     "vector": null,
-    "countryId": "costa-rica",
-    "personalityId": "aldo-leopold",
     "religions": [],
     "regions": []
   },
@@ -724,8 +695,6 @@
     "description": "Ideologia que coloca a nação como valor central, defendendo sua soberania, unidade e identidade, e priorizando os interesses do povo e do Estado nacional diante de influências externas e do globalismo.",
     "phrase": "Quero uma sociedade assimilada à identidade nacional, com ordem forte e economia protegida do estrangeiro em nome da soberania do povo.",
     "vector": null,
-    "countryId": "brasil-era-vargas",
-    "personalityId": "getulio-vargas",
     "religions": [],
     "regions": []
   },
@@ -736,7 +705,7 @@
     "description": "Vertente que une economia socialista e valores tradicionais, defendendo proteção social e forte papel do Estado ao lado de família, ordem e costumes, distante do progressismo cultural das esquerdas liberais.",
     "phrase": "Quero um Estado forte que garanta proteção social e indústria pública, mas guarde família, ordem e costumes contra o progressismo cultural.",
     "vector": null,
-    "countryId": "russia",
+    "countryId": "imperio-alemao",
     "personalityId": "bismarck",
     "religions": [
       "catholic",
@@ -758,7 +727,6 @@
     "description": "Filosofia que rejeita o Estado e toda autoridade coercitiva, defendendo a organização livre da sociedade por associações voluntárias, cooperação e autogestão, com liberdade e igualdade como valores centrais.",
     "phrase": "Quero uma sociedade sem Estado, organizada por associações voluntárias e apoio mútuo, onde liberdade e igualdade substituem toda autoridade coercitiva.",
     "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "bakunin",
     "religions": [],
     "regions": []
@@ -794,7 +762,6 @@
     "description": "Movimento que coloca sindicatos e organização dos trabalhadores no centro da política, defendendo negociação coletiva, ação direta e controle laboral sobre a produção como via de emancipação da classe operária.",
     "phrase": "Quero que sindicatos e negociação coletiva estejam no centro da política, com controle operário sobre a produção como via de emancipação da classe trabalhadora.",
     "vector": null,
-    "countryId": "italia-fascista-mussolini",
     "personalityId": "sorel",
     "religions": [],
     "regions": []
@@ -830,8 +797,6 @@
     "description": "Síntese que une o mutualismo a um Estado mínimo, combinando trocas justas, cooperativas e crédito livre com uma estrutura pública reduzida às funções essenciais de proteção de direitos, contratos e liberdades.",
     "phrase": "Quero cooperativas e crédito livre do mutualismo somados a um Estado mínimo, restrito a proteger direitos, contratos e liberdades essenciais.",
     "vector": null,
-    "countryId": "franca",
-    "personalityId": "proudhon",
     "religions": [],
     "regions": []
   },
@@ -842,8 +807,6 @@
     "description": "Corrente de Thomas Müntzer, dos camponeses de 1525 e de padres como Camilo Torres, que busca o Reino de Deus na Terra por meio da revolução, com propriedade comum e o poder nas mãos dos pobres.",
     "phrase": "Quero o Reino de Deus na Terra pela revolução dos pobres, com todos os bens em comum e o poder nas mãos de quem trabalha.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
-    "personalityId": "thomas-muntzer",
     "religions": [
       "catholic",
       "protestant",
@@ -859,8 +822,6 @@
     "description": "Corrente que traduz o Evangelho em reformas dentro da democracia, defendendo Estado de bem-estar, direitos trabalhistas, sindicatos e redistribuição, sem romper com o mercado nem com as instituições liberais.",
     "phrase": "Quero justiça social guiada pelo Evangelho, conquistada nas urnas, com sindicatos fortes, Estado de bem-estar e dignidade para quem trabalha.",
     "vector": null,
-    "countryId": "reino-unido",
-    "personalityId": "keir-hardie",
     "religions": [
       "catholic",
       "protestant",
@@ -888,7 +849,6 @@
     "description": "Doutrina ampla que defende a propriedade social ou coletiva dos meios de produção e o planejamento econômico para superar a exploração capitalista, admitindo tanto a via revolucionária quanto a reformista para chegar lá.",
     "phrase": "Quero uma sociedade sem exploração, com meios de produção coletivos e planejamento econômico substituindo o mercado capitalista.",
     "vector": null,
-    "countryId": "suecia",
     "personalityId": "karl-marx",
     "religions": [],
     "regions": []
@@ -900,7 +860,6 @@
     "description": "Corrente que une objetivos socialistas de igualdade e justiça social à defesa das liberdades individuais e da democracia, combinando forte proteção social com pluralismo, direitos civis e economia mista.",
     "phrase": "Quero uma sociedade que una igualdade socialista a liberdades individuais plenas, com pluralismo democrático e economia mista.",
     "vector": null,
-    "countryId": "franca",
     "personalityId": "rosselli",
     "religions": [],
     "regions": []
@@ -912,7 +871,6 @@
     "description": "Corrente que funde socialismo e ecologia, atribuindo a crise ambiental ao capitalismo e defendendo produção coletiva, sustentável e democrática que respeite os limites da natureza e as necessidades sociais.",
     "phrase": "Quero uma sociedade que supere o capitalismo com produção coletiva e sustentável, planejada democraticamente dentro dos limites da natureza.",
     "vector": null,
-    "countryId": "bolivia",
     "personalityId": "andre-gorz",
     "religions": [],
     "regions": []
@@ -924,8 +882,6 @@
     "description": "Vertente anarquista centrada no campo, que defende comunidades rurais autônomas, propriedade coletiva da terra e cooperação camponesa, rejeitando o Estado e a concentração fundiária em favor da autogestão.",
     "phrase": "Quero comunidades rurais autônomas de terra coletiva, sem Estado nem latifúndio, organizadas pela cooperação camponesa e autogestão.",
     "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
-    "personalityId": "zapata",
     "religions": [],
     "regions": []
   },
@@ -936,8 +892,6 @@
     "description": "Síntese das correntes anarquistas voltadas à libertação do corpo e da identidade, unindo a crítica ao patriarcado, às normas de gênero e sexualidade e a abertura à tecnologia como ferramenta de emancipação, todas sob rejeição do Estado, do capitalismo e de toda hierarquia imposta.",
     "phrase": "Quero uma sociedade sem Estado, capital ou hierarquia, libertando corpo e identidade do patriarcado com tecnologia emancipadora.",
     "vector": null,
-    "countryId": "rojava",
-    "personalityId": "emile-armand",
     "religions": [],
     "regions": []
   },
@@ -948,7 +902,7 @@
     "description": "Corrente que une a fé cristã ao anarquismo, sustentando que o Evangelho prega amor, igualdade e não violência incompatíveis com o Estado, e defendendo comunidades livres baseadas na consciência e na caridade.",
     "phrase": "Quero comunidades livres guiadas pelo Evangelho, sem Estado, vivendo o amor e a igualdade pela consciência e pela caridade.",
     "vector": null,
-    "countryId": "russia",
+    "countryId": "imperio-russo-czarista",
     "personalityId": "tolstoy",
     "religions": [
       "catholic",
@@ -965,7 +919,6 @@
     "description": "Vertente anarquista ligada ao naturismo que defende a vida simples em contato com a natureza, sem Estado nem convenções opressoras, valorizando autonomia individual, saúde e harmonia com o mundo natural.",
     "phrase": "Quero viver sem Estado nem convenções opressoras, em contato simples com a natureza, valorizando autonomia individual e saúde.",
     "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "thoreau",
     "religions": [],
     "regions": []
@@ -989,20 +942,18 @@
     "description": "Vertente libertária que defende um Estado mínimo, limitado a polícia, justiça e defesa, deixando tudo o mais ao mercado e à iniciativa privada, para proteger direitos individuais sem oprimir a liberdade.",
     "phrase": "Quero um Estado mínimo, restrito a polícia, justiça e defesa, deixando o resto ao mercado livre e à iniciativa privada.",
     "vector": null,
-    "countryId": "eua-new-hampshire",
-    "personalityId": "bastiat",
     "religions": [],
     "regions": []
   },
   {
     "id": "paleolibertarianismo",
+    "countryId": "estados-unidos",
     "name": "Paleolibertarianismo",
     "category": "Libertário",
     "description": "Vertente que combina livre mercado radical com valores culturais tradicionais e conservadores, defendendo liberdade econômica, propriedade e comunidades locais autônomas contra o Estado e o progressismo.",
     "phrase": "Quero livre mercado radical unido a valores tradicionais, com propriedade e comunidades locais autônomas contra o Estado.",
     "vector": null,
-    "countryId": "eua-texas",
-    "personalityId": "ron-paul",
+    "personalityId": "rothbard",
     "religions": [
       "catholic",
       "protestant",
@@ -1023,7 +974,6 @@
     "description": "Corrente ligada a Hans-Hermann Hoppe que une anarcocapitalismo, propriedade privada absoluta e crítica à democracia, defendendo ordens sociais baseadas em contrato, associação voluntária e autoridade privada.",
     "phrase": "Quero uma ordem de propriedade privada absoluta, regida por contratos e por comunidades que definem suas próprias regras, sem democracia nem Estado.",
     "vector": null,
-    "countryId": "liechtenstein",
     "personalityId": "hoppe",
     "religions": [],
     "regions": []
@@ -1035,7 +985,6 @@
     "description": "Sistema econômico baseado na propriedade privada, no livre mercado e na busca do lucro, em que a produção e os preços são regulados pela concorrência e pela oferta e demanda, com iniciativa individual como motor.",
     "phrase": "Quero uma sociedade movida pela iniciativa individual, onde concorrência e livre mercado, não o Estado, decidem preços, produção e lucro.",
     "vector": null,
-    "countryId": "eua-texas",
     "personalityId": "adam-smith",
     "religions": [],
     "regions": []
@@ -1047,7 +996,7 @@
     "description": "Filosofia criada por Ayn Rand que exalta a razão, o individualismo e o egoísmo racional, defendendo o capitalismo laissez-faire e a busca da própria felicidade como o fim moral supremo da vida de cada pessoa.",
     "phrase": "Quero uma sociedade de egoísmo racional e razão, onde cada um busca sua própria felicidade e o capitalismo laissez-faire é a única moral válida.",
     "vector": null,
-    "countryId": "eua-nova-york",
+    "countryId": "estados-unidos",
     "personalityId": "leonard-peikoff",
     "religions": [],
     "regions": []
@@ -1059,8 +1008,6 @@
     "description": "Corrente que busca resolver a crise ambiental pelo mercado, usando precificação, tecnologia verde e incentivos para tornar a proteção da natureza lucrativa e compatível com o crescimento e a livre iniciativa.",
     "phrase": "Quero uma economia verde de mercado, em que precificação, tecnologia e lucro tornam proteger a natureza compatível com o crescimento e a livre iniciativa.",
     "vector": null,
-    "countryId": "eua-california",
-    "personalityId": "elon-musk",
     "religions": [],
     "regions": []
   },
@@ -1071,7 +1018,6 @@
     "description": "Vertente que une conservadorismo e proteção ambiental, defendendo a preservação da natureza como parte da tradição e do patrimônio a ser transmitido às gerações futuras, com prudência diante de mudanças.",
     "phrase": "Quero preservar a natureza como parte da tradição e do patrimônio herdado, com prudência diante de mudanças e economia mista e equilibrada.",
     "vector": null,
-    "countryId": "reino-unido",
     "personalityId": "scruton",
     "religions": [
       "catholic",
@@ -1093,8 +1039,6 @@
     "description": "Corrente que liga defesa do meio ambiente à soberania nacional, priorizando a proteção dos recursos naturais e da terra do próprio país e o desenvolvimento sustentável dentro das fronteiras nacionais.",
     "phrase": "Quero proteger os recursos naturais e a terra da minha nação, com planejamento estatal e fronteiras econômicas que garantam soberania e sustentabilidade.",
     "vector": null,
-    "countryId": "eua-texas",
-    "personalityId": "friedrich-list",
     "religions": [],
     "regions": []
   },
@@ -1105,8 +1049,6 @@
     "description": "Corrente que une livre mercado e liberdades individuais à preocupação com a justiça social, defendendo que a liberdade econômica também deve melhorar concretamente a vida dos mais pobres e vulneráveis.",
     "phrase": "Quero liberdade econômica e individual que também tire os mais pobres da miséria, unindo mercado livre a compaixão pela justiça social.",
     "vector": null,
-    "countryId": "eua-new-hampshire",
-    "personalityId": "hayek",
     "religions": [],
     "regions": []
   },
@@ -1140,7 +1082,7 @@
     "phrase": "Quero um rei de poder limitado que garanta propriedade e liberdades individuais, mantendo o Estado enxuto e afastado da vida das pessoas.",
     "vector": null,
     "countryId": "liechtenstein",
-    "personalityId": "hoppe",
+    "personalityId": "hans-adam-ii",
     "religions": [],
     "regions": []
   },
@@ -1151,8 +1093,6 @@
     "description": "Corrente que defende um monarca que governa de fato, como chefe do Executivo constitucional ou soberano absoluto, sobre uma federação de Estados ou regiões com amplo autogoverno, como o Império Alemão de 1871, os Emirados Árabes Unidos e a Malásia.",
     "phrase": "Quero um monarca que governe de verdade sobre uma federação de Estados com leis, dinastias e autogoverno próprios, unidos pela coroa e pela fé.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
-    "personalityId": "franz-ferdinand",
     "religions": [
       "catholic",
       "protestant",
@@ -1173,7 +1113,7 @@
     "description": "Síntese que une livre mercado e Estado mínimo à defesa de tradição, família e ordem, valorizando liberdade individual e responsabilidade pessoal ao lado da preservação dos costumes e das instituições.",
     "phrase": "Quero liberdade econômica e Estado mínimo lado a lado com a tradição, a família e os costumes que sustentam a ordem social.",
     "vector": null,
-    "countryId": "eua-texas",
+    "countryId": "estados-unidos",
     "personalityId": "goldwater",
     "religions": [
       "catholic",
@@ -1195,8 +1135,6 @@
     "description": "Vertente que busca a igualdade de gênero por meio da liberdade individual e do mercado, e não do Estado, defendendo autonomia, direitos iguais e o fim de restrições legais sobre as escolhas das mulheres.",
     "phrase": "Quero que mulheres conquistem igualdade pela liberdade individual e pelo mercado, sem tutela do Estado sobre seus corpos e suas escolhas.",
     "vector": null,
-    "countryId": "eua-california",
-    "personalityId": "ezra-heywood",
     "religions": [],
     "regions": []
   },
@@ -1207,8 +1145,6 @@
     "description": "Corrente que rejeita o Estado mas preserva tradição, religião e valores comunitários, defendendo uma ordem social espontânea baseada em costumes, família e autoridade natural em vez do poder político central.",
     "phrase": "Quero abolir o poder político central e viver sob costumes, família e autoridade natural, numa ordem espontânea que preserva tradição e fé.",
     "vector": null,
-    "countryId": "islandia-medieval",
-    "personalityId": "hoppe",
     "religions": [
       "catholic",
       "protestant",
@@ -1229,7 +1165,6 @@
     "description": "Síntese entre anarquismo e distributismo que defende a ampla distribuição da propriedade e a produção em pequena escala, com comunidades e cooperativas autônomas organizadas sem Estado nem grandes monopólios.",
     "phrase": "Quero propriedade amplamente distribuída entre cooperativas e comunidades autônomas, produzindo em pequena escala sem Estado nem monopólios.",
     "vector": null,
-    "countryId": "costa-rica",
     "personalityId": "peter-maurin",
     "religions": [
       "catholic",
@@ -1246,8 +1181,6 @@
     "description": "Posição política que busca o equilíbrio entre esquerda e direita, valorizando moderação, pragmatismo e consenso, e combinando elementos de diferentes correntes para evitar extremos e favorecer reformas graduais.",
     "phrase": "Quero moderação e pragmatismo entre esquerda e direita, combinando o melhor de cada corrente em reformas graduais que evitam extremos.",
     "vector": null,
-    "countryId": "suica",
-    "personalityId": "macron",
     "religions": [],
     "regions": []
   },
@@ -1265,12 +1198,12 @@
   },
   {
     "id": "positivismo",
+    "countryId": "franca",
     "name": "Positivismo",
     "category": "Terceira Posição",
     "description": "Corrente inspirada em Auguste Comte que confia na ciência e na razão para organizar a sociedade, defendendo ordem, progresso e administração técnica guiada pelo conhecimento em lugar da metafísica e da tradição.",
     "phrase": "Quero uma sociedade regida pela ordem e o progresso, administrada por técnicos que substituem a tradição e a metafísica pela ciência.",
     "vector": null,
-    "countryId": "brasil-era-vargas",
     "personalityId": "comte",
     "religions": [],
     "regions": []
@@ -1282,8 +1215,6 @@
     "description": "Vertente conservadora que defende ordem, tradição e instituições sem fundamentá-las na religião, apoiando valores culturais e estabilidade social a partir de argumentos laicos, históricos e pragmáticos.",
     "phrase": "Quero uma sociedade que preserve tradição e instituições por argumentos laicos e históricos, sem apelar à religião para isso.",
     "vector": null,
-    "countryId": "tchequia",
-    "personalityId": "masaryk",
     "religions": [],
     "regions": []
   },
@@ -1294,8 +1225,6 @@
     "description": "Corrente que une a fé cristã à defesa de justiça social, direitos e reformas, vendo no Evangelho um chamado à solidariedade, à igualdade e ao cuidado com os pobres e marginalizados da sociedade e do mundo.",
     "phrase": "Quero uma sociedade guiada pelo Evangelho como chamado à justiça social, à solidariedade e ao cuidado com os pobres.",
     "vector": null,
-    "countryId": "brasil",
-    "personalityId": "leonardo-boff",
     "religions": [
       "catholic",
       "protestant",
@@ -1311,7 +1240,7 @@
     "description": "Modelo inspirado no regime de Park Chung-hee, que combina industrialização dirigida pelo Estado, crédito a empresas privadas e planejamento com repressão política anticomunista.",
     "phrase": "Quero um Estado desenvolvimentista que direcione crédito e indústria privada, impondo ordem política em nome do progresso nacional.",
     "vector": null,
-    "countryId": "coreia-do-sul",
+    "countryId": "coreia-do-sul-de-park-chung-hee",
     "personalityId": "park-chung-hee",
     "religions": [],
     "regions": []
@@ -1323,7 +1252,7 @@
     "description": "Modelo em que o Estado dirige a industrialização e o crescimento econômico por meio de planejamento, investimento público e proteção da indústria, buscando superar o atraso e a dependência externa da nação.",
     "phrase": "Quero um Estado que dirija a industrialização por planos e investimento público, protegendo a indústria contra a dependência externa.",
     "vector": null,
-    "countryId": "coreia-do-sul",
+    "countryId": "coreia-do-sul-de-park-chung-hee",
     "personalityId": "park-chung-hee",
     "religions": [],
     "regions": []
@@ -1335,8 +1264,6 @@
     "description": "Doutrina geopolítica da aliança entre EUA, Canadá e Europa em torno da OTAN e da UE, que defende a expansão da aliança para o leste e o uso do poder militar ocidental para difundir a democracia liberal e o livre mercado contra Rússia e China.",
     "phrase": "Quero o Ocidente unido na OTAN e na UE, expandindo a aliança e usando a força militar para difundir democracia liberal e livre mercado.",
     "vector": null,
-    "countryId": "eua-washington-dc",
-    "personalityId": "winston-churchill",
     "religions": [],
     "regions": []
   },
@@ -1347,8 +1274,6 @@
     "description": "Variante unitária do neorreacionarismo: um CEO-monarca absoluto governa um Estado centralizado com dados e tecnologia securitária (vigilância, IA), sob capitalismo de mercado, propriedade privada e livre empresa, em nome da estabilidade e da eficiência.",
     "phrase": "Quero um monarca absoluto com mentalidade de CEO, governando um Estado unitário com dados e tecnologia de segurança e deixando o mercado livre.",
     "vector": null,
-    "countryId": "emirados-arabes-unidos",
-    "personalityId": "peter-thiel",
     "religions": [],
     "regions": []
   },
@@ -1359,8 +1284,6 @@
     "description": "Vertente progressista de direita que une capitalismo e culto ao progresso tecnológico a uma cultura socialmente progressista, pragmática e secular, confiando o rumo da sociedade a uma elite técnica em vez da democracia de massas.",
     "phrase": "Quero uma sociedade secular e progressista impulsionada pelo culto ao progresso tecnológico, guiada por uma elite técnica acima da democracia de massas.",
     "vector": null,
-    "countryId": "eua-california",
-    "personalityId": "elon-musk",
     "religions": [],
     "regions": []
   },
@@ -1371,8 +1294,6 @@
     "description": "Vertente que une ditadura do proletariado ao aceleracionismo tecnológico, defendendo partido revolucionário, planejamento por dados, automação e propriedade coletiva para conduzir a transição ao comunismo.",
     "phrase": "Quero uma sociedade sob ditadura do proletariado, com planejamento algorítmico, automação e propriedade coletiva rumo ao comunismo.",
     "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "lenin",
     "religions": [],
     "regions": []
   },
@@ -1383,8 +1304,6 @@
     "description": "Corrente que une o autoritarismo totalitário do fascismo à vigilância digital, à inteligência artificial e ao controle tecnológico da população, usando a técnica para garantir ordem e unidade nacional.",
     "phrase": "Quero um Estado forte e totalitário que use vigilância digital e inteligência artificial para garantir a ordem e a unidade da nação.",
     "vector": null,
-    "countryId": "china",
-    "personalityId": "marinetti",
     "religions": [],
     "regions": []
   },
@@ -1395,7 +1314,7 @@
     "description": "Corrente que combina economia de mercado, propriedade privada, abertura comercial e tecnocracia com baixa participação democrática, defendendo que um Estado forte e eficiente preserve ordem, estabilidade e crescimento.",
     "phrase": "Quero uma economia de mercado e tecnocrática, com baixa participação democrática, sob um Estado forte que garanta ordem e crescimento.",
     "vector": null,
-    "countryId": "singapura",
+    "countryId": "singapura-de-lee-kuan-yew",
     "personalityId": "lee-kuan-yew",
     "religions": [],
     "regions": []
@@ -1407,8 +1326,6 @@
     "description": "Corrente que une soberania nacional, proteção econômica e integração popular a reformas sociais progressistas, buscando um Estado capaz de defender a nação enquanto amplia direitos, igualdade e inclusão.",
     "phrase": "Quero uma nação soberana e protegida economicamente que amplie direitos e igualdade por meio de reformas sociais progressistas.",
     "vector": null,
-    "countryId": "brasil",
-    "personalityId": "bresser-pereira",
     "religions": [],
     "regions": []
   },
@@ -1419,8 +1336,6 @@
     "description": "Corrente que une ecologia radical, autoritarismo e nacionalismo orgânico, defendendo controle populacional, preservação ambiental imposta pelo Estado e subordinação das liberdades individuais à sobrevivência da comunidade nacional.",
     "phrase": "Quero uma comunidade nacional orgânica em harmonia com a terra, que ponha a preservação ambiental e a sobrevivência do povo acima das liberdades individuais.",
     "vector": null,
-    "countryId": "imperio-alemao",
-    "personalityId": "martin-heidegger",
     "religions": [],
     "regions": []
   },
@@ -1443,7 +1358,7 @@
     "description": "Projeto latino-americano que combina nacionalismo popular, anti-imperialismo, redistribuição social e forte liderança presidencial, usando o Estado e recursos estratégicos para promover soberania e inclusão popular.",
     "phrase": "Quero uma pátria soberana sob liderança presidencial forte, que use recursos estratégicos estatizados para redistribuição e inclusão popular.",
     "vector": null,
-    "countryId": "venezuela",
+    "countryId": "venezuela-de-chavez",
     "personalityId": "hugo-chavez",
     "religions": [],
     "regions": [
@@ -1458,7 +1373,6 @@
     "phrase": "Quero uma nação industrializada por planejamento estatal forte, protegendo empresas nacionais e articulando governo, ciência e indústria.",
     "vector": null,
     "countryId": "brasil-era-vargas",
-    "personalityId": "eneas-carneiro",
     "religions": [],
     "regions": []
   },
@@ -1495,7 +1409,6 @@
     "description": "Corrente socialista nascida das lutas de libertação nacional na África, Ásia e América Latina, defende soberania econômica, nacionalização dos recursos, não alinhamento entre as potências e solidariedade dos povos do Sul global contra o imperialismo.",
     "phrase": "Quero um povo liberto do imperialismo, com recursos nacionalizados e solidariedade entre as nações do Sul global.",
     "vector": null,
-    "countryId": "egito-de-nasser",
     "personalityId": "frantz-fanon",
     "religions": [],
     "regions": []
@@ -1507,8 +1420,6 @@
     "description": "Vertente que combina o estágio final do comunismo à aceleração tecnológica, usando automação e IA para superar a escassez, o trabalho necessário e a propriedade privada.",
     "phrase": "Quero uma sociedade sem classes e de abundância, onde automação e IA superem a escassez, o trabalho necessário e a propriedade privada.",
     "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "karl-marx",
     "religions": [],
     "regions": []
   },
@@ -1519,8 +1430,6 @@
     "description": "Anarquismo tecnológico que propõe abolir o Estado por automação, energia abundante, redes descentralizadas e comunidades voluntárias autogeridas com ferramentas digitais e produção local livre.",
     "phrase": "Quero comunidades autogeridas sem Estado, libertadas pela automação e energia abundante, produzindo localmente em redes livres.",
     "vector": null,
-    "countryId": "rojava",
-    "personalityId": "bookchin",
     "religions": [],
     "regions": []
   },
@@ -1531,8 +1440,6 @@
     "description": "Corrente que funde cristianismo tradicional e aceleração tecnológica, defendendo que inteligência artificial, indústria e poder nacional sejam impulsionados sem freios como missão civilizatória contra a decadência secular.",
     "phrase": "Quero acelerar a tecnologia e o poder nacional sob valores cristãos tradicionais, sem freios progressistas nem decadência secular.",
     "vector": null,
-    "countryId": "eua-texas",
-    "personalityId": "peter-thiel",
     "religions": [
       "catholic",
       "protestant",
@@ -1570,8 +1477,6 @@
     "description": "Corrente que mobiliza o povo contra elites econômicas, defendendo redistribuição, controle público, soberania nacional, democracia plebiscitária e políticas sociais amplas em linguagem antiestablishment e popular.",
     "phrase": "Quero o povo mobilizado contra as elites econômicas, com plebiscitos populares e o Estado redistribuindo riqueza aos de baixo.",
     "vector": null,
-    "countryId": "bolivia",
-    "personalityId": "evo-morales",
     "religions": [],
     "regions": []
   },
@@ -1582,8 +1487,6 @@
     "description": "Vertente centrista pró-mercado que combina responsabilidade fiscal, democracia liberal, abertura internacional moderada e reformas institucionais, rejeitando tanto estatismo amplo quanto radicalismo libertário como programa político.",
     "phrase": "Quero uma democracia liberal fiscalmente responsável, aberta ao mundo, longe do estatismo pesado e do radicalismo libertário.",
     "vector": null,
-    "countryId": "chile",
-    "personalityId": "fernando-henrique-cardoso",
     "religions": [],
     "regions": []
   },
@@ -1594,8 +1497,6 @@
     "description": "Vertente centrista que combina moderação econômica e respeito institucional com conservadorismo social, valorizando família, religião, ordem e mudança gradual sem aderir à direita autoritária ou ao radicalismo populista.",
     "phrase": "Quero uma sociedade que preserve família, religião e ordem, mudando aos poucos sem aderir a populismos ou autoritarismos.",
     "vector": null,
-    "countryId": "austria",
-    "personalityId": "benjamin-disraeli",
     "religions": [],
     "regions": []
   },
@@ -1605,8 +1506,6 @@
     "category": "Direita",
     "description": "Corrente de direita que combina livre mercado, livre comércio e Estado limitado com forte identidade nacional, assimilação cultural, valores tradicionais e religiosos e defesa militar robusta.",
     "phrase": "Quero uma nação de identidade forte e mercado livre, com fronteiras assimilacionistas, tradição religiosa e defesa militar robusta.",
-    "countryId": "reino-unido-vitoriano-imperio-britanico",
-    "personalityId": "william-f-buckley",
     "religions": [
       "catholic",
       "protestant",
@@ -1626,7 +1525,6 @@
     "category": "Extrema Direita",
     "description": "Doutrina cunhada por Guillaume Faye que funde valores arcaicos, hierárquicos e tradicionalistas, com a adoção irrestrita de tecnologia avançada, defendendo que um colapso civilizacional iminente forçará a humanidade a combinar ordem social tribal com ciência hipermoderna.",
     "phrase": "Quero uma ordem tribal e hierárquica renascida do colapso, fundindo tradições arcaicas com ciência hipermoderna e tecnologia irrestrita.",
-    "countryId": "russia",
     "personalityId": "guillaume-faye",
     "religions": [
       "other"
@@ -1640,8 +1538,6 @@
     "description": "Vertente pragmática que prioriza ajuste fiscal, estabilidade econômica e governabilidade por meio de amplas coalizões, aceitando reformas de mercado e concessões políticas em nome de resultados de curto e médio prazo.",
     "phrase": "Quero governabilidade por ampla coalizão, com ajuste fiscal e reformas de mercado aceitas em troca de estabilidade e resultados rápidos.",
     "vector": null,
-    "countryId": "eua-washington-dc",
-    "personalityId": "michel-temer",
     "religions": [],
     "regions": []
   },
@@ -1653,7 +1549,6 @@
     "phrase": "Quero uma nação poderosa que amplie seu território e sua influência no mundo, apoiada em forte capacidade militar e econômica.",
     "vector": null,
     "countryId": "reino-unido-vitoriano-imperio-britanico",
-    "personalityId": "napoleao-bonaparte",
     "religions": [
       "catholic",
       "protestant",
@@ -1674,7 +1569,6 @@
     "description": "Doutrina que organiza o Estado pela divisão constitucional de poder entre um governo central e unidades regionais autônomas, como cantões ou estados, com competências próprias, cortes independentes e freios mútuos contra a concentração excessiva de poder.",
     "phrase": "Quero o poder dividido por constituição entre governo central e estados autônomos, com cortes independentes freando qualquer concentração excessiva.",
     "vector": null,
-    "countryId": "suica",
     "personalityId": "james-madison",
     "religions": [],
     "regions": []
@@ -1686,7 +1580,6 @@
     "description": "Síntese tecnossocialista pós-capitalista que acelera IA, automação e cibernética para reduzir o trabalho obrigatório, socializar abundância e planejar uma economia além do capital; combina universalismo e desmercantilização com transformação social radicalmente progressista.",
     "phrase": "Quero acelerar IA e automação, socializar a abundância, superar o capitalismo e libertar a vida do trabalho obrigatório e das hierarquias tradicionais.",
     "vector": null,
-    "countryId": "eua-california",
     "personalityId": "srnicek",
     "religions": [],
     "regions": []
@@ -1698,8 +1591,8 @@
     "description": "Plataforma do Partido Republicano, que combina segurança de fronteira e deportações, tarifas e protecionismo industrial, corte de impostos e desregulação, defesa do porte de armas, valores religiosos tradicionais e devolução do aborto aos estados.",
     "phrase": "Quero fronteira segura com deportações, tarifas protegendo a indústria, corte de impostos, porte de armas e valores religiosos como bandeira nacional.",
     "vector": null,
-    "countryId": "eua-florida",
-    "personalityId": "donald-trump",
+    "countryId": "estados-unidos",
+    "personalityId": "william-f-buckley",
     "religions": [
       "catholic",
       "protestant",
@@ -1717,8 +1610,6 @@
     "description": "Doutrina da democracia militante, que autoriza o Estado democrático a restringir os inimigos da própria democracia, banindo partidos antissistema, vigiando extremistas e mantendo serviço militar e segurança reforçada para defender a ordem constitucional.",
     "phrase": "Quero uma democracia militante que vigie extremistas, bane partidos antissistema e mantenha serviço militar para blindar a ordem constitucional.",
     "vector": null,
-    "countryId": "coreia-do-sul",
-    "personalityId": "konrad-adenauer",
     "religions": [],
     "regions": []
   },
@@ -1729,8 +1620,6 @@
     "description": "Neutralidade armada que recusa alianças, intervenções e projeção externa, mas sustenta forças armadas robustas, serviço obrigatório e defesa territorial preparada, tratando o poderio militar como garantia de não ser arrastado a guerras alheias.",
     "phrase": "Quero neutralidade armada, sem alianças nem intervenções externas, mas com forças armadas robustas e serviço obrigatório defendendo o território.",
     "vector": null,
-    "countryId": "finlandia",
-    "personalityId": "tito",
     "religions": [],
     "regions": []
   },
@@ -1741,8 +1630,6 @@
     "description": "Teocracia dirigida por autoridade clerical sem soberania popular, que consagra de cima uma moral progressista como mandamento divino: igualdade de gênero, libertação sexual, ecologia sagrada e ruptura com o costume herdado, visto como superstição a ser reformada.",
     "phrase": "Quero uma liderança religiosa que consagre, como mandamento divino, igualdade de gênero e libertação sexual, em ruptura com o costume herdado.",
     "vector": null,
-    "countryId": "genebra-calvinista",
-    "personalityId": "joao-calvino",
     "religions": [
       "catholic",
       "protestant",
@@ -1763,8 +1650,6 @@
     "description": "Conservadorismo integralmente secular que rejeita fé e clero, mas defende hierarquia, família, autoridade, nação e costumes herdados como bens civilizatórios, tratando a moral tradicional como necessidade social e não como mandamento divino.",
     "phrase": "Quero uma nação sem fé nem clero, mas fiel à hierarquia, à família e aos costumes herdados como bens civilizatórios, não como mandamento religioso.",
     "vector": null,
-    "countryId": "franca",
-    "personalityId": "nietzsche",
     "religions": [],
     "regions": []
   },
@@ -1775,8 +1660,6 @@
     "description": "Doutrina que combina livre iniciativa e concorrência no mercado interno com muralha tarifária externa, subsídio à indústria nascente, banco nacional, infraestrutura pública e superávit comercial como fonte de poder nacional.",
     "phrase": "Quero livre concorrência dentro de casa protegida por muralha tarifária externa, com banco nacional e subsídio à indústria nascente gerando superávit.",
     "vector": null,
-    "countryId": "estados-unidos",
-    "personalityId": "alexander-hamilton",
     "religions": [],
     "regions": []
   },
@@ -1788,7 +1671,6 @@
     "phrase": "Quero um império que conquiste por autocracia militar, mas governe os povos súditos com autonomia comunitária e tolerância religiosa administrada.",
     "vector": null,
     "countryId": "imperio-otomano",
-    "personalityId": "justiniano-i",
     "religions": [
       "catholic",
       "protestant",
@@ -1826,12 +1708,12 @@
   },
   {
     "id": "aristotelismo",
+    "countryId": "atenas-democratica",
     "name": "Aristotelismo",
     "category": "Direita",
     "description": "Filosofia política de Aristóteles, que defende uma constituição mista de elementos monárquicos, aristocráticos e populares para evitar tanto a tirania quanto a democracia radical, reservando a cidadania plena a quem tem virtude, propriedade e formação para deliberar.",
     "phrase": "Quero uma constituição mista de monarquia, aristocracia e povo, com cidadania plena reservada a quem tem virtude e propriedade.",
     "vector": null,
-    "countryId": "republica-de-veneza",
     "personalityId": "aristoteles",
     "religions": [
       "other"
@@ -1845,8 +1727,6 @@
     "description": "Modelo de microestado dinástico que troca soberania política por prosperidade: príncipe hereditário com poder real, tributação mínima, sigilo e serviços financeiros como base da renda, abertura a capital e residentes estrangeiros, sem exército próprio.",
     "phrase": "Quero um principado hereditário sem exército, de tributos mínimos e sigilo bancário, vivendo de finanças e capital estrangeiro.",
     "vector": null,
-    "countryId": "monaco",
-    "personalityId": "curtis-yarvin",
     "religions": [],
     "regions": []
   },
@@ -1857,7 +1737,6 @@
     "description": "Liberalismo anterior à democracia de massas: garante liberdade civil, propriedade, imprensa livre e Estado enxuto, mas restringe o voto a proprietários instruídos, temendo que a soberania popular ilimitada destrua as próprias liberdades que protege.",
     "phrase": "Quero liberdades civis, imprensa livre e Estado enxuto, mas com voto restrito a proprietários instruídos que zelem por elas.",
     "vector": null,
-    "countryId": "reino-unido",
     "personalityId": "benjamin-constant",
     "religions": [],
     "regions": []
@@ -1869,8 +1748,6 @@
     "description": "Doutrina que separa autoridade política de controle social: defende poder executivo concentrado e não eleito, insulado do voto popular, que em troca garante liberdade civil, privacidade e mínima interferência do Estado nos costumes e na vida privada do indivíduo.",
     "phrase": "Quero um executivo forte e insulado do voto popular que, em troca, garanta liberdade civil e não interfira nos costumes privados.",
     "vector": null,
-    "countryId": "singapura",
-    "personalityId": "h-l-mencken",
     "religions": [],
     "regions": []
   },
@@ -1881,7 +1758,7 @@
     "description": "Corrente que vê o Estado unitário e centralizado como garantidor da liberdade individual: leis uniformes, laicidade e cidadania única desmontam privilégios locais, clericais e corporativos que oprimiriam o indivíduo na ausência de um poder nacional forte.",
     "phrase": "Quero uma república unitária de leis uniformes e laicas, que desmonte privilégios locais e clericais em nome do cidadão.",
     "vector": null,
-    "countryId": "franca",
+    "countryId": "primeira-republica-francesa",
     "personalityId": "georges-danton",
     "religions": [],
     "regions": []
@@ -1893,8 +1770,6 @@
     "description": "Doutrina que combina Estado mínimo em impostos, regulação e costumes com forças armadas fortes e cidadão armado: a defesa nacional é a única função estatal ampliada, tratada como condição da liberdade civil e não como sua exceção.",
     "phrase": "Quero um Estado mínimo em impostos e costumes, mas com forças armadas fortes e cidadão armado como base da liberdade civil.",
     "vector": null,
-    "countryId": "estados-unidos",
-    "personalityId": "goldwater",
     "religions": [],
     "regions": []
   },
@@ -1919,7 +1794,7 @@
     "description": "Corrente que rejeita a via parlamentar e reformista, apostando na greve geral e no mito mobilizador: a ação direta dos sindicatos e a violência proletária devem destruir o Estado e a burguesia decadente.",
     "phrase": "Quero que a greve geral e a ação direta dos sindicatos destruam o Estado e a burguesia, sem parlamento nem reformismo.",
     "vector": null,
-    "countryId": "franca",
+    "countryId": "terceira-republica-francesa",
     "personalityId": "sorel",
     "religions": [],
     "regions": []
@@ -1945,7 +1820,7 @@
     "description": "Corrente socialista que busca emancipar os trabalhadores por meio do próprio Estado nacional, com sufrágio universal, cooperativas de produção financiadas por fundos públicos e recusa explícita da via revolucionária.",
     "phrase": "Quero emancipar o trabalhador pelo sufrágio universal e cooperativas financiadas pelo próprio Estado nacional, sem via revolucionária.",
     "vector": null,
-    "countryId": "alemanha",
+    "countryId": "prussia",
     "personalityId": "ferdinand-lassalle",
     "religions": [],
     "regions": []
@@ -1957,8 +1832,6 @@
     "description": "Modelo dos Tigres Asiáticos (Singapura, Coreia do Sul, Taiwan, Hong Kong): defende livre mercado, comércio exterior e iniciativa privada como motores do crescimento, combinados a um Estado tecnocrático ativo que planeja infraestrutura, educação e industrialização estratégica, sem chegar ao protecionismo fechado nem ao controle autoritário duro.",
     "phrase": "Quero livre mercado e comércio exterior como motores do crescimento, guiados por um Estado tecnocrata que planeja infraestrutura e educação.",
     "vector": null,
-    "countryId": "taiwan",
-    "personalityId": "lee-teng-hui",
     "religions": [],
     "regions": []
   },
@@ -1969,8 +1842,6 @@
     "description": "Doutrina do governo dos melhores, que confia o poder a uma minoria qualificada por virtude, educação ou nascimento, rejeitando a igualdade política e o governo da maioria, que vê como risco para a competência.",
     "phrase": "Quero o governo confiado a uma minoria qualificada por virtude e nascimento, com limites ao poder da maioria e prioridade à competência.",
     "vector": null,
-    "countryId": "republica-de-veneza",
-    "personalityId": "platao",
     "religions": [],
     "regions": []
   },
@@ -1981,7 +1852,6 @@
     "description": "Corrente de matriz nietzschiana que rejeita a moral igualitária como ressentimento de rebanho, defendendo hierarquia de valores, criação aristócrata de sentido e afirmação trágica da vida após a morte de Deus.",
     "phrase": "Quero afirmar a vida além da moral de rebanho, criando hierarquia aristocrática de valores após a morte de Deus.",
     "vector": null,
-    "countryId": "alemanha",
     "personalityId": "nietzsche",
     "religions": [],
     "regions": []
@@ -2037,7 +1907,6 @@
     "description": "Filosofia política de Kant, que funda a legitimidade do Estado na autonomia da razão e no império da lei, defendendo um republicanismo representativo moderado e uma federação de Estados livres como caminho para a paz perpétua.",
     "phrase": "Quero uma república fundada na autonomia da razão e no império da lei, com Estados livres unidos numa federação pela paz perpétua.",
     "vector": null,
-    "countryId": "alemanha",
     "personalityId": "immanuel-kant",
     "religions": [],
     "regions": []
@@ -2049,7 +1918,7 @@
     "description": "Método dialético de Sócrates, que examina crenças pelo questionamento racional e busca da virtude, desconfia da política de massas e da retórica dos demagogos, mas mantém respeito ao império da lei da cidade.",
     "phrase": "Quero uma cidade que examine suas crenças pelo diálogo racional e busque a virtude, desconfiando de demagogos, mas obediente às leis da polis.",
     "vector": null,
-    "countryId": "republica-de-veneza",
+    "countryId": "atenas-democratica",
     "personalityId": "socrates",
     "religions": [],
     "regions": []
@@ -2061,7 +1930,6 @@
     "description": "Doutrina original de Marx, que analisa a história como luta de classes e prevê a superação do capitalismo pela revolução do proletariado, com abolição da propriedade privada dos meios de produção e forte crítica à religião.",
     "phrase": "Quero a revolução do proletariado, abolindo a propriedade privada dos meios de produção e superando a religião como ópio do povo.",
     "vector": null,
-    "countryId": "alemanha",
     "personalityId": "karl-marx",
     "religions": [],
     "regions": []
@@ -2073,7 +1941,7 @@
     "description": "Filosofia política de Platão, que confia o governo da cidade a uma elite filosófica formada pela virtude e pelo conhecimento, com forte controle sobre educação, propriedade e costumes em nome da justiça e da harmonia social.",
     "phrase": "Quero uma cidade governada por filósofos-reis, com guardiões educados na virtude e controle rígido sobre propriedade e costumes.",
     "vector": null,
-    "countryId": "republica-de-veneza",
+    "countryId": "atenas-democratica",
     "personalityId": "platao",
     "religions": [
       "other"
@@ -2088,7 +1956,7 @@
     "phrase": "Quero uma pólis de assembleia soberana e cargos por sorteio entre cidadãos livres, reservando a cidadania de sangue aos homens da cidade.",
     "vector": null,
     "countryId": "atenas-democratica",
-    "personalityId": "socrates",
+    "personalityId": "pericles",
     "religions": [
       "other"
     ],
@@ -2127,8 +1995,6 @@
     "description": "Síntese dos Tigres Asiáticos: confia o governo a uma elite técnica recrutada por mérito e insulada do voto, guiada por resultado em vez de doutrina, combinando livre comércio, mercado aberto, baixa tributação, ordem pública rígida e planejamento estatal.",
     "phrase": "Quero um governo de elite técnica recrutada por mérito, insulada do voto popular, guiando livre comércio e ordem pública com resultados, não doutrina.",
     "vector": null,
-    "countryId": "singapura",
-    "personalityId": "lee-kuan-yew",
     "religions": [],
     "regions": []
   },
@@ -2139,8 +2005,6 @@
     "description": "Doutrina justicialista de Juan e Eva Perón que une soberania política, independência econômica e justiça social, com sindicatos da CGT, estatizações, industrialização protegida, catolicismo social e líder carismático acima dos partidos.",
     "phrase": "Quero o operário organizado em sindicatos fortes, com salário digno e indústria nacional protegida, sob líder firme, fé e família.",
     "vector": null,
-    "countryId": "argentina-peronista",
-    "personalityId": "peron",
     "religions": [
       "catholic",
       "other"
@@ -2170,7 +2034,6 @@
     "description": "Tradição republicana que idealiza o pequeno agricultor proprietário como base da virtude cívica e da liberdade, defendendo ampla distribuição de terras, governo limitado e descentralizado, e desconfiança de bancos, dívida pública, indústria e grandes cidades.",
     "phrase": "Quero uma república de pequenos fazendeiros donos de sua terra, descentralizada e sem bancos nem dívida pública, longe de fábricas e cidades.",
     "vector": null,
-    "countryId": "estados-unidos",
     "personalityId": "thomas-jefferson",
     "religions": [],
     "regions": []
@@ -2194,8 +2057,6 @@
     "description": "Vertente neorreacionária que rejeita a democracia em favor de microestados administrados como empresas. Defende competição entre jurisdições, livre mercado, direito de saída e inovação tecnológica como critérios de governo.",
     "phrase": "Quero cidades-empresa concorrentes, governadas por acionistas e abertas à saída, onde mercados e tecnologia premiem eficiência.",
     "vector": null,
-    "countryId": "singapura",
-    "personalityId": "peter-thiel",
     "religions": [],
     "regions": []
   },
@@ -2206,7 +2067,6 @@
     "description": "Revitalização do pensamento de Tomás de Aquino a partir de 1879 (Leão XIII), com Maritain e Gilson. Funda a política na lei natural, no bem comum e na subsidiariedade, defende governo misto, propriedade com função social e guerra justa, sob a fé católica.",
     "phrase": "Quero uma ordem política guiada pela lei natural e pelo bem comum, com governo misto e subsidiariedade, onde fé e razão inspirem as leis.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
     "personalityId": "tomas-de-aquino",
     "religions": [
       "catholic",
@@ -2242,7 +2102,7 @@
     "phrase": "Quero superar o capitalismo pelo voto, com grandes empresas sob propriedade social, cooperativas e democracia no local de trabalho, sem partido único.",
     "vector": null,
     "countryId": "chile-de-allende",
-    "personalityId": "bernie-sanders",
+    "personalityId": "allende",
     "religions": [],
     "regions": []
   },
@@ -2253,8 +2113,8 @@
     "description": "Renovação da centro-esquerda nos anos 1990, com Blair, Clinton e Giddens, que aceita o mercado globalizado e a disciplina fiscal, troca assistência por ativação para o trabalho, é dura com o crime e apoia intervenções liberais.",
     "phrase": "Quero um mercado globalizado com um Estado que invista em educação, troque assistência por trabalho e seja duro com o crime e suas causas.",
     "vector": null,
-    "countryId": "reino-unido",
-    "personalityId": "bill-clinton",
+    "countryId": "reino-unido-de-tony-blair",
+    "personalityId": "tony-blair",
     "religions": [],
     "regions": []
   },
@@ -2266,7 +2126,6 @@
     "phrase": "Quero uma república cristã de comunidades locais e estados soberanos, fronteiras fechadas, indústria nacional protegida e nenhuma guerra por império.",
     "vector": null,
     "countryId": "estados-unidos",
-    "personalityId": "gk-chesterton",
     "religions": [
       "catholic",
       "protestant",
@@ -2330,7 +2189,6 @@
     "description": "Vertente ambiental inspirada em Garrett Hardin que relaciona pressão populacional e esgotamento dos recursos comuns. Defende limites coletivamente impostos ao uso desses recursos e políticas restritivas de crescimento demográfico.",
     "phrase": "Quero preservar recursos limitados com regras firmes para os bens comuns e limites ao crescimento populacional.",
     "vector": null,
-    "countryId": "estados-unidos",
     "personalityId": "garrett-hardin",
     "religions": [],
     "regions": []
@@ -2342,7 +2200,7 @@
     "description": "Corrente conservadora americana ligada a Ronald Reagan. Combina redução de impostos e do poder econômico federal, defesa da livre iniciativa e dos valores religiosos tradicionais com anticomunismo e fortalecimento militar.",
     "phrase": "Quero famílias e comunidades livres sob um governo federal menor, impostos baixos, empresas fortes e defesa firme contra adversários externos.",
     "vector": null,
-    "countryId": "estados-unidos",
+    "countryId": "eua-de-reagan",
     "personalityId": "ronald-reagan",
     "religions": [
       "catholic",
@@ -2361,7 +2219,6 @@
     "description": "Centrismo levado ao limite: recusa por princípio qualquer inclinação e busca equidistância exata entre todos os polos, da economia à moral, tratando cada eixo político como um ponto de equilíbrio a ser preservado.",
     "phrase": "Quero uma sociedade sem lado, um poder que nunca pende a nenhum polo e uma economia que pese Estado e mercado exatamente por igual.",
     "vector": null,
-    "countryId": "suica",
     "personalityId": "macron",
     "religions": [],
     "regions": []
@@ -2373,7 +2230,6 @@
     "description": "Aplica o Dharma à política: o rei justo de Asoka, a economia budista de Schumacher, o socialismo dhármico de Buddhadasa e a Felicidade Interna Bruta do Butão. Prioriza não violência, consumo moderado, comunidade e harmonia com a natureza.",
     "phrase": "Quero uma sociedade guiada pelo Dharma e pela não violência, com governantes justos, consumo moderado e economia comunitária em harmonia com a natureza.",
     "vector": null,
-    "countryId": "butao",
     "personalityId": "dalai-lama",
     "religions": [
       "buddhism",
@@ -2388,7 +2244,6 @@
     "description": "Corrente fundada por Max Stirner em O Único e sua Propriedade (1844), que rejeita Estado, moral, religião e direitos como fantasmas e propõe uniões voluntárias de egoístas associados só enquanto isso lhes serve.",
     "phrase": "Quero o Único livre de Deus, moral e Estado, unido a outros egoístas só enquanto lhe convém, dono apenas do que sua força sustenta.",
     "vector": null,
-    "countryId": "eua-massachusetts",
     "personalityId": "max-stirner",
     "religions": [],
     "regions": []
@@ -2414,7 +2269,7 @@
     "description": "Corrente do Partido Democrata nascida com Franklin Roosevelt que une regulação financeira, seguridade social, obras públicas e sindicatos fortes a patriotismo cívico, capitalismo preservado e liderança internacional.",
     "phrase": "Quero uma nação patriota e de fé, com governo federal forte regulando bancos, sindicatos protegidos, seguridade social e liderança no mundo.",
     "vector": null,
-    "countryId": "eua-nova-york",
+    "countryId": "eua-new-deal",
     "personalityId": "franklin-roosevelt",
     "religions": [
       "catholic",
@@ -2482,7 +2337,7 @@
     "description": "Regime revolucionário de Fidel Castro e Che Guevara, com partido único, economia estatizada, saúde e educação universais, exportação da revolução armada e o ideal do homem novo contra o imperialismo.",
     "phrase": "Quero uma revolução soberana e internacionalista, com partido único, economia planificada, saúde e educação para todos e um homem novo.",
     "vector": null,
-    "countryId": "cuba",
+    "countryId": "cuba-de-fidel-castro",
     "personalityId": "fidel-castro",
     "religions": [],
     "regions": [
@@ -2510,7 +2365,6 @@
     "description": "Corrente de Piotr Kropotkin que vê na ajuda mútua uma lei da natureza e propõe comunas federadas, integração entre agricultura e indústria, ciência a serviço de todos e ética da solidariedade sem Estado.",
     "phrase": "Quero comunas livres federadas pela ajuda mútua, unindo campo e fábrica, com tudo repartido segundo a necessidade e nenhum Estado.",
     "vector": null,
-    "countryId": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
     "personalityId": "kropotkin",
     "religions": [],
     "regions": []
@@ -2538,7 +2392,7 @@
     "description": "Corrente que organiza o socialismo a partir do campo, com partido único, coletivização em aldeias e cooperativas, autossuficiência alimentar e proteção da terra e das florestas, como a Ujamaa de Nyerere.",
     "phrase": "Quero o socialismo construído a partir do campo, com aldeias coletivas, comida produzida em casa, florestas protegidas e um partido que guie a nação.",
     "vector": null,
-    "countryId": "burkina-faso-de-sankara",
+    "countryId": "tanzania-de-nyerere",
     "personalityId": "julius-nyerere",
     "religions": [],
     "regions": []
@@ -2562,7 +2416,7 @@
     "description": "Tradição de poder imperial romano que, de Júlio César a Augusto, Nero, Marco Aurélio e Justiniano, concentra exército, lei e administração no governante, preservando instituições, abastecimento popular e soberania sobre império diverso.",
     "phrase": "Quero um império sob um só comando, sustentado pelo exército, pela lei e pelos deuses da cidade, com pão para o povo e fronteiras defendidas.",
     "vector": null,
-    "countryId": "imperio-romano",
+    "countryId": "roma-republicana",
     "personalityId": "julio-cesar",
     "religions": [
       "other"
@@ -2641,8 +2495,7 @@
     "description": "Corrente de John Zerzan e Ted Kaczynski que vê a civilização industrial e a própria agricultura como raiz da dominação, defendendo o fim da tecnologia moderna e o retorno a comunidades pequenas de caçadores-coletores sem Estado.",
     "phrase": "Quero abolir Estado, indústria e agricultura para viver em pequenas comunidades autônomas, livres da tecnologia e da dominação.",
     "vector": null,
-    "countryId": "chiapas",
-    "personalityId": "ted-kaczynski",
+    "personalityId": "john-zerzan",
     "religions": [],
     "regions": []
   },
@@ -2653,8 +2506,6 @@
     "description": "Modelo de federação de repúblicas socialistas sob partido de vanguarda, como na URSS de Lênin, que combina economia planificada e poder único com autonomia nacional, línguas e culturas locais e repúblicas federadas com direito formal de secessão.",
     "phrase": "Quero uma união de repúblicas socialistas com línguas e culturas próprias, guiada pelo partido de vanguarda e por um plano econômico comum.",
     "vector": null,
-    "countryId": "uniao-sovietica-urss",
-    "personalityId": "lenin",
     "religions": [],
     "regions": []
   },
@@ -2665,8 +2516,6 @@
     "description": "Corrente que une economia socialista estatizada e partido forte a patriotismo, família tradicional, religião como herança nacional e rejeição do progressismo cultural, vendo a pauta identitária como distração liberal diante da luta de classes.",
     "phrase": "Quero o socialismo do povo trabalhador com pátria, família e fé dos antepassados, planejado pelo partido e livre das modas liberais.",
     "vector": null,
-    "countryId": "bielorrussia",
-    "personalityId": "stalin",
     "religions": [],
     "regions": []
   },
@@ -2704,12 +2553,12 @@
   },
   {
     "id": "islamismo",
+    "countryId": "egito-de-nasser",
     "name": "Islamismo",
     "category": "Direita",
     "description": "Movimento político que defende um Estado regido pela sharia e pela identidade islâmica, nascido com a Irmandade Muçulmana de Hassan al-Banna e Sayyid Qutb, unindo ativismo de massas, assistência social religiosa e rejeição do secularismo ocidental.",
     "phrase": "Quero uma sociedade islâmica guiada pela sharia, com os fiéis organizados a partir das mesquitas e uma economia de zakat, sem usura.",
     "vector": null,
-    "countryId": "siria",
     "personalityId": "sayyid-qutb",
     "religions": [
       "sunni",
@@ -2725,8 +2574,6 @@
     "description": "Corrente que concilia islã e democracia eleitoral, com partidos religiosos conservadores que disputam eleições, defendem economia de mercado e valores muçulmanos na vida pública, como o AKP turco em seus primeiros anos e o Ennahda tunisiano.",
     "phrase": "Quero um partido muçulmano que vença eleições, proteja a família e a fé na vida pública e faça a economia de mercado crescer.",
     "vector": null,
-    "countryId": "turquia",
-    "personalityId": "muhammad-abduh",
     "religions": [
       "sunni",
       "shia",
@@ -2758,7 +2605,7 @@
     "phrase": "Quero a ummah unida acima das fronteiras sob um califado, com a lei islâmica em toda parte e o mundo muçulmano livre do domínio ocidental.",
     "vector": null,
     "countryId": "imperio-otomano",
-    "personalityId": "khomeini",
+    "personalityId": "abdulhamid-ii",
     "religions": [
       "sunni",
       "shia",
@@ -2788,8 +2635,6 @@
     "description": "Corrente reformista que reinterpreta o islã à luz da razão, dos direitos humanos e do pluralismo, defendendo democracia, igualdade de gênero, Estado não confessional e liberdade de consciência, na linha modernista de Muhammad Abduh.",
     "phrase": "Quero viver minha fé islâmica com razão e liberdade, num Estado democrático e não confessional que garanta igualdade entre homens e mulheres.",
     "vector": null,
-    "countryId": "indonesia",
-    "personalityId": "zohran-mamdani",
     "religions": [
       "sunni",
       "shia",
@@ -2805,7 +2650,6 @@
     "phrase": "Quero uma nação que proteja o Dharma e a identidade budista da maioria, com monges influentes e liderança firme.",
     "vector": null,
     "countryId": "sri-lanka",
-    "personalityId": "viktor-orban",
     "religions": [
       "buddhism",
       "only"
@@ -2820,7 +2664,7 @@
     "phrase": "Quero um Estado judeu democrático e forte na terra de Israel, que acolha todo judeu, defenda-se com as próprias armas e preserve o hebraico.",
     "vector": null,
     "countryId": "israel",
-    "personalityId": "david-ben-gurion",
+    "personalityId": "theodor-herzl",
     "religions": [
       "judaism",
       "only"
@@ -2834,7 +2678,7 @@
     "description": "Vertente socialista do sionismo que construiu o Estado de Israel por meio dos kibutzim, da central sindical Histadrut e do partido Mapai de Ben-Gurion, unindo nacionalismo judaico, trabalho coletivo na terra e Estado de bem-estar laico.",
     "phrase": "Quero erguer a nação judaica com as próprias mãos, em kibutzim e sindicatos fortes, com terra pública e Estado de bem-estar laico.",
     "vector": null,
-    "countryId": "israel",
+    "countryId": "israel-trabalhista",
     "personalityId": "david-ben-gurion",
     "religions": [
       "judaism",
@@ -2868,8 +2712,7 @@
     "description": "Vertente espanhola do tradicionalismo contrarrevolucionário, nascida nas Guerras Carlistas do século XIX sob o lema Deus, Pátria, Foros e Rei, que defende monarquia católica legitimista, unidade religiosa, foros regionais e sociedade orgânica contra o liberalismo.",
     "phrase": "Quero a Espanha católica sob o rei legítimo, com foros regionais, cortes por estamentos e grêmios, contra o liberalismo e o centralismo.",
     "vector": null,
-    "countryId": "espanha-habsburgos",
-    "personalityId": "carlos-v",
+    "countryId": "espanha",
     "religions": [
       "catholic"
     ],
@@ -2884,7 +2727,7 @@
     "description": "Variante do fascismo que funde ultranacionalismo, partido de massas e milícias à autoridade de uma Igreja nacional, com clérigos no poder, como o austrofascismo de Dollfuss, a Eslováquia do padre Tiso, a Ustaše croata e a Guarda de Ferro romena.",
     "phrase": "Quero uma nação consagrada pela Igreja, com clérigos no governo, partido único e milícias da fé, e corporações cristãs dirigindo a economia.",
     "vector": null,
-    "countryId": "espanha-franquista",
+    "countryId": "austria-corporativista",
     "personalityId": "engelbert-dollfuss",
     "religions": [
       "catholic",
@@ -2985,8 +2828,6 @@
     "description": "Mundo dividido em cidades-estado e microestados independentes que competem como num mercado, com secessão livre, direito de saída e experimentação política, das cidades livres medievais ao \"patchwork\" de Yarvin e ao seasteading.",
     "phrase": "Quero milhares de cidades-estado soberanas que competem por moradores, com secessão livre, direito de saída e cada cidade escolhendo as próprias leis.",
     "vector": null,
-    "countryId": "suica-zug",
-    "personalityId": "hoppe",
     "religions": [],
     "regions": []
   },
@@ -2997,7 +2838,6 @@
     "description": "Corrente marxista antileninista de Pannekoek, Gorter e Mattick, que defende que os próprios trabalhadores organizem a produção e o poder em conselhos operários, rejeitando partido de vanguarda, Estado e parlamentarismo.",
     "phrase": "Quero conselhos operários controlando fábricas e poder por mandatos revogáveis, sem partido de vanguarda, sem Estado e sem trabalho assalariado.",
     "vector": null,
-    "countryId": "comuna-de-paris",
     "personalityId": "anton-pannekoek",
     "religions": [],
     "regions": []
@@ -3021,7 +2861,6 @@
     "description": "Corrente de René Guénon e Julius Evola que vê a modernidade como decadência de uma tradição espiritual universal, defendendo hierarquia sagrada, castas, ordem iniciática e o primado do espírito sobre a economia e a política de massas.",
     "phrase": "Quero uma ordem sagrada e hierárquica de castas e iniciados, que ponha o espírito acima do dinheiro e da política de massas, contra a modernidade.",
     "vector": null,
-    "countryId": "sacro-imperio-romano-germanico",
     "personalityId": "julius-evola",
     "religions": [
       "other"
@@ -3035,8 +2874,6 @@
     "description": "Movimento nascido nas redes em 2022 que defende acelerar IA, energia e inovação por meio do mercado e sem regulação, tratando o avanço tecnológico como imperativo moral e rejeitando os defensores da desaceleração.",
     "phrase": "Quero acelerar IA, energia e inovação pelo mercado livre, sem regulação nem decrescimento, tratando o progresso tecnológico como dever moral.",
     "vector": null,
-    "countryId": "eua-california",
-    "personalityId": "ray-kurzweil",
     "religions": [],
     "regions": []
   },
@@ -3048,7 +2885,6 @@
     "phrase": "Quero que os cidadãos decidam as leis por referendos, iniciativas populares e revogação de mandatos, com poder descentralizado em municípios e cantões.",
     "vector": null,
     "countryId": "suica",
-    "personalityId": "thomas-jefferson",
     "religions": [],
     "regions": []
   },
@@ -3059,7 +2895,6 @@
     "description": "Corrente intelectual de Nick Land e Curtis Yarvin, que critica a democracia, o igualitarismo e a \"Catedral\" acadêmico-midiática, defende governos autocráticos e o direito de saída (exit) e inclui vertentes aceleracionistas. Críticos a associam também ao chamado realismo racial.",
     "phrase": "Quero trocar democracia e igualitarismo por soberanos fortes, hierarquia natural e microestados livres que acelerem a tecnologia, longe da Catedral acadêmico-midiática.",
     "vector": null,
-    "countryId": "singapura",
     "personalityId": "nick-land",
     "religions": [],
     "regions": []
@@ -3071,8 +2906,7 @@
     "description": "Doutrina de Curtis Yarvin que propõe governar o Estado como uma sociedade anônima: acionistas, um CEO soberano, cidadãos como clientes que podem sair, propriedade privada garantida e a política substituída por gestão.",
     "phrase": "Quero um Estado administrado como empresa, com acionistas e um CEO soberano, sem política nem eleições, onde o cidadão é cliente livre para sair.",
     "vector": null,
-    "countryId": "singapura",
-    "personalityId": "lee-kuan-yew",
+    "personalityId": "curtis-yarvin",
     "religions": [],
     "regions": []
   },
@@ -3111,8 +2945,6 @@
     "description": "Une soberania nacional e igualdade social: Estado desenvolvimentista, controle público de recursos e serviços estratégicos, proteção da indústria e mobilização popular contra o neoliberalismo e o imperialismo.",
     "phrase": "Quero ligar a autodeterminação nacional à igualdade social, mobilizar o Estado para desenvolver a economia e garantir participação popular e direitos sociais.",
     "vector": null,
-    "countryId": "brasil-era-vargas",
-    "personalityId": "bresser-pereira",
     "religions": [],
     "regions": []
   },
@@ -3123,8 +2955,6 @@
     "description": "Prioriza soberania, identidade e coesão nacionais, associando-as a posições de direita como hierarquia social, conservadorismo cultural ou restrição da imigração. As correntes variam no papel do Estado e da economia, do livre mercado ao protecionismo nacional.",
     "phrase": "Quero defender a soberania, proteger fronteiras e costumes nacionais, resguardar a produção do país e fortalecer a defesa comum.",
     "vector": null,
-    "countryId": "hungria",
-    "personalityId": "dominik-tarczynski",
     "religions": [
       "catholic",
       "protestant",
@@ -3171,19 +3001,17 @@
     "description": "Doutrina política que defende a cooperação solidária entre os povos, a superação do nacionalismo e o fortalecimento de instituições globais para a paz e o desenvolvimento comum.",
     "phrase": "Quero uma ordem global solidária e sem fronteiras fechadas, com cooperação multilateral, paz negociada e direitos humanos universais.",
     "vector": null,
-    "countryId": "suica",
-    "personalityId": "george-soros",
     "religions": [],
     "regions": []
   },
   {
     "id": "georgismo",
+    "countryId": "estados-unidos",
     "name": "Georgismo",
     "category": "Centro",
     "description": "Filosofia econômica formulada por Henry George que defende que a posse dos recursos naturais e da terra pertence a toda a comunidade, propondo um imposto único sobre o valor da terra (LVT) e a abolição de tributos sobre o trabalho e a produção.",
     "phrase": "Quero financiar a sociedade com um imposto único sobre a terra, abolindo tributos sobre a produção e o trabalho.",
     "vector": null,
-    "countryId": "hong-kong",
     "personalityId": "henry-george",
     "religions": [],
     "regions": []
@@ -3195,8 +3023,6 @@
     "description": "Fusão do distributismo com o georgismo que defende a ampla difusão da propriedade familiar produtiva aliada à captura da renda da terra via imposto fundiário, impedindo tanto o monopólio latifundiário quanto a hipertrofia coletivista do Estado.",
     "phrase": "Quero difundir a propriedade familiar produtiva e frear a especulação com imposto sobre a terra, sem monopólios nem coletivismo estatal.",
     "vector": null,
-    "countryId": "reino-unido",
-    "personalityId": "gk-chesterton",
     "religions": [
       "catholic",
       "protestant",
@@ -3211,7 +3037,7 @@
     "description": "Doutrina inspirada em Malthus que propõe conter o crescimento populacional por casamento tardio, educação e responsabilidade familiar, trocar a assistência aos pobres por incentivo ao trabalho e proteger a propriedade e a agricultura nacional.",
     "phrase": "Quero famílias responsáveis, casamento tardio e instrução moral, trocando a assistência aos pobres por incentivo ao trabalho, com propriedade e agricultura protegidas.",
     "vector": null,
-    "countryId": "reino-unido-vitoriano-imperio-britanico",
+    "countryId": "reino-unido",
     "personalityId": "thomas-malthus",
     "religions": [
       "protestant"
@@ -3225,8 +3051,6 @@
     "description": "Doutrina sincrética que propõe a abolição do Estado mantendo um monarca tradicional sem poder coercitivo, atuando como símbolo de unidade, árbitro voluntário e guardião da ordem contra a tirania.",
     "phrase": "Quero a abolição do Estado e uma ordem voluntária com propriedade privada e comunidades livres, sob a arbitragem moral de um rei tradicional.",
     "vector": null,
-    "countryId": "liechtenstein",
-    "personalityId": "hoppe",
     "religions": [],
     "regions": []
   },
@@ -3237,8 +3061,6 @@
     "description": "Transumanismo democrático que une controle público da tecnologia e justiça social, defendendo melhoramento humano, extensão radical da vida, liberdade morfológica e repartição universal dos ganhos da automação.",
     "phrase": "Quero democratizar o melhoramento humano e a longevidade, garantir liberdade sobre o próprio corpo e repartir os ganhos da automação com todos.",
     "vector": null,
-    "countryId": "suecia",
-    "personalityId": "nicolas-de-condorcet",
     "religions": [],
     "regions": []
   },
@@ -3263,7 +3085,6 @@
     "description": "Corrente que toma a vida, o élan vital de Bergson e a vontade de potência de Nietzsche como valor supremo, exaltando instinto, vigor físico, criação e heroísmo contra a decadência, a doença e o igualitarismo.",
     "phrase": "Quero a vida afirmada como valor supremo, com vigor, coragem e criação de uma elite excepcional, contra o ressentimento, a renúncia e a nivelação.",
     "vector": null,
-    "countryId": "esparta",
     "personalityId": "nietzsche",
     "religions": [],
     "regions": []
@@ -3292,8 +3113,6 @@
     "description": "Corrente que vê no poder das plataformas e das grandes empresas de tecnologia uma nova ordem feudal e a defende: um mosaico de feudos corporativos soberanos, onde o dono da nuvem governa vassalos e usuários e vive de renda, não de concorrência.",
     "phrase": "Quero um mosaico de feudos corporativos, onde o dono da plataforma governa vassalos e vive de renda, e a saída é a única garantia.",
     "vector": null,
-    "countryId": "liga-hanseatica",
-    "personalityId": "nick-land",
     "religions": [],
     "regions": []
   },
@@ -3304,8 +3123,6 @@
     "description": "Liberalismo que defende democracia, direitos individuais e economia de mercado, mas testa cada política pela evidência: aceita regulação, rede de proteção e intervenção pontual quando corrigem falhas de mercado, como na Terceira Via de Clinton.",
     "phrase": "Quero uma democracia liberal com mercado aberto e livre comércio, onde regulação e rede de proteção entram só quando a evidência mostra que funcionam.",
     "vector": null,
-    "countryId": "estados-unidos",
-    "personalityId": "bill-clinton",
     "religions": [],
     "regions": []
   },
@@ -3316,8 +3133,6 @@
     "description": "Conservadorismo que protege instituições, família e ordem sem rigidez doutrinária: admite reformas graduais e concessões para conservar o essencial, na linha de Burke e Disraeli, em vez de restaurar um passado ideal.",
     "phrase": "Quero conservar família, fé cívica e instituições por reformas graduais, com parlamento, ordem e um mercado temperado pelo dever de uma só nação.",
     "vector": null,
-    "countryId": "reino-unido",
-    "personalityId": "benjamin-disraeli",
     "religions": [
       "catholic",
       "protestant",
@@ -3338,8 +3153,6 @@
     "description": "Sistema em que uma metrópole domina territórios e povos distantes para povoá-los e extrair riquezas, impondo pacto comercial exclusivo, trabalho compulsório e hierarquia sob o pretexto de missão civilizadora ou religiosa.",
     "phrase": "Quero uma metrópole que povoe e governe colônias por governadores nomeados, com pacto comercial exclusivo, trabalho compulsório e missão civilizadora.",
     "vector": null,
-    "countryId": "imperio-portugues",
-    "personalityId": "cristovao-colombo",
     "religions": [
       "catholic",
       "protestant",
@@ -3364,8 +3177,6 @@
     "category": "Centro",
     "description": "Corrente que mantém o Estado de bem-estar, os sindicatos e a economia mista, mas defende família, nação, ordem pública e restrição à imigração, como na social-democracia dinamarquesa de Mette Frederiksen.",
     "phrase": "Quero uma nação coesa, de família, trabalho e fronteiras firmes, com democracia parlamentar, sindicatos fortes e bem-estar universal numa economia mista.",
-    "countryId": "franca",
-    "personalityId": "jacques-chirac",
     "religions": [],
     "regions": []
   },
@@ -3390,7 +3201,7 @@
     "category": "Centro",
     "description": "Movimento intelectual europeu do século XVIII que defende a razão, a ciência e a tolerância contra a superstição e o absolutismo, com direitos naturais, separação de poderes, educação e progresso como base da sociedade.",
     "phrase": "Quero uma sociedade guiada pela razão, ciência e tolerância, com direitos naturais, poderes separados e a lei acima do trono e do altar.",
-    "countryId": "franca",
+    "countryId": "reino-da-franca",
     "personalityId": "voltaire",
     "religions": [],
     "regions": []
@@ -3401,8 +3212,6 @@
     "category": "Direita",
     "description": "Síntese de livre mercado, privatizações e disciplina fiscal com valores tradicionais, lei e ordem e orgulho nacional, sob democracia parlamentar. Associada a Thatcher e Aznar, enfrenta sindicatos e o Estado de bem-estar.",
     "phrase": "Quero mercado livre, privatizações e impostos baixos, com sindicatos enfraquecidos, lei e ordem, família e orgulho nacional sob um Parlamento soberano.",
-    "countryId": "reino-unido",
-    "personalityId": "jose-maria-aznar",
     "religions": [
       "catholic",
       "protestant",
@@ -3452,7 +3261,6 @@
     "description": "Tradição socialista brasileira que reúne trabalhismo, comunismo, socialismo democrático e ecossocialismo em torno da reforma agrária, do bem-estar universal, do controle público de setores estratégicos, da justiça fiscal e do Estado indutor do desenvolvimento.",
     "phrase": "Quero uma economia planejada a serviço do povo trabalhador, com setores estratégicos em mãos públicas, reforma agrária, bem-estar universal e tributação dos mais ricos.",
     "countryId": "brasil",
-    "personalityId": "carlos-marighella",
     "religions": [],
     "regions": [
       "latam"
@@ -3464,8 +3272,6 @@
     "category": "Direita",
     "description": "Nacionalismo que une identidade nacional e religião, vendo a nação como guardiã da fé, com missão histórica de guiar outros povos, e que combina Estado forte, assimilação cultural, expansão de influência e economia dirigida ao destino nacional.",
     "phrase": "Quero uma nação que se sinta escolhida para uma missão histórica e de fé, com Estado forte, assimilação cultural, influência crescente e economia dirigida.",
-    "countryId": "japao-meiji",
-    "personalityId": "theodore-roosevelt",
     "religions": [
       "catholic",
       "protestant",
@@ -3506,8 +3312,6 @@
     "category": "Direita",
     "description": "Liberalismo que defende a democracia, o mercado livre, o Estado laico e as liberdades individuais como valores cívicos comuns, exigindo que a imigração se assimile a eles, com nação definida pela cidadania e não pela etnia ou pela religião.",
     "phrase": "Quero democracia liberal, mercado livre e Estado laico, com valores cívicos comuns assimilados por todos e cidadania acima de etnia e religião.",
-    "countryId": "estonia",
-    "personalityId": "pim-fortuyn",
     "religions": [],
     "regions": []
   },
@@ -3517,8 +3321,6 @@
     "category": "Direita",
     "description": "Conservadorismo que confia a gestão do Estado a especialistas e a uma administração meritocrática, preservando ordem, família e fé tradicional, com mercado regulado, segurança forte e modernização técnica sem ruptura.",
     "phrase": "Quero um Estado gerido por especialistas e mérito, que preserve ordem, família e fé, com mercado regulado e modernização sem ruptura.",
-    "countryId": "jordania",
-    "personalityId": "castelo-branco",
     "religions": [
       "catholic",
       "protestant",
@@ -3539,7 +3341,6 @@
     "description": "Doutrina em que o Estado dirige a economia de mercado por planejamento, grandes projetos, campeões nacionais e proteção da indústria, conduzido por uma alta burocracia técnica a serviço do interesse nacional.",
     "phrase": "Quero um Estado que oriente o mercado com planos, grandes projetos e campeões nacionais, protegendo a indústria com uma elite técnica.",
     "countryId": "franca",
-    "personalityId": "friedrich-list",
     "religions": [],
     "regions": []
   },
@@ -3581,8 +3382,6 @@
     "category": "Direita",
     "description": "Combina governo de especialistas, livre mercado sem intervenção, comércio e fronteiras abertos e cosmopolitismo, com uma economia pós-industrial movida por software e plataformas e desconfiança das paixões das massas.",
     "phrase": "Quero um governo de especialistas, com mercado livre, fronteiras abertas e comércio global, numa economia movida por software e plataformas.",
-    "countryId": "eua-california",
-    "personalityId": "ray-kurzweil",
     "religions": [],
     "regions": []
   },
@@ -3592,8 +3391,6 @@
     "category": "Terceira Posição",
     "description": "Fusão de distributismo e nacionalismo que defende pequenas propriedades familiares e cooperativas de trabalhadores, reunidas em corporações de ofício que regulam o mercado e barram monopólios, contra o capitalismo financeiro e o comunismo, com identidade nacional e fé cristã.",
     "phrase": "Quero uma nação de famílias proprietárias e comunidades enraizadas, de fé cristã e ordem corporativa, contra o grande capital e o comunismo.",
-    "countryId": "austria-corporativista",
-    "personalityId": "engelbert-dollfuss",
     "religions": [
       "catholic",
       "protestant",
@@ -3607,8 +3404,6 @@
     "category": "Centro",
     "description": "Vertente de esquerda do distributismo, inspirada na doutrina social da Igreja, que defende a propriedade distribuída entre cooperativas de trabalhadores, sindicatos e comunidades, com democracia, Estado de bem-estar e freio aos monopólios.",
     "phrase": "Quero oficinas, terras e cooperativas nas mãos de quem trabalha, com sindicatos, democracia local e proteção social contra monopólios e latifúndios.",
-    "countryId": "pais-basco",
-    "personalityId": "peter-maurin",
     "religions": [
       "catholic",
       "protestant",
@@ -3622,8 +3417,6 @@
     "category": "Direita",
     "description": "Síntese de monarquismo e distributismo que defende um rei cristão como protetor de famílias proprietárias, guildas e comunidades autônomas, unindo realeza social e subsidiariedade à ampla distribuição da propriedade contra o grande capital e o Estado socialista.",
     "phrase": "Quero um rei cristão, pai do povo, protegendo famílias proprietárias, guildas e comunidades autônomas contra o grande capital e a burocracia do Estado.",
-    "countryId": "sacro-imperio-romano-germanico",
-    "personalityId": "gk-chesterton",
     "religions": [
       "catholic",
       "protestant",
@@ -3704,8 +3497,6 @@
     "category": "Direita",
     "description": "Corrente e sistema que organiza o campo como negócio: terra privada, trabalho assalariado ou arrendamento e produção para o mercado e a exportação. Remonta à Inglaterra do fim da Idade Média e tende ao conservadorismo rural.",
     "phrase": "Quero um campo de família e fé, com a propriedade protegida pela lei e fazendas que produzam para o mercado e exportem sem amarras.",
-    "countryId": "goias",
-    "personalityId": "ronaldo-caiado",
     "religions": [
       "catholic",
       "protestant",
@@ -3725,7 +3516,7 @@
     "category": "Esquerda",
     "description": "Corrente britânica da Sociedade Fabiana (1884), de Sidney e Beatrice Webb e Bernard Shaw: socialismo gradual e sem revolução, por reformas, propriedade pública, bem-estar e administração por especialistas. Influenciou o Partido Trabalhista.",
     "phrase": "Quero uma sociedade instruída que chegue ao socialismo sem revolução, pelo voto, com reformas graduais, especialistas e propriedade pública.",
-    "countryId": "reino-unido",
+    "countryId": "reino-unido-de-lloyd-george",
     "personalityId": "sidney-webb",
     "religions": [],
     "regions": [
@@ -3780,11 +3571,11 @@
   },
   {
     "id": "agorismo",
+    "countryId": "estados-unidos",
     "name": "Agorismo",
     "category": "Libertário",
     "description": "Corrente libertária criada por Samuel Edward Konkin III no Manifesto Neolibertário (1980), que propõe esvaziar o Estado pela contraeconomia: mercados negros e cinzentos, sem impostos, sem partidos e sem eleições.",
     "phrase": "Quero esvaziar o Estado por mercados negros e cinzentos, sem impostos, partidos nem eleições, vivendo a contraeconomia que o torna irrelevante.",
-    "countryId": "eua-new-hampshire",
     "personalityId": "konkin",
     "religions": [],
     "regions": []
@@ -3806,7 +3597,7 @@
     "category": "Libertário",
     "description": "Anarquismo norte-americano de Josiah Warren, Lysander Spooner e Benjamin Tucker, que defende soberania individual, mercado livre sem monopólios, crédito e moeda mútuos e propriedade pela ocupação e pelo trabalho, sem Estado.",
     "phrase": "Quero indivíduos soberanos e sem Estado, com mercado livre sem monopólios, crédito e moeda mútuos e terra pertencendo a quem a ocupa e trabalha.",
-    "countryId": "eua-massachusetts",
+    "countryId": "estados-unidos",
     "personalityId": "benjamin-tucker",
     "religions": [],
     "regions": []
@@ -3880,7 +3671,6 @@
     "phrase": "Quero cada ofício governado por sua guilda de trabalhadores, com propriedade social, democracia na oficina e um Estado contido.",
     "vector": null,
     "countryId": "reino-unido",
-    "personalityId": "bertrand-russell",
     "religions": [],
     "regions": []
   },
@@ -3891,7 +3681,7 @@
     "description": "Sistema em que o Estado é dono ou controlador das empresas estratégicas e as opera pelo lucro em economia de mercado, com fundos soberanos, bancos públicos e planejamento, subordinando o capital privado aos objetivos do governo.",
     "phrase": "Quero um Estado acionista que comande os setores estratégicos, dispute o mercado pelo lucro e submeta o capital privado ao plano nacional.",
     "vector": null,
-    "countryId": "china",
+    "countryId": "china-de-deng-xiaoping",
     "personalityId": "deng-xiaoping",
     "religions": [],
     "regions": []
@@ -3919,7 +3709,7 @@
     "description": "Vertente do transumanismo formulada por Max More que busca superar os limites biológicos, estender a vida e expandir a inteligência pela ciência, com otimismo racional, autodeterminação individual e ordem espontânea.",
     "phrase": "Quero superar a velhice e os limites do corpo pela ciência, numa sociedade aberta em que cada um escolhe como se transformar.",
     "vector": null,
-    "countryId": "eua-california",
+    "countryId": "estados-unidos",
     "personalityId": "max-more",
     "religions": [],
     "regions": []
@@ -3931,7 +3721,6 @@
     "description": "Variante do distributismo que busca difundir a propriedade e a pequena empresa por meios de mercado: fim de privilégios, subsídios e barreiras que favorecem monopólios, impostos baixos, poder local e rejeição da redistribuição estatal.",
     "phrase": "Quero famílias donas do próprio sustento, sem privilégios a monopólios, com mercado livre, impostos baixos e poder local.",
     "vector": null,
-    "countryId": "suica",
     "personalityId": "wilhelm-ropke",
     "religions": [
       "catholic",
@@ -3946,8 +3735,6 @@
     "category": "Libertário",
     "description": "Corrente ligada a Peter Thiel, Elon Musk e Palmer Luckey: livre mercado, Estado enxuto e desregulação, com liderança de fundadores e engenheiros e aposta na tecnologia, na indústria e na defesa para renovar a civilização.",
     "phrase": "Quero fundadores construindo o futuro: mercado livre, Estado enxuto, menos burocracia e tecnologia forte o bastante para nos defender.",
-    "countryId": "eua-california",
-    "personalityId": "palmer-luckey",
     "religions": [],
     "regions": []
   },
@@ -3958,7 +3745,7 @@
     "description": "Corrente do Hindutva, formulada por Savarkar e Golwalkar, que define a nação indiana pela cultura hindu e defende unidade nacional, Estado forte, defesa assertiva, valores tradicionais, restrição a conversões e autossuficiência econômica.",
     "phrase": "Quero uma Índia unida pela civilização hindu, forte na defesa, firme na ordem e fiel às suas tradições.",
     "countryId": "india",
-    "personalityId": "yogi-adityanath",
+    "personalityId": "vd-savarkar",
     "religions": [
       "hinduism",
       "only"
@@ -3973,8 +3760,6 @@
     "category": "Direita",
     "description": "Liberalismo voltado a modernizar e fortalecer a nação: Estado unitário e democrático, mercado pragmático, reindustrialização, aposta na tecnologia, defesa forte, rigor contra o crime e política secular com costumes moderadamente conservadores.",
     "phrase": "Quero modernizar o país: mercado para crescer, indústria e tecnologia para ter força, e um Estado que faça a lei valer.",
-    "countryId": "coreia-do-sul",
-    "personalityId": "renan-santos",
     "religions": [],
     "regions": []
   },
@@ -3985,7 +3770,6 @@
     "description": "Corrente que funda a nação japonesa no xintó e na linhagem imperial: o imperador como eixo sagrado da unidade, reverência aos ancestrais e santuários, tradição e família, harmonia com a natureza, defesa soberana e reserva à influência estrangeira.",
     "phrase": "Quero um Japão fiel ao imperador, aos ancestrais e aos santuários, unido pela tradição e soberano para se defender.",
     "countryId": "imperio-do-japao",
-    "personalityId": "sohei-kamiya",
     "religions": [
       "other",
       "only"
@@ -4001,8 +3785,6 @@
     "description": "Nacionalismo cívico e assertivo que alia Estado de bem-estar, democracia e liberdades civis a comércio aberto e imigração plural. Defende forças armadas fortes e soberania firme na política externa, sem etnocentrismo nem moralismo religioso.",
     "phrase": "Quero uma nação de cidadãos livres, com Estado de bem-estar forte, comércio aberto e defesa firme da soberania, sustentada por forças armadas capazes.",
     "vector": null,
-    "countryId": "taiwan",
-    "personalityId": "bob-hawke",
     "religions": [],
     "regions": []
   },
@@ -4013,8 +3795,6 @@
     "description": "Anarquismo de esquerda que une liberdades individuais, autogoverno federativo e defesa armada de um povo e de sua cultura por milícias populares. Nacionalismo de libertação e autonomia, sem Estado, hierarquia nem etnocentrismo racial; distinto do nacional-anarquismo de direita.",
     "phrase": "Quero um povo livre e armado, governado em assembleias e federações, sem Estado nem patrões, que defende sua terra e sua cultura contra as máquinas.",
     "vector": null,
-    "countryId": "rojava",
-    "personalityId": "nestor-makhno",
     "religions": [],
     "regions": []
   },
@@ -4025,8 +3805,6 @@
     "description": "Republicanismo de Estado laico e instituições representativas que mantém costumes conservadores: virtude cívica, família, escola pública e dever patriótico, com reformas graduais, no molde de Juárez, Giolitti e da Terceira República Francesa.",
     "phrase": "Quero uma república laica de cidadãos, com escola pública, família e dever cívico, que reforme aos poucos e proteja sua economia.",
     "vector": null,
-    "countryId": "terceira-republica-francesa",
-    "personalityId": "giovanni-giolitti",
     "religions": [],
     "regions": []
   },
@@ -4037,8 +3815,6 @@
     "description": "Doutrina de Francisco Pi y Margall e dos republicanos federais do século XIX: república laica em que a soberania sobe por pactos de municípios e estados, com sufrágio universal, liberdades civis, reforma social e abolição de privilégios.",
     "phrase": "Quero uma república pactuada de baixo para cima, com municípios e estados soberanos, liberdades plenas, paz e justiça para quem trabalha.",
     "vector": null,
-    "countryId": "segunda-republica-espanhola",
-    "personalityId": "rosselli",
     "religions": [],
     "regions": []
   },
@@ -4049,8 +3825,6 @@
     "description": "Corrente que vê no cidadão armado e nas forças armadas um motor de progresso: nação democrática e laica, modernização, direitos sociais, proteção da economia nacional e integração cívica, na tradição dos voluntários republicanos de Garibaldi.",
     "phrase": "Quero um povo de cidadãos-soldados que defenda a república laica, modernize a nação e garanta direitos e trabalho a todos.",
     "vector": null,
-    "countryId": "reino-de-italia",
-    "personalityId": "giuseppe-garibaldi",
     "religions": [],
     "regions": []
   },
@@ -4062,7 +3836,6 @@
     "phrase": "Quero bem-estar e sindicatos fortes dentro de uma nação segura, com defesa robusta, fronteiras controladas e integração exigida.",
     "vector": null,
     "countryId": "dinamarca",
-    "personalityId": "helmut-schmidt",
     "religions": [],
     "regions": []
   },
@@ -4073,8 +3846,6 @@
     "description": "Socialismo do cidadão-soldado: redistribuição de terra e riqueza, propriedade pública dos setores estratégicos, participação popular e um povo armado e disciplinado para defender a nação, dos irmãos Graco ao trabalhismo pioneiro de Ben-Gurion.",
     "phrase": "Quero terra e riqueza repartidas entre cidadãos armados e disciplinados, que decidam juntos e defendam a nação que constroem.",
     "vector": null,
-    "countryId": "israel",
-    "personalityId": "david-ben-gurion",
     "religions": [],
     "regions": []
   },
@@ -4098,7 +3869,6 @@
     "phrase": "Quero minha terra mandando em si mesma, com cultura e indústria próprias protegidas, e o direito de seguir sozinha se preciso.",
     "vector": null,
     "countryId": "flandres",
-    "personalityId": "leonel-brizola",
     "religions": [],
     "regions": []
   },

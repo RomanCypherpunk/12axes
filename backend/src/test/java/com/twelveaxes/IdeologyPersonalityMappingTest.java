@@ -22,13 +22,11 @@ class IdeologyPersonalityMappingTest {
     private PersonalityMatcherService personalityMatcherService;
 
     @Test
-    void everyIdeologyLinksToAnExistingPersonality() {
+    void everyDeclaredIdeologyPersonalityExists() {
         assertThat(dataService.getIdeologies())
                 .isNotEmpty()
+                .filteredOn(ideology -> ideology.personalityId() != null)
                 .allSatisfy(ideology -> {
-                    assertThat(ideology.personalityId())
-                            .as("Ideology %s must have a personalityId", ideology.id())
-                            .isNotBlank();
                     assertThat(dataService.getPersonalityById(ideology.personalityId()))
                             .as("personalityId for %s must resolve to an existing personality: %s",
                                     ideology.id(), ideology.personalityId())

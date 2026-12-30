@@ -19,6 +19,10 @@ const LIST: Record<WikiCatalog, 'personalities' | 'ideologies' | 'countries' | '
   party: 'parties'
 };
 
+/** O país do perfil: o próprio, se for um país; senão o countryId (ideologias sem referência clara não têm). */
+const homeCountryOf = (catalog: WikiCatalog, item: { id: string; countryId?: string }): string | undefined =>
+  catalog === 'country' ? item.id : item.countryId;
+
 export function buildProfileResult(subject: { catalog: WikiCatalog; id: string }, catalogs: WikiCatalogs): QuizResult {
   const list = catalogs[LIST[subject.catalog]] as { id: string; name: string; religions?: string[]; regions?: string[] }[];
   const item = list.find((entry) => entry.id === subject.id);
@@ -27,7 +31,7 @@ export function buildProfileResult(subject: { catalog: WikiCatalog; id: string }
   const others = list.filter((entry) => entry.id !== subject.id);
   const withoutSelf = { ...catalogs, [LIST[subject.catalog]]: others } as WikiCatalogs;
   // A região do perfil não filtra nada: só desempata as personalidades (depois da religião e da área de atuação).
-  const result = computeResult(vector, profileReligion(item.religions), withoutSelf, item.regions);
+  const result = computeResult(vector, profileReligion(item.religions), withoutSelf, item.regions, homeCountryOf(subject.catalog, item));
 
   const peers = others
     .map((entry) => ({ name: entry.name, vector: catalogs.vectors[subject.catalog].get(entry.id) }))

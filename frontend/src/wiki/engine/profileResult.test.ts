@@ -36,6 +36,12 @@ describe('buildProfileResult', () => {
     expect(r.dimensionMatches.map((d) => d.match.personalityId)).not.toContain('donald-trump');
   });
 
+  it('perfil do mesmo país passa à frente: na Itália Fascista o Fascismo vem antes do Nazismo', () => {
+    const result = buildProfileResult({ catalog: 'country', id: 'italia-fascista-mussolini' }, pt);
+    expect(result.topMatch.ideologyId).toBe('fascismo');
+    expect(result.topPersonalityMatch?.personalityId).toBe('mussolini');
+  });
+
   it('id inexistente lança erro com o id', () => {
     expect(() => buildProfileResult({ catalog: 'personality', id: 'ninguem-xyz' }, pt)).toThrow('ninguem-xyz');
   });

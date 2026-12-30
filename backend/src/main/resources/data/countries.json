@@ -224,6 +224,7 @@
   },
   {
     "id": "coreia-do-sul-de-park-chung-hee",
+    "currentCountryId": "coreia-do-sul",
     "name": "Coreia do Sul de Park Chung Hee",
     "category": "Ditadura desenvolvimentista-exportadora",
     "description": "Sob Park Chung Hee, a Coreia do Sul combinou regime militar-autoritário, anticomunismo rígido, disciplina social e planejamento estatal voltado à industrialização exportadora, formando os grandes chaebols e preparando a ascensão tecnológica do país.",
@@ -371,6 +372,7 @@
   },
   {
     "id": "atenas-democratica",
+    "currentCountryId": "grecia",
     "name": "Atenas Democrática",
     "category": "Democracia cívica-excludente",
     "description": "Cidade-Estado da Grécia Antiga, Atenas foi berço da democracia direta, com cidadãos decidindo em assembleia os rumos da polis, embora a participação excluísse mulheres, estrangeiros e escravos da vida política.",
@@ -389,6 +391,7 @@
   },
   {
     "id": "esparta",
+    "currentCountryId": "grecia",
     "name": "Esparta",
     "category": "Oligarquia militar-disciplinar",
     "description": "Cidade-Estado militarista da Grécia Antiga, Esparta organizava toda a sociedade em torno da guerra, com um regime misto de reis e conselho, disciplina rígida, austeridade e domínio sobre uma vasta população subjugada.",
@@ -407,6 +410,7 @@
   },
   {
     "id": "imperio-macedonico",
+    "currentCountryId": "grecia",
     "name": "Império Macedônico",
     "category": "Monarquia militar-conquistadora",
     "description": "Império formado pelas conquistas de Filipe II e Alexandre, o Grande, que combinou monarquia militar macedônica, administração persa, fundação de cidades gregas e fusão cultural helenística sobre territórios diversos.",
@@ -425,6 +429,7 @@
   },
   {
     "id": "imperio-romano",
+    "currentCountryId": "italia",
     "name": "Império Romano",
     "category": "Império militar-centralizado",
     "description": "Vasto império da Antiguidade, Roma unia poder militar, direito e administração centralizada sob o imperador, expandindo-se por três continentes e legando língua, leis e instituições que moldaram a civilização ocidental.",
@@ -445,6 +450,7 @@
   },
   {
     "id": "sacro-imperio-romano-germanico",
+    "currentCountryId": "alemanha",
     "name": "Sacro Império Romano-Germânico",
     "category": "Monarquia eletiva-descentralizada",
     "description": "Federação de territórios da Europa central, o Sacro Império reunia principados e cidades sob um imperador eleito e forte influência da Igreja, marcado pela fragmentação do poder e pela autonomia dos seus membros.",
@@ -464,6 +470,7 @@
   },
   {
     "id": "republica-de-veneza",
+    "currentCountryId": "italia",
     "name": "República de Veneza",
     "category": "República oligárquica-mercantil",
     "description": "Poderosa república mercantil medieval, Veneza era governada por uma oligarquia comercial que dominava o comércio no Mediterrâneo, unindo instituições estáveis, marinha forte e imenso poder econômico por séculos.",
@@ -480,6 +487,7 @@
   },
   {
     "id": "imperio-otomano",
+    "currentCountryId": "turquia",
     "name": "Império Otomano",
     "category": "Monarquia absolutista-religiosa",
     "description": "Vasto império muçulmano, os otomanos governaram por séculos vastas terras entre Europa, Ásia e África sob o poder do sultão e do califa, unindo autoridade religiosa e política e grande diversidade de povos e crenças.",
@@ -498,6 +506,7 @@
   },
   {
     "id": "reino-unido-vitoriano-imperio-britanico",
+    "currentCountryId": "reino-unido",
     "name": "Império Britânico",
     "category": "Monarquia colonial-industrial",
     "description": "No auge vitoriano, o Império Britânico foi o maior da história, unindo monarquia parlamentar, revolução industrial e domínio colonial global, com forte expansão comercial, naval e cultural pelo mundo.",
@@ -516,6 +525,7 @@
   },
   {
     "id": "imperio-do-brasil",
+    "currentCountryId": "brasil",
     "name": "Império do Brasil",
     "category": "Monarquia agrária-escravista",
     "description": "Único império das Américas por longo período, o Brasil imperial foi uma monarquia parlamentar sob Pedro I e Pedro II, marcada por estabilidade política, economia agrária escravista e forte centralização do Estado.",
@@ -534,6 +544,7 @@
   },
   {
     "id": "alemanha-nazista-terceiro-reich",
+    "currentCountryId": "alemanha",
     "name": "Alemanha Nazista",
     "category": "Totalitarismo racial-expansionista",
     "description": "Regime totalitário liderado por Hitler, o Terceiro Reich impôs ditadura racista e expansionista, culto ao líder e Estado policial, sendo responsável pela Segunda Guerra Mundial e pelo genocídio do Holocausto.",
@@ -554,6 +565,7 @@
   },
   {
     "id": "italia-fascista-mussolini",
+    "currentCountryId": "italia",
     "name": "Itália Fascista",
     "category": "Ditadura corporativa-nacionalista",
     "description": "Berço do fascismo, a Itália de Mussolini foi uma ditadura totalitária que fundiu nacionalismo, culto ao líder, Estado corporativo e militarismo, suprimindo a oposição e buscando expansão imperial pela força.",
@@ -572,6 +584,7 @@
   },
   {
     "id": "chile-de-pinochet",
+    "currentCountryId": "chile",
     "name": "Chile de Pinochet",
     "category": "Ditadura militar-neoliberal",
     "description": "Ditadura militar surgida do golpe de 1973, o Chile de Pinochet uniu forte repressão política à adoção pioneira de reformas neoliberais de livre mercado, marcando profundamente a economia e a memória do país.",
@@ -590,6 +603,7 @@
   },
   {
     "id": "uniao-sovietica-urss",
+    "currentCountryId": "russia",
     "name": "União Soviética (URSS)",
     "category": "Socialismo unipartidário-planificado",
     "description": "Primeiro Estado socialista do mundo, a URSS foi uma federação de partido único com economia planificada e poder centralizado, tornando-se superpotência global e polo do comunismo durante a Guerra Fria.",
@@ -606,6 +620,7 @@
   },
   {
     "id": "china-maoista",
+    "currentCountryId": "china",
     "name": "China Maoísta",
     "category": "Comunismo unipartidário-coletivista",
     "description": "Sob Mao, a China revolucionária foi um Estado comunista de partido único, com economia coletivizada e mobilização permanente das massas, marcada por campanhas como o Grande Salto Adiante e a Revolução Cultural.",
@@ -622,6 +637,7 @@
   },
   {
     "id": "camboja-do-khmer-vermelho-pol-pot",
+    "currentCountryId": "camboja",
     "name": "Camboja de Pol Pot",
     "category": "Totalitarismo agrário-coletivista",
     "description": "Regime radical liderado por Pol Pot, o Khmer Vermelho impôs um comunismo agrário extremo, esvaziou as cidades e aboliu dinheiro e propriedade, provocando um dos maiores genocídios do século XX no Camboja.",
@@ -638,6 +654,7 @@
   },
   {
     "id": "aragao-e-catalunha-anarquistas-revolucao-espanhola",
+    "currentCountryId": "espanha",
     "name": "Aragão e Catalunha Anarquistas",
     "category": "Anarquismo coletivista-autogestionário",
     "description": "Durante a Revolução Espanhola, regiões de Aragão e Catalunha viveram uma experiência anarquista de coletivização da terra e das fábricas, com autogestão dos trabalhadores e organização social sem Estado central.",
@@ -654,6 +671,7 @@
   },
   {
     "id": "argentina-peronista",
+    "currentCountryId": "argentina",
     "name": "Argentina Peronista",
     "category": "Populismo corporativo-trabalhista",
     "description": "Sob Perón, a Argentina viveu um regime populista e nacionalista que uniu forte apoio operário, corporativismo, industrialização e ampliação de direitos sociais, deixando marca duradoura na política do país.",
@@ -672,6 +690,7 @@
   },
   {
     "id": "egito-de-nasser",
+    "currentCountryId": "egito-atual",
     "name": "Egito de Nasser",
     "category": "República nacionalista-estatizante",
     "description": "Sob Nasser, o Egito foi uma república nacionalista e desenvolvimentista que nacionalizou setores estratégicos, liderou o pan-arabismo e uniu socialismo árabe, reforma agrária e forte protagonismo no Oriente Médio.",
@@ -688,6 +707,7 @@
   },
   {
     "id": "africa-do-sul-do-apartheid",
+    "currentCountryId": "africa-do-sul",
     "name": "África do Sul do Apartheid",
     "category": "Estado racial-segregacionista",
     "description": "Regime de segregação racial institucional, a África do Sul do apartheid negava direitos à maioria negra e concentrava o poder na minoria branca, com leis de separação que provocaram forte resistência interna e sanções.",
@@ -706,6 +726,7 @@
   },
   {
     "id": "hong-kong",
+    "currentCountryId": "china",
     "name": "Hong Kong (China)",
     "category": "Região tecnocrática-financeira",
     "description": "Centro financeiro global, Hong Kong é uma região autônoma de forte capitalismo de livre mercado e gestão tecnocrática, cuja ampla autonomia foi crescentemente restringida pelo controle político da China continental.",
@@ -755,6 +776,7 @@
   },
   {
     "id": "rojava",
+    "currentCountryId": "siria",
     "name": "Rojava (Síria)",
     "category": "Confederalismo democrático-igualitário",
     "description": "Região autônoma no norte da Síria, Rojava organiza-se pelo confederalismo democrático, com autogestão local, igualdade de gênero, pluralismo étnico e ecologia, inspirada nas ideias libertárias de Abdullah Öcalan.",
@@ -772,6 +794,7 @@
   },
   {
     "id": "iugoslavia-socialista",
+    "currentCountryId": "servia",
     "name": "Iugoslávia Socialista",
     "category": "Socialismo autogestionário-federativo",
     "description": "Federação socialista liderada por Tito, a Iugoslávia adotou a autogestão dos trabalhadores e uma via independente de Moscou, unindo diversos povos sob partido único até se fragmentar em guerras nos anos 1990.",
@@ -788,6 +811,7 @@
   },
   {
     "id": "espanha-franquista",
+    "currentCountryId": "espanha",
     "name": "Espanha Franquista",
     "category": "Ditadura nacional-católica",
     "description": "Ditadura nascida da Guerra Civil, a Espanha de Franco foi um regime autoritário, católico e corporativista, que uniu nacionalismo e repressão política e durou até a transição democrática após a morte do ditador.",
@@ -806,6 +830,7 @@
   },
   {
     "id": "islandia-medieval",
+    "currentCountryId": "islandia",
     "name": "Islândia Medieval",
     "category": "Ordem policêntrica-consuetudinária",
     "description": "Rara sociedade sem Estado central, a Islândia medieval organizava-se por chefes locais e uma assembleia, o Althing, resolvendo disputas por leis e acordos privados em um sistema descentralizado próximo da anarquia.",
@@ -844,6 +869,7 @@
   },
   {
     "id": "portugal-estado-novo",
+    "currentCountryId": "portugal",
     "name": "Portugal (Estado Novo)",
     "category": "Ditadura corporativa-católica",
     "description": "Sob Salazar, o Estado Novo português foi uma ditadura conservadora e corporativista, que uniu nacionalismo católico, ordem e controle político sem mobilização de massas, mantendo o país e suas colônias por décadas.",
@@ -862,6 +888,7 @@
   },
   {
     "id": "prussia",
+    "currentCountryId": "alemanha",
     "name": "Reino da Prússia",
     "category": "Monarquia burocrático-militar",
     "description": "Reino alemão de forte tradição militar e administrativa, a Prússia uniu monarquia, burocracia disciplinada e exército poderoso, liderando a unificação da Alemanha e encarnando o Estado cameralista e o despotismo esclarecido.",
@@ -896,6 +923,7 @@
   },
   {
     "id": "ucrania-territorio-livre",
+    "currentCountryId": "ucrania",
     "name": "Território Livre (Ucrânia)",
     "category": "Anarquismo camponês-miliciano",
     "description": "Durante a Revolução Russa, o Território Livre de Makhno foi uma experiência anarquista na Ucrânia, com comunas camponesas autogeridas e milícias populares que rejeitavam tanto o Estado branco quanto o poder bolchevique.",
@@ -912,6 +940,7 @@
   },
   {
     "id": "brasil-era-vargas",
+    "currentCountryId": "brasil",
     "name": "Brasil (Era Vargas)",
     "category": "Estado nacional-trabalhista",
     "description": "Sob Vargas, o Brasil viveu um regime nacionalista e desenvolvimentista que promoveu industrialização dirigida pelo Estado, legislação trabalhista e centralização do poder, fundando as bases do trabalhismo brasileiro.",
@@ -946,6 +975,7 @@
   },
   {
     "id": "eua-california",
+    "currentCountryId": "estados-unidos",
     "name": "Califórnia (Estados Unidos)",
     "category": "Região tecno-progressista",
     "description": "Estado mais populoso dos Estados Unidos, a Califórnia é um polo global de tecnologia e cultura, com política fortemente progressista, ambientalista e tecnocrática e uma economia de mercado gigantesca e inovadora.",
@@ -963,6 +993,7 @@
   },
   {
     "id": "eua-texas",
+    "currentCountryId": "estados-unidos",
     "name": "Texas (Estados Unidos)",
     "category": "Região liberal-energética",
     "description": "Segundo maior estado dos Estados Unidos, o Texas destaca-se pelo conservadorismo, pela cultura de forte liberdade individual, por baixa tributação e por uma economia de mercado dinâmica ligada à energia e à indústria.",
@@ -983,6 +1014,7 @@
   },
   {
     "id": "eua-nova-york",
+    "currentCountryId": "estados-unidos",
     "name": "Nova York (Estados Unidos)",
     "category": "Região financeira-cosmopolita",
     "description": "Centro financeiro e cultural dos Estados Unidos, Nova York combina política liberal e progressista, enorme diversidade de imigrantes, economia globalizada baseada em serviços e forte peso simbólico no mundo.",
@@ -1000,6 +1032,7 @@
   },
   {
     "id": "eua-new-hampshire",
+    "currentCountryId": "estados-unidos",
     "name": "New Hampshire (Estados Unidos)",
     "category": "Região libertária-fiscal",
     "description": "Pequeno estado do nordeste dos Estados Unidos, New Hampshire é conhecido por sua forte cultura libertária, baixa tributação, ausência de imposto de renda estadual e lema que exalta a liberdade acima de tudo.",
@@ -1017,6 +1050,7 @@
   },
   {
     "id": "eua-washington-dc",
+    "currentCountryId": "estados-unidos",
     "name": "Washington, D.C. (Estados Unidos)",
     "category": "Distrito federal-institucional",
     "description": "Capital dos Estados Unidos, Washington concentra o poder federal e as instituições de governo, com forte peso da máquina pública, orientação globalista e papel central na diplomacia e no poder militar do país.",
@@ -1034,6 +1068,7 @@
   },
   {
     "id": "eua-massachusetts",
+    "currentCountryId": "estados-unidos",
     "name": "Massachusetts (Estados Unidos)",
     "category": "Região acadêmico-progressista",
     "description": "Estado do nordeste dos Estados Unidos, Massachusetts é reduto progressista e polo de educação e ciência, com universidades de prestígio, forte tradição liberal e política voltada a direitos sociais e inovação.",
@@ -1327,6 +1362,7 @@
   },
   {
     "id": "japao-meiji",
+    "currentCountryId": "japao",
     "name": "Japão Meiji",
     "category": "Monarquia modernizadora-industrial",
     "description": "Durante a Era Meiji, o Japão passou por rápida modernização dirigida pelo imperador, que aboliu o feudalismo, industrializou o país e criou instituições modernas, unindo tradição, nacionalismo e ascensão militar.",
@@ -1346,6 +1382,7 @@
   },
   {
     "id": "republica-holandesa",
+    "currentCountryId": "paises-baixos",
     "name": "República Holandesa",
     "category": "Confederação mercantil-tolerante",
     "description": "Pioneira república mercantil moderna, as Províncias Unidas eram uma confederação governada por uma oligarquia comercial, marcada por tolerância religiosa, livre comércio e imenso poder naval e financeiro no seu auge.",
@@ -1364,6 +1401,7 @@
   },
   {
     "id": "republica-de-weimar",
+    "currentCountryId": "alemanha",
     "name": "República de Weimar",
     "category": "República parlamentar-instável",
     "description": "Primeira democracia alemã, a República de Weimar uniu parlamentarismo, representação proporcional e intensa vida cultural, mas foi minada por crises econômicas e instabilidade política que abriram caminho ao nazismo.",
@@ -1380,6 +1418,7 @@
   },
   {
     "id": "gra-colombia",
+    "currentCountryId": "colombia",
     "name": "Grã-Colômbia",
     "category": "República centralista-militarizada",
     "description": "Efêmera república criada por Simón Bolívar, a Grã-Colômbia reuniu vastos territórios do norte da América do Sul num Estado centralista e militarizado, que se desfez em poucos anos por rivalidades regionais e políticas.",
@@ -1447,6 +1486,7 @@
   },
   {
     "id": "eua-florida",
+    "currentCountryId": "estados-unidos",
     "name": "Flórida (Estados Unidos)",
     "category": "Região conservadora-turística",
     "description": "Estado norte-americano de perfil conservador e pró-mercado, a Flórida combina baixa tributação, turismo, imigração intensa, política cultural combativa e governo estadual ativo em segurança e educação.",
@@ -1463,6 +1503,7 @@
   },
   {
     "id": "imperio-do-japao",
+    "currentCountryId": "japao",
     "name": "Império do Japão",
     "category": "Monarquia militar-expansionista",
     "description": "Regime imperial japonês do início do século XX, combinou monarquia sagrada, militarismo, industrialização acelerada, nacionalismo expansionista e forte disciplina social até sua derrota na Segunda Guerra Mundial.",
@@ -1482,6 +1523,7 @@
   },
   {
     "id": "imperio-austro-hungaro",
+    "currentCountryId": "austria",
     "name": "Império Austro-Húngaro",
     "category": "Monarquia dual-aristocrática",
     "description": "Monarquia dual da Europa Central, o Império Austro-Húngaro reuniu múltiplas nacionalidades sob a dinastia Habsburgo, combinando aristocracia, burocracia imperial, catolicismo político e tensões nacionalistas crescentes.",
@@ -1519,6 +1561,7 @@
   },
   {
     "id": "imperio-persa-aquemenida",
+    "currentCountryId": "ira",
     "name": "Império Persa (Aquemênida)",
     "category": "Império satrapal-tolerante",
     "description": "Primeiro grande império universal da história, a Pérsia aquemênida governava dezenas de povos por meio de satrapias autônomas, estradas e tributos, tolerando línguas, leis e religiões locais sob a autoridade absoluta do Rei dos Reis.",
@@ -1538,6 +1581,7 @@
   },
   {
     "id": "comuna-de-paris",
+    "currentCountryId": "franca",
     "name": "Comuna de Paris",
     "category": "Socialismo comunal-autogestionário",
     "description": "Governo revolucionário que tomou Paris por 72 dias em 1871, a Comuna instaurou democracia direta com mandatos revogáveis, autogestão operária das oficinas, separação entre Igreja e Estado e igualdade salarial, tornando-se símbolo do socialismo comunal.",
@@ -1554,6 +1598,7 @@
   },
   {
     "id": "catalunha",
+    "currentCountryId": "espanha",
     "name": "Catalunha (Espanha)",
     "category": "Região independentista-industrial",
     "description": "Região autônoma do nordeste da Espanha, a Catalunha combina identidade nacional e língua próprias, economia industrial e cosmopolita, política social progressista e um forte movimento independentista que culminou no referendo de 2017.",
@@ -1571,6 +1616,7 @@
   },
   {
     "id": "florenca-renascentista",
+    "currentCountryId": "italia",
     "name": "Florença Renascentista",
     "category": "República mercantil-mecenática",
     "description": "Cidade-Estado do Renascimento italiano, Florença uniu capitalismo bancário e comercial, disputas facciosas entre guildas e famílias como os Médici e um mecenato que revolucionou as artes, as letras e o pensamento político.",
@@ -1589,6 +1635,7 @@
   },
   {
     "id": "roma-republicana",
+    "currentCountryId": "italia",
     "name": "Roma Republicana",
     "category": "República senatorial-expansionista",
     "description": "República aristocrática da Antiguidade, Roma equilibrava cônsules, Senado e tribunos da plebe em um sistema misto de magistraturas eletivas, expandindo-se pelo Mediterrâneo por meio de legiões cidadãs e de um forte culto à virtude cívica.",
@@ -1607,6 +1654,7 @@
   },
   {
     "id": "hungria-de-kadar",
+    "currentCountryId": "hungria",
     "name": "Hungria de Kádár",
     "category": "Socialismo unipartidário-consumista",
     "description": "Instaurado após o esmagamento da revolução de 1956, o regime de Kádár combinou partido único, alinhamento soviético, liberalização econômica gradual, pequeno setor privado e bem-estar de consumo.",
@@ -1623,6 +1671,7 @@
   },
   {
     "id": "chile-de-allende",
+    "currentCountryId": "chile",
     "name": "Chile de Allende",
     "category": "Socialismo democrático-nacionalizante",
     "description": "Governo da Unidade Popular de Allende, tentou construir socialismo por via democrática, com nacionalização do cobre e dos bancos, reforma agrária e planejamento econômico até o golpe de 1973.",
@@ -1639,6 +1688,7 @@
   },
   {
     "id": "burkina-faso-de-sankara",
+    "currentCountryId": "burkina-faso",
     "name": "Burkina Faso de Sankara",
     "category": "Socialismo revolucionário-anticolonial",
     "description": "Sob Thomas Sankara, Burkina Faso combinou autossuficiência alimentar, vacinação e alfabetização em massa, emancipação feminina, rejeição da dívida externa e ruptura frontal com o neocolonialismo francês.",
@@ -1655,6 +1705,7 @@
   },
   {
     "id": "eua-confederados",
+    "currentCountryId": "estados-unidos",
     "name": "Estados Confederados da América",
     "category": "Confederação agrária-escravista",
     "description": "Formados pela secessão de onze estados do Sul para preservar a escravidão, os Estados Confederados combinavam confederalismo radical, sociedade agrária tradicionalista e religiosa e livre comércio, sendo derrotados na Guerra Civil.",
@@ -1673,6 +1724,7 @@
   },
   {
     "id": "macau",
+    "currentCountryId": "china",
     "name": "Macau (China)",
     "category": "Região hiperaberta-recreativa",
     "description": "Região administrativa especial chinesa e maior centro de jogos de azar do mundo, Macau une impostos baixíssimos, economia hiperaberta de cassinos e turismo, herança católica portuguesa e um sistema político controlado por Pequim, sem democracia plena.",
@@ -1690,6 +1742,7 @@
   },
   {
     "id": "estados-papais",
+    "currentCountryId": "vaticano",
     "name": "Estados Papais",
     "category": "Teocracia clerical-territorial",
     "description": "Estado temporal do Papado, os Estados Papais uniam autoridade espiritual e política sob o Papa, aplicando direito canônico e governo clerical sobre a Itália central por séculos.",
@@ -1709,6 +1762,7 @@
   },
   {
     "id": "imperio-bizantino",
+    "currentCountryId": "grecia",
     "name": "Império Bizantino",
     "category": "Autocracia cesaropapista-ortodoxa",
     "description": "Herdeiro do Império Romano no Oriente, Bizâncio durou mil anos fundindo cristianismo ortodoxo, autocracia imperial e direito justinianeu, com o imperador como chefe da Igreja e Constantinopla como capital cristã defensora da Europa.",
@@ -1728,6 +1782,7 @@
   },
   {
     "id": "espanha-habsburgos",
+    "currentCountryId": "espanha",
     "name": "Espanha dos Habsburgos",
     "category": "Monarquia católica-contrarreformista",
     "description": "A Espanha dos Habsburgos, sobretudo sob Filipe II, foi um Estado católico contrarreformista, marcado por Inquisição, limpeza de sangue, expulsões religiosas e guerras em defesa da fé.",
@@ -1746,6 +1801,7 @@
   },
   {
     "id": "imperio-russo-czarista",
+    "currentCountryId": "russia",
     "name": "Império Russo Czarista",
     "category": "Autocracia dinástico-ortodoxa",
     "description": "O Império Russo dos Romanov combinou cristianismo ortodoxo, autocracia dinástica, expansão territorial e burocracia imperial, com o czar como chefe político e defensor da fé oficial.",
@@ -1764,6 +1820,7 @@
   },
   {
     "id": "genebra-calvinista",
+    "currentCountryId": "suica",
     "name": "Genebra Calvinista",
     "category": "Teocracia reformada-disciplinar",
     "description": "A cidade de Genebra sob Calvino (1541–1564) organizou-se como teocracia reformada urbana, com o Consistório disciplinando a moral pública e as Ordonnances Ecclésiastiques regulando toda a vida religiosa e civil e exportando o puritanismo.",
@@ -1782,6 +1839,7 @@
   },
   {
     "id": "imperio-portugues",
+    "currentCountryId": "portugal",
     "name": "Império Português",
     "category": "Monarquia católica-talassocrática",
     "description": "Primeiro e mais longevo dos impérios coloniais europeus (1415–1822), uniu monarquia absoluta, catolicismo militante e talassocracia global, levando a fé cristã, a língua e a administração portuguesa da América à África, Índia e Ásia.",
@@ -1816,6 +1874,7 @@
   },
   {
     "id": "imperio-alemao",
+    "currentCountryId": "alemanha",
     "name": "Império Alemão",
     "category": "Monarquia constitucional-militarista",
     "description": "Estado imperial alemão de 1871 a 1918, uniu federalismo prussiano, monarquia constitucional limitada, sufrágio masculino para o Reichstag, forte autoridade do Kaiser e do chanceler, industrialização acelerada, militarismo e política externa de potência ascendente.",
@@ -1851,6 +1910,7 @@
   },
   {
     "id": "alemanha-oriental",
+    "currentCountryId": "alemanha",
     "name": "Alemanha Oriental",
     "category": "Socialismo unipartidário-vigilante",
     "description": "A República Democrática Alemã foi um Estado socialista alinhado à União Soviética, com partido único, polícia política extensa, economia planificada, controle social rígido, secularização estatal e integração militar ao bloco oriental.",
@@ -1899,6 +1959,7 @@
   },
   {
     "id": "imperio-mongol",
+    "currentCountryId": "mongolia",
     "name": "Império Mongol",
     "category": "Confederação militar-tributária",
     "description": "Fundado por Genghis Khan, o Império Mongol unificou tribos da estepe, expandiu-se por campanhas militares devastadoras e governou povos diversos com vassalagem, tributo e tolerância religiosa pragmática.",
@@ -1917,6 +1978,7 @@
   },
   {
     "id": "brasil-regime-militar",
+    "currentCountryId": "brasil",
     "name": "Brasil do Regime Militar",
     "category": "Ditadura desenvolvimentista-conservadora",
     "description": "Regime instaurado em 1964, combinou repressão política, censura e órgãos de segurança com desenvolvimentismo estatal, grandes obras, reserva de mercado e moralismo conservador durante a Guerra Fria.",
@@ -1935,6 +1997,7 @@
   },
   {
     "id": "mexico-de-cardenas",
+    "currentCountryId": "mexico",
     "name": "México de Cárdenas",
     "category": "Populismo nacionalista-agrarista",
     "description": "Governo do auge cardenista, marcou a Revolução Mexicana institucionalizada pela nacionalização do petróleo, reforma agrária em ejidos, incorporação sindical-camponesa, laicismo popular e liderança presidencial forte.",
@@ -1951,6 +2014,7 @@
   },
   {
     "id": "confederacao-helvetica",
+    "currentCountryId": "suica",
     "name": "Confederação Helvética",
     "category": "Confederação cantonal-consuetudinária",
     "description": "Aliança medieval de cantões autônomos formada a partir do Pacto de 1291, a Antiga Confederação Suíça funcionava sem poder central forte, combinando democracia direta em assembleias locais (Landsgemeinde), milícias camponesas independentes e fraca coordenação militar/diplomática conjunta entre os cantões.",
@@ -1970,6 +2034,7 @@
   },
   {
     "id": "imperio-napoleonico",
+    "currentCountryId": "franca",
     "name": "Império Napoleônico",
     "category": "Monarquia autoritária-militarista",
     "description": "Sob Napoleão Bonaparte, o Primeiro Império Francês concentrou poder absoluto no imperador, impôs o Código Civil e uma administração centralizada por toda a Europa conquistada, e sustentou sua expansão territorial através de guerras contínuas e um exército de conscrição em massa.",
@@ -2118,6 +2183,7 @@
   },
   {
     "id": "rodesia",
+    "currentCountryId": "zimbabue",
     "name": "Rodésia",
     "category": "Estado de minoria branca",
     "description": "Após declarar unilateralmente a independência do Reino Unido em 1965, a Rodésia manteve o poder numa minoria branca por sufrágio censitário, sustentou economia agromineral sob sanções internacionais e travou uma longa guerra civil até a transição para o Zimbábue.",
@@ -2136,6 +2202,7 @@
   },
   {
     "id": "suica-zug",
+    "currentCountryId": "suica",
     "name": "Zug (Suíça)",
     "category": "Região cripto-fiscal",
     "description": "Menor cantão suíço e um dos de menor tributação do mundo, Zug atrai holdings e fundações via imposto baixo, sedia a Crypto Valley em torno de Ethereum e aceita pagamento de impostos em bitcoin, sob democracia direta cantonal.",
@@ -2153,6 +2220,7 @@
   },
   {
     "id": "chiapas",
+    "currentCountryId": "mexico",
     "name": "Chiapas Zapatista (México)",
     "category": "Autonomia indígena-comunitária",
     "description": "Territórios zapatistas no sul do México, autogovernados desde 1994 por comunidades majoritariamente maias em caracoles e Juntas de Bom Governo, com rejeição de partidos e do Estado, economia agrária cooperativista e forte protagonismo das mulheres.",
@@ -2170,6 +2238,7 @@
   },
   {
     "id": "baviera",
+    "currentCountryId": "alemanha",
     "name": "Baviera (Alemanha)",
     "category": "Região conservadora-industrial",
     "description": "Maior estado federado da Alemanha, a Baviera combina forte identidade regional e catolicismo, domínio histórico da CSU, indústria de ponta (BMW, Siemens) e defesa ativa de sua autonomia fiscal e cultural frente a Berlim.",
@@ -2190,6 +2259,7 @@
   },
   {
     "id": "porto-rico",
+    "currentCountryId": "estados-unidos",
     "name": "Porto Rico (Estados Unidos)",
     "category": "Território não incorporado colonial",
     "description": "Território não incorporado dos Estados Unidos no Caribe, Porto Rico tem cidadania americana sem voto pleno no Congresso, vive debate constante entre estadidade, independência e o status atual, e enfrenta crise de dívida e forte dependência de incentivos fiscais federais.",
@@ -2207,6 +2277,7 @@
   },
   {
     "id": "eua-wyoming",
+    "currentCountryId": "estados-unidos",
     "name": "Wyoming (Estados Unidos)",
     "category": "Região libertária-extrativa",
     "description": "Estado menos populoso dos Estados Unidos, Wyoming não cobra imposto de renda estadual nem corporativo, sustenta sua economia em petróleo, gás e mineração, e combina forte cultura de armas com desconfiança extrema do governo federal.",
@@ -2224,6 +2295,7 @@
   },
   {
     "id": "peru-fujimorista",
+    "currentCountryId": "peru",
     "name": "Peru Fujimorista",
     "category": "Ditadura neoliberal-populista",
     "description": "Sob Alberto Fujimori, o Peru combinou autogolpe e fechamento do Congresso com reformas neoliberais de choque, privatizações e abertura comercial, além de uma guerra suja contra o Sendero Luminoso marcada por massacres e esterilizações forçadas.",
@@ -2257,6 +2329,7 @@
   },
   {
     "id": "escocia",
+    "currentCountryId": "reino-unido",
     "name": "Escócia (Reino Unido)",
     "category": "Nação independentista social-democrata",
     "description": "País constituinte do Reino Unido, a Escócia tem parlamento próprio, identidade nacional e língua distintas, forte movimento independentista (referendo de 2014) e política social-democrata mais à esquerda do que a inglesa.",
@@ -2274,6 +2347,7 @@
   },
   {
     "id": "sao-paulo",
+    "currentCountryId": "brasil",
     "name": "São Paulo (Brasil)",
     "category": "Região industrial-financeira",
     "description": "Estado mais populoso e rico do Brasil, São Paulo é o motor industrial e financeiro do país, com forte liberalismo econômico, cultura cosmopolita e peso decisivo na política nacional.",
@@ -2291,6 +2365,7 @@
   },
   {
     "id": "rio-de-janeiro",
+    "currentCountryId": "brasil",
     "name": "Rio de Janeiro (Brasil)",
     "category": "Região turística-securitária",
     "description": "Estado símbolo do turismo e da cultura brasileira, o Rio de Janeiro enfrenta violência urbana e disputas territoriais entre milícias e tráfico, com política marcada por segurança pública e populismo.",
@@ -2308,6 +2383,7 @@
   },
   {
     "id": "santa-catarina",
+    "currentCountryId": "brasil",
     "name": "Santa Catarina (Brasil)",
     "category": "Região industrial-conservadora",
     "description": "Estado sulista de colonização açoriana e europeia, Santa Catarina tem alto IDH, economia industrial diversificada de pequenas e médias empresas e eleitorado predominantemente conservador.",
@@ -2328,6 +2404,7 @@
   },
   {
     "id": "parana",
+    "currentCountryId": "brasil",
     "name": "Paraná (Brasil)",
     "category": "Região agroindustrial-conservadora",
     "description": "Estado sulista de forte agronegócio e colonização europeia, o Paraná combina economia agrícola e industrial pujante com eleitorado majoritariamente conservador e liberal na economia.",
@@ -2348,6 +2425,7 @@
   },
   {
     "id": "rio-grande-do-sul",
+    "currentCountryId": "brasil",
     "name": "Rio Grande do Sul (Brasil)",
     "category": "Região gaúcha-agropecuária",
     "description": "Estado mais meridional do Brasil, o Rio Grande do Sul tem forte identidade gaúcha e tradição de disputas políticas polarizadas, economia baseada em agronegócio, pecuária e indústria.",
@@ -2365,6 +2443,7 @@
   },
   {
     "id": "minas-gerais",
+    "currentCountryId": "brasil",
     "name": "Minas Gerais (Brasil)",
     "category": "Região histórico-moderada",
     "description": "Estado histórico do ciclo do ouro e berço da Inconfidência Mineira, Minas Gerais tem economia baseada em mineração e agropecuária, com política tradicionalmente moderada e conciliadora.",
@@ -2382,6 +2461,7 @@
   },
   {
     "id": "reino-de-jerusalem",
+    "currentCountryId": "israel",
     "name": "Reino de Jerusalém",
     "category": "Monarquia feudal cruzada",
     "description": "Estado cruzado fundado após a Primeira Cruzada, o Reino de Jerusalém foi uma monarquia feudal latina e católica, apoiada nas ordens militares dos Templários e Hospitalários, com barões poderosos, guerra santa constante e uma elite franca sobre maioria nativa.",
@@ -2400,6 +2480,7 @@
   },
   {
     "id": "siria-de-assad",
+    "currentCountryId": "siria",
     "name": "Síria de Assad",
     "category": "República baathista autoritária",
     "description": "Sob Bashar al-Assad (2000–2024), a Síria foi um regime baathista centralizado, sustentado por forças de segurança, economia estatal clientelista e alianças com Rússia e Irã durante a guerra civil.",
@@ -2416,6 +2497,7 @@
   },
   {
     "id": "ira-pahlavi",
+    "currentCountryId": "ira",
     "name": "Irã do Xá",
     "category": "Monarquia autoritária modernizadora",
     "description": "Sob Mohammad Reza Pahlavi após 1953, o Irã combinou monarquia autoritária e repressão política com industrialização, reforma agrária e direitos das mulheres na Revolução Branca. Aliado dos EUA, financiou o desenvolvimento com petróleo até 1979.",
@@ -2432,6 +2514,7 @@
   },
   {
     "id": "libia-de-gaddafi",
+    "currentCountryId": "libia",
     "name": "Líbia de Gaddafi",
     "category": "Jamahiriya socialista autoritária",
     "description": "Sob Muammar Gaddafi (1969–2011), a Líbia nacionalizou o petróleo e proclamou a democracia direta da Jamahiriya. O poder permaneceu concentrado em Gaddafi, apoiado por comitês revolucionários e repressão à oposição.",
@@ -2450,6 +2533,7 @@
   },
   {
     "id": "iraque-baathista",
+    "currentCountryId": "iraque",
     "name": "Iraque baathista",
     "category": "República baathista autoritária",
     "description": "Governado pelo Partido Baath de 1968 a 2003, o Iraque combinou nacionalismo árabe, petróleo estatal e partido único. Sob Saddam Hussein, o regime ampliou a repressão, travou guerras contra o Irã e o Kuwait e sofreu sanções internacionais.",
@@ -2469,6 +2553,7 @@
   },
   {
     "id": "reino-da-franca",
+    "currentCountryId": "franca",
     "name": "Reino da França",
     "category": "Monarquia cristã de longa duração",
     "description": "Da Frância Ocidental ao fim da monarquia em 1792, o reino passou do feudalismo à centralização absolutista. A Igreja católica, a aristocracia fundiária e a expansão militar moldaram grande parte de sua história.",
@@ -2487,6 +2572,7 @@
   },
   {
     "id": "reino-de-castela",
+    "currentCountryId": "espanha",
     "name": "Reino de Castela",
     "category": "Monarquia cristã ibérica",
     "description": "Unido a Leão em 1230, Castela expandiu-se na Península Ibérica e depois nas Américas. A Coroa, a nobreza e a Igreja católica marcaram sua política; as instituições mudaram ao longo dos quase cinco séculos representados.",
@@ -2505,6 +2591,7 @@
   },
   {
     "id": "coroa-de-aragao",
+    "currentCountryId": "espanha",
     "name": "Coroa de Aragão",
     "category": "Monarquia composta cristã",
     "description": "União dinástica de Aragão, Catalunha e outros territórios mediterrâneos, com leis e cortes próprias em seus reinos. A Coroa expandiu comércio e conquistas; suas instituições foram abolidas gradualmente após a Guerra de Sucessão Espanhola.",
@@ -2523,6 +2610,7 @@
   },
   {
     "id": "reino-da-hungria",
+    "currentCountryId": "hungria",
     "name": "Reino da Hungria",
     "category": "Monarquia cristã centro-europeia",
     "description": "Fundado sob Estêvão I, o reino passou por dinastias próprias, dominação otomana parcial e governo dos Habsburgo. Nobreza, catolicismo e autonomia húngara tiveram papéis distintos ao longo de quase um milênio.",
@@ -2542,6 +2630,7 @@
   },
   {
     "id": "antigo-egito",
+    "currentCountryId": "egito-atual",
     "name": "Antigo Egito",
     "category": "Monarquia faraônica",
     "description": "Civilização do vale do Nilo governada por dinastias faraônicas, com períodos de unidade e fragmentação. Realeza sagrada, templos e administração agrícola estruturaram a sociedade; práticas e instituições variaram durante três milênios.",
@@ -2647,6 +2736,7 @@
   },
   {
     "id": "califado-abassida",
+    "currentCountryId": "iraque",
     "name": "Califado Abássida",
     "category": "Califado islâmico",
     "description": "Califado sunita com capital em Bagdá, os abássidas governaram do Magreb à Ásia Central sob um califa com autoridade religiosa e política, com burocracia persa, comércio de longa distância e a Casa da Sabedoria na Idade de Ouro islâmica.",
@@ -2707,6 +2797,7 @@
   },
   {
     "id": "turquia-de-ataturk",
+    "currentCountryId": "turquia",
     "name": "Turquia de Atatürk",
     "category": "República kemalista de partido único",
     "description": "República fundada por Mustafa Kemal Atatürk sobre as ruínas do Império Otomano, a Turquia kemalista aboliu o califado e impôs laicismo, alfabeto latino, direitos às mulheres e estatismo econômico sob o partido único CHP.",
@@ -2723,6 +2814,7 @@
   },
   {
     "id": "daguestao",
+    "currentCountryId": "russia",
     "name": "Daguestão (Rússia)",
     "category": "Região muçulmana tutelada",
     "description": "República da Federação Russa no Cáucaso Norte, o Daguestão é multiétnico e de maioria muçulmana sunita, com forte religiosidade sufi, clãs locais, dependência de subsídios de Moscou, repressão ao islamismo radical e pouca autonomia real.",
@@ -2738,6 +2830,7 @@
   },
   {
     "id": "madrid",
+    "currentCountryId": "espanha",
     "name": "Comunidade de Madrid (Espanha)",
     "category": "Região liberal-conservadora",
     "description": "Comunidade autônoma que abriga a capital espanhola, Madrid é governada pelo Partido Popular desde 1995 e, sob Isabel Díaz Ayuso, virou vitrine de impostos baixos, liberdade econômica, escolha escolar e atração de capital e imigrantes latino-americanos.",
@@ -2751,6 +2844,7 @@
   },
   {
     "id": "japao-tokugawa",
+    "currentCountryId": "japao",
     "name": "Japão Tokugawa",
     "category": "Xogunato feudal isolacionista",
     "description": "Regime do xogunato Tokugawa, que pacificou o Japão após o Sengoku com um sistema feudal de domínios (bakuhan), hierarquia social rígida de quatro classes, neoconfucianismo oficial, proibição do cristianismo e isolamento externo (sakoku).",
@@ -2811,6 +2905,7 @@
   },
   {
     "id": "china-qing",
+    "currentCountryId": "china",
     "name": "China Dinastia Qing",
     "category": "Império dinástico confuciano",
     "description": "Última dinastia imperial da China, fundada pelos manchus, a Qing governou por uma burocracia confuciana de exames, expandiu o império ao Tibete e Xinjiang, restringiu o comércio externo a Cantão e declinou com as Guerras do Ópio e a Rebelião Taiping.",
@@ -2869,6 +2964,7 @@
   },
   {
     "id": "tibete",
+    "currentCountryId": "china",
     "name": "Tibete Teocrático",
     "category": "Teocracia budista",
     "description": "Estado de fato independente entre a queda dos Qing e a invasão chinesa, o Tibete era uma teocracia budista governada pelo Dalai Lama, com mosteiros e aristocracia donos da terra, camponeses presos a ela e isolamento deliberado do mundo moderno.",
@@ -2888,6 +2984,7 @@
   },
   {
     "id": "reino-de-israel",
+    "currentCountryId": "israel",
     "name": "Reino de Israel",
     "category": "Monarquia teocrática",
     "description": "Monarquia unificada das tribos hebraicas sob Saul, Davi e Salomão, o Reino de Israel concentrou o poder num rei ungido por profeta, com Jerusalém e o Templo como centro religioso, a lei da Torá, levas tribais armadas e expansão sobre os vizinhos.",
@@ -2907,6 +3004,7 @@
   },
   {
     "id": "inglaterra",
+    "currentCountryId": "reino-unido",
     "name": "Inglaterra (Reino Unido)",
     "category": "Nação constituinte liberal-conservadora",
     "description": "Maior país constituinte do Reino Unido, a Inglaterra é governada diretamente por Westminster, sem parlamento próprio, com Igreja Anglicana oficial, serviço de saúde público (NHS), centro financeiro em Londres e maioria pelo Brexit e crescente voto populista.",
@@ -2924,6 +3022,7 @@
   },
   {
     "id": "eua-vermont",
+    "currentCountryId": "estados-unidos",
     "name": "Vermont (Estados Unidos)",
     "category": "Região progressista-comunitária",
     "description": "Pequeno estado rural da Nova Inglaterra, Vermont combina assembleias municipais de democracia direta, política progressista de Bernie Sanders, cooperativas, laticínios e ambientalismo, com uma das populações menos religiosas do país e leis de armas permissivas.",
@@ -2941,6 +3040,7 @@
   },
   {
     "id": "eua-utah",
+    "currentCountryId": "estados-unidos",
     "name": "Utah (Estados Unidos)",
     "category": "Região conservadora-comunitária",
     "description": "Estado do oeste dos Estados Unidos de maioria mórmon, Utah combina a influência da Igreja SUD sobre família e costumes, imposto de renda de alíquota única, orçamento equilibrado, setor de tecnologia pujante, acolhida a refugiados e controle estrito do álcool.",
@@ -2962,6 +3062,7 @@
   },
   {
     "id": "eua-alasca",
+    "currentCountryId": "estados-unidos",
     "name": "Alasca (Estados Unidos)",
     "category": "Região rentista-fronteiriça",
     "description": "Maior estado dos Estados Unidos e um dos menos povoados, o Alasca vive do petróleo, paga um dividendo anual a cada residente pelo Fundo Permanente, não cobra imposto de renda estadual e tem forte cultura de armas, corporações nativas e desconfiança do governo federal.",
@@ -2979,6 +3080,7 @@
   },
   {
     "id": "treze-colonias",
+    "currentCountryId": "estados-unidos",
     "name": "Treze Colônias Britânicas",
     "category": "Colônias autogovernadas-mercantis",
     "description": "Colônias britânicas da costa atlântica norte-americana, com assembleias de proprietários brancos, governadores nomeados pela Coroa, igrejas oficiais e dissidentes, comércio sob as Leis de Navegação, escravidão no Sul e expansão sobre terras indígenas.",
@@ -2997,6 +3099,7 @@
   },
   {
     "id": "eua-pensilvania",
+    "currentCountryId": "estados-unidos",
     "name": "Pensilvânia (Estados Unidos)",
     "category": "Região industrial-dividida",
     "description": "Estado industrial do nordeste dos EUA e berço da Constituição, a Pensilvânia divide-se entre Filadélfia e Pittsburgh democratas e um interior conservador, com gás de xisto, tradição sindical, cultura de caça e monopólio estatal de vinhos e destilados.",
@@ -3014,6 +3117,7 @@
   },
   {
     "id": "eua-illinois",
+    "currentCountryId": "estados-unidos",
     "name": "Illinois (Estados Unidos)",
     "category": "Região metropolitana-sindical",
     "description": "Estado do Meio-Oeste dominado por Chicago, Illinois combina máquina política democrata e histórico de corrupção, sindicatos do setor público fortes, enorme dívida previdenciária, leis de armas rígidas, costumes liberalizados e um interior agrícola conservador.",
@@ -3031,6 +3135,7 @@
   },
   {
     "id": "vice-reino-da-nova-espanha",
+    "currentCountryId": "mexico",
     "name": "Vice-reino da Nova Espanha",
     "category": "Vice-reino católico-burocrático",
     "description": "Vice-reino espanhol que abrangia México, América Central, o sudoeste atual dos EUA e as Filipinas, governado por vice-rei e audiências sob o patronato régio, com Inquisição, sociedade de castas, haciendas, mineração de prata e comércio monopolizado pela Coroa.",
@@ -3049,6 +3154,7 @@
   },
   {
     "id": "groenlandia",
+    "currentCountryId": "dinamarca",
     "name": "Groenlândia (Dinamarca)",
     "category": "Território autônomo ártico-social",
     "description": "Território autônomo do Reino da Dinamarca, a Groenlândia tem governo e parlamento próprios, maioria inuíte, economia de pesca sustentada por subsídio dinamarquês, saúde e educação públicas, debate sobre independência e disputa ártica por minerais e bases militares.",
@@ -3168,6 +3274,7 @@
   },
   {
     "id": "imperio-sueco",
+    "currentCountryId": "suecia",
     "name": "Império Sueco",
     "category": "Monarquia fiscal-militar luterana",
     "description": "Potência luterana do Báltico na Guerra dos Trinta Anos e nas guerras de Carlos X e Carlos XII, o Império Sueco sustentou-se num Estado fiscal-militar, na monarquia com os quatro estamentos e na Igreja luterana, até Poltava e Nystad.",
@@ -3186,6 +3293,7 @@
   },
   {
     "id": "suecia-finlandia",
+    "currentCountryId": "suecia",
     "name": "Suécia-Finlândia",
     "category": "Monarquia estamental e esclarecida",
     "description": "Reino da Suécia-Finlândia após a perda do império: Era da Liberdade com o Riksdag dos quatro estamentos, liberdade de imprensa pioneira (1766), golpe absolutista de Gustavo III em 1772 e perda da Finlândia para a Rússia em 1809.",
@@ -3204,6 +3312,7 @@
   },
   {
     "id": "shenzhen",
+    "currentCountryId": "china",
     "name": "Shenzhen (China)",
     "category": "Zona econômica especial tecnológica-exportadora",
     "description": "Primeira Zona Econômica Especial da China, criada por Deng Xiaoping em 1980, Shenzhen saiu de vila de pesca para polo global de tecnologia e manufatura (Huawei, Tencent, DJI), com mercado dinâmico sob tutela do Partido Comunista.",
@@ -3221,6 +3330,7 @@
   },
   {
     "id": "chongqing",
+    "currentCountryId": "china",
     "name": "Chongqing (China)",
     "category": "Município industrial-dirigista",
     "description": "Maior município sob administração direta da China, Chongqing une indústria pesada, polo automotivo e trens de carga para a Europa ao \"modelo Chongqing\" de Bo Xilai (habitação pública, campanha anticrime, \"canções vermelhas\"), encerrado em 2012.",
@@ -3238,6 +3348,7 @@
   },
   {
     "id": "imperio-austriaco",
+    "currentCountryId": "austria",
     "name": "Império Austríaco",
     "category": "Monarquia multinacional centralizada",
     "description": "Fundado pelos Habsburgos em 1804, o Império Austríaco foi uma monarquia multinacional da Europa Central até o Compromisso de 1867. Sob Francisco I e Metternich, combinou administração centralizada, primazia católica e repressão liberal.",
@@ -3256,6 +3367,7 @@
   },
   {
     "id": "quebec",
+    "currentCountryId": "canada",
     "name": "Quebec (Canadá)",
     "category": "Província federada francófona",
     "description": "Província majoritariamente francófona do Canadá, o Quebec protege o francês como língua comum e oficial e mantém amplas competências dentro da federação. Nacionalismo e laicidade marcam a política; desde outubro de 2026 é governado em minoria pelo soberanista Partido Quebequense.",
@@ -3269,6 +3381,7 @@
   },
   {
     "id": "pais-basco",
+    "currentCountryId": "espanha",
     "name": "País Basco (Espanha)",
     "category": "Comunidade autônoma foral",
     "description": "Comunidade autônoma espanhola formada por Álava, Biscaia e Gipuzkoa, com parlamento próprio, língua basca cooficial e autonomia fiscal singular. Nacionalismo basco e instituições forais estruturam sua política regional.",
@@ -3282,6 +3395,7 @@
   },
   {
     "id": "reino-da-irlanda",
+    "currentCountryId": "irlanda",
     "name": "Reino da Irlanda",
     "category": "Monarquia parlamentar dependente",
     "description": "Reino constituído em 1542 e governado em união pessoal pela Coroa inglesa e depois britânica, com administração em Dublin. A maioria católica enfrentou leis penais e exclusão política; a união legislativa com a Grã-Bretanha encerrou o reino em 1800.",
@@ -3300,6 +3414,7 @@
   },
   {
     "id": "rus-de-kiev",
+    "currentCountryId": "ucrania",
     "name": "Rus' de Kiev",
     "category": "Monarquia dinástica descentralizada",
     "description": "Federação dinástica de principados eslavos orientais, com Kyiv como centro político e comercial das rotas entre o Báltico e Constantinopla. A corte adotou o cristianismo bizantino em 988; disputas sucessórias e invasões mongóis dissolveram sua unidade.",
@@ -3318,6 +3433,7 @@
   },
   {
     "id": "reino-da-escocia",
+    "currentCountryId": "reino-unido",
     "name": "Reino da Escócia",
     "category": "Monarquia feudal-parlamentar",
     "description": "Reino soberano tradicionalmente datado de 843, com Coroa, Parlamento e direito próprios até a união com a Inglaterra em 1707. A união dinástica das coroas em 1603 e a Reforma presbiteriana marcaram sua trajetória.",
@@ -3862,6 +3978,7 @@
   },
   {
     "id": "imperio-etiope",
+    "currentCountryId": "etiopia",
     "name": "Império Etíope",
     "category": "Monarquia imperial ortodoxa feudal",
     "description": "Monarquia da dinastia salomônica, uma das mais antigas do mundo, o Império Etíope resistiu à colonização europeia em Adwa em 1896, teve igreja ortodoxa estatal, sistema feudal e modernização sob Hailé Selassié, até o golpe do Derg em 1974.",
@@ -4040,6 +4157,7 @@
   },
   {
     "id": "reino-da-bulgaria",
+    "currentCountryId": "bulgaria",
     "name": "Reino da Bulgária",
     "category": "Monarquia constitucional autoritária",
     "description": "Reino independente de 1908 a 1946, a Bulgária dos czares Ferdinand e Boris III lutou nas guerras balcânicas e mundiais, aliou-se ao Eixo em 1941, protegeu os judeus búlgaros da deportação e foi abolida pelo regime comunista em 1946.",
@@ -4113,6 +4231,7 @@
   },
   {
     "id": "califado-omiada",
+    "currentCountryId": "siria",
     "name": "Califado Omíada",
     "category": "Califado dinástico árabe",
     "description": "Primeiro califado dinástico do islã, com capital em Damasco, o Califado Omíada governou de 661 a 750, expandiu-se da Espanha à Índia, arabizou a administração e a moeda e privilegiou a elite árabe sobre os convertidos, até ser derrubado pelos abássidas.",
@@ -4132,6 +4251,7 @@
   },
   {
     "id": "primeira-republica-francesa",
+    "currentCountryId": "franca",
     "name": "Primeira República Francesa",
     "category": "República revolucionária jacobina",
     "description": "Proclamada em 1792 após a queda da monarquia, a Primeira República Francesa executou Luís XVI, viveu o Terror jacobino sob o Comitê de Salvação Pública, descristianizou o país, travou guerras revolucionárias e terminou com o Império de Napoleão em 1804.",
@@ -4148,6 +4268,7 @@
   },
   {
     "id": "polonia-lituania",
+    "currentCountryId": "polonia",
     "name": "Comunidade Polaco-Lituana",
     "category": "República nobiliárquica de rei eleito",
     "description": "União de Polônia e Lituânia de 1569 a 1795, a Comunidade Polaco-Lituana foi uma república de nobres com rei eleito, Sejm e liberum veto, tolerância religiosa incomum na época e vasto território multiétnico, até ser dividida por Rússia, Prússia e Áustria.",
@@ -4167,6 +4288,7 @@
   },
   {
     "id": "imperio-cajar",
+    "currentCountryId": "ira",
     "name": "Império Cajar",
     "category": "Monarquia absolutista-teocrática",
     "description": "Império dinástico persa centrado na autoridade do Xá e no clero xiita, marcado por reformas defensivas, disputas tribais e crescente pressão colonial britânica e russa.",
@@ -4185,6 +4307,7 @@
   },
   {
     "id": "reino-da-sardenha",
+    "currentCountryId": "italia",
     "name": "Reino da Sardenha",
     "category": "Monarquia constitucional-reformista",
     "description": "Estado piemontês liderado pela Casa de Saboia que adotou o Estatuto Albertino, modernizou a infraestrutura e a diplomacia e liderou o processo de unificação da Itália.",
@@ -4203,6 +4326,7 @@
   },
   {
     "id": "grao-ducado-da-toscana",
+    "currentCountryId": "italia",
     "name": "Grão-Ducado da Toscana",
     "category": "Monarquia ilustrada-reformista",
     "description": "Estado italiano sob a dinastia Habsburgo-Lorena, pioneiro na abolição da pena de morte, com administração mercantil moderada e forte tradição cultural renascentista.",
@@ -4221,6 +4345,7 @@
   },
   {
     "id": "reino-da-baviera",
+    "currentCountryId": "alemanha",
     "name": "Reino da Baviera",
     "category": "Monarquia constitucional-católica",
     "description": "Reino do sul da Alemanha aliado à Confederação Germânica e depois integrado ao Império Alemão, caracterizado por identidade católica forte, conservadorismo e autonomia regional.",
@@ -4239,6 +4364,7 @@
   },
   {
     "id": "reino-da-saxonia",
+    "currentCountryId": "alemanha",
     "name": "Reino da Saxônia",
     "category": "Monarquia constitucional-industrial",
     "description": "Estado germânico luterano de vanguarda fabril e mineira, com dinastia católica, que preservou tradições parlamentares dentro da Confederação Germânica e do Império Alemão.",
@@ -4257,6 +4383,7 @@
   },
   {
     "id": "reino-de-napoles",
+    "currentCountryId": "italia",
     "name": "Reino de Nápoles",
     "category": "Monarquia absolutista-tradicionalista",
     "description": "Reino borbônico do sul da Itália de base agrária e forte influência católica popular, marcado por resistência contrarrevolucionária e centralização régia pré-unificação.",
@@ -4275,6 +4402,7 @@
   },
   {
     "id": "reino-de-italia",
+    "currentCountryId": "italia",
     "name": "Reino de Itália",
     "category": "Monarquia parlamentarista-unificada",
     "description": "Estado italiano unificado pela Casa de Saboia sob o Estatuto Albertino, com centralização administrativa, parlamentarismo liberal e aspirações de grande potência mediterrânea.",
@@ -4293,6 +4421,7 @@
   },
   {
     "id": "reino-da-dinamarca-e-noruega",
+    "currentCountryId": "dinamarca",
     "name": "Reino da Dinamarca e Noruega",
     "category": "Monarquia absolutista-luterana",
     "description": "União pessoal e real nórdica com corte em Copenhague, Igreja Estatal Luterana, marinha mercante mercantilista e controle estratégico dos estreitos bálticos.",
@@ -4311,6 +4440,7 @@
   },
   {
     "id": "eleitorado-de-hanover",
+    "currentCountryId": "alemanha",
     "name": "Eleitorado de Hanôver",
     "category": "Monarquia dinástica-luterana",
     "description": "Principado eleitoral do Sacro Império em união pessoal com a Coroa britânica, protestante e comercialmente ativo, influenciado pela diplomacia e pelo Iluminismo alemão.",
@@ -4329,6 +4459,7 @@
   },
   {
     "id": "reino-da-grecia",
+    "currentCountryId": "grecia",
     "name": "Reino da Grécia",
     "category": "Monarquia parlamentarista-ortodoxa",
     "description": "Estado helênico sob as dinastias Wittelsbach e Glücksburg, forjado na independência contra os otomanos, com centralismo régio, forte fé ortodoxa e expansão irredentista da Megáli Idéa.",
@@ -4404,6 +4535,7 @@
   },
   {
     "id": "bali",
+    "currentCountryId": "indonesia",
     "name": "Bali (Indonésia)",
     "category": "Província insular de maioria hindu",
     "description": "Província insular da Indonésia, Bali é a única de maioria hindu num país muçulmano, com uma cultura religiosa que organiza a vida, os templos e o calendário, economia de turismo e tensão entre tradição, imigração e superdesenvolvimento.",
@@ -4424,6 +4556,7 @@
   },
   {
     "id": "imperio-maurya",
+    "currentCountryId": "india",
     "name": "Império Maurya",
     "category": "Império burocrático centralizado",
     "description": "Primeiro grande império da Índia, o Maurya unificou quase todo o subcontinente sob Chandragupta, Bindusara e Ashoka, com burocracia centralizada, espionagem, exército permanente e o Arthashastra, até Ashoka adotar o budismo e a não violência após Kalinga.",
@@ -4444,6 +4577,7 @@
   },
   {
     "id": "imperio-gupta",
+    "currentCountryId": "india",
     "name": "Império Gupta",
     "category": "Monarquia hindu clássica",
     "description": "Idade de ouro clássica da Índia, o Império Gupta (c. 320–550) governou o norte do subcontinente como monarquia hindu com vassalos, fomentou ciência, matemática, literatura em sânscrito e arte, restaurou ritos védicos e consolidou o sistema de castas.",
@@ -4463,6 +4597,7 @@
   },
   {
     "id": "raj-britanico",
+    "currentCountryId": "india",
     "name": "Raj Britânico",
     "category": "Império colonial britânico",
     "description": "Domínio direto da Coroa britânica sobre a Índia entre 1858 e 1947, o Raj governava por vice-rei e serviço civil, com principados aliados, ferrovias, exportação de commodities, repressão de revoltas, fomes e a divisão final em Índia e Paquistão.",
@@ -4482,6 +4617,7 @@
   },
   {
     "id": "reino-do-nepal",
+    "currentCountryId": "nepal",
     "name": "Reino do Nepal",
     "category": "Monarquia hindu himalaica",
     "description": "Monarquia hindu fundada por Prithvi Narayan Shah em 1768, o Reino do Nepal resistiu à Companhia das Índias Orientais, passou pelo domínio hereditário dos Ranas e pela monarquia absoluta até 1990 e foi abolido em 2008, no fim da guerra civil maoísta.",
@@ -4501,6 +4637,7 @@
   },
   {
     "id": "tamil-nadu",
+    "currentCountryId": "india",
     "name": "Tâmil Nadu (Índia)",
     "category": "Estado indiano dravidiano e industrial",
     "description": "Estado do extremo sul da Índia, o Tâmil Nadu é o berço do movimento dravidiano, que une orgulho da língua tâmil, rejeição ao hindi e à hegemonia brâmane, populismo de bem-estar e defesa da autonomia federal, com forte indústria e DMK e AIADMK no poder.",
@@ -4521,6 +4658,7 @@
   },
   {
     "id": "kerala",
+    "currentCountryId": "india",
     "name": "Kerala (Índia)",
     "category": "Estado indiano social-democrata plural",
     "description": "Estado do sudoeste da Índia, Kerala elegeu o primeiro governo comunista por voto, em 1957, e alterna esquerda e centro no poder. Tem os melhores indicadores sociais do país, economia de remessas do Golfo e uma população plural de hindus, muçulmanos e cristãos.",
@@ -4541,6 +4679,7 @@
   },
   {
     "id": "gujarat",
+    "currentCountryId": "india",
     "name": "Gujarat (Índia)",
     "category": "Estado indiano mercantil e hindutva",
     "description": "Estado do oeste da Índia e terra de Narendra Modi, Gujarat tem cultura comercial vegetariana e jainista, economia industrial e exportadora, o 'modelo Gujarat' pró-negócios, proibição do álcool e domínio do BJP, e foi laboratório do nacionalismo hindu.",
@@ -4561,6 +4700,7 @@
   },
   {
     "id": "punjab",
+    "currentCountryId": "india",
     "name": "Punjab (Índia)",
     "category": "Estado indiano sikh e agrário",
     "description": "Estado do noroeste da Índia de maioria sikh, o Punjab é o celeiro do país, símbolo da Revolução Verde, com forte tradição de serviço comunitário e militar, a memória do movimento separatista Khalistan e do massacre do Templo Dourado, e hoje governado pelo AAP.",
@@ -4582,6 +4722,7 @@
   },
   {
     "id": "caxemira",
+    "currentCountryId": "india",
     "name": "Jammu e Caxemira (Índia)",
     "category": "Território disputado sob administração indiana",
     "description": "Região do Himalaia de maioria muçulmana disputada por Índia, Paquistão e China, Jammu e Caxemira perdeu a autonomia especial em 2019 e virou território da União governado por Nova Délhi, com insurgência, forte presença militar e turismo.",
@@ -4603,6 +4744,7 @@
   },
   {
     "id": "bengala-ocidental",
+    "currentCountryId": "india",
     "name": "Bengala Ocidental (Índia)",
     "category": "Estado indiano bengali de política populista",
     "description": "Estado do leste da Índia, a Bengala Ocidental foi governada 34 anos pela esquerda e depois por Mamata Banerjee (2011–2026), até o BJP vencer em 2026. Tem forte identidade bengali, Calcutá como capital cultural, 27% de muçulmanos e fronteira com Bangladesh.",
@@ -4623,6 +4765,7 @@
   },
   {
     "id": "cuba-de-fidel-castro",
+    "currentCountryId": "cuba",
     "name": "Cuba de Fidel Castro",
     "category": "República socialista de partido único",
     "description": "Governada por Fidel Castro de 1959 a 2008, Cuba tornou-se um Estado socialista de partido único, com economia estatizada, saúde e educação universais, aliança com a URSS, repressão a dissidentes, exílio em massa e confronto com os Estados Unidos, do embargo à crise dos mísseis.",
@@ -4639,6 +4782,7 @@
   },
   {
     "id": "venezuela-de-chavez",
+    "currentCountryId": "venezuela",
     "name": "Venezuela de Chávez",
     "category": "Petrossocialismo bolivariano",
     "description": "Sob Hugo Chávez, de 1999 a 2013, a Venezuela viveu o 'socialismo do século XXI', com nova Constituição, programas sociais financiados pelo petróleo, estatizações, controle de câmbio e preços, forte polarização, confronto com os Estados Unidos e poder concentrado no presidente.",
@@ -4655,6 +4799,7 @@
   },
   {
     "id": "terceira-republica-francesa",
+    "currentCountryId": "franca",
     "name": "Terceira República Francesa",
     "category": "República parlamentar laica e colonial",
     "description": "Proclamada após a queda de Napoleão III em 1870, a Terceira República Francesa foi um regime parlamentarista duradouro, com laicidade em 1905, escola pública gratuita, império colonial, o Caso Dreyfus, a vitória na Grande Guerra e o colapso diante da Alemanha em 1940.",
@@ -4685,6 +4830,7 @@
   },
   {
     "id": "eua-new-deal",
+    "currentCountryId": "estados-unidos",
     "name": "Estados Unidos do New Deal",
     "category": "República social-intervencionista",
     "description": "Sob Franklin Roosevelt, os Estados Unidos ampliaram o poder federal com Previdência Social, regulação bancária, obras públicas e sindicatos fortalecidos, mantendo o capitalismo, a segregação racial no Sul e a mobilização para a Segunda Guerra.",
@@ -4703,6 +4849,7 @@
   },
   {
     "id": "eua-velho-oeste",
+    "currentCountryId": "estados-unidos",
     "name": "Velho Oeste dos Estados Unidos",
     "category": "Fronteira armada-expansionista",
     "description": "Fronteira norte-americana após a Guerra Civil, com ferrovias, mineração e pecuária em expansão, guerras contra povos indígenas, justiça local e xerifes, armas amplamente portadas e pouca presença do Estado federal.",
@@ -4721,6 +4868,7 @@
   },
   {
     "id": "pais-de-gales",
+    "currentCountryId": "reino-unido",
     "name": "País de Gales (Reino Unido)",
     "category": "Nação constituinte trabalhista-nacionalista",
     "description": "País constituinte do Reino Unido com parlamento próprio (Senedd), Gales combina bilinguismo oficial em língua galesa, tradição trabalhista e sindical nas regiões pós-industriais, saúde pública gratuita e governo nacionalista do Plaid Cymru desde 2026.",
@@ -4738,6 +4886,7 @@
   },
   {
     "id": "segunda-republica-espanhola",
+    "currentCountryId": "espanha",
     "name": "Segunda República Espanhola",
     "category": "República parlamentar laica em conflito",
     "description": "Período marcado pelo biênio conservador, pela vitória da Frente Popular e pela Guerra Civil Espanhola, quando a República defendeu a laicidade e a democracia parlamentar com apoio soviético e brigadas voluntárias contra o fascismo franquista.",
@@ -4754,6 +4903,7 @@
   },
   {
     "id": "brasil-republica-velha",
+    "currentCountryId": "brasil",
     "name": "Brasil da República Velha",
     "category": "República oligárquica federalista",
     "description": "Marcada pelo federalismo da Constituição de 1891, coronelismo e alternância da política do café com leite, a Primeira República teve economia agroexportadora e forte repressão a movimentos sociais.",
@@ -4770,6 +4920,7 @@
   },
   {
     "id": "franca-de-vichy",
+    "currentCountryId": "franca",
     "name": "França de Vichy",
     "category": "Regime autoritário colaboracionista",
     "description": "Regime autoritário liderado pelo Marechal Pétain sob ocupação alemã, substituiu a república pela 'Revolução Nacional' corporativista e católica, colaborando ativamente com as forças do Eixo.",
@@ -4788,6 +4939,7 @@
   },
   {
     "id": "comunidade-da-inglaterra",
+    "currentCountryId": "reino-unido",
     "name": "Comunidade da Inglaterra",
     "category": "República militar puritana",
     "description": "Período republicano que aboliu a monarquia após a execução de Carlos I, governado como uma república militar e puritana por Oliver Cromwell, com forte expansão naval e repressão na Irlanda.",
@@ -4806,6 +4958,7 @@
   },
   {
     "id": "liga-hanseatica",
+    "currentCountryId": "alemanha",
     "name": "Liga Hanseática",
     "category": "Confederação mercantil marítima",
     "description": "Confederação comercial de guildas mercantis e cidades livres no Báltico e Mar do Norte, liderada por Lübeck, que dominou o comércio marítimo e defendeu seus privilégios sem um Estado central.",
@@ -4825,6 +4978,7 @@
   },
   {
     "id": "eua-alabama",
+    "currentCountryId": "estados-unidos",
     "name": "Alabama (Estados Unidos)",
     "category": "Região conservadora-religiosa",
     "description": "Estado do Sul profundo dos Estados Unidos, o Alabama combina forte religiosidade protestante, direitos dos estados, baixa tributação e indústria aeroespacial em Huntsville, com legado da segregação racial e dependência de verbas federais.",
@@ -4844,6 +4998,7 @@
   },
   {
     "id": "eua-arizona",
+    "currentCountryId": "estados-unidos",
     "name": "Arizona (Estados Unidos)",
     "category": "Região fronteiriça-libertária",
     "description": "Estado do sudoeste na fronteira com o México, o Arizona combina tradição libertária e conservadora, imigração e segurança de fronteira no centro do debate, eleitorado dividido, polo de semicondutores e crescimento acelerado.",
@@ -4861,6 +5016,7 @@
   },
   {
     "id": "eua-minnesota",
+    "currentCountryId": "estados-unidos",
     "name": "Minnesota (Estados Unidos)",
     "category": "Região cívico-social-democrata",
     "description": "Estado do Meio-Oeste de tradição cívica e cooperativista, Minnesota combina impostos altos, serviços públicos fortes, sindicatos e alta participação eleitoral com acolhida de refugiados e economia de saúde, indústria e finanças.",
@@ -4878,6 +5034,7 @@
   },
   {
     "id": "eua-oregon",
+    "currentCountryId": "estados-unidos",
     "name": "Oregon (Estados Unidos)",
     "category": "Região ecológica-progressista",
     "description": "Estado da Costa Oeste, o Oregon combina voto por correio, iniciativas populares, ambientalismo e uma das populações menos religiosas do país, com leis liberais sobre drogas e morte assistida e economia de florestas, tecnologia e vinhos.",
@@ -4895,6 +5052,7 @@
   },
   {
     "id": "bahia",
+    "currentCountryId": "brasil",
     "name": "Bahia (Brasil)",
     "category": "Região afro-brasileira-nordestina",
     "description": "Estado do Nordeste e berço da cultura afro-brasileira, a Bahia tem forte sincretismo religioso, peso eleitoral de esquerda, polo petroquímico de Camaçari e tradição de oligarquias como o carlismo.",
@@ -4916,6 +5074,7 @@
   },
   {
     "id": "pernambuco",
+    "currentCountryId": "brasil",
     "name": "Pernambuco (Brasil)",
     "category": "Região polo-nordestina",
     "description": "Estado do Nordeste de política competitiva e tradição de esquerda, Pernambuco combina o porto de Suape, o polo digital do Recife, a cultura popular do frevo e do manguebeat e forte desigualdade regional.",
@@ -4933,6 +5092,7 @@
   },
   {
     "id": "ceara",
+    "currentCountryId": "brasil",
     "name": "Ceará (Brasil)",
     "category": "Região semiárida-educacional",
     "description": "Estado do Nordeste de semiárido e forte religiosidade popular, o Ceará se destaca pela gestão educacional de Sobral, pela energia eólica, pelo porto do Pecém e pela política de centro-esquerda, com desafio de facções criminosas.",
@@ -4952,6 +5112,7 @@
   },
   {
     "id": "goias",
+    "currentCountryId": "brasil",
     "name": "Goiás (Brasil)",
     "category": "Região agroexportadora-conservadora",
     "description": "Estado do Centro-Oeste, Goiás tem economia de agronegócio, mineração e agroindústria, eleitorado conservador e evangélico, a maior rede de colégios militares do país e influência de Brasília no entorno.",
@@ -4972,6 +5133,7 @@
   },
   {
     "id": "flandres",
+    "currentCountryId": "belgica",
     "name": "Flandres (Bélgica)",
     "category": "Região nacionalista-exportadora",
     "description": "Região de língua holandesa da Bélgica, Flandres é a mais rica e populosa do país, com economia exportadora centrada no porto de Antuérpia, forte nacionalismo regional (N-VA, Vlaams Belang) e amplo governo próprio em educação e cultura.",
@@ -4989,6 +5151,7 @@
   },
   {
     "id": "veneto",
+    "currentCountryId": "italia",
     "name": "Veneto (Itália)",
     "category": "Região autonomista-empresarial",
     "description": "Região do nordeste italiano, o Veneto combina pequenas empresas exportadoras, tradição católica e democrata-cristã, autonomismo da Liga e forte identidade veneta, tendo votado em 2017, por ampla maioria, por mais autonomia fiscal.",
@@ -5008,6 +5171,7 @@
   },
   {
     "id": "dubai",
+    "currentCountryId": "emirados-arabes-unidos",
     "name": "Dubai (Emirados Árabes Unidos)",
     "category": "Emirado comercial-monárquico",
     "description": "Emirado dos Emirados Árabes Unidos governado pela família Al Maktoum, Dubai é uma cidade-Estado de comércio, finanças, turismo e zonas francas, com maioria de residentes estrangeiros sem direitos políticos e sem eleições locais.",
@@ -5027,6 +5191,7 @@
   },
   {
     "id": "brasil-de-juscelino-kubitschek",
+    "currentCountryId": "brasil",
     "name": "Brasil de Kubitschek",
     "category": "Democracia desenvolvimentista",
     "description": "Sob Juscelino Kubitschek, o Brasil viveu uma democracia desenvolvimentista que, pelo Plano de Metas, industrializou o país com planejamento estatal, infraestrutura e capital estrangeiro, construiu Brasília e aceitou inflação e dívida em nome do crescimento.",
@@ -5045,6 +5210,7 @@
   },
   {
     "id": "japao-do-alto-crescimento",
+    "currentCountryId": "japao",
     "name": "Japão do Alto Crescimento",
     "category": "Democracia de partido dominante desenvolvimentista",
     "description": "Entre 1955 e 1973, o Japão cresceu muito acima da média mundial com um Estado coordenador (MITI e bancos), grandes conglomerados, proteção à indústria e forte exportação, sob uma democracia dominada pelo Partido Liberal Democrata.",
@@ -5061,6 +5227,7 @@
   },
   {
     "id": "taiwan-do-kuomintang",
+    "currentCountryId": "taiwan",
     "name": "Taiwan do Kuomintang",
     "category": "Ditadura desenvolvimentista de partido único",
     "description": "Sob o Kuomintang, Taiwan viveu a lei marcial e o partido único de Chiang Kai-shek e Chiang Ching-kuo, com reforma agrária, industrialização exportadora, empresas estatais e apoio dos EUA, base de um crescimento acelerado.",
@@ -5077,6 +5244,7 @@
   },
   {
     "id": "indonesia-de-suharto",
+    "currentCountryId": "indonesia",
     "name": "Indonésia de Suharto",
     "category": "Ditadura militar-tecnocrática",
     "description": "Sob Suharto, a Indonésia combinou regime militar autoritário, anticomunismo, partido oficial (Golkar) e tecnocratas liberais, atraindo capital estrangeiro e crescendo rápido, com corrupção e repressão no país e em Timor-Leste.",
@@ -5095,6 +5263,7 @@
   },
   {
     "id": "eua-de-reagan",
+    "currentCountryId": "estados-unidos",
     "name": "Estados Unidos de Reagan",
     "category": "República conservadora de livre mercado",
     "description": "Sob Ronald Reagan, os Estados Unidos cortaram impostos e desregulamentaram a economia, enfrentaram sindicatos, ampliaram o gasto militar contra a União Soviética e deram voz à direita religiosa, numa democracia competitiva com déficits crescentes.",
@@ -5113,6 +5282,7 @@
   },
   {
     "id": "eua-independencia",
+    "currentCountryId": "estados-unidos",
     "name": "Estados Unidos da Independência",
     "category": "República confederal revolucionária",
     "description": "Treze ex-colônias lutaram contra a Coroa por independência, governo por consentimento e direitos naturais, criando repúblicas com constituições escritas e assembleias eleitas, liberdade religiosa na Virgínia, abolição gradual no Norte e a Portaria do Noroeste.",
@@ -5131,6 +5301,7 @@
   },
   {
     "id": "franca-de-gaulle",
+    "currentCountryId": "franca",
     "name": "França de De Gaulle",
     "category": "República presidencialista-dirigista",
     "description": "Quinta República sob De Gaulle: presidencialismo forte, plebiscitos, planejamento dirigista, independência nuclear e saída do comando da OTAN, fim da guerra da Argélia e crise de maio de 1968.",
@@ -5147,6 +5318,7 @@
   },
   {
     "id": "africa-do-sul-de-mandela",
+    "currentCountryId": "africa-do-sul",
     "name": "África do Sul de Mandela",
     "category": "Democracia multirracial-reconciliatória",
     "description": "Transição pós-apartheid sob Nelson Mandela: primeiras eleições multirraciais, governo de unidade nacional, Constituição de 1996, Comissão da Verdade e Reconciliação e política econômica liberal moderada.",
@@ -5163,6 +5335,7 @@
   },
   {
     "id": "romenia-legionaria",
+    "currentCountryId": "romenia",
     "name": "Romênia Legionária",
     "category": "Estado nacional-legionário",
     "description": "Estado Nacional Legionário de setembro de 1940 a janeiro de 1941, governo da Guarda de Ferro com Antonescu: nacionalismo ortodoxo místico, partido único, antissemitismo, expropriações e violência política, até a rebelião legionária.",
@@ -5181,6 +5354,7 @@
   },
   {
     "id": "austria-corporativista",
+    "currentCountryId": "austria",
     "name": "Áustria Corporativista",
     "category": "Estado corporativo-católico",
     "description": "Ständestaat de Dollfuss e Schuschnigg: guerra civil de 1934, partidos dissolvidos, Frente Pátria, corporações profissionais, catolicismo político, antinazismo e antissocialismo, até o Anschluss de 1938.",
@@ -5199,6 +5373,7 @@
   },
   {
     "id": "espanha-primo-de-rivera",
+    "currentCountryId": "espanha",
     "name": "Espanha de Primo de Rivera",
     "category": "Ditadura militar-regeneracionista",
     "description": "Ditadura de Primo de Rivera sob Afonso XIII: golpe de 1923, Constituição suspensa, partido oficial União Patriótica, censura, obras públicas, corporativismo trabalhista, repressão a catalães e fim da guerra do Rife.",
@@ -5217,6 +5392,7 @@
   },
   {
     "id": "eua-nevada",
+    "currentCountryId": "estados-unidos",
     "name": "Nevada (Estados Unidos)",
     "category": "Região libertária-turística",
     "description": "Estado do oeste dos Estados Unidos, Nevada não cobra imposto de renda estadual e vive de cassinos, turismo e mineração, com jogo legalizado, casamento rápido e prostituição regulada em alguns condados.",
@@ -5234,6 +5410,7 @@
   },
   {
     "id": "nova-zelandia-de-roger-douglas",
+    "currentCountryId": "nova-zelandia",
     "name": "Nova Zelândia de Roger Douglas",
     "category": "Democracia de reformas neoliberais",
     "description": "Sob o governo trabalhista de David Lange e o ministro Roger Douglas, a Nova Zelândia privatizou estatais, cortou subsídios agrícolas, abriu o comércio e desregulou a economia, mantendo a democracia e a política antinuclear.",
@@ -5250,6 +5427,7 @@
   },
   {
     "id": "argentina-regime-militar",
+    "currentCountryId": "argentina",
     "name": "Argentina do Regime Militar",
     "category": "Ditadura militar repressiva e liberalizante",
     "description": "Sob a junta do Processo de Reorganização Nacional, a Argentina fechou o Congresso, reprimiu a oposição com desaparecimentos forçados e liberalizou a economia, até a derrota nas Malvinas e a volta da democracia.",
@@ -5268,6 +5446,7 @@
   },
   {
     "id": "tanzania-de-nyerere",
+    "currentCountryId": "tanzania",
     "name": "Tanzânia de Nyerere",
     "category": "Socialismo africano ujamaa",
     "description": "Sob Julius Nyerere, a Tanzânia adotou o socialismo ujamaa, com partido único, estatização de bancos e indústrias, aldeias coletivas, alfabetização em suaíli e política externa não alinhada.",
@@ -5284,6 +5463,7 @@
   },
   {
     "id": "brasil-de-fernando-henrique-cardoso",
+    "currentCountryId": "brasil",
     "name": "Brasil de FHC",
     "category": "Democracia social-liberal",
     "description": "Com Fernando Henrique Cardoso na Fazenda e depois na Presidência, o Brasil estabilizou a moeda com o Plano Real, privatizou estatais e adotou a Lei de Responsabilidade Fiscal, numa democracia que aprovou a reeleição.",
@@ -5300,6 +5480,7 @@
   },
   {
     "id": "polonia-socialista",
+    "currentCountryId": "polonia",
     "name": "Polônia Socialista",
     "category": "Socialismo unipartidário-contestado",
     "description": "República Popular da Polônia, Estado de partido único do Pacto de Varsóvia sob o Partido Operário Unificado, combinou economia planificada com agricultura majoritariamente privada, Igreja Católica forte e revoltas operárias, até a vitória do Solidariedade em 1989.",
@@ -5316,6 +5497,7 @@
   },
   {
     "id": "mocambique-de-samora-machel",
+    "currentCountryId": "mocambique",
     "name": "Moçambique de Samora Machel",
     "category": "Marxismo-leninismo africano",
     "description": "Sob Samora Machel e a Frelimo, Moçambique virou Estado marxista-leninista de partido único após a independência: estatizações, aldeias comunais, alfabetização e saúde gratuita, aliança com a URSS e guerra civil contra a Renamo.",
@@ -5332,6 +5514,7 @@
   },
   {
     "id": "andaluzia",
+    "currentCountryId": "espanha",
     "name": "Andaluzia (Espanha)",
     "category": "Região conservadora-agroturística",
     "description": "Maior região espanhola em população, a Andaluzia foi governada pelo PSOE por 36 anos até 2018. O PP de Juanma Moreno perdeu a maioria absoluta em 2026 e governa com o Vox, que trouxe a \"prioridade nacional\" em moradia e subsídios.",
@@ -5349,6 +5532,7 @@
   },
   {
     "id": "comunidade-valenciana",
+    "currentCountryId": "espanha",
     "name": "Comunidade Valenciana (Espanha)",
     "category": "Região conservadora-mediterrânea",
     "description": "Comunidade autônoma do litoral mediterrâneo, de economia turística, agrícola e industrial, governada pelo PP com apoio do Vox. Juanfran Pérez Llorca assumiu em 2025, após a renúncia de Carlos Mazón pela gestão da DANA, e aprovou orçamento com cortes de impostos.",
@@ -5368,6 +5552,7 @@
   },
   {
     "id": "berlim",
+    "currentCountryId": "alemanha",
     "name": "Berlim (Alemanha)",
     "category": "Cidade-estado progressista-metropolitana",
     "description": "Capital e cidade-estado, Berlim elegeu em 2026 a Linke como força mais votada pela primeira vez. Destaca-se por política de aluguéis intervencionista (referendo de 2021 pela desapropriação de grandes locadoras), cultura boêmia e imigração diversa.",
@@ -5385,6 +5570,7 @@
   },
   {
     "id": "saxonia",
+    "currentCountryId": "alemanha",
     "name": "Saxônia (Alemanha)",
     "category": "Região conservadora-oriental",
     "description": "Estado do leste alemão governado desde 2024 por uma minoria de CDU e SPD sob Michael Kretschmer, que busca votos de Verdes e Linke para aprovar orçamentos. A AfD é a segunda força, e a região combina indústria, ceticismo migratório e herança da Alemanha Oriental.",
@@ -5402,6 +5588,7 @@
   },
   {
     "id": "baden-wurttemberg",
+    "currentCountryId": "alemanha",
     "name": "Baden-Württemberg (Alemanha)",
     "category": "Região industrial-moderada",
     "description": "Estado industrial do sudoeste alemão (Mercedes, Bosch, Porsche), governado por Verdes e CDU. O verde Cem Özdemir virou ministro-presidente em 2026, após 15 anos de Kretschmann, com ano pré-escolar obrigatório e transição energética da indústria como prioridades.",
@@ -5419,6 +5606,7 @@
   },
   {
     "id": "londres",
+    "currentCountryId": "reino-unido",
     "name": "Londres (Reino Unido)",
     "category": "Região cosmopolita-trabalhista",
     "description": "Capital britânica e maior centro financeiro da Europa, Londres é cosmopolita e votou contra o Brexit. Governada desde 2016 pelo trabalhista Sadiq Khan, tem zona de ultra baixa emissão (ULEZ) em toda a cidade e metas de moradia acessível.",
@@ -5436,6 +5624,7 @@
   },
   {
     "id": "lombardia",
+    "currentCountryId": "italia",
     "name": "Lombardia (Itália)",
     "category": "Região industrial-autonomista",
     "description": "Região mais rica e populosa da Itália, com Milão como capital financeira, a Lombardia é governada desde 2018 por Attilio Fontana, da Lega, em coalizão de centro-direita. Defende maior autonomia fiscal (referendo de 2017) e saúde com forte participação privada.",
@@ -5455,6 +5644,7 @@
   },
   {
     "id": "sicilia",
+    "currentCountryId": "italia",
     "name": "Sicília (Itália)",
     "category": "Região insular de estatuto especial",
     "description": "Ilha de estatuto especial desde 1946, com assembleia e orçamento próprios, a Sicília é governada pelo centro-direita sob Renato Schifani (Forza Italia). Tem renda baixa, forte setor público, máfia, casos de corrupção e a ponte sobre o Estreito de Messina em pauta.",
@@ -5474,6 +5664,7 @@
   },
   {
     "id": "russia-de-yeltsin",
+    "currentCountryId": "russia",
     "name": "Rússia de Iéltsin",
     "category": "República presidencialista de choque de mercado",
     "description": "A Federação Russa sob Boris Iéltsin, após o fim da URSS: terapia de choque e privatizações que criaram oligarcas, crise econômica profunda, presidência reforçada após o ataque ao Parlamento em 1993 e guerra na Chechênia.",
@@ -5545,6 +5736,7 @@
   },
   {
     "id": "alberta",
+    "currentCountryId": "canada",
     "name": "Alberta (Canadá)",
     "category": "Região petrolífera-conservadora",
     "description": "Província do oeste canadense e centro das areias betuminosas, governada pelo conservadorismo desde 1971, exceto em 2015–2019, hoje pela UCP de Danielle Smith. Não cobra imposto provincial sobre vendas e disputa com Ottawa clima, equalização e autonomia, com debate separatista.",
@@ -5562,6 +5754,7 @@
   },
   {
     "id": "cidade-do-mexico",
+    "currentCountryId": "mexico",
     "name": "Cidade do México (México)",
     "category": "Região progressista-social",
     "description": "Capital e entidade federativa do México, governada pela esquerda desde 1997, hoje pelo Morena de Clara Brugada. Pioneira na legalização do aborto (2007) e do casamento igualitário (2009), com programas sociais e grande peso urbano, estatal e cultural.",
@@ -5579,6 +5772,7 @@
   },
   {
     "id": "tchetchenia",
+    "currentCountryId": "russia",
     "name": "Tchetchênia (Rússia)",
     "category": "Região muçulmana-personalista",
     "description": "República muçulmana do Cáucaso Norte na Rússia, palco de duas guerras contra Moscou (1994–1996 e 1999–2009). Governada desde 2007 por Ramzan Kadyrov, leal a Putin, com controle pessoal, sharia informal, perseguição a opositores e a pessoas LGBT e subsídios federais.",
@@ -5598,6 +5792,7 @@
   },
   {
     "id": "eua-colorado",
+    "currentCountryId": "estados-unidos",
     "name": "Colorado (Estados Unidos)",
     "category": "Região liberal-libertária",
     "description": "Estado americano das Montanhas Rochosas, governado pelos democratas desde 2019, com eleitorado dividido e muitos independentes. Legalizou a maconha recreativa em 2012, limita impostos por emenda constitucional (TABOR) e protege o aborto por lei, com polos de tecnologia.",
@@ -5615,6 +5810,7 @@
   },
   {
     "id": "santa-cruz-bolivia",
+    "currentCountryId": "bolivia",
     "name": "Santa Cruz (Bolívia)",
     "category": "Região agroexportadora-autonomista",
     "description": "Departamento mais populoso e rico da Bolívia, motor do agronegócio (soja, pecuária) e do gás. Lidera desde 2008 o movimento autonomista contra o governo de La Paz, com elites empresariais locais, comitê cívico influente e forte conservadorismo regional.",
@@ -5635,6 +5831,7 @@
   },
   {
     "id": "buenos-aires",
+    "currentCountryId": "argentina",
     "name": "Buenos Aires (Argentina)",
     "category": "Região metropolitana liberal-secular",
     "description": "Capital autônoma da Argentina desde a constituição de 1994, governada pelo PRO desde 2007, hoje por Jorge Macri, em disputa com La Libertad Avanza de Milei. Metrópole rica, secular e liberal nos costumes, com universidades públicas, polícia própria e economia de serviços.",
@@ -5652,6 +5849,7 @@
   },
   {
     "id": "patagonia-argentina",
+    "currentCountryId": "argentina",
     "name": "Patagônia (Argentina)",
     "category": "Região energética-periférica",
     "description": "Sul da Argentina, com Neuquén, Río Negro, Chubut, Santa Cruz e Terra do Fogo, de baixa densidade e economia de petróleo, gás (Vaca Muerta), pesca, ovinos e turismo. Governada por partidos provinciais, peronistas e liberais, tem tradição federalista e disputas por terras mapuche.",
@@ -5669,6 +5867,7 @@
   },
   {
     "id": "guiana-francesa",
+    "currentCountryId": "franca",
     "name": "Guiana Francesa (França)",
     "category": "Região ultramarina dependente",
     "description": "Território ultramarino da França na América do Sul, com cidadania francesa e europeia, centro espacial de Kourou, garimpo de ouro e floresta amazônica. Tem desemprego e pobreza altos, imigração intensa, dependência de Paris e debates sobre autonomia.",
@@ -5724,6 +5923,7 @@
   },
   {
     "id": "ira-sassanida",
+    "currentCountryId": "ira",
     "name": "Irã Sassânida",
     "category": "Monarquia imperial zoroastriana",
     "description": "Império persa fundado por Ardashir I em 224, rival de Roma e Bizâncio, governado pelo Rei dos Reis com a nobreza fundiária e um clero zoroastriano poderoso. Burocracia centralizada, castas, comércio na Rota da Seda e perseguição a cristãos e maniqueístas até a conquista árabe.",
@@ -5743,6 +5943,7 @@
   },
   {
     "id": "imperio-safavida",
+    "currentCountryId": "ira",
     "name": "Império Safávida",
     "category": "Monarquia imperial xiita",
     "description": "Dinastia fundada por Ismail I que unificou a Pérsia e impôs o xiismo duodecimano como religião de Estado. Os xás governavam com poder absoluto, apoiados no clero e numa burocracia persa, com apogeu sob Abbas I, capital em Isfahan e comércio de seda.",
@@ -5761,6 +5962,7 @@
   },
   {
     "id": "califado-de-cordoba",
+    "currentCountryId": "espanha",
     "name": "Califado de Córdoba",
     "category": "Califado cosmopolita-dinástico",
     "description": "Estado omíada de Al-Andalus proclamado por Abderramão III em 929, com Córdoba como metrópole de ciência, comércio e tolerância relativa a cristãos e judeus. Governado por califas e pelo vizir Almançor, com exército de mercenários, ruiu em guerra civil e nas taifas.",
@@ -5780,6 +5982,7 @@
   },
   {
     "id": "reino-do-afeganistao",
+    "currentCountryId": "afeganistao",
     "name": "Reino do Afeganistão",
     "category": "Monarquia tribal modernizadora",
     "description": "Monarquia pashtun modernizada por Amanullah, Nadir Xá e Zahir Xá, neutra na Guerra Fria e ajudada por EUA e URSS. A constituição de 1964 criou parlamento e eleições limitadas, mas tribos, clero e elite de Cabul seguiram fortes até o golpe de Daoud, em 1973.",
@@ -5798,6 +6001,7 @@
   },
   {
     "id": "republica-social-italiana",
+    "currentCountryId": "italia",
     "name": "República Social Italiana",
     "category": "Ditadura fascista-colaboracionista",
     "description": "Estado fantoche nazista no norte da Itália, criado por Mussolini após o armistício de 1943 e sob ocupação alemã. Regime fascista republicano e de \"socialização\" da economia, em guerra civil contra os partisans, até 1945.",
@@ -5817,6 +6021,7 @@
   },
   {
     "id": "japao-kamakura",
+    "currentCountryId": "japao",
     "name": "Japão Kamakura",
     "category": "Xogunato feudal guerreiro",
     "description": "Primeiro xogunato do Japão, fundado por Minamoto no Yoritomo: a classe samurai governava por vassalagem e feudos, ao lado da corte imperial, com os regentes Hojo, o código Joei, o avanço do Zen e a resistência às invasões mongóis.",
@@ -5836,6 +6041,7 @@
   },
   {
     "id": "grande-manchester",
+    "currentCountryId": "reino-unido",
     "name": "Grande Manchester (Reino Unido)",
     "category": "Região metropolitana pós-industrial",
     "description": "Berço da Revolução Industrial e hoje polo de serviços, mídia e universidades, a região tem autoridade combinada com prefeito eleito, forte tradição trabalhista e sindical, diversidade migrante e transporte público retomado ao controle local.",
@@ -5853,6 +6059,7 @@
   },
   {
     "id": "hong-kong-britanico",
+    "currentCountryId": "china",
     "name": "Hong Kong Britânico",
     "category": "Colônia de livre mercado",
     "description": "Colônia britânica governada por um governador nomeado por Londres: porto franco, impostos baixos, estado de direito inglês e serviço civil forte, sem sufrágio pleno até o fim, devolvida à China em 1997.",
@@ -5869,6 +6076,7 @@
   },
   {
     "id": "eua-de-wilson",
+    "currentCountryId": "estados-unidos",
     "name": "Estados Unidos de Wilson",
     "category": "República progressista em guerra",
     "description": "Governo de Woodrow Wilson: reformas progressistas, Federal Reserve e imposto de renda, tarifas menores, segregação racial, entrada na Primeira Guerra, repressão a dissidentes e o projeto da Liga das Nações.",
@@ -5887,6 +6095,7 @@
   },
   {
     "id": "reino-unido-de-lloyd-george",
+    "currentCountryId": "reino-unido",
     "name": "Reino Unido de Lloyd George",
     "category": "Monarquia parlamentar em guerra",
     "description": "Coalizão de guerra e pós-guerra: economia dirigida, conscrição e censura, voto ampliado às mulheres, moradia pública, o Tratado de Versalhes, o império em seu auge territorial e a guerra de independência irlandesa.",
@@ -5905,6 +6114,7 @@
   },
   {
     "id": "reino-unido-de-churchill",
+    "currentCountryId": "reino-unido",
     "name": "Reino Unido de Churchill",
     "category": "Democracia em guerra total",
     "description": "Governo de coalizão na Segunda Guerra: mobilização total, racionamento e economia planejada, censura e internamentos, defesa do império, aliança com Estados Unidos e União Soviética e o Relatório Beveridge.",
@@ -5923,6 +6133,7 @@
   },
   {
     "id": "reino-da-servia",
+    "currentCountryId": "servia",
     "name": "Reino da Sérvia",
     "category": "Monarquia balcânica nacionalista",
     "description": "Monarquia ortodoxa dos Bálcãs, agrária e de pequenos proprietários, com parlamentarismo a partir de 1903, nacionalismo pan-eslavo, expansão nas guerras balcânicas e resistência à Áustria-Hungria na Primeira Guerra.",
@@ -5941,6 +6152,7 @@
   },
   {
     "id": "reino-da-romenia",
+    "currentCountryId": "romenia",
     "name": "Reino da Romênia",
     "category": "Monarquia agrária nacionalista",
     "description": "Monarquia dos Hohenzollern-Sigmaringen: país agrário e ortodoxo, liberalismo oligárquico, unificação da Grande Romênia em 1918, protecionismo industrial, antissemitismo, reforma agrária e deriva autoritária nos anos 1930.",
@@ -5959,6 +6171,7 @@
   },
   {
     "id": "belgica-de-alberto-i",
+    "currentCountryId": "belgica",
     "name": "Bélgica de Alberto I",
     "category": "Monarquia constitucional liberal-católica",
     "description": "Monarquia constitucional industrial sob o rei Alberto I: neutralidade violada em 1914 e resistência à ocupação, sufrágio masculino universal, forte peso católico e dos pilares sociais, questão linguística e domínio colonial no Congo.",
@@ -5977,6 +6190,7 @@
   },
   {
     "id": "china-de-chiang-kai-shek",
+    "currentCountryId": "china",
     "name": "China de Chiang Kai-shek",
     "category": "República de partido único nacionalista",
     "description": "República governada pelo Kuomintang no continente: tutela de partido único, nacionalismo e os Três Princípios do Povo, Movimento Vida Nova, repressão aos comunistas, guerra contra o Japão e guerra civil até 1949.",
@@ -5995,6 +6209,7 @@
   },
   {
     "id": "segunda-republica-polonesa",
+    "currentCountryId": "polonia",
     "name": "Segunda República Polonesa",
     "category": "República nacionalista autoritária",
     "description": "Polônia restaurada entre guerras: começo parlamentar e, após o golpe de Piłsudski em 1926, regime autoritário da Sanacja, nacionalismo, peso católico, indústria estatal, minorias sob pressão e defesa contra vizinhos poderosos.",
@@ -6013,6 +6228,7 @@
   },
   {
     "id": "alemanha-ocidental",
+    "currentCountryId": "alemanha",
     "name": "Alemanha Ocidental",
     "category": "Democracia federal de mercado social",
     "description": "A República Federal da Alemanha antes da reunificação foi uma democracia parlamentar federativa, com economia social de mercado, milagre econômico, ancoragem na OTAN e na integração europeia e anticomunismo.",
@@ -6029,6 +6245,7 @@
   },
   {
     "id": "nova-franca",
+    "currentCountryId": "canada",
     "name": "Nova França",
     "category": "Colônia católica senhorial",
     "description": "Colônia francesa na América do Norte até 1763, governada em nome do rei, organizada em senhorios, com Igreja católica poderosa, comércio de peles monopolista, alianças indígenas e guerras contra os britânicos.",
@@ -6047,6 +6264,7 @@
   },
   {
     "id": "ontario",
+    "currentCountryId": "canada",
     "name": "Ontário (Canadá)",
     "category": "Província industrial federada",
     "description": "Província mais populosa do Canadá e centro industrial e financeiro do país, é multicultural, tem saúde pública, forte setor automotivo e é governada desde 2018 pelos conservadores progressistas de Doug Ford.",
@@ -6060,6 +6278,7 @@
   },
   {
     "id": "china-ming",
+    "currentCountryId": "china",
     "name": "China Dinastia Ming",
     "category": "Império dinástico confuciano",
     "description": "Império Han restaurado por Zhu Yuanzhang: autocracia imperial, burocracia de exames confucianos, Grande Muralha, registro das famílias, proibição marítima, agricultura como base e as viagens de Zheng He.",
@@ -6078,6 +6297,7 @@
   },
   {
     "id": "japao-muromachi",
+    "currentCountryId": "japao",
     "name": "Japão Muromachi",
     "category": "Xogunato feudal descentralizado",
     "description": "Xogunato dos Ashikaga em Quioto: poder central fraco diante dos senhores provinciais, comércio com a China Ming, guildas, florescimento do Zen e da cultura Higashiyama e a guerra civil após 1467.",
@@ -6097,6 +6317,7 @@
   },
   {
     "id": "japao-yamato",
+    "currentCountryId": "japao",
     "name": "Japão Yamato",
     "category": "Monarquia antiga em centralização",
     "description": "Reino antigo que unificou o arquipélago: soberano sagrado, clãs aristocráticos, influência chinesa e coreana, adoção do Budismo, a Constituição de dezessete artigos e as reformas Taika centralizadoras.",
@@ -6116,6 +6337,7 @@
   },
   {
     "id": "china-de-beiyang",
+    "currentCountryId": "china",
     "name": "China de Beiyang",
     "category": "República militarizada fragmentada",
     "description": "Primeira república chinesa, dirigida por militares de Beiyang: parlamento frágil, golpes, restaurações fracassadas, senhores da guerra, dependência de empréstimos estrangeiros e o Movimento Quatro de Maio.",
@@ -6132,6 +6354,7 @@
   },
   {
     "id": "reino-da-iugoslavia",
+    "currentCountryId": "servia",
     "name": "Reino da Iugoslávia",
     "category": "Monarquia autoritária multiétnica",
     "description": "Monarquia dos Karađorđević que uniu sérvios, croatas e eslovenos: centralismo sérvio, parlamento instável, ditadura real de Alexandre desde 1929, reforma agrária, tensão croata e aproximação com o Eixo antes do golpe de 1941.",
@@ -6150,6 +6373,7 @@
   },
   {
     "id": "congo-belga",
+    "currentCountryId": "rd-congo",
     "name": "Congo Belga",
     "category": "Colônia paternalista-extrativa",
     "description": "Colônia administrada pela Bélgica por um governador-geral, sem voto para os congoleses, com segregação, trabalho forçado, grandes concessionárias de mineração e ensino entregue às missões católicas.",
@@ -6168,6 +6392,7 @@
   },
   {
     "id": "monaco-belle-epoque",
+    "currentCountryId": "monaco",
     "name": "Mônaco da Belle Époque",
     "category": "Principado cassino-rentista",
     "description": "Principado soberano dos Grimaldi enriquecido pelo cassino de Monte Carlo, sem imposto de renda, aberto à elite cosmopolita europeia, com o catolicismo como religião de Estado e Constituição só em 1911.",
@@ -6186,6 +6411,7 @@
   },
   {
     "id": "australia-federacao",
+    "currentCountryId": "australia",
     "name": "Comunidade da Austrália",
     "category": "Domínio protecionista-trabalhista",
     "description": "Federação autogovernada dentro do Império Britânico, com a política da Austrália Branca, tarifas protecionistas, arbitragem trabalhista, voto feminino precoce e defesa atrelada a Londres.",
@@ -6202,6 +6428,7 @@
   },
   {
     "id": "cidade-livre-de-danzig",
+    "currentCountryId": "polonia",
     "name": "Cidade Livre de Danzig",
     "category": "Cidade-Estado semiautônoma",
     "description": "Cidade-Estado portuária de maioria alemã sob proteção da Liga das Nações, em união aduaneira com a Polônia, desmilitarizada, com parlamento eleito que o partido nazista passou a dominar a partir de 1933.",
@@ -6218,6 +6445,7 @@
   },
   {
     "id": "israel-trabalhista",
+    "currentCountryId": "israel",
     "name": "Israel Trabalhista",
     "category": "Social-democracia sionista",
     "description": "Israel sob governos trabalhistas: democracia parlamentar, Histadrut dona de grande parte da economia, kibutzim, absorção em massa de imigrantes judeus, exército popular forte e status quo religioso.",
@@ -6236,6 +6464,7 @@
   },
   {
     "id": "eua-arkansas",
+    "currentCountryId": "estados-unidos",
     "name": "Arkansas (Estados Unidos)",
     "category": "Região conservadora-rural",
     "description": "Estado sulista de maioria evangélica, governado por republicanos, com direito ao trabalho, impostos em queda, agronegócio, sede do Walmart, proibição quase total do aborto e defesa forte das armas.",
@@ -6251,6 +6480,7 @@
   },
   {
     "id": "eua-connecticut",
+    "currentCountryId": "estados-unidos",
     "name": "Connecticut (Estados Unidos)",
     "category": "Região liberal-financeira",
     "description": "Estado da Nova Inglaterra de renda alta, sede de seguradoras e fundos de investimento, governado por democratas, com controle rígido de armas, aborto protegido em lei, sindicatos fortes e políticas climáticas.",
@@ -6264,6 +6494,7 @@
   },
   {
     "id": "gaza-do-hamas",
+    "currentCountryId": "palestina",
     "name": "Gaza sob o Hamas",
     "category": "Autoritarismo islamista armado",
     "description": "Faixa de Gaza governada pelo Hamas após expulsar o Fatah, sem novas eleições, com oposição reprimida, costumes islâmicos impostos, braço armado em guerra com Israel e dependência de ajuda externa.",
@@ -6282,6 +6513,7 @@
   },
   {
     "id": "coreia-do-norte-de-kim-il-sung",
+    "currentCountryId": "coreia-do-norte",
     "name": "Coreia do Norte de Kim Il-sung",
     "category": "Stalinismo nacional-militarista",
     "description": "Regime do fundador Kim Il-sung: partido único, culto à personalidade, ideologia Juche, indústria e terra coletivizadas sob planos centrais, Guerra da Coreia, militarização intensa e religião perseguida.",
@@ -6298,6 +6530,7 @@
   },
   {
     "id": "singapura-de-lee-kuan-yew",
+    "currentCountryId": "singapura",
     "name": "Singapura de Lee Kuan Yew",
     "category": "Autoritarismo desenvolvimentista",
     "description": "Governo de Lee Kuan Yew: domínio do PAP, oposição e imprensa contidas, leis severas, industrialização por capital estrangeiro, porto livre, habitação pública em massa e serviço militar obrigatório.",
@@ -6314,6 +6547,7 @@
   },
   {
     "id": "estado-wa",
+    "currentCountryId": "mianmar",
     "name": "Estado Wa (Mianmar)",
     "category": "Partido-Estado armado autônomo",
     "description": "Zona autônoma na fronteira com a China, governada pelo Partido Unido do Estado Wa, de origem maoísta, com exército próprio, sem eleições, terra estatal e economia de mineração, borracha e comércio chinês.",
@@ -6327,6 +6561,7 @@
   },
   {
     "id": "prospera",
+    "currentCountryId": "honduras",
     "name": "Próspera (Honduras)",
     "category": "Zona privada libertária",
     "description": "Zona econômica privada na ilha de Roatán, administrada por empresa estrangeira, com regulação à escolha, impostos baixos, arbitragem privada, adesão por contrato e uso de bitcoin, em disputa judicial com Honduras.",
@@ -6340,6 +6575,7 @@
   },
   {
     "id": "ilhas-cayman",
+    "currentCountryId": "reino-unido",
     "name": "Ilhas Cayman (Reino Unido)",
     "category": "Centro financeiro offshore",
     "description": "Território britânico autogovernado no Caribe, sem imposto de renda, lucro ou herança, centro mundial de fundos e bancos offshore, parlamento eleito, maioria cristã e grande força de trabalho estrangeira.",
@@ -6355,6 +6591,7 @@
   },
   {
     "id": "transnistria",
+    "currentCountryId": "moldavia",
     "name": "Transnístria (Moldávia)",
     "category": "Região separatista neossoviética",
     "description": "Território separatista da Moldávia sem reconhecimento internacional, apoiado por tropas russas, com símbolos soviéticos, economia dominada pelo conglomerado Sheriff, oposição contida e forte presença estatal.",
@@ -6368,6 +6605,7 @@
   },
   {
     "id": "tibete-china",
+    "currentCountryId": "china",
     "name": "Tibete (China)",
     "category": "Região autônoma sob controle partidário",
     "description": "Região autônoma governada pelo Partido Comunista Chinês, com forte vigilância, budismo tibetano sob controle estatal, assimilação em mandarim, repressão ao separatismo e economia movida por obras e subsídios centrais.",
@@ -6381,6 +6619,7 @@
   },
   {
     "id": "eua-dakota-do-sul",
+    "currentCountryId": "estados-unidos",
     "name": "Dakota do Sul (Estados Unidos)",
     "category": "Região conservadora de baixo imposto",
     "description": "Estado rural das Grandes Planícies sob domínio republicano, sem imposto de renda, com agropecuária, setor financeiro atraído pela desregulação, proibição quase total do aborto e forte defesa das armas.",
@@ -6396,6 +6635,7 @@
   },
   {
     "id": "eua-de-obama",
+    "currentCountryId": "estados-unidos",
     "name": "Estados Unidos de Obama",
     "category": "República liberal-reformista",
     "description": "Estados Unidos sob Obama: resposta à crise de 2008 com estímulo e nova regulação financeira, ampliação da cobertura de saúde, pauta social liberal, diplomacia multilateral e uso de drones no exterior.",
@@ -6412,6 +6652,7 @@
   },
   {
     "id": "eua-de-clinton",
+    "currentCountryId": "estados-unidos",
     "name": "Estados Unidos de Clinton",
     "category": "República liberal de terceira via",
     "description": "Estados Unidos sob Clinton: centrismo de terceira via, equilíbrio fiscal, livre comércio, desregulação financeira, reforma restritiva da assistência social, lei penal dura e intervenções nos Bálcãs.",
@@ -6428,6 +6669,7 @@
   },
   {
     "id": "reino-unido-de-tony-blair",
+    "currentCountryId": "reino-unido",
     "name": "Reino Unido de Tony Blair",
     "category": "Monarquia parlamentar de terceira via",
     "description": "Reino Unido do Novo Trabalhismo: economia de mercado com mais gasto em saúde e educação, independência do Banco da Inglaterra, devolução à Escócia e Gales, legislação de segurança dura e intervenções no exterior.",
@@ -6444,6 +6686,7 @@
   },
   {
     "id": "china-de-deng-xiaoping",
+    "currentCountryId": "china",
     "name": "China de Deng Xiaoping",
     "category": "Socialismo de reforma e abertura",
     "description": "China da reforma e abertura: o Partido Comunista mantém o monopólio do poder enquanto descoletiviza o campo, cria zonas econômicas especiais, atrai capital estrangeiro e moderniza ciência e indústria.",
@@ -6460,6 +6703,7 @@
   },
   {
     "id": "suica-republica-liberal",
+    "currentCountryId": "suica",
     "name": "Suíça da República Liberal",
     "category": "República federal liberal-radical",
     "description": "Primeiras décadas do Estado federal criado em 1848 sob os radicais: república parlamentar e cantonal, mercado interno unificado, livre comércio, neutralidade armada, exército de milícia e conflito com o catolicismo ultramontano.",
@@ -6476,6 +6720,7 @@
   },
   {
     "id": "argentina-republica-liberal",
+    "currentCountryId": "argentina",
     "name": "Argentina da República Liberal",
     "category": "República liberal-oligárquica agroexportadora",
     "description": "República da Constituição de 1853 até o golpe de 1930: elites liberais, federalismo com intervenções do centro, economia agroexportadora aberta ao capital estrangeiro, imigração europeia em massa, ensino laico e sufrágio ampliado em 1912.",
@@ -6492,6 +6737,7 @@
   },
   {
     "id": "mexico-de-porfirio-diaz",
+    "currentCountryId": "mexico",
     "name": "México de Porfirio Díaz",
     "category": "Autocracia modernizadora liberal",
     "description": "O Porfiriato manteve Díaz no poder com eleições controladas, repressão e caciques leais, sob o lema \"ordem e progresso\": positivismo, ferrovias, capital estrangeiro e concentração de terras.",
@@ -6510,6 +6756,7 @@
   },
   {
     "id": "confederacao-germanica",
+    "currentCountryId": "alemanha",
     "name": "Confederação Germânica",
     "category": "Confederação monárquica restauradora",
     "description": "Liga de Estados soberanos criada em Viena, presidida pela Áustria e disputada com a Prússia. A Dieta de Frankfurt reprimiu liberais e nacionalistas sob a ordem monárquica de Metternich.",
@@ -6528,6 +6775,7 @@
   },
   {
     "id": "reino-de-goryeo",
+    "currentCountryId": "coreia-do-sul",
     "name": "Reino de Goryeo",
     "category": "Monarquia budista centralizada",
     "description": "Goryeo unificou a península coreana e lhe deu o nome. Monarquia de Kaesong com burocracia por exames e clãs aristocráticos, teve o budismo como fé do Estado, viveu sob regime militar dos Choe e resistiu a khitans e mongóis.",
@@ -6548,6 +6796,7 @@
   },
   {
     "id": "china-tang",
+    "currentCountryId": "china",
     "name": "China Dinastia Tang",
     "category": "Império dinástico cosmopolita",
     "description": "Império de Chang'an que reunificou a China: aristocracia e burocracia de exames, campos iguais, budismo florescente, rotas da Seda, exércitos em expansão e a rebelião de An Lushan, em 755, que enfraqueceu a dinastia.",
@@ -6569,6 +6818,7 @@
   },
   {
     "id": "china-song",
+    "currentCountryId": "china",
     "name": "China Dinastia Song",
     "category": "Império dinástico mercantil e letrado",
     "description": "Dinastia das cidades e dos exames: governo civil de letrados neoconfucianos, papel-moeda, comércio marítimo, pólvora e imprensa, e exército fraco diante de Liao, Jin e mongóis. Reformas de Wang Anshi e queda para Kublai.",
@@ -6590,6 +6840,7 @@
   },
   {
     "id": "silla-unificada",
+    "currentCountryId": "coreia-do-sul",
     "name": "Silla Unificada",
     "category": "Monarquia budista aristocrática",
     "description": "Silla unificou a maior parte da península em 668 com o apoio Tang: monarquia de Gyeongju e sistema de linhagens (golpum), budismo como fé de Estado, templos como Bulguksa e declínio por revoltas de senhores locais.",
@@ -6610,6 +6861,7 @@
   },
   {
     "id": "goguryeo",
+    "currentCountryId": "coreia-do-norte",
     "name": "Goguryeo",
     "category": "Reino militarista do norte",
     "description": "Reino guerreiro do norte da península e da Manchúria, com capital em Pyongyang, aristocracia militar e fortalezas. Venceu as invasões Sui, submeteu vizinhos e caiu em 668 diante de Silla e da China Tang.",
@@ -6631,6 +6883,7 @@
   },
   {
     "id": "imperio-inca",
+    "currentCountryId": "peru",
     "name": "Império Inca",
     "category": "Império teocrático andino",
     "description": "Tawantinsuyu: império de Cusco governado pelo Sapa Inca, filho do Sol, com economia redistributiva sem mercado nem moeda, trabalho obrigatório (mit'a), estradas e quipus, até a conquista de Pizarro.",
@@ -6652,6 +6905,7 @@
   },
   {
     "id": "imperio-asteca",
+    "currentCountryId": "mexico",
     "name": "Império Asteca",
     "category": "Império teocrático mesoamericano",
     "description": "Tríplice Aliança de Tenochtitlan, Texcoco e Tlacopan: império tributário de cidades vassalas, sociedade de nobres, guerreiros e camponeses, religião de sacrifícios humanos, mercado de Tlatelolco e queda diante de Cortés em 1521.",
@@ -6673,6 +6927,7 @@
   },
   {
     "id": "cartago",
+    "currentCountryId": "tunisia",
     "name": "Cartago",
     "category": "República mercantil e marítima",
     "description": "Cidade fenícia do Norte da África: república oligárquica com sufetas e senado de mercadores, império comercial e naval do Mediterrâneo, exército de mercenários, guerras púnicas contra Roma e destruição em 146 a.C.",
@@ -6695,6 +6950,7 @@
   },
   {
     "id": "afeganistao-socialista",
+    "currentCountryId": "afeganistao",
     "name": "Afeganistão Socialista",
     "category": "República socialista",
     "description": "Regime marxista-leninista do PDPA, apoiado pela União Soviética. Impôs reforma agrária, alfabetização e direitos às mulheres, reprimiu opositores e travou guerra contra os mujahidin até cair em 1992.",
@@ -6713,6 +6969,7 @@
   },
   {
     "id": "reino-do-havai",
+    "currentCountryId": "estados-unidos",
     "name": "Reino do Havaí",
     "category": "Monarquia do Pacífico",
     "description": "Reino unificado por Kamehameha I que passou do regime de chefes e tabus sagrados à monarquia constitucional protestante, com reforma fundiária, plantações de açúcar e diplomacia entre potências, até o golpe de 1893.",
@@ -6733,6 +6990,7 @@
   },
   {
     "id": "vietna-do-sul",
+    "currentCountryId": "vietna",
     "name": "Vietnã do Sul",
     "category": "República autoritária anticomunista",
     "description": "Estado anticomunista apoiado pelos EUA, governado por Ngo Dinh Diem e depois por militares como Nguyen Van Thieu. Combinou eleições controladas, repressão a opositores e economia de mercado dependente de ajuda externa até a queda de Saigon.",
@@ -6753,6 +7011,7 @@
   },
   {
     "id": "romenia-socialista",
+    "currentCountryId": "romenia",
     "name": "Romênia Socialista",
     "category": "Socialismo nacional-autoritário",
     "description": "Estado de partido único que, sob Ceaușescu, combinou economia planificada, industrialização forçada, polícia política onipresente, culto à personalidade e nacionalismo, com política externa autônoma de Moscou e dura austeridade nos anos 1980.",
@@ -6771,6 +7030,7 @@
   },
   {
     "id": "zaire",
+    "currentCountryId": "rd-congo",
     "name": "Zaire de Mobutu",
     "category": "Ditadura personalista nacionalista",
     "description": "Sob Mobutu, partido único, culto à personalidade e a campanha de autenticidade africana conviveram com nacionalizações, cleptocracia e alinhamento anticomunista com o Ocidente, até o colapso econômico e a queda do regime em 1997.",

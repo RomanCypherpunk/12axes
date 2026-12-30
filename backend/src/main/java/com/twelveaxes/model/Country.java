@@ -1,5 +1,6 @@
 package com.twelveaxes.model;
 
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import java.util.List;
 import java.util.Map;
 
@@ -26,6 +27,7 @@ import java.util.Map;
  * @param vector valores do país em cada eixo ideológico
  * @param religions tradições religiosas que o país representa (ver ReligionFilter)
  */
+@JsonIgnoreProperties(ignoreUnknown = true)
 public record Country(
         String id,
         String name,

@@ -99,14 +99,28 @@ ainda reflete a posição mais recente da pessoa; se não refletir, atualize `pe
 | Catálogo | Campos obrigatórios | Campos condicionais |
 |---|---|---|
 | `ideology` | `id`, `name`, `category`, `description`, `phrase`, `countryId`, `personalityId`, `religions`, `regions` | `regions` pode ser `[]` (ver "O campo `regions`"); `phrase` só existe neste catálogo, ver seção própria |
-| `personality` | `id`, `name`, `role`, `lifespan`, `description`, `imagePath`, `imageSourceName`, `imageSourceUrl`, `imageNote`, `religions`, `regions` | `regions` ver "O campo `regions`" |
+| `personality` | `id`, `countryId`, `name`, `role`, `lifespan`, `description`, `imagePath`, `imageSourceName`, `imageSourceUrl`, `imageNote`, `religions`, `regions` | `regions` ver "O campo `regions`" |
 | `country` | `id`, `name`, `category`, `description`, `flagPath`, `historical`, `period`, `vector` (sempre `null` no arquivo de metadados), `religions` | `period` só é preenchido (e `historical: true`) se o perfil representa um país num momento histórico específico (ex.: "Alemanha Nazista — Terceiro Reich"); `region: true` (logo depois de `historical`, só no PT) quando é uma região de outro país, no padrão "Texas (Estados Unidos)": ela fica de fora de "países mais próximos por área" |
 
-**Nota sobre `ideology.countryId` / `ideology.personalityId`**: toda ideologia do catálogo aponta
-para um país e uma personalidade **já existentes** que a exemplificam bem (ex.: `aceleracionismo-cristao`
-→ `countryId: "eua-texas"`, `personalityId: "peter-thiel"`). Escolha o país/personalidade mais representativo
-já presente no catálogo. Isso é validado por `IdeologyPersonalityMappingTest` e
-`IdeologyCountryMappingTest` — se apontar para um id inexistente, o build quebra.
+**Nota sobre `ideology.countryId` / `ideology.personalityId`**: os dois campos são **opcionais**. Só
+preencha quando houver uma referência clara. `countryId`: a ideologia nasceu nesse país ou é definida por
+aquele Estado, regime ou movimento (`nacional-socialismo` → `alemanha-nazista-terceiro-reich`).
+`personalityId`: fundador, pessoa que dá nome à ideologia ou principal teórico. Se for só um exemplo
+possível entre vários, **omita o campo** (não use string vazia nem `null`). Quando informado, o id precisa
+existir no catálogo.
+
+**Nota sobre o país dos perfis**:
+
+- `personality.countryId` (só no JSON PT, logo depois de `id`): **um** id de país, atual ou histórico, onde
+  a pessoa é mais relevante (Stalin → `uniao-sovietica-urss`, Che → `cuba-de-fidel-castro`). Obrigatório,
+  salvo quando o país não existe no catálogo ou a pessoa é anônima (lista em `CountryLinksTest`).
+- `country.currentCountryId` (só no JSON PT, logo depois de `id`): **um** id de país atual, obrigatório em
+  todo perfil `historical` ou `region`. É o herdeiro pelo senso comum (URSS → `russia`, Império Romano →
+  `italia`, Atenas → `grecia`, Império Britânico → `reino-unido`); em região, o país a que pertence.
+  País atual não tem o campo.
+
+Na wiki, perfis com o mesmo país ganham uma aproximação (`SAME_COUNTRY_BONUS` em
+`frontend/src/wiki/engine/matchers.ts`). Ela não entra no resultado do quiz.
 
 ## Passo 1 — Adicionar aos metadados em português (fonte da verdade)
 
@@ -670,7 +684,7 @@ para um único perfil novo (não um lote de 15):
    - **Duplicata**: se o vetor sair ≥95% idêntico a um perfil existente, ele é redundante. Antes de
      gerar o prompt, liste os vizinhos prováveis e diga ao subagente o que diferencia o novo deles.
    - **Coerência**: uma ideologia deve bater alto com o `personalityId` que declara. Abaixo de ~92%,
-     um dos dois vetores está errado — compare eixo a eixo e descubra qual antes de mesclar.
+     um dos dois vetores está errado (vale só quando há `personalityId`) — compare eixo a eixo e descubra qual antes de mesclar.
 5. Calcule o vetor com o script Python de referência da seção "5." do README — que importa
    `compute_vector` de `profile-audit/profile_vector.py` e já soma as perguntas de arquétipo (adapte
    `ids_neste_lote` para conter só o novo `id`) e mescle no arquivo de perfis correspondente:
@@ -727,7 +741,7 @@ para um único perfil novo (não um lote de 15):
 
 2. Preste atenção especial aos testes que validam exatamente o que este processo acabou de criar:
    - `IdeologyPersonalityMappingTest` (só relevante se você criou/editou uma ideologia ou
-     personalidade): confere que toda ideologia aponta para uma personalidade existente, que toda
+     personalidade): confere que o `personalityId` de ideologia, quando informado, existe, que toda
      personalidade tem perfil explícito, metadados válidos e imagem existente em
      `frontend/public/...`.
    - `IdeologyCountryMappingTest` (relevante para country/ideology): confere que todo país tem

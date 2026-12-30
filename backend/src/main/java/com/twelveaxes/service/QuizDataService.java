@@ -411,14 +411,14 @@ public class QuizDataService {
 
     private void validateIdeologyPersonalityLinks(LocaleBundle pt) {
         List<String> broken = pt.ideologies().stream()
-                .filter(ideology -> ideology.personalityId() == null
-                        || ideology.personalityId().isBlank()
-                        || !pt.personalitiesById().containsKey(ideology.personalityId()))
+                // personalityId e opcional (como countryId): so existe quando ha uma referencia clara.
+                .filter(ideology -> ideology.personalityId() != null
+                        && !pt.personalitiesById().containsKey(ideology.personalityId()))
                 .map(ideology -> ideology.id() + " -> " + ideology.personalityId())
                 .toList();
         if (!broken.isEmpty()) {
             throw new IllegalStateException(
-                    "Toda ideologia precisa de um personalityId que resolva para uma personalidade existente. Inválidos: " + broken
+                    "O personalityId de uma ideologia, quando informado, precisa resolver para uma personalidade existente. Inválidos: " + broken
             );
         }
     }

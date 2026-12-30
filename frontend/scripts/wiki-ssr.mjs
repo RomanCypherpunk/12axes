@@ -118,6 +118,27 @@ const TITLE = { personality: 'personalityTitle', ideology: 'ideologyTitle', coun
 const NAV = { personality: 'navPersonalities', ideology: 'navIdeologies', country: 'navCountries', party: 'navParties' };
 const SCHEMA = { personality: 'Person', ideology: 'Thing', country: 'Country', party: 'Organization' };
 
+/** "Hoje: Itália" nos históricos e o título da lista de históricos nos países atuais. */
+const GEO_STR = {
+  pt: { today: 'Hoje', past: 'Períodos históricos' },
+  en: { today: 'Today', past: 'Historical periods' },
+  es: { today: 'Hoy', past: 'Períodos históricos' },
+  de: { today: 'Heute', past: 'Historische Epochen' },
+  it: { today: 'Oggi', past: 'Periodi storici' },
+  ru: { today: 'Сегодня', past: 'Исторические периоды' },
+  fr: { today: 'Aujourd’hui', past: 'Périodes historiques' },
+  zh: { today: '现为', past: '历史时期' },
+  hi: { today: 'आज', past: 'ऐतिहासिक काल' },
+  ja: { today: '現在', past: '歴史上の時代' }
+};
+
+/** A etiqueta do país: bandeira, nome e link para a página dele. Sem país, etiqueta vazia (filtrada). */
+function countryTag(catalogs, id, prefix, lead = '') {
+  const country = catalogs.countries.find((c) => c.id === id);
+  if (!country) return { label: '' };
+  return { label: lead ? `${lead}: ${country.name}` : country.name, flag: country.flagPath, href: `${prefix}/countries/${country.id}` };
+}
+
 /** Etiquetas, imagem e textos do cabeçalho de cada catálogo. */
 function subjectOf(kind, L, item, catalogs) {
   const prefix = L.s.prefix;
@@ -134,7 +155,7 @@ function subjectOf(kind, L, item, catalogs) {
   if (kind === 'personality') {
     return {
       ...base,
-      tags: [{ label: item.role, solid: true }, { label: AREA_LABELS[L.locale][item.category] }, { label: item.lifespan }].filter((tag) => tag.label),
+      tags: [{ label: item.role, solid: true }, countryTag(catalogs, item.countryId, prefix), { label: AREA_LABELS[L.locale][item.category] }, { label: item.lifespan }].filter((tag) => tag.label),
       image: { src: item.imagePath, alt: item.name, fit: 'cover', credit: credit(item.imageSourceUrl, item.imageSourceName), creditUrl: item.imageSourceUrl ?? '' }
     };
   }
@@ -142,7 +163,7 @@ function subjectOf(kind, L, item, catalogs) {
     const t = IDEOLOGY_STR[L.locale];
     return {
       ...base,
-      tags: [{ label: item.category, solid: true }],
+      tags: [{ label: item.category, solid: true }, countryTag(catalogs, item.countryId, prefix)].filter((tag) => tag.label),
       phrase: item.phrase || undefined,
       phraseTitle: t.phraseTitle,
       phraseNote: t.phraseNote(item.name),
@@ -152,18 +173,27 @@ function subjectOf(kind, L, item, catalogs) {
   }
   if (kind === 'country') {
     const k = COUNTRY_KIND[L.locale];
+    const g = GEO_STR[L.locale];
+    const collator = new Intl.Collator(L.s.htmlLang);
+    // Os regimes históricos do país atual, do mais antigo ao mais novo.
+    const past = catalogs.countries
+      .filter((c) => c.historical && c.currentCountryId === item.id)
+      .sort((a, b) => (startYear(a.period) ?? Infinity) - (startYear(b.period) ?? Infinity) || collator.compare(a.name, b.name));
     return {
       ...base,
-      tags: [{ label: item.category, solid: true }, { label: item.historical ? k.historical : k.current }, { label: item.historical ? item.period : '' }].filter(
-        (tag) => tag.label
-      ),
+      ...(past.length > 0 && { related: { title: g.past, links: past.map((c) => countryTag(catalogs, c.id, prefix)) } }),
+      tags: [
+        { label: item.category, solid: true },
+        { label: item.historical ? k.historical : k.current },
+        { label: item.historical ? item.period : '' },
+        countryTag(catalogs, item.currentCountryId, prefix, g.today)
+      ].filter((tag) => tag.label),
       image: { src: item.flagPath, alt: item.name, fit: 'contain', credit: credit(item.flagSourceUrl, item.flagSourceName), creditUrl: item.flagSourceUrl ?? '' }
     };
   }
-  const country = catalogs.countries.find((c) => c.id === item.countryId);
   return {
     ...base,
-    tags: [{ label: item.category, solid: true }, { label: country?.name ?? '' }, { label: item.historical ? item.period : '' }].filter((tag) => tag.label),
+    tags: [{ label: item.category, solid: true }, countryTag(catalogs, item.countryId, prefix), { label: item.historical ? item.period : '' }].filter((tag) => tag.label),
     image: { src: item.logoPath, alt: item.name, fit: 'contain', credit: credit(item.logoSourceUrl, item.logoSourceName), creditUrl: item.logoSourceUrl ?? '' }
   };
 }
@@ -271,14 +301,19 @@ const ERAS = [['antiguidade', 476], ['medieval', 1500], ['moderna', 1800], ['xix
 const BC = /a\.\s?C\.|BC\b|v\. Chr\.|av\. J\.-C\.|до н\. э\.|公元前|ई\.पू\.|前(?=\d)/g;
 const AD = /d\.\s?C\.|AD\b|n\. Chr\.|apr\. J\.-C\.|(?<!до )н\. э\.|公元(?!前)|ई\.(?!पू)|後(?=\d)/g;
 export function eraOfPeriod(period) {
+  const year = startYear(period);
+  return year === null ? 'xxi' : ERAS.find(([, end]) => year < end)[0];
+}
+
+/** Primeiro ano do período (negativo se a.C.); null sem ano. */
+function startYear(period) {
   const text = (period ?? '').replace(AD, 'd.C.').replace(BC, 'a.C.');
   // Período inteiro a.C. quando só a ponta final traz a marca ("509–27 a.C.").
   const allBc = text.includes('a.C.') && !text.includes('d.C.');
   const part = text.split('–').find((piece) => /\d/.test(piece));
-  if (!part) return 'xxi';
+  if (!part) return null;
   const value = Number(part.match(/\d+/)[0]);
-  const year = allBc || part.includes('a.C.') ? -value : value;
-  return ERAS.find(([, end]) => year < end)[0];
+  return allBc || part.includes('a.C.') ? -value : value;
 }
 
 function listOf(kind, L, catalogs, server) {
@@ -294,6 +329,8 @@ function listOf(kind, L, catalogs, server) {
       id: p.id,
       name: p.name,
       subtitle: p.role ?? '',
+      country: catalogs.countries.find((c) => c.id === p.countryId)?.name ?? '',
+      countryFlag: catalogs.countries.find((c) => c.id === p.countryId)?.flagPath ?? '',
       group: p.category,
       groupLabel: labels[p.category] ?? '',
       href: href(p),
@@ -333,6 +370,8 @@ function listOf(kind, L, catalogs, server) {
         group,
         groupLabel: labels[group],
         caption: c.historical ? c.period : '',
+        // Só para a busca: digitar o país atual acha os históricos e as regiões dele.
+        country: catalogs.countries.find((other) => other.id === c.currentCountryId)?.name ?? '',
         href: href(c),
         image: c.flagPath ?? '',
         imageShape: 'flag'

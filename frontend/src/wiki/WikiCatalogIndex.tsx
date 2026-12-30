@@ -14,7 +14,7 @@ export interface WikiListItem {
   subtitle: string;
   /** A linha embaixo do nome nos países: o período, nos históricos (o `subtitle` inteiro continua valendo na busca). */
   caption?: string;
-  /** O país, na coluna dele (só nos partidos). */
+  /** O país: coluna nos partidos, linha nas personalidades; nos países, o atual (só na busca). */
   country?: string;
   countryFlag?: string;
   group: string;
@@ -52,7 +52,7 @@ const fold = (value: string): string => value.normalize('NFD').replace(/[\u0300-
 /** Filtro por grupo e busca por nome ou subtítulo (sem acento, sem caixa). */
 export function filterItems(items: WikiListItem[], group: string | null, query: string, filter: WikiFilterState = EMPTY_FILTER, prefs: WikiPrefsState = DEFAULT_PREFS): WikiListItem[] {
   const needle = fold(query.trim());
-  return items.filter((item) => (!group || item.group === group) && matchesFilter(item, filter) && matchesPrefs(item, prefs) && (!needle || fold(`${item.name} ${item.subtitle}`).includes(needle)));
+  return items.filter((item) => (!group || item.group === group) && matchesFilter(item, filter) && matchesPrefs(item, prefs) && (!needle || fold(`${item.name} ${item.subtitle} ${item.country ?? ''}`).includes(needle)));
 }
 
 /** Os itens já filtrados, separados pelos grupos da lista (na ordem dela); grupo vazio não aparece. */
@@ -184,6 +184,12 @@ export function WikiCatalogIndex({ items, groups, groupColors, text, list, axes,
                           <span className="e-wiki-person-area">{item.groupLabel}</span>
                           <strong>{item.name}</strong>
                           {item.subtitle && <em>{item.subtitle}</em>}
+                          {item.country && (
+                            <span className="e-wiki-person-country">
+                              <SafeImg className="e-wiki-row-flag" src={item.countryFlag ?? ''} alt="" fallback="" />
+                              {item.country}
+                            </span>
+                          )}
                         </span>
                       </a>
                     </li>

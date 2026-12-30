@@ -27,7 +27,8 @@ FILES = ['axes', 'questions', 'glossary', 'question-help', 'axis-analysis',
 DICT_FILES = {'axis-analysis'}  # {chave: texto}; os demais são listas de {id, campos}
 SHARED = {'ideologies', 'countries', 'parties'}  # "category" se repete: traduzida uma vez só, em tm/<lang>.json
 # Vínculos e valores fechados do overlay em inglês: não são texto, ficam fora do idioma gerado (o inglês já os fornece).
-NOT_TEXT = {'ideologies': {'countryId', 'personalityId'}, 'personalities': {'category'}}
+NOT_TEXT = {'ideologies': {'countryId', 'personalityId'}, 'personalities': {'category', 'countryId'},
+            'countries': {'currentCountryId'}}
 CHUNK_CHARS = 14000
 ROLE_MAX, ROLE_WORDS = 30, 5
 DESC_MAX, DESC_WORDS = 280, 45
