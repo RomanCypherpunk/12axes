@@ -33,14 +33,15 @@ export function SharePreviewSection({ result, quiz, axes, religion = null, isSha
   const setRefs = useCallback(
     (node: HTMLElement | null) => {
       ref(node);
-      archetype.ref(node);
+      // A carta do celular só é gerada depois do cartão: os dois juntos dividiam o processador e nenhum aparecia cedo.
+      if (status === 'ready') archetype.ref(node);
     },
-    [ref, archetype.ref]
+    [ref, archetype.ref, status]
   );
 
-  // A tela do celular acompanha a cor da carta que está nele.
+  // Enquanto carrega, cada um tem a cor do que vai mostrar: o cartão, a do espectro; o celular, a do arquétipo.
   const stage = stageColors(resolveIdeologyColor(result.topMatch.category, result.topMatch.ideologyId));
-  const screen = findArchetypes(new Map(result.axes.map((axis) => [axis.axisId, axis])))?.[0].color ?? stage.screen;
+  const phone = findArchetypes(new Map(result.axes.map((axis) => [axis.axisId, axis])))?.[0].color ?? stage.screen;
 
   if (status === 'error') {
     return null;
@@ -49,7 +50,7 @@ export function SharePreviewSection({ result, quiz, axes, religion = null, isSha
     <SharePhoneStage
       id="compartilhar"
       title={title}
-      colors={{ ...stage, screen }}
+      colors={{ ...stage, phone }}
       src={src}
       phoneSrc={archetype.src}
       isSharing={isSharing}

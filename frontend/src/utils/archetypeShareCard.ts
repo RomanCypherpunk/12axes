@@ -121,11 +121,10 @@ export function buildArchetypeShareCard(result: QuizResult, quiz: QuizPayload, r
 
 export async function createArchetypeSharePng(result: QuizResult, quiz: QuizPayload, religion: Religion | null): Promise<string> {
   await loadShareFonts();
-  const { toPng } = await import('html-to-image');
   const { stage, target } = buildArchetypeShareCard(result, quiz, religion);
   document.body.appendChild(stage);
   try {
-    return await renderSharePng(target, toPng);
+    return await renderSharePng(target);
   } finally {
     stage.remove();
   }

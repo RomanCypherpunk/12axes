@@ -265,11 +265,10 @@ export function farBox(title: string, names: string[], color: Palette, compact =
 /** Gera o PNG do cartão (data URL), sem baixar nem compartilhar. */
 export async function renderSectionPng(build: () => { stage: HTMLDivElement; target: HTMLDivElement }): Promise<string> {
   await loadShareFonts();
-  const { toPng } = await import('html-to-image');
   const { stage, target } = build();
   document.body.appendChild(stage);
   try {
-    return await renderSharePng(target, toPng);
+    return await renderSharePng(target);
   } finally {
     stage.remove();
   }

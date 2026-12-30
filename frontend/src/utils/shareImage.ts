@@ -43,11 +43,11 @@ export async function createSharePng(result: QuizResult, quiz: QuizPayload, reli
   let stage: HTMLDivElement | null = null;
   try {
     await loadShareFonts();
-    const [{ toPng }, shareCard] = await Promise.all([import('html-to-image'), import('./shareCard')]);
+    const shareCard = await import('./shareCard');
     const { stage: builtStage, target } = shareCard.buildShareCard(result, quiz, religion);
     stage = builtStage;
     document.body.appendChild(stage);
-    return await shareCard.renderSharePng(target, toPng);
+    return await shareCard.renderSharePng(target);
   } finally {
     stage?.remove();
   }

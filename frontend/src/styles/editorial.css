@@ -1360,6 +1360,7 @@ button.e-ppl-dimrow:hover{filter:brightness(.97)}
 .e-phone-btn.is-vol-down{left:-3px;top:30%;height:8%}
 .e-phone-btn.is-power{right:-3px;top:25%;height:13%}
 .e-phone-screen{position:relative;display:grid;place-items:center;aspect-ratio:9/19.5;overflow:hidden;border-radius:calc(var(--pw) * .142);background:var(--stage-screen);transform:translateZ(1px)}
+.e-share-stage .e-phone-screen{background:var(--stage-phone,var(--stage-screen))}
 .e-phone-screen img{display:block;width:100%;height:auto;max-width:none;aspect-ratio:9/16}
 .e-phone-island{position:absolute;top:1.7%;left:50%;width:28%;height:3.1%;transform:translateX(-50%);border-radius:99px;background:#050506;z-index:2}
 .e-phone-glare{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 32%,rgba(255,255,255,0) 100%)}
@@ -2803,3 +2804,7 @@ html[data-quiz-theme="dark"] .ed .e-share-stage button:not(.e-btn-primary),html[
 html[data-quiz-theme="dark"] .ed .e-cmpp .e-toc a.e-on,html[data-quiz-theme="dark"] .e-cmpp .e-toc.e-panel a.e-on{background:var(--superficie);color:var(--tinta)}
 html[data-quiz-theme="dark"] .ed.e-cmpp .e-ocard details summary{color:var(--tinta)}
 html[data-quiz-theme="dark"] .ed.e-cmpp .e-cp-common details summary{color:var(--tinta)}
+/* home, último resultado: sem a caixa do palco; o celular e o cartão flutuam direto na página, só com a sombra no chão. */
+html .e-home-last .e-share-stage.e-share-stage{background:none;border-radius:0;overflow:visible;padding-inline:0}
+html .e-home-last .e-share-stage.e-share-stage::before{display:none}
+.ed .e-home-last a.e-btn.e-home-last-view{top:0;right:0}

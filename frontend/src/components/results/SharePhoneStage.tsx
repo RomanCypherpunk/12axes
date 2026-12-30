@@ -8,6 +8,8 @@ export interface ShareStageColors {
   mid: string;
   to: string;
   screen: string;
+  /** Tela do celular enquanto carrega, quando ele mostra outra imagem que não a do cartão à frente. */
+  phone?: string;
 }
 
 type Preview = { status: 'idle' | 'loading' | 'error' } | { status: 'ready'; src: string };
@@ -100,7 +102,7 @@ export function SharePhoneStage({ id, title, colors, src, phoneSrc = src, isShar
       className="e-share-preview e-share-stage"
       id={id}
       ref={sectionRef}
-      style={{ '--stage-from': colors.from, '--stage-mid': colors.mid, '--stage-to': colors.to, '--stage-screen': colors.screen } as CSSProperties}
+      style={{ '--stage-from': colors.from, '--stage-mid': colors.mid, '--stage-to': colors.to, '--stage-screen': colors.screen, '--stage-phone': colors.phone ?? colors.screen } as CSSProperties}
       data-reveal
     >
       {title && <h2>{title}</h2>}

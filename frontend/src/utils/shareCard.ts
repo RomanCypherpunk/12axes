@@ -1063,7 +1063,6 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
  * (estes por último porque ficam dentro de caixas translúcidas).
  */
 
-type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
   | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'logo' | 'logosmall' | 'badge' | 'badgesmall' | 'photo' | 'photofade' | 'phototrim' | 'flagtop' | 'photoleft' | 'phototop' | 'panel' | 'flagunder' | 'artunder' | 'logofit' | 'tint' | 'qr';
 
@@ -1102,7 +1101,23 @@ function pinShareFrame(target: HTMLElement) {
 const SHARE_MARGIN = 64;
 const IDENTITY_GAP = 32;
 
-export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise<string> {
+// O CSS com as fontes embutidas é o mesmo para todos os cartões que usam as mesmas famílias: monta uma vez por visita.
+const fontCss = new Map<string, Promise<string>>();
+
+function shareFontCss(target: HTMLElement, build: () => Promise<string>): Promise<string> {
+  const families = [target, ...target.querySelectorAll<HTMLElement>('*')].map((node) => node.style?.fontFamily).filter(Boolean);
+  const key = [...new Set(families)].sort().join('|');
+  let css = fontCss.get(key);
+  if (!css) {
+    css = build();
+    fontCss.set(key, css);
+    // Falhou (rede): a próxima tentativa busca de novo.
+    css.catch(() => fontCss.delete(key));
+  }
+  return css;
+}
+
+export async function renderSharePng(target: HTMLElement): Promise<string> {
   pinShareFrame(target);
   const slots = collectImageSlots(target);
   // Carrega as imagens em paralelo com o render do DOM.
@@ -1113,14 +1128,11 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
   // Cartões largos (várias colunas lado a lado) dizem a largura em data-share-width; os demais têm a de story.
   const width = Number(target.dataset.shareWidth) || SHARE_WIDTH;
   const height = Number(target.dataset.shareHeight) || SHARE_HEIGHT;
-  const domDataUrl = await toPng(target, {
-    width,
-    height,
-    pixelRatio: 1,
-    cacheBust: false,
-    skipFonts: false
-  });
-  const [domLayer, images] = await Promise.all([loadImage(domDataUrl), imagesPromise]);
+  const { toCanvas, getFontEmbedCSS } = await import('html-to-image');
+  // Só woff2: sem isto ele baixa e embute também o woff de cada fonte, o dobro do peso.
+  const fontEmbedCSS = await shareFontCss(target, () => getFontEmbedCSS(target, { preferredFontFormat: 'woff2' }));
+  // Direto em canvas: passar por PNG só para decodificar de novo custava uma codificação a mais por cartão.
+  const [domLayer, images] = await Promise.all([toCanvas(target, { width, height, pixelRatio: 1, cacheBust: false, fontEmbedCSS }), imagesPromise]);
 
   const canvas = document.createElement('canvas');
   canvas.width = width;

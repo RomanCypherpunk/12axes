@@ -467,11 +467,10 @@ async function loadCompareFonts(): Promise<void> {
 /** Gera o PNG 1080x1920 da comparação (data URL), sem baixar nem compartilhar. */
 export async function createCompareSharePng(data: CompareShareData): Promise<string> {
   await loadCompareFonts();
-  const { toPng } = await import('html-to-image');
   const { stage, target } = buildCompareShareCard(data);
   document.body.appendChild(stage);
   try {
-    return await renderSharePng(target, toPng);
+    return await renderSharePng(target);
   } finally {
     stage.remove();
   }
