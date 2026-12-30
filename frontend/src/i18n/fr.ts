@@ -905,7 +905,7 @@ export const fr: DeepPartial<Strings> = {
   shareIdealGovernment: 'GOUVERNEMENT IDÉAL',
   shareTimeline: 'CHRONOLOGIE',
   shareLiving: 'PAYS OÙ VIVRE',
-  shareBestEra: 'ÉPOQUE LA PLUS COMPATIBLE',
+  shareBestEra: 'Époque la plus compatible',
   shareGovernmentFilePrefix: '12axes-gouvernement-ideal',
   shareGovernmentTitle: 'Mon gouvernement idéal | 12axes.vercel.app',
   shareGovernmentMessage: (leader) =>
@@ -926,7 +926,7 @@ export const fr: DeepPartial<Strings> = {
     `👉 Passez le test et trouvez le vôtre :\nhttps://12axes.vercel.app/fr`,
   shareNearbyPersonalities: 'PERSONNALITÉS PROCHES',
   shareNearbyParties: 'PARTIS PROCHES',
-  shareValuesCompass: 'VALEURS ET BOUSSOLE',
+  shareValuesCompass: 'Valeurs et boussole',
   sharePersonalitiesFilePrefix: '12axes-personnalites',
   sharePersonalitiesTitle: 'Les personnalités les plus proches de mon profil | 12axes.vercel.app',
   sharePersonalitiesMessage: (name, percent) =>

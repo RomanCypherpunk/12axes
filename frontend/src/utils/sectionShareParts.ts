@@ -159,6 +159,43 @@ export function lightShell(color: Palette): { stage: HTMLDivElement; target: HTM
   return cardShell(P, mixHex(color.bg, P, 0.45), SHARE_COLORS.tinta);
 }
 
+// ---- cartões de grade (governo, países por área, países para viver e linha do tempo)
+
+export const BLOCK = 'rgba(0, 0, 0, 0.22)';
+export const BLOCK_RADIUS = '36px';
+export const GRID_GAP = 20;
+/** O miolo vai de baixo da ideologia até pouco acima do rodapé. */
+export const BODY_HEIGHT = 1372;
+
+/** Cartão escuro sem o círculo do canto, com o miolo logo abaixo da ideologia (o rodapé é fixado por renderSharePng). */
+export function gridShell(color: Palette, header: HTMLElement, identity: HTMLElement, body: HTMLElement, footer: HTMLElement): { stage: HTMLDivElement; target: HTMLDivElement } {
+  const { stage, target } = darkShell(color);
+  target.dataset.shareCircle = color.base;
+  target.style.justifyContent = 'flex-start';
+  Object.assign(body.style, { flex: 'none', marginTop: '52px', height: `${BODY_HEIGHT}px` });
+  footer.style.marginTop = 'auto';
+  target.append(header, identity, body, footer);
+  return { stage, target };
+}
+
+/** Texto de altura fixa, em até `lines` linhas: a fonte diminui até caber. */
+export function fitText(text: string, options: { weight: number; family: string; width: number; lines: number; max: number; min: number; color: string }): HTMLElement {
+  const lineHeight = 1.18;
+  const height = Math.ceil(options.lines * options.max * lineHeight);
+  const size = fitBlock(text, { weight: options.weight, family: options.family, width: options.width * SAFETY, height, lineHeight, max: options.max, min: options.min, tracking: 0 });
+  return el('div', {
+    width: `${options.width}px`,
+    height: `${height}px`,
+    overflow: 'hidden',
+    fontFamily: options.family,
+    fontWeight: String(options.weight),
+    fontSize: `${size}px`,
+    lineHeight: String(lineHeight),
+    color: options.color,
+    overflowWrap: 'anywhere'
+  }, text);
+}
+
 // ---- blocos de conteúdo
 
 const MAX_FAR = 3;

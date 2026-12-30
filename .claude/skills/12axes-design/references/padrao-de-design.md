@@ -116,6 +116,7 @@ O resultado e o perfil usam um único par, em `--cat` (base) e `--cat-bg` (paste
 - Topo do resultado e card: fundo na base, porcentagem no pastel, texto em papel.
 - Bloco de destaque: fundo no pastel, título e ícone na base, texto em tinta.
 - Lista com várias famílias: só um ponto ou barra pequena na base.
+- Outras ideologias do resultado e do perfil (até quatro): bloco cheio na base de cada família, texto em papel, porcentagem no pastel. A mais distante, no pastel.
 - Libertário tem contraste abaixo de 4,5 no pastel: base só em título de 22px ou mais.
 - Neorreação é a exceção já existente em `ideologyColors.ts`, para oito ideologias.
 
@@ -275,7 +276,7 @@ A maior parte do conteúdo não precisa de caixa: título, espaço e linha resol
 
 - Barra de eixo: trilho de 8, marcador de 20 com borda de 4, centro sempre marcado. A cor preenche do centro até o valor. O lado vencedor fica em Poppins 600.
 - Porcentagem: 48 para a ideologia, 34 em foto e destaque, 22 em lista. Sem casa decimal e sem anel.
-- Bússola: cores e quadrantes não mudam. Linhas do centro com 2px, nomes em 12px. Você é um ponto escuro com anel papel; outra pessoa entra com a foto redonda.
+- Bússola: cores e quadrantes não mudam. Linhas do centro com 2px, nomes em 12px. Você é um X branco num quadrado na cor da ideologia; outra pessoa entra com a foto redonda.
 
 ## 13. Imagens
 

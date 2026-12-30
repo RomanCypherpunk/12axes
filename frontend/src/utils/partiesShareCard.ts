@@ -5,130 +5,125 @@ import { resolveCountryFlagSrc } from './countryFlags';
 import { resolveIdeologyColor } from './ideologyColors';
 import { resolvePartyLogoSrc } from './partyLogos';
 import { personalityInitials } from './personalityImage';
-import {
-  DIM_GAP,
-  DIM_PADDING,
-  HERO_GAP,
-  HERO_PADDING,
-  NAME_LINE_HEIGHT,
-  RADIUS,
-  caps,
-  eraChip,
-  percent,
-  rowLines,
-  textArea,
-  textBlock
-} from './personalitiesShareCard';
+import { LINE, NAME_LINE_HEIGHT, RADIUS, cornerChip, distantText, oneLine, percent, rowLines, textArea, textBlock } from './personalitiesShareCard';
 import type { Religion } from './religion';
 import { buildShareFooter, buildShareHeader, buildShareIdentity } from './shareCard';
 import {
   CONTENT_WIDTH,
   P,
   SAFETY,
+  SHARE_FONT_BODY,
   SHARE_FONT_DISPLAY,
   darkShell,
   downloadAndShare,
   el,
-  farBox,
-  farRowCount,
   renderSectionPng,
+  rgba,
   type Palette
 } from './sectionShareParts';
 import { shortResultUrl } from './shortLinks';
 
 /**
- * Cartão de compartilhamento da seção "Partidos próximos" — stories 1080x1920, no mesmo desenho do de personalidades:
- * o atual e o histórico lado a lado e os três por dimensão embaixo. No lugar da foto, o logo inteiro (sem deformar) sobre
- * branco, com a bandeira do país num selo. Os nomes mais longos do catálogo têm até 61 caracteres.
+ * Cartão de compartilhamento da seção "Partidos próximos" — stories 1080x1920, no mesmo desenho do de países:
+ * o atual e o histórico lado a lado e os três por dimensão em linhas. No lugar da foto, o logo inteiro (sem deformar)
+ * sobre branco. Os nomes mais longos do catálogo têm até 61 caracteres.
  */
 
-// A área branca dos destaques ocupa a altura que sobra; a dos três de baixo é fixa e encolhe quando os "mais distantes"
-// ocupam três linhas.
-const DIM_LOGO_HEIGHT = 250;
-const DIM_LOGO_COMPACT = 200;
+const HERO_GAP = 22;
+const HERO_PADDING = 26;
 const SINGLE_HERO_WIDTH = 560;
+const ROW_LOGO = 100;
+const ROW_GAP = 24;
+const ROW_PCT_WIDTH = 100;
+const ROW_TEXT_WIDTH = (CONTENT_WIDTH - ROW_LOGO - ROW_GAP * 2 - ROW_PCT_WIDTH) * SAFETY;
 
-interface LogoSpec {
-  /** O espaço em volta do logo dentro da área branca (em cima, dos lados, embaixo). */
-  inset: [number, number, number];
-  badge: { width: number; height: number; offset: number };
-  initials: number;
-}
+const MUTED = rgba(P, 0.75);
 
-/** A área branca com o logo no meio e a bandeira do país no canto. */
-function logoArea(match: PartyMatch, style: Partial<CSSStyleDeclaration>, spec: LogoSpec): HTMLElement {
-  const frame = el('div', { position: 'relative', borderRadius: `${RADIUS} ${RADIUS} 0 0`, background: '#FFFFFF', ...style });
-  const [top, side, bottom] = spec.inset;
+/** Embaixo do nome: o país do partido e, no histórico, o período. */
+// O período não quebra no meio: o U+2060 segura o traço junto dos anos.
+const caption = (match: PartyMatch) => [match.countryName, match.historical ? match.period.replace('–', '\u2060–\u2060') : ''].filter(Boolean).join(', ');
+
+/** Os nomes de partido são compridos: o destaque vai até três linhas. */
+const heroNameLines = (name: string, width: number) => Math.min(3, Math.ceil(textWidth(name, 600, 38, SHARE_FONT_DISPLAY) / (width * 0.92)));
+
+/** A área branca com o logo no meio, "Atual" ou "Histórico" no canto de cima e a bandeira do país no de baixo. */
+function logoArea(match: PartyMatch): HTMLElement {
+  const frame = el('div', { position: 'relative', flex: '1 1 0', minHeight: '0', borderRadius: `${RADIUS} ${RADIUS} 0 0`, background: '#FFFFFF' });
   const logo = el('div', {
     position: 'absolute',
-    top: `${top}px`,
-    bottom: `${bottom}px`,
-    left: `${side}px`,
-    right: `${side}px`,
+    top: '80px',
+    bottom: '44px',
+    left: '80px',
+    right: '80px',
     display: 'grid',
     placeItems: 'center',
     fontFamily: SHARE_FONT_DISPLAY,
     fontWeight: '700',
-    fontSize: `${spec.initials}px`,
+    fontSize: '72px',
     color: '#9AA0A8'
   }, personalityInitials(match.name));
   logo.dataset.shareImage = 'logofit';
   logo.dataset.shareSrc = resolvePartyLogoSrc(match.logoPath);
-  const { width, height, offset } = spec.badge;
-  const badge = el('div', { position: 'absolute', right: `${offset}px`, bottom: `${offset}px`, width: `${width}px`, height: `${height}px` });
+  const badge = el('div', { position: 'absolute', right: '18px', bottom: '18px', width: '84px', height: '56px' });
   badge.dataset.shareImage = 'badge';
   badge.dataset.shareSrc = resolveCountryFlagSrc(match.countryFlagPath);
-  frame.append(logo, badge);
+  frame.append(logo, badge, cornerChip(match.historical ? t.shareCountryHistorical : t.shareCountryCurrent));
   return frame;
 }
 
-/** O mais compatível de um tempo (atual ou histórico). */
-function hero(match: PartyMatch, color: Palette, width: number, nameLines: number): HTMLElement {
+/** O mais compatível de um tempo: o logo e, no bloco, a porcentagem, o nome e o país. */
+function hero(match: PartyMatch, color: Palette, width: number, textHeight: number): HTMLElement {
   const inner = (width - HERO_PADDING * 2) * SAFETY;
+  const nameLines = heroNameLines(match.name, inner);
+  const captionLines = rowLines([caption(match)], 400, SHARE_FONT_BODY, 22, inner);
   const wrap = el('div', { flex: '0 0 auto', width: `${width}px`, display: 'flex', flexDirection: 'column', minHeight: '0' });
-  const area = logoArea(match, { flex: '1 1 0', minHeight: '0' }, {
-    inset: [78, 104, 36],
-    badge: { width: 84, height: 56, offset: 18 },
-    initials: 72
-  });
-  area.append(eraChip(match.historical ? t.shareCountryHistorical : t.shareCountryCurrent, width, inner));
-  const text = textArea(`22px ${HERO_PADDING}px 28px`);
+  const text = textArea(`28px ${HERO_PADDING}px`);
+  // A mesma altura nos dois blocos (os logos ficam alinhados); o nome e o país seguem juntos, sem vão entre eles.
+  text.style.height = `${textHeight}px`;
+  text.style.boxSizing = 'border-box';
   text.append(
-    percent(match.compatibility, 72, color.bg),
-    caps(t.shareMostCompatible, 22, 0.14, inner, color.bg),
-    textBlock(match.name, nameLines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 40, min: 18, lineHeight: NAME_LINE_HEIGHT, width: inner, color: P, marginTop: 8 })
+    percent(match.compatibility, 64, color.bg),
+    textBlock(match.name, nameLines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 38, min: 20, lineHeight: NAME_LINE_HEIGHT, width: inner, color: P, marginTop: 16 }),
+    textBlock(caption(match), captionLines, { weight: 400, family: SHARE_FONT_BODY, max: 24, min: 18, lineHeight: 1.25, width: inner, color: MUTED, marginTop: 10 })
   );
-  wrap.append(area, text);
+  wrap.append(logoArea(match), text);
   return wrap;
 }
 
 function heroRow(matches: PartyMatch[], color: Palette): HTMLElement {
   const width = matches.length > 1 ? (CONTENT_WIDTH - HERO_GAP) / 2 : SINGLE_HERO_WIDTH;
-  const nameLines = rowLines(matches.map((match) => match.name), 600, SHARE_FONT_DISPLAY, 40, (width - HERO_PADDING * 2) * SAFETY);
+  const inner = (width - HERO_PADDING * 2) * SAFETY;
+  const nameLines = Math.max(...matches.map((match) => heroNameLines(match.name, inner)));
+  const captionLines = rowLines(matches.map(caption), 400, SHARE_FONT_BODY, 22, inner);
+  // Margens (28 + 28), porcentagem (64), nome, país e os espaços entre eles.
+  const textHeight = 56 + 64 + 16 + Math.ceil(nameLines * 38 * NAME_LINE_HEIGHT) + 10 + captionLines * 30;
   const row = el('div', { display: 'flex', justifyContent: 'center', gap: `${HERO_GAP}px`, flex: '1 1 0', minHeight: '0' });
-  row.append(...matches.map((match) => hero(match, color, width, nameLines)));
+  row.append(...matches.map((match) => hero(match, color, width, textHeight)));
   return row;
 }
 
-/** Os cartões "politicamente / socialmente / economicamente". */
-function dimensionCards(items: PartyDimensionMatch[], color: Palette, logoHeight: number): HTMLElement {
-  const width = (CONTENT_WIDTH - DIM_GAP * 2) / 3;
-  const inner = (width - DIM_PADDING * 2) * SAFETY;
-  // Até três linhas: os nomes de partido são compridos para um cartão estreito.
-  const nameLines = Math.min(3, Math.max(...items.map((item) => Math.ceil(textWidth(item.match.name, 600, 28, SHARE_FONT_DISPLAY) / (inner * 0.92)))));
-  const row = el('div', { display: 'flex', justifyContent: 'center', gap: `${DIM_GAP}px`, flex: '0 0 auto' });
+/** "Politicamente / socialmente / economicamente", em linhas: logo, rótulo, nome, país e porcentagem. */
+function dimensionRows(items: PartyDimensionMatch[], color: Palette): HTMLElement {
+  const list = el('div', { display: 'flex', flexDirection: 'column', flex: '0 0 auto' });
   items.forEach(({ dimension, match }) => {
-    const card = el('div', { flex: '0 0 auto', width: `${width}px`, display: 'flex', flexDirection: 'column' });
-    const text = textArea(`16px ${DIM_PADDING}px 22px`);
+    const row = el('div', { display: 'flex', alignItems: 'center', gap: `${ROW_GAP}px`, height: '146px', borderBottom: LINE });
+    const logo = el('div', { flex: '0 0 auto', width: `${ROW_LOGO}px`, height: `${ROW_LOGO}px`, borderRadius: '20px', background: '#FFFFFF' });
+    logo.dataset.shareImage = 'logosmall';
+    logo.dataset.shareSrc = resolvePartyLogoSrc(match.logoPath);
+    const text = el('div', { flex: '1 1 0', minWidth: '0' });
+    const lines = textWidth(match.name, 600, 26, SHARE_FONT_DISPLAY) > ROW_TEXT_WIDTH ? 2 : 1;
     text.append(
-      percent(match.compatibility, 46, color.bg),
-      caps(t.dimensionLabels[dimension], 18, 0.14, inner, color.bg),
-      textBlock(match.name, nameLines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 28, min: 15, lineHeight: NAME_LINE_HEIGHT, width: inner, color: P, marginTop: 4 })
+      oneLine(t.dimensionLabels[dimension], 400, SHARE_FONT_BODY, 24, ROW_TEXT_WIDTH, MUTED),
+      textBlock(match.name, lines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 32, min: 20, lineHeight: 1.2, width: ROW_TEXT_WIDTH, color: P, marginTop: 0 }),
+      oneLine(caption(match), 400, SHARE_FONT_BODY, 24, ROW_TEXT_WIDTH, MUTED)
     );
-    card.append(logoArea(match, { height: `${logoHeight}px`, flex: '0 0 auto' }, { inset: [28, 24, 66], badge: { width: 66, height: 44, offset: 12 }, initials: 44 }), text);
-    row.append(card);
+    const pct = percent(match.compatibility, 40, color.bg);
+    pct.style.width = `${ROW_PCT_WIDTH}px`;
+    pct.style.textAlign = 'right';
+    row.append(logo, text, pct);
+    list.append(row);
   });
-  return row;
+  return list;
 }
 
 /** O partido atual e o histórico mais compatíveis (o mesmo critério da seção na página). */
@@ -142,7 +137,9 @@ function pickFeatured(result: QuizResult): { current: PartyMatch | null; histori
 export function buildPartiesShareCard(result: QuizResult, religion: Religion | null): { stage: HTMLDivElement; target: HTMLDivElement } {
   const color = resolveIdeologyColor(result.topMatch.category, result.topMatch.ideologyId);
   const { stage, target } = darkShell(color);
-  target.style.gap = '22px';
+  target.style.gap = '24px';
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = target.dataset.shareBase;
   const { current, historical } = pickFeatured(result);
   const featured = [current, historical].filter((match): match is PartyMatch => match !== null);
   const distant = (result.bottomPartyMatches ?? []).map((match) => match.name);
@@ -152,8 +149,8 @@ export function buildPartiesShareCard(result: QuizResult, religion: Religion | n
     buildShareHeader(t.shareNearbyParties),
     buildShareIdentity(result, color.bg),
     heroRow(featured, color),
-    ...(dimensions.length ? [dimensionCards(dimensions, color, farRowCount(distant) >= 3 ? DIM_LOGO_COMPACT : DIM_LOGO_HEIGHT)] : []),
-    farBox(t.partiesDistantTitle, distant, color, true),
+    ...(dimensions.length ? [dimensionRows(dimensions, color)] : []),
+    ...(distant.length ? [distantText(t.partiesDistantTitle, distant)] : []),
     buildShareFooter(
       t.shareFooterCta,
       shortResultUrl(

@@ -14,7 +14,7 @@ import { shortResultUrl } from './shortLinks';
 
 /**
  * Cartão dos conflitos geopolíticos, 1080x1920, no desenho claro: cabeçalho, identidade e um mosaico 2x3 com o lado da pessoa em
- * cada conflito.
+ * cada conflito. Blocos bege sem borda; a cor do lado fica só na porcentagem.
  */
 
 const INK = SHARE_COLORS.tinta;
@@ -22,8 +22,11 @@ const MUTED = '#8A867A';
 
 // A largura útil dentro de cada bloco: os textos usam o maior tamanho que couber nela, em qualquer idioma.
 const TILE_WIDTH = 416;
-const TITLE_SIZE = 36;
-const SIDE_SIZE = 46;
+const TITLE_SIZE = 30;
+const PERCENT_SIZE = 64;
+const SIDE_SIZE = 32;
+const BALANCED_SIZE = 40;
+const BLOCK = '#EAE5D6';
 
 /** Encolhe o texto quando ele passa da largura disponível. */
 const fit = (text: string, weight: number, size: number, family: string) =>
@@ -42,7 +45,23 @@ function flags(ids: ConflictFlagId[], images: Map<string, string>, size: number)
   return wrap;
 }
 
-/** Um bloco do mosaico: o lado da pessoa com bandeiras grandes; sem lado, os dois lados pequenos e em cinza. */
+/** A porcentagem grande na cor do lado e o nome dele embaixo; sem lado, só o texto, em cinza. */
+function buildValue(row: ConflictRow): HTMLElement {
+  const wrap = el('div', { display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', height: '112px', flex: 'none' });
+  if (!row.leftWins && !row.rightWins) {
+    wrap.append(el('div', { fontWeight: '600', fontSize: `${fit(row.value, 600, BALANCED_SIZE, SHARE_FONT_BODY)}px`, color: MUTED }, row.value));
+    return wrap;
+  }
+  const percent = `${Math.round(row.rightWins ? row.position : 100 - row.position)}%`;
+  const name = row.rightWins ? row.rightName : row.leftName;
+  wrap.append(
+    el('div', { fontFamily: SHARE_FONT_DISPLAY, fontWeight: '700', fontSize: `${PERCENT_SIZE}px`, lineHeight: '1', letterSpacing: '-0.02em', color: row.accent }, percent),
+    el('div', { marginTop: '6px', fontWeight: '600', fontSize: `${fit(name, 600, SIDE_SIZE, SHARE_FONT_BODY)}px`, lineHeight: '1.3' }, name)
+  );
+  return wrap;
+}
+
+/** Um bloco do mosaico: o lado da pessoa com bandeiras grandes; sem lado, os dois lados pequenos e apagados. */
 function buildTile(row: ConflictRow, images: Map<string, string>): HTMLElement {
   const won = row.leftWins ? row.left : row.rightWins ? row.right : null;
   const tile = el('div', {
@@ -52,37 +71,34 @@ function buildTile(row: ConflictRow, images: Map<string, string>): HTMLElement {
     justifyContent: 'space-between',
     minWidth: '0',
     minHeight: '0',
-    padding: '26px 18px',
+    padding: '24px 18px',
     borderRadius: '36px',
     textAlign: 'center',
     whiteSpace: 'nowrap',
-    background: won ? rgba(row.accent, 0.13) : '#FAF8F3',
-    border: `3px solid ${won ? rgba(row.accent, 0.45) : '#E8E3D3'}`
+    background: BLOCK
   });
-  const title = el('div', { fontFamily: SHARE_FONT_DISPLAY, fontWeight: '700', fontSize: `${fit(row.name, 700, TITLE_SIZE, SHARE_FONT_DISPLAY)}px` }, row.name);
+  const title = el('div', { fontFamily: SHARE_FONT_DISPLAY, fontWeight: '600', fontSize: `${fit(row.name, 600, TITLE_SIZE, SHARE_FONT_DISPLAY)}px` }, row.name);
 
   let art: HTMLElement;
-  let label: string;
   if (won) {
-    art = flags(won.flags, images, won.flags.length > 1 ? 132 : 164);
-    label = row.value;
+    art = flags(won.flags, images, won.flags.length > 1 ? 132 : 156);
   } else {
     art = el('div', { display: 'flex', alignItems: 'center', gap: '28px', opacity: '0.75' });
-    art.append(flags(row.left.flags, images, 76), flags(row.right.flags, images, 76));
+    art.append(flags(row.left.flags, images, 84), flags(row.right.flags, images, 84));
     // Três bandeiras de cada lado não cabem lado a lado: os lados vão um embaixo do outro.
     if (row.left.flags.length > 1) Object.assign(art.style, { flexDirection: 'column', gap: '14px' });
-    label = row.value;
   }
-  const side = el('div', { fontWeight: '700', fontSize: `${fit(label, 700, SIDE_SIZE, SHARE_FONT_BODY)}px`, color: won ? row.accent : MUTED }, label);
-  tile.append(title, art, side);
+  tile.append(title, art, buildValue(row));
   return tile;
 }
 
 export function buildConflictsShareCard(result: QuizResult, rows: ConflictRow[], images: Map<string, string>, color: { base: string; bg: string }, religion: Religion | null): { stage: HTMLDivElement; target: HTMLDivElement } {
   const { stage, target } = lightShell(color);
   target.style.justifyContent = 'flex-start';
-  target.style.gap = '16px';
-  const header = buildShareHeader(undefined, { ink: INK, label: color.base, rule: rgba(INK, 0.2) });
+  target.style.gap = '24px';
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = target.dataset.shareBase;
+  const header = buildShareHeader(CONFLICT_TEXTS[LANG].title, { ink: INK, label: color.base, rule: rgba(INK, 0.2) });
   const identity = buildShareIdentity(result, color.base, color.base);
   const panel = el('div', { flex: '1 1 0', minHeight: '0', display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gridAutoRows: 'minmax(0, 1fr)', gap: '20px' });
   panel.append(...rows.map((row) => buildTile(row, images)));

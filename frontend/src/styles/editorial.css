@@ -2450,6 +2450,9 @@ body.is-on-versions .e-nav .e-nav-results .e-btn-primary{background:transparent;
 #resultados .e-btn-sm svg,#resultados .e-axes-edit-btn svg{width:18px;height:18px}
 #resultados .e-btn:hover:not(:disabled),.app-shell[data-screen="results"] .e-nav .e-btn:hover{transform:none}
 #resultados :is(.e-btn,.e-pw-unlock,.e-axes-edit-btn,.e-axes-apply-btn):active:not(:disabled){transform:scale(.98)}
+/* O botão sobre o desfoque é centralizado por transform: as regras acima, de botão, não podem zerá-lo. */
+#resultados .e-pw-unlock,#resultados .e-pw-unlock:hover:not(:disabled){transform:translate(-50%,-50%)}
+#resultados .e-pw-unlock:active:not(:disabled){transform:translate(-50%,-50%) scale(.98)}
 #resultados :is(.e-btn,.e-pw-unlock,.e-axes-edit-btn,.e-axes-apply-btn):focus-visible{outline:3px solid var(--carmim);outline-offset:3px}
 #resultados .e-btn-ghost,#resultados .e-axes-edit-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--e-2);border:1.5px solid var(--tinta);border-radius:999px;background:transparent;color:var(--tinta)}
 #resultados .e-btn-ghost:hover:not(:disabled),#resultados .e-axes-edit-btn:hover:not(:disabled){background:color-mix(in srgb,var(--tinta) 6%,transparent)}
@@ -2467,8 +2470,6 @@ body.is-on-versions .e-nav .e-nav-results .e-btn-primary{background:transparent;
 .ed #bussola .e-compass-body{grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:var(--e-7) var(--e-8)}
 .ed #bussola .e-compass-hit{max-width:400px}
 .ed #bussola .e-compass-lbl{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none}
-.ed #bussola .e-compass-x:not(.e-compass-face){width:20px;border-radius:50%;background:var(--tinta);border:4px solid #F4F1E8;box-sizing:content-box;width:12px}
-.ed #bussola .e-compass-x:not(.e-compass-face) svg{display:none}
 .ed #bussola .e-compass-tiles{gap:0}
 .ed #bussola .e-compass-tiles .e-dim-row{gap:0 var(--e-4);padding:var(--e-4) 0;border:0;border-bottom:1px solid var(--borda);border-radius:0;background:none;box-shadow:none}
 .ed #bussola .e-compass-tiles>:last-child,.ed #bussola .e-compass-tiles>:last-child.e-dim-row{border-bottom:0}
@@ -2619,27 +2620,31 @@ html[data-quiz-theme="dark"] .ed #partidos .e-art-card .e-arch-art img.e-logo-ar
 .ed #espectros .e-spectra-list em{display:none}
 
 /* resultado: outras ideologias numa grade 2x2 com linhas, como os valores; "saber mais" como no cartão de personalidade. */
-.ed #ideologias .e-others{margin:0;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 var(--e-8)}
-.ed #ideologias .e-ocard{gap:var(--e-1);min-height:0;max-height:none;padding:var(--e-4) 0;background:none;border-radius:0;border-top:1px solid var(--borda)}
-.ed #ideologias .e-ocard .e-osolid{padding:0;background:none;border:0;border-radius:0;font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--c)}
-.ed #ideologias .e-ocard h3,.ed #ideologias .e-ocard h3.e-long-name{margin:0;font-size:18px;color:var(--tinta);letter-spacing:-.02em}
-.ed #ideologias .e-ocard-text{font-size:16px}
-.ed #ideologias .e-morebtn,.ed #ideologias .e-distant summary{display:inline-flex;align-items:center;gap:var(--e-3);min-height:44px;padding:0;background:none;border:0;font:600 14px var(--font-body);color:var(--tinta);text-align:left;text-decoration:none;list-style:none;cursor:pointer}
-.ed #ideologias .e-morebtn{margin-top:auto}
-.ed #ideologias .e-morebtn::before,.ed #ideologias .e-distant summary::before{content:'+';flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:color-mix(in srgb,var(--tinta) 10%,transparent);font-size:16px;line-height:1}
+/* outras ideologias: cada uma num bloco cheio na cor da própria família, com a compatibilidade; a mais distante, no pastel. */
+.ed #ideologias .e-others{margin:0;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:var(--e-4)}
+.ed #ideologias .e-ocard{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr auto;column-gap:var(--e-4);row-gap:var(--e-1);min-height:0;max-height:none;padding:var(--e-5);border:0;border-radius:var(--r-g);background:var(--c-base);color:#F4F1E8}
+.ed #ideologias .e-ocard .e-osolid{grid-area:1/1;justify-self:start;padding:0;background:none;border:0;border-radius:0;font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--c-pastel);white-space:normal}
+.ed #ideologias .e-ocard h3,.ed #ideologias .e-ocard h3.e-long-name{grid-area:2/1;margin:0;font-size:22px;line-height:1.25;color:#F4F1E8;letter-spacing:-.015em;overflow-wrap:anywhere}
+.ed #ideologias .e-opct{grid-area:1/2/3/3;align-self:start;font:700 34px/1 var(--font-display);color:var(--c-pastel)}
+.ed #ideologias .e-ocard-more{grid-area:3/1/4/3;align-self:start}
+.ed #ideologias .e-ocard-text{font-size:16px;color:#F4F1E8;padding-top:var(--e-2)}
+.ed #ideologias .e-morebtn{grid-area:4/1/5/3}
+.ed #ideologias .e-morebtn,.ed #ideologias .e-distant summary{display:inline-flex;align-items:center;gap:var(--e-3);min-height:44px;margin:var(--e-3) 0 0;padding:0;background:none;border:0;font:600 14px var(--font-body);color:#F4F1E8;text-align:left;text-decoration:none;list-style:none;cursor:pointer}
+.ed #ideologias .e-morebtn::before,.ed #ideologias .e-distant summary::before{content:'+';flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--c-pastel);color:var(--c-base);font-size:16px;line-height:1}
 .ed #ideologias .e-morebtn[aria-expanded=true]::before,.ed #ideologias .e-distant details[open] summary::before{content:'–'}
 .ed #ideologias .e-distant summary::-webkit-details-marker{display:none}
-@media (max-width:719px){.ed #ideologias .e-others{column-gap:var(--e-4)}.ed #ideologias .e-ocard h3,.ed #ideologias .e-ocard h3.e-long-name{font-size:16px;overflow-wrap:anywhere}}
-.ed #ideologias .e-distant{margin-top:var(--e-6);padding:var(--e-5) 0 0;border:0;border-top:1px solid var(--borda);background:none}
-.ed #ideologias .e-distant .e-sub{margin:0;font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--texto-suave)}
-.ed #ideologias .e-distant>strong{font-size:18px}
-.ed #ideologias .e-distant .e-tag{padding:0;background:none!important;border:0;font-size:14px;font-weight:600}
-html[data-quiz-theme="dark"] .ed #ideologias .e-distant .e-tag{color:var(--c)!important}
+.ed #ideologias .e-distant{margin-top:var(--e-4);padding:var(--e-5);border:0;border-radius:var(--r-g);background:var(--c-pastel);color:#101010;align-items:baseline}
+.ed #ideologias .e-distant .e-sub{flex-basis:100%;margin:0;font-size:14px;font-weight:400;letter-spacing:0;text-transform:none;color:#101010}
+.ed #ideologias .e-distant>strong{font-size:22px;color:#101010}
+.ed #ideologias .e-distant .e-tag{padding:0;background:none!important;border:0;font-size:14px;font-weight:600;color:var(--c-base)!important}
+.ed #ideologias .e-distant summary{margin:0;color:#101010}
+.ed #ideologias .e-distant summary::before{background:var(--c-base);color:var(--c-pastel)}
+.ed #ideologias .e-distant .e-more p{color:#101010}
+@media (max-width:719px){.ed #ideologias .e-others{grid-template-columns:minmax(0,1fr)!important;gap:var(--e-3)}.ed #ideologias .e-ocard,.ed #ideologias .e-distant{padding:var(--e-4)}.ed #ideologias .e-ocard h3,.ed #ideologias .e-ocard h3.e-long-name{font-size:20px}}
 
 /* resultado: linhas e colunas soltas não levantam nem ganham sombra com o mouse. */
 .ed :is(#personalidades,#paises,#partidos,#ideologias) :is(.e-ocard,.e-dim-row):hover{transform:none;box-shadow:none}
 .ed #ideologias .e-distant .e-more{margin:0;padding:0;border:0}
-@media (max-width:719px){.ed #ideologias .e-others{column-gap:var(--e-3)}.ed #ideologias .e-morebtn{flex-direction:column;align-items:flex-start;gap:var(--e-2)}}
 
 /* relatório completo: todas as seções direto na página, como o resto dos resultados. */
 .ed [id^="premium-"].e-prem{background:none;border:0;border-radius:0;padding:var(--e-6) 0;box-shadow:none}
@@ -2781,6 +2786,10 @@ html[data-quiz-theme="dark"] .e-cmpp .e-ocard :is(summary,.e-ocard-more>button){
 .e-cmpp .e-ppl-error,.e-cmpp p[role="alert"]{padding:var(--e-3) 0;background:none;border-radius:0;color:var(--carmim)}
 /* ---- Auditoria: convite do relatório ---- */
 .ed .e-rk-n{display:none}
+/* Sem o número, o convite dos países tem três colunas: sem isto o nome caía na coluna da bandeira e era cortado. */
+.ed .e-pw-rank .e-rk{grid-template-columns:48px minmax(0,1fr) auto;gap:var(--e-4)}
+.ed .e-pw-rank .e-rk-flag{width:48px;height:32px}
+.ed .e-pw-rank .e-rk-i :is(b,small){white-space:normal}
 .ed .e-pw-ruler{background:var(--borda)}
 .ed .e-pw-final{border-top:0;box-shadow:none}
 html[data-quiz-theme="dark"] :is(.e-paywall-card,.e-paywall-modal,.e-pw-final) .e-btn-primary,html[data-quiz-theme="dark"] .ed [class*="e-pw-unlock"]{background:#2E7D5F;border-color:#2E7D5F;color:#F4F1E8} /* design: mesmo verde do botão principal no escuro */

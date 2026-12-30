@@ -19,7 +19,6 @@ import {
   buildSharePersonalityPortrait,
   buildShareTitle,
   el,
-  mixHex,
   rgba
 } from './shareCard';
 import { exportQuizFor } from './shareImage';
@@ -50,6 +49,8 @@ export function buildPersonalityCard(data: PersonalityCardData): { stage: HTMLDi
   // No papel os destaques usam a cor forte do espectro (o pastel, do cartão escuro, sumiria).
   const color = { base: spectrum.base, bg: spectrum.base };
   const ink = SHARE_COLORS.tinta;
+  // Blocos um tom abaixo do papel, sem borda: o mesmo peso dos blocos escuros do cartão do resultado.
+  const theme = { ...LIGHT_CARD, box: '#EAE5D6', neutral: '#B4B1A5' };
 
   const stage = el('div', { position: 'fixed', top: '0', left: '-1280px', width: '1080px', height: '1920px', pointerEvents: 'none', zIndex: '-1' }) as HTMLDivElement;
   const target = el('div', {
@@ -67,21 +68,17 @@ export function buildPersonalityCard(data: PersonalityCardData): { stage: HTMLDi
     overflow: 'hidden'
   }) as HTMLDivElement;
   target.dataset.shareBase = SHARE_COLORS.papel;
-  target.dataset.shareCircle = mixHex(spectrum.bg, SHARE_COLORS.papel, 0.45);
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = SHARE_COLORS.papel;
 
   const header = buildShareHeader(data.label, { ink, label: color.bg, rule: rgba(ink, 0.2) });
-  (header.firstChild as HTMLElement).style.lineHeight = '1';
 
   const identity = buildShareTitle(data.ideologyLabel, result.topMatch.name, color.bg, ink);
-  identity.style.marginTop = '12px';
-  const eyebrow = identity.firstChild as HTMLElement;
-  eyebrow.style.fontSize = '30px';
-  eyebrow.style.letterSpacing = '0.16em';
 
-  const top = el('div', { display: 'flex', gap: '24px', flex: `0 0 ${COLUMNS_HEIGHT}px`, height: `${COLUMNS_HEIGHT}px` });
+  const top = el('div', { display: 'flex', gap: '20px', flex: `0 0 ${COLUMNS_HEIGHT}px`, height: `${COLUMNS_HEIGHT}px` });
   top.append(
-    buildSharePersonalityPortrait({ name: data.name, role: data.role, imagePath: data.imagePath }, color, LIGHT_CARD),
-    buildShareAxesColumn(result, exportQuizFor(null, data.axes, 'short'), color, null, LIGHT_CARD, data.axesTitle)
+    buildSharePersonalityPortrait({ name: data.name, role: data.role, imagePath: data.imagePath }, color, theme, true),
+    buildShareAxesColumn(result, exportQuizFor(null, data.axes, 'short'), color, null, theme, data.axesTitle, true)
   );
 
   const bottom = el('div', { display: 'flex', gap: '20px', flex: '1 1 0', minHeight: '0' });
@@ -98,27 +95,27 @@ export function buildPersonalityCard(data: PersonalityCardData): { stage: HTMLDi
       })),
       color,
       'avatar',
-      LIGHT_CARD
+      theme,
+      true
     ),
     buildShareListBox(
       t.resultsNavCountries,
       buildShareCountryItems(result),
       color,
       'flag',
-      LIGHT_CARD
+      theme,
+      true
     )
   );
   bottom.append(lists);
-  if (position) bottom.append(buildShareCompass(position, color, undefined, LIGHT_CARD));
+  if (position) bottom.append(buildShareCompass(position, color, 366, theme, true));
 
-  const footer = buildShareFooter(t.shareFooterCta, `${PUBLIC_ORIGIN}${data.path}`, undefined, {
+  const footer = buildShareFooter(t.shareFooterCta, `${PUBLIC_ORIGIN}${data.path}`, 132, {
     ink,
     cta: color.bg,
     footerRule: rgba(ink, 0.15),
     qr: ink
   });
-  footer.style.paddingTop = '24px';
-  (footer.firstChild as HTMLElement).style.gap = '14px';
 
   target.append(header, identity, top, bottom, footer);
   stage.append(target);

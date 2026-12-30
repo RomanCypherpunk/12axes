@@ -40,6 +40,7 @@ export function IdeologiesSection({ others, distant }: IdeologiesSectionProps) {
                   match.name
                 )}
               </h3>
+              <strong className="e-opct">{Math.round(match.compatibility)}%</strong>
               <div className="e-ocard-more">
                 <p className="e-ocard-text">{text}</p>
               </div>

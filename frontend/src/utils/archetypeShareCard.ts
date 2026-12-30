@@ -9,6 +9,7 @@ import {
   SHARE_FONT_DISPLAY,
   SHARE_HEIGHT,
   SHARE_WIDTH,
+  DARK_CARD,
   buildShareAxesColumn,
   buildShareFooter,
   buildShareHeader,
@@ -40,14 +41,13 @@ function text(value: string, size: number, style: Partial<CSSStyleDeclaration> =
   return el('div', { fontFamily: SHARE_FONT_BODY, fontSize: `${size}px`, lineHeight: '1.3', color: SHARE_COLORS.papel, ...style }, value);
 }
 
-export const eyebrow = (value: string, color: string) => text(value, 21, { fontWeight: '600', letterSpacing: '4px', textTransform: 'uppercase', color });
 export const title = (value: string, size: number) =>
   text(value, size, { fontFamily: SHARE_FONT_DISPLAY, fontWeight: '700', lineHeight: '1.1', letterSpacing: '-1px' });
 
 /** Arte em cima, texto embaixo; a arte se funde com o fundo da caixa. */
-export function artTile(source: Archetype | string, box: HTMLElement, fade: string, caption: HTMLElement[]) {
+export function artTile(source: Archetype | string, box: HTMLElement, fade: string, caption: HTMLElement[], kind: 'photofade' | 'phototrim' = 'photofade') {
   const art = el('div', { flex: '1 1 0', minHeight: '0', borderRadius: '36px 36px 0 0', overflow: 'hidden' });
-  art.dataset.shareImage = 'photofade';
+  art.dataset.shareImage = kind;
   art.dataset.shareSrc = typeof source === 'string' ? source : artSrc(source);
   art.dataset.shareTint = fade;
   const words = el('div', { flex: '0 0 auto', display: 'flex', flexDirection: 'column', gap: '6px', padding: '14px 28px 26px' });
@@ -60,19 +60,20 @@ function buildArt(archetype: Archetype): HTMLElement {
   const box = shareBox({ flex: `0 0 ${ART_WIDTH}px`, border: 'none', overflow: 'hidden' });
   artTile(archetype, box, fade, [
     title(archetype[LANG].name, 46)
-  ]);
+  ], 'phototrim');
   return box;
 }
 
 /** Aliado e adversário: cada caixa na cor do próprio arquétipo. */
 export function buildRelations(archetype: Archetype): HTMLElement {
-  const row = el('div', { display: 'flex', gap: '24px', flex: '1 1 0', minHeight: '0' });
+  const row = el('div', { display: 'flex', gap: '20px', flex: '1 1 0', minHeight: '0' });
   const [ally, rival] = allyAndRival(archetype);
   const labels = ARCHETYPE_LABELS[LANG];
   ([[labels.ally, ally], [labels.rival, rival]] as const).forEach(([label, other]) => {
     const fill = blend(other.color, '#000000', 0.78);
-    const box = shareBox({ flex: '1 1 0', minWidth: '0', overflow: 'hidden', background: fill });
-    artTile(other, box, fill, [eyebrow(label, blend(other.color, SHARE_COLORS.papel, 0.25)), title(other[LANG].name, 30)]);
+    const box = shareBox({ flex: '1 1 0', minWidth: '0', overflow: 'hidden', background: fill, border: 'none' });
+    const relation = text(label, 24, { fontWeight: '500', color: blend(other.color, SHARE_COLORS.papel, 0.25) });
+    artTile(other, box, fill, [relation, title(other[LANG].name, 30)], 'phototrim');
     row.append(box);
   });
   return row;
@@ -91,32 +92,29 @@ export function buildArchetypeShareCard(result: QuizResult, quiz: QuizPayload, r
     padding: '64px',
     display: 'flex',
     flexDirection: 'column',
-    gap: '22px',
+    gap: '20px',
     overflow: 'hidden',
     fontFamily: SHARE_FONT_BODY,
     color: SHARE_COLORS.papel
   }) as HTMLDivElement;
 
   const header = buildShareHeader(ARCHETYPE_LABELS[LANG].nav, { label: accent });
-  (header.firstChild as HTMLElement).style.lineHeight = '1';
   const identity = buildShareIdentity(result, accent);
-  identity.style.marginTop = '8px';
 
-  const columns = el('div', { display: 'flex', gap: '24px', flex: `0 0 ${COLUMNS_HEIGHT}px`, height: `${COLUMNS_HEIGHT}px` });
-  columns.append(buildArt(archetype), buildShareAxesColumn(result, quiz, { base: archetype.color, bg: accent }, religion));
+  const columns = el('div', { display: 'flex', gap: '20px', flex: `0 0 ${COLUMNS_HEIGHT}px`, height: `${COLUMNS_HEIGHT}px` });
+  columns.append(buildArt(archetype), buildShareAxesColumn(result, quiz, { base: archetype.color, bg: accent }, religion, DARK_CARD, t.axesSectionTitle, true));
 
   const footer = buildShareFooter(
     t.shareFooterCta,
     shortResultUrl(result.axes.map((axis) => Math.round(axis.leftPercent)), religion, LANG),
-    undefined,
+    132,
     { cta: accent }
   );
-  footer.style.paddingTop = '24px';
-  (footer.firstChild as HTMLElement).style.gap = '14px';
 
   target.append(header, identity, columns, buildRelations(archetype), footer);
   target.dataset.shareBase = archetype.color;
-  target.dataset.shareCircle = blend(archetype.color, SHARE_COLORS.papel, 0.9);
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = archetype.color;
   stage.append(target);
   return { stage, target };
 }

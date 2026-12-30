@@ -7,12 +7,10 @@ import { rowLines, textBlock } from './personalitiesShareCard';
 import type { Religion } from './religion';
 import { SHARE_COLORS, buildShareFooter, buildShareHeader, buildShareIdentity } from './shareCard';
 import {
-  BOX_BORDER,
   CONTENT_WIDTH,
   SAFETY,
   SHARE_FONT_BODY,
   SHARE_FONT_DISPLAY,
-  box,
   downloadAndShare,
   el,
   lightShell,
@@ -30,14 +28,14 @@ import { INNER, OUTER, SIZE, fillFor, floorOf, wedge, wheelPosition } from './sp
  */
 
 const INK = SHARE_COLORS.tinta;
-const PADDING = 30;
-const INNER_WIDTH = CONTENT_WIDTH - PADDING * 2 - BOX_BORDER * 2;
-const WHEEL = 430;
-const WHEEL_GAP = 36;
-const LIST_WIDTH = INNER_WIDTH - WHEEL - WHEEL_GAP;
-const TILE_GAP = 18;
-const TILE_WIDTH = (INNER_WIDTH - TILE_GAP * 2) / 3;
-const TILE_PADDING = 20;
+const MUTED = '#6F6B60';
+const RULE = `2px solid ${rgba(INK, 0.12)}`;
+const WHEEL = 440;
+const WHEEL_GAP = 40;
+const LIST_WIDTH = CONTENT_WIDTH - WHEEL - WHEEL_GAP;
+const TILE_GAP = 20;
+const TILE_WIDTH = (CONTENT_WIDTH - TILE_GAP * 2) / 3;
+const TILE_PADDING = 24;
 
 const SVG = 'http://www.w3.org/2000/svg';
 
@@ -77,7 +75,7 @@ function wheel(items: SpectrumScore[], floor: number): HTMLElement {
   const center = el('div', { position: 'absolute', inset: '0', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', color });
   center.append(
     el('div', { fontFamily: SHARE_FONT_DISPLAY, fontWeight: '700', fontSize: '56px', lineHeight: '1.05', letterSpacing: '-0.03em' }, percentText(best.compatibility)),
-    line(best.category, hole, 20)
+    line(best.category, hole, 24)
   );
   wrap.append(svg, center);
   return wrap;
@@ -91,8 +89,8 @@ function list(items: SpectrumScore[], floor: number): HTMLElement {
     const head = el('div', { display: 'flex', alignItems: 'center', gap: '12px' });
     head.append(
       el('div', { flex: '0 0 auto', width: '14px', height: '14px', borderRadius: '4px', background: color }),
-      line(item.category, LIST_WIDTH - 26 - 90, 26, { flex: '1 1 0', minWidth: '0' }),
-      el('div', { flex: '0 0 auto', fontFamily: SHARE_FONT_DISPLAY, fontWeight: '700', fontSize: '30px', lineHeight: '1.2' }, percentText(item.compatibility))
+      line(item.category, LIST_WIDTH - 26 - 90, 28, { flex: '1 1 0', minWidth: '0' }),
+      el('div', { flex: '0 0 auto', fontFamily: SHARE_FONT_DISPLAY, fontWeight: '700', fontSize: '32px', lineHeight: '1.2' }, percentText(item.compatibility))
     );
     const track = el('div', { height: '8px', borderRadius: '4px', background: '#E2E0DA', overflow: 'hidden' });
     track.append(el('div', { width: `${fillFor(item.compatibility, floor) * 100}%`, height: '8px', borderRadius: '4px', background: color }));
@@ -102,51 +100,46 @@ function list(items: SpectrumScore[], floor: number): HTMLElement {
   return wrap;
 }
 
-const sectionTitle = (text: string, color: string): HTMLElement =>
-  line(text.toLocaleUpperCase(LANG), INNER_WIDTH, 24, { color }, 600, SHARE_FONT_BODY, 0.15);
+const sectionTitle = (text: string): HTMLElement =>
+  line(text, CONTENT_WIDTH, 30, { color: INK }, 600, SHARE_FONT_DISPLAY);
 
-/** A etiqueta da categoria, na cor dela. */
-function tag(category: string, width: number, background: string, color: string): HTMLElement {
-  return line(category, width - 36, 20, { alignSelf: 'flex-start', padding: '7px 18px', borderRadius: '999px', background, color });
-}
-
+/** As três ideologias seguintes: cada bloco na cor dela, com o espectro em cima do nome. */
 function ideologies(matches: IdeologyMatch[]): HTMLElement {
-  const wrap = box({ flex: 'none', display: 'flex', flexDirection: 'column', gap: '18px', padding: `${PADDING}px` }, true);
+  const wrap = el('div', { flex: 'none', display: 'flex', flexDirection: 'column', gap: '20px' });
   const row = el('div', { display: 'flex', justifyContent: 'center', gap: `${TILE_GAP}px` });
   const inner = (TILE_WIDTH - TILE_PADDING * 2) * SAFETY;
-  const lines = Math.min(3, Math.max(2, ...matches.map((match) => rowLines([match.name], 600, SHARE_FONT_DISPLAY, 28, inner))));
+  const lines = Math.min(3, Math.max(2, ...matches.map((match) => rowLines([match.name], 600, SHARE_FONT_DISPLAY, 30, inner))));
   matches.forEach((match) => {
     const color = resolveIdeologyColor(match.category, match.ideologyId);
     const tile = el('div', {
       flex: '0 0 auto',
       width: `${TILE_WIDTH}px`,
-      height: '250px',
       display: 'flex',
       flexDirection: 'column',
-      justifyContent: 'space-between',
-      padding: `${TILE_PADDING + 4}px ${TILE_PADDING}px`,
-      borderRadius: '28px',
+      gap: '10px',
+      padding: `28px ${TILE_PADDING}px`,
+      borderRadius: '36px',
       background: color.bg
     });
     tile.append(
-      tag(match.category, TILE_WIDTH - TILE_PADDING * 2, color.base, SHARE_COLORS.papel),
-      textBlock(match.name, lines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 28, min: 15, lineHeight: 1.15, width: inner, color: color.base, marginTop: 0 })
+      line(match.category, inner, 24, { color: color.base }, 500),
+      textBlock(match.name, lines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 30, min: 18, lineHeight: 1.18, width: inner, color: color.base, marginTop: 0 })
     );
     row.append(tile);
   });
-  wrap.append(sectionTitle(t.shareSpectraClosest, INK), row);
+  wrap.append(sectionTitle(t.shareSpectraClosest), row);
   return wrap;
 }
 
-function distantBox(match: IdeologyMatch): HTMLElement {
+/** A mais distante: texto corrido entre dois fios, sem caixa. */
+function distantText(match: IdeologyMatch): HTMLElement {
   const color = resolveIdeologyColor(match.category, match.ideologyId);
-  const wrap = box({ flex: 'none', display: 'flex', flexDirection: 'column', gap: '12px', padding: `26px ${PADDING}px` }, true);
-  const row = el('div', { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '10px 20px' });
-  row.append(
-    line(match.name, INNER_WIDTH, 44, { color: INK }, 600, SHARE_FONT_DISPLAY),
-    tag(match.category, 360, color.bg, color.base)
+  const wrap = el('div', { flex: 'none', borderTop: RULE, paddingTop: '22px' });
+  wrap.append(
+    line(t.ideologyDistantTitle, CONTENT_WIDTH, 24, { color: MUTED }, 500),
+    line(match.name, CONTENT_WIDTH, 40, { color: INK, marginTop: '4px' }, 600, SHARE_FONT_DISPLAY),
+    line(match.category, CONTENT_WIDTH, 24, { color: color.base }, 600)
   );
-  wrap.append(sectionTitle(t.ideologyDistantTitle, rgba(INK, 0.6)), row);
   return wrap;
 }
 
@@ -154,12 +147,14 @@ export function buildSpectraShareCard(result: QuizResult, spectra: SpectrumScore
   const color: Palette = resolveIdeologyColor(result.topMatch.category, result.topMatch.ideologyId);
   const { stage, target } = lightShell(color);
   target.style.justifyContent = 'flex-start';
-  target.style.gap = '22px';
+  target.style.gap = '28px';
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = target.dataset.shareBase;
 
   const items = [...spectra].sort((a, b) => b.compatibility - a.compatibility);
   const floor = floorOf(items.map((item) => item.compatibility));
-  const chart = box({ flex: '1 1 0', minHeight: '0', display: 'flex', alignItems: 'center', gap: `${WHEEL_GAP}px`, padding: `36px ${PADDING}px` }, true);
-  chart.style.color = INK;
+  // A roda e a lista direto sobre o fundo, sem caixa.
+  const chart = el('div', { flex: '1 1 0', minHeight: '0', display: 'flex', alignItems: 'center', gap: `${WHEEL_GAP}px`, padding: '16px 0', color: INK });
   chart.append(wheel(items, floor), list(items, floor));
 
   const header = buildShareHeader(t.resultsNavSpectra, { ink: INK, label: color.base, rule: rgba(INK, 0.2) });
@@ -178,7 +173,7 @@ export function buildSpectraShareCard(result: QuizResult, spectra: SpectrumScore
     identity,
     chart,
     ...(others.length ? [ideologies(others)] : []),
-    ...(result.bottomIdeologyMatch ? [distantBox(result.bottomIdeologyMatch)] : []),
+    ...(result.bottomIdeologyMatch ? [distantText(result.bottomIdeologyMatch)] : []),
     footer
   );
   return { stage, target };

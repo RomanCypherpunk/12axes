@@ -6,10 +6,10 @@ import { resolveCountryFlagSrc } from './countryFlags';
 import { resolveIdeologyColor } from './ideologyColors';
 import { resolvePartyLogoSrc } from './partyLogos';
 import { personalityInitials, resolvePersonalityImageSrc } from './personalityImage';
-import { RADIUS, caps, percent, rowLines, textArea, textBlock } from './personalitiesShareCard';
+import { RADIUS, oneLine, percent, rowLines, textArea, textBlock } from './personalitiesShareCard';
 import { compassFromVector, computeCompass, type CompassPosition } from './politicalCompass';
 import type { Religion } from './religion';
-import { buildShareCompass, buildShareFooter, buildShareHeader, buildShareIdentity } from './shareCard';
+import { DARK_CARD, buildShareCompass, buildShareFooter, buildShareHeader, buildShareIdentity } from './shareCard';
 import {
   CONTENT_WIDTH,
   P,
@@ -36,7 +36,7 @@ const GAP = 22;
 const COLUMN_WIDTH = (CONTENT_WIDTH - GAP) / 2;
 const BOTTOM_HEIGHT = 570;
 const ARCHETYPE_WIDTH = 440;
-const COMPASS_SIDE = 376;
+const COMPASS_SIDE = 366;
 const SINGLE_HERO_WIDTH = 600;
 const NAME_LINE_HEIGHT = 1.12;
 
@@ -55,35 +55,47 @@ function picture(src: string): HTMLElement {
   return frame;
 }
 
-function hero(match: ElectionCandidateMatch, color: Palette, width: number): HTMLElement {
-  const { candidate, party } = match;
-  const inner = (width - 60) * SAFETY;
-  const text = textArea('22px 30px 28px');
-  const nameLines = rowLines([candidate.name], 600, SHARE_FONT_DISPLAY, 46, inner);
-  text.append(
-    percent(candidate.compatibility, 80, color.bg),
-    caps(t.shareMostCompatible, 22, 0.14, inner, color.bg),
-    textBlock(candidate.name, nameLines, { weight: 600, family: SHARE_FONT_DISPLAY, max: 46, min: 24, lineHeight: NAME_LINE_HEIGHT, width: inner, color: P, marginTop: 8 }),
-    ...(party
-      ? [textBlock(party.name, rowLines([party.name], 500, SHARE_FONT_BODY, 25, inner), { weight: 500, family: SHARE_FONT_BODY, max: 25, min: 15, lineHeight: 1.25, width: inner, color: rgba(P, 0.75), marginTop: 4 })]
-      : [])
-  );
-  return tile(width, picture(resolvePersonalityImageSrc(candidate.imagePath)), text);
-}
+const NAME_MAX = 44;
 
-/** Rótulo pequeno e nome, o rodapé das caixas de partido, país e arquétipo. */
-function labelled(label: string, name: string, width: number, color: Palette, max: number): HTMLElement {
+/** O bloco de texto sob a imagem: o que houver, com o nome. */
+function labelled(name: string, width: number, height?: number, before: HTMLElement[] = []): HTMLElement {
   const inner = (width - 56) * SAFETY;
-  const text = textArea('14px 28px 24px');
+  const text = textArea('24px 28px');
+  if (height) {
+    text.style.height = `${height}px`;
+    text.style.boxSizing = 'border-box';
+    text.style.justifyContent = 'center';
+  }
   text.append(
-    caps(label, 22, 0.14, inner, color.bg),
-    textBlock(name, rowLines([name], 600, SHARE_FONT_DISPLAY, max, inner), { weight: 600, family: SHARE_FONT_DISPLAY, max, min: 17, lineHeight: NAME_LINE_HEIGHT, width: inner, color: P, marginTop: 4 })
+    ...before,
+    textBlock(name, rowLines([name], 600, SHARE_FONT_DISPLAY, NAME_MAX, inner), { weight: 600, family: SHARE_FONT_DISPLAY, max: NAME_MAX, min: 20, lineHeight: NAME_LINE_HEIGHT, width: inner, color: P, marginTop: before.length ? 14 : 0 })
   );
   return text;
 }
 
+/** O que o bloco é ("Partido", "Seu arquétipo"), em cima do nome. */
+const kicker = (text: string, width: number) => oneLine(text, 500, SHARE_FONT_BODY, 24, (width - 56) * SAFETY, rgba(P, 0.75));
+
+/** A altura dos textos da fileira de cima: a mesma no candidato e no partido, para as imagens ficarem alinhadas. */
+function topTextHeight(match: ElectionCandidateMatch, width: number): number {
+  const inner = (width - 56) * SAFETY;
+  const names = [match.candidate.name, match.party?.name ?? ''];
+  // Margens, porcentagem, nome e o papel embaixo dele (31 + 6).
+  return 48 + 64 + 14 + 37 + Math.ceil(rowLines(names, 600, SHARE_FONT_DISPLAY, NAME_MAX, inner) * NAME_MAX * NAME_LINE_HEIGHT);
+}
+
+function hero(match: ElectionCandidateMatch, color: Palette, width: number): HTMLElement {
+  const { candidate } = match;
+  const text = labelled(candidate.name, width, topTextHeight(match, width), [percent(candidate.compatibility, 64, color.bg)]);
+  // O papel dele numa linha só, como no cartão principal.
+  const role = oneLine(candidate.role ?? '', 400, SHARE_FONT_BODY, 24, (width - 56) * SAFETY, rgba(P, 0.75));
+  role.style.marginTop = '6px';
+  text.append(role);
+  return tile(width, picture(resolvePersonalityImageSrc(candidate.imagePath)), text);
+}
+
 /** O logo inteiro sobre branco, com a bandeira do país no canto. */
-function partyTile(party: PartyMatch, color: Palette): HTMLElement {
+function partyTile(party: PartyMatch, textHeight: number): HTMLElement {
   const area = el('div', { position: 'relative', flex: '1 1 0', minHeight: '0', borderRadius: `${RADIUS} ${RADIUS} 0 0`, background: '#FFFFFF' });
   const logo = el('div', {
     position: 'absolute',
@@ -104,7 +116,7 @@ function partyTile(party: PartyMatch, color: Palette): HTMLElement {
   badge.dataset.shareImage = 'badge';
   badge.dataset.shareSrc = resolveCountryFlagSrc(party.countryFlagPath);
   area.append(logo, badge);
-  return tile(COLUMN_WIDTH, area, labelled(t.shareElectionsParty, party.name, COLUMN_WIDTH, color, 40));
+  return tile(COLUMN_WIDTH, area, labelled(party.name, COLUMN_WIDTH, textHeight, [kicker(t.shareElectionsParty, COLUMN_WIDTH)]));
 }
 
 function topRow(match: ElectionCandidateMatch, color: Palette): HTMLElement {
@@ -114,16 +126,15 @@ function topRow(match: ElectionCandidateMatch, color: Palette): HTMLElement {
     row.append(hero(match, color, SINGLE_HERO_WIDTH));
     return row;
   }
-  row.append(hero(match, color, COLUMN_WIDTH), partyTile(party, color));
+  row.append(hero(match, color, COLUMN_WIDTH), partyTile(party, topTextHeight(match, COLUMN_WIDTH)));
   return row;
 }
 
-function archetypeTile(archetype: Archetype, color: Palette): HTMLElement {
-  return tile(
-    ARCHETYPE_WIDTH,
-    picture(`/archetypes/${archetype.id}.jpg`),
-    labelled(ARCHETYPE_LABELS[LANG].title, archetype[LANG].name, ARCHETYPE_WIDTH, color, 44)
-  );
+function archetypeTile(archetype: Archetype): HTMLElement {
+  const text = labelled(archetype[LANG].name, ARCHETYPE_WIDTH, undefined, [kicker(ARCHETYPE_LABELS[LANG].title, ARCHETYPE_WIDTH)]);
+  // Na cor do arquétipo, como no cartão dele, e não na do espectro.
+  text.style.background = archetype.color;
+  return tile(ARCHETYPE_WIDTH, picture(`/archetypes/${archetype.id}.jpg`), text);
 }
 
 /** Onde um ponto da bússola cai na grade, em %, com a mesma margem do marcador do cartão do resultado. */
@@ -134,7 +145,7 @@ const spot = (position: CompassPosition) => ({
 
 /** A bússola com "Você" no lugar do X e o retrato do candidato. */
 function compass(you: CompassPosition, match: ElectionCandidateMatch, color: Palette): HTMLElement {
-  const wrap = buildShareCompass(you, color, COMPASS_SIDE);
+  const wrap = buildShareCompass(you, color, COMPASS_SIDE, DARK_CARD, true);
   wrap.style.flex = '1 1 0';
   const grid = wrap.querySelector('svg')!.parentElement!;
   grid.lastElementChild!.remove();
@@ -175,12 +186,11 @@ function compass(you: CompassPosition, match: ElectionCandidateMatch, color: Pal
     boxShadow: '0 6px 14px rgba(0, 0, 0, 0.5)',
     fontFamily: SHARE_FONT_BODY,
     fontWeight: '600',
-    fontSize: '18px',
+    fontSize: '24px',
     lineHeight: '1.2',
-    letterSpacing: '0.08em',
     whiteSpace: 'nowrap',
     color: P
-  }, t.peopleYou.toLocaleUpperCase(LANG)));
+  }, t.peopleYou));
   return wrap;
 }
 
@@ -189,7 +199,7 @@ function bottomRow(result: QuizResult, match: ElectionCandidateMatch, color: Pal
   const archetype = findArchetypes(axes)?.[0];
   const you = computeCompass(axes);
   const row = el('div', { flex: `0 0 ${BOTTOM_HEIGHT}px`, height: `${BOTTOM_HEIGHT}px`, display: 'flex', justifyContent: 'center', gap: `${GAP}px` });
-  if (archetype) row.append(archetypeTile(archetype, color));
+  if (archetype) row.append(archetypeTile(archetype));
   if (you) row.append(compass(you, match, color));
   return row;
 }
@@ -201,7 +211,6 @@ function notice(): HTMLElement {
     fontWeight: '500',
     fontSize: '24px',
     lineHeight: '1.35',
-    fontStyle: 'italic',
     color: rgba(P, 0.7)
   }, t.electionsNotice);
 }
@@ -214,6 +223,8 @@ export function buildElectionsShareCard(
   const color = resolveIdeologyColor(result.topMatch.category, result.topMatch.ideologyId);
   const { stage, target } = darkShell(color);
   target.style.gap = `${GAP}px`;
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = target.dataset.shareBase;
   const top = election.candidates[0];
 
   target.append(

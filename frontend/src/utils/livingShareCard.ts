@@ -1,24 +1,23 @@
 import { LANG, t } from '../i18n';
 import type { CountryMatch, PremiumReport, QuizResult } from '../types/quiz';
-import { textWidth } from './compareShareCard';
 import { resolveCountryFlagSrc } from './countryFlags';
+import { splitName } from './countryMapData';
 import { resolveIdeologyColor } from './ideologyColors';
 import type { Religion } from './religion';
 import { buildShareFooter, buildShareHeader, buildShareIdentity } from './shareCard';
 import {
-  BOX_BORDER,
+  BLOCK,
+  BLOCK_RADIUS,
+  BODY_HEIGHT,
   CONTENT_WIDTH,
+  GRID_GAP,
   P,
-  SAFETY,
   SHARE_FONT_BODY,
   SHARE_FONT_DISPLAY,
-  box,
-  clamp,
-  darkShell,
   downloadAndShare,
   el,
-  fitBlock,
-  mixHex,
+  fitText,
+  gridShell,
   percentText,
   renderSectionPng,
   rgba,
@@ -27,87 +26,59 @@ import {
 import { shortResultUrl } from './shortLinks';
 
 /**
- * Cartão de compartilhamento dos "Países para viver" — stories 1080x1920: os 10 países atuais mais compatíveis, cada um com a
- * posição, a bandeira, o nome, a barra e a porcentagem (peças em sectionShareParts).
- *
- * Os nomes mais longos de países atuais têm 33 caracteres ("Washington, D.C. (Estados Unidos)"). Os nomes ficam numa linha só
- * enquanto couberem em 24px ou mais; se algum não couber, todas as linhas ganham altura para duas linhas, sem quebrar o alinhamento.
+ * Cartão de compartilhamento dos "Países para viver" — stories 1080x1920: os 10 países atuais mais compatíveis. Os dois
+ * primeiros têm a bandeira grande; os outros oito vêm em linhas, na ordem. Numa região, o país a que ela pertence vai embaixo
+ * do nome.
  */
 
-const LIST_PADDING_X = 38;
-const RANK_WIDTH = 36;
-const FLAG_WIDTH = 108;
-const FLAG_HEIGHT = 72;
-const PERCENT_WIDTH = 130;
-const ROW_GAP = 24;
-// O nome e a barra dividem o que sobra da linha: a caixa menos o padding, a borda, a posição, a bandeira, a porcentagem e os três espaços.
-const NAME_WIDTH = CONTENT_WIDTH - LIST_PADDING_X * 2 - BOX_BORDER * 2 - RANK_WIDTH - FLAG_WIDTH - PERCENT_WIDTH - ROW_GAP * 3;
-const ONE_LINE = 38;
-const TWO_LINES = 60;
-const MIN_ONE_LINE_SIZE = 24;
-const LINE_HEIGHT = 1.15;
+const HERO_WIDTH = (CONTENT_WIDTH - GRID_GAP) / 2;
+const HERO_FLAG_HEIGHT = 268;
+const HERO_HEIGHT = 432;
+const LIST_GAP = 16;
+const ROW_HEIGHT = Math.floor((BODY_HEIGHT - HERO_HEIGHT - LIST_GAP) / 8);
+const PADDING = 24;
+const FLAG_WIDTH = 132;
+const FLAG_HEIGHT = 88;
+const PERCENT_WIDTH = 140;
+const ROW_GAP = 26;
+const NAME_WIDTH = CONTENT_WIDTH - FLAG_WIDTH - PERCENT_WIDTH - ROW_GAP * 2;
+const MUTED = rgba(P, 0.72);
 
-/** O maior tamanho (33px até 24px) em que o nome cabe numa linha só, ou null se nem em 24px ele cabe. */
-function oneLineSize(name: string): number | null {
-  for (let size = 33; size >= MIN_ONE_LINE_SIZE; size -= 1) {
-    if (textWidth(name, 600, size, SHARE_FONT_BODY) <= NAME_WIDTH * SAFETY) return size;
-  }
-  return null;
+const parts = (country: CountryMatch) => splitName({ name: country.name, region: !country.historical });
+
+function percent(value: number, color: string, size: number): HTMLElement {
+  return el('div', { fontFamily: SHARE_FONT_DISPLAY, fontWeight: '700', fontSize: `${size}px`, lineHeight: '1.1', color }, percentText(value));
 }
 
-function row(country: CountryMatch, index: number, nameHeight: number, twoLines: boolean, color: Palette): HTMLElement {
-  const line = el('div', {
-    display: 'flex',
-    alignItems: 'center',
-    gap: `${ROW_GAP}px`,
-    padding: '21px 0',
-    borderTop: index === 0 ? 'none' : `2px solid ${rgba(P, 0.14)}`
-  });
-  const flag = el('div', {
-    flex: '0 0 auto',
-    width: `${FLAG_WIDTH}px`,
-    height: `${FLAG_HEIGHT}px`,
-    borderRadius: '12px',
-    background: mixHex(color.base, '#000000', 0.6)
-  });
+function hero(country: CountryMatch, color: Palette): HTMLElement {
+  const { main, sub } = parts(country);
+  const wrap = el('div', { height: `${HERO_HEIGHT}px`, display: 'flex', flexDirection: 'column' });
+  const flag = el('div', { flex: 'none', height: `${HERO_FLAG_HEIGHT}px`, borderRadius: '36px 36px 0 0' });
+  flag.dataset.shareImage = 'flagtop';
+  flag.dataset.shareSrc = resolveCountryFlagSrc(country.flagPath);
+  const width = HERO_WIDTH - PADDING * 2;
+  const text = el('div', { flex: '1 1 auto', padding: `16px ${PADDING}px`, borderRadius: `0 0 ${BLOCK_RADIUS} ${BLOCK_RADIUS}`, background: BLOCK });
+  text.append(percent(country.compatibility, color.bg, 52));
+  const name = fitText(main, { weight: 700, family: SHARE_FONT_DISPLAY, width, lines: 1, max: 34, min: 18, color: P });
+  name.style.marginTop = '2px';
+  text.append(name);
+  if (sub) text.append(fitText(sub, { weight: 400, family: SHARE_FONT_BODY, width, lines: 1, max: 24, min: 16, color: MUTED }));
+  wrap.append(flag, text);
+  return wrap;
+}
+
+function row(country: CountryMatch, color: Palette): HTMLElement {
+  const { main, sub } = parts(country);
+  const line = el('div', { height: `${ROW_HEIGHT}px`, display: 'flex', alignItems: 'center', gap: `${ROW_GAP}px`, borderTop: `2px solid ${rgba(P, 0.14)}` });
+  const flag = el('div', { flex: 'none', width: `${FLAG_WIDTH}px`, height: `${FLAG_HEIGHT}px` });
   flag.dataset.shareImage = 'flag';
   flag.dataset.shareSrc = resolveCountryFlagSrc(country.flagPath);
-
-  const nameSize = twoLines
-    ? fitBlock(country.name, { weight: 600, family: SHARE_FONT_BODY, width: NAME_WIDTH * SAFETY, height: nameHeight, lineHeight: LINE_HEIGHT, max: 33, min: 14, tracking: 0 })
-    : (oneLineSize(country.name) ?? MIN_ONE_LINE_SIZE);
-  const mid = el('div', { flex: '1 1 0', minWidth: '0' });
-  const track = el('div', { height: '12px', borderRadius: '6px', background: rgba(P, 0.16), marginTop: '12px', overflow: 'hidden' });
-  track.append(el('div', { height: '100%', width: `${clamp(country.compatibility)}%`, borderRadius: '6px', background: color.bg }));
-  mid.append(
-    el('div', {
-      height: `${nameHeight}px`,
-      overflow: 'hidden',
-      fontFamily: SHARE_FONT_BODY,
-      fontWeight: '600',
-      fontSize: `${nameSize}px`,
-      lineHeight: String(LINE_HEIGHT),
-      color: P,
-      overflowWrap: 'break-word',
-      ...(twoLines ? {} : { whiteSpace: 'nowrap' })
-    }, country.name),
-    track
-  );
-  line.append(
-    el('div', { flex: `0 0 ${RANK_WIDTH}px`, width: `${RANK_WIDTH}px`, fontFamily: SHARE_FONT_BODY, fontWeight: '600', fontSize: '24px', color: rgba(P, 0.55) }, String(index + 1).padStart(2, '0')),
-    flag,
-    mid,
-    el('div', {
-      flex: `0 0 ${PERCENT_WIDTH}px`,
-      width: `${PERCENT_WIDTH}px`,
-      textAlign: 'right',
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '700',
-      fontSize: '46px',
-      letterSpacing: '-1px',
-      color: color.bg
-    }, percentText(country.compatibility))
-  );
+  const words = el('div', { flex: `0 0 ${NAME_WIDTH}px` });
+  words.append(fitText(main, { weight: 600, family: SHARE_FONT_DISPLAY, width: NAME_WIDTH, lines: 1, max: 32, min: 18, color: P }));
+  if (sub) words.append(fitText(sub, { weight: 400, family: SHARE_FONT_BODY, width: NAME_WIDTH, lines: 1, max: 24, min: 16, color: MUTED }));
+  const value = percent(country.compatibility, color.bg, 44);
+  Object.assign(value.style, { flex: `0 0 ${PERCENT_WIDTH}px`, textAlign: 'right' });
+  line.append(flag, words, value);
   return line;
 }
 
@@ -117,31 +88,20 @@ export function buildLivingShareCard(
   religion: Religion | null
 ): { stage: HTMLDivElement; target: HTMLDivElement } {
   const color = resolveIdeologyColor(result.topMatch.category, result.topMatch.ideologyId);
-  const { stage, target } = darkShell(color);
   const countries = report.topCountries.slice(0, 10);
 
-  // Todos os nomes numa linha, se couberem em 24px ou mais; senão todas as linhas têm altura para duas.
-  const fitsOneLine = countries.every((country) => oneLineSize(country.name) !== null);
-  const twoLines = !fitsOneLine;
-  const nameHeight = twoLines ? TWO_LINES : ONE_LINE;
+  const body = el('div', { display: 'flex', flexDirection: 'column' });
+  const heroes = el('div', { display: 'grid', gridTemplateColumns: `repeat(2, ${HERO_WIDTH}px)`, gap: `${GRID_GAP}px`, marginBottom: `${LIST_GAP}px` });
+  countries.slice(0, 2).forEach((country) => heroes.append(hero(country, color)));
+  body.append(heroes, ...countries.slice(2).map((country) => row(country, color)));
 
-  const list = box({ padding: `24px ${LIST_PADDING_X}px` });
-  countries.forEach((country, index) => list.append(row(country, index, nameHeight, twoLines, color)));
-
-  target.append(
+  return gridShell(
+    color,
     buildShareHeader(t.shareLiving),
     buildShareIdentity(result, color.bg),
-    list,
-    buildShareFooter(
-      t.shareFooterCta,
-      shortResultUrl(
-        result.axes.map((axis) => Math.round(axis.leftPercent)),
-        religion,
-        LANG
-      )
-    )
+    body,
+    buildShareFooter(t.shareFooterCta, shortResultUrl(result.axes.map((axis) => Math.round(axis.leftPercent)), religion, LANG))
   );
-  return { stage, target };
 }
 
 /** Gera o PNG 1080x1920 do cartão dos países para viver (data URL), sem baixar nem compartilhar. */

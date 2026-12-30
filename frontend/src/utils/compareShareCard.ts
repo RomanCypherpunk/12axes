@@ -1,6 +1,7 @@
 import { LANG, t } from '../i18n';
 import type { Axis, QuizResult } from '../types/quiz';
 import { resolveCountryFlagSrc } from './countryFlags';
+import { splitName } from './countryMapData';
 import { resolveIdeologyColor } from './ideologyColors';
 import { resolvePersonalityImageSrc } from './personalityImage';
 import type { Religion } from './religion';
@@ -18,16 +19,15 @@ import {
   el,
   mixHex,
   renderSharePng,
-  rgba
 } from './shareCard';
 
 /**
  * Cartão de compartilhamento da comparação entre duas pessoas — stories 1080x1920, no mesmo esquema do cartão do
  * resultado (o DOM só tem texto e caixas; fotos e bandeiras são desenhadas no canvas por renderSharePng).
  *
- * Desenho: o fundo é um degradê da cor da ideologia de uma pessoa até a da outra. Cada pessoa tem uma cor clara
- * própria (a da sua ideologia) no selo com a inicial, nas porcentagens e nas etiquetas dos eixos; quando as duas
- * ficam juntas num eixo, a etiqueta vira "Vocês".
+ * Desenho: o fundo é partido ao meio, cada metade na cor da ideologia de uma pessoa. Cada pessoa tem uma cor clara
+ * própria nas porcentagens, no espectro e nas etiquetas dos eixos; quando as duas ficam juntas num eixo, a etiqueta
+ * vira "Vocês".
  */
 export interface CompareShareData {
   names: [string, string];
@@ -51,10 +51,12 @@ interface Side {
 const P = SHARE_COLORS.papel;
 const INK = '#0B1230';
 const BOX = 'rgba(0, 0, 0, 0.22)';
-const BOX_BORDER = '1.5px solid rgba(255, 255, 255, 0.1)';
-const CONTENT_WIDTH = SHARE_WIDTH - 128;
-/** Largura da trilha dos eixos: 905 (caixa por dentro) − 2×246 (polos) − 2×10 (espaços) − 2×4 (margens). */
-const TRACK_WIDTH = 385;
+const MUTED = 'rgba(245, 241, 232, 0.72)';
+const COLUMN_GAP = 64;
+const COLUMN_WIDTH = (SHARE_WIDTH - 128 - COLUMN_GAP) / 2;
+const TRACK_WIDTH = 360;
+/** Cada polo fica com a metade do que a trilha não usa. */
+const POLE_WIDTH = (SHARE_WIDTH - 128 - TRACK_WIDTH) / 2;
 
 // ---- cores
 
@@ -140,7 +142,6 @@ export function fitFontSize(text: string, weight: number, family: string, width:
 /** Nome longo demais (o campo aceita até 40 caracteres) vira "Maximiliano Alexandre…" para caber no título. */
 export const shorten = (text: string, max: number): string => (Array.from(text).length > max ? `${Array.from(text).slice(0, max - 1).join('')}…` : text);
 
-const firstLetter = (name: string): string => (Array.from(name.trim())[0] ?? '?').toUpperCase();
 const firstName = (name: string): string => {
   const first = name.trim().split(/\s+/)[0] || name;
   return Array.from(first).length > 14 ? `${Array.from(first).slice(0, 13).join('')}…` : first;
@@ -182,8 +183,6 @@ export function buildCompareShareCard(data: CompareShareData): { stage: HTMLDivE
     minHeight: '0'
   });
   const header = buildShareHeader(t.shareCompareLabel);
-  // Altura do desenho (64px): a do cabeçalho padrão é maior e empurraria os eixos para cima do rodapé.
-  header.style.height = '64px';
   const footer = buildShareFooter(
     t.shareFooterCta,
     compactCompareUrl(data.names, data.values, data.religions, LANG)
@@ -191,214 +190,129 @@ export function buildCompareShareCard(data: CompareShareData): { stage: HTMLDivE
   footer.style.marginTop = 'auto';
   content.append(
     header,
-    buildTitle(a, b),
-    buildIdeologies(a, b),
-    buildDuo(a, b, personalityCard),
-    buildDuo(a, b, countryCard),
+    buildPeople(a, b),
     buildAxes(data, a, b),
     footer
   );
   target.append(content);
   target.dataset.shareBase = a.base;
-  target.dataset.shareGradient = [a.base, mixHex(a.base, b.base, 2 / 3), mixHex(a.base, b.base, 1 / 3), b.base].join(';');
+  // Ideologias da mesma cor: a segunda metade escurece, para as duas pessoas não virarem um bloco só.
+  target.dataset.shareGradient = [a.base, a.base === b.base ? mixHex(b.base, '#000000', 0.75) : b.base].join(';');
   stage.append(target);
   return { stage, target };
 }
 
-function buildTitle(a: Side, b: Side): HTMLElement {
-  const weight = 700;
-  const tracking = -0.04;
-  const nameA = shorten(a.name, 24);
-  const nameB = shorten(b.name, 24);
-  const sample = `${nameA} × ${nameB}`;
-  const natural = textWidth(sample, weight, 70, SHARE_FONT_DISPLAY) + tracking * 70 * sample.length + 60;
-  const size = Math.max(28, Math.min(70, Math.floor((70 * CONTENT_WIDTH) / Math.max(natural, 1))));
-  const row = el('div', {
-    display: 'flex',
-    alignItems: 'center',
-    height: '80px',
-    marginTop: '28px',
+/** Um texto de uma linha só: a fonte diminui até caber. */
+function single(text: string, weight: number, family: string, max: number, width: number, color: string): HTMLElement {
+  return el('div', {
+    fontFamily: family,
+    fontWeight: String(weight),
+    fontSize: `${fitFontSize(text, weight, family, width * 0.96, 1, max, 14, 0)}px`,
+    lineHeight: '1.3',
     whiteSpace: 'nowrap',
-    fontFamily: SHARE_FONT_DISPLAY,
-    fontWeight: `${weight}`,
-    fontSize: `${size}px`,
-    lineHeight: '1',
-    letterSpacing: `${tracking}em`
+    overflow: 'hidden',
+    textOverflow: 'ellipsis',
+    color
+  }, text);
+}
+
+function buildPeople(a: Side, b: Side): HTMLElement {
+  const row = el('div', { display: 'flex', gap: `${COLUMN_GAP}px`, marginTop: '28px' });
+  // A altura da ideologia é a mesma nas duas colunas; o que sobra quando as duas cabem numa linha vai para a foto.
+  const twoLines = [a, b].some((side) => {
+    const name = side.result.topMatch.name;
+    return textWidth(name, 600, ideologySize(name), SHARE_FONT_DISPLAY) > COLUMN_WIDTH * 0.95;
   });
-  row.append(
-    el('span', {}, nameA),
-    el('span', { color: rgba(P, 0.5), fontWeight: '400', margin: '0 0.3em' }, '×'),
-    el('span', {}, nameB)
-  );
+  const ideologyHeight = twoLines ? 90 : 46;
+  row.append(personColumn(a, ideologyHeight), personColumn(b, ideologyHeight));
   return row;
 }
 
-// Selo redondo com a inicial da pessoa, no canto da caixa.
-function badge(side: Side, size: number, fontSize: number, offset: number): HTMLElement {
-  return el('div', {
-    position: 'absolute',
-    top: `${offset}px`,
-    right: `${offset}px`,
-    width: `${size}px`,
-    height: `${size}px`,
-    borderRadius: '50%',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    background: side.accent,
-    color: INK,
+const ideologySize = (name: string): number => fitFontSize(name, 600, SHARE_FONT_DISPLAY, COLUMN_WIDTH * 0.95, 2, 38, 22, -0.02);
+
+/** Uma pessoa: o nome, o espectro, a ideologia, a personalidade mais compatível e o país. */
+function personColumn(side: Side, ideologyHeight: number): HTMLElement {
+  const column = el('div', { flex: `0 0 ${COLUMN_WIDTH}px`, width: `${COLUMN_WIDTH}px`, display: 'flex', flexDirection: 'column' });
+  const name = side.result.topMatch.name;
+  const ideology = el('div', {
+    marginTop: '2px',
+    height: `${ideologyHeight}px`,
+    overflow: 'hidden',
+    overflowWrap: 'anywhere',
     fontFamily: SHARE_FONT_DISPLAY,
-    fontWeight: '700',
-    fontSize: `${fontSize}px`,
-    lineHeight: '1'
-  }, firstLetter(side.name));
-}
-
-function buildIdeologies(a: Side, b: Side): HTMLElement {
-  const grid = el('div', { display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: '20px', marginTop: '18px' });
-  [a, b].forEach((side) => {
-    const name = side.result.topMatch.name;
-    const size = fitFontSize(name, 700, SHARE_FONT_DISPLAY, 410, 2, 42, 26, -0.03);
-    const categorySize = fitFontSize(side.result.topMatch.category, 600, SHARE_FONT_BODY, 340, 1, 22, 13, 0.18);
-    const box = el('div', {
-      position: 'relative',
-      height: '212px',
-      padding: '30px 28px 28px',
-      borderRadius: '28px',
-      background: BOX,
-      border: BOX_BORDER,
-      overflow: 'hidden'
-    });
-    box.append(
-      el('div', {
-        marginTop: '4px',
-        fontFamily: SHARE_FONT_BODY,
-        fontWeight: '600',
-        fontSize: `${categorySize}px`,
-        letterSpacing: '0.18em',
-        textTransform: 'uppercase',
-        whiteSpace: 'nowrap',
-        maxWidth: '340px',
-        overflow: 'hidden',
-        textOverflow: 'ellipsis',
-        color: side.accent
-      }, side.result.topMatch.category),
-      el('div', {
-        marginTop: '22px',
-        fontFamily: SHARE_FONT_DISPLAY,
-        fontWeight: '700',
-        fontSize: `${size}px`,
-        lineHeight: '1.12',
-        letterSpacing: '-0.03em',
-        overflowWrap: 'anywhere',
-        maxHeight: '110px',
-        overflow: 'hidden'
-      }, name),
-      badge(side, 46, 22, 22)
-    );
-    grid.append(box);
-  });
-  return grid;
-}
-
-function buildDuo(a: Side, b: Side, card: (side: Side) => HTMLElement): HTMLElement {
-  const grid = el('div', { display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: '20px', marginTop: '18px' });
-  grid.append(card(a), card(b));
-  return grid;
+    fontWeight: '600',
+    fontSize: `${ideologySize(name)}px`,
+    lineHeight: '1.16',
+    letterSpacing: '-0.02em'
+  }, name);
+  const category = single(side.result.topMatch.category, 500, SHARE_FONT_BODY, 26, COLUMN_WIDTH, side.accent);
+  category.style.marginTop = '20px';
+  const person = single(shorten(side.name, 24), 700, SHARE_FONT_DISPLAY, 44, COLUMN_WIDTH, P);
+  person.style.height = '58px';
+  person.style.lineHeight = '58px';
+  column.append(
+    person,
+    category,
+    ideology,
+    personalityCard(side, 418 - ideologyHeight),
+    countryRow(side)
+  );
+  return column;
 }
 
 function percentLine(value: number, color: string, size: number): HTMLElement {
   return el('div', {
+    flex: '0 0 auto',
     fontFamily: SHARE_FONT_DISPLAY,
     fontWeight: '700',
     fontSize: `${size}px`,
     lineHeight: '1',
-    letterSpacing: '-0.04em',
+    letterSpacing: '-0.02em',
     color
   }, `${Math.round(clamp(value))}%`);
 }
 
-// Personalidade: retrato à esquerda, porcentagem e nome à direita.
-function personalityCard(side: Side): HTMLElement {
+/** A personalidade: a foto reta em cima e, no bloco, a porcentagem e o nome. */
+function personalityCard(side: Side, photoHeight: number): HTMLElement {
   const person = side.result.topPersonalityMatch;
-  const box = el('div', {
-    position: 'relative',
-    height: '252px',
-    display: 'flex',
-    alignItems: 'center',
-    gap: '22px',
-    padding: '20px 22px',
-    borderRadius: '28px',
-    background: BOX,
-    border: BOX_BORDER
-  });
-  const photo = el('div', { flex: '0 0 auto', width: '132px', height: '212px', borderRadius: '22px', background: rgba(P, 0.1) });
-  photo.dataset.shareImage = 'photo';
+  const box = el('div', { marginTop: '22px', display: 'flex', flexDirection: 'column' });
+  // A foto é desenhada no canvas, embaixo do DOM, só com os cantos de cima arredondados.
+  const photo = el('div', { height: `${photoHeight}px`, borderRadius: '36px 36px 0 0' });
+  photo.dataset.shareImage = 'phototop';
   photo.dataset.shareSrc = resolvePersonalityImageSrc(person.imagePath);
-  const nameSize = fitFontSize(person.name, 600, SHARE_FONT_BODY, 268, 3, 29, 14, 0);
-  const text = el('div', { flex: '1 1 0', minWidth: '0', maxHeight: '212px', overflow: 'hidden', paddingTop: '6px' });
-  text.append(
-    percentLine(person.compatibility, side.accent, 58),
-    el('div', {
-      marginTop: '6px',
-      fontFamily: SHARE_FONT_BODY,
-      fontWeight: '600',
-      fontSize: `${nameSize}px`,
-      lineHeight: '1.15',
-      overflowWrap: 'anywhere'
-    }, person.name)
-  );
-  box.append(photo, text, badge(side, 42, 20, 16));
+  const text = el('div', { padding: '22px 30px 24px', borderRadius: '0 0 36px 36px', background: BOX });
+  const name = single(person.name, 600, SHARE_FONT_DISPLAY, 32, COLUMN_WIDTH - 60, P);
+  name.style.marginTop = '12px';
+  text.append(percentLine(person.compatibility, side.accent, 52), name);
+  box.append(photo, text);
   return box;
 }
 
-// País: cartão com degradê na cor da ideologia da pessoa, a bandeira inteira (sem corte nem zoom) à esquerda e a
-// porcentagem e o nome à direita.
-function countryCard(side: Side): HTMLElement {
+/** O país mais compatível numa linha: bandeira, nome (e o país, se for região) e porcentagem. */
+function countryRow(side: Side): HTMLElement {
   const country = side.result.topCountryMatch;
-  const box = el('div', {
-    position: 'relative',
-    height: '252px',
-    display: 'flex',
-    alignItems: 'center',
-    gap: '22px',
-    padding: '20px 22px',
-    borderRadius: '28px'
-  });
-  box.dataset.shareImage = 'tint';
-  box.dataset.shareTint = side.base;
-  const flag = el('div', { flex: '0 0 auto', width: '190px', height: '127px' });
-  flag.dataset.shareImage = 'flagfit';
+  const { main, sub } = splitName({ name: country.name, region: !country.historical });
+  const row = el('div', { marginTop: '38px', height: '76px', display: 'flex', alignItems: 'center', gap: '18px' });
+  const flag = el('div', { flex: '0 0 auto', width: '114px', height: '76px', borderRadius: '8px' });
+  flag.dataset.shareImage = 'flag';
   flag.dataset.shareSrc = resolveCountryFlagSrc(country.flagPath);
-  const nameSize = fitFontSize(country.name, 600, SHARE_FONT_BODY, 210, 3, 29, 14, 0);
-  const text = el('div', { flex: '1 1 0', minWidth: '0', maxHeight: '212px', overflow: 'hidden', paddingTop: '6px' });
-  text.append(
-    percentLine(country.compatibility, '#FFFFFF', 58),
-    el('div', {
-      marginTop: '6px',
-      fontFamily: SHARE_FONT_BODY,
-      fontWeight: '600',
-      fontSize: `${nameSize}px`,
-      lineHeight: '1.15',
-      overflowWrap: 'anywhere'
-    }, country.name)
-  );
-  box.append(flag, text, badge(side, 42, 20, 16));
-  return box;
+  const words = el('div', { flex: '1 1 0', minWidth: '0' });
+  const width = COLUMN_WIDTH - 114 - 18 * 2 - 80;
+  const title = single(main, 600, SHARE_FONT_DISPLAY, 30, width, P);
+  // Não cabe numa linha nem a 24px: quebra em duas.
+  if (textWidth(main, 600, 24, SHARE_FONT_DISPLAY) > width * 0.96) {
+    Object.assign(title.style, { fontSize: '24px', lineHeight: '1.15', whiteSpace: 'normal' });
+  }
+  words.append(title);
+  if (sub) words.append(single(sub, 400, SHARE_FONT_BODY, 24, width, MUTED));
+  row.append(flag, words, percentLine(country.compatibility, side.accent, 36));
+  return row;
 }
 
 // ---- eixos
 
 function buildAxes(data: CompareShareData, a: Side, b: Side): HTMLElement {
-  const box = el('div', {
-    display: 'flex',
-    flexDirection: 'column',
-    marginTop: '18px',
-    padding: '16px 22px',
-    borderRadius: '32px',
-    background: BOX,
-    border: BOX_BORDER
-  });
+  const box = el('div', { display: 'flex', flexDirection: 'column', marginTop: '36px' });
   const sharedReligion = data.religions[0] === data.religions[1] ? data.religions[0] : null;
   data.axes.forEach((axis, index) => box.append(axisRow(axis, a, b, a.values[index] ?? 50, b.values[index] ?? 50, sharedReligion)));
   return box;
@@ -408,8 +322,8 @@ function pole(axis: Axis, side: 'left' | 'right', religion: Religion | null): HT
   const color = side === 'left' ? axis.leftColor : axis.rightColor;
   const label = side === 'left' ? axis.leftPole : axis.rightPole;
   const wrap = el('div', {
-    flex: '0 0 246px',
-    width: '246px',
+    flex: `0 0 ${POLE_WIDTH}px`,
+    width: `${POLE_WIDTH}px`,
     display: 'flex',
     flexDirection: side === 'left' ? 'row' : 'row-reverse',
     alignItems: 'center',
@@ -425,7 +339,6 @@ function pole(axis: Axis, side: 'left' | 'right', religion: Religion | null): HT
     justifyContent: 'center',
     background: color,
     color: '#FFFFFF',
-    boxShadow: 'inset 0 0 0 1.5px rgba(255, 255, 255, 0.18)'
   });
   icon.append(buildPoleGlyph(axis.id, side, religion));
   wrap.append(
@@ -435,8 +348,8 @@ function pole(axis: Axis, side: 'left' | 'right', religion: Religion | null): HT
       minWidth: '0',
       textAlign: side === 'left' ? 'left' : 'right',
       fontFamily: SHARE_FONT_BODY,
-      fontWeight: '600',
-      fontSize: `${fitFontSize(label, 600, SHARE_FONT_BODY, 190, 1, 22, 13, 0)}px`,
+      fontWeight: '500',
+      fontSize: `${fitFontSize(label, 600, SHARE_FONT_BODY, POLE_WIDTH - 74, 1, 24, 14, 0)}px`,
       color: P,
       whiteSpace: 'nowrap',
       overflow: 'hidden',
@@ -462,18 +375,18 @@ function pill(text: string, background: string, x: number): Pill {
 const keepInside = (item: Pill): number => Math.max(item.half, Math.min(TRACK_WIDTH - item.half, item.x));
 
 function axisRow(axis: Axis, a: Side, b: Side, valueA: number, valueB: number, religion: Religion | null): HTMLElement {
-  // 52px (eram 58): o rodapé com QR code é mais alto e as 12 linhas cedem o espaço.
-  const row = el('div', { display: 'flex', alignItems: 'center', gap: '10px', height: '52px' });
+  const row = el('div', { display: 'flex', alignItems: 'center', height: '55px' });
 
   const track = el('div', {
     position: 'relative',
     flex: '0 0 auto',
     width: `${TRACK_WIDTH}px`,
-    height: '12px',
-    margin: '0 4px',
-    borderRadius: '6px',
-    background: `linear-gradient(90deg, ${axis.leftColor}, rgba(255, 255, 255, 0.28) 50%, ${axis.rightColor})`
+    height: '10px',
+    borderRadius: '5px',
+    background: 'rgba(255, 255, 255, 0.22)'
   });
+  // O risco do meio.
+  track.append(el('i', { position: 'absolute', left: '50%', top: '-6px', width: '3px', height: '22px', marginLeft: '-1.5px', background: 'rgba(255, 255, 255, 0.6)' }));
 
   // O valor é a % do polo esquerdo: quanto maior, mais à esquerda fica a etiqueta.
   const first = pill(firstName(a.name), a.accent, ((100 - clamp(valueA)) / 100) * TRACK_WIDTH);
@@ -506,7 +419,7 @@ function pillNode(item: Pill, x: number, z: number): HTMLElement {
     alignItems: 'center',
     justifyContent: 'center',
     borderRadius: '17px',
-    border: '3px solid #0E1A44',
+    border: '3px solid rgba(0, 0, 0, 0.4)',
     background: item.background,
     color: INK,
     fontStyle: 'normal',

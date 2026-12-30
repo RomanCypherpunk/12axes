@@ -229,14 +229,8 @@ export function buildShareCard(
   });
 
   const header = buildShareHeader(t.shareResultLabel, { label: color.bg });
-  // Sem a folga da entrelinha, o topo da marca fica na mesma margem das laterais.
-  (header.firstChild as HTMLElement).style.lineHeight = '1';
 
   const identity = buildShareIdentity(result, color.bg);
-  identity.style.marginTop = '12px';
-  const category = identity.firstChild as HTMLElement;
-  category.style.fontSize = '30px';
-  category.style.letterSpacing = '0.16em';
 
   const footer = buildShareFooter(
     t.shareFooterCta,
@@ -246,12 +240,9 @@ export function buildShareCard(
       religion,
       LANG
     ),
-    undefined,
+    132,
     { cta: color.bg }
   );
-  footer.style.paddingTop = '24px';
-  // A frase e o endereço ficam juntos, centralizados na altura do QR.
-  (footer.firstChild as HTMLElement).style.gap = '14px';
 
   content.append(
     header,
@@ -263,7 +254,8 @@ export function buildShareCard(
 
   target.append(content);
   target.dataset.shareBase = color.base;
-  target.dataset.shareCircle = mixHex(color.base, SHARE_COLORS.papel, 0.9);
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = color.base;
   stage.append(target);
   return { stage, target, backgroundColor: color.base };
 }
@@ -275,11 +267,14 @@ export function buildShareHeader(label: string = t.shareResultLabel, theme: Shar
     alignItems: 'center',
     gap: '28px'
   });
+  header.dataset.sharePart = 'header';
   header.append(
     el('div', {
       fontFamily: SHARE_FONT_DISPLAY,
       fontWeight: '800',
       fontSize: '58px',
+      // Sem a folga da entrelinha, o topo da marca fica na mesma margem das laterais.
+      lineHeight: '1',
       letterSpacing: '-0.03em',
       color: P,
       display: 'inline-flex',
@@ -311,13 +306,14 @@ export function buildShareIdentity(result: QuizResult, bgColor: string, ink: str
 
 export function buildShareTitle(eyebrow: string, name: string, bgColor: string, ink: string = SHARE_COLORS.papel): HTMLElement {
   const P = ink;
-  const wrap = el('div', { display: 'flex', flexDirection: 'column', gap: '0', marginTop: '18px' });
+  const wrap = el('div', { display: 'flex', flexDirection: 'column', gap: '0', marginTop: '12px' });
+  wrap.dataset.sharePart = 'identity';
   wrap.append(
     el('div', {
       fontFamily: SHARE_FONT_BODY,
       fontWeight: '600',
-      fontSize: '34px',
-      letterSpacing: '0.18em',
+      fontSize: '30px',
+      letterSpacing: '0.16em',
       textTransform: 'uppercase',
       color: bgColor
     }, eyebrow),
@@ -341,7 +337,7 @@ export function buildShareTitle(eyebrow: string, name: string, bgColor: string, 
   return wrap;
 }
 
-const TITLE_MAX_PX = 76;
+const TITLE_MAX_PX = 66;
 const TITLE_MIN_PX = 40;
 // Largura útil do título (card menos o padding de 64px de cada lado) com folga: a fonte do
 // aparelho pode renderizar um pouco mais larga que a medida aqui e o título não pode quebrar.
@@ -358,7 +354,7 @@ function fitFontPx(text: string, weight: number, family: string, max: number, mi
   return !measured || measured <= width ? max : Math.max(min, Math.floor((max * width) / measured));
 }
 
-/** Maior tamanho (até 76px) em que o nome da ideologia cabe numa linha. */
+/** Maior tamanho (até 66px) em que o nome da ideologia cabe numa linha. */
 function fitTitleFontSize(text: string): number {
   return fitFontPx(text, 600, SHARE_FONT_DISPLAY, TITLE_MAX_PX, TITLE_MIN_PX, TITLE_MAX_WIDTH);
 }
@@ -371,14 +367,14 @@ function buildShareTwoColumns(
 ): HTMLElement {
   const row = el('div', {
     display: 'flex',
-    gap: '24px',
+    gap: '20px',
     flex: `0 0 ${COLUMNS_HEIGHT}px`,
     height: `${COLUMNS_HEIGHT}px`,
     minHeight: `${COLUMNS_HEIGHT}px`
   });
   row.append(
-    buildSharePersonalityPortrait(result.topPersonalityMatch, color),
-    buildShareAxesColumn(result, quiz, color, religion)
+    buildSharePersonalityPortrait(result.topPersonalityMatch, color, DARK_CARD, true),
+    buildShareAxesColumn(result, quiz, color, religion, DARK_CARD, t.axesSectionTitle, true)
   );
   return row;
 }
@@ -441,7 +437,9 @@ function wrapLines(text: string, weight: number, family: string, size: number, w
 export function buildSharePersonalityPortrait(
   person: Pick<PersonalityMatch, 'name' | 'role' | 'imagePath'> & { compatibility?: number },
   color: { base: string; bg: string },
-  theme: CardTheme = DARK_CARD
+  theme: CardTheme = DARK_CARD,
+  /** Cartão principal: foto reta, sem esmaecido, e só porcentagem, nome e papel. */
+  plain = false
 ): HTMLElement {
   const P = theme.ink;
   // Sem moldura: a foto vai até as bordas da caixa e termina reta, encostada no texto.
@@ -461,7 +459,7 @@ export function buildSharePersonalityPortrait(
     color: rgba(P, 0.7)
   }, personalityInitials(person.name));
   // A foto é desenhada no canvas por cima das iniciais (que só ficam visíveis se ela não carregar).
-  photo.dataset.shareImage = 'photofade';
+  photo.dataset.shareImage = plain ? 'phototrim' : 'photofade';
   photo.dataset.shareSrc = resolvePersonalityImageSrc(person.imagePath);
   // A foto se desfaz na cor de onde ela está: a do cartão escuro ou a da caixa clara.
   photo.dataset.shareTint = theme === DARK_CARD ? color.base : theme.box;
@@ -475,7 +473,17 @@ export function buildSharePersonalityPortrait(
   });
   const text = el('div', { flex: '0 0 auto', display: 'flex', flexDirection: 'column', padding: '20px 30px 26px' });
   // Sem porcentagem é o cartão da própria personalidade: só o nome e o papel.
-  if (person.compatibility !== undefined) text.append(
+  if (plain && person.compatibility !== undefined) text.append(
+    el('div', {
+      fontFamily: SHARE_FONT_DISPLAY,
+      fontWeight: '700',
+      fontSize: '64px',
+      lineHeight: '1',
+      letterSpacing: '-2px',
+      color: color.bg
+    }, `${Math.round(clamp(person.compatibility))}%`)
+  );
+  else if (person.compatibility !== undefined) text.append(
     el('div', {
       fontFamily: SHARE_FONT_DISPLAY,
       fontWeight: '700',
@@ -513,7 +521,9 @@ export function buildShareAxesColumn(
   color: { base: string; bg: string },
   religion: Religion | null,
   theme: CardTheme = DARK_CARD,
-  title: string = t.shareYourAxes
+  title: string = t.shareYourAxes,
+  /** Cartão principal: bloco sem borda e título em caixa normal. */
+  flat = false
 ): HTMLElement {
   const col = el('div', {
     flex: '1 1 auto',
@@ -524,9 +534,10 @@ export function buildShareAxesColumn(
     padding: '22px 24px 20px',
     borderRadius: '36px',
     background: theme.box,
-    border: `2px solid ${theme.border}`
+    border: `2px solid ${theme.border}`,
+    ...(flat ? flatSection() : {})
   });
-  col.append(shareBoxTitle(title, color.bg));
+  col.append(flat ? flatTitle(title, theme) : shareBoxTitle(title, color.bg));
 
   const list = el('div', {
     display: 'flex',
@@ -536,7 +547,7 @@ export function buildShareAxesColumn(
     justifyContent: 'space-between'
   });
   const axesById = new Map(quiz.axes.map((axis) => [axis.id, axis]));
-  result.axes.forEach((axis) => list.append(buildShareAxisLine(axis, axesById.get(axis.axisId), color, religion, theme)));
+  result.axes.forEach((axis) => list.append(buildShareAxisLine(axis, axesById.get(axis.axisId), color, religion, theme, flat)));
   col.append(list);
   return col;
 }
@@ -546,7 +557,8 @@ function buildShareAxisLine(
   definition: QuizPayload['axes'][number] | undefined,
   color: { base: string; bg: string },
   religion: Religion | null,
-  theme: CardTheme
+  theme: CardTheme,
+  flat: boolean
 ): HTMLElement {
   const P = theme.ink;
   const { balanced: isBalanced, side, label: winningPole, percent: winningPct } = shareAxisLeaning(axis);
@@ -567,7 +579,7 @@ function buildShareAxisLine(
     flex: '0 0 auto',
     width: '44px',
     height: '44px',
-    borderRadius: '11px',
+    borderRadius: flat ? '8px' : '11px',
     display: 'grid',
     placeItems: 'center',
     color: readableInk(accent),
@@ -576,8 +588,8 @@ function buildShareAxisLine(
   icon.append(buildPoleGlyph(axis.axisId, side, religion));
 
   const mini = el('span', {
-    flex: '0 0 90px',
-    width: '90px',
+    flex: flat ? '0 0 96px' : '0 0 90px',
+    width: flat ? '96px' : '90px',
     height: '10px',
     borderRadius: '10px',
     overflow: 'hidden',
@@ -598,14 +610,14 @@ function buildShareAxisLine(
       minWidth: '0',
       fontFamily: SHARE_FONT_BODY,
       fontWeight: '600',
-      fontSize: `${fitFontPx(winningPole, 600, SHARE_FONT_BODY, AXIS_SIZE, 17, AXIS_LABEL_WIDTH)}px`,
+      fontSize: `${fitFontPx(winningPole, 600, SHARE_FONT_BODY, AXIS_SIZE, 17, flat ? 230 : AXIS_LABEL_WIDTH)}px`,
       color: P,
       overflow: 'hidden',
       textOverflow: 'ellipsis',
       whiteSpace: 'nowrap'
     }, winningPole),
     mini,
-    sharePercent(winningPct, 80, AXIS_SIZE, 700, P)
+    sharePercent(winningPct, flat ? 76 : 80, AXIS_SIZE, 700, P)
   );
 
   return row;
@@ -683,17 +695,21 @@ function buildShareBottom(result: QuizResult, color: { base: string; bg: string 
         initials: personalityInitials(person.name)
       })),
       color,
-      'avatar'
+      'avatar',
+      DARK_CARD,
+      true
     ),
     buildShareListBox(
       t.resultsNavCountries,
       buildShareCountryItems(result),
       color,
-      'flag'
+      'flag',
+      DARK_CARD,
+      true
     )
   );
   row.append(lists);
-  if (position) row.append(buildShareCompass(position, color));
+  if (position) row.append(buildShareCompass(position, color, 366, DARK_CARD, true));
   return row;
 }
 
@@ -716,6 +732,23 @@ export function shareBox(style: Style, theme: CardTheme = DARK_CARD): HTMLElemen
   });
 }
 
+/** Seção do cartão principal: o bloco escuro, sem borda. */
+function flatSection(): Style {
+  return { border: 'none', padding: '22px 24px 20px' };
+}
+
+function flatTitle(title: string, theme: CardTheme): HTMLElement {
+  return el('div', {
+    fontFamily: SHARE_FONT_DISPLAY,
+    fontWeight: '600',
+    fontSize: `${fitFontPx(title, 600, SHARE_FONT_DISPLAY, 30, 20, 400)}px`,
+    lineHeight: '1.2',
+    letterSpacing: '-0.01em',
+    whiteSpace: 'nowrap',
+    color: theme.ink
+  }, title);
+}
+
 function shareBoxTitle(title: string, color: string): HTMLElement {
   return el('div', {
     fontFamily: SHARE_FONT_BODY,
@@ -734,11 +767,12 @@ export function buildShareListBox(
   items: ShareListItem[],
   color: { base: string; bg: string },
   kind: 'avatar' | 'flag',
-  theme: CardTheme = DARK_CARD
+  theme: CardTheme = DARK_CARD,
+  flat = false
 ): HTMLElement {
   const P = theme.ink;
-  const box = shareBox({ flex: '1 1 0', minHeight: '0', minWidth: '0', padding: '22px 22px 18px' }, theme);
-  box.append(shareBoxTitle(title, color.bg));
+  const box = shareBox({ flex: '1 1 0', minHeight: '0', minWidth: '0', padding: '22px 22px 18px', ...(flat ? flatSection() : {}) }, theme);
+  box.append(flat ? flatTitle(title, theme) : shareBoxTitle(title, color.bg));
   const list = el('div', { flex: '1 1 auto', display: 'flex', flexDirection: 'column', justifyContent: 'space-around', marginTop: '10px' });
 
   items.forEach((item) => {
@@ -763,11 +797,12 @@ export function buildShareListBox(
     avatarFrame.dataset.shareImage = kind;
     avatarFrame.dataset.shareSrc = item.avatar;
 
-    const percent = sharePercent(item.pct, undefined, TEXT_SIZE, 600, P);
+    const textSize = flat ? 24 : TEXT_SIZE;
+    const percent = sharePercent(item.pct, undefined, textSize, flat ? 700 : 600, P);
     // Largura que sobra para o nome: a caixa menos a imagem, os dois espaços e a porcentagem (com folga).
     const nameWidth = LIST_NAME_WIDTH - (Math.round(clamp(item.pct)) >= 100 ? 16 : 0);
     // Com a segunda linha (o país de uma região ou período) o nome tem uma linha; sem ela, até duas.
-    const nameSize = fitListName(item.label, nameWidth, item.sublabel ? 1 : 2);
+    const nameSize = fitListName(item.label, nameWidth, item.sublabel ? 1 : 2, textSize);
     const text = el('div', { flex: '1 1 auto', minWidth: '0' });
     text.append(
       el('div', {
@@ -820,20 +855,20 @@ function countLines(ctx: CanvasRenderingContext2D, text: string, width: number):
 }
 
 /** Maior fonte em que o nome de um item da lista cabe: primeiro numa linha, depois em duas. */
-function fitListName(text: string, width: number, maxLines: 1 | 2): { size: number; lines: number } {
+function fitListName(text: string, width: number, maxLines: 1 | 2, max: number): { size: number; lines: number } {
   const ctx = document.createElement('canvas').getContext('2d');
-  if (!ctx) return { size: TEXT_SIZE, lines: maxLines };
+  if (!ctx) return { size: max, lines: maxLines };
   const safe = width * 0.97;
   const linesAt = (size: number) => {
     ctx.font = `500 ${size}px ${SHARE_FONT_BODY}`;
     return countLines(ctx, text, safe);
   };
   // Com a segunda linha embaixo, o nome fica numa linha enquanto a letra for legível (14px).
-  for (let size = TEXT_SIZE; size >= (maxLines === 1 ? 14 : 19); size -= 1) {
+  for (let size = max; size >= (maxLines === 1 ? 14 : 19); size -= 1) {
     if (linesAt(size) === 1) return { size, lines: 1 };
   }
   // Duas linhas: 23px é o maior que cabe na altura do item. Nomes com segunda linha usam fonte menor para caber tudo.
-  const largest = maxLines === 2 ? TEXT_SIZE : 15;
+  const largest = maxLines === 2 ? max : 15;
   for (let size = largest; size > 11; size -= 1) {
     if (linesAt(size) <= 2) return { size, lines: 2 };
   }
@@ -844,15 +879,16 @@ const COMPASS_SIDE = 392;
 const COMPASS_MARKER = 42;
 
 /** A bússola política: o mesmo degradê da página (compassBlendCells), a grade, os eixos e o "X" de onde a pessoa está. */
-export function buildShareCompass(position: CompassPosition, color: { base: string; bg: string }, side: number = COMPASS_SIDE, theme: CardTheme = DARK_CARD): HTMLElement {
-  const box = shareBox({ flex: '1 1 0', minWidth: '0', padding: '22px 22px 18px' }, theme);
-  box.append(shareBoxTitle(t.compassTitle, color.bg));
+export function buildShareCompass(position: CompassPosition, color: { base: string; bg: string }, side: number = COMPASS_SIDE, theme: CardTheme = DARK_CARD, flat = false): HTMLElement {
+  const box = shareBox({ flex: '1 1 0', minWidth: '0', padding: '22px 22px 18px', ...(flat ? flatSection() : {}) }, theme);
+  box.append(flat ? flatTitle(t.compassTitle, theme) : shareBoxTitle(t.compassTitle, color.bg));
+  const gutter = flat ? 30 : 22;
 
   const chart = el('div', {
     flex: '1 1 auto',
     minHeight: '0',
     display: 'grid',
-    gridTemplateColumns: `22px ${side}px 22px`,
+    gridTemplateColumns: `${gutter}px ${side}px ${gutter}px`,
     gridTemplateRows: `auto ${side}px auto`,
     gap: '10px 8px',
     alignContent: 'center',
@@ -866,10 +902,10 @@ export function buildShareCompass(position: CompassPosition, color: { base: stri
       gridRow: row,
       fontFamily: SHARE_FONT_BODY,
       fontWeight: '600',
-      fontSize: `${SMALL_SIZE}px`,
+      fontSize: `${flat ? 24 : SMALL_SIZE}px`,
       lineHeight: '1.2',
-      letterSpacing: '0.12em',
-      textTransform: 'uppercase',
+      letterSpacing: flat ? '0' : '0.12em',
+      textTransform: flat ? 'none' : 'uppercase',
       whiteSpace: 'nowrap',
       color: color.bg
     }, text);
@@ -936,7 +972,7 @@ export function buildShareCompass(position: CompassPosition, color: { base: stri
 }
 
 /** Lado do QR code no rodapé, em px (o quadrado branco inteiro, com a margem de silêncio). */
-export const SHARE_QR_SIZE = 150;
+export const SHARE_QR_SIZE = 132;
 
 // Altura do retrato e dos eixos; a parte de baixo (listas e bússola) fica com o que sobra até o rodapé.
 export const COLUMNS_HEIGHT = 820;
@@ -954,9 +990,12 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
     display: 'flex',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingTop: qrUrl ? '26px' : '30px',
-    borderTop: `2px solid ${theme.footerRule ?? rgba(P, 0.25)}`
+    paddingTop: qrUrl ? '24px' : '30px',
+    borderTop: `2px solid ${theme.footerRule ?? rgba(P, 0.25)}`,
+    // Altura fixa com QR: a linha do rodapé cai no mesmo lugar em todos os cartões, qualquer que seja o tamanho do link.
+    ...(qrUrl ? { height: `${qrSize + 26}px`, flex: 'none' } : {})
   });
+  footer.dataset.sharePart = 'footer';
   const ctaText = el('span', {
     fontFamily: SHARE_FONT_BODY,
     fontWeight: '600',
@@ -970,7 +1009,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
     fontFamily: SHARE_FONT_DISPLAY,
     fontWeight: '700',
     fontSize: '30px',
-    letterSpacing: '0.1em',
+    letterSpacing: '0',
     textTransform: 'uppercase',
     lineHeight: '1',
     color: P
@@ -1002,7 +1041,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
     flexDirection: 'column',
     alignItems: 'flex-start',
     justifyContent: 'center',
-    gap: '26px'
+    gap: '14px'
   });
   text.append(ctaText, urlRow);
   footer.append(text, qr);
@@ -1026,7 +1065,7 @@ export function buildShareFooter(cta: string = t.shareFooterCta, qrUrl?: string,
 
 type ToPng = (node: HTMLElement, options?: Record<string, unknown>) => Promise<string>;
 type ShareImageKind =
-  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'flaground' | 'logo' | 'logosmall' | 'logoround' | 'badge' | 'badgesmall' | 'mosaic' | 'photo' | 'photofade' | 'photoleft' | 'phototop' | 'panel' | 'flagunder' | 'artunder' | 'logofit' | 'tint' | 'qr';
+  | 'portrait' | 'avatar' | 'flag' | 'flagfit' | 'flagcover' | 'logo' | 'logosmall' | 'badge' | 'badgesmall' | 'photo' | 'photofade' | 'phototrim' | 'flagtop' | 'photoleft' | 'phototop' | 'panel' | 'flagunder' | 'artunder' | 'logofit' | 'tint' | 'qr';
 
 interface ShareImageSlot {
   kind: ShareImageKind;
@@ -1041,14 +1080,35 @@ type CanvasRect = { x: number; y: number; width: number; height: number };
 
 const IMAGE_TIMEOUT_MS = 8000;
 
+/**
+ * O cabeçalho, a ideologia e o rodapé ficam na mesma posição em todos os cartões, qualquer que seja o conteúdo do meio.
+ * O deslocamento é relativo: não mexe no lugar dos outros blocos.
+ */
+function pinShareFrame(target: HTMLElement) {
+  const frame = target.getBoundingClientRect();
+  const part = (name: string) => target.querySelector<HTMLElement>(`[data-share-part="${name}"]`);
+  const move = (node: HTMLElement, top: number) => {
+    node.style.position = 'relative';
+    node.style.top = `${top - (node.getBoundingClientRect().top - frame.top)}px`;
+  };
+  const header = part('header');
+  if (header) move(header, SHARE_MARGIN);
+  const identity = part('identity');
+  if (header && identity) move(identity, SHARE_MARGIN + header.getBoundingClientRect().height + IDENTITY_GAP);
+  const footer = part('footer');
+  if (footer) move(footer, frame.height - SHARE_MARGIN - footer.getBoundingClientRect().height);
+}
+
+const SHARE_MARGIN = 64;
+const IDENTITY_GAP = 32;
+
 export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise<string> {
+  pinShareFrame(target);
   const slots = collectImageSlots(target);
   // Carrega as imagens em paralelo com o render do DOM.
   const imagesPromise = Promise.all(
-    slots.map((slot) => (slot.kind === 'tint' || slot.kind === 'qr' || slot.kind === 'mosaic' || slot.kind === 'panel' ? Promise.resolve(null) : loadImage(slot.src).catch(() => null)))
+    slots.map((slot) => (slot.kind === 'tint' || slot.kind === 'qr' || slot.kind === 'panel' ? Promise.resolve(null) : loadImage(slot.src).catch(() => null)))
   );
-  // O mosaico da época mais compatível tem 4 imagens: o `src` dele é uma lista JSON de { src, fit }.
-  const mosaicsPromise = Promise.all(slots.map((slot) => (slot.kind === 'mosaic' ? loadMosaic(slot.src) : Promise.resolve(null))));
 
   // Cartões largos (várias colunas lado a lado) dizem a largura em data-share-width; os demais têm a de story.
   const width = Number(target.dataset.shareWidth) || SHARE_WIDTH;
@@ -1060,7 +1120,7 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
     cacheBust: false,
     skipFonts: false
   });
-  const [domLayer, images, mosaics] = await Promise.all([loadImage(domDataUrl), imagesPromise, mosaicsPromise]);
+  const [domLayer, images] = await Promise.all([loadImage(domDataUrl), imagesPromise]);
 
   const canvas = document.createElement('canvas');
   canvas.width = width;
@@ -1099,6 +1159,16 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
     } else if (slot.kind === 'flagunder') {
       const picture = images[index];
       if (picture) drawFlagCover(ctx, picture, slot.rect);
+    } else if (slot.kind === 'flagtop') {
+      // Bandeira reta no alto de um bloco (só os cantos de cima redondos), embaixo do DOM: a etiqueta fica por cima.
+      const picture = images[index];
+      if (picture) {
+        ctx.save();
+        roundedTopPath(ctx, slot.rect, 36);
+        ctx.clip();
+        drawCover(ctx, picture, slot.rect, 0.5);
+        ctx.restore();
+      }
     } else if (slot.kind === 'artunder') {
       // Arte de ponta a ponta numa caixa de cantos redondos, embaixo do DOM: o título e o degradê sobre ela são do cartão.
       const picture = images[index];
@@ -1122,21 +1192,16 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       drawQr(ctx, slot.src, slot.rect, slot.tint ?? SHARE_COLORS.papel);
       return;
     }
-    if (slot.kind === 'mosaic') {
-      const mosaic = mosaics[index];
-      if (mosaic) drawMosaic(ctx, mosaic, slot.rect);
-      return;
-    }
     const image = images[index];
-    if (!image || slot.kind === 'portrait' || slot.kind === 'phototop' || slot.kind === 'panel' || slot.kind === 'flagunder' || slot.kind === 'artunder' || slot.kind === 'tint') {
+    if (!image || slot.kind === 'portrait' || slot.kind === 'phototop' || slot.kind === 'panel' || slot.kind === 'flagunder' || slot.kind === 'flagtop' || slot.kind === 'artunder' || slot.kind === 'tint') {
       return;
     }
     // Borda em pixel inteiro: uma linha de pixel pela metade sobra como um risco embaixo da foto no cartão claro.
-    if (slot.kind === 'photofade') slot.rect.height = Math.round(slot.rect.y + slot.rect.height) - slot.rect.y;
+    if (slot.kind === 'photofade' || slot.kind === 'phototrim') slot.rect.height = Math.round(slot.rect.y + slot.rect.height) - slot.rect.y;
     ctx.save();
-    if (slot.kind === 'photo' || slot.kind === 'photofade') {
+    if (slot.kind === 'photo' || slot.kind === 'photofade' || slot.kind === 'phototrim') {
       // O retrato principal só tem os cantos de cima arredondados (os da caixa); embaixo é reto.
-      if (slot.kind === 'photofade') roundedTopPath(ctx, slot.rect, 36);
+      if (slot.kind !== 'photo') roundedTopPath(ctx, slot.rect, 36);
       else roundedRectPath(ctx, slot.rect, 22);
       ctx.clip();
       drawCover(ctx, image, slot.rect, 0.2);
@@ -1167,14 +1232,6 @@ export async function renderSharePng(target: HTMLElement, toPng: ToPng): Promise
       drawBadge(ctx, image, slot.rect, 10, 4, true);
     } else if (slot.kind === 'badgesmall') {
       drawBadge(ctx, image, slot.rect, 6, 2, false);
-    } else if (slot.kind === 'flaground') {
-      // Bandeira num círculo: cortada do centro, sem o ajuste para o alto que os retratos têm.
-      ctx.beginPath();
-      ctx.ellipse(slot.rect.x + slot.rect.width / 2, slot.rect.y + slot.rect.height / 2, slot.rect.width / 2, slot.rect.height / 2, 0, 0, Math.PI * 2);
-      ctx.clip();
-      drawCover(ctx, image, slot.rect, 0.5);
-    } else if (slot.kind === 'logoround') {
-      drawLogoRound(ctx, image, slot.rect);
     } else if (slot.kind === 'avatar') {
       ctx.beginPath();
       ctx.ellipse(
@@ -1305,24 +1362,12 @@ function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
 // Fundo da cor da categoria com o círculo claro no canto superior direito.
 function drawBackground(ctx: CanvasRenderingContext2D, base: string, circle: string, gradient: string | undefined, width: number, height: number) {
   if (gradient) {
-    // "cor1;cor2[;...]": degradê a 160° (cartão de comparação: de uma cor para a da outra pessoa) e círculo translúcido
-    // no canto, como no desenho. Em CSS, 160° vai quase para baixo e um pouco para a direita; a linha do degradê
-    // atravessa o centro com o comprimento que cobre o cartão inteiro.
-    const stops = gradient.split(';');
-    const angle = (160 * Math.PI) / 180;
-    const dx = Math.sin(angle);
-    const dy = -Math.cos(angle);
-    const half = (Math.abs(width * dx) + Math.abs(height * dy)) / 2;
-    const cx = width / 2;
-    const cy = height / 2;
-    const fill = ctx.createLinearGradient(cx - dx * half, cy - dy * half, cx + dx * half, cy + dy * half);
-    stops.forEach((stop, index) => fill.addColorStop(stops.length === 1 ? 0 : index / (stops.length - 1), stop));
-    ctx.fillStyle = fill;
-    ctx.fillRect(0, 0, width, height);
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.07)';
-    ctx.beginPath();
-    ctx.arc(width - 90, 40, 340, 0, Math.PI * 2);
-    ctx.fill();
+    // "cor1;cor2": o cartão de comparação, partido ao meio, cada metade na cor de uma pessoa.
+    const [left, right] = gradient.split(';');
+    ctx.fillStyle = left;
+    ctx.fillRect(0, 0, width / 2, height);
+    ctx.fillStyle = right ?? left;
+    ctx.fillRect(width / 2, 0, width / 2, height);
     return;
   }
   ctx.fillStyle = base;
@@ -1434,63 +1479,6 @@ function drawBadge(ctx: CanvasRenderingContext2D, image: HTMLImageElement, rect:
   roundedRectPath(ctx, inner, Math.max(0, radius - border));
   ctx.clip();
   drawCover(ctx, image, inner, 0.5);
-  ctx.restore();
-}
-
-// Logo de partido num círculo branco, inteiro (sem corte), com uma pequena margem.
-function drawLogoRound(ctx: CanvasRenderingContext2D, image: HTMLImageElement, rect: CanvasRect) {
-  ctx.beginPath();
-  ctx.ellipse(rect.x + rect.width / 2, rect.y + rect.height / 2, rect.width / 2, rect.height / 2, 0, 0, Math.PI * 2);
-  ctx.fillStyle = '#FFFFFF';
-  ctx.fill();
-  ctx.clip();
-  const pad = rect.width * 0.14;
-  const scale = Math.min((rect.width - pad * 2) / image.naturalWidth, (rect.height - pad * 2) / image.naturalHeight);
-  const width = image.naturalWidth * scale;
-  const height = image.naturalHeight * scale;
-  ctx.drawImage(image, rect.x + (rect.width - width) / 2, rect.y + (rect.height - height) / 2, width, height);
-}
-
-interface MosaicCell {
-  src: string;
-  /** 'cover' preenche a célula (retratos e bandeiras); 'contain' mostra o logo inteiro sobre branco. */
-  fit: 'cover' | 'contain';
-}
-
-async function loadMosaic(json: string): Promise<{ cell: MosaicCell; image: HTMLImageElement | null }[]> {
-  const cells = JSON.parse(json) as MosaicCell[];
-  return Promise.all(cells.map(async (cell) => ({ cell, image: await loadImage(cell.src).catch(() => null) })));
-}
-
-// Quadrado 2x2 da época mais compatível: até 4 imagens, recortado com cantos de 26px.
-function drawMosaic(ctx: CanvasRenderingContext2D, items: { cell: MosaicCell; image: HTMLImageElement | null }[], rect: CanvasRect) {
-  ctx.save();
-  roundedRectPath(ctx, rect, 26);
-  ctx.clip();
-  ctx.fillStyle = 'rgba(0, 0, 0, 0.35)';
-  ctx.fillRect(rect.x, rect.y, rect.width, rect.height);
-  const width = rect.width / 2;
-  const height = rect.height / 2;
-  items.slice(0, 4).forEach(({ cell, image }, index) => {
-    if (!image) return;
-    const slot = { x: rect.x + (index % 2) * width, y: rect.y + Math.floor(index / 2) * height, width, height };
-    ctx.save();
-    ctx.beginPath();
-    ctx.rect(slot.x, slot.y, slot.width, slot.height);
-    ctx.clip();
-    if (cell.fit === 'contain') {
-      ctx.fillStyle = '#FFFFFF';
-      ctx.fillRect(slot.x, slot.y, slot.width, slot.height);
-      const pad = 10;
-      const scale = Math.min((slot.width - pad * 2) / image.naturalWidth, (slot.height - pad * 2) / image.naturalHeight);
-      const w = image.naturalWidth * scale;
-      const h = image.naturalHeight * scale;
-      ctx.drawImage(image, slot.x + (slot.width - w) / 2, slot.y + (slot.height - h) / 2, w, h);
-    } else {
-      drawCover(ctx, image, slot, 0.25);
-    }
-    ctx.restore();
-  });
   ctx.restore();
 }
 

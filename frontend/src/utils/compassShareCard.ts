@@ -15,13 +15,10 @@ import { valueCoinMonogram } from './politicalValues';
 import type { Religion } from './religion';
 import { buildShareFooter, buildShareHeader, buildShareIdentity, SHARE_COLORS } from './shareCard';
 import {
-  BOX_BORDER,
   CONTENT_WIDTH,
   SAFETY,
   SHARE_FONT_BODY,
   SHARE_FONT_DISPLAY,
-  box,
-  boxLabel,
   downloadAndShare,
   el,
   fitBlock,
@@ -41,26 +38,18 @@ import { shortResultUrl } from './shortLinks';
  */
 
 const INK = SHARE_COLORS.tinta;
-const BOX_PADDING_X = 36;
-const BOX_INNER = CONTENT_WIDTH - BOX_PADDING_X * 2 - BOX_BORDER * 2;
 const CHART_WIDTH = 470;
 const CHART_GAP = 36;
-const READ_WIDTH = BOX_INNER - CHART_WIDTH - CHART_GAP;
 // A grade 9x9: o lado é a largura da caixa do gráfico menos os dois rótulos laterais (22px) e os espaços (12px).
-const GRID_SIDE = CHART_WIDTH - 22 * 2 - 12 * 2;
-const MARKER_SIDE = 40;
+const GRID_SIDE = CHART_WIDTH - 30 * 2 - 12 * 2;
+const MARKER_SIDE = 48;
 // Um cartão por categoria (8), numa grade de 2 colunas por 4 linhas: a moeda à esquerda e, à direita, o rótulo da categoria
 // e o nome do valor (até 2 linhas). A altura do cartão é fixa, para a grade não crescer com um nome comprido.
 const VALUE_COLUMNS = 2;
-const VALUE_GAP = 14;
-const VALUE_TILE_PAD_X = 20;
 const VALUE_COIN = 76;
 const VALUE_COIN_GAP = 18;
-const VALUE_TILE_HEIGHT = 126;
 const VALUE_NAME_LINE = 1.2;
 const VALUE_NAME_MAX_PX = 26;
-const VALUE_NAME_HEIGHT = Math.round(VALUE_NAME_MAX_PX * VALUE_NAME_LINE * 2);
-const VALUE_TEXT_WIDTH = (BOX_INNER - VALUE_GAP * (VALUE_COLUMNS - 1)) / VALUE_COLUMNS - VALUE_TILE_PAD_X * 2 - VALUE_COIN - VALUE_COIN_GAP;
 
 const X_MARK =
   '<svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" width="55%" height="55%" style="display:block"><path d="M6 6l12 12M18 6 6 18"/></svg>';
@@ -86,10 +75,8 @@ function axisLabel(text: string, vertical?: 'left' | 'right'): HTMLElement {
   const style: Partial<CSSStyleDeclaration> = {
     fontFamily: SHARE_FONT_BODY,
     fontWeight: '600',
-    fontSize: '18px',
+    fontSize: '24px',
     lineHeight: '1.2',
-    letterSpacing: '0.14em',
-    textTransform: 'uppercase',
     whiteSpace: 'nowrap',
     textAlign: 'center',
     color: INK
@@ -109,7 +96,7 @@ function compassChart(position: CompassPosition, markerColor: string): HTMLEleme
     flex: `0 0 ${CHART_WIDTH}px`,
     width: `${CHART_WIDTH}px`,
     display: 'grid',
-    gridTemplateColumns: '22px 1fr 22px',
+    gridTemplateColumns: '30px 1fr 30px',
     gridTemplateRows: 'auto auto auto',
     gap: '12px',
     alignItems: 'center',
@@ -180,103 +167,75 @@ function compassChart(position: CompassPosition, markerColor: string): HTMLEleme
   return chart;
 }
 
-const COMPASS_TILE_GAP = 16;
-const COMPASS_TILE_PAD_X = 24;
-const COMPASS_COIN = 84;
-const COMPASS_COIN_GAP = 20;
-const COMPASS_TEXT_WIDTH = READ_WIDTH - COMPASS_TILE_PAD_X * 2 - COMPASS_COIN - COMPASS_COIN_GAP;
+const SUAVE = '#5B5A55';
+const LINE = `2px solid ${rgba(INK, 0.14)}`;
 
-/** Um dos três retângulos da bússola (Politicamente, Economicamente, Socialmente): moeda à esquerda, rótulo e nome à direita. */
-function compassTile(coinKey: string, label: string, name: string, base: string, bg: string): HTMLElement {
-  const tile = el('div', {
-    minWidth: '0',
-    display: 'flex',
-    alignItems: 'center',
-    gap: `${COMPASS_COIN_GAP}px`,
-    padding: `0 ${COMPASS_TILE_PAD_X}px`,
-    borderRadius: '28px',
-    background: bg
-  });
-  const circle = el('div', {
-    flex: '0 0 auto',
-    display: 'grid',
-    placeItems: 'center',
-    width: `${COMPASS_COIN}px`,
-    height: `${COMPASS_COIN}px`,
-    borderRadius: '50%',
-    background: base
-  });
+function sectionTitle(title: string): HTMLElement {
+  return el('div', {
+    fontFamily: SHARE_FONT_DISPLAY,
+    fontWeight: '600',
+    fontSize: `${fitFontSize(title, 600, SHARE_FONT_DISPLAY, CONTENT_WIDTH * SAFETY, 1, 40, 24, -0.02)}px`,
+    lineHeight: '1.2',
+    letterSpacing: '-0.02em',
+    whiteSpace: 'nowrap',
+    color: INK
+  }, title);
+}
+
+/** Uma linha como as da página: a moeda, o rótulo em cima e o nome embaixo. */
+function listRow(coin: HTMLElement, label: string, name: string, width: number, max: number): HTMLElement {
+  const nameLines = name.split('\n');
+  const nameSize = Math.min(...nameLines.map((line) => fitBlock(line, {
+    weight: 600,
+    family: SHARE_FONT_DISPLAY,
+    width: width * SAFETY,
+    height: (nameLines.length > 1 ? 1 : 2) * max * VALUE_NAME_LINE,
+    lineHeight: VALUE_NAME_LINE,
+    max,
+    min: 14,
+    tracking: -0.015
+  })));
+  const text = el('div', { minWidth: '0', flex: '1 1 0' });
+  text.append(
+    el('div', { fontFamily: SHARE_FONT_BODY, fontWeight: '400', fontSize: '24px', lineHeight: '1.25', whiteSpace: 'nowrap', overflow: 'hidden', color: SUAVE }, label),
+    el('div', { fontFamily: SHARE_FONT_DISPLAY, fontWeight: '600', fontSize: `${nameSize}px`, lineHeight: String(VALUE_NAME_LINE), letterSpacing: '-0.015em', overflowWrap: 'break-word', whiteSpace: 'pre-line', color: INK }, name)
+  );
+  const row = el('div', { minWidth: '0', display: 'flex', alignItems: 'center', gap: `${VALUE_COIN_GAP}px`, borderBottom: LINE });
+  row.append(coin, text);
+  return row;
+}
+
+export function compassCoin(coinKey: string, name: string, base: string, bg: string): HTMLElement {
+  const circle = el('div', { flex: '0 0 auto', display: 'grid', placeItems: 'center', width: `${VALUE_COIN}px`, height: `${VALUE_COIN}px`, borderRadius: '50%', background: base });
   const coin = COMPASS_COINS[coinKey];
   if (coin?.glyph) {
-    circle.innerHTML = renderToStaticMarkup(
-      createElement('svg', { width: 46, height: 46, fill: bg, viewBox: coin.viewBox, style: { display: 'block' } }, coin.glyph)
-    );
+    circle.innerHTML = renderToStaticMarkup(createElement('svg', { width: 42, height: 42, fill: bg, viewBox: coin.viewBox, style: { display: 'block' } }, coin.glyph));
   } else {
     circle.append(el('span', { fontFamily: SHARE_FONT_BODY, fontWeight: '700', fontSize: '30px', color: bg }, valueCoinMonogram(name)));
   }
-  const upper = label.toLocaleUpperCase(LANG);
-  const labelSize = fitFontSize(upper, 600, SHARE_FONT_BODY, COMPASS_TEXT_WIDTH * SAFETY, 1, 19, 11, 0.16);
-  // Nome com quebra forçada (nível, e embaixo o método): cada linha precisa caber em uma linha só.
-  const nameLines = name.split('\n');
-  const nameFit = {
-    weight: 600,
-    family: SHARE_FONT_DISPLAY,
-    width: COMPASS_TEXT_WIDTH * SAFETY,
-    height: (nameLines.length > 1 ? 1 : 2) * 26 * 1.25,
-    lineHeight: 1.25,
-    max: 28,
-    min: 14,
-    tracking: -0.0192
-  };
-  const nameSize = Math.min(...nameLines.map((line) => fitBlock(line, nameFit)));
-  const text = el('div', { minWidth: '0', flex: '1 1 0' });
-  text.append(
-    el('div', { fontFamily: SHARE_FONT_BODY, fontWeight: '600', fontSize: `${labelSize}px`, letterSpacing: '0.16em', lineHeight: '1.2', whiteSpace: 'nowrap', color: base }, upper),
-    el('div', {
-      marginTop: '6px',
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '600',
-      fontSize: `${nameSize}px`,
-      lineHeight: '1.25',
-      letterSpacing: '-0.0192em',
-      overflowWrap: 'break-word',
-      whiteSpace: 'pre-line',
-      color: base
-    }, name)
-  );
-  tile.append(circle, text);
-  return tile;
-}
-
-/** Os três retângulos empilhados, esticados até a altura da grade da bússola. */
-export function compassTiles(view: ReturnType<typeof compassView>): HTMLElement {
-  const wrap = el('div', {
-    display: 'grid',
-    gridTemplateRows: 'repeat(3, minmax(0, 1fr))',
-    gap: `${COMPASS_TILE_GAP}px`,
-    alignSelf: 'stretch'
-  });
-  wrap.append(
-    compassTile(`political:${view.spectrum.key}`, t.dimensionLabels.political, t.compassSpectrumLabels[view.spectrum.key], view.spectrum.base, view.spectrum.bg),
-    compassTile(`economic:${view.economic}`, t.dimensionLabels.economic, economicName(t, view.economic, view.method), view.economicColor, view.economicBg),
-    compassTile(`social:${view.social}`, t.dimensionLabels.social, t.compassSocialLabels[view.social], view.socialBase, view.socialBg)
-  );
-  return wrap;
+  return circle;
 }
 
 function compassBox(position: CompassPosition, color: Palette, category: string, moralAxis: Axis | undefined, ideologyId?: string): HTMLElement {
   const view = compassView(position, category, moralAxis, ideologyId);
-  const wrap = box({ padding: `34px ${BOX_PADDING_X}px` }, true);
-  const body = el('div', { display: 'flex', alignItems: 'center', gap: `${CHART_GAP}px`, marginTop: '30px' });
-  const read = compassTiles(view);
-  read.style.flex = '1 1 0';
-  body.append(compassChart(position, view.markerColor ?? color.base), read);
-  wrap.append(boxLabel(t.compassTitle, INK, BOX_INNER), body);
+  // O mesmo bloco do cartão de personalidade: um tom abaixo do papel, sem borda.
+  const wrap = el('div', { display: 'flex', flexDirection: 'column', gap: '20px', background: '#EAE5D6', borderRadius: '36px', padding: '28px 24px 24px' });
+  const body = el('div', { display: 'flex', alignItems: 'center', gap: `${CHART_GAP}px` });
+  const list = el('div', { flex: '1 1 0', minWidth: '0', display: 'grid', gridTemplateRows: 'repeat(3, 132px)' });
+  const width = CONTENT_WIDTH - 48 - CHART_WIDTH - CHART_GAP - VALUE_COIN - VALUE_COIN_GAP;
+  const row = (key: string, label: string, name: string, base: string, bg: string) =>
+    list.append(listRow(compassCoin(key, name, base, bg), label, name, width, 32));
+  row(`political:${view.spectrum.key}`, t.dimensionLabels.political, t.compassSpectrumLabels[view.spectrum.key], view.spectrum.base, view.spectrum.bg);
+  row(`economic:${view.economic}`, t.dimensionLabels.economic, economicName(t, view.economic, view.method), view.economicColor, view.economicBg);
+  row(`social:${view.social}`, t.dimensionLabels.social, t.compassSocialLabels[view.social], view.socialBase, view.socialBg);
+  (list.lastChild as HTMLElement).style.borderBottom = 'none';
+  body.append(compassChart(position, view.markerColor ?? color.base), list);
+  wrap.append(sectionTitle(t.compassTitle), body);
   return wrap;
 }
 
 /** O ícone de um valor, desenhado em SVG: o glifo da moeda (ou o da religião do usuário) na cor do pastel, ou o monograma. */
-function valueCoin(value: PoliticalValue, color: Palette, religion: Religion | null): HTMLElement {
+export function valueCoin(value: PoliticalValue, color: Palette, religion: Religion | null): HTMLElement {
   const circle = el('div', {
     flex: '0 0 auto',
     display: 'grid',
@@ -305,72 +264,22 @@ function valueCoin(value: PoliticalValue, color: Palette, religion: Religion | n
   return circle;
 }
 
-export function valueTile(value: PoliticalValue, color: Palette, religion: Religion | null): HTMLElement {
-  const tile = el('div', {
-    minWidth: '0',
-    height: `${VALUE_TILE_HEIGHT}px`,
-    borderRadius: '28px',
-    background: color.bg,
-    padding: `0 ${VALUE_TILE_PAD_X}px`,
-    display: 'flex',
-    alignItems: 'center',
-    gap: `${VALUE_COIN_GAP}px`,
-    overflow: 'hidden'
-  });
-  const label = value.categoryLabel.toLocaleUpperCase(LANG);
-  const labelSize = fitFontSize(label, 600, SHARE_FONT_BODY, VALUE_TEXT_WIDTH * SAFETY, 1, 17, 10, 0.14);
-  const name = value.name;
-  // O nome cabe em até 2 linhas: a fonte diminui (até 13px) se uma palavra ou o texto não couberem.
-  const nameSize = fitBlock(name, {
-    weight: 600,
-    family: SHARE_FONT_DISPLAY,
-    width: VALUE_TEXT_WIDTH * SAFETY,
-    height: VALUE_NAME_HEIGHT,
-    lineHeight: VALUE_NAME_LINE,
-    max: VALUE_NAME_MAX_PX,
-    min: 13,
-    tracking: -0.0192
-  });
-  const text = el('div', { minWidth: '0', flex: '1 1 0' });
-  text.append(
-    el('div', {
-      fontFamily: SHARE_FONT_BODY,
-      fontWeight: '600',
-      fontSize: `${labelSize}px`,
-      letterSpacing: '0.14em',
-      lineHeight: '1.2',
-      whiteSpace: 'nowrap',
-      overflow: 'hidden',
-      color: color.base
-    }, label),
-    el('div', {
-      marginTop: '6px',
-      maxHeight: `${VALUE_NAME_HEIGHT}px`,
-      overflow: 'hidden',
-      fontFamily: SHARE_FONT_DISPLAY,
-      fontWeight: '600',
-      fontSize: `${nameSize}px`,
-      lineHeight: String(VALUE_NAME_LINE),
-      letterSpacing: '-0.0192em',
-      overflowWrap: 'break-word',
-      whiteSpace: 'pre-line',
-      color: color.base
-    }, name)
-  );
-  tile.append(valueCoin(value, color, religion), text);
-  return tile;
-}
-
 function valuesBox(values: PoliticalValue[], color: Palette, religion: Religion | null): HTMLElement {
-  const wrap = box({ padding: `34px ${BOX_PADDING_X}px` }, true);
+  const wrap = el('div', { display: 'flex', flexDirection: 'column', gap: '24px' });
   const grid = el('div', {
     display: 'grid',
     gridTemplateColumns: `repeat(${VALUE_COLUMNS}, minmax(0, 1fr))`,
-    gap: `${VALUE_GAP}px`,
-    marginTop: '28px'
+    gridAutoRows: '128px',
+    columnGap: '48px',
+    borderTop: 'none'
   });
-  values.forEach((value) => grid.append(valueTile(value, color, religion)));
-  wrap.append(boxLabel(t.valuesSectionTitle, INK, BOX_INNER), grid);
+  const width = (CONTENT_WIDTH - 48) / VALUE_COLUMNS - VALUE_COIN - VALUE_COIN_GAP;
+  values.forEach((value, index) => {
+    const row = listRow(valueCoin(value, color, religion), value.categoryLabel, value.name, width, VALUE_NAME_MAX_PX);
+    if (index < VALUE_COLUMNS) row.style.borderTop = LINE;
+    grid.append(row);
+  });
+  wrap.append(sectionTitle(t.valuesSectionTitle), grid);
   return wrap;
 }
 
@@ -384,6 +293,11 @@ export function buildCompassShareCard(
   // Os ícones dos valores usam --cat e --cat-bg (a cor da ideologia), como na página.
   target.style.setProperty('--cat', color.base);
   target.style.setProperty('--cat-bg', color.bg);
+
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = target.dataset.shareBase;
+  // O título fica logo abaixo do cabeçalho, como nos outros cartões; a sobra vai para antes do rodapé.
+  Object.assign(target.style, { justifyContent: 'flex-start', gap: '44px' });
 
   const results = new Map<string, AxisResult>(result.axes.map((axis) => [axis.axisId, axis]));
   const position = computeCompass(results);

@@ -54,6 +54,8 @@ export function buildIdealCountryShareCard(result: QuizResult, country: IdealCou
   // Como os outros cartões claros: cabeçalho e identidade juntos no topo, a ficha ocupa o que sobra até o rodapé.
   target.style.justifyContent = 'flex-start';
   target.style.gap = '16px';
+  // Sem o círculo do canto: ele é pintado na própria cor do fundo.
+  target.dataset.shareCircle = target.dataset.shareBase;
   const header = buildShareHeader(IDEAL_COUNTRY_LABELS[LANG].nav, { ink: INK, label: color.base, rule: rgba(INK, 0.2) });
   const identity = buildShareIdentity(result, color.base, color.base);
   const footer = buildShareFooter(
